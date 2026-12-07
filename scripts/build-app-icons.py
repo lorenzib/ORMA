@@ -1,47 +1,85 @@
 #!/usr/bin/env python3
-"""Draw the iPhone and Android app icons and launch screens from the ORMA
-logo (images/brand/orma-icon-2048.png). Replaces Capacitor's stock logo.
+"""Draw every ORMA app icon from one clean source: the 4096 paw cut-out
+(images/brand/merch/orma-paw-4096.png) on the flat logo green.
+
+The old source, images/brand/orma-icon-2048.png, is a rounded tile with a
+transparent margin and JPEG noise in its green; icons cut from it showed a
+faint tile edge and, on the web icons, white corners. Here the green is drawn
+flat and full-bleed, and each icon places the paw for its own mask.
+
+Writes:
+  images/brand/orma-icon-square-2048.png   the full-bleed square master
+  iPhone   AppIcon 1024 (opaque, square: iOS rounds it) + launch screen
+  Android  legacy + round launcher icons, adaptive foreground (transparent
+           paw inside the 66 dp safe circle), monochrome layer for themed
+           icons, launch screens
+  Web      apple-touch-icon (opaque, square), favicons, manifest icons
+           ("any" with rounded corners, "maskable" full-bleed)
 
 Run from the repository root after changing the logo:
     python3 scripts/build-app-icons.py
-Needs Pillow (pip install pillow). The outputs are committed, so the app
-builds never run this.
+Needs Pillow and numpy. The outputs are committed, so app builds never run it.
 """
 import os
+import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOGO = os.path.join(ROOT, 'images/brand/orma-icon-2048.png')
-GREEN = (56, 66, 57)          # the logo tile's own background
+PAW = os.path.join(ROOT, 'images/brand/merch/orma-paw-4096.png')
+MASTER = os.path.join(ROOT, 'images/brand/orma-icon-square-2048.png')
+GREEN = (56, 66, 57)          # the logo tile's green, #384239
 IOS = os.path.join(ROOT, 'ios/App/App/Assets.xcassets')
 RES = os.path.join(ROOT, 'android/app/src/main/res')
 
-# Android densities: launcher icon 48dp, adaptive foreground 108dp.
+# Android densities: launcher icon 48dp, adaptive layers 108dp.
 DENSITIES = {'mdpi': 1, 'hdpi': 1.5, 'xhdpi': 2, 'xxhdpi': 3, 'xxxhdpi': 4}
 
-# The paw fills 75% of the logo. Android shows only the middle 66 of an
-# adaptive icon's 108dp, so the logo sits at 68% of the layer to keep the
-# whole paw inside every launcher's mask.
-ADAPTIVE_SCALE = 0.68
+# How big the paw is: its farthest point from the middle, over the icon's
+# side. A square icon (iPhone, apple-touch) is rounded only a little at the
+# corners, so the paw can be large; a circle or adaptive mask needs it
+# inside the circle.
+SQUARE_REACH = 0.41          # paw about 75% of the side, like the logo
+ADAPTIVE_REACH = 30 / 108     # inside Android's 33 dp safe circle, 3 dp spare
+MASKABLE_REACH = 0.37         # inside the web's 40% maskable safe circle
+ROUND_REACH = 0.39            # a circular icon (ic_launcher_round)
 
 
-def full_bleed():
-    """The logo as a square with no rounded corners or transparency: the
-    phone rounds the corners itself, and iOS refuses an icon with alpha."""
-    logo = Image.open(LOGO).convert('RGBA')
-    square = Image.new('RGBA', logo.size, GREEN + (255,))
-    square.alpha_composite(logo)
+def load_paw():
+    paw = Image.open(PAW).convert('RGBA')
+    return paw.crop(paw.getchannel('A').getbbox())
+
+
+def reach_of(paw):
+    """Farthest opaque point from the paw's middle, in paw pixels."""
+    alpha = np.asarray(paw.getchannel('A'))
+    ys, xs = np.nonzero(alpha > 32)
+    cx, cy = paw.width / 2, paw.height / 2
+    return float(np.sqrt((xs - cx) ** 2 + (ys - cy) ** 2).max())
+
+
+def place(paw, reach_px, size, reach):
+    """The paw on a transparent size×size square, scaled so its farthest
+    point sits `reach` of the side from the middle."""
+    k = (reach * size) / reach_px
+    w, h = round(paw.width * k), round(paw.height * k)
+    layer = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+    layer.alpha_composite(paw.resize((w, h), Image.LANCZOS), ((size - w) // 2, (size - h) // 2))
+    return layer
+
+
+def on_green(layer):
+    square = Image.new('RGBA', layer.size, GREEN + (255,))
+    square.alpha_composite(layer)
     return square.convert('RGB')
 
 
-def on_green(icon, size, scale):
-    canvas = Image.new('RGB', (size, size), GREEN)
-    inner = round(size * scale)
-    canvas.paste(icon.resize((inner, inner), Image.LANCZOS), ((size - inner) // 2,) * 2)
-    return canvas
+def drawn(paw, reach_px, size, reach, sample=4):
+    """An opaque icon, drawn large and then reduced so edges stay clean."""
+    big = on_green(place(paw, reach_px, size * sample, reach))
+    return big.resize((size, size), Image.LANCZOS)
 
 
-def masked(img, radius_ratio):
+def rounded(img, radius_ratio):
     """img with rounded corners (0.5 = a circle) and a transparent outside."""
     size = img.size[0]
     mask = Image.new('L', (size * 4, size * 4), 0)
@@ -52,33 +90,63 @@ def masked(img, radius_ratio):
     return out
 
 
-def splash(icon, width, height, share):
-    """A green screen with the logo in the middle, `share` of the short side."""
+def monochrome(layer):
+    """Android 13 themed icon: white where the paw is light (pads and toes),
+    clear in the dark contour lines, so the topographic lines still show."""
+    rgba = np.asarray(layer).astype(np.float32)
+    light = rgba[..., :3].mean(axis=2)
+    ink = np.clip((light - 70) / 60, 0, 1) * (rgba[..., 3] / 255)
+    out = np.zeros(rgba.shape, dtype=np.uint8)
+    out[..., :3] = 255
+    out[..., 3] = (ink * 255).round().astype(np.uint8)
+    return Image.fromarray(out, 'RGBA')
+
+
+def splash(master, width, height, share):
+    """A green screen with the paw icon in the middle, `share` of the short side."""
     canvas = Image.new('RGB', (width, height), GREEN)
     side = round(min(width, height) * share)
-    canvas.paste(icon.resize((side, side), Image.LANCZOS), ((width - side) // 2, (height - side) // 2))
+    canvas.paste(master.resize((side, side), Image.LANCZOS), ((width - side) // 2, (height - side) // 2))
     return canvas
 
 
-def main():
-    icon = full_bleed()
+def save(img, name):
+    img.save(os.path.join(ROOT, name), optimize=True)
 
-    # iPhone: one 1024 icon; the launch screen is a 2732 square drawn
-    # aspect-fill, so a phone shows about its middle third across.
-    icon.resize((1024, 1024), Image.LANCZOS).save(
+
+def main():
+    paw = load_paw()
+    reach_px = reach_of(paw)
+
+    master = drawn(paw, reach_px, 2048, SQUARE_REACH, sample=2)
+    master.save(MASTER, optimize=True)
+
+    # iPhone: one opaque 1024 square; iOS rounds the corners itself, and an
+    # icon with transparency is refused by the App Store.
+    master.resize((1024, 1024), Image.LANCZOS).save(
         os.path.join(IOS, 'AppIcon.appiconset/AppIcon-512@2x.png'), optimize=True)
-    ios_splash = splash(icon, 2732, 2732, 0.17)
+    # The launch screen is a 2732 square drawn aspect-fill, so a phone shows
+    # about its middle third across.
+    ios_splash = splash(master, 2732, 2732, 0.17)
     for name in ('splash-2732x2732.png', 'splash-2732x2732-1.png', 'splash-2732x2732-2.png'):
         ios_splash.save(os.path.join(IOS, 'Splash.imageset', name), optimize=True)
 
-    # Android launcher icons.
+    # Android launcher icons. Android 8+ uses the adaptive icon (foreground
+    # over the green background colour, masked by the launcher); older
+    # phones use the legacy square and round PNGs.
     for density, k in DENSITIES.items():
         folder = os.path.join(RES, 'mipmap-' + density)
-        legacy = icon.resize((round(48 * k),) * 2, Image.LANCZOS)
-        masked(legacy, 0.18).save(os.path.join(folder, 'ic_launcher.png'), optimize=True)
-        masked(legacy, 0.5).save(os.path.join(folder, 'ic_launcher_round.png'), optimize=True)
-        on_green(icon, round(108 * k), ADAPTIVE_SCALE).save(
+        legacy = round(48 * k)
+        rounded(drawn(paw, reach_px, legacy, SQUARE_REACH), 0.18).save(
+            os.path.join(folder, 'ic_launcher.png'), optimize=True)
+        rounded(drawn(paw, reach_px, legacy, ROUND_REACH), 0.5).save(
+            os.path.join(folder, 'ic_launcher_round.png'), optimize=True)
+        layer_size = round(108 * k)
+        big = place(paw, reach_px, layer_size * 4, ADAPTIVE_REACH)
+        big.resize((layer_size,) * 2, Image.LANCZOS).save(
             os.path.join(folder, 'ic_launcher_foreground.png'), optimize=True)
+        monochrome(big).resize((layer_size,) * 2, Image.LANCZOS).save(
+            os.path.join(folder, 'ic_launcher_monochrome.png'), optimize=True)
 
     # Android launch screens (before Android 12, which draws the app icon).
     for folder in os.listdir(RES):
@@ -86,7 +154,18 @@ def main():
         if folder.startswith('drawable') and os.path.isfile(path):
             with Image.open(path) as old:
                 width, height = old.size
-            splash(icon, width, height, 0.3).save(path, optimize=True)
+            splash(master, width, height, 0.3).save(path, optimize=True)
+
+    # Web. Safari's Add to Home Screen rounds apple-touch-icon itself, so it
+    # is an opaque square. Favicons and "any" manifest icons carry their own
+    # rounded corners on transparency; "maskable" icons are full-bleed with
+    # the paw inside the safe circle, for Android's installed web app.
+    save(master.resize((180, 180), Image.LANCZOS), 'apple-touch-icon.png')
+    for size in (16, 32):
+        save(rounded(master.resize((size, size), Image.LANCZOS), 0.22), f'favicon-{size}.png')
+    for size in (192, 512):
+        save(rounded(master.resize((size, size), Image.LANCZOS), 0.22), f'icon-{size}.png')
+        save(drawn(paw, reach_px, size, MASKABLE_REACH), f'icon-maskable-{size}.png')
 
 
 if __name__ == '__main__':
