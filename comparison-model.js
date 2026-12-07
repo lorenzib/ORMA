@@ -56,7 +56,7 @@
 
   function confidenceWords(level){
     const shared = root && root.OrmaMatchVerdict;
-    return shared && typeof shared.confidenceLabel === 'function' ? shared.confidenceLabel(level) : '';
+    return shared && typeof shared.confidenceLabel === 'function' ? shared.confidenceLabel(level, root && root.t) : '';
   }
 
   function tierLabel(tier){
