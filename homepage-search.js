@@ -1026,19 +1026,46 @@
     }, { rootMargin: '400px 0px' });
   }
   var routeWalkCache = null;
+  // The walk to show (owner, 7 Dec 2026): one that is very good for the
+  // visitor's own dog, so the preview recommends rather than warns. The
+  // week's collection first; when none of its walks is a strong option for
+  // this dog, the best-ranked walk with a line on the map. The highest score
+  // wins; between equal scores, the one that moves most between the dogs, so
+  // the switch still shows something.
+  function strongFor(score) {
+    var shared = window.OrmaMatchVerdict;
+    var v = shared && typeof shared.verdictFor === 'function' ? shared.verdictFor(score) : null;
+    return !!(v && v.category === 'strong-option');
+  }
   function routeWalk() {
     var collection = weeklyCollection();
     var catalogue = window.DoloPawsCollections;
-    var cacheKey = (collection && collection.id) + '|' + (state.custom ? 'custom' : '');
+    var who = state.dog === 'custom' && state.custom ? 'custom:' + JSON.stringify(state.custom.profile) : state.dog;
+    var cacheKey = (collection && collection.id) + '|' + who;
     if (routeWalkCache && routeWalkCache.key === cacheKey) return routeWalkCache.walk;
-    var pool = collection && catalogue && typeof catalogue.trailsFor === 'function' ? catalogue.trailsFor(collection, trails) : [];
-    var best = null;
-    pool.filter(function (t) { return Array.isArray(t.path) && t.path.length > 1; }).slice(0, 16).forEach(function (t) {
-      var scores = routeDogs().map(function (k) { return withDog(k, function () { return scoreOf(t); }); });
-      var spread = Math.max.apply(null, scores) - Math.min.apply(null, scores);
-      var mine = withDog(state.dog, function () { return scoreOf(t); });
-      if (!best || spread > best.spread || (spread === best.spread && mine > best.mine)) best = { t: t, spread: spread, mine: mine };
-    });
+    var hasLine = function (t) { return Array.isArray(t.path) && t.path.length > 1; };
+    var pick = function (pool) {
+      var best = null;
+      pool.filter(hasLine).slice(0, 24).forEach(function (t) {
+        var mine = withDog(state.dog, function () { return scoreOf(t); });
+        var scores = routeDogs().map(function (k) { return withDog(k, function () { return scoreOf(t); }); });
+        var spread = Math.max.apply(null, scores) - Math.min.apply(null, scores);
+        var verdict = withDog(state.dog, function () { return verdictOf(t); });
+        var strong = verdict ? verdict.category === 'strong-option' : strongFor(mine);
+        var better = !best || (strong && !best.strong) ||
+          (strong === best.strong && (mine > best.mine || (mine === best.mine && spread > best.spread)));
+        if (better) best = { t: t, strong: strong, spread: spread, mine: mine };
+      });
+      return best;
+    };
+    var fromCollection = pick(collection && catalogue && typeof catalogue.trailsFor === 'function' ? catalogue.trailsFor(collection, trails) : []);
+    var best = fromCollection;
+    if (!best || !best.strong) {
+      var ranked = [];
+      try { ranked = rankedList().map(function (e) { return e.t; }); } catch (e) { ranked = []; }
+      var overall = pick(ranked);
+      if (overall && (overall.strong || !best || overall.mine > best.mine)) best = overall;
+    }
     var walk = best ? { t: best.t } : null;
     routeWalkCache = { key: cacheKey, walk: walk };
     return walk;

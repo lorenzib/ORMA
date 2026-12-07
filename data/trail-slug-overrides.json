@@ -3671,6 +3671,21 @@
       "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
       "slug": "rifugio-vazzoler-capanna-trieste-val-corpassa",
       "gloss": "CAI path 555 from the Rifugio Capanna Trieste in the Val Corpassa above Listolade, up the gravel track past waterfalls and springs through the woods under the Civetta to the Rifugio Mario Vazzoler and its alpine garden, and back the same way"
+    },
+    "imagna-la-passata-brumano": {
+      "name": "La Passata from Brumano",
+      "slug": "la-passata-brumano",
+      "gloss": "CAI path 576 from Brumano, at the head of the Valle Imagna, up through meadows and farmsteads and then through the woods below the Resegone to the Passo La Porta and the gap of La Passata at 1,244 m, and back the same way"
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "name": "Roccoli della Passata from Strozza",
+      "slug": "roccoli-della-passata-strozza",
+      "gloss": "CAI path 584 from Strozza, in the lower Valle Imagna, over the stone canal bridge of the Ponte del Chitò and up through chestnut and fir woods to the open shelf of the Roccoli della Passata below Monte Ubione, and back the same way"
+    },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "name": "Santa Maria del Misma from Sant’Ambrogio",
+      "slug": "santa-maria-del-misma-sant-ambrogio",
+      "gloss": "CAI path 607 from the hamlet of Sant’Ambrogio in Cenate Sopra, up through hornbeam and oak woods past the drinking trough of Plasso to the lonely sanctuary of Santa Maria del Misma at 823 m, and back the same way"
     }
   }
 }
