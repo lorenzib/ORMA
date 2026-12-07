@@ -2451,6 +2451,9 @@
       filtersBtn.addEventListener('click', () => setAreaOpen(false));
       filtersBtn.addEventListener('click', (e) => {
         e.stopPropagation();
+        // One menu at a time: Filters closes an open When, Distance or Trail
+        // level list (the click stops here, before the page closes them).
+        if(openChipMenu){ openChipMenu = ''; renderChipMenus(); }
         const open = filtersMenu ? filtersMenu.hidden : false;
         if(filtersMenu){ filtersMenu.hidden = !open; buildFilterPanel(); }
         filtersBtn.setAttribute('aria-expanded', String(open));

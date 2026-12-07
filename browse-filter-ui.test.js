@@ -473,6 +473,16 @@ describe('Browse filter UI', () => {
     expect(chip().textContent.trim()).toBe('Any time');
   });
 
+  test('opening Filters closes an open When list', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
+    const doc = window.document;
+    doc.querySelector('[data-chip-menu="when"] .browse-chip').click();
+    expect(doc.querySelector('[data-chip-menu="when"] .browse-chipmenu__list').hidden).toBe(false);
+    doc.getElementById('browseFiltersBtn').click();
+    expect(doc.getElementById('browseFiltersMenu').hidden).toBe(false);
+    expect(doc.querySelector('[data-chip-menu="when"] .browse-chipmenu__list').hidden).toBe(true);
+  });
+
   test('selecting a trail opens the persistent comparison tray', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
     const compare = window.document.querySelector('[data-compare-id="reviewed-loop"]');
