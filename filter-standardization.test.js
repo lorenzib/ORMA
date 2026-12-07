@@ -24,15 +24,17 @@ describe('shared trail-filter experience', () => {
     expect(styles).toMatch(/\.hp-fpanel\.discovery-filter-panel\{position:fixed;top:auto;bottom:max\(8px,env\(safe-area-inset-bottom,0px\)\);/);
   });
 
-  test('uses one geographic filter treatment on browse and collections', () => {
+  test('uses one geographic filter treatment on the homepage and Trails', () => {
     const homepage = read('index.html');
     const browse = read('browse-trails.html');
     const collections = read('collections.html');
     const geoStyles = read('geo-filters.css');
 
-    // The signed-in homepage, Trails and Collections all show Country, Region
-    // and Valley beside the search, in the shared geo-filter treatment.
-    [homepage, browse, collections].forEach(html => {
+    // The signed-in homepage and Trails show Country, Region and Valley beside
+    // the search, in the shared geo-filter treatment. Collections is laid out
+    // by region instead (owner, 7 Dec 2026) and has no filters at all.
+    expect(collections).not.toContain('geo-filter-control');
+    [homepage, browse].forEach(html => {
       expect(html).toContain('geo-filters.css?v=20260904-1');
       expect((html.match(/geo-filter-control/g) || [])).toHaveLength(3);
     });
@@ -45,11 +47,11 @@ describe('shared trail-filter experience', () => {
     expect(geoStyles).toContain('.geo-filter-control:last-child .area-select-menu');
   });
 
-  test('keeps all three collection filters in one mobile row', () => {
-    const styles = read('styles.css');
-
-    expect(styles).toContain('.collection-area-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:7px;}');
-    expect(styles).toContain('.collection-area-filters .collection-area-filter:last-child{grid-column:auto;}');
+  test('Collections has no filter bar: the page is laid out by region', () => {
+    const page = read('collections.html');
+    expect(page).not.toContain('collection-area-filters');
+    expect(page).not.toContain('data-collection-theme');
+    expect(read('collections-page.js')).toContain('class="coll-region"');
   });
 
   test('gives the homepage a unified search and "+ New" toolbar, not geography pills', () => {
