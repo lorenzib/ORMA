@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-rifugio-gherardi-regadur-pizzino",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 596,
+    "highestPointM": 1831,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 9
+  },
+  "trailhead": {
+    "lat": 45.920123,
+    "lng": 9.58023,
+    "label": "The CAI signpost just before Quindicina above Pizzino (Taleggio), at 1,285 m, where path 120 leaves the lane"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Beyond the Rifugio Gherardi about 2 km is mountain path (T2) that crosses scree gullies: keep your dog on a lead there and take it slowly.",
+    "The register warns that the stretch beyond the hut must not be walked in winter or with snow, because avalanches often come down the gullies.",
+    "Almost the whole walk is open pasture in full sun: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Gherardi and the Bocchetta di Regadur from Pizzino (Val Taleggio)": "Rifugio Gherardi e Bocchetta di Regadur da Pizzino (Val Taleggio)",
+    "The CAI signpost just before Quindicina above Pizzino (Taleggio), at 1,285 m, where path 120 leaves the lane": "Il cartello CAI poco prima di Quindicina sopra Pizzino (Taleggio), a 1.285 m, dove il sentiero 120 lascia la strada",
+    "Beyond the Rifugio Gherardi about 2 km is mountain path (T2) that crosses scree gullies: keep your dog on a lead there and take it slowly.": "Oltre il Rifugio Gherardi circa 2 km sono sentiero di montagna (T2) che attraversa canali di ghiaia: tieni lì il cane al guinzaglio e vai piano.",
+    "The register warns that the stretch beyond the hut must not be walked in winter or with snow, because avalanches often come down the gullies.": "Il catasto avverte che il tratto oltre il rifugio non va percorso in inverno o con neve, perché nei canali scendono spesso slavine.",
+    "Almost the whole walk is open pasture in full sun: on warm days start early and carry water for your dog.": "Quasi tutto il percorso è pascolo aperto in pieno sole: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

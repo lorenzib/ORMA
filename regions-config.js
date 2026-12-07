@@ -333,6 +333,8 @@
     ['Faak am See', 46.5662, 13.9081, 'Faaker See', 'tyrol', 'villach-land'],
     ['Sommereggerhütte / Tschiernock', 46.8539, 13.5652, 'Millstätter See – Tschiernock', 'tyrol', 'spittal'],
     ['Seeboden am Millstätter See', 46.8190, 13.5186, 'Millstätter See', 'tyrol', 'spittal'],
+    ['Heiligenblut am Großglockner', 47.0397, 12.8424, 'Mölltal – Heiligenblut', 'tyrol', 'spittal'],
+    ['Berg im Drautal', 46.7491, 13.1458, 'Drautal – Berg', 'tyrol', 'spittal'],
     ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
     ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
     ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],

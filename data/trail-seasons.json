@@ -847,6 +847,27 @@
         "highPoint": 1095
       }
     },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "highPoint": 748,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Percorso ad anello delle 17 erbe (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/102622557",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "highPoint": 2018,
       "snow": {
@@ -1064,6 +1085,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 449
+      }
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "highPoint": 1117,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 506C: recommended period all year",
+          "url": "https://caibergamo.it/geoportale/sentieri/506C",
+          "accessedAt": "2026-12-07"
+        }
       }
     },
     "brentonico-cazzano": {
@@ -1352,6 +1397,38 @@
           ]
         }
       ]
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "highPoint": 2206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2206
+      }
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "highPoint": 2202,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2202
+      }
     },
     "campiglio-trekking-al-lago-di-nambino": {
       "highPoint": 1768,
@@ -2878,6 +2955,22 @@
         "highPoint": 2164
       }
     },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "highPoint": 2227,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2227
+      }
+    },
     "fassa-sat-vigo-ciampedie": {
       "highPoint": 1977,
       "snow": {
@@ -3136,6 +3229,20 @@
           "url": "https://www.outdooractive.com/it/r/811025075",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "highPoint": 1687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1687
       }
     },
     "fiemme-sat-lavaze-pala-di-santa": {
@@ -4163,6 +4270,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 637
+      }
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "highPoint": 1632,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Haritzersteig e Bricciusweg (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/27841887",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "heiligenblut-jungfernsprung": {
+      "highPoint": 1311,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Escursione Heiligenblut – Jungfernsprung (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/800338114",
+          "accessedAt": "2026-12-07"
+        }
       }
     },
     "interlaken-axalp-woodcarvers-trail": {
@@ -5948,6 +6091,116 @@
         ],
         "likelihood": "likely",
         "highPoint": 2524
+      }
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "highPoint": 1720,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 238: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/238",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "highPoint": 1957,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 237: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/237",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "highPoint": 2105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2105
+      }
+    },
+    "orobie-lago-moro-foppolo": {
+      "highPoint": 2183,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 204: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/204",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "highPoint": 1782,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 219: recommended period May to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/219",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "highPoint": 1831,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 120: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/120",
+          "accessedAt": "2026-12-07"
+        }
       }
     },
     "osm-10116283": {
@@ -8433,6 +8686,23 @@
         }
       ]
     },
+    "osttirol-karlsbader-huette-normalweg": {
+      "highPoint": 2173,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Dolomiten - Karlsbaderhütte über Normalweg (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "osttirol-kinder-naturerlebnispfad-kals-ag": {
       "highPoint": 1485,
       "snow": {
@@ -8561,6 +8831,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 868
+      }
+    },
+    "osttirol-waldpfad-lavant": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
       }
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
@@ -10370,6 +10652,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1617
+      }
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "highPoint": 1598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1598
       }
     },
     "talucco-ecomuseo-carbonaie": {

@@ -321,6 +321,12 @@
       ],
       "highPoint": 897
     },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1117
+    },
     "brentonico-cazzano": {
       "regions": [
         "IT-32-TN-12"
@@ -363,13 +369,6 @@
         "IT-34-BL-03"
       ],
       "highPoint": 2600
-    },
-    "cadore-zoppe-cai-471-rifugio-venezia": {
-      "regions": [
-        "IT-34-BL-01",
-        "IT-34-BL-04"
-      ],
-      "highPoint": 1943
     },
     "camonica-rifugio-bozzi": {
       "regions": [
@@ -440,6 +439,18 @@
         "IT-32-TN-04"
       ],
       "highPoint": 2226
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 2206
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 2202
     },
     "campiglio-trekking-al-lago-di-nambino": {
       "regions": [
@@ -902,6 +913,14 @@
       ],
       "highPoint": 2164
     },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "regions": [
+        "IT-32-TN-13",
+        "IT-32-TN-16",
+        "IT-34-BL-01"
+      ],
+      "highPoint": 2227
+    },
     "fassa-sat-vigo-ciampedie": {
       "regions": [
         "IT-32-TN-16"
@@ -999,6 +1018,12 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1999
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1687
     },
     "fiemme-sat-lavaze-pala-di-santa": {
       "regions": [
@@ -1716,6 +1741,45 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2524
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1720
+    },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1957
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2105
+    },
+    "orobie-lago-moro-foppolo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2183
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1782
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1831
     },
     "osm-10220399": {
       "regions": [
@@ -2448,6 +2512,13 @@
       ],
       "highPoint": 1340
     },
+    "osttirol-karlsbader-huette-normalweg": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 2173
+    },
     "osttirol-kinder-naturerlebnispfad-kals-ag": {
       "regions": [
         "AT-07-26",
@@ -2515,6 +2586,13 @@
         "AT-07-29-02"
       ],
       "highPoint": 868
+    },
+    "osttirol-waldpfad-lavant": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 740
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "regions": [
@@ -3036,6 +3114,13 @@
       ],
       "highPoint": 654
     },
+    "taleggio-avolasio-piani-artavaggio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1598
+    },
     "talucco-ecomuseo-carbonaie": {
       "regions": [
         "IT-21-TO-02",
@@ -3305,12 +3390,6 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1783
-    },
-    "val-corpassa-cai-555-rifugio-vazzoler": {
-      "regions": [
-        "IT-34-BL-01"
-      ],
-      "highPoint": 1711
     },
     "val-genova-nardis-lares": {
       "regions": [

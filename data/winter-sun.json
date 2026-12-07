@@ -241,6 +241,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "hours": 2.3,
       "noSunShare": 0,
@@ -1108,6 +1113,16 @@
     },
     "hautes-alpes-tour-du-bois": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "heiligenblut-jungfernsprung": {
+      "hours": 2.8,
       "noSunShare": 0,
       "points": 20
     },
