@@ -212,6 +212,23 @@ describe('shared navigation hardening', () => {
     expect(banner.querySelector('a').getAttribute('href')).toBe('/?wizard=1');
   });
 
+  test("the bar's dog button shows the dog's initials, not its photo (owner, 6 Dec)", () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({
+      uid:'user-1', hasProfile:true, name:'Luna Belle', dogs:[{ id:'d1', name:'Luna Belle', photo:'https://example.com/l.jpg' }], activeDogId:'d1',
+    }));
+    isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="index.html">ORMA</a><div class="links"></div></nav>';
+    isolated.eval(mobileNav);
+    const avatar = isolated.document.querySelector('.nav-user > .nav-user-avatar');
+    expect(avatar.textContent).toBe('LB');
+    expect(avatar.style.backgroundImage).toBe('');
+    // The Switch dog rows keep the dog's photo.
+    expect(isolated.document.querySelector('.nav-dogmenu .nav-user-avatar').style.backgroundImage).toContain('l.jpg');
+  });
+
   test('keeps the last trails opened inside the dog menu, with no Explore group', () => {
     const frame = document.createElement('iframe');
     document.body.appendChild(frame);
