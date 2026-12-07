@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:22:51.950Z",
+  "generatedAt": "2026-12-07T17:13:45.536Z",
   "regions": {
     "dolomites": {
       "trailCount": 473,
@@ -603,8 +603,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 34,
-      "trails": "data/regions/lombardy-trails.js?v=e92a536e020a",
+      "trailCount": 37,
+      "trails": "data/regions/lombardy-trails.js?v=05682176c012",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -639,7 +639,10 @@
         "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04",
         "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a",
         "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517",
-        "limone-cascata-di-sopino": "data/trail-details/limone-cascata-di-sopino.js?v=8460cdbcaf86"
+        "limone-cascata-di-sopino": "data/trail-details/limone-cascata-di-sopino.js?v=8460cdbcaf86",
+        "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=e81d59748673",
+        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=3f57313b8185",
+        "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=5cb56fdea13b"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1561,6 +1564,9 @@
     "pontedilegno-case-di-viso-scursai": "lombardy",
     "limone-sentiero-del-sole": "lombardy",
     "limone-cascata-di-sopino": "lombardy",
+    "orobie-lago-moro-foppolo": "lombardy",
+    "brembana-monte-molinasco-san-pellegrino": "lombardy",
+    "taleggio-avolasio-piani-artavaggio": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2624,6 +2630,9 @@
     "fassa-sat-vigo-ciampedie": "ciampedie-vigo-di-fassa",
     "fiemme-sat-lavaze-pala-di-santa": "pala-di-santa-passo-di-lavaze",
     "fassa-sat-canazei-passo-sella": "passo-sella-rifugio-valentini-canazei",
+    "orobie-lago-moro-foppolo": "lago-moro-foppolo",
+    "brembana-monte-molinasco-san-pellegrino": "monte-molinasco-san-pellegrino-terme",
+    "taleggio-avolasio-piani-artavaggio": "piani-di-artavaggio-avolasio",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3459,6 +3468,9 @@
     "ciampedie-vigo-di-fassa": "fassa-sat-vigo-ciampedie",
     "pala-di-santa-passo-di-lavaze": "fiemme-sat-lavaze-pala-di-santa",
     "passo-sella-rifugio-valentini-canazei": "fassa-sat-canazei-passo-sella",
+    "lago-moro-foppolo": "orobie-lago-moro-foppolo",
+    "monte-molinasco-san-pellegrino-terme": "brembana-monte-molinasco-san-pellegrino",
+    "piani-di-artavaggio-avolasio": "taleggio-avolasio-piani-artavaggio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

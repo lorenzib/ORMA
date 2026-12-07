@@ -617,8 +617,11 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    expect(catalogue).toHaveLength(833);
-    expect(currentSiteTrails(catalogue)).toHaveLength(831);
+    // Then 836 and 834 with three walks from the CAI Bergamo path register:
+    // the Lago Moro from Foppolo, Monte Molinasco from San Pellegrino Terme
+    // and the Piani di Artavaggio from Avolasio.
+    expect(catalogue).toHaveLength(836);
+    expect(currentSiteTrails(catalogue)).toHaveLength(834);
   });
 
   test('requires the artwork the public trail page needs',()=>{

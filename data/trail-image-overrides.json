@@ -1193,6 +1193,23 @@
       }
     },
     {
+      "id": "brembana-monte-molinasco-san-pellegrino",
+      "approvedReviewId": "commons-brembana-monte-molinasco-san-pellegrino-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brembana-ca-boffelli-signpost-506c.jpg",
+        "heroImage": "images/trails/brembana-ca-boffelli-signpost-506c.jpg",
+        "imageAlt": "A post of red-and-white trail signs, one pointing to Monte Molinasco, on a grassy bank above a dry-stone wall, with bare winter trees and wooded hills behind under a clear blue sky",
+        "imageCredit": "The trail signpost at Ca’ Boffelli, on path 506C to Monte Molinasco",
+        "imageCreditText": "The trail signpost at Ca’ Boffelli, on path 506C to Monte Molinasco by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210227-molinasco-18.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "brentonico-cazzano",
       "approvedReviewId": "commons-brentonico-cazzano-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -6445,6 +6462,23 @@
       }
     },
     {
+      "id": "orobie-lago-moro-foppolo",
+      "approvedReviewId": "commons-orobie-lago-moro-foppolo-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-lago-moro-wooden-sign.jpg",
+        "heroImage": "images/trails/orobie-lago-moro-wooden-sign.jpg",
+        "imageAlt": "A weathered wooden arrow sign reading Rif. Montebello and Lago Moro beside a narrow earth path that climbs a sunny grassy slope with low green shrubs",
+        "imageCredit": "The wooden sign for the Rifugio Montebello and the Lago Moro, on path 204 above Foppolo",
+        "imageCreditText": "The wooden sign for the Rifugio Montebello and the Lago Moro, on path 204 above Foppolo by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20211010-lago_moro-075.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osm-10116283",
       "approvedReviewId": "hand-audit-osm-10116283",
       "approvedAt": "2026-12-02T12:00:00.000Z",
@@ -11038,6 +11072,23 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_Lumnezia_Valsertal_(218327829).jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "taleggio-avolasio-piani-artavaggio",
+      "approvedReviewId": "commons-taleggio-avolasio-piani-artavaggio-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/taleggio-artavaggio-forest-track.jpg",
+        "heroImage": "images/trails/taleggio-artavaggio-forest-track.jpg",
+        "imageAlt": "A wide gravel track curving up through green summer pasture towards a large ochre building on the skyline, with two walkers ahead, a trail signpost on the right and white clouds in a blue sky",
+        "imageCredit": "The gravel track arriving at the Piani di Artavaggio, where the walk turns back",
+        "imageCreditText": "The gravel track arriving at the Piani di Artavaggio, where the walk turns back by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Forest_track_at_Piani_di_Artavaggio,_on_the_back_ground_of_former_hotel_Albergo_Sciatori.jpg",
         "imageSourceType": "licensed-source"
       }
     },

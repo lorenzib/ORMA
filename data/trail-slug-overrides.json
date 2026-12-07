@@ -3576,6 +3576,21 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "orobie-lago-moro-foppolo": {
+      "name": "Lago Moro from Foppolo",
+      "slug": "lago-moro-foppolo",
+      "gloss": "CAI path 204 from the top of Foppolo, up the Passo Dordona track and across the side of Monte Toro to the Montebello, then along the head of the Val Carisole to the Lago Moro at about 2,235 m, and back the same way"
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "name": "Monte Molinasco from San Pellegrino Terme",
+      "slug": "monte-molinasco-san-pellegrino-terme",
+      "gloss": "CAI path 506C from Pernazzaro at the north end of San Pellegrino Terme, up old mule tracks through the woods and the hamlets of Pradello, Alino and Ca’ Boffelli to the three crosses and the chapel on Monte Molinasco at 1,179 m, and back the same way"
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "name": "Piani di Artavaggio from Avolasio (Val Taleggio)",
+      "slug": "piani-di-artavaggio-avolasio",
+      "gloss": "CAI path 151, now the forest road from the church of Avolasio above Vedeseta, up through the woods by Prato Giugno and the Passo della Sella and along the ridge between the Val Taleggio and the Valsassina to the wide pastures of the Piani di Artavaggio at 1,641 m, and back the same way"
     }
   }
 }

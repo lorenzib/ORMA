@@ -321,6 +321,12 @@
       ],
       "highPoint": 897
     },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1117
+    },
     "brentonico-cazzano": {
       "regions": [
         "IT-32-TN-12"
@@ -1710,6 +1716,12 @@
       ],
       "highPoint": 2524
     },
+    "orobie-lago-moro-foppolo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2183
+    },
     "osm-10220399": {
       "regions": [
         "IT-32-BZ-15"
@@ -3028,6 +3040,13 @@
         "IT-32-TN-18"
       ],
       "highPoint": 654
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1598
     },
     "talucco-ecomuseo-carbonaie": {
       "regions": [

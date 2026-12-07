@@ -6457,6 +6457,30 @@
       "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "orobie-lago-moro-foppolo": {
+      "url": "https://caibergamo.it/geoportale/sentieri/204",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 204: Foppolo - Lago Moro",
+      "quote": "Sentiero 204: Foppolo - Lago Moro · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Esposizione Sud · Periodo consigliato aprile-ottobre · Tempi Andata 1:40 Ritorno 1:10 · Dislivelli Salita ca. 570 m Discesa ca. 0 m · Quota massima circa 2235 m · Quota minima circa 1650 m · Lunghezza circa 4500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "url": "https://caibergamo.it/geoportale/sentieri/506c",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco",
+      "quote": "Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco · Zona Bassa e Media Valle Brembana · Difficoltà E: Escursionistico · Esposizione Sud · Periodo consigliato tutto l’anno · Tempi Andata 2:30 Ritorno 1:30 · Dislivelli Salita ca. 800 m Discesa ca. 0 m · Quota massima circa 1180 m · Quota minima circa 400 m · Lunghezza circa 4500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "url": "https://caibergamo.it/geoportale/sentieri/151",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio",
+      "quote": "Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio · Zona Val Taleggio · Difficoltà E: Escursionistico · Tempi Andata 2:30 Ritorno 1:50 · Dislivelli Salita ca. 600 m Discesa ca. 0 m · Lunghezza circa 7700 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
     }
   }
 }

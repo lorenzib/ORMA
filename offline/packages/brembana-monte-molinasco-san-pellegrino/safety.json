@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brembana-monte-molinasco-san-pellegrino",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 800,
+    "highestPointM": 1117,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 45.844633,
+    "lng": 9.664361,
+    "label": "Via Torre in Pernazzaro, at the north end of San Pellegrino Terme (about 400 m), where path 506C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "San Pellegrino Terme asks for dogs on a lead on public ground, with a muzzle where needed.",
+    "About 2.5 km of the walk is on quiet paved lanes between Pradello, Alino and Ca’ Boffelli, shared with local cars: keep your dog on a short lead there.",
+    "The last 600 m to the summit is mountain path (T2), and old mule tracks can be slippery when wet or covered in leaves: take it slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Molinasco from San Pellegrino Terme": "Monte Molinasco da San Pellegrino Terme",
+    "Via Torre in Pernazzaro, at the north end of San Pellegrino Terme (about 400 m), where path 506C starts": "Via Torre a Pernazzaro, a nord di San Pellegrino Terme (circa 400 m), dove parte il sentiero 506C",
+    "San Pellegrino Terme asks for dogs on a lead on public ground, with a muzzle where needed.": "San Pellegrino Terme chiede i cani al guinzaglio sul suolo pubblico, con la museruola dove serve.",
+    "About 2.5 km of the walk is on quiet paved lanes between Pradello, Alino and Ca’ Boffelli, shared with local cars: keep your dog on a short lead there.": "Circa 2,5 km del percorso sono su tranquille strade asfaltate tra Pradello, Alino e Ca’ Boffelli, condivise con le auto dei residenti: lì tieni il cane al guinzaglio corto.",
+    "The last 600 m to the summit is mountain path (T2), and old mule tracks can be slippery when wet or covered in leaves: take it slowly.": "Gli ultimi 600 m verso la cima sono sentiero di montagna (T2), e le vecchie mulattiere possono essere scivolose se bagnate o coperte di foglie: vai piano."
+  }
+}
