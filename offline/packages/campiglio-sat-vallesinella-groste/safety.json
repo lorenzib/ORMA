@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-sat-vallesinella-groste",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.5,
+    "ascentM": 748,
+    "highestPointM": 2206,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.206098,
+    "lng": 10.852155,
+    "label": "The Vallesinella car park above Madonna di Campiglio, where SAT path 382 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A long climb, about 750 m: only for fit dogs used to mountain days; take it slowly on the way down.",
+    "The upper pastures under the Corna Rossa are open and sunny, and in winter they are ski slopes: on warm days start early and carry water for your dog.",
+    "The Grostè is busy in summer, with the cable car and the hut: keep your dog on a short lead at the top.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Graffer (Grostè) from Vallesinella": "Rifugio Graffer (Grostè) da Vallesinella",
+    "The Vallesinella car park above Madonna di Campiglio, where SAT path 382 starts": "Il parcheggio di Vallesinella sopra Madonna di Campiglio, dove parte il sentiero SAT 382",
+    "A long climb, about 750 m: only for fit dogs used to mountain days; take it slowly on the way down.": "Una salita lunga, circa 750 m: solo per cani allenati alle giornate in montagna; scendi con calma.",
+    "The upper pastures under the Corna Rossa are open and sunny, and in winter they are ski slopes: on warm days start early and carry water for your dog.": "I pascoli in alto sotto la Corna Rossa sono aperti e soleggiati, e d’inverno sono piste da sci: nelle giornate calde parti presto e porta acqua per il cane.",
+    "The Grostè is busy in summer, with the cable car and the hut: keep your dog on a short lead at the top.": "D’estate il Grostè è affollato, con la cabinovia e il rifugio: in cima tieni il cane al guinzaglio corto."
+  }
+}
