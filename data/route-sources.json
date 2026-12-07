@@ -6537,6 +6537,38 @@
       "quote": "Sentiero 237: Rifugio SABA - Cima di Grem · Zona Val Serina · Difficoltà E: Escursionistico · Esposizione Varie · Periodo consigliato aprile-ottobre · Tempi Andata 1:50 Ritorno 1:20 · Dislivelli Salita ca. 450 m Discesa ca. 0 m · Quota massima circa 2049 m · Quota minima circa 1600 m · Lunghezza circa 5600 metri",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T13:00:00.000Z"
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Bancoline (Strada Provinciale 620) – Monte Cucal",
+      "quote": "Catasto SAT · E503 · BANCOLINE SP 620 · MONTE CUCAL · Difficoltà E · Lunghezza 3310 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "orobie-lago-moro-foppolo": {
+      "url": "https://caibergamo.it/geoportale/sentieri/204",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 204: Foppolo - Lago Moro",
+      "quote": "Sentiero 204: Foppolo - Lago Moro · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Esposizione Sud · Periodo consigliato aprile-ottobre · Tempi Andata 1:40 Ritorno 1:10 · Dislivelli Salita ca. 570 m Discesa ca. 0 m · Quota massima circa 2235 m · Quota minima circa 1650 m · Lunghezza circa 4500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "url": "https://caibergamo.it/geoportale/sentieri/506c",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco",
+      "quote": "Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco · Zona Bassa e Media Valle Brembana · Difficoltà E: Escursionistico · Esposizione Sud · Periodo consigliato tutto l’anno · Tempi Andata 2:30 Ritorno 1:30 · Dislivelli Salita ca. 800 m Discesa ca. 0 m · Quota massima circa 1180 m · Quota minima circa 400 m · Lunghezza circa 4500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "url": "https://caibergamo.it/geoportale/sentieri/151",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio",
+      "quote": "Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio · Zona Val Taleggio · Difficoltà E: Escursionistico · Tempi Andata 2:30 Ritorno 1:50 · Dislivelli Salita ca. 600 m Discesa ca. 0 m · Lunghezza circa 7700 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
     }
   }
 }

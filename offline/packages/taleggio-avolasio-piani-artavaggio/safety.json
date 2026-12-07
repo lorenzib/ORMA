@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "taleggio-avolasio-piani-artavaggio",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.4,
+    "ascentM": 600,
+    "highestPointM": 1598,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 45.891758,
+    "lng": 9.519905,
+    "label": "The church of Avolasio above Vedeseta (1,050 m), where the forest road to the Piani di Artavaggio starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "It is a long walk, 15.4 km there and back: plan about 4 h 20 of walking and turn back earlier at Prato Giugno or the Sella with old or untrained dogs.",
+    "The forest road is used by vehicles and has concrete stretches: keep your dog close when one passes.",
+    "The upper half along the ridge is open and sunny: on warm days start early and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piani di Artavaggio from Avolasio (Val Taleggio)": "Piani di Artavaggio da Avolasio (Val Taleggio)",
+    "The church of Avolasio above Vedeseta (1,050 m), where the forest road to the Piani di Artavaggio starts": "La chiesa di Avolasio sopra Vedeseta (1.050 m), dove parte la strada forestale per i Piani di Artavaggio",
+    "It is a long walk, 15.4 km there and back: plan about 4 h 20 of walking and turn back earlier at Prato Giugno or the Sella with old or untrained dogs.": "È un percorso lungo, 15,4 km andata e ritorno: calcola circa 4 h 20 di cammino e torna indietro prima, a Prato Giugno o alla Sella, con cani anziani o poco allenati.",
+    "The forest road is used by vehicles and has concrete stretches: keep your dog close when one passes.": "La strada forestale è percorsa da veicoli e ha tratti in cemento: tieni il cane vicino quando ne passa uno.",
+    "The upper half along the ridge is open and sunny: on warm days start early and carry plenty of water for your dog.": "La metà alta lungo il crinale è aperta e soleggiata: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}
