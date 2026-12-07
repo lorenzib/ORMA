@@ -55,6 +55,7 @@
     finish: document.getElementById('wrFinish'),
     discard: document.getElementById('wrDiscard'),
     plan: document.getElementById('wrPlan'),
+    follow: document.getElementById('wrFollow'),
     gate: document.getElementById('wrGate'),
   };
 
@@ -89,6 +90,7 @@
     els.finish.hidden = s === 'idle';
     els.discard.hidden = s === 'idle';
     if(els.plan) els.plan.hidden = s !== 'idle';
+    if(els.follow) els.follow.hidden = s !== 'idle';
   }
 
   // Draw a route opens the planner where Explore's map was last looking
