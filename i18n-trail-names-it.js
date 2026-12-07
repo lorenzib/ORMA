@@ -195,6 +195,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "fiemme-passeggiata-insolita": "Passeggiata insolita lungo il Rio Gambis",
   "fiemme-passo-oclini": "Passo Oclini, tra il Corno Nero e il Corno Bianco",
   "fiemme-pradi-da-le-fior": "I Pradi da le Fior",
+  "fiemme-sat-bancoline-monte-cucal": "Monte Cucal da Bancoline (strada del Passo di Lavazè)",
   "fiemme-sat-lavaze-pala-di-santa": "Pala di Santa dal Passo di Lavazè",
   "fiemme-scalata-alle-malghette": "La “scalata” alle Malghette",
   "fiemme-sentiero-botanico": "Sentiero botanico naturalistico",

@@ -3233,6 +3233,23 @@
       }
     },
     {
+      "id": "fiemme-sat-bancoline-monte-cucal",
+      "approvedReviewId": "commons-fiemme-sat-bancoline-monte-cucal-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "heroImage": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "imageAlt": "A low ruined stone wall in a green meadow among tall larches and spruces, with piles of branches on the grass",
+        "imageCredit": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk",
+        "imageCreditText": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ex_baito_del_cucal_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fiemme-sat-lavaze-pala-di-santa",
       "approvedReviewId": "commons-fiemme-sat-lavaze-pala-di-santa-on-route",
       "approvedAt": "2026-12-06T12:00:00.000Z",

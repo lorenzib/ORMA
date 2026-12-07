@@ -96265,6 +96265,74 @@
       ],
       startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
       desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
+    },
+    'fiemme-sat-bancoline-monte-cucal': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 3).
+      // the SAT path register (Catasto dei sentieri SAT): “Bancoline (Strada Provinciale 620) – Monte Cucal”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Ville di Fiemme (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 7 Dec 2026). Roads: none; the start is beside the SS620 (Passo di Lavazè road) at Bancoline, and the line is forest track (about 0.4 km) and path (about 2.8 km), of which about 2.1 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 503 (relation 7206238, reg_ref E503), 3.25 km against the register’s 3.31 km, walked from Bancoline (the OSM relation runs from the summit). The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 87% on OSM woods (ways and multipolygons). Photo: the ruin of the old Cucal hut in the larch meadow below the summit, 5 m from the line, about 2.9 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bancoline – Passo di Pramadiccio – Monte Cucal (Ville di Fiemme, Val di Fiemme)",
+      distance: 6.6,
+      elevation: 322,
+      hours: '2.55',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Bancoline on the Lavazè road and Monte Cucal (3.3 km, grade E), with no climb or time. ORMA walks it there and back on the same path from Bancoline: 6.6 km with 322 m of climb, about 2 h 35, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bancoline, on the Passo di Lavazè road (SS620) above Varena, where the forest road to Monte Cucal leaves the road.",
+        "sequence": "Follow the red and white signs for SAT path 503 and Monte Cucal into the woods on the forest road, then on the path climbing through spruce and larch woods to the Passo di Pramadiccio, a wooded saddle. From the saddle the path climbs on along the wooded ridge to the meadows of Monte Cucal, past the ruin of the old Cucal hut, to the summit (1,704 m). Come back the same way.",
+        "switches": "SAT 503 signs from Bancoline on the Lavazè road; up the forest road and the path through the woods; over the Passo di Pramadiccio; along the wooded ridge to the meadows and the old hut; to the top of Monte Cucal; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 503 (relation 7206238, reg_ref E503), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 2 June 2010, 5 m from the line.",
+        route: "Official one-way walk of 3.3 km from Bancoline on the Passo di Lavazè road, where SAT path 503 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 503 and Monte Cucal from Bancoline, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.3 km, grade E, between Bancoline on the Passo di Lavazè road and the top of Monte Cucal (1,704 m) (SAT, Catasto dei sentieri al 30.11.2025, path E503). There and back on the same path: 6.6 km with 322 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E503 “Bancoline (Strada Provinciale 620) – Monte Cucal”",
+          "Comune di Ville di Fiemme: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km of the path is mountain path (T2) through the woods, with roots and stones: take it slowly with old dogs and with care on the way down","The start is beside the Passo di Lavazè road: keep your dog on a short lead until you are on the forest road"],
+      terrainType: "Forest track and woodland path",
+      shadeDescription: "Shaded almost all the way: the path climbs through spruce and larch woods; only the small meadows near the top are open.",
+      terrainDescription: "A quiet walk in the woods above the Val di Fiemme: from the Lavazè road over a wooded saddle and up a gentle ridge to the larch meadows and the old hut of Monte Cucal, a wooded summit that few walkers reach.",
+      waterDescription: "OSM maps no fountain or stream on the line and there is no hut on the way. Bring all the water you and your dog need, and a bowl.",
+      dogNotes: "Keep your dog on a lead at the start beside the road.",
+      tips: "Start at Bancoline on the Passo di Lavazè road above Varena: 3.3 km and about 320 m of climbing to the top of Monte Cucal, then the same way back, about 2 h 35 in all, measured by ORMA. The woods keep it cool on warm days.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E503 Bancoline (Strada Provinciale 620) – Monte Cucal", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.316615, lng: 11.47779, label: "Bancoline on the Passo di Lavazè road, where SAT path 503 starts" },
+      desc: "SAT path 503 from Bancoline on the Lavazè road through the woods over the Passo di Pramadiccio to the larch meadows and the top of Monte Cucal above the Val di Fiemme: 6.6 km there and back with 322 m of climb, about 2 h 35."
     }
   };
 

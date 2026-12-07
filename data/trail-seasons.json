@@ -3123,6 +3123,20 @@
         }
       }
     },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "highPoint": 1687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1687
+      }
+    },
     "fiemme-sat-lavaze-pala-di-santa": {
       "highPoint": 2388,
       "snow": {
