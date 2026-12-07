@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Draw every ORMA app icon from one clean source: the 4096 paw cut-out
-(images/brand/merch/orma-paw-4096.png) on the flat logo green.
+(images/brand/merch/orma-paw-4096.png), its pad drawn as a mountain in the
+site's colours (scripts/paw_mountain.py), on the flat logo green.
 
 The old source, images/brand/orma-icon-2048.png, is a rounded tile with a
 transparent margin and JPEG noise in its green; icons cut from it showed a
@@ -21,12 +22,17 @@ Run from the repository root after changing the logo:
 Needs Pillow and numpy. The outputs are committed, so app builds never run it.
 """
 import os
+import sys
 import numpy as np
 from PIL import Image, ImageDraw
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import paw_mountain
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAW = os.path.join(ROOT, 'images/brand/merch/orma-paw-4096.png')
 MASTER = os.path.join(ROOT, 'images/brand/orma-icon-square-2048.png')
+PAW_OUT = os.path.join(ROOT, 'images/brand/orma-paw-mountain.png')
 GREEN = (56, 66, 57)          # the logo tile's green, #384239
 IOS = os.path.join(ROOT, 'ios/App/App/Assets.xcassets')
 RES = os.path.join(ROOT, 'android/app/src/main/res')
@@ -38,15 +44,17 @@ DENSITIES = {'mdpi': 1, 'hdpi': 1.5, 'xhdpi': 2, 'xxhdpi': 3, 'xxxhdpi': 4}
 # side. A square icon (iPhone, apple-touch) is rounded only a little at the
 # corners, so the paw can be large; a circle or adaptive mask needs it
 # inside the circle.
-SQUARE_REACH = 0.41          # paw about 75% of the side, like the logo
+SQUARE_REACH = 0.44          # paw about 80% of the side
 ADAPTIVE_REACH = 30 / 108     # inside Android's 33 dp safe circle, 3 dp spare
 MASKABLE_REACH = 0.37         # inside the web's 40% maskable safe circle
-ROUND_REACH = 0.39            # a circular icon (ic_launcher_round)
+ROUND_REACH = 0.41            # a circular icon (ic_launcher_round)
 
 
 def load_paw():
-    paw = Image.open(PAW).convert('RGBA')
-    return paw.crop(paw.getchannel('A').getbbox())
+    """The mountain-filled paw, saved as a brand file for other uses."""
+    paw = paw_mountain.mountain_paw(PAW)
+    paw.save(PAW_OUT, optimize=True)
+    return paw
 
 
 def reach_of(paw):
@@ -91,11 +99,11 @@ def rounded(img, radius_ratio):
 
 
 def monochrome(layer):
-    """Android 13 themed icon: white where the paw is light (pads and toes),
-    clear in the dark contour lines, so the topographic lines still show."""
+    """Android 13 themed icon: the paw's shape in one colour, with the pale
+    snow and toes more solid than the dark valley, so the mountain still shows."""
     rgba = np.asarray(layer).astype(np.float32)
     light = rgba[..., :3].mean(axis=2)
-    ink = np.clip((light - 70) / 60, 0, 1) * (rgba[..., 3] / 255)
+    ink = np.clip((light - 60) / 120, 0.5, 1) * (rgba[..., 3] / 255)
     out = np.zeros(rgba.shape, dtype=np.uint8)
     out[..., :3] = 255
     out[..., 3] = (ink * 255).round().astype(np.uint8)
