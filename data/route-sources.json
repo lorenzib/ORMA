@@ -6394,6 +6394,22 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T15:00:00.000Z"
     },
+    "aosta-blanchard-lago-blu": {
+      "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
+      "publisher": "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register) (mappe.regione.vda.it)",
+      "name": "Blanchard - Lago Blu",
+      "quote": "Sentiero Blanchard - Lago Blu (AYAS) · Partenza da Blanchard · Arrivo a Lago blu · Segnavia 7 · Difficoltà E · Quota partenza 1731 m · Quota arrivo 2297 m · Dislivello positivo 575 m · Dislivello negativo 0 m · Lunghezza 4296 m · Periodo migliore giugno, luglio, agosto, settembre · Tempo di andata 1h59 · Tempo di ritorno 1h19",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-05T21:00:00.000Z"
+    },
+    "aosta-place-moulin-prarayer": {
+      "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
+      "publisher": "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register) (mappe.regione.vda.it)",
+      "name": "Place Moulin - Rifugio Prarayer",
+      "quote": "Sentiero Place Moulin - Rifugio Prarayer (BIONAZ) · Partenza da Place Moulin · Arrivo a Rifugio Prarayer · Segnavia 9 - 10 · Difficoltà T · Quota partenza 2011 m · Quota arrivo 2002 m · Dislivello positivo 34 m · Dislivello negativo 0 m · Lunghezza 4558 m · Periodo migliore Giugno-settembre · Tempo di andata 1h13 · Tempo di ritorno 1h10",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-05T21:00:00.000Z"
+    },
     "campiglio-condino-san-lorenzo": {
       "url": "https://www.outdooractive.com/it/r/808950028",
       "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",

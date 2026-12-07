@@ -272,9 +272,14 @@ describe('the app has a bottom tab bar', () => {
   });
 
   test('every tab opens a page inside the app', () => {
-    const targets = [...tabbar.matchAll(/href:'\/([^']+)'/g)].map(match => match[1]);
-    expect(targets).toEqual(['index.html', 'saved.html', 'walk.html', 'account.html']);
-    expect(targets.filter(target => !files.has(target))).toEqual([]);
+    // The tabs are the website's own (mobile-nav.js); in the app Trails opens
+    // the map and list.
+    const nav = fs.readFileSync(path.join(root, 'mobile-nav.js'), 'utf8');
+    const targets = [...nav.matchAll(/\['\w+', '([\w-]+\.html)', '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1]);
+    expect(targets).toEqual(['browse-trails.html', 'collections.html', 'walk.html', 'saved.html', 'journal.html']);
+    expect(nav).toContain("inApp && key === 'trails' ? 'index.html' : href");
+    expect([...targets, 'index.html'].filter(target => !files.has(target))).toEqual([]);
+    expect(tabbar).not.toContain('app-tab--');
   });
 
   test('the website never loads it', () => {

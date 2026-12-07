@@ -606,12 +606,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 825 and 823 with walks in the Priental and the Ammergau Alps
     // (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau,
     // and the Hohe Bleick from Unternogg).
-    // Then 827 and 825 with two Trentino walks from Madonna di Campiglio
+    // Then 827 and 825 with two Valle d’Aosta walks from the regional path
+    // register: the Lago Blu from Blanchard and the Lago di Place Moulin to
+    // Prarayer.
+    // Then 829 and 827 with two Trentino walks from Madonna di Campiglio
     // APT: the year-round woodland loop to San Lorenzo above Condino in the
     // Valle del Chiese, and the Vallesinella waterfalls to Malga Brenta
     // Bassa.
-    expect(catalogue).toHaveLength(827);
-    expect(currentSiteTrails(catalogue)).toHaveLength(825);
+    expect(catalogue).toHaveLength(829);
+    expect(currentSiteTrails(catalogue)).toHaveLength(827);
   });
 
   test('requires the artwork the public trail page needs',()=>{

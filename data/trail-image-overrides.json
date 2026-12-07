@@ -581,6 +581,23 @@
       }
     },
     {
+      "id": "aosta-blanchard-lago-blu",
+      "approvedReviewId": "commons-aosta-blanchard-lago-blu-on-route",
+      "approvedAt": "2026-12-05T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-blanchard-lago-blu.jpg",
+        "heroImage": "images/trails/aosta-blanchard-lago-blu.jpg",
+        "imageAlt": "A turquoise mountain lake with a stony shore and small larches in front, steep rocky slopes and larch woods behind and snowy peaks under a blue sky",
+        "imageCredit": "The Lago Blu in the Val d’Ayas, where the walk turns back",
+        "imageCreditText": "The Lago Blu in the Val d’Ayas, where the walk turns back by Franco56",
+        "imageCreator": "Franco56",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Blu_in_val_d'Ayas.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "aosta-champoluc-cascata-mascognaz",
       "approvedReviewId": "commons-aosta-champoluc-cascata-mascognaz-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -611,6 +628,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Martino_-_Antagnod_(Ayas).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "aosta-place-moulin-prarayer",
+      "approvedReviewId": "commons-aosta-place-moulin-prarayer-on-route",
+      "approvedAt": "2026-12-05T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-place-moulin-prarayer.jpg",
+        "heroImage": "images/trails/aosta-place-moulin-prarayer.jpg",
+        "imageAlt": "Mountain huts on a green meadow at the head of a turquoise lake, with larch woods in front and a stream and slopes behind",
+        "imageCredit": "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back",
+        "imageCreditText": "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back by Francofranco56",
+        "imageCreator": "Francofranco56",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Prarayer.JPG",
         "imageSourceType": "licensed-source"
       }
     },

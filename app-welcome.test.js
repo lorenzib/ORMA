@@ -142,7 +142,7 @@ describe('the first launch is wired into the app only', () => {
   test('sits above the tab bar', () => {
     const shell = read('app-shell.css');
     const layer = Number(shell.match(/\.app-welcome\{[^}]*z-index:(\d+)/)[1]);
-    const tabbar = Number(shell.match(/\.app-tabbar\{[^}]*z-index:(\d+)/)[1]);
+    const tabbar = Number(read('styles.css').match(/\.site-tabbar\{\s*position:fixed;[^}]*z-index:(\d+)/)[1]);
     expect(layer).toBeGreaterThan(tabbar);
   });
 });

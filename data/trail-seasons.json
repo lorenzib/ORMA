@@ -562,6 +562,22 @@
         "highPoint": 2257
       }
     },
+    "aosta-blanchard-lago-blu": {
+      "highPoint": 2210,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 07_S63: best period June to September",
+          "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
     "aosta-champoluc-cascata-mascognaz": {
       "highPoint": 1814,
       "snow": {
@@ -589,6 +605,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 1699
+      }
+    },
+    "aosta-place-moulin-prarayer": {
+      "highPoint": 2054,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 10_S12: best period June to September",
+          "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
+          "accessedAt": "2026-12-05"
+        }
       }
     },
     "aosta-ru-courtaud": {

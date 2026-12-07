@@ -50,18 +50,11 @@ describe('the app Explore screen', () => {
     run();
   }
 
-  test('a title bar named Explore with the dog the scores are for', () => {
+  test('no title bar of its own: the website header shows, as on every app screen', () => {
     explore();
     expect(document.body.classList.contains('app-explore-hub')).toBe(true);
-    const bar = document.querySelector('.app-titlebar');
-    expect(bar.querySelector('h1').textContent).toBe('Explore');
-    expect(bar.querySelector('.app-dog-pill').textContent).toBe('Medium dog');
-  });
-
-  test('the dog added on the welcome screen names the pill', () => {
-    window.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Biscuit' }));
-    explore();
-    expect(document.querySelector('.app-dog-pill').textContent).toBe('Biscuit');
+    expect(document.querySelector('.app-titlebar')).toBeNull();
+    expect(document.querySelector('.app-dog-pill')).toBeNull();
   });
 
   test('one Where button shows the most specific place, without the count', () => {
@@ -96,25 +89,14 @@ describe('the app Explore screen', () => {
 });
 
 describe('the app Trails screen', () => {
-  test('List/Map sits in the title bar and Where, Filters and the dog in one row', () => {
-    document.body.innerHTML = '<nav class="topnav"></nav><div class="hp-guestbar" id="browseGuestBar"></div>'
-      + '<div class="browse-tools" id="browseTools"><div class="browse-search-group"></div>'
-      + '<div class="browse-area-controls" id="browseAreaControls">'
-      + select('browseCountrySelect', [['all', 'All countries']], 'all')
-      + select('browseRegionSelect', [['all', 'All regions']], 'all')
-      + select('browseValleySelect', [['all', 'All valleys']], 'all')
-      + '</div><div id="browseFiltersWrap"></div></div>'
-      + '<div class="browse-view-toggle"><button data-browse-view="list">List</button><button data-browse-view="map">Map</button></div>';
+  test('is the website page itself: nothing is moved or restyled', () => {
+    document.body.innerHTML = '<nav class="topnav"></nav>'
+      + '<div class="browse-tools" id="browseTools"><div class="browse-area-controls" id="browseAreaControls"></div></div>'
+      + '<div class="browse-view-toggle"><button data-browse-view="list">List</button></div>';
     run();
-    expect(document.body.classList.contains('app-trails-hub')).toBe(true);
-    const bar = document.querySelector('.app-titlebar');
-    expect(bar.querySelector('h1').textContent).toBe('Trails');
-    expect(bar.querySelector('.browse-view-toggle')).not.toBeNull();
-    const tools = document.getElementById('browseTools');
-    expect(tools.firstElementChild.classList.contains('app-where')).toBe(true);
-    expect(tools.querySelector('.app-dog-pill')).not.toBeNull();
-    expect(document.querySelector('.app-where-v').textContent).toBe('All areas');
-    expect(document.getElementById('appWhereSheet').contains(document.getElementById('browseAreaControls'))).toBe(true);
+    expect(document.body.classList.contains('app-trails-hub')).toBe(false);
+    expect(document.querySelector('.app-titlebar')).toBeNull();
+    expect(document.querySelector('.app-where')).toBeNull();
   });
 });
 
@@ -130,20 +112,10 @@ describe('wiring and styles', () => {
     expect(read('_config.yml')).toContain('  - app-screens.js');
   });
 
-  test('the website header and banners are hidden on both screens in the app', () => {
-    expect(css).toContain('html.orma-app body.app-explore-hub .topnav,');
-    expect(css).toContain('html.orma-app body.app-trails-hub #browseGuestBar,');
-    expect(css).toContain('html.orma-app body.app-trails-hub .browse-compare-note,');
-  });
-
-  test('Explore keeps the map under the title bar and the toolbar', () => {
-    expect(css).toContain('html.orma-app body.app-explore-hub.mhome-active .li-toolbar{top:var(--app-titlebar);}');
-    expect(css).toContain('html.orma-app body.app-explore-hub.mhome-active .li-map{top:calc(var(--mhome-top,62px) + var(--app-titlebar));}');
-  });
-
-  test('Trails cards are short: a 96 px photo beside the name', () => {
-    expect(css).toContain('html.orma-app body.app-trails-hub .tcard{display:grid;grid-template-columns:96px minmax(0,1fr);');
-    expect(css).toContain('html.orma-app body.app-trails-hub .tcard__foot{display:none;}');
+  test('the website header shows on every app screen (owner, 6 Dec)', () => {
+    expect(css).not.toMatch(/-hub \.topnav/);
+    expect(css).not.toContain('app-trails-hub');
+    expect(css).not.toContain('.app-titlebar');
   });
 
   test('the tab bar and title bars have Italian labels', () => {
