@@ -114,6 +114,29 @@ describe('the app Explore screen', () => {
   });
 });
 
+describe('first paint (7 Dec): no website flash before the app scripts run', () => {
+  const css = read('app-shell.css');
+  test('Explore hides the homepage bar, greeting, footer and page search from the start', () => {
+    for(const part of ['.li-top', '.li-greetbar', '.site-footer', '#liToolbar .li-search']){
+      expect(css).toContain(`html.orma-app body:has(#returningCustomerHomepage) ${part}`);
+    }
+  });
+  test('Saved and You opened plainly hide the website page under their own screens', () => {
+    expect(css).toContain('html.app-plain body:has(#savedTrailsPane) .wrap');
+    expect(css).toContain('html.app-plain body:has(.acct-wrap) .acct-wrap');
+  });
+  test('the header keeps the pill space and hides Log in until mobile-nav.js has drawn it', () => {
+    expect(css).toContain('html.orma-app body:not(.has-site-tabbar) > .topnav .links{visibility:hidden;}');
+    expect(css).toMatch(/body:not\(\.has-site-tabbar\) > \.topnav > \.brand::after\{[^}]*width:180px;height:36px;/);
+  });
+});
+
+describe('the website footer in the app', () => {
+  test('is hidden on every page except Settings (owner, 7 Dec)', () => {
+    expect(read('app-shell.css')).toContain('html.orma-app body:not(:has(.acct-wrap)) .site-footer{display:none !important;}');
+  });
+});
+
 describe('the app Trails screen', () => {
   test('is the website page itself: nothing is moved or restyled', () => {
     document.body.innerHTML = '<nav class="topnav"></nav>'

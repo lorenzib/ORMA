@@ -42,47 +42,40 @@ describe('editorial trail collections', () => {
     });
   });
 
-  test('landing page exposes search, visible area filters and theme buttons with Browse-style cards', () => {
+  test('the list is laid out by region and a collection opens on its own page', () => {
     const page = fs.readFileSync(path.join(__dirname, 'collections.html'), 'utf8');
     const controller = fs.readFileSync(path.join(__dirname, 'collections-page.js'), 'utf8');
-    expect(page).toContain('id="collectionSearch"');
-    expect(page).toContain('id="collectionCountrySelect"');
-    expect(page).toContain('data-control-kicker="Country"');
-    expect(page).toContain('data-control-kicker="Region"');
-    expect(page).toContain('data-control-kicker="Valley"');
-    expect((page.match(/data-kicker-until-selected/g) || [])).toHaveLength(3);
-    expect(page).toContain('id="collectionRegionSelect"');
-    expect(page).toContain('id="collectionValleySelect"');
-    expect(page).not.toContain('id="collectionThemesButton"');
-    expect(page).toContain('data-collection-theme="gentle"');
-    expect(page).toContain('data-dp-icon="gentle"');
-    expect(page).toContain('data-dp-icon="summer"');
-    expect(page).toContain('data-dp-icon="scenic"');
-    expect(page).toContain('icon-system.js');
+    // Owner, 7 Dec 2026 ("B, by region"): no search, menus or theme buttons;
+    // this month's pick, then a row of tiles per region. Each tile is a link.
+    expect(page).not.toContain('id="collectionSearch"');
+    expect(page).not.toContain('id="collectionCountrySelect"');
+    expect(page).not.toContain('data-collection-theme');
+    expect(page).not.toContain('area-dropdown.js');
+    expect(page).toContain('collections.css?v=20261207-1');
+    expect(page).toContain('match-verdict.js');
     expect(page).not.toContain('Dog essentials');
-    expect(page).toContain('area-dropdown.js');
-    expect(fs.readFileSync(path.join(__dirname, 'area-dropdown.js'), 'utf8')).toContain("select.value !== 'all'");
-    expect(fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8')).toContain('.area-select-trigger--kicker-until-selected.area-select-trigger--has-selection .area-select-trigger__kicker{display:none;}');
-    expect(controller).toContain('THEME_MATCHERS');
-    expect(controller).toContain('collectionInValley');
-    expect(controller).toContain('class="simple-card collection-list-card${isOpen');
-    expect(controller).toContain('class="collection-list-card__summary"');
+    expect(controller).toContain('class="coll-lead"');
+    expect(controller).toContain('class="coll-region"');
+    expect(controller).toContain('class="coll-tile" href="${collectionHref(collection.id)}"');
     expect(controller).toContain('${esc(collection.subtitle)}');
-    expect(controller).not.toContain('waterSpecific(collection.chips[0])');
-    expect(controller).toContain('data-collection-expand');
-    expect(controller).toContain('data-collection-map-open');
-    expect(controller).toContain("expandedCollectionView = 'map'");
-    expect(controller).toContain('expandedCollectionId');
-    expect(controller).toContain('class="collection-inline-trail"');
-    expect(controller).toContain('data-difficulty="${difficulty}"');
-    expect(controller).toContain("'low-risk':tx('Low risk')");
+    expect(controller).not.toContain('data-collection-expand');
+    expect(controller).not.toContain('collection-list-card');
+    // Opened: the one trail card, in the words every other page uses for the
+    // match, never "Low risk / Higher risk".
+    expect(controller).toContain('class="tcard tcard--tall coll-walk"');
+    expect(controller).toContain('shared.verdictFor(');
+    expect(controller).not.toContain("tx('Low risk')");
+    expect(controller).not.toContain('data-difficulty');
+    expect(controller).toContain('id="collectionMapToggle"');
+    // The photo credit a licence asks for stays, at the foot of the opened page.
+    expect(controller).toContain('${coverCreditHtml(collection)}');
     expect(page).toContain('map-runtime.js');
     expect(controller).toContain('collection-inline-map');
     expect(controller).toContain('collection-map-trail-card');
     expect(controller).toContain("map.on('click', 'collection-inline-routes-hit'");
     expect(controller).toContain('new maplibregl.AttributionControl({ compact:true })');
     expect(controller).toContain("classList.remove('maplibregl-compact-show')");
-    expect(controller).toContain("searchParams.set('collection'");
+    expect(controller).toContain("searchParams.set('view', 'map')");
     expect(controller).not.toContain('Full collection &amp; map');
     expect(controller).toContain('trail.html?id=');
   });

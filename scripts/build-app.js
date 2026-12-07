@@ -150,7 +150,10 @@ const APP_WELCOME_TAG = '<script src="/app-welcome.js" defer></script>';
 // first in <head>, before any page script can ask.
 const APP_GEOLOCATION_TAG = '<script src="/app-geolocation.js"></script>';
 const HEAD_OPEN = /<head(\s[^>]*)?>/;
-const APP_FLAG_TAG = '<script>document.documentElement.classList.add(\'orma-app\');</script>';
+// app-plain: the page was opened with no query or hash, which is when Saved
+// and You draw their own screens (app-saved.js, app-you.js). app-shell.css
+// uses it to hide the website page under them from the first paint.
+const APP_FLAG_TAG = '<script>(function(d){d.classList.add(\'orma-app\');if(!location.search&&!location.hash)d.classList.add(\'app-plain\');})(document.documentElement);</script>';
 // Keeping the screen on through the phone itself (app-device.js). Not
 // deferred: it must swap navigator.wakeLock before any page script uses it.
 const APP_DEVICE_TAG = '<script src="/app-device.js"></script>';
