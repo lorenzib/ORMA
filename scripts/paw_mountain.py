@@ -8,8 +8,8 @@ Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - one green shape sits behind pad and toes and ties them into a paw,
     dipping in a little between the toes.
 
-Colours come from styles.css: --paper-line for the paw, --success for the
-shape behind it.
+The paw is --paper-line from styles.css. The shape behind it is a lighter
+take on --success (#4A7856), which was too close to the icon's dark green.
 
 Used by scripts/build-app-icons.py; mountain_paw() returns an RGBA image.
 """
@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 PAW_COLOUR = (222, 221, 208)   # #DEDDD0 --paper-line
-BACK_COLOUR = (74, 120, 86)    # #4A7856 --success
+BACK_COLOUR = (102, 153, 122)  # #66997A, a lighter --success
 TOE_SCALE = 0.78               # toes, against the cut-out's
 PAD_SMOOTH = 0.009             # how far the pad's outline is smoothed, over the paw's height
 TOE_SMOOTH = 0.004
