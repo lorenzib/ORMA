@@ -1230,6 +1230,21 @@
         "highPoint": 2600
       }
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "highPoint": 1943,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1943
+      }
+    },
     "campiglio-bissina-passo-campo": {
       "highPoint": 2251,
       "snow": {
@@ -6078,6 +6093,25 @@
         "highPoint": 2524
       }
     },
+    "orobie-baita-camplano-colle-zambla": {
+      "highPoint": 1720,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 238: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/238",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "highPoint": 1957,
       "recommended": {
@@ -8652,6 +8686,23 @@
         }
       ]
     },
+    "osttirol-karlsbader-huette-normalweg": {
+      "highPoint": 2173,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Dolomiten - Karlsbaderhütte über Normalweg (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "osttirol-kinder-naturerlebnispfad-kals-ag": {
       "highPoint": 1485,
       "snow": {
@@ -8780,6 +8831,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 868
+      }
+    },
+    "osttirol-waldpfad-lavant": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
       }
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
@@ -11614,6 +11677,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1783
+      }
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "highPoint": 1711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1711
       }
     },
     "val-genova-nardis-lares": {

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "orobie-cima-di-grem-plassa-zambla",
   "name": "Cima di Grem from Plassa di Zambla",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T13:07:58.595Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T21:56:25.876Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 517163,
+  "packageBytes": 517214,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90436,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.2,
     "ascentM": 450,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Cima di Grem from Plassa di Zambla stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 899,
-      "sha256": "0c11e042cd4d4890321a29025004f36b5b539ec42eb4fec938a2b27905d13c21"
+      "bytes": 950,
+      "sha256": "8aa907f410b008c4055228f45f6aa4cc650bb020962a42b3aca009f94bbbeeec"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima di Grem from Plassa di Zambla safety information",
       "url": "safety.json",
       "bytes": 2768,
-      "sha256": "69c5f280f59eb6952c7881a6ef9dad55b899c8442e1f623d9af101fe43a50a0c"
+      "sha256": "91c3af914e96cdc92bfaf582a2fd8e0ee0649adac4f7cbc2124726bcbeda8dea"
     }
   ]
 }

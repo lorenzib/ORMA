@@ -186,6 +186,36 @@ describe('shared navigation hardening', () => {
     expect(isolated.document.querySelector('.dog-profile-banner')).toBeNull();
   });
 
+  // Owner, 7 Dec 2026: a guest who already named their dog gets the save
+  // banner on the Trails page and the homepage, in place of the size line.
+  test('an inline dog line gives way to the save banner once a guest named their dog', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Pippy' }));
+    isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="index.html">ORMA</a></nav><p data-inline-dog-profile data-save-banner-when-pending></p>';
+    isolated.eval(mobileNav);
+    const banner = isolated.document.querySelector('.dog-profile-banner');
+    expect(banner).not.toBeNull();
+    expect(banner.hidden).toBe(false);
+    expect(banner.querySelector('h2').textContent).toBe('Save Pippy’s profile');
+  });
+
+  test('a guest on the homepage with a named dog sees the save banner under the bar', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Pippy' }));
+    isolated.document.body.innerHTML = `
+      <nav class="topnav"><a class="brand" href="index.html">ORMA</a><div class="links"></div></nav>
+      <div class="hp-guestbar hp-guestbar--homepage">Existing guest prompt</div>`;
+    isolated.eval(mobileNav);
+    const banner = isolated.document.querySelector('.dog-profile-banner');
+    expect(banner.hidden).toBe(false);
+  });
+
   test('allows health guides to suppress the generic dog-profile banner', () => {
     const frame = document.createElement('iframe');
     document.body.appendChild(frame);

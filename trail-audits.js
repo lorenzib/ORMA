@@ -97230,6 +97230,349 @@
       ],
       startPoint: { lat: 45.891758, lng: 9.519905, label: "The church of Avolasio above Vedeseta (1,050 m), where the forest road to the Piani di Artavaggio starts" },
       desc: "CAI path 151, the forest road from Avolasio above Vedeseta through woods and along the ridge to the pastures of the Piani di Artavaggio at 1,641 m: 15.4 km there and back with 600 m of climb, about 4 h 20."
+    },
+    'osttirol-waldpfad-lavant': {
+      // Hand audit: 7 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com), screen of 4 December 2026, owner calls of 7 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Waldpfad Lavant”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Lavant (a lead order whose map can be seen only at the commune office; owner, 7 December 2026: state a lead for the whole walk, as for Absam). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). The board says access is possible only at certain times because of military exercises and asks walkers to check with the Osttirol tourist office first; no timetable is published, so the walk carries that caution (owner, 7 December 2026). Roads: 190 m of minor asphalt road at the start (5%); the rest 2.06 km of gravel track, 1.36 km of path and 30 m of steps, no sac_scale on OSM (T1). High point 727 m, so it counts as a winter walk. Built on the board’s own GPX: a forest round with the 191 m out and back to the waterfall platform at km 0.95 that the board’s own line walks twice, 3.64 km drawn against 3.5 km published.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Lavant – Frauenbach waterfall (Lienz Dolomites)",
+      distance: 3.5,
+      elevation: 65,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A forest round with a short out-and-back to the waterfall platform, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Wacht, the hamlet of Lavant at the foot of the Lienz Dolomites, where the Tourismusverband Osttirol starts the walk. Ask the Osttirol tourist office before you go: the forest is used for military exercises and is open only at certain times.",
+        "sequence": "Leave Wacht on the broad gravel track into the forest. Turn off onto the narrower, easy path that climbs gently to the Frauenbach waterfall under the north face of the Hochstadel, and walk out to the viewing platform over the falls and the pools the water has carved in the rock. Go back the same short way to the gravel track, then follow it along the Frauenbach through the north-eastern part of the forest, past the carved wooden animals of the nature trail, back to Wacht.",
+        "switches": "Broad gravel track from Wacht into the forest; the narrower path to the Frauenbach waterfall; out to the viewing platform and back to the gravel track; along the Frauenbach through the north-eastern forest; back to Wacht.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Waldpfad Lavant (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Frauenbach waterfall from the viewing platform (Muck on Wikimedia Commons, CC BY-SA 4.0), 28 June 2023, 18 m from the line.",
+        route: "Official loop of 3.5 km from Wacht, Lavant, as the Tourismusverband Osttirol on osttirol.com publishes it; the stored line is drawn on 15 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Wacht, follow the broad gravel track into the forest and the narrower path to the viewing platform at the Frauenbach waterfall, go back the same short way to the gravel track, and follow it along the Frauenbach through the north-eastern part of the forest back to Wacht.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.5 km, 65 m of climb and descent (Tourismusverband Osttirol). EU-DEM puts the line between 645 m and 727 m with 78 m of climb. The line ORMA drew from the board’s own GPX measures 3.64 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Waldpfad Lavant” (its tour page, with figures and GPX)",
+          "Gemeinde Lavant: the commune has a lead order whose map of the stretches concerned can be seen only at the commune office (oesterreich.gv.at, ORMA Austrian standard note). Owner decision, 7 December 2026: state the stricter rule, a lead for the whole walk, as for Absam’s map-only zones",
+          "Tourismusverband Osttirol, Waldpfad Lavant tour page (read 7 December 2026): „Zutritt aufgrund von Militärübungen nur zu bestimmten Zeiten möglich! Bitte informiere dich vorher in der Tourismusinformation Osttirol.“ No timetable is published online",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on the line (7 December 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest is a military training area and is open only at certain times: ask the Osttirol tourist office (+43 50 212 212) before you go, and follow any closure signs","The path to the waterfall platform is narrower and has a few steps; in winter it and the platform can be icy: keep your dog close there"],
+      terrainType: "Gravel track and forest path",
+      shadeDescription: "Almost all shaded: the walk runs through the forest; only the start in Wacht is open.",
+      terrainDescription: "A short, nearly flat forest round from Lavant at the eastern foot of the Lienz Dolomites to the Frauenbach waterfall, where a viewing platform looks onto the falls under the north face of the Hochstadel and the smooth pools the water has worn into the rock. Carved wooden animals along the way make it a family nature trail.",
+      waterDescription: "The Frauenbach runs beside much of the walk, but the platform is above the falls: bring water and a bowl.",
+      dogNotes: "Lavant has a lead order whose map can be seen only at the commune office, so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Wacht, Lavant: about 3.5 km on gravel track and forest path, about 1 h. Check with the Osttirol tourist office (+43 50 212 212, info@osttirol.com) that the forest is open before you go: it is a military training area.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Waldpfad Lavant", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.95,"note":"Out to the viewing platform at the Frauenbach waterfall and back to the gravel track, as the page says (“Wieder zurück am Schotterweg führt der Weg weiter”) and the board’s own GPX goes."}],
+      startPoint: { lat: 46.791056, lng: 12.862089, label: "Wacht, Lavant" },
+      desc: "A short forest round from Lavant to the viewing platform at the Frauenbach waterfall under the Hochstadel, and back along the stream. 3.5 km, about 1 h."
+    },
+    'orobie-baita-camplano-colle-zambla': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 3).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)”, drawn there and back on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Oltre il Colle, with the last stretch on the border with Premolo. Oltre il Colle’s dog regulation (C.C. 8 of 31 March 2006) asks for dogs on a lead (at most 3 m) or with a muzzle on public ground, which includes rural ways of public passage (art. 2 and 4): lead line. Most of the line is in the Parco delle Orobie Bergamasche; the upper part is in its ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, 11 points); neither the park nor the site measures (DGR X/1029/2013) have a rule on walkers’ dogs. Roads: a 20 m touch of the SP27 at the pass and about 1 km of quiet lane to the Santella and the Cascine Sinelli (partly unpaved); the rest is track and path, with 10.7 km graded T2 (OSM sac_scale mountain_hiking): caution line, no T3. The register grades the path E and recommends April to October. The register page also describes how to go on from the Baita Camplano to the Rifugio Capanna 2000 on path 237; that is an onward option, not part of path 238, whose GPX ends at the Baita Camplano. EU-DEM check: 584 m up. The drawn line measures 12.6 km. It shares its first 1.3 km with path 223 and meets ORMA’s Cima di Grem walk (path 237) only at the Baita Camplano. Photo: the woodland path with the wooden Alpe Zambla sign, Commons, 5 m from the line, September 2024.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Colle di Zambla – La Santella – Cascine Sinelli – Baita di Monte di Zambla – Baita Camplano (Oltre il Colle, Val Serina)",
+      distance: 13,
+      elevation: 600,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Colle di Zambla to the Baita Camplano (about 6.5 km, about 600 m up, 2 h 10 out and 1 h 30 back). ORMA walks it there and back on the same path: 13 km with 600 m of climb, about 3 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colle di Zambla (1,264 m), where the register suggests the small car park beside the road.",
+        "sequence": "Follow the lane north (signs). At the first fork keep right and you soon reach a wayside shrine to the Madonna di Caravaggio, the Santella (1,251 m, 5 minutes). Go on to the right, where a pylon carries the 223/238 waymark, level at first and then downhill to the fork at the Cascine Sinelli (1,238 m), which you see a little above on the left. Carry on straight downhill for about 20 metres to the end of the gravel, where two paths leave: take the left one (the right one goes to the Rifugio Alpe Grem). Go straight on at the next fork; at the third, path 238 leaves path 223 and goes left. At the following fork turn sharp left and come out on the wide pastures of the Monte di Zambla; keep the same direction to the gravel access track and climb in 15 easy minutes to the Baita di Monte di Zambla. The path goes on above the hut to the north (red-and-white arrow on the wall) and soon enters the wood. Almost level, with gentle ups and downs, it crosses the side of the Cima di Grem and then, as the wood thins, of the Cimetto, with the Parina stream below on the left. Over grassy steps it soon joins path 237; follow the signs up gently for about 10 minutes to the wide pastures of the Baita Camplano (1,830 m). Come back the same way.",
+        "switches": "North on the lane from the Colle di Zambla; right at the first fork to the Santella; right, down to the Cascine Sinelli and the end of the gravel; left path, straight on, then left where 238 leaves 223; sharp left to the pastures and up the track to the Baita di Monte di Zambla; north through the wood along the side of the Cima di Grem; onto path 237 and up to the Baita Camplano; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 238 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/238",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 3 September 2024, 5 m from the line.",
+        route: "Official one-way walk of 6.5 km from The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 41 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 238 and the Baita Camplano from the Colle di Zambla, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 6.5 km, about 600 m up, E, from 1,264 m at the Colle di Zambla by the Cascine Sinelli (1,238 m) to 1,830 m at the Baita Camplano, 2 h 10 out and 1 h 30 back (CAI Bergamo, Geoportale, path 238). There and back on the same path: 13 km with 600 m of climb, about 3 h 40 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)” (path sheet, IODL 2.0)",
+          "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006), art. 4: on public ground dogs must be kept “al guinzaglio o muniti di idonea museruola”, the lead at most 3 m; art. 2 counts rural ways of public passage as public ground",
+          "Most of the line is in the Parco delle Orobie Bergamasche, and the upper part in its ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026). The measures for the ZSC (DGR X/1029/2013) have no rule on walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths","Most of the walk is graded T2 (mountain path), stony in the wood and narrow in places on the slope above the Parina stream: take it slowly and keep your dog close","It is a long walk, 13 km there and back: plan about 3 h 40 of walking, and turn back at the Baita di Monte di Zambla with old or untrained dogs","In summer cows may graze on the pastures of the Monte di Zambla and around the Baita Camplano: keep your dog on a short lead near the herds and away from calves","The upper pastures are open and sunny: on warm days carry plenty of water for your dog"],
+      terrainType: "Lane and track, then mountain path through wood and pasture",
+      shadeDescription: "Partly shaded: the woods below and above the Baita di Monte di Zambla give shade on nearly half the walk; the pastures are open.",
+      terrainDescription: "A long, quiet way from the Colle di Zambla into the hills below the Pizzo Arera: past old farmsteads to the pastures of the Monte di Zambla, then an almost level path through the woods along the side of the Cima di Grem, high above the Parina stream, to the wide pastures of the Baita Camplano.",
+      waterDescription: "No drinking fountain is mapped on the way: bring plenty of water and a bowl for your dog.",
+      dogNotes: "Oltre il Colle asks for a lead of at most 3 m, or a muzzle, on public ground; keep your dog on a short lead near the herds.",
+      tips: "Start at the small car park at the Colle di Zambla: 6.5 km and about 600 m up to the Baita Camplano, then the same way back, about 3 h 40 in all as the CAI Bergamo register gives it. The register recommends April to October.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)", url: "https://caibergamo.it/geoportale/sentieri/238" },
+        { label: "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006)", url: "https://www.comune.oltreilcolle.bg.it/c016146/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/11" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.887097, lng: 9.797743, label: "The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts" },
+      desc: "CAI path 238 from the Colle di Zambla past old farmsteads and the pastures of the Monte di Zambla, then through the woods along the side of the Cima di Grem to the Baita Camplano at 1,830 m: 13 km there and back with 600 m of climb, about 3 h 40."
+    },
+    'osttirol-karlsbader-huette-normalweg': {
+      // Hand audit: 7 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com), re-screen of 7 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Dolomiten - Karlsbaderhütte über Normalweg”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Tristach (lead on every path and forest road outside the village, commune ordinance of 15 May 2020), the whole line (Nominatim at five points). No protected area on the line: it passes 11 m from the edge of the Landschaftsschutzgebiet Kerschbaumeralmtal und Galitzenbachgraben and 180 m from a grouse protection zone (OSM); RIS has no Tyrolean protected-area dog rule. Roads: 60 m of car-park road and the Dolomitenstraße at the start; then 3.1 km of the Karlsbader Hütte access track (closed to traffic) and 5.4 km of path tagged sac_scale mountain_hiking (T2, caution line); the board grades it Mittel, sure-footedness needed. The start is the Dolomitenhütte car park at the end of the Dolomitenstraße toll road from Tristach, which the hut keeps open nearly all year (Osttirol hut list: open 28 November 2025 – 1 November 2026); no lift. The page gives 4.4 km one way, 640 m up, 2:30 up and 2:00 down; the board’s GPX already goes there and back: 8.53 km drawn against 8.8 km.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Tristach – Dolomitenhütte – Karlsbader Hütte (Lienz Dolomites)",
+      distance: 8.8,
+      elevation: 640,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it: up the hut track and the path to the Karlsbader Hütte, and back down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Dolomitenhütte (1,620 m), at the end of the Dolomitenstraße toll road from Tristach, where the Tourismusverband Osttirol starts the walk. In summer a hiking bus runs there on Sundays and Wednesdays.",
+        "sequence": "Take the access track to the Karlsbader Hütte, closed to traffic, up the valley past the Premstall to the Instein Alm and its memorial chapel, about 1.4 km. From the Instein Alm follow the waymarked path, which climbs more steeply and cuts across the bends of the track several times, past the Marcherstein memorial, up to the Karlsbader Hütte (2,260 m) by the Laserzsee, under the peaks of the Laserz group. Come back down the same way.",
+        "switches": "The hut access track from the Dolomitenhütte car park past the Premstall to the Instein Alm; the waymarked path across the bends of the track, past the Marcherstein memorial, to the Karlsbader Hütte at the Laserzsee; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Dolomiten - Karlsbaderhütte über Normalweg (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hut track below the Laserz peaks, near the Karlsbader Hütte (Ирина Шатова on Wikimedia Commons, CC BY-SA 4.0), 9 August 2017, 17 m from the line.",
+        route: "Official one-way walk of 4.4 km from Dolomitenhütte car park (1,620 m), Tristach, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Dolomitenhütte car park, follow the access track signed for the Karlsbader Hütte to the Instein Alm, then the waymarked path that cuts its bends up to the Karlsbader Hütte at the Laserzsee, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.4 km one way, 640 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,611 m and 2,204 m with 622 m of climb. The line ORMA drew from the board’s own GPX measures 8.53 km there and back."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Dolomiten - Karlsbaderhütte über Normalweg” (its tour page, with figures and GPX)",
+          "Gemeinde Tristach, Verordnung über Pflichten der Hundehalter, Gemeinderat 15 May 2020 (tristach.at, read 4 December 2026), § 1: outside the village, dogs on a lead on all public roads, walking paths, hiking paths and forest roads, except the stretches marked yellow on the attached map",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026). OSM (7 December 2026): the line stays outside the Landschaftsschutzgebiet Kerschbaumeralmtal und Galitzenbachgraben (11 m from its edge) and 180 m from the nearest grouse protection zone (Schutzzone Birkhuhn/Auerhuhn)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Above the Instein Alm the path is a mountain path (T2), narrow and steep in places, with loose scree: keep your dog close and take care on the way down","Cattle may graze round the Instein Alm in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Gravel hut track and rocky mountain path",
+      shadeDescription: "Mostly open: a little shade from larches and spruce on the track at the start; above the Instein Alm the path crosses open scree and meadow.",
+      terrainDescription: "A climb into the heart of the Lienz Dolomites, from the Dolomitenhütte above Tristach up the quiet hut track to the Instein Alm, then on a waymarked mountain path through scree and alpine meadow to the Karlsbader Hütte by the Laserzsee, ringed by the pale limestone towers of the Laserz group.",
+      waterDescription: "The Dolomitenhütte at the start and the Karlsbader Hütte at the top serve food and drink when they are open; the Karlsbader Hütte is a summer hut. There is little running water on the way: bring water and a bowl.",
+      dogNotes: "Tristach, which the whole walk belongs to, orders a lead on every path and forest road outside the village (commune ordinance of 15 May 2020), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Dolomitenhütte car park, at the end of the Dolomitenstraße toll road from Tristach (or by the summer hiking bus on Sundays and Wednesdays): about 8.8 km there and back with 640 m of climb, about 4 h 30. The board’s best season is May to September; snow can lie by the Laserzsee into June.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Dolomiten - Karlsbaderhütte über Normalweg", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.789946, lng: 12.784018, label: "Dolomitenhütte car park (1,620 m), Tristach" },
+      desc: "A mountain walk from the Dolomitenhütte up the hut track and a waymarked path to the Karlsbader Hütte at the Laserzsee, among the peaks of the Lienz Dolomites, and back the same way. 8.8 km, about 4 h 30."
+    },
+    'cadore-zoppe-cai-471-rifugio-venezia': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Zoppè di Cadore and Vodo di Cadore (no commune dog rule found online for either: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; forest track about 2.6 km, then path about 1.7 km, OSM sac_scale mountain_hiking (T2) for about 1.6 km below the pass: caution line. The line is OSM hiking route 471 (relation 5454092, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,490 m at Sagui to 1,935 m at the hut, known height 1,946 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zoppè di Cadore – Sagui – Passo di Rutorto – Rifugio Venezia (Monte Pelmo, Cadore)",
+      distance: 8.6,
+      elevation: 516,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 471 runs one way, from Sagui above Zoppè to the Rifugio Venezia (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 516 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Sagui, at the top of Zoppè di Cadore, the small village under the Pelmo reached by road from Forno di Zoldo or from Vodo di Cadore. Park with care at the end of the road; OSM maps a drinking fountain just after the start.",
+        "sequence": "Follow the red and white signs for CAI path 471 and the Rifugio Venezia. The path starts as a forest track beside the Ru di Giaz stream and climbs through larch and spruce woods. Higher up it becomes a mountain path that crosses the meadows of Ciampe de Rutorto and climbs to the Passo di Rutorto, at about 1,930 m, under the huge south face of the Pelmo. A few minutes on, past a memorial to John Ball, who first climbed the Pelmo in 1857, you reach the Rifugio Venezia – Alba Maria De Luca. Come back the same way.",
+        "switches": "CAI 471 signs from Sagui; the forest track beside the Ru di Giaz; the mountain path over the Ciampe de Rutorto meadows; the Passo di Rutorto; past the John Ball memorial to the Rifugio Venezia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line",
+            "url": "https://www.rifugiovenezia.it/come-arrivare/",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line) (2015 Michael 2015 on Wikimedia Commons, CC BY-SA 4.0), 31 October 2015, 11 m from the line.",
+        route: "Official one-way walk of 4.3 km from The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 471 and the Rifugio Venezia from Sagui above Zoppè di Cadore, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.2 (OSM nodes 3678044997, 11569442946, 11569442949).",
+        elevation: "CAI path 471 one way: 4.3 km from Sagui (about 1,490 m) to the Rifugio Venezia (1,946 m), grade T on OSM. There and back on the same path: 8.6 km with 516 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rifugio Venezia – Alba Maria De Luca (CAI Venezia), “Come arrivare”: “Da Saguì (Zoppè di Cadore) – 1.460 m. Si segue il sentiero 471 fino al Passo di Rutòrto. Segnavia CAI n. 471. Tempo 1:45 – 2 ore”",
+          "No dog rule found online for the Comuni di Zoppè di Cadore and Vodo di Cadore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km below the Passo di Rutorto of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The pass and the hut are open and high (about 1,950 m): the weather can turn fast, so bring a layer for you and water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there","Mountain bikes use the path too (the hut says it has been restored for them): keep your dog close and step aside when a bike comes"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded on the way up through larch and spruce woods; open on the Ciampe de Rutorto meadows, at the pass and at the hut.",
+      terrainDescription: "A quiet way to a historic hut of the Dolomites: from the last houses of Zoppè di Cadore through the woods under the Pelmo, the “throne of the gods”, to the meadows of Ciampe de Rutorto and the pass where the Rifugio Venezia sits under the mountain’s great south face, with views across to the Antelao and the Cristallo.",
+      waterDescription: "OSM maps a drinking fountain just after the start, and the Ru di Giaz runs beside the lower track; the Rifugio Venezia serves food and drink in summer. Bring water and a bowl for your dog for the upper path.",
+      dogNotes: "Keep your dog on a lead near the cows and at the hut.",
+      tips: "Start at Sagui above Zoppè di Cadore: 4.3 km and about 450 m up to the Rifugio Venezia, then the same way back, about 3 h 50 in all, measured by ORMA. Best from June to October, when the path is free of snow.",
+      sourceLinks: [
+        { label: "CAI path 471: Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo (OpenStreetMap)", url: "https://www.rifugiovenezia.it/come-arrivare/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/5454092" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.38741, lng: 12.170666, label: "The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts" },
+      desc: "CAI path 471 from Zoppè di Cadore through the woods and the Ciampe de Rutorto meadows to the Passo di Rutorto and the Rifugio Venezia under the Pelmo: 8.6 km there and back with 516 m of climb, about 3 h 50."
+    },
+    'val-corpassa-cai-555-rifugio-vazzoler': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Rifugio Capanna Trieste → Rifugio Vazzoler”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Taibon Agordino (no commune dog rule found online: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; the whole line is the hut’s gravel service track (OSM highway=track, sac_scale hiking, T1). The line is OSM hiking route 555 (relation 1616465, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,131 m at the Capanna Trieste, 1,726 m at the hut, known heights 1,135 m and 1,714 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Corpassa – Capanna Trieste – Rifugio Vazzoler (Civetta, Agordino)",
+      distance: 8.5,
+      elevation: 593,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 555 runs one way, from the Capanna Trieste to the Rifugio Vazzoler (4.3 km). ORMA walks it there and back on the same track: 8.5 km with 593 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Capanna Trieste, at the end of the narrow road that climbs the Val Corpassa from Listolade, between Agordo and Alleghe. OSM maps a car park by the hut.",
+        "sequence": "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler up the gravel track. It crosses the Corpassa stream at the Pont dele Caiade and climbs in bends through the woods, past the small Capanna Dottor Ginetto and two waterfalls in the Val dei Cantói, then past the spring of Sàs de la Despénsa and the clearings of Pian dele Taie and Pian dei Péz, with the towers of the Civetta growing above. The track ends at the Rifugio Mario Vazzoler, beside the Antonio Segni alpine garden. Come back the same way.",
+        "switches": "CAI 555 signs from the Capanna Trieste; over the Pont dele Caiade; up the bends past the Capanna Dottor Ginetto and the waterfalls; past the Sàs de la Despénsa spring and Pian dei Péz; the Rifugio Vazzoler; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line",
+            "url": "https://venetoaroundme.regione.veneto.it/en/node/105021",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Vazzoler, where the walk turns back (Hans Braam on Wikimedia Commons, CC BY 3.0), 6 September 2014, 1 m from the line.",
+        route: "Official one-way walk of 4.3 km from The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler from the Capanna Trieste in the Val Corpassa, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5, km 1.7, km 4.1 (OSM nodes 4976017594, 9994633460, 12142240834).",
+        elevation: "CAI path 555 one way: 4.3 km from the Rifugio Capanna Trieste (1,135 m) to the Rifugio Vazzoler (1,714 m), grade T on OSM. There and back on the same track: 8.5 km with 593 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, Veneto Around Me, “Rifugio Mario Vazzoler”: “Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)”",
+          "No dog rule found online for the Comune di Taibon Agordino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The gravel track is the hut’s service road: keep your dog close when a vehicle passes","The track is steady but steep in places, about 600 m of climb: take it slowly on warm days and give your dog water","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Gravel mountain track",
+      shadeDescription: "Mostly in spruce, beech and larch woods; open at the clearings near the top and at the hut.",
+      terrainDescription: "The classic way into the south side of the Civetta: a wide gravel track that climbs steadily up the wild Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler, right under the Torre Venezia and the Torre Trieste. Beside the hut is a small alpine garden with the flowers of the Dolomites.",
+      waterDescription: "Two waterfalls and the spring of Sàs de la Despénsa are next to the track, and OSM maps a drinking fountain at the Rifugio Vazzoler, which serves food and drink in summer. Bring water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead at the car park and at the hut, and when a vehicle passes.",
+      tips: "Start at the Capanna Trieste in the Val Corpassa: 4.3 km and about 590 m up to the Rifugio Vazzoler, then the same way back, about 4 h 15 in all, measured by ORMA. The road into the Val Corpassa is narrow: drive slowly.",
+      sourceLinks: [
+        { label: "CAI path 555: Rifugio Capanna Trieste → Rifugio Vazzoler (OpenStreetMap)", url: "https://venetoaroundme.regione.veneto.it/en/node/105021" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/1616465" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.344121, lng: 12.031634, label: "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts" },
+      desc: "CAI path 555 up the gravel track of the Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler under the towers of the Civetta: 8.5 km there and back with 593 m of climb, about 4 h 15."
     }
   };
 
