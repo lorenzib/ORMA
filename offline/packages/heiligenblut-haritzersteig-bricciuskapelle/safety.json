@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heiligenblut-haritzersteig-bricciuskapelle",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 375,
+    "highestPointM": 1632,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 47.039939,
+    "lng": 12.84129,
+    "label": "The village square of Heiligenblut am Großglockner, the published start (bus stop Heiligenblut Seilbahn nearby)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board warns that the path is a little exposed in places, under and above a high rock wall: sure feet and a head for heights; keep your dog on a short lead there.",
+    "The walk starts on the old Glockner road for about 90 m: keep your dog close where cars pass.",
+    "Cattle graze around the Sattelalm in summer: keep your dog on a short lead near the herd.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Haritzersteig to the Bricciuskapelle above Heiligenblut": "L’Haritzersteig fino alla Bricciuskapelle sopra Heiligenblut",
+    "The village square of Heiligenblut am Großglockner, the published start (bus stop Heiligenblut Seilbahn nearby)": "La piazza di Heiligenblut am Großglockner, la partenza ufficiale (fermata dell’autobus Heiligenblut Seilbahn vicino)",
+    "The board warns that the path is a little exposed in places, under and above a high rock wall: sure feet and a head for heights; keep your dog on a short lead there.": "L’ente turistico avverte che il sentiero è un po’ esposto in alcuni punti, sotto e sopra un’alta parete di roccia: servono passo sicuro e assenza di vertigini; lì tieni il cane al guinzaglio corto.",
+    "The walk starts on the old Glockner road for about 90 m: keep your dog close where cars pass.": "La camminata parte per circa 90 m sulla vecchia strada del Glockner: tieni il cane vicino dove passano le auto.",
+    "Cattle graze around the Sattelalm in summer: keep your dog on a short lead near the herd.": "D’estate intorno alla Sattelalm pascolano le mucche: tieni il cane al guinzaglio corto vicino alla mandria."
+  }
+}

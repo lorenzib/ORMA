@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:22:51.950Z",
+  "generatedAt": "2026-12-07T12:16:13.698Z",
   "regions": {
     "dolomites": {
       "trailCount": 473,
@@ -800,8 +800,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 54,
-      "trails": "data/regions/tyrol-trails.js?v=8d0b578ed388",
+      "trailCount": 57,
+      "trails": "data/regions/tyrol-trails.js?v=c0c302ba613d",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -856,7 +856,10 @@
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
         "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
-        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf"
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
+        "heiligenblut-haritzersteig-bricciuskapelle": "data/trail-details/heiligenblut-haritzersteig-bricciuskapelle.js?v=58b76c02e977",
+        "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe023d03ad1",
+        "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=d0022c46928d"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1718,6 +1721,9 @@
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "katschberg-herzerlweg": "tyrol",
+    "heiligenblut-haritzersteig-bricciuskapelle": "tyrol",
+    "heiligenblut-jungfernsprung": "tyrol",
+    "berg-drautal-17-kraeuter-rundweg": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2624,6 +2630,9 @@
     "fassa-sat-vigo-ciampedie": "ciampedie-vigo-di-fassa",
     "fiemme-sat-lavaze-pala-di-santa": "pala-di-santa-passo-di-lavaze",
     "fassa-sat-canazei-passo-sella": "passo-sella-rifugio-valentini-canazei",
+    "heiligenblut-haritzersteig-bricciuskapelle": "haritzersteig-bricciuskapelle-heiligenblut",
+    "heiligenblut-jungfernsprung": "heiligenblut-jungfernsprung-wasserfall",
+    "berg-drautal-17-kraeuter-rundweg": "17-kraeuter-rundweg-berg-im-drautal",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3459,6 +3468,9 @@
     "ciampedie-vigo-di-fassa": "fassa-sat-vigo-ciampedie",
     "pala-di-santa-passo-di-lavaze": "fiemme-sat-lavaze-pala-di-santa",
     "passo-sella-rifugio-valentini-canazei": "fassa-sat-canazei-passo-sella",
+    "haritzersteig-bricciuskapelle-heiligenblut": "heiligenblut-haritzersteig-bricciuskapelle",
+    "heiligenblut-jungfernsprung-wasserfall": "heiligenblut-jungfernsprung",
+    "17-kraeuter-rundweg-berg-im-drautal": "berg-drautal-17-kraeuter-rundweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

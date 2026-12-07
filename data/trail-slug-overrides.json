@@ -3576,6 +3576,21 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "name": "The Haritzersteig to the Bricciuskapelle above Heiligenblut",
+      "slug": "haritzersteig-bricciuskapelle-heiligenblut",
+      "gloss": "a walk from the village square of Heiligenblut up the old Glockner road and the Haritzersteig, past old mountain farms and under a rock wall onto the Briccius path, to a viewing platform over the village, the Sattelalm dairy and the little Bricciuskapelle with its healing spring, and back the same way"
+    },
+    "heiligenblut-jungfernsprung": {
+      "name": "Heiligenblut to the Jungfernsprung waterfall",
+      "slug": "heiligenblut-jungfernsprung-wasserfall",
+      "gloss": "an easy walk from the village square of Heiligenblut down the Hadergasse along the Möll, over the bridge by the Sonnblick inn and gently down the valley past Pockhorn to the Jungfernstüberl and the Jungfernsprung waterfall, and back the same way"
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "name": "The 17-herbs round from Berg im Drautal",
+      "slug": "17-kraeuter-rundweg-berg-im-drautal",
+      "gloss": "a loop from the village centre of Berg im Drautal along the panorama path past the Glocknerhof to Greifenburg, down the Gnoppnitzbach and through the bend of the Drau in the valley floor, past the church of St. Athanasius and the Berger Moos, over the Berger Wildbach and back to the village, with ten sensory stations on the way"
     }
   }
 }

@@ -847,6 +847,27 @@
         "highPoint": 1095
       }
     },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "highPoint": 748,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Percorso ad anello delle 17 erbe (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/102622557",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "highPoint": 2018,
       "snow": {
@@ -4148,6 +4169,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 637
+      }
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "highPoint": 1632,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Haritzersteig e Bricciusweg (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/27841887",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "heiligenblut-jungfernsprung": {
+      "highPoint": 1311,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Escursione Heiligenblut – Jungfernsprung (recommended months)",
+          "url": "https://www.outdooractive.com/it/r/800338114",
+          "accessedAt": "2026-12-07"
+        }
       }
     },
     "interlaken-axalp-woodcarvers-trail": {

@@ -96265,6 +96265,204 @@
       ],
       startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
       desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
+    },
+    'heiligenblut-haritzersteig-bricciuskapelle': {
+      // Hand audit: 7 December 2026, verified on arrival (Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, screen of 5–7 December 2026; Austrian dog standard of 27 October 2026).
+      // Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive: “Haritzersteig e Bricciusweg”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Heiligenblut am Großglockner for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinance), so ORMA’s Carinthia standard applies. Published one way, from the village square up to the Bricciuskapelle (5.3 km, 351 m up, 24 m down, 2:17 h, Media), with no return, so walked there and back on the same path (owner, 12 Nov 2026): the board’s figures doubled give 10.6 km and 375 m of climb; the drawn line is 5.2 km each way (10.4 km); time measured by ORMA (DIN 33466). The page asks for sure feet and a head for heights: a little exposed in places, carried as a hazard. Roads: about 90 m of the old Glockner road (tertiary) at the start, village lanes for about 30% of the walk, then path and alp track. Board months May–October.
+      // The stored line follows the board’s own line, 97% and 98%.
+      area: "Heiligenblut am Großglockner – Haritzersteig – Sattelalm – Bricciuskapelle (upper Mölltal)",
+      distance: 10.4,
+      elevation: 375,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this walk one way, from the village square up to the Bricciuskapelle (5.3 km, 2:17 h), with no return. ORMA walks it there and back on the same path: about 10.4 km with 375 m of climb. The time, about 3 h 35, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village square of Heiligenblut am Großglockner. Park in the covered car park at the entrance to the village (paid), about 4 minutes’ walk away, or free on the “black square” in the hamlet of Winkl by the hotel, about 7 minutes away. Buses from Winklern stop at Heiligenblut Seilbahn, by the start.",
+        "sequence": "From the village square follow the old Glockner road. At its first bend the Haritzersteig branches off: it leads through old mountain farms up under a steep rock wall, where it joins the Briccius healing-water path. Soon after comes a viewpoint with a platform above a high rock wall, looking down on Heiligenblut, and the Sattelalm alpine-flower path. A few minutes more bring you to the Briccius Sattelalm dairy, and then to the little Bricciuskapelle with its healing spring. Come back the same way.",
+        "switches": "The old Glockner road from the village square; the Haritzersteig at its first bend; under the rock wall onto the Briccius path; the viewing platform; the Sattelalm; the Bricciuskapelle; back the same way.",
+        "sources": [
+          {
+            "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Haritzersteig e Bricciusweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/27841887",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Bricciuskapelle and its spring, at the end of the walk (FkMohr on Wikimedia Commons, CC BY-SA 3.0 DE), 10 August 2020, 4 m from the line.",
+        route: "Official one-way walk of 5.3 km from The village square of Heiligenblut am Großglockner, the published start (bus stop Heiligenblut Seilbahn nearby), as Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 10.4 km, with 97% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the village square of Heiligenblut along the old Glockner road, up the Haritzersteig to the Briccius healing-water path, past the viewing platform and the Sattelalm to the Bricciuskapelle, as the board describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.3 km, 351 m up and 24 m down, 2:17 h, Media, between 1,297 m and 1,648 m (Hohe Tauern – die Nationalpark-Region in Kärnten, Outdooractive 27841887). There and back on the same path: about 10.4 km with 375 m of climb; about 3 h 35 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, “Haritzersteig e Bricciusweg” (its tour page, with figures, directions and line)",
+          "Heiligenblut am Großglockner: no lead or muzzle order in RIS (Carinthian municipal law, full-text search „Hund*“, read 7 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board warns that the path is a little exposed in places, under and above a high rock wall: sure feet and a head for heights; keep your dog on a short lead there","The walk starts on the old Glockner road for about 90 m: keep your dog close where cars pass","Cattle graze around the Sattelalm in summer: keep your dog on a short lead near the herd"],
+      terrainType: "Village lanes, a mountain path and an alp track",
+      shadeDescription: "About half in the woods and along the rock wall; open on the meadows by the Sattelalm and the chapel.",
+      terrainDescription: "A walk from Heiligenblut, below the Großglockner, up the Haritzersteig through a quiet farming landscape of old mountain farms, under a steep rock wall onto the Briccius path. A viewing platform hangs above the cliff with the whole village below, and the Sattelalm alpine-flower path and dairy lead on to the little Bricciuskapelle, whose spring is said to soothe the eyes.",
+      waterDescription: "The Briccius spring by the chapel at the turning point; the Sattelalm dairy just before it serves food in summer. Carry water and a bowl for your dog on the climb.",
+      dogNotes: "Heiligenblut am Großglockner has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start from the village square in Heiligenblut: about 10.4 km there and back with 375 m of climb, about 3 h 30 by ORMA’s estimate. Best from May to October. Turn round at the viewing platform for a shorter walk.",
+      sourceLinks: [
+        { label: "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Haritzersteig e Bricciusweg", url: "https://www.outdooractive.com/it/r/27841887" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.039939, lng: 12.84129, label: "The village square of Heiligenblut am Großglockner, the published start (bus stop Heiligenblut Seilbahn nearby)" },
+      desc: "From Heiligenblut below the Großglockner up the Haritzersteig, past old mountain farms and a viewing platform over the village, to the Sattelalm and the little Bricciuskapelle, and back the same way: about 10.4 km, 3 h 30."
+    },
+    'heiligenblut-jungfernsprung': {
+      // Hand audit: 7 December 2026, verified on arrival (Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, screen of 5–7 December 2026; Austrian dog standard of 27 October 2026).
+      // Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive: “Escursione Heiligenblut – Jungfernsprung”, drawn there and back on 67 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Heiligenblut am Großglockner for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinance), so ORMA’s Carinthia standard applies. Published one way, down the valley from the village square to the Jungfernsprung (5 km, 1 m up, 195 m down, 1:20 h, Facile), with the Postbus from Aichhorn for the way back, so walked there and back on the same path (bus return, owner 1 Dec 2026): the board’s figures doubled give 10 km and 196 m of climb; the drawn line is 5.1 km each way (10.2 km); time measured by ORMA (DIN 33466). Roads: no tertiary or bigger road; village lanes and service roads about 37% of the walk, the rest track, path and footway. Board months May–October.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Heiligenblut am Großglockner – Pockhorn – Jungfernsprung (upper Mölltal)",
+      distance: 10.2,
+      elevation: 196,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this walk one way, down the valley from Heiligenblut to the Jungfernsprung (5 km, 1:20 h), with the Postbus for the way back. ORMA walks it there and back on the same path: about 10.2 km with 196 m of climb. The time, about 3 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village square of Heiligenblut am Großglockner. Park free on the “black square” opposite the Hotel Heiligenblut, or in the paid car park at the entrance to the village (the House of the Ibexes). Buses on the Spittal – Winklern – Heiligenblut line stop at the cable-car station and at the Hotel Heiligenblut.",
+        "sequence": "From the village square leave the village down the valley and follow the Hadergasse along the Möll to the Sonnblick inn. Cross the bridge there and turn right. Walk on gently downhill and, in the Pockhorn area, follow the stream towards the Möll with no real climb to the Jungfernstüberl rest stop. Just before it a short, steeper path climbs to a viewing platform close to the Jungfernsprung waterfall. Come back the same way; or take the Postbus back from the Aichhorn stop.",
+        "switches": "Down the valley from the village square; the Hadergasse along the Möll; over the bridge at the Sonnblick inn and right; past Pockhorn along the stream; the Jungfernstüberl; up the short path to the waterfall platform; back the same way.",
+        "sources": [
+          {
+            "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Escursione Heiligenblut – Jungfernsprung (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/800338114",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Heiligenblut and its church below the Großglockner, at the start of the walk (C.Stadler/Bwag on Wikimedia Commons, CC BY-SA 4.0), 19 September 2018, 5 m from the line.",
+        route: "Official one-way walk of 5 km from The village square of Heiligenblut am Großglockner, as Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 67 OSM ways along the published line out and back, 10.2 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the village square of Heiligenblut down the Hadergasse along the Möll, over the bridge at the Sonnblick inn, past Pockhorn to the Jungfernstüberl and the Jungfernsprung waterfall, as the board describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5 km, 1 m up and 195 m down, 1:20 h, Facile, between 1,094 m and 1,290 m (Hohe Tauern – die Nationalpark-Region in Kärnten, Outdooractive 800338114). There and back on the same path: about 10.2 km with 196 m of climb; about 3 h 05 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, “Escursione Heiligenblut – Jungfernsprung” (its tour page, with figures, directions and line)",
+          "Heiligenblut am Großglockner: no lead or muzzle order in RIS (Carinthian municipal law, full-text search „Hund*“, read 7 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (67 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The short path up to the waterfall platform is steeper, and spray makes it wet and slippery: keep your dog close there","The first part runs on village lanes and service roads: keep your dog on a lead where cars pass"],
+      terrainType: "Village lanes, farm tracks and a riverside path",
+      shadeDescription: "About half in the woods along the Möll; open through the village and the meadows.",
+      terrainDescription: "An easy walk down the upper Mölltal from Heiligenblut, below the Großglockner, along the river and the stream past the hamlet of Pockhorn to the Jungfernsprung, a waterfall that drops from the valley side. A short climb leads to a platform right by the falls, where the spray keeps the air cool.",
+      waterDescription: "The Möll and the stream run beside the path, and the Jungfernstüberl at the waterfall serves food. Carry water and a bowl for your dog all the same.",
+      dogNotes: "Heiligenblut am Großglockner has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start from the village square in Heiligenblut: about 10.2 km there and back with 196 m of climb, about 3 h by ORMA’s estimate; or walk down and take the Postbus back from Aichhorn. Bring a jacket: the spray at the waterfall is cold. Best from May to October.",
+      sourceLinks: [
+        { label: "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Escursione Heiligenblut – Jungfernsprung", url: "https://www.outdooractive.com/it/r/800338114" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.038677, lng: 12.844556, label: "The village square of Heiligenblut am Großglockner, the published start" },
+      desc: "An easy walk from Heiligenblut below the Großglockner down the Möll past Pockhorn to the Jungfernsprung waterfall, and back the same way: about 10.2 km, 3 h."
+    },
+    'berg-drautal-17-kraeuter-rundweg': {
+      // Hand audit: 7 December 2026, verified on arrival (Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, screen of 5–7 December 2026; Austrian dog standard of 27 October 2026).
+      // Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive: “Percorso ad anello delle 17 erbe”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Berg im Drautal and Greifenburg (no lead or muzzle order in RIS for either: only their dog-tax ordinances), so ORMA’s Carinthia standard applies. Page status Aperto. A loop, as the board draws it, built from the board line without a 59 m drawing stub near km 4.4 (see the spec header). Roads: the B100 for about 60 m (a crossing) and a tertiary road for about 70 m, 130 m in all (under the 300 m limit): hazard line; village lanes and farm roads about 31% of the walk, the rest track, path and footway. Board months March–November (the valley floor at 590–707 m; not shown as a winter walk, since the board leaves out December to February).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Berg im Drautal – Greifenburg – Drau – St. Athanasius – Berger Moos (Oberdrautal)",
+      distance: 8.7,
+      elevation: 246,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board draws it: from Berg im Drautal along the panorama path to Greifenburg, through the bend of the Drau and back past St. Athanasius (8.7 km, 3 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Berg im Drautal, on the B100 in the Upper Drau valley; park at the municipal office (Gemeindeamt). The station of Berg im Drautal is about 25 minutes’ walk away.",
+        "sequence": "From the village centre follow the panorama path past the Glocknerhof to Greifenburg. From there walk along the Gnoppnitzbach and through the bend of the Drau in the valley floor, past the church of St. Athanasius, then on through Saurasten and over the Berger Wildbach back to the village centre. On the way are ten sensory stations: a breathing exercise by the Mühlbach, a herb bench, a barefoot meadow at the Alpenblick, the old Greifenburg toll house, a touch trail in the Hautzendorf wood, a walk across the Berger Moos, a quiet stop at St. Athanasius, an arm bath at the Brunner mill and a moor water-tread.",
+        "switches": "The panorama path past the Glocknerhof to Greifenburg; along the Gnoppnitzbach; through the bend of the Drau; past St. Athanasius; through Saurasten; over the Berger Wildbach; back to the village centre.",
+        "sources": [
+          {
+            "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Percorso ad anello delle 17 erbe (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/102622557",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of St. Athanasius in the meadows of the Drau valley, on the walk (Uoaei1 on Wikimedia Commons, CC BY-SA 4.0), 2 July 2025, 10 m from the line.",
+        route: "Official loop of 8.7 km from The village centre of Berg im Drautal, by the municipal office (Gemeindeamt), as Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive publishes it; the stored line is drawn on 39 OSM ways along the published line, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Berg im Drautal along the panorama path past the Glocknerhof to Greifenburg, along the Gnoppnitzbach and through the bend of the Drau, past St. Athanasius and Saurasten and over the Berger Wildbach back to the village, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.7 km, 246 m up and down, 3:00 h, Facile, between 590 m and 707 m (Hohe Tauern – die Nationalpark-Region in Kärnten, Outdooractive 102622557)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, “Percorso ad anello delle 17 erbe” (its tour page, with figures, directions and line)",
+          "Berg im Drautal: no lead or muzzle order in RIS (Carinthian municipal law, full-text search „Hund*“, read 7 December 2026: only the dog-tax ordinance)",
+          "Greifenburg: no lead or muzzle order in RIS (Carinthian municipal law, full-text search „Hund*“, read 7 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses the B100 main road (about 60 m) and follows a tertiary road for about 70 m: keep your dog on a short lead there","Village lanes and farm roads make up about a third of the loop: keep your dog on a lead where cars pass","The Berger Moos is a wet moor: keep your dog on the boardwalk and paths"],
+      terrainType: "Farm tracks, paths, village lanes and a boardwalk over the moor",
+      shadeDescription: "About a third in the woods; open in the meadows of the valley floor and the moor.",
+      terrainDescription: "A gentle loop on the floor of the Upper Drau valley between Berg im Drautal and Greifenburg: along the panorama path above the valley, down the Gnoppnitzbach to the bend of the Drau, past the lone Gothic church of St. Athanasius and across the Berger Moos, with ten stations that invite you to slow down, breathe, touch and walk barefoot.",
+      waterDescription: "The Mühlbach, the Gnoppnitzbach, the Drau and the Berger Wildbach run along the loop, and there is a Kneipp basin by the Brunner mill. Carry water and a bowl for your dog all the same.",
+      dogNotes: "Berg im Drautal and Greifenburg have no lead order of their own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Park at the municipal office in Berg im Drautal: 8.7 km with 246 m of climb, about 3 h. Book ahead if you want to visit the toll house in Greifenburg or the inside of St. Athanasius. Walkable from March to November.",
+      sourceLinks: [
+        { label: "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Percorso ad anello delle 17 erbe", url: "https://www.outdooractive.com/it/r/102622557" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.749089, lng: 13.1458, label: "The village centre of Berg im Drautal, by the municipal office (Gemeindeamt), the published start" },
+      desc: "A gentle loop in the Upper Drau valley from Berg im Drautal to Greifenburg and back through the bend of the Drau, past the church of St. Athanasius and the Berger Moos, with ten sensory stations. 8.7 km, about 3 h."
     }
   };
 

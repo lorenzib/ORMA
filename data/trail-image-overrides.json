@@ -938,6 +938,23 @@
       }
     },
     {
+      "id": "berg-drautal-17-kraeuter-rundweg",
+      "approvedReviewId": "commons-berg-drautal-17-kraeuter-rundweg-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/berg-drautal-st-athanasius.jpg",
+        "heroImage": "images/trails/berg-drautal-st-athanasius.jpg",
+        "imageAlt": "A white Gothic church with a steep shingled roof and a slender spire standing alone in a meadow, with wooded mountains and a pointed peak behind under a clear blue sky",
+        "imageCredit": "The church of St. Athanasius in the meadows of the Drau valley, on the walk",
+        "imageCreditText": "The church of St. Athanasius in the meadows of the Drau valley, on the walk by Uoaei1",
+        "imageCreator": "Uoaei1",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Berg_im_Drautal_St._Athanasius_20250702.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bern-adelboden-buetschi-hahnenmoos",
       "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
@@ -4300,6 +4317,40 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wangs_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "heiligenblut-haritzersteig-bricciuskapelle",
+      "approvedReviewId": "commons-heiligenblut-haritzersteig-bricciuskapelle-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bricciuskapelle-haritzersteig.jpg",
+        "heroImage": "images/trails/bricciuskapelle-haritzersteig.jpg",
+        "imageAlt": "A small white chapel with a shingled roof and a painted cross on a green slope, with a dry-stone wall and wooden steps in front and spruce woods behind under a blue sky",
+        "imageCredit": "The Bricciuskapelle and its spring, at the end of the walk",
+        "imageCreditText": "The Bricciuskapelle and its spring, at the end of the walk by FkMohr",
+        "imageCreator": "FkMohr",
+        "imageLicence": "CC BY-SA 3.0 DE",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bricciuskapelle-S.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "heiligenblut-jungfernsprung",
+      "approvedReviewId": "commons-heiligenblut-jungfernsprung-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heiligenblut-village-glockner.jpg",
+        "heroImage": "images/trails/heiligenblut-village-glockner.jpg",
+        "imageAlt": "An alpine village with a tall white church spire among wooden houses and hotels on a green slope, with forested mountainsides and a snow-capped peak behind under a blue sky",
+        "imageCredit": "Heiligenblut and its church below the Großglockner, at the start of the walk",
+        "imageCreditText": "Heiligenblut and its church below the Großglockner, at the start of the walk by C.Stadler/Bwag",
+        "imageCreator": "C.Stadler/Bwag",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9Fglockner_(2).JPG",
         "imageSourceType": "licensed-source"
       }
     },

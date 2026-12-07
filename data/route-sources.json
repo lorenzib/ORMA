@@ -6457,6 +6457,30 @@
       "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "url": "https://www.outdooractive.com/it/r/27841887",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Haritzersteig e Bricciusweg",
+      "quote": "Media · Distanza 5,3 km · Durata 2:17 h · Salita 351 m · Discesa 24 m · Punto più alto 1.648 m · Punto più basso 1.297 m · “L’escursione non è difficile, ma in alcuni punti è un po’ esposta.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "heiligenblut-jungfernsprung": {
+      "url": "https://www.outdooractive.com/it/r/800338114",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Escursione Heiligenblut – Jungfernsprung",
+      "quote": "Facile · Distanza 5 km · Durata 1:20 h · Salita 1 m · Discesa 195 m · Punto più alto 1.290 m · Punto più basso 1.094 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "url": "https://www.outdooractive.com/it/r/102622557",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Percorso ad anello delle 17 erbe",
+      "quote": "Facile · Distanza 8,7 km · Durata 3:00 h · Salita 246 m · Discesa 246 m · Punto più alto 707 m · Punto più basso 590 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
     }
   }
 }
