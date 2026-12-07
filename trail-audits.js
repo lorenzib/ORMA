@@ -97437,6 +97437,483 @@
       ],
       startPoint: { lat: 46.789946, lng: 12.784018, label: "Dolomitenhütte car park (1,620 m), Tristach" },
       desc: "A mountain walk from the Dolomitenhütte up the hut track and a waymarked path to the Karlsbader Hütte at the Laserzsee, among the peaks of the Lienz Dolomites, and back the same way. 8.8 km, about 4 h 30."
+    },
+    'cadore-zoppe-cai-471-rifugio-venezia': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Zoppè di Cadore and Vodo di Cadore (no commune dog rule found online for either: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; forest track about 2.6 km, then path about 1.7 km, OSM sac_scale mountain_hiking (T2) for about 1.6 km below the pass: caution line. The line is OSM hiking route 471 (relation 5454092, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,490 m at Sagui to 1,935 m at the hut, known height 1,946 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zoppè di Cadore – Sagui – Passo di Rutorto – Rifugio Venezia (Monte Pelmo, Cadore)",
+      distance: 8.6,
+      elevation: 516,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 471 runs one way, from Sagui above Zoppè to the Rifugio Venezia (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 516 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Sagui, at the top of Zoppè di Cadore, the small village under the Pelmo reached by road from Forno di Zoldo or from Vodo di Cadore. Park with care at the end of the road; OSM maps a drinking fountain just after the start.",
+        "sequence": "Follow the red and white signs for CAI path 471 and the Rifugio Venezia. The path starts as a forest track beside the Ru di Giaz stream and climbs through larch and spruce woods. Higher up it becomes a mountain path that crosses the meadows of Ciampe de Rutorto and climbs to the Passo di Rutorto, at about 1,930 m, under the huge south face of the Pelmo. A few minutes on, past a memorial to John Ball, who first climbed the Pelmo in 1857, you reach the Rifugio Venezia – Alba Maria De Luca. Come back the same way.",
+        "switches": "CAI 471 signs from Sagui; the forest track beside the Ru di Giaz; the mountain path over the Ciampe de Rutorto meadows; the Passo di Rutorto; past the John Ball memorial to the Rifugio Venezia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line",
+            "url": "https://www.rifugiovenezia.it/come-arrivare/",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line) (2015 Michael 2015 on Wikimedia Commons, CC BY-SA 4.0), 31 October 2015, 11 m from the line.",
+        route: "Official one-way walk of 4.3 km from The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 471 and the Rifugio Venezia from Sagui above Zoppè di Cadore, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.2 (OSM nodes 3678044997, 11569442946, 11569442949).",
+        elevation: "CAI path 471 one way: 4.3 km from Sagui (about 1,490 m) to the Rifugio Venezia (1,946 m), grade T on OSM. There and back on the same path: 8.6 km with 516 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rifugio Venezia – Alba Maria De Luca (CAI Venezia), “Come arrivare”: “Da Saguì (Zoppè di Cadore) – 1.460 m. Si segue il sentiero 471 fino al Passo di Rutòrto. Segnavia CAI n. 471. Tempo 1:45 – 2 ore”",
+          "No dog rule found online for the Comuni di Zoppè di Cadore and Vodo di Cadore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km below the Passo di Rutorto of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The pass and the hut are open and high (about 1,950 m): the weather can turn fast, so bring a layer for you and water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there","Mountain bikes use the path too (the hut says it has been restored for them): keep your dog close and step aside when a bike comes"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded on the way up through larch and spruce woods; open on the Ciampe de Rutorto meadows, at the pass and at the hut.",
+      terrainDescription: "A quiet way to a historic hut of the Dolomites: from the last houses of Zoppè di Cadore through the woods under the Pelmo, the “throne of the gods”, to the meadows of Ciampe de Rutorto and the pass where the Rifugio Venezia sits under the mountain’s great south face, with views across to the Antelao and the Cristallo.",
+      waterDescription: "OSM maps a drinking fountain just after the start, and the Ru di Giaz runs beside the lower track; the Rifugio Venezia serves food and drink in summer. Bring water and a bowl for your dog for the upper path.",
+      dogNotes: "Keep your dog on a lead near the cows and at the hut.",
+      tips: "Start at Sagui above Zoppè di Cadore: 4.3 km and about 450 m up to the Rifugio Venezia, then the same way back, about 3 h 50 in all, measured by ORMA. Best from June to October, when the path is free of snow.",
+      sourceLinks: [
+        { label: "CAI path 471: Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo (OpenStreetMap)", url: "https://www.rifugiovenezia.it/come-arrivare/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/5454092" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.38741, lng: 12.170666, label: "The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts" },
+      desc: "CAI path 471 from Zoppè di Cadore through the woods and the Ciampe de Rutorto meadows to the Passo di Rutorto and the Rifugio Venezia under the Pelmo: 8.6 km there and back with 516 m of climb, about 3 h 50."
+    },
+    'val-corpassa-cai-555-rifugio-vazzoler': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Rifugio Capanna Trieste → Rifugio Vazzoler”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Taibon Agordino (no commune dog rule found online: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; the whole line is the hut’s gravel service track (OSM highway=track, sac_scale hiking, T1). The line is OSM hiking route 555 (relation 1616465, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,131 m at the Capanna Trieste, 1,726 m at the hut, known heights 1,135 m and 1,714 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Corpassa – Capanna Trieste – Rifugio Vazzoler (Civetta, Agordino)",
+      distance: 8.5,
+      elevation: 593,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 555 runs one way, from the Capanna Trieste to the Rifugio Vazzoler (4.3 km). ORMA walks it there and back on the same track: 8.5 km with 593 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Capanna Trieste, at the end of the narrow road that climbs the Val Corpassa from Listolade, between Agordo and Alleghe. OSM maps a car park by the hut.",
+        "sequence": "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler up the gravel track. It crosses the Corpassa stream at the Pont dele Caiade and climbs in bends through the woods, past the small Capanna Dottor Ginetto and two waterfalls in the Val dei Cantói, then past the spring of Sàs de la Despénsa and the clearings of Pian dele Taie and Pian dei Péz, with the towers of the Civetta growing above. The track ends at the Rifugio Mario Vazzoler, beside the Antonio Segni alpine garden. Come back the same way.",
+        "switches": "CAI 555 signs from the Capanna Trieste; over the Pont dele Caiade; up the bends past the Capanna Dottor Ginetto and the waterfalls; past the Sàs de la Despénsa spring and Pian dei Péz; the Rifugio Vazzoler; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line",
+            "url": "https://venetoaroundme.regione.veneto.it/en/node/105021",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Vazzoler, where the walk turns back (Hans Braam on Wikimedia Commons, CC BY 3.0), 6 September 2014, 1 m from the line.",
+        route: "Official one-way walk of 4.3 km from The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler from the Capanna Trieste in the Val Corpassa, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5, km 1.7, km 4.1 (OSM nodes 4976017594, 9994633460, 12142240834).",
+        elevation: "CAI path 555 one way: 4.3 km from the Rifugio Capanna Trieste (1,135 m) to the Rifugio Vazzoler (1,714 m), grade T on OSM. There and back on the same track: 8.5 km with 593 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, Veneto Around Me, “Rifugio Mario Vazzoler”: “Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)”",
+          "No dog rule found online for the Comune di Taibon Agordino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The gravel track is the hut’s service road: keep your dog close when a vehicle passes","The track is steady but steep in places, about 600 m of climb: take it slowly on warm days and give your dog water","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Gravel mountain track",
+      shadeDescription: "Mostly in spruce, beech and larch woods; open at the clearings near the top and at the hut.",
+      terrainDescription: "The classic way into the south side of the Civetta: a wide gravel track that climbs steadily up the wild Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler, right under the Torre Venezia and the Torre Trieste. Beside the hut is a small alpine garden with the flowers of the Dolomites.",
+      waterDescription: "Two waterfalls and the spring of Sàs de la Despénsa are next to the track, and OSM maps a drinking fountain at the Rifugio Vazzoler, which serves food and drink in summer. Bring water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead at the car park and at the hut, and when a vehicle passes.",
+      tips: "Start at the Capanna Trieste in the Val Corpassa: 4.3 km and about 590 m up to the Rifugio Vazzoler, then the same way back, about 4 h 15 in all, measured by ORMA. The road into the Val Corpassa is narrow: drive slowly.",
+      sourceLinks: [
+        { label: "CAI path 555: Rifugio Capanna Trieste → Rifugio Vazzoler (OpenStreetMap)", url: "https://venetoaroundme.regione.veneto.it/en/node/105021" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/1616465" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.344121, lng: 12.031634, label: "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts" },
+      desc: "CAI path 555 up the gravel track of the Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler under the towers of the Civetta: 8.5 km there and back with 593 m of climb, about 4 h 15."
+    },
+    'imagna-la-passata-brumano': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 576: Brumano - Passo La Porta - La Passata”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Communes: Brumano, with the ridge stretch on the border with Sant’Omobono Terme. No dog rule found online for either commune (Brumano publishes no police or animal regulation; Sant’Omobono Terme’s only police item, the Regolamento del Servizio di Polizia Locale of 17 June 2026, does not mention dogs): national rule. Two of six points fall in the ZPS IT2060301 Monte Resegone (Regione Lombardia map services); no park or reserve. Roads: none of tertiary class or above; about 580 m in all on the quiet paved lane that serves the farmsteads above Brumano (the register calls it residents only), the rest is path, 6.6 km of it graded T2 (OSM sac_scale mountain_hiking): caution line. The 60 m of T3 in the analysis is a side path touching the line at La Passata, not on the walk. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 1,250 m applies. The register’s figures agree with its own heights (916 m to 1,244 m with a dip after the Passo La Porta: 520 m up, 195 m down); EU-DEM, sampled coarsely, gives 459 m up over the whole walk. The drawn line measures 7.26 km. No overlap with a walk on main or an open batch. Photo: a large tree in the meadows above Brumano, Commons, 8 m from the line, August 2021.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Brumano – Passo La Porta – La Passata (Brumano, Valle Imagna)",
+      distance: 7.5,
+      elevation: 715,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Brumano to La Passata (about 3.75 km, about 520 m up and 195 m down, 1 h 20 out and 1 h back). ORMA walks it there and back on the same path: 7.5 km with 715 m of climb, about 2 h 20.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start from the car park after the cemetery of Brumano, near the fountain (916 m).",
+        "sequence": "Take the path to the left of the road, near a small valley; the first part is shared with path 587. Climb through meadows and farmsteads, crossing a few times the paved lane that serves them (residents only). Following the waymarks, pass a small group of houses and reach the paved lane, which you follow to the hairpin; then go into the wood as far as a hut, where path 587 for the Resegone leaves to the right. Keep left through wood and then meadow, pass below a huge old beech (a protected tree) and reach the paved lane again. Follow it a short way to its end (1,080 m) and carry on through the wood, fairly level, to the Passo La Porta (1,126 m), where path 586 goes down to the left towards Rota Imagna. After a short descent carry on through the wood without much climbing, past the junction with path 575 from Valsecca, and with a short climb reach the gap of La Passata (1,244 m), where the path meets path 571. Come back the same way.",
+        "switches": "Path left of the road from the car park after the cemetery of Brumano; up through meadows and farmsteads, crossing the lane; along the lane to the hairpin; into the wood to the hut, left where 587 leaves; below the old beech to the end of the lane; level through the wood to the Passo La Porta; short descent, past path 575, short climb to La Passata; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 576 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/576",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A large old tree in the meadows above Brumano, on path 576 (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 15 August 2021, 8 m from the line.",
+        route: "Official one-way walk of 3.75 km from The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 7.3 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 576, the Passo La Porta and La Passata from Brumano, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 3.75 km, about 520 m up and 195 m down, E, from 916 m at Brumano by the Passo La Porta (1,126 m) to 1,244 m at La Passata, 1 h 20 out and 1 h back (CAI Bergamo, Geoportale, path 576). There and back on the same path: 7.5 km with 715 m of climb (the register’s climb and descent added), about 2 h 20 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 576: Brumano - Passo La Porta - La Passata” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Brumano or, on the ridge, the Comune di Sant’Omobono Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Part of the line is in the ZPS IT2060301 Monte Resegone (Regione Lombardia map services, checked 7 Dec 2026); the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs. No park or reserve on the line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is graded T2 (mountain path), narrow and stony or rooty in places in the wood: take it slowly and keep your dog close","The path crosses and briefly follows a paved lane used by residents’ cars above Brumano: keep your dog on a short lead there","The way out goes down after the Passo La Porta, so there is some climbing on the way back too","In summer animals may graze in the meadows around the farmsteads: keep your dog on a short lead near them","In winter the path can hold snow or ice"],
+      terrainType: "Meadow and woodland path, with short stretches of quiet lane",
+      shadeDescription: "Mostly shaded: after the meadows above Brumano the path stays in the wood nearly all the way.",
+      terrainDescription: "A quiet path at the head of the Valle Imagna, below the south side of the Resegone: up through the meadows and farmsteads above Brumano, past a huge old beech, then almost level through the woods to the Passo La Porta and on to the gap of La Passata on the ridge.",
+      waterDescription: "There is a fountain at the car park where the walk starts; none is mapped further on, so bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the lane and near grazing animals.",
+      tips: "Start at the car park after the cemetery of Brumano: 3.75 km and about 520 m up to La Passata, then the same way back, about 2 h 20 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 576: Brumano - Passo La Porta - La Passata", url: "https://caibergamo.it/geoportale/sentieri/576" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.856061, lng: 9.498707, label: "The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts" },
+      desc: "CAI path 576 from Brumano through meadows and farmsteads and then the woods below the Resegone to the Passo La Porta and La Passata at 1,244 m: 7.5 km there and back with 715 m of climb, about 2 h 20."
+    },
+    'imagna-roccoli-della-passata-strozza': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 584: Strozza - Roccoli della Passata”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Strozza. Its Regolamento di Polizia Urbana (C.C. 9 of 29 May 2020), art. 36, asks for a lead in urban areas and places open to the public, and for a muzzle to be carried: lead line. No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, 6 points). Roads: the line only touches the SP14 at the lay-by where it starts (about 10 m); then the Ponte del Chitò and about 200 m of the compacted cycle path, the rest is woodland path, 3 km of it graded T2 (OSM sac_scale mountain_hiking): caution line. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 740 m applies. The register’s onward options to Monte Ubione are not part of path 584 and are not built. EU-DEM, sampled coarsely, gives 458 m up over the whole walk against the register’s 490 m up and 120 m down. The drawn line measures 4.35 km. No overlap with a walk on main or an open batch. Photo: the Ponte del Chitò, Commons, 4 m from the line, August 2021.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Strozza – Ponte del Chitò – Roccoli della Passata (Strozza, Valle Imagna)",
+      distance: 4.8,
+      elevation: 610,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Strozza to the Roccoli della Passata (about 2.4 km, about 490 m up and 120 m down, 1 h 40 out and 1 h back). ORMA walks it there and back on the same path: 4.8 km with 610 m of climb, about 2 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start just outside the village of Strozza, where the register gives a small lay-by beside the road.",
+        "sequence": "Cross the Ponte del Chitò, a bold stone canal bridge protected by railings, and carry on along the easy cycle path. After about 200 metres turn left onto a steep path, which eases later on, always in woods of chestnut and fir. The path then leaves the wood on a knoll with a view, a small hut and a couple of roccoli (old bird-catching towers); it goes back into the wood and before long comes out on an open shelf with a view, where it meets path 571 of the Valle Imagna. A few roccoli stand here, which is why the place is called the Roccoli della Passata. Come back the same way.",
+        "switches": "Over the Ponte del Chitò and along the cycle path; left after about 200 m onto the steep path; up through chestnut and fir woods to the knoll with the hut and the roccoli; back into the wood and out on the shelf of the Roccoli della Passata; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 584 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/584",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Ponte del Chitò at Strozza, which the walk crosses at the start (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 8 August 2021, 4 m from the line.",
+        route: "Official one-way walk of 2.4 km from The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 584 and the Roccoli della Passata from Strozza, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.4 km, about 490 m up and 120 m down, E, from Strozza to the Roccoli della Passata, 1 h 40 out and 1 h back (CAI Bergamo, Geoportale, path 584). There and back on the same path: 4.8 km with 610 m of climb (the register’s climb and descent added), about 2 h 40 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 584: Strozza - Roccoli della Passata” (path sheet, IODL 2.0)",
+          "Comune di Strozza, Regolamento di Polizia Urbana (Consiglio Comunale n. 9 of 29 May 2020), art. 36 “Cani”: in urban areas and places open to the public “è obbligatorio l’uso del guinzaglio e, nei casi previsti dalla normativa vigente, anche della museruola. Il detentore dei cani di qualsiasi razza deve comunque avere sempre con sé una museruola”",
+          "No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Strozza asks for dogs on a lead in places open to the public, and for a muzzle to be carried","The path is steep at the start and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when leaves or rain make it slippery","The Ponte del Chitò is a high, narrow canal bridge with railings: keep your dog on a short lead on it","The first 200 m after the bridge are on a cycle path: keep your dog beside you","The roccoli and the hut on the way are private: keep your dog on the path"],
+      terrainType: "Canal bridge and cycle path, then steep woodland path",
+      shadeDescription: "Shaded nearly all the way: the path stays in chestnut and fir woods except on the knoll and the shelf at the top.",
+      terrainDescription: "A short, steep climb out of the lower Valle Imagna: over the old stone canal bridge of the Ponte del Chitò, then up through chestnut and fir woods to a knoll with a hut and roccoli and on to the open shelf of the Roccoli della Passata, named after the passage of migrating birds.",
+      waterDescription: "No fountain is mapped on the path: fill up in Strozza and bring a bowl for your dog.",
+      dogNotes: "Strozza asks for a lead in places open to the public and a muzzle carried; keep your dog on a short lead on the bridge.",
+      tips: "Start at the lay-by just outside Strozza: 2.4 km and about 490 m up to the Roccoli della Passata, then the same way back, about 2 h 40 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 584: Strozza - Roccoli della Passata", url: "https://caibergamo.it/geoportale/sentieri/584" },
+        { label: "Comune di Strozza, Regolamento di Polizia Urbana (C.C. 9 of 29 May 2020)", url: "https://www.halleyweb.com/c016208/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/3" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.777473, lng: 9.580046, label: "The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts" },
+      desc: "CAI path 584 from Strozza over the Ponte del Chitò and up through chestnut and fir woods to the Roccoli della Passata below Monte Ubione: 4.8 km there and back with 610 m of climb, about 2 h 40."
+    },
+    'cavallina-santa-maria-del-misma-cenate-sopra': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Cenate Sopra, a member of the Unione Comunale dei Colli, whose Regolamento di Polizia Urbana (Assemblea dell’Unione n. 9 of 12 July 2023), art. 22, asks for dogs on a lead on public ground: lead line. The line stays outside the Riserva Naturale Valpredina (the WWF reserve to the west, which bans dogs even on a lead; nearest boundary about 730 m) and outside the ZSC IT2060016 Valpredina e Misma (about 310 m away near the sanctuary), tested against Regione Lombardia’s polygons; no park, reserve or Natura 2000 site on the line (map services, 6 points). Roads: none of tertiary class or above; about 180 m of Via Sant’Ambrogio at the start and a steep concrete farm track, the rest is woodland path, about 4 km graded T2 (OSM sac_scale mountain_hiking): caution line. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 825 m applies. The register’s figures agree with its own heights (400 m to 823 m); EU-DEM, sampled coarsely, gives 434 m up over the whole walk. The drawn line measures 4.45 km. No overlap with a walk on main or an open batch. Photo: the sanctuary of Santa Maria del Misma, Commons, 7 m from the line, July 2006.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Ambrogio – Plasso – Santa Maria del Misma (Cenate Sopra, Val Cavallina)",
+      distance: 4.6,
+      elevation: 580,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Sant’Ambrogio to Santa Maria del Misma (about 2.3 km, about 500 m up and 80 m down, 1 h 10 out and 1 h back). ORMA walks it there and back on the same path: 4.6 km with 580 m of climb, about 2 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little square of the hamlet of Sant’Ambrogio in Cenate Sopra (400 m), where you can park near the church.",
+        "sequence": "Follow the road as far as an agriturismo. Go right up the steep concrete track, then leave it following the signs for Santa Maria di Misma. The path runs through a wood of hop hornbeam, hornbeam, downy oak and cornel. After a hairpin to the left it reaches the drinking trough of Plasso. Here and there the wood opens into small clearings from which you glimpse the top of Monte Misma. After a few more hairpins climb the steps beside the Ca’ Nigra, then carry on as the slope eases and in a few minutes reach the lonely sanctuary of Santa Maria di Misma (823 m). Come back the same way.",
+        "switches": "Along the road from the square of Sant’Ambrogio to the agriturismo; right up the steep concrete track; off it at the signs for Santa Maria di Misma; up through the wood, hairpin left to the trough of Plasso; more hairpins and the steps beside the Ca’ Nigra; easier slope to the sanctuary; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 607 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/607",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The sanctuary of Santa Maria del Misma, where the walk turns back (Luigi Chiesa on Wikimedia Commons, CC BY 3.0), 9 July 2006, 7 m from the line.",
+        route: "Official one-way walk of 2.3 km from The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 607 and Santa Maria di Misma from Sant’Ambrogio, as the CAI Bergamo register numbers it (the first part is shared with path 609); come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.3 km, about 500 m up and 80 m down, E, from 400 m at Sant’Ambrogio to 823 m at the sanctuary of Santa Maria di Misma, 1 h 10 out and 1 h back (CAI Bergamo, Geoportale, path 607). There and back on the same path: 4.6 km with 580 m of climb (the register’s climb and descent added), about 2 h 10 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma” (path sheet, IODL 2.0)",
+          "Unione Comunale dei Colli (Cenate Sopra is a member), Regolamento di Polizia Urbana (Assemblea dell’Unione n. 9 of 12 July 2023), art. 22 “Conduzione dei cani”: “Chiunque, a qualsiasi titolo, conduce cani su suolo o di uso pubblico deve: a) tenere l’animale a guinzaglio”; art. 1.2 applies it to all public areas and private areas in public use",
+          "The line stays outside the Riserva Naturale Valpredina, whose visitor rules read “Divieto di accesso ai cani anche se condotti al guinzaglio”, and outside the ZSC IT2060016 Valpredina e Misma (Regione Lombardia map services, checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In Cenate Sopra dogs must be on a lead on public ground (police regulation of the Unione Comunale dei Colli)","Dogs are not allowed in the Valpredina nature reserve, west of this path, even on a lead: stay on path 607","The path is steep, with hairpins and a flight of steps, and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when it is wet","The first stretch is on the hamlet road and a steep concrete farm track: keep your dog on a short lead there","The sanctuary is a place of worship with a refuge beside it: keep your dog close and quiet around the buildings"],
+      terrainType: "Hamlet road and concrete track, then steep woodland path",
+      shadeDescription: "Shaded nearly all the way: the path climbs in the wood, with only small clearings.",
+      terrainDescription: "A short, steep woodland climb on the south side of Monte Misma, above Cenate Sopra: from the hamlet of Sant’Ambrogio up through hornbeam and oak woods, past the drinking trough of Plasso and the Ca’ Nigra, to the lonely stone sanctuary of Santa Maria del Misma.",
+      waterDescription: "The register names a drinking trough for animals at Plasso; no drinking fountain is mapped on the path, so bring water and a bowl for your dog.",
+      dogNotes: "Dogs must be on a lead on public ground in Cenate Sopra; the Valpredina reserve to the west does not admit dogs.",
+      tips: "Start at the little square of Sant’Ambrogio in Cenate Sopra: 2.3 km and about 500 m up to the sanctuary, then the same way back, about 2 h 10 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma", url: "https://caibergamo.it/geoportale/sentieri/607" },
+        { label: "Unione Comunale dei Colli, Regolamento di Polizia Urbana (Assemblea n. 9 of 12 July 2023)", url: "https://www.unionedeicolli.it/.galleries/documenti/atti/REGOLAMENTO_POLIZIA_URBANA_MODIFICHE_PARERE_ASL__1_.pdf" },
+        { label: "Oasi WWF Valpredina: visitor rules (no dogs in the reserve)", url: "https://www.valpredina.eu/area-protetta/norme-di-fruizione/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.716888, lng: 9.828233, label: "The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts" },
+      desc: "CAI path 607 from Sant’Ambrogio in Cenate Sopra up through hornbeam and oak woods to the lonely sanctuary of Santa Maria del Misma at 823 m: 4.6 km there and back with 580 m of climb, about 2 h 10."
+    },
+    'pecol-cai-556-rifugio-coldai': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 2).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Pecol Vecchio → Rifugio Coldai”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Val di Zoldo and Alleghe (no commune dog rule found online for either: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: about 80 m of village street (Via Tieda) at the start; gravel track about 1.1 km, the rest mountain path, OSM sac_scale mountain_hiking (T2) for about 2 km: caution line. The line passes through the Civetta ski area (pistes only, no lift is used). The line is OSM hiking route 556 (relation 5742134, operator Club Alpino Italiano, cai_scale T), 4.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,395 m at Pecol, 2,131 m at the hut, known height 2,135 m; DIN 33466). No overlap with any ORMA walk. The authority tour rides the Coste chairlift to shorten the climb; ORMA walks the whole of CAI 556 from Pecol on foot.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pecol – Casera di Pioda – Rifugio Coldai (Civetta, Val di Zoldo)",
+      distance: 9.4,
+      elevation: 735,
+      hours: '5.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 556 runs one way, from Pecol to the Rifugio Coldai (4.7 km). ORMA walks it there and back on the same path: 9.4 km with 735 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Pecol, the highest village of the Val di Zoldo, on the road over the Passo Staulanza. CAI path 556 leaves from the old part of the village by the small church of San Carlo Borromeo, up Via Tieda.",
+        "sequence": "Follow the red and white signs for CAI path 556 and the Rifugio Coldai. After the last houses the path climbs through the woods and over the Ru Grant and the Ru dei Serai streams to the open pastures of Roa Bianca, then joins the gravel track to the Casera di Pioda, at 1,816 m, where there is a drinking fountain. To the right of the casera a mountain path climbs in bends over the grassy slopes under the Civetta to the Rifugio Adolfo Sonino al Coldai, at 2,135 m. Come back the same way.",
+        "switches": "CAI 556 signs from the church in Pecol; over the Ru Grant and the Ru dei Serai; the pastures of Roa Bianca; the gravel track to the Casera di Pioda; the path in bends to the Rifugio Coldai; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 556 (relation 5742134), the CAI path’s waymarked line",
+            "url": "https://www.outdooractive.com/it/route/805170044/",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Coldai, where the walk turns back, with the Pelmo behind (kallerna on Wikimedia Commons, CC BY-SA 4.0), 8 August 2025, 31 m from the line.",
+        route: "Official one-way walk of 4.7 km from Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 556 and the Rifugio Coldai from Pecol, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 2.5, km 2.7 (OSM nodes 281251633, 4998459323, 3651040186, 12186291444).",
+        elevation: "CAI path 556 one way: 4.7 km from Pecol (about 1,395 m) to the Rifugio Coldai (2,135 m), grade T on OSM. There and back on the same path: 9.4 km with 735 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Superski, “Pecol – Lago e Rifugio Coldai”: “Dall’arrivo a monte della seggiovia si prosegue lungo la strada sterrata che sale da Palafavera in direzione di Casera Pioda (segnavia n.556). Sulla destra della casera (mt. 1.816) si imbocca il sentiero che salendo a tornanti porta al Rifugio Coldai (mt.2.132)”",
+          "No dog rule found online for the Comuni di Val di Zoldo and Alleghe, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km below the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The climb is long and steady, about 740 m: take it slowly on warm days, the upper slopes are open, and give your dog water at the Casera di Pioda","The hut is open and high (about 2,135 m): the weather can turn fast, so bring a layer for you and water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Mountain path and gravel track",
+      shadeDescription: "Shaded in the woods above Pecol; open on the pastures from Roa Bianca, at the Casera di Pioda and on the path up to the hut.",
+      terrainDescription: "The old way up from the Val di Zoldo to the Civetta: from the last houses of Pecol through larch woods and over mountain streams to the summer pastures of the Casera di Pioda, then up grassy bends to the Rifugio Coldai, a hut on the Alta Via 1 that looks straight across at the great rock wall of the Pelmo.",
+      waterDescription: "The Ru Grant and the Ru dei Serai cross the path low down, and OSM maps a drinking fountain at the Casera di Pioda and another just below the hut, which serves food and drink in summer. Bring water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead near the cows at the Casera di Pioda and at the hut.",
+      tips: "Start at the church in Pecol: 4.7 km and about 740 m up to the Rifugio Coldai, then the same way back, about 5 h in all, measured by ORMA. Best from late June to September, when the hut is open and the path is free of snow; the Lago di Coldai is about 20 minutes beyond the hut, not part of this walk.",
+      sourceLinks: [
+        { label: "CAI path 556: Pecol Vecchio → Rifugio Coldai (OpenStreetMap)", url: "https://www.outdooractive.com/it/route/805170044/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 556 (relation 5742134), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/5742134" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.393265, lng: 12.097448, label: "Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts" },
+      desc: "CAI path 556 from Pecol in the Val di Zoldo through the woods and the pastures of the Casera di Pioda to the Rifugio Coldai under the Civetta, facing the Pelmo: 9.4 km there and back with 735 m of climb, about 5 h."
+    },
+    'misurina-cai-115-rifugio-fonda-savio': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 2).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Pian dei Spiriti (Misurina) → Rifugio Fonda Savio”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Auronzo di Cadore (no commune dog rule found online: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; forest track about 0.7 km, then mountain path, OSM sac_scale mountain_hiking (T2) for about 2.4 km: caution line. The line is OSM hiking route 115 (relation 1657838, operator Club Alpino Italiano, cai_scale E), 3.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,837 m at the start, 2,342 m at the hut, known height 2,367 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Misurina – Pian dei Spiriti – Rifugio Fonda Savio (Cadini di Misurina, Auronzo di Cadore)",
+      distance: 6.3,
+      elevation: 508,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 115 runs one way, from the Pian dei Spiriti to the Rifugio Fonda Savio (3.1 km). ORMA walks it there and back on the same path: 6.3 km with 508 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Pian dei Spiriti car park, about 1 km above Lake Misurina on the road towards the Tre Cime. A sign on the right of the road shows CAI path 115 and the Rifugio Fonda Savio.",
+        "sequence": "Follow the red and white signs for CAI path 115 and the Rifugio Fonda Savio. The path starts as a wide forest track and soon becomes a mountain path that climbs steadily through the last larches and dwarf pines into the Ciadìn dei Tòce, a stony basin ringed by the towers of the Cadini di Misurina. It skirts the basin and climbs a short scree slope to the Passo dei Tocci and the Rifugio Fratelli Fonda Savio, at 2,367 m. Come back the same way.",
+        "switches": "CAI 115 signs from the Pian dei Spiriti car park; the forest track; the mountain path through the dwarf pines; round the Ciadìn dei Tòce; the short scree slope to the Passo dei Tocci and the Rifugio Fonda Savio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 115 (relation 1657838), the CAI path’s waymarked line",
+            "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line) (Coronium on Wikimedia Commons, CC BY-SA 4.0), 18 July 2015, 19 m from the line.",
+        route: "Official one-way walk of 3.1 km from The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 115 and the Rifugio Fonda Savio from the Pian dei Spiriti above Misurina, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 115 one way: 3.1 km from the Pian dei Spiriti (about 1,840 m) to the Rifugio Fonda Savio (2,367 m), grade E. There and back on the same path: 6.3 km with 508 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "IDM Südtirol – Alto Adige, “Rifugio Fonda Savio”: “Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata”",
+          "No dog rule found online for the Comune di Auronzo di Cadore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km up to the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The last stretch crosses loose scree to the pass: go slowly and keep your dog close, and check its paws for cuts from the sharp limestone","The pass and the hut are open and high (about 2,370 m): the weather can turn fast, so bring a layer for you and water for your dog","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Mountain path, scree and forest track",
+      shadeDescription: "Some shade from larches and dwarf pines low down; open in the Ciadìn dei Tòce and at the hut.",
+      terrainDescription: "A short, steady climb into the heart of the Cadini di Misurina: from the woods above the lake into a hidden stony basin ringed by needles of rock, to a small hut on the pass among the rock towers, with the Tre Cime close by.",
+      waterDescription: "No water on the path: the Rifugio Fonda Savio serves food and drink in summer. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead at the busy car park and at the hut.",
+      tips: "Start at the Pian dei Spiriti car park above Misurina: 3.1 km and about 510 m up to the Rifugio Fonda Savio, then the same way back, about 3 h 30 in all, measured by ORMA. Best from late June to September, when the hut is open and the path is free of snow; the car park fills early on summer days.",
+      sourceLinks: [
+        { label: "CAI path 115: Pian dei Spiriti (Misurina) → Rifugio Fonda Savio (OpenStreetMap)", url: "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 115 (relation 1657838), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/1657838" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.591171, lng: 12.262648, label: "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts" },
+      desc: "CAI path 115 from the Pian dei Spiriti above Misurina into the stony basin of the Cadini di Misurina to the Rifugio Fonda Savio on the Passo dei Tocci: 6.3 km there and back with 508 m of climb, about 3 h 30."
     }
   };
 

@@ -108,7 +108,10 @@
 /* Show trails: stays at the foot of the panel while it scrolls. The white
    ring covers the options passing underneath it. */
 :is(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel) :is(.li-apply,.hp-fapply){
-  position:sticky;bottom:14px;z-index:2;
+  /* bottom:0 is the panel's content edge, already 14px above its border
+     (the panel's padding). A larger offset lifts the button into the last
+     row of chips when nothing scrolls, and the white ring hides them. */
+  position:sticky;bottom:0;z-index:2;
   display:block;width:100%;min-height:44px;margin:18px 0 0;padding:12px 16px;
   border:0;border-radius:12px;background:var(--ink);color:#fff;
   font:700 14px 'Inter',sans-serif;cursor:pointer;

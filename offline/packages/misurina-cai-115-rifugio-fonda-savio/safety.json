@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "misurina-cai-115-rifugio-fonda-savio",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 508,
+    "highestPointM": 2329,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.591171,
+    "lng": 12.262648,
+    "label": "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km up to the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing.",
+    "The last stretch crosses loose scree to the pass: go slowly and keep your dog close, and check its paws for cuts from the sharp limestone.",
+    "The pass and the hut are open and high (about 2,370 m): the weather can turn fast, so bring a layer for you and water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Fonda Savio in the Cadini di Misurina": "Rifugio Fonda Savio nei Cadini di Misurina",
+    "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts": "Il parcheggio del Pian dei Spiriti sopra Misurina, sulla strada per le Tre Cime, dove parte il sentiero CAI 115",
+    "About 2.4 km up to the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing.": "Circa 2,4 km fino al rifugio del sentiero è sentiero di montagna (T2), ripido, sassoso e con radici in alcuni punti: serve passo sicuro, e fai attenzione a dove mette le zampe il cane.",
+    "The last stretch crosses loose scree to the pass: go slowly and keep your dog close, and check its paws for cuts from the sharp limestone.": "L’ultimo tratto attraversa un ghiaione instabile fino al passo: vai piano e tieni il cane vicino, e controlla che non si tagli le zampe sul calcare affilato.",
+    "The pass and the hut are open and high (about 2,370 m): the weather can turn fast, so bring a layer for you and water for your dog.": "Il passo e il rifugio sono aperti e in quota (circa 2.370 m): il tempo può cambiare in fretta, quindi porta uno strato in più per te e acqua per il cane."
+  }
+}
