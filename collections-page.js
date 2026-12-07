@@ -19,36 +19,22 @@
   const grid = document.getElementById('collectionsGrid');
   if(!api || !grid || typeof trails === 'undefined') return;
   if(window.DoloPawsRegions) window.DoloPawsRegions.assign(trails);
-  const countrySelect = document.getElementById('collectionCountrySelect');
-  const regionSelect = document.getElementById('collectionRegionSelect');
-  const valleySelect = document.getElementById('collectionValleySelect');
-  const countryDropdown = window.OrmaAreaDropdown.enhance(countrySelect);
-  const regionDropdown = window.OrmaAreaDropdown.enhance(regionSelect);
-  const valleyDropdown = window.OrmaAreaDropdown.enhance(valleySelect);
-  const resultCount = document.getElementById('collectionResultCount');
-  const clear = document.getElementById('collectionFiltersClear');
-  const search = document.getElementById('collectionSearch');
-  const themeButtons = Array.from(document.querySelectorAll('[data-collection-theme]'));
 
   const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
     '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
   })[char]);
-  const trailHref = trail => `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(trail.id) : (trail.id)))}&from=collections.html`;
-  let country = 'all';
-  let region = 'all';
-  let valley = 'all';
-  let query = '';
-  const requestedCollectionId = new URLSearchParams(window.location.search).get('collection');
-  let expandedCollectionId = api.get(requestedCollectionId) ? requestedCollectionId : null;
-  let expandedCollectionView = new URLSearchParams(window.location.search).get('view') === 'map' ? 'map' : 'trails';
+  const trailHref = trail => `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(trail.id) : (trail.id)))}&from=${encodeURIComponent('collections.html' + window.location.search)}`;
+  const collectionHref = id => `collections.html?collection=${encodeURIComponent(id)}`;
+  // Two pages in one file (owner, 7 Dec 2026, "B, by region"): the list of
+  // collections, one row per region with this month's pick on top, and one
+  // collection opened on its own (?collection=id) with its walks as the one
+  // trail card and a single map button. Each tile is a link, so Back works.
+  const params = new URLSearchParams(window.location.search);
+  const openCollectionId = api.get(params.get('collection')) ? params.get('collection') : null;
+  let mapOpen = params.get('view') === 'map';
   let activeMap = null;
   let renderGeneration = 0;
-  const themes = new Set();
-  const difficultyLabel = value => ({
-    'low-risk':tx('Low risk'),
-    moderate:tx('Moderate risk'),
-    caution:tx('Higher risk'),
-  })[value] || tx('Difficulty not rated');
+
   // Route colour answers "how well does this walk suit the dog", never "how
   // hard is this trail", the same question, palette and thresholds as the
   // homepage and trail detail maps. This replaces a third near-identical
@@ -97,6 +83,8 @@
   function applyMatchSubject(next){
     matchSubject = next;
     repaintOnSubjectChange.forEach(repaint => { try{ repaint(); }catch(error){} });
+    // The cards say how each walk suits the dog, so they follow the dog too.
+    if(openCollectionId) renderWalks();
   }
   function resolveMatchSubject(){
     const auth = window.DoloPawsAuth;
@@ -113,35 +101,25 @@
   resolveMatchSubject();
   window.addEventListener('dolopaws-auth-changed', resolveMatchSubject);
 
-  const COUNTRIES = [
-    { value:'all', label:tx('All countries') },
-    { value:'IT', label:tx('Italy') },
-    { value:'FR', label:tx('France') },
-    { value:'AT', label:tx('Austria') },
-    { value:'CH', label:tx('Switzerland') },
-    { value:'DE', label:tx('Germany') },
-  ];
-  const REGIONS = [
-    { value:'all', label:tx('All regions'), countryCode:'all' },
-    { value:'dolomites', label:tx('Dolomites'), countryCode:'IT' },
-    { value:'savoy', label:tx('Savoy'), countryCode:'FR' },
-    { value:'lombardy', label:tx('Lombardy'), countryCode:'IT' },
-    { value:'friuli', label:'Friuli Venezia Giulia', countryCode:'IT' },
-    { value:'aosta', label:'Valle d\'Aosta', countryCode:'IT' },
-    { value:'piedmont', label:tx('Piedmont'), countryCode:'IT' },
-    { value:'veneto', label:tx('Veneto'), countryCode:'IT' },
-    { value:'liguria', label:tx('Liguria'), countryCode:'IT' },
-    { value:'frenchalps', label:tx('French Alps'), countryCode:'FR' },
-    { value:'tyrol', label:tx('Austrian Alps'), countryCode:'AT' },
-    { value:'switzerland', label:tx('Switzerland'), countryCode:'CH' },
-    { value:'bavaria', label:tx('Bavarian Alps'), countryCode:'DE' },
-  ];
 
-  const THEME_MATCHERS = {
-    gentle: collection => /gentler|short|flat|modest|easier/i.test(`${collection.id} ${collection.title} ${collection.subtitle}`),
-    summer: collection => /hot-day|warmer|shade|water|woodland/i.test(`${collection.id} ${collection.title} ${collection.subtitle} ${collection.chips.join(' ')}`),
-    scenic: collection => /lake|lakeside|woodland|scenery|high-level/i.test(`${collection.id} ${collection.title} ${collection.subtitle} ${collection.chips.join(' ')}`),
-  };
+  // The engine's own verdict in the words every other ORMA page uses
+  // ("Strong option", "Good with care", "Low match"). The cards and the map
+  // used to say "Low risk / Higher risk" from safetyLevel: a second
+  // vocabulary on a page whose colours already meant the match.
+  function verdictOf(trail){
+    const shared = window.OrmaMatchVerdict;
+    const scoring = window.DoloPawsScoring;
+    if(!shared || !scoring) return null;
+    const conditions = window.ORMAScoringConditions && window.ORMAScoringConditions.forTrail(trail);
+    const subject = matchSubject || scoring.GUEST_SUBJECT;
+    try{
+      return shared.verdictFor(typeof scoring.recommendTrail === 'function'
+        ? scoring.recommendTrail(trail, subject, conditions)
+        : scoring.scoreTrail(trail, subject, conditions), window.t);
+    }catch(error){ return null; }
+  }
+  const verdictLabel = trail => { const verdict = verdictOf(trail); return verdict ? verdict.label : ''; };
+
   // A walk along a ski or sled run sits out its off-season, as on the trail
   // list (trail-season-words.js hiddenThisMonth).
   const seasonWords = window.DoloPawsTrailSeasonWords;
@@ -162,88 +140,6 @@
     if(n === 1) return tx('1 more back in {month}', { month:name });
     return backs.every(back => back === first) ? tx('{n} more back in {month}', { n, month:name }) : tx('{n} more back from {month}', { n, month:name });
   };
-  const regionCountry = region => (REGIONS.find(item => item.value === region) || { countryCode:'IT' }).countryCode;
-  const trailInArea = trail => (country === 'all' || regionCountry(trail.region) === country)
-    && (region === 'all' || trail.region === region);
-  const collectionInValley = collection => valley === 'all'
-    || trailsFor(collection).some(trail => trail.valley === valley);
-  function matches(collection){
-    const searchable = `${collection.title} ${collection.subtitle} ${collection.description} ${collection.regionLabel} ${collection.country} ${collection.chips.join(' ')}`.toLowerCase();
-    return (country === 'all' || collection.countryCode === country)
-      && (region === 'all' || collection.region === region)
-      && collectionInValley(collection)
-      && (!query || searchable.includes(query))
-      && (!themes.size || Array.from(themes).some(theme => THEME_MATCHERS[theme](collection)));
-  }
-  function countForCountry(value){
-    return api.all().filter(item => value === 'all' || item.countryCode === value).length;
-  }
-  function countForRegion(value){
-    return api.all().filter(item => (country === 'all' || item.countryCode === country)
-      && (value === 'all' || item.region === value)).length;
-  }
-  function option(item, count){
-    const el = document.createElement('option');
-    el.value = item.value;
-    el.textContent = `${item.label} (${count})`;
-    return el;
-  }
-  function compactAreaTrigger(select){
-    const label = select && select.closest('.area-select-shell')?.querySelector('.area-select-trigger__label');
-    const selected = select && select.options[select.selectedIndex];
-    if(label && selected) label.textContent = selected.textContent.replace(/\s+\(\d+\)$/, '');
-  }
-  function valleyEntries(){
-    const counts = new Map();
-    trails.filter(trailInArea).forEach(trail => {
-      if(!trail.valley) return;
-      const collections = api.all().filter(collection => trailsFor(collection).some(item => item.id === trail.id));
-      if(collections.length) counts.set(trail.valley, new Set([
-        ...(counts.get(trail.valley) || []),
-        ...collections.map(collection => collection.id),
-      ]));
-    });
-    return [...counts.entries()]
-      .map(([name, ids]) => [name, ids.size])
-      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  }
-  function renderAreaFilters(){
-    // Audit 5: a place with no collection is not offered (it was listed as
-    // "Austria (0)"), unless it is the one already chosen.
-    countrySelect.replaceChildren(...COUNTRIES
-      .filter(item => item.value === 'all' || item.value === country || countForCountry(item.value) > 0)
-      .map(item => option(item, countForCountry(item.value))));
-    countrySelect.value = country;
-    countryDropdown.refresh();
-    compactAreaTrigger(countrySelect);
-    // A region with no published walk yet (the manifest says) is not offered.
-    const manifestRegions = window.DoloPawsRegionManifest && window.DoloPawsRegionManifest.regions;
-    const availableRegions = REGIONS.filter(item => item.value === 'all'
-      || ((country === 'all' || item.countryCode === country)
-        && (!manifestRegions || !manifestRegions[item.value] || manifestRegions[item.value].trailCount > 0 || item.value === region)
-        && (item.value === region || countForRegion(item.value) > 0)
-        // The Switzerland region is the Switzerland country: offered once.
-        && (item.value === region || !COUNTRIES.some(c => c.label === item.label))));
-    regionSelect.replaceChildren(...availableRegions.map(item => option(item, countForRegion(item.value))));
-    regionSelect.value = region;
-    regionDropdown.refresh();
-    compactAreaTrigger(regionSelect);
-    const valleys = valleyEntries();
-    if(valley !== 'all' && !valleys.some(([name]) => name === valley)) valley = 'all';
-    // The valleys appear once a region is picked (or a country with one).
-    const countryRegions = REGIONS.filter(item => item.value !== 'all' && item.countryCode === country);
-    const valleyShell = valleySelect.closest('.collection-area-filter');
-    if(valleyShell) valleyShell.hidden = !(region !== 'all' || countryRegions.length === 1 || valley !== 'all');
-    const areaCollectionCount = api.all().filter(collection => (country === 'all' || collection.countryCode === country)
-      && (region === 'all' || collection.region === region)).length;
-    valleySelect.replaceChildren(
-      option({ value:'all', label:tx('All valleys') }, areaCollectionCount),
-      ...valleys.map(([name, count]) => option({ value:name, label:tx(name) }, count)),
-    );
-    valleySelect.value = valley;
-    valleyDropdown.refresh();
-    compactAreaTrigger(valleySelect);
-  }
   function usablePath(trail){
     return Array.isArray(trail.path) && trail.path.length > 1
       && trail.path.every(point => Array.isArray(point) && Number.isFinite(Number(point[0])) && Number.isFinite(Number(point[1])));
@@ -273,18 +169,12 @@
       repaintOnSubjectChange.clear();
     }
   }
-  function updateCollectionUrl(collectionId, mode = 'push', view = expandedCollectionView){
+  function setMapUrl(){
     const url = new URL(window.location.href);
-    if(collectionId){
-      url.searchParams.set('collection', collectionId);
-      if(view === 'map') url.searchParams.set('view', 'map');
-      else url.searchParams.delete('view');
-    }else{
-      url.searchParams.delete('collection');
-      url.searchParams.delete('view');
-    }
-    window.history[mode === 'replace' ? 'replaceState' : 'pushState']({ collection:collectionId }, '', url);
+    if(mapOpen) url.searchParams.set('view', 'map'); else url.searchParams.delete('view');
+    window.history.replaceState({ collection:openCollectionId }, '', url);
   }
+
   // Focus emphasis has to keep the zoom ramp: setting a flat pixel width here
   // would snap the corridor back to a hairline the moment a trail is picked.
   const CORRIDOR_WIDTH = ['interpolate',['linear'],['zoom'],7,4.5,10,9,13,14,16,19];
@@ -303,18 +193,18 @@
     map.setPaintProperty('collection-inline-routes-line', 'line-opacity', CORRIDOR_OPACITY);
   }
   function mapTrailCardHtml(trail, index){
-    const difficulty = ['low-risk','moderate','caution'].includes(trail.safetyLevel) ? trail.safetyLevel : 'unknown';
     const meta = [
-      difficultyLabel(trail.safetyLevel),
+      verdictLabel(trail),
       Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
       trail.valley ? tx(trail.valley) : (trail.area || null),
     ].filter(Boolean).join(' · ');
     return `<a class="collection-map-trail-card" href="${trailHref(trail)}">
-      <span class="collection-map-trail-card__index" data-difficulty="${difficulty}">${index + 1}</span>
+      <span class="collection-map-trail-card__index" style="background:${esc(matchColour(trail))}">${index + 1}</span>
       <span class="collection-map-trail-card__copy"><strong>${esc(trailDisplayName(trail))}</strong><small>${esc(meta)}</small></span>
       <span class="collection-map-trail-card__arrow" aria-hidden="true">→</span>
     </a>`;
   }
+
   function initCollectionMap(collection, collectionTrails, generation){
     const mapEl = document.getElementById(`collection-inline-map-${collection.id}`);
     if(!mapEl || !window.DoloPawsMapRuntime) return;
@@ -335,6 +225,8 @@
       map.addControl(new maplibregl.AttributionControl({ compact:true }), 'bottom-right');
       map.on('load', () => {
         if(generation !== renderGeneration) return;
+        // The map opens inside a block that was hidden a moment ago: measure again.
+        map.resize();
         const attribution = mapEl.querySelector('.maplibregl-ctrl-attrib');
         if(attribution){
           attribution.classList.add('maplibregl-compact');
@@ -416,7 +308,7 @@
           marker.style.setProperty('--route-colour', matchColour(trail));
           mapMarkerElements.push({ element:marker, trail });
           marker.textContent = index + 1;
-          marker.setAttribute('aria-label', `${trailDisplayName(trail)}, ${difficultyLabel(trail.safetyLevel)}`);
+          marker.setAttribute('aria-label', [trailDisplayName(trail), verdictLabel(trail)].filter(Boolean).join(', '));
           marker.addEventListener('click', () => focusMapTrail(map, trail.id));
           new maplibregl.Marker({ element:marker })
             .setLngLat(start)
@@ -433,22 +325,6 @@
       });
       return map;
     }, { rootMargin:'260px 0px' });
-  }
-  function trailRow(trail, index){
-    const difficulty = ['low-risk','moderate','caution'].includes(trail.safetyLevel) ? trail.safetyLevel : 'unknown';
-    const meta = [
-      difficultyLabel(trail.safetyLevel),
-      Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
-      trail.valley ? tx(trail.valley) : (trail.area || null),
-    ].filter(Boolean).join(' · ');
-    return `<a class="collection-inline-trail" href="${trailHref(trail)}" data-inline-map-trail="${esc(trail.id)}">
-      <span class="collection-inline-trail__index" data-difficulty="${difficulty}" aria-label="${tx('Trail {n}: {difficulty}', { n:index + 1, difficulty:esc(difficultyLabel(trail.safetyLevel)) })}">${index + 1}</span>
-      <span class="collection-inline-trail__copy">
-        <strong>${esc(trailDisplayName(trail))}</strong>
-        ${meta ? `<small>${esc(meta)}</small>` : ''}
-      </span>
-      <span class="collection-inline-trail__arrow" aria-hidden="true">→</span>
-    </a>`;
   }
   // A cover photograph is the work of whoever took it, and a licence that asks
   // for attribution asks for it wherever the work appears -- not only on the
@@ -491,7 +367,7 @@
       const whole = credit.sourcePage
         ? `<a href="${esc(credit.sourcePage)}" rel="noopener nofollow">${esc(tx(credit.text))}</a>`
         : esc(tx(credit.text));
-      return `<p class="collection-list-card__credit">${tx('Cover: {credit}', { credit:whole })}</p>`;
+      return `<p class="coll-credit">${tx('Cover: {credit}', { credit:whole })}</p>`;
     }
     const title = credit.sourcePage
       ? `<a href="${esc(credit.sourcePage)}" rel="noopener nofollow">${esc(tx(credit.title))}</a>`
@@ -499,121 +375,159 @@
     const licence = credit.licenceUrl
       ? `<a href="${esc(credit.licenceUrl)}" rel="license noopener">${esc(credit.licence)}</a>`
       : esc(credit.licence);
-    return `<p class="collection-list-card__credit">${tx('Cover: {title} by {creator}', { title, creator:esc(credit.creator) })} · ${licence}</p>`;
+    return `<p class="coll-credit">${tx('Cover: {title} by {creator}', { title, creator:esc(credit.creator) })} · ${licence}</p>`;
   }
 
-  function card(collection){
-    const collectionTrails = trailsFor(collection);
-    const count = collectionTrails.length;
-    const isOpen = expandedCollectionId === collection.id;
-    const detailsId = `collection-inline-details-${collection.id}`;
-    return `<article class="simple-card collection-list-card${isOpen ? ' is-open' : ''}" data-collection-card="${esc(collection.id)}">
-      <div class="photo collection-list-card__photo" style="background-image:url('${esc(collection.coverImage)}')" aria-hidden="true"></div>
-      <div class="simple-card__main">
-        <div class="name">${esc(collection.title)}</div>
-        <div class="simple-card__meta">${esc(collection.regionLabel)} · ${esc(collection.country)} · ${count === 1 ? tx('{n} trail', { n:count }) : tx('{n} trails', { n:count })}${laterNote(collection) ? ` · ${esc(laterNote(collection))}` : ''}</div>
-      </div>
-      <p class="collection-list-card__summary">${esc(collection.subtitle)}</p>
-      ${coverCreditHtml(collection)}
-      <div class="simple-card__match collection-list-card__scope">
-        <button type="button" class="collection-list-card__expand" data-collection-expand="${esc(collection.id)}" aria-expanded="${isOpen}" aria-controls="${detailsId}">
-          <span>${isOpen && expandedCollectionView === 'trails' ? tx('Hide trails') : tx('Show trails')}</span>
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5.5 7.5 4.5 4.5 4.5-4.5"/></svg>
-        </button>
-        <button type="button" class="collection-list-card__map-action" data-collection-map-open="${esc(collection.id)}" aria-expanded="${isOpen && expandedCollectionView === 'map'}" aria-controls="collection-inline-map-wrap-${esc(collection.id)}">
-          <span>${isOpen && expandedCollectionView === 'map' ? tx('Hide map') : tx('Show map')}</span>
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.2 8 3l4 2 4.5-2.2v12L12 17l-4-2-4.5 2.2zM8 3v12M12 5v12"/></svg>
-        </button>
-      </div>
-      <div class="collection-list-card__details" id="${detailsId}"${isOpen ? '' : ' hidden'}>
-        ${isOpen ? `
-        <div class="collection-list-card__details-head">
-          <span>${expandedCollectionView === 'map' ? tx('Select a numbered route or marker to preview its trail.') : tx('Choose a trail to open its full details.')}</span>
-        </div>
-        <div class="collection-inline-workspace" data-collection-view="${expandedCollectionView}">
-          ${expandedCollectionView === 'trails' ? `<div class="collection-inline-trails">${collectionTrails.map(trailRow).join('')}</div>` : ''}
-          ${expandedCollectionView === 'map' ? `<div class="collection-inline-map-wrap is-visible" id="collection-inline-map-wrap-${esc(collection.id)}">
-            <div id="collection-inline-map-${esc(collection.id)}" class="collection-trail-map collection-inline-map" aria-label="${tx('Map showing the trails in {title}', { title:esc(collection.title) })}"><div class="collection-map-loading">${tx('Loading collection map…')}</div></div>
-            <div class="collection-inline-map-key" aria-label="${tx('Difficulty colours')}"><span><i data-difficulty="low-risk"></i>${tx('Low risk')}</span><span><i data-difficulty="moderate"></i>${tx('Moderate risk')}</span><span><i data-difficulty="caution"></i>${tx('Higher risk')}</span></div>
-          </div>` : ''}
-        </div>
-        ` : ''}
-      </div>
-    </article>`;
+  // ---- the list of collections, by region ----
+  const fitsNow = collection => api.fitsMonth(collection, month);
+  // "Good this month" is said of a collection whose idea belongs to part of
+  // the year and has walks open now; an all-year collection needs no tag.
+  const seasonalNow = collection => Array.isArray(collection.months) && collection.months.length < 12
+    && fitsNow(collection) && trailsFor(collection).length > 0;
+  function countLine(collection){
+    const count = trailsFor(collection).length;
+    const later = laterNote(collection);
+    return `${count === 1 ? tx('{n} trail', { n:count }) : tx('{n} trails', { n:count })}${later ? ` · ${esc(later)}` : ''}`;
   }
-  function render(){
+  function tile(collection){
+    return `<a class="coll-tile" href="${collectionHref(collection.id)}" data-collection-tile="${esc(collection.id)}">
+      <span class="coll-tile__photo" style="background-image:url('${esc(collection.coverImage)}')">${seasonalNow(collection) ? `<span class="coll-tag">${tx('Good this month')}</span>` : ''}</span>
+      <span class="coll-tile__title">${esc(collection.title)}</span>
+      <span class="coll-tile__sub">${esc(collection.subtitle)}</span>
+      <span class="coll-tile__count">${countLine(collection)}</span>
+    </a>`;
+  }
+  // This month's pick: the most seasonal collection that fits now (fewest
+  // months), so December leads with the winter walks rather than a year-round
+  // list. It is not repeated in its region's row below.
+  function monthPick(collections){
+    const seasonal = collections.filter(seasonalNow);
+    if(!seasonal.length) return null;
+    return seasonal.reduce((best, item) => item.months.length < best.months.length ? item : best);
+  }
+  function renderIndex(){
+    const collections = api.all();
+    const lead = monthPick(collections);
+    const regions = [];
+    collections.forEach(collection => {
+      if(lead && collection.id === lead.id) return;
+      // A collection with no walk open this month waits off the list (its own address still opens).
+      if(!trailsFor(collection).length) return;
+      let group = regions.find(item => item.region === collection.region);
+      if(!group){ group = { region:collection.region, label:collection.regionLabel, country:collection.country, items:[] }; regions.push(group); }
+      group.items.push(collection);
+    });
+    // Within a region, what belongs to this month comes first.
+    regions.forEach(group => group.items.sort((a, b) => seasonalNow(b) - seasonalNow(a)));
+    const leadHtml = lead ? `<a class="coll-lead" href="${collectionHref(lead.id)}" data-collection-tile="${esc(lead.id)}">
+      <span class="coll-lead__photo" style="background-image:url('${esc(lead.coverImage)}')"></span>
+      <span class="coll-lead__text">
+        <span class="coll-kicker">${tx('This month')}</span>
+        <span class="coll-lead__title">${esc(lead.title)}</span>
+        <span class="coll-lead__sub">${esc(lead.subtitle)}</span>
+        <span class="coll-tile__count">${esc(lead.regionLabel)} · ${countLine(lead)}</span>
+      </span>
+    </a>` : '';
+    grid.innerHTML = leadHtml + regions.map(group => `<section class="coll-region" aria-labelledby="coll-region-${esc(group.region)}">
+      <div class="coll-region__head"><h2 id="coll-region-${esc(group.region)}">${esc(group.label)}</h2><span>${esc(group.country)}</span></div>
+      <div class="coll-row">${group.items.map(tile).join('')}</div>
+    </section>`).join('');
+  }
+
+  // ---- one collection, opened ----
+  const routeReturn = window.ORMARouteReturn;
+  function walkCard(trail){
+    const verdict = verdictOf(trail);
+    const pct = verdict && Number.isFinite(verdict.score) ? ` · ${Math.round(verdict.score)}%` : '';
+    const pill = verdict && verdict.label ? `<span class="tcard__verdict tcard__verdict--${esc(verdict.tone)}">${esc(verdict.label)}${pct}</span>` : '';
+    const oneWay = !!(routeReturn && routeReturn.isOneWay(trail));
+    const shown = oneWay ? routeReturn.forView(trail) : trail;
+    const icons = window.ORMAIcons;
+    const line = name => icons ? icons.line(name) : '';
+    const time = shown.hours ? ((routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`) : '';
+    const facts = [
+      Number.isFinite(shown.distance) ? `<span>${line('distance')}${num(shown.distance)} km</span>` : '',
+      shown.elevation != null ? `<span>${line('climb')}${esc(shown.elevation)} m</span>` : '',
+      time ? `<span>${line('time')}${esc(time)}</span>` : '',
+    ].join('');
+    const photo = trail.imageIcon || trail.heroImage || '';
+    const place = trail.valley ? tx(trail.valley) : (trail.area || '');
+    return `<a class="tcard tcard--tall coll-walk" href="${trailHref(trail)}" data-inline-map-trail="${esc(trail.id)}">
+      <span class="tcard__photo"${photo ? ` style="background-image:url('${esc(photo)}')"` : ''}></span>
+      <span class="tcard__body">
+        ${pill}
+        <span class="tcard__name">${esc(trailDisplayName(trail))}</span>
+        ${place ? `<span class="tcard__place">${esc(place)}</span>` : ''}
+        <span class="tcard__facts">${facts}</span>
+      </span>
+    </a>`;
+  }
+  // Best match for the dog first; a walk the engine cannot score keeps its place at the end.
+  function rankedTrails(collection){
+    const score = trail => { const verdict = verdictOf(trail); return verdict && Number.isFinite(verdict.score) ? verdict.score : -1; };
+    return trailsFor(collection).map((trail, index) => ({ trail, index, score:score(trail) }))
+      .sort((a, b) => b.score - a.score || a.index - b.index).map(item => item.trail);
+  }
+  function renderWalks(){
+    const holder = document.getElementById('collectionWalks');
+    const collection = api.get(openCollectionId);
+    if(!holder || !collection) return;
+    holder.innerHTML = rankedTrails(collection).map(walkCard).join('');
+  }
+  function renderMap(){
+    const collection = api.get(openCollectionId);
+    const wrap = document.getElementById('collectionMapWrap');
+    const button = document.getElementById('collectionMapToggle');
+    if(!collection || !wrap || !button) return;
     destroyActiveMap();
     renderGeneration += 1;
-    const generation = renderGeneration;
-    renderAreaFilters();
-    const filtered = api.all().filter(matches);
-    if(expandedCollectionId && !filtered.some(collection => collection.id === expandedCollectionId)){
-      expandedCollectionId = null;
-      updateCollectionUrl(null, 'replace');
-    }
-    grid.innerHTML = filtered.map(card).join('');
-    resultCount.textContent = filtered.length === 1 ? tx('{n} collection', { n:filtered.length }) : tx('{n} collections', { n:filtered.length });
-    themeButtons.forEach(button => button.setAttribute('aria-pressed', String(themes.has(button.dataset.collectionTheme))));
-    clear.hidden = country === 'all' && region === 'all' && valley === 'all' && !query && themes.size === 0;
-    if(expandedCollectionId && expandedCollectionView === 'map'){
-      const collection = api.get(expandedCollectionId);
-      if(collection) initCollectionMap(collection, trailsFor(collection), generation);
-    }
+    button.setAttribute('aria-expanded', String(mapOpen));
+    button.querySelector('span').textContent = mapOpen ? tx('Hide map') : tx('Show map');
+    wrap.hidden = !mapOpen;
+    wrap.innerHTML = mapOpen ? `<div id="collection-inline-map-${esc(collection.id)}" class="collection-trail-map collection-inline-map" aria-label="${tx('Map showing the trails in {title}', { title:esc(collection.title) })}"><div class="collection-map-loading">${tx('Loading collection map…')}</div></div>` : '';
+    if(mapOpen) initCollectionMap(collection, rankedTrails(collection), renderGeneration);
   }
-  countrySelect.addEventListener('change', () => {
-    country = countrySelect.value;
-    const selectedRegion = REGIONS.find(item => item.value === region);
-    if(selectedRegion && selectedRegion.countryCode !== 'all' && selectedRegion.countryCode !== country) region = 'all';
-    valley = 'all';
-    render();
-  });
-  regionSelect.addEventListener('change', () => {
-    region = regionSelect.value;
-    const selectedRegion = REGIONS.find(item => item.value === region);
-    if(selectedRegion && selectedRegion.countryCode !== 'all') country = selectedRegion.countryCode;
-    valley = 'all';
-    render();
-  });
-  valleySelect.addEventListener('change', () => { valley = valleySelect.value; render(); });
-  themeButtons.forEach(button => button.addEventListener('click', () => {
-    const theme = button.dataset.collectionTheme;
-    if(themes.has(theme)) themes.delete(theme); else themes.add(theme);
-    render();
-  }));
-  grid.addEventListener('click', event => {
-    const button = event.target.closest('[data-collection-expand]');
-    if(button){
-      const collectionId = button.dataset.collectionExpand;
-      const shouldClose = expandedCollectionId === collectionId && expandedCollectionView === 'trails';
-      expandedCollectionId = shouldClose ? null : collectionId;
-      expandedCollectionView = 'trails';
-      updateCollectionUrl(expandedCollectionId);
-      render();
-      return;
-    }
-    const mapButton = event.target.closest('[data-collection-map-open]');
-    if(!mapButton) return;
-    const collectionId = mapButton.dataset.collectionMapOpen;
-    const shouldClose = expandedCollectionId === collectionId && expandedCollectionView === 'map';
-    expandedCollectionId = shouldClose ? null : collectionId;
-    expandedCollectionView = 'map';
-    updateCollectionUrl(expandedCollectionId);
-    render();
-    if(expandedCollectionId) window.requestAnimationFrame(() => document.getElementById(mapButton.getAttribute('aria-controls'))?.scrollIntoView({ block:'nearest' }));
-  });
-  window.addEventListener('popstate', () => {
-    const params = new URLSearchParams(window.location.search);
-    const collectionId = params.get('collection');
-    expandedCollectionId = api.get(collectionId) ? collectionId : null;
-    expandedCollectionView = params.get('view') === 'map' ? 'map' : 'trails';
-    render();
-  });
-  search.addEventListener('input', () => { query = search.value.trim().toLowerCase(); render(); });
-  clear.addEventListener('click', () => {
-    country = 'all'; region = 'all'; valley = 'all'; query = ''; themes.clear(); search.value = ''; render();
-  });
-  render();
-  if(expandedCollectionId){
-    window.requestAnimationFrame(() => document.querySelector(`[data-collection-card="${expandedCollectionId}"]`)?.scrollIntoView({ block:'start' }));
+  function renderCollection(){
+    const collection = api.get(openCollectionId);
+    const count = trailsFor(collection).length;
+    const later = laterNote(collection);
+    document.documentElement.classList.add('collection-open');
+    document.title = `${collection.title} | ORMA`;
+    const facts = [
+      count === 1 ? tx('{n} trail', { n:count }) : tx('{n} trails', { n:count }),
+      ...collection.chips,
+      collection.tripLength,
+    ].filter(Boolean);
+    grid.innerHTML = `<article class="coll-open" data-collection-card="${esc(collection.id)}">
+      <nav class="coll-crumb" aria-label="${tx('Breadcrumb')}"><a href="collections.html">${tx('Collections')}</a><span aria-hidden="true">›</span><span>${esc(collection.regionLabel)}</span></nav>
+      <h1>${esc(collection.title)}</h1>
+      <p class="coll-lede">${esc(collection.description)}</p>
+      <ul class="coll-facts">${facts.map(fact => `<li>${esc(fact)}</li>`).join('')}</ul>
+      <div class="coll-bar">
+        <button type="button" class="coll-mapbtn" id="collectionMapToggle" aria-expanded="${mapOpen}" aria-controls="collectionMapWrap">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.2 8 3l4 2 4.5-2.2v12L12 17l-4-2-4.5 2.2zM8 3v12M12 5v12"/></svg><span></span>
+        </button>
+        <span class="coll-sort">${tx('Best match first')}</span>
+      </div>
+      <div class="collection-inline-map-wrap is-visible" id="collectionMapWrap" hidden></div>
+      <div class="coll-walks" id="collectionWalks"></div>
+      ${later ? `<p class="coll-later">${esc(later)}</p>` : ''}
+      ${coverCreditHtml(collection)}
+    </article>`;
+    renderWalks();
+    renderMap();
+    document.getElementById('collectionMapToggle').addEventListener('click', () => {
+      mapOpen = !mapOpen;
+      setMapUrl();
+      renderMap();
+    });
+  }
+
+  if(openCollectionId) renderCollection();
+  else {
+    // An address naming a collection that is gone lands on the list.
+    if(params.get('collection')) window.history.replaceState({}, '', 'collections.html');
+    document.documentElement.classList.remove('collection-open');
+    renderIndex();
   }
 })();

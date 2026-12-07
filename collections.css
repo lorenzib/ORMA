@@ -1,0 +1,71 @@
+/* Collections, by region (owner, 7 Dec 2026). Two views in collections.html:
+   the list (this month's pick, then one row of tiles per region) and one
+   collection opened on its own. White is only on what can be tapped: tiles,
+   walk cards and the map button. Text sizes are the agreed 32/22/17/16/14/12. */
+html.collection-open .collections-intro{display:none;}
+html.collection-open .collections-wrap{padding-top:28px;}
+.collections-intro .section-page-subtitle{font-size:16px;}
+.collections-grid{display:flex;flex-direction:column;gap:0;}
+
+.coll-kicker{font:600 12px/1 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--safety-safe,#2F5B39);}
+.coll-tag{position:absolute;left:10px;top:10px;padding:6px 9px;border-radius:999px;background:var(--safety-safe-soft,#DCEBDD);color:var(--safety-safe,#234A2A);font:600 12px/1 'Inter',sans-serif;}
+
+.coll-lead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--paper-line);border-radius:16px;background:#fff;color:var(--ink);text-decoration:none;}
+.coll-lead:hover,.coll-tile:hover{border-color:var(--ink);}
+.coll-lead:focus-visible,.coll-tile:focus-visible,.coll-mapbtn:focus-visible{outline:3px solid rgba(47,111,138,.45);outline-offset:2px;}
+.coll-lead__photo{display:block;min-height:240px;background:#E7ECE3 center/cover no-repeat;}
+.coll-lead__text{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:24px;min-width:0;}
+.coll-lead__title{font:700 22px/1.2 'Bricolage Grotesque',sans-serif;text-wrap:balance;}
+.coll-lead__sub{font-size:16px;line-height:1.45;color:var(--ink-soft);}
+
+.coll-region{margin-top:36px;}
+.coll-region__head{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;}
+.coll-region__head h2{margin:0;font:700 22px/1.2 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+.coll-region__head span{font-size:14px;color:var(--ink-soft);}
+.coll-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+
+.coll-tile{display:flex;flex-direction:column;min-width:0;padding-bottom:14px;overflow:hidden;border:1px solid var(--paper-line);border-radius:16px;background:#fff;color:var(--ink);text-decoration:none;}
+.coll-tile__photo{position:relative;display:block;aspect-ratio:16/10;background:#E7ECE3 center/cover no-repeat;}
+.coll-tile__title{display:block;padding:12px 14px 0;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;text-wrap:balance;}
+.coll-tile__sub{display:block;padding:3px 14px 0;font-size:14px;line-height:1.4;color:var(--ink-soft);}
+.coll-tile__count{display:block;margin-top:auto;padding:10px 14px 0;font-size:14px;font-weight:600;line-height:1.35;}
+.coll-lead .coll-tile__count{margin-top:6px;padding:0;}
+
+/* one collection, opened */
+.coll-open{display:block;min-width:0;}
+.coll-crumb{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;color:var(--ink-soft);}
+.coll-crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--link,#2F6F8A);font-weight:600;}
+.coll-open h1{margin:0;font:700 32px/1.12 'Bricolage Grotesque',sans-serif;color:var(--ink);text-wrap:balance;}
+.coll-lede{max-width:64ch;margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--ink-soft);}
+.coll-facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none;}
+.coll-facts li{padding:8px 10px;border:1px solid var(--paper-line);border-radius:8px;font:500 14px/1 'Inter',sans-serif;color:var(--ink);}
+.coll-bar{display:flex;align-items:center;gap:16px;margin:20px 0 16px;}
+.coll-mapbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:10px;background:var(--ink);color:#fff;font:600 15px/1 'Inter',sans-serif;cursor:pointer;}
+.coll-mapbtn[aria-expanded="true"]{background:#fff;color:var(--ink);border-color:#BFC4B5;}
+.coll-mapbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+.coll-sort{font-size:14px;color:var(--ink-soft);}
+.coll-open .collection-inline-map-wrap{margin:0 0 16px;}
+.coll-open .collection-inline-map-wrap[hidden]{display:none;}
+.coll-walks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.coll-walk .tcard__photo{background-color:#E7ECE3;}
+.coll-walk .tcard__body{padding-bottom:14px;}
+.coll-later{margin:20px 0 0;font-size:14px;color:var(--ink-soft);}
+.coll-credit{margin:24px 0 0;font-size:12px;line-height:1.4;color:var(--ink-soft);}
+.coll-credit a{color:inherit;text-underline-offset:2px;}
+
+@media (max-width:1040px){
+  .coll-row,.coll-walks{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (max-width:760px){
+  .coll-lead{grid-template-columns:1fr;}
+  .coll-lead__photo{min-height:0;aspect-ratio:16/9;}
+  .coll-lead__text{padding:16px;}
+  .coll-region{margin-top:28px;}
+  /* One row per region that slides sideways inside the page: the page itself never scrolls sideways. */
+  .coll-row{display:flex;gap:12px;margin:0 -16px;padding:0 16px 4px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  .coll-row::-webkit-scrollbar{display:none;}
+  .coll-row .coll-tile{flex:0 0 min(72vw,260px);scroll-snap-align:start;}
+  .coll-open h1{font-size:28px;}
+  .coll-walks{grid-template-columns:1fr;}
+  .coll-bar{flex-direction:column;align-items:stretch;gap:8px;}
+}
