@@ -397,15 +397,14 @@
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
-    // Safety rating as the same coloured pill the browse cards use.
+    // The trail level (trail-level.js): what the ground asks of any dog, in
+    // grey. Colour belongs to the dog's verdict, so the quiet line never says
+    // "Higher risk" in red beside a green "Strong option" (owner, 2 + 7 Dec).
     const riskLine = $('tdRiskLine');
-    if (riskLine && t.safetyLevel) {
-      const labels = { 'low-risk': tx('Low risk'), 'moderate': tx('Moderate risk'), 'caution': tx('Higher risk') };
-      const baseRisk = labels[t.safetyLevel] || '';
-      const riskText = trust ? trust.riskLabel(t, baseRisk) : baseRisk;
-      riskLine.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
-        ? window.DoloPawsIcons.badgeHtml(t.safetyLevel, riskText)
-        : esc(riskText);
+    const levelOf = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(t);
+    if (riskLine && levelOf) {
+      const levelWords = { easy: tx('Easy trail'), moderate: tx('Moderate trail'), demanding: tx('Demanding trail') };
+      riskLine.innerHTML = `<span class="dp-badge dp-badge--level" title="${esc(tx('Trail level · the ground, for any dog'))}"><span>${esc(levelWords[levelOf.level] || levelOf.label)}</span></span>`;
       riskLine.hidden = false;
     }
     // A route that rides an open chairlift says so at the top, to everyone.
