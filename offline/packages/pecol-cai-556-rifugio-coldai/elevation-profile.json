@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pecol-cai-556-rifugio-coldai",
+  "distanceKm": 9.2,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1398
+    },
+    {
+      "km": 0.7,
+      "elev": 1522
+    },
+    {
+      "km": 1.4,
+      "elev": 1697
+    },
+    {
+      "km": 2.1,
+      "elev": 1789
+    },
+    {
+      "km": 2.8,
+      "elev": 1846
+    },
+    {
+      "km": 3.5,
+      "elev": 1932
+    },
+    {
+      "km": 4.1,
+      "elev": 2038
+    },
+    {
+      "km": 4.4,
+      "elev": 2190
+    },
+    {
+      "km": 4.8,
+      "elev": 2190
+    },
+    {
+      "km": 5.5,
+      "elev": 1957
+    },
+    {
+      "km": 6.2,
+      "elev": 1871
+    },
+    {
+      "km": 6.9,
+      "elev": 1799
+    },
+    {
+      "km": 7.6,
+      "elev": 1741
+    },
+    {
+      "km": 8.3,
+      "elev": 1567
+    },
+    {
+      "km": 9,
+      "elev": 1424
+    },
+    {
+      "km": 9.2,
+      "elev": 1398
+    }
+  ]
+}
