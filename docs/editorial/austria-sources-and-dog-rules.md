@@ -174,7 +174,7 @@ named.
 | Sillian | Lead all year on public roads and paths and the Drau path; lead 1 April–31 October on farmed land | marktgemeinde-sillian.at, 2011/2012 |
 | Innervillgraten | Lead in the village and on farmed land outside it | innervillgraten.at, 20.01.2026 |
 | Prägraten a. G. | Lead everywhere outside private buildings (commune's answer on oesterreich.gv.at, 2020; ordinance text not found) | oesterreich.gv.at |
-| Lavant | Lead order exists, but its map is viewable only at the commune office | oesterreich.gv.at |
+| Lavant | Lead order exists, but its map is viewable only at the commune office: state "lead throughout" (owner, 7 December 2026) | oesterreich.gv.at |
 | Dölsach | 2010 lead order repealed in December 2024; dog-waste rules only | doelsach.at |
 | Nußdorf-Debant, Virgen | State law only | oesterreich.gv.at |
 | Matrei, Kals, St. Jakob i. D., Obertilliach, Kartitsch, Amlach | Nothing published online | checked commune sites, oesterreich.gv.at, RIS |
@@ -360,8 +360,9 @@ Where the commune's own rule is found, it wins. Where it is not:
    bans dogs, and apply the 100 m strict-reserve rule to Carinthian core and
    special zones and Tyrolean Ruhegebiete.
 4. **Map-based commune zones** (Tristach, Prägraten, Lavant): stating the
-   stricter rule ("lead throughout") is safe. Lavant walks are held until its
-   map is seen.
+   stricter rule ("lead throughout") is safe. Lavant walks were held until its
+   map was seen; owner, 7 December 2026: build them with "lead for the whole
+   walk", as for Absam (Waldpfad Lavant, Lienz Dolomites batch 2).
 
 5. **Salzburg (approved by the owner, 5 December 2026):**
    - The commune's § 17 S.LSG order first, where one is published.

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-lago-moro-foppolo",
+  "distanceKm": 8.8,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1665
+    },
+    {
+      "km": 0.7,
+      "elev": 1745
+    },
+    {
+      "km": 1.3,
+      "elev": 1888
+    },
+    {
+      "km": 2,
+      "elev": 1972
+    },
+    {
+      "km": 2.7,
+      "elev": 1964
+    },
+    {
+      "km": 3.4,
+      "elev": 2106
+    },
+    {
+      "km": 4,
+      "elev": 2183
+    },
+    {
+      "km": 4.7,
+      "elev": 2175
+    },
+    {
+      "km": 5.4,
+      "elev": 2156
+    },
+    {
+      "km": 6,
+      "elev": 1992
+    },
+    {
+      "km": 6.7,
+      "elev": 1921
+    },
+    {
+      "km": 7.4,
+      "elev": 1898
+    },
+    {
+      "km": 8.1,
+      "elev": 1773
+    },
+    {
+      "km": 8.7,
+      "elev": 1679
+    },
+    {
+      "km": 8.8,
+      "elev": 1665
+    }
+  ]
+}

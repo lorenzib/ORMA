@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brembana-monte-molinasco-san-pellegrino",
+  "distanceKm": 9,
+  "ascentM": 800,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.7,
+      "elev": 557
+    },
+    {
+      "km": 1.4,
+      "elev": 646
+    },
+    {
+      "km": 2.1,
+      "elev": 721
+    },
+    {
+      "km": 2.7,
+      "elev": 868
+    },
+    {
+      "km": 3.4,
+      "elev": 1011
+    },
+    {
+      "km": 4.1,
+      "elev": 1096
+    },
+    {
+      "km": 4.8,
+      "elev": 1117
+    },
+    {
+      "km": 5.5,
+      "elev": 1047
+    },
+    {
+      "km": 6.2,
+      "elev": 893
+    },
+    {
+      "km": 6.8,
+      "elev": 721
+    },
+    {
+      "km": 7.5,
+      "elev": 652
+    },
+    {
+      "km": 8.2,
+      "elev": 561
+    },
+    {
+      "km": 8.9,
+      "elev": 473
+    },
+    {
+      "km": 9,
+      "elev": 445
+    }
+  ]
+}

@@ -321,6 +321,12 @@
       ],
       "highPoint": 897
     },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1117
+    },
     "brentonico-cazzano": {
       "regions": [
         "IT-32-TN-12"
@@ -1012,6 +1018,12 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1999
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1687
     },
     "fiemme-sat-lavaze-pala-di-santa": {
       "regions": [
@@ -1730,13 +1742,6 @@
       ],
       "highPoint": 2524
     },
-    "orobie-baita-camplano-colle-zambla": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1720
-    },
     "orobie-cima-di-grem-plassa-zambla": {
       "regions": [
         "IT-25-BG-01",
@@ -1749,6 +1754,12 @@
         "IT-25-BG-01"
       ],
       "highPoint": 2105
+    },
+    "orobie-lago-moro-foppolo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2183
     },
     "orobie-passo-branchino-mezzeno": {
       "regions": [
@@ -3081,6 +3092,13 @@
         "IT-32-TN-18"
       ],
       "highPoint": 654
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1598
     },
     "talucco-ecomuseo-carbonaie": {
       "regions": [

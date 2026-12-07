@@ -628,10 +628,17 @@ describe('the existing-site verification boundary',()=>{
     // Then 843 and 841 with four Orobie walks from the CAI Bergamo path
     // register: the Laghi di Ponteranica, the Passo Branchino, the Rifugio
     // Gherardi and the Cima di Grem.
-    // Then 844 and 842 with one more Orobie walk from the CAI Bergamo path
+    // Then 844 and 842 with one walk from the SAT path register: Monte
+    // Cucal from Bancoline above the Val di Fiemme.
+    // Then 847 and 845 with three walks from the CAI Bergamo path register:
+    // the Lago Moro from Foppolo, Monte Molinasco from San Pellegrino Terme
+    // and the Piani di Artavaggio from Avolasio.
+    // Then 848 and 846 with a forest round from Lavant to the Frauenbach
+    // waterfall at the eastern foot of the Lienz Dolomites.
+    // Then 849 and 847 with one more Orobie walk from the CAI Bergamo path
     // register: the Baita Camplano from the Colle di Zambla.
-    expect(catalogue).toHaveLength(844);
-    expect(currentSiteTrails(catalogue)).toHaveLength(842);
+    expect(catalogue).toHaveLength(849);
+    expect(currentSiteTrails(catalogue)).toHaveLength(847);
   });
 
   test('requires the artwork the public trail page needs',()=>{
