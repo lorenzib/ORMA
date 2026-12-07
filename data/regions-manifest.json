@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:13:55.056Z",
+  "generatedAt": "2026-12-07T17:55:24.859Z",
   "regions": {
     "dolomites": {
       "trailCount": 476,
@@ -807,8 +807,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 57,
-      "trails": "data/regions/tyrol-trails.js?v=c0c302ba613d",
+      "trailCount": 58,
+      "trails": "data/regions/tyrol-trails.js?v=8acf5edaa7a8",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -866,7 +866,8 @@
         "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
         "heiligenblut-haritzersteig-bricciuskapelle": "data/trail-details/heiligenblut-haritzersteig-bricciuskapelle.js?v=58b76c02e977",
         "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe023d03ad1",
-        "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=d0022c46928d"
+        "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=d0022c46928d",
+        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=0ef78fd97f13"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1738,6 +1739,7 @@
     "heiligenblut-haritzersteig-bricciuskapelle": "tyrol",
     "heiligenblut-jungfernsprung": "tyrol",
     "berg-drautal-17-kraeuter-rundweg": "tyrol",
+    "osttirol-karlsbader-huette-normalweg": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2654,6 +2656,7 @@
     "orobie-passo-branchino-mezzeno": "passo-branchino-baite-di-mezzeno",
     "orobie-rifugio-gherardi-regadur-pizzino": "rifugio-gherardi-bocchetta-regadur-pizzino",
     "orobie-cima-di-grem-plassa-zambla": "cima-di-grem-plassa-di-zambla",
+    "osttirol-karlsbader-huette-normalweg": "dolomiten-karlsbaderhuette-ueber-normalweg",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3499,6 +3502,7 @@
     "passo-branchino-baite-di-mezzeno": "orobie-passo-branchino-mezzeno",
     "rifugio-gherardi-bocchetta-regadur-pizzino": "orobie-rifugio-gherardi-regadur-pizzino",
     "cima-di-grem-plassa-di-zambla": "orobie-cima-di-grem-plassa-zambla",
+    "dolomiten-karlsbaderhuette-ueber-normalweg": "osttirol-karlsbader-huette-normalweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

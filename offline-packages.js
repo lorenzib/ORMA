@@ -519,6 +519,7 @@
     'osm-9651462': "Sagenweg - Sentiero delle leggende",
     'osm-9675994': "St. Agatha Rundweg",
     'osm-9937537': "Le Mont Jovet",
+    'osttirol-karlsbader-huette-normalweg': "Karlsbader Hütte from the Dolomitenhütte",
     'osttirol-kinder-naturerlebnispfad-kals-ag': "Children’s nature trail, Kals",
     'osttirol-kulturweg-koednitz': "Ködnitz culture walk, Kals",
     'osttirol-naturkraftweg-umbalfaelle': "Umbal Falls nature walk",
