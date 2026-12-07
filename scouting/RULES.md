@@ -80,6 +80,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".
 - "È possibile proseguire" (an onward option) is fine.
+- **Road or path for one stretch (owner, 7 Dec 2026):** "strada forestale oppure sentiero" (forest road or path) for a stretch is variant wording: hold the walk (Malga Monte Corno, Fiemme).
 - **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
 - **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
 - **Optional ending a few metres from the start (owner, 4 Dec 2026):** an alternative end point a few metres from the start (Hansbauerhütte next to the Sommereggerhütte) is not variant wording, because the line is the same; build it ending at the start (Tschiernock full round).
@@ -102,6 +103,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
   - a Panoramax or other frame shot from a vehicle, even on a lane the walk uses (owner, 3 Dec 2026);
   - blurred or tilted frames;
   - bare winter trees on a summer walk.
+  - black-and-white photos: the hero photo must be in colour (owner, 7 Dec 2026: Forte Dossaccio, Fiemme, held as photo-only).
 - With no photo the walk is held. It is the most common hold.
 
 ## Dogs (19 Nov)
@@ -122,6 +124,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **The quota is about the overall mix (owner, 7 Dec 2026):** a summer walk, or a summer-only batch, may be released as long as the overall winter mix (`npm run report:winter-mix`) stays at 30% or more. A batch does not need 30% on its own (Forte Dossaccio, Fiemme).
 - **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
 - **Any snowshoe mention holds (owner, 6 Dec 2026):** any mention of snowshoes on a walk’s page, a stock equipment-rental line included, holds it. First case: seven Naturpark Ammergauer Alpen winter walks.
