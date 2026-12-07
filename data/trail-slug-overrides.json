@@ -3536,6 +3536,46 @@
       "name": "From Unternogg to the Niederbleick and the Hohe Bleick",
       "slug": "hohe-bleick-unternogg",
       "gloss": "from the Halbammer car park by the Unternogg forester’s house on the Königsstraße up forest roads past the Saulochhütte, on a narrow path past the Lähnbachhütte to the Niederbleick viewpoint and on to the wooded top of the Hohe Bleick, and back the same way"
+    },
+    "aosta-blanchard-lago-blu": {
+      "name": "Lago Blu from Blanchard (Val d’Ayas)",
+      "slug": "lago-blu-blanchard-ayas",
+      "gloss": "waymarked path 7 from the hamlet of Blanchard above Saint-Jacques, past the old houses of Beau Bois and up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa glaciers, and back the same way"
+    },
+    "aosta-place-moulin-prarayer": {
+      "name": "Lago di Place Moulin to Prarayer (Bionaz)",
+      "slug": "lago-place-moulin-prarayer-bionaz",
+      "gloss": "the waymarked lakeside track from the Place Moulin dam at the head of the Valpelline, almost level along the turquoise reservoir, past waterfalls, wayside shrines and the old houses of La Lè and Les Ley, to the meadows and hut of Prarayer, and back the same way"
+    },
+    "campiglio-condino-san-lorenzo": {
+      "name": "San Lorenzo above Condino, by the paths of the Great War",
+      "slug": "condino-san-lorenzo-grande-guerra",
+      "gloss": "a short woodland loop from the Bicigrill at Condino in the Valle del Chiese, up a path past First World War posts and a gun emplacement cut into the rock to the old church of San Lorenzo on its wooded hill, and back down to the river and along a farm lane, open all year"
+    },
+    "campiglio-vallesinella-malga-brenta-bassa": {
+      "name": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa",
+      "slug": "vallesinella-cascate-malga-brenta-bassa",
+      "gloss": "a woodland loop in the Adamello Brenta park from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella waterfalls and down forest tracks to Malga Fratte, with a short look into the gorge, then up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls"
+    },
+    "fassa-sat-alba-rifugio-contrin": {
+      "name": "Rifugio Contrin from Alba (Canazei)",
+      "slug": "rifugio-contrin-alba-canazei",
+      "gloss": "SAT path 602 from the Ciampac cable-car car park at Alba di Canazei, up the forest track beside the Ruf de Contrin into the Val de Contrin, to the Rifugio Contrin and its Alpini chapel under the Marmolada, and back the same way"
+    },
+    "fassa-sat-vigo-ciampedie": {
+      "name": "Ciampedìe from Vigo di Fassa",
+      "slug": "ciampedie-vigo-di-fassa",
+      "gloss": "SAT path 544 from the centre of Vigo di Fassa, up the lanes above the village and the steep path through the woods beside the Ruf de Pantl, to the meadows of Ciampedìe under the Catinaccio (Rosengarten), and back the same way"
+    },
+    "fiemme-sat-lavaze-pala-di-santa": {
+      "name": "Pala di Santa from the Passo di Lavazè",
+      "slug": "pala-di-santa-passo-di-lavaze",
+      "gloss": "SAT path 574 from the Passo di Lavazè, up the forest track and then the open ridge path past the Baito dei Bissi to the grassy summit of the Pala di Santa (2,493 m), looking over the Latemar, the Val di Fiemme and the Lagorai, and back the same way"
+    },
+    "fassa-sat-canazei-passo-sella": {
+      "name": "Passo Sella and Rifugio Valentini from Canazei",
+      "slug": "passo-sella-rifugio-valentini-canazei",
+      "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
     }
   }
 }

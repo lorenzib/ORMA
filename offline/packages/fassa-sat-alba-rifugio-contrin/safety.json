@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-alba-rifugio-contrin",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 486,
+    "highestPointM": 1933,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 46.457227,
+    "lng": 11.787821,
+    "label": "The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4340859,
+      "lng": 11.8080844,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4299327,
+      "lng": 11.8159482,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The forest track is used by the hut’s service vehicles: keep your dog close when one passes.",
+    "The upper Val de Contrin is open and sunny: on warm days start early and carry water for your dog.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Contrin from Alba (Canazei)": "Rifugio Contrin da Alba (Canazei)",
+    "The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts": "Il parcheggio della funivia Ciampac ad Alba di Canazei, dove parte il sentiero SAT 602",
+    "The forest track is used by the hut’s service vehicles: keep your dog close when one passes.": "La forestale è percorsa dai mezzi di servizio del rifugio: tieni il cane vicino quando ne passa uno.",
+    "The upper Val de Contrin is open and sunny: on warm days start early and carry water for your dog.": "La parte alta della Val de Contrin è aperta e soleggiata: nelle giornate calde parti presto e porta acqua per il cane.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.": "D’estate le mucche possono pascolare vicino al sentiero e ai rifugi: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

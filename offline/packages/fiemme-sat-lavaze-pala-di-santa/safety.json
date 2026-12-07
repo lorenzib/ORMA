@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-sat-lavaze-pala-di-santa",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 686,
+    "highestPointM": 2388,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 27
+  },
+  "trailhead": {
+    "lat": 46.354669,
+    "lng": 11.492736,
+    "label": "The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3548914,
+      "lng": 11.4927199,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3551956,
+      "lng": 11.4920938,
+      "label": "Fontana del Lavazè",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The path above the trees, from the Baito dei Bissi to the summit, is an open, stony mountain path (T2): steep in places, take it slowly with old dogs or dogs not used to mountain paths.",
+    "The ridge is exposed to sun, wind and storms: on warm days start early, carry water for your dog, and turn back if a storm builds.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pala di Santa from the Passo di Lavazè": "Pala di Santa dal Passo di Lavazè",
+    "The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts": "Il Passo di Lavazè, vicino ai parcheggi del passo, dove parte il sentiero SAT 574",
+    "The path above the trees, from the Baito dei Bissi to the summit, is an open, stony mountain path (T2): steep in places, take it slowly with old dogs or dogs not used to mountain paths.": "Il sentiero sopra il bosco, dal Baito dei Bissi alla cima, è un sentiero di montagna aperto e sassoso (T2): ripido a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "The ridge is exposed to sun, wind and storms: on warm days start early, carry water for your dog, and turn back if a storm builds.": "La dorsale è esposta al sole, al vento e ai temporali: nelle giornate calde parti presto, porta acqua per il cane e torna indietro se si forma un temporale.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.": "D’estate le mucche possono pascolare vicino al sentiero e ai rifugi: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

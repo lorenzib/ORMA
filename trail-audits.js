@@ -95716,6 +95716,555 @@
       ],
       startPoint: { lat: 47.646717, lng: 10.970009, label: "Halbammer car park by the Unternogg forester’s house (Königsstraße)" },
       desc: "A long, quiet forest walk from Unternogg to the Niederbleick, a viewpoint over the Alpine foothills and the Wieskirche, and the Hohe Bleick, there and back. 14.6 km, about 6 h."
+    },
+    'aosta-blanchard-lago-blu': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Valle d’Aosta, Catasto Sentieri batch 2).
+      // the Valle d’Aosta regional path register (Catasto Sentieri): “Blanchard - Lago Blu”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the distance is measured too, because ORMA stops the walk at the lake shore, before the register’s end point.
+      // Commune: Ayas (no commune dog rule found online: national rule and regional law 37/2010). The register’s path 07_S63 (4.3 km, 575 m up) ends about 930 m beyond the Lago Blu, higher up path 7; ORMA stops the walk at the lake shore, where the path first reaches it (owner, 5 Dec 2026), so the distance, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the shortened line. About a quarter of the line, the last stretch to the lake, is in the ZSC/ZPS IT1204220 Ambienti glaciali del Gruppo del Monte Rosa (Ministero dell’Ambiente PCN layer); the region’s Natura 2000 measures (DGR 3061/2011) have no rule on walkers’ dogs, only on shepherd and stray dogs. No park or reserve. Roads: about 110 m of village street at Blanchard; the rest is mountain path (about 2 km, OSM sac_scale mountain_hiking, T2) and farm track. The register grades the path E. The line is OSM hiking route 7 (relation 2220273, Comune di Ayas), from the register’s start point to the lake shore. Photo: the Lago Blu, whose shore OSM places 8 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Blanchard – Beau Bois – Plan de Verraz – Lago Blu (Saint-Jacques, Val d’Ayas)",
+      distance: 6.7,
+      elevation: 487,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Blanchard to a point on path 7 about 930 m beyond the Lago Blu (4.3 km, 575 m up). ORMA stops at the lake and walks it there and back on the same path: 6.7 km with 487 m of climb, about 3 h 25, measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Blanchard, just above Saint-Jacques at the end of the Val d’Ayas road; there is parking by the houses and a drinking fountain at the start.",
+        "sequence": "Follow the yellow signs for path 7 out of Blanchard and up the farm track to the old hamlet of Beau Bois, with its sixteenth-century rascard. Above Beau Bois the path climbs through larch woods to the open meadows of Plan de Verraz, below the Monte Rosa. It carries on up the valley beside the Torrent de Verraz, past a drinking fountain, to the shore of the turquoise Lago Blu, where the walk turns back; path 7 itself goes on up the valley. Come back the same way.",
+        "switches": "Path 7 signs out of Blanchard; up the track to Beau Bois; up through the larch woods to Plan de Verraz; up beside the Torrent de Verraz to the Lago Blu; turn back at the lake, the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap waymarked hiking route along the register’s path 07_S63, cut at its start and end points",
+            "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
+            "authority": "Regione Autonoma Valle d’Aosta",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago Blu in the Val d’Ayas, where the walk turns back (Franco56 on Wikimedia Commons, CC BY-SA 4.0), 17 August 2021, 8 m from the line.",
+        route: "Official one-way walk of 3.4 km from The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts, as the Valle d’Aosta regional path register (Catasto Sentieri) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow signs for path 7 from Blanchard to the Lago Blu, as the Valle d’Aosta path register numbers it; turn back at the lake and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.6 (OSM nodes 8897509954, 1282441540).",
+        elevation: "Official one way: 4.3 km, 575 m up, E, from 1,731 m at Blanchard to 2,297 m, about 930 m beyond the Lago Blu (Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 07_S63). ORMA stops the walk at the lake shore, at about 2,210 m: there and back on the same path, 6.7 km with 487 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register), route 07_S63 “Blanchard - Lago Blu” (route sheet)",
+          "No dog rule found online for the Comune di Ayas, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "About a quarter of the line, the last stretch to the lake, is in the ZSC/ZPS IT1204220 Ambienti glaciali del Gruppo del Monte Rosa; the region’s Natura 2000 conservation measures (DGR 3061/2011) have no rule on walkers’ dogs. No park or reserve on the line (Ministero dell’Ambiente PCN layers and OSM protected areas, checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km of the walk is mountain path (T2) above Beau Bois: stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths","The upper part, from Plan de Verraz to the lake, is open and sunny: on warm days start early and carry water for your dog","In summer cows may graze on the meadows of Plan de Verraz: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Farm track and mountain path",
+      shadeDescription: "Partly shaded: more than half the walk runs through larch woods between Beau Bois and Plan de Verraz; the meadows and the last climb to the lake are in full sun.",
+      terrainDescription: "One of the best-known walks of the Val d’Ayas: an old path from the hamlets above Saint-Jacques to the Lago Blu, a small turquoise lake under the moraines of the Verra glacier, with the Monte Rosa and the Breithorn above. It passes the old wooden and stone houses of Beau Bois and the wide meadows of Plan de Verraz.",
+      waterDescription: "OSM maps a drinking fountain at Blanchard and another on the way up, past Plan de Verraz; the path follows the Torrent de Verraz for much of the climb. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Blanchard and near the cows on the meadows of Plan de Verraz.",
+      tips: "Start in the hamlet of Blanchard above Saint-Jacques: 3.4 km and about 480 m up to the Lago Blu, then the same way back, about 3 h 25 in all, measured by ORMA. The regional path register lists June to September.",
+      sourceLinks: [
+        { label: "Catasto Sentieri Valle d’Aosta: Blanchard - Lago Blu", url: "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "Regione Valle d’Aosta, DGR 3061/2011: conservation measures for the region’s Natura 2000 sites", url: "https://www.regione.vda.it/risorsenaturali/Documenti_PDF/delibera_2011_3061-testo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.86555, lng: 7.729263, label: "The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts" },
+      desc: "Path 7 from Blanchard above Saint-Jacques up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa: 6.7 km there and back with 487 m of climb, about 3 h 25."
+    },
+    'aosta-place-moulin-prarayer': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Valle d’Aosta, Catasto Sentieri batch 2).
+      // the Valle d’Aosta regional path register (Catasto Sentieri): “Place Moulin - Rifugio Prarayer”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s one-way figure.
+      // Commune: Bionaz (no commune dog rule found online: national rule and regional law 37/2010). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layer). Roads: about 100 m of the commune road at the dam; the rest is the lakeside farm track, closed to traffic (OSM highway=track, ground), with a wooden bridge. The register grades it T (tourist path). The line is OSM hiking route 11 (relation 2383952, Comune di Bionaz), which shares the track the register numbers 9 and 10, cut at the register’s start and end points.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place Moulin – Lago di Place Moulin – La Lè – Les Ley – Prarayer (Bionaz, Valpelline)",
+      distance: 9.1,
+      elevation: 34,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Place Moulin dam to the Rifugio Prarayer (4.6 km, 34 m up, 1 h 13 out and 1 h 10 back). ORMA walks it there and back on the same track: 9.1 km with 34 m of climb, about 2 h 25.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Place Moulin dam, at the end of the road up the Valpelline above Bionaz; there is a map of the lake’s paths by the car park.",
+        "sequence": "Follow the yellow signs for paths 9 and 10 and Prarayer onto the track along the lake. It runs almost level above the turquoise water of the Lago di Place Moulin, past small waterfalls coming down the slope and a few memorial plaques. Near the head of the lake it passes the wayside shrines of San Grato and San Bernardo, the chapel of La Lè and the old rascard of Novailloz, then the hamlet of Les Ley, with a drinking fountain. The track leaves the lake to the meadows of Prarayer and the Rifugio Prarayer. Come back the same way.",
+        "switches": "Paths 9 and 10 signs from the dam; along the lakeside track past the waterfalls; past the shrines and the chapel of La Lè; through Les Ley; over the meadows to Prarayer; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap waymarked hiking route along the register’s path 10_S12, cut at its start and end points",
+            "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
+            "authority": "Regione Autonoma Valle d’Aosta",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back (Francofranco56 on Wikimedia Commons, Public domain), August 2008, 7 m from the line.",
+        route: "Official one-way walk of 4.6 km from The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts, as the Valle d’Aosta regional path register (Catasto Sentieri) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow signs for paths 9 and 10 and Prarayer from the Place Moulin dam, as the Valle d’Aosta path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.8, km 4.4 (OSM nodes 4398904999, 1353685273).",
+        elevation: "Official one way: 4.6 km, 34 m up, T, from 2,011 m at the dam to 2,002 m at Prarayer, 1 h 13 out and 1 h 10 back (Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 10_S12). There and back on the same track: 9.1 km with 34 m of climb, about 2 h 25 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register), route 10_S12 “Place Moulin - Rifugio Prarayer” (route sheet)",
+          "No dog rule found online for the Comune di Bionaz, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS) and OSM protected areas: no park, reserve or Natura 2000 site on the line; Gran Paradiso National Park and Mont Avic, where dogs are banned, are in other valleys (checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The lakeside track is open to the hut’s service vehicles: keep your dog close when one passes","The reservoir’s shore is steep and its level changes: keep your dog away from the water’s edge","In summer cows may graze on the meadows of Prarayer: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Level lakeside farm track",
+      shadeDescription: "Partly shaded: about half the track runs through larch woods above the lake; the open stretches and the meadows of Prarayer are in the sun.",
+      terrainDescription: "A classic easy walk at the head of the Valpelline: the track along the Lago di Place Moulin, a long turquoise reservoir at 2,000 m under the Dent d’Hérens, to the alpine pastures and hut of Prarayer. On the way are small waterfalls, wayside shrines, the chapel of La Lè and old stone and wooden houses.",
+      waterDescription: "OSM maps drinking fountains at Les Ley and at Prarayer, and several streams and small waterfalls cross the track. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead at the dam, when vehicles pass and near the cows at Prarayer.",
+      tips: "Start at the Place Moulin dam at the end of the Valpelline road: 4.6 km almost level along the lake to Prarayer, then the same way back, about 2 h 25 in all as the regional path register gives it. The register lists June to September.",
+      sourceLinks: [
+        { label: "Catasto Sentieri Valle d’Aosta: Place Moulin - Rifugio Prarayer", url: "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.899745, lng: 7.489793, label: "The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts" },
+      desc: "The almost level track along the turquoise Lago di Place Moulin at the head of the Valpelline, past waterfalls and old hamlets, to the meadows and hut of Prarayer: 9.1 km there and back with 34 m of climb, about 2 h 25."
+    },
+    'campiglio-condino-san-lorenzo': {
+      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
+      // Madonna di Campiglio APT on Outdooractive: “San Lorenzo - Itinerari della Grande Guerra”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (4.1 km, 223 m up and down, 1:30 h, Facile); drawn 4.07 km. The board’s own line goes out and back about 75 m at km 0.93, to the First World War gun emplacement cut into the rock that the page says can be visited (side trip named by place). The page also offers an optional extension from the church on to Palazzo Rango (600 m more of climb): not on the line, not a variant of the walk (owner rule of 3 Dec). Commune: Borgo Chiese (Condino) over the whole line; Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017, read live on 6 Dec 2026), Art. 7 c.1, a lead in streets, squares and places open to public transit, and Art. 9 c.1, a lead in places meant only for walking and pedestrian transit: lead line. Protected areas (Trentino WFS): 42 of 66 line points lie in a parco fluviale of the Rete di Riserve; no park, Natura 2000 site or reserve with a dog rule of its own. Roads: no tertiary or bigger road; 1.19 km of unclassified farm lane on the way back (29%), 350 m of the Valle del Chiese cycleway at the start; the rest path and track. OSM sac_scale: about 2.3 km mountain_hiking (T2) on the path up and down: caution line. Shade 60% on OSM woods. A walk in the woods to a hilltop church with war remains along the path, not a town or history walk through a village. The page says it can be walked all year; top 635 m: a winter walk. No Stato line on the page; no snowshoes mentioned. Photo: the leaf-covered path between low stone walls above the church, Mapillary (handheld), 3 m from the line.
+      // The stored line follows the board’s own line, 97% and 99%.
+      area: "Condino – San Lorenzo (Borgo Chiese, Valle del Chiese)",
+      distance: 4.1,
+      elevation: 223,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Madonna di Campiglio APT draws it: up through the woods to the church of San Lorenzo and back by the river (4.1 km, 1:30 h), with a short side trip of about 75 m each way to the gun emplacement near km 0.9.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway just outside Condino, where there is a large car park. By bus, get off in the centre of Condino and walk about 10 minutes along the cycleway to the Bicigrill.",
+        "sequence": "Behind the Bicigrill a bridge crosses the river to the cycleway, where the walk begins. Follow the path that climbs from the cycleway: it is steep at first and easier after about ten minutes. On the way up you pass an old First World War guard post and, a short way off the path, a gun emplacement cut into the rock that you can look inside. At a junction where a stream feeds a water trough made from a tree trunk, keep left and carry on uphill; about ten minutes later you reach the church of San Lorenzo, with trenches around it. For the way back, carry on north on the path that drops down the hillside to a bridge over the Chiese. Cross it and turn south along the farm lane: in about five minutes you are back at the start.",
+        "switches": "The bridge behind the Bicigrill on to the cycleway; the path up past the war guard post; the short side trip to the gun emplacement in the rock; left at the junction with the log water trough; the church of San Lorenzo; north down the hillside path to the bridge over the Chiese; south along the farm lane back to the Bicigrill.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/808950028",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path between low stone walls in the woods above the church of San Lorenzo, on the walk (zonta72 on Mapillary, CC BY-SA 4.0), 25 October 2015, 3 m from the line.",
+        route: "Official loop of 4.1 km from The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.1 km, with 97% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "No route number on the board’s page: the signed path from the Bicigrill Condino up to the church of San Lorenzo, down to the bridge over the Chiese and back along the farm lane.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.2, km 1.4 (OSM nodes 909289489, 909289608).",
+        elevation: "Official: 4.1 km, 223 m up and down, 1:30 h, Facile, between 413 m and 635 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “San Lorenzo - Itinerari della Grande Guerra” (Outdooractive tour 808950028, with figures, directions and line)",
+          "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017), Art. 7 c.1 and Art. 9 c.1: dogs on a lead on streets, squares and places open to public transit, and in places meant only for walking and pedestrian transit",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the path is graded T2 (mountain path), steep at the start: wear proper shoes and take it slowly with your dog","The trenches and the gun emplacement are old war works with uneven ground and drops: keep your dog on a short lead there","The start is on the Valle del Chiese cycleway and the way back is on a farm lane open to local traffic: keep your dog close for bikes and cars"],
+      terrainType: "A woodland path, then a farm lane",
+      shadeDescription: "Mostly shaded in the woods on the climb and around the church; open along the farm lane by the river on the way back.",
+      terrainDescription: "A short walk for all ages in the Valle del Chiese, from the river at Condino up through the woods to the church of San Lorenzo, first mentioned in 1296 and rebuilt about 1526, with frescoes by the Baschenis, a family of travelling painters. Along the path are First World War works from the Italian front line: a guard post, a gun emplacement dug into the rock that you can step inside, and trenches around the church that you can walk through. The view from the top is wide; the board adds that the path is a favourite with photographers.",
+      waterDescription: "The page notes a stream about halfway, at the log water trough, and advises carrying a water bottle; the Bicigrill at the start has a bar. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Comune di Borgo Chiese’s animal regulation requires a lead on streets and places open to the public and on paths meant for walking. Keep it on a short lead at the trenches and the gun emplacement.",
+      tips: "Park at the Bicigrill Condino or walk 10 minutes from the bus stop in Condino: 4.1 km and 223 m of climb, about 1 h 30. Open all year, and low enough for a winter day when the path is clear of ice; a torch helps for a look inside the gun emplacement.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive)", url: "https://www.outdooractive.com/it/r/808950028" },
+        { label: "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (PDF), Art. 7 and 9", url: "https://www.comune.borgochiese.tn.it/content/download/509/6887/8/Allegato%2Balla%2Bdelibera%2B20_2017%2Bregolamento.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.93,"note":"The board’s own line goes about 75 m off the path and back to the First World War gun emplacement cut into the rock, which the page says can be visited."}],
+      startPoint: { lat: 45.877649, lng: 10.594053, label: "The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, the published start" },
+      desc: "A short woodland loop from the Bicigrill at Condino, in the Valle del Chiese, up past First World War posts and a gun emplacement in the rock to the old church of San Lorenzo, and back by the river. 4.1 km, about 1 h 30, open all year."
+    },
+    'campiglio-vallesinella-malga-brenta-bassa': {
+      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
+      // Madonna di Campiglio APT on Outdooractive: “Lower and Middle Vallesinella Falls Tour”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (6.5 km, 348 m up and down, 3:00 h, Facile); drawn 6.79 km. The line is a lollipop: the first 0.64 km from the Vallesinella car park past the Rifugio Cascate di Mezzo is walked again at the end (walkedTwice rule); at km 3.47 the board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the side trip the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”). Park: Parco Naturale Adamello Brenta over the whole line (Trentino WFS, 109 of 109 points), Art. 28 c.6 c: dogs always on a lead anywhere in the park; also ZSC IT3120177 Dolomiti di Brenta: the park’s lead rule covers it. Commune: Tre Ville; the park’s rule covers the whole walk. Roads: no tertiary or bigger road; 210 m of service road at the Vallesinella car park and 200 m of unclassified road at Prà della Casa (6%); the rest forest track (4.65 km) and path. OSM sac_scale: about 1 km mountain_hiking (T2) on the paths by the falls: caution line. Shade 84% on OSM woods. Access: the Vallesinella road has summer traffic limits and a shuttle bus from Madonna di Campiglio (late June to early September), as the page says. Not the Upper Falls tour (51359434, 6% shared). Top 1,525 m and the board’s months June to September: not a winter walk. No Stato line; no snowshoes mentioned. Photo: the Rifugio Cascate di Mezzo below the Middle Falls, Mapillary (handheld, August), 15 m from the line.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Vallesinella – Malga Fratte – Malga Brenta Bassa (Madonna di Campiglio, Adamello Brenta park)",
+      distance: 6.5,
+      elevation: 348,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as Madonna di Campiglio APT draws it: from the Vallesinella car park past the Middle Falls, round by the Lower Falls, Prà della Casa and Malga Brenta Bassa, and back the same way from the Middle Falls (6.5 km, 3:00 h), with a short side trip into the gorge.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Madonna di Campiglio follow the signs for Campiglio sud and drive on from Palù up the Vallesinella road to the car park by the Rifugio Vallesinella (paid, limited places), minding the summer traffic hours; from late June to early September a shuttle bus runs from Madonna di Campiglio.",
+        "sequence": "From the Vallesinella car park walk down to the Middle Vallesinella Falls (Cascate di Mezzo) and the rifugio below them, then on to the Lower Falls (Cascate di Sotto). Carry on along the forest track towards Malga Fratte and then to the Prà della Casa area, where the track meets the road up from Sant’Antonio di Mavignola. By the Piazzale de le Bore car park the page suggests a short detour into the gorge, following the signs. Then follow the track up the Val Brenta to Malga Brenta Bassa, a good place for a picnic on the grass, and from there climb back to the Middle Falls and up to the car park.",
+        "switches": "The Vallesinella car park; down to the Middle Falls and the Rifugio Cascate di Mezzo; the Lower Falls; the forest track past Malga Fratte to Prà della Casa; the short detour into the gorge by the Piazzale de le Bore; up the Val Brenta to Malga Brenta Bassa; back up to the Middle Falls and the car park.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/51385799",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk (paracetamolo on Mapillary, CC BY-SA 4.0), 10 August 2020, 15 m from the line.",
+        route: "Official loop of 6.5 km from The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Vallesinella car park down past the Middle and Lower Falls, the forest track by Malga Fratte to Prà della Casa, SAT path 323 up the Val Brenta to Malga Brenta Bassa, and back up to the Middle Falls and the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km, 348 m up and down, 3:00 h, Facile, between 1,179 m and 1,525 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Lower and Middle Vallesinella Falls Tour” (Outdooractive tour 51385799, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Tre Ville: the park’s lead rule covers the whole walk",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1 km of the paths by the falls is graded T2 (mountain path): wear proper shoes and keep your dog on a short lead near the drops by the water","The Vallesinella car park, the stretch at Prà della Casa and the Piazzale de le Bore car park have cars in summer: keep your dog close there","The waterfalls and the gorge are busy in summer and the rocks by the water are wet and slippery: keep your dog away from the edges"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Shaded almost all the way in the spruce woods of the Vallesinella and the Val Brenta; open at the meadows of Malga Brenta Bassa.",
+      terrainDescription: "A gentle walk for families in the Vallesinella, the valley of waterfalls in the Adamello Brenta park below the Brenta Dolomites, suggested by the board for a day of uncertain weather when it is better not to go high. It leads, without much effort, to the Middle and Lower Vallesinella Falls, then down forest tracks through the woods to Malga Fratte and on up the Val Brenta to the meadows of Malga Brenta Bassa, an ideal place for a picnic and games on the grass. A short detour looks into the gorge.",
+      waterDescription: "The Rifugio Vallesinella at the start and the Rifugio Cascate di Mezzo by the Middle Falls serve food and drink; the page lists no fountain. Bring water and a bowl for your dog, and keep it out of the fast water by the falls.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park. Keep it on a short lead by the waterfalls and the gorge.",
+      tips: "Check the Vallesinella summer traffic hours, or take the shuttle bus from Madonna di Campiglio (late June to early September): 6.5 km and 348 m of climb, about 3 h. From June to September; good on a cloudy day, when the peaks are hidden.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive)", url: "https://www.outdooractive.com/it/r/51385799" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.47,"note":"The board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the detour the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”)."}],
+      walkedTwice: [
+        { from: 0, to: 0.64, note: "The Vallesinella car park down past the Rifugio Cascate di Mezzo on the way out, as the board’s line goes." },
+        { from: 6.15, to: 6.79, note: "The same stretch back up from the Middle Falls to the car park (“risalire verso il punto di partenza”)." }
+      ],
+      startPoint: { lat: 46.206528, lng: 10.851668, label: "The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, the published start" },
+      desc: "A woodland loop from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella Falls and down to Malga Fratte, up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls. 6.5 km, about 3 h, June to September."
+    },
+    'fassa-sat-alba-rifugio-contrin': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Canazei (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 20 m of village street at Alba; the rest is gravel forest track (about 3.9 km) and path (about 0.7 km), OSM sac_scale hiking (T1). The register grades the path E. The line is OSM hiking route 602 (relation 7103863, reg_ref E602), 4.69 km against the register’s 4.74 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 33% on OSM woods. Photo: the Rifugio Contrin, 27 m from the line’s end.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alba – Val de Contrin – Rifugio Contrin (Canazei, Val di Fassa)",
+      distance: 9.5,
+      elevation: 486,
+      hours: '3.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, from Alba to the Rifugio Contrin (4.7 km, grade E), with no climb or time. ORMA walks it there and back on the same track: 9.5 km with 486 m of climb, about 3 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Ciampac cable car in Alba, the hamlet just above Canazei on the road to the Passo Fedaia.",
+        "sequence": "Follow the red and white signs for SAT path 602 and the Rifugio Contrin past the cable-car station and up the forest track into the woods. The track climbs in wide bends beside the Ruf de Contrin stream, then levels out into the open Val de Contrin, with the walls of the Marmolada group ahead. Past a drinking fountain it climbs the last meadows to the Rifugio Contrin, the hut of the Italian Alpini at 2,016 m, with its chapel. Come back the same way.",
+        "switches": "SAT 602 signs from the Ciampac car park; up the forest track beside the Ruf de Contrin; into the open Val de Contrin; up the last meadows to the Rifugio Contrin; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 602 (relation 7103863, reg_ref E602), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Contrin, the Alpini hut where the walk turns back (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 10 September 2011, 27 m from the line.",
+        route: "Official one-way walk of 4.7 km from The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 602 and the Rifugio Contrin from Alba, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.6, km 4.4 (OSM nodes 5919337867, 5919337866).",
+        elevation: "Official one way: 4.7 km, grade E, from the Ciampac car park at Alba (about 1,500 m) to the Rifugio Contrin (2,016 m) (SAT, Catasto dei sentieri al 30.11.2025, path E602). There and back on the same track: 9.5 km with 486 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E602 “Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin”",
+          "No dog rule found online for the Comune di Canazei, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest track is used by the hut’s service vehicles: keep your dog close when one passes","The upper Val de Contrin is open and sunny: on warm days start early and carry water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "About a third shaded: the lower track climbs through spruce and larch woods; the Val de Contrin and the hut are in full sun.",
+      terrainDescription: "The classic way up the Val de Contrin from Canazei: a wide old track through the woods and then up an open alpine valley to the Rifugio Contrin, the hut of the Italian Alpini under the south walls of the Marmolada group, with its small chapel and the meadows around it.",
+      waterDescription: "OSM maps a drinking fountain on the track below the hut and another at the Rifugio Contrin; the Ruf de Contrin runs beside the track for much of the climb. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead at the car park, when vehicles pass and near the cows and the hut.",
+      tips: "Start at the Ciampac cable-car car park in Alba di Canazei: 4.7 km and about 490 m up to the Rifugio Contrin, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E602 Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.457227, lng: 11.787821, label: "The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts" },
+      desc: "SAT path 602 from Alba di Canazei up the forest track and the open Val de Contrin to the Rifugio Contrin under the Marmolada: 9.5 km there and back with 486 m of climb, about 3 h 45."
+    },
+    'fassa-sat-vigo-ciampedie': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Vigo di Fassa / Vich – Rifugio Ciampedìe”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: San Giovanni di Fassa / Sèn Jan (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 890 m of quiet village lanes and service roads above Vigo (Strada de Sènt’Uiana, Strada de Piz), about a third of the walk; no main road. The rest is mountain path, about 1.8 km OSM sac_scale mountain_hiking (T2). The register grades the path E. The line is OSM hiking route 544 (relation 3267400, reg_ref E544), 2.76 km against the register’s 2.84 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 36% on OSM woods. Photo: the meadow and path at Ciampedìe under the Catinaccio, 35 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vigo di Fassa – Ruf de Pantl – Ciampedìe (San Giovanni di Fassa, Val di Fassa)",
+      distance: 5.7,
+      elevation: 578,
+      hours: '3.80',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, from Vigo di Fassa to the Rifugio Ciampedìe (2.8 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.7 km with 578 m of climb, about 3 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Vigo di Fassa, by the tourist office and the old town hall; there are car parks just above the centre and a drinking fountain at the start.",
+        "sequence": "Follow the red and white signs for SAT path 544 and Ciampedìe up the lanes above the village, past the last houses, with a drinking fountain on the way. Above the houses the path climbs steeply through the woods, crossing the Ruf de Pantl stream, under the cable car. It comes out on the meadows of Ciampedìe at about 2,000 m, past the huts Baita Checco and La Zondra to the Rifugio Ciampedìe, under the towers of the Catinaccio (Rosengarten). Come back the same way.",
+        "switches": "SAT 544 signs from the centre of Vigo; up the lanes past the last houses; up the steep path through the woods over the Ruf de Pantl; onto the meadows of Ciampedìe to the Rifugio Ciampedìe; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 544 (relation 3267400, reg_ref E544), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadows of Ciampedìe under the Catinaccio, where the walk turns back (Adert on Wikimedia Commons, CC BY-SA 4.0), 13 August 2017, 35 m from the line.",
+        route: "Official one-way walk of 2.8 km from The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 544 and Ciampedìe from Vigo di Fassa, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 2405075281, 294112535, 453286412, 3674417525).",
+        elevation: "Official one way: 2.8 km, grade E, from Vigo di Fassa (about 1,400 m) to the Rifugio Ciampedìe (1,998 m) (SAT, Catasto dei sentieri al 30.11.2025, path E544). There and back on the same path: 5.7 km with 578 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E544 “Vigo di Fassa / Vich – Rifugio Ciampedìe”",
+          "No dog rule found online for the Comune di San Giovanni di Fassa / Sèn Jan, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the walk is a steep mountain path (T2) through the woods: rocky and steep in places, take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down","Ciampedìe is busy in summer, with the cable car, a children’s park and three huts: keep your dog on a lead on the plateau","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Village lanes and steep mountain path",
+      shadeDescription: "About a third shaded: the steep path climbs through spruce woods; the lanes in Vigo and the meadows of Ciampedìe are in the sun.",
+      terrainDescription: "The old walkers’ way from Vigo di Fassa up to Ciampedìe, the wide meadow terrace under the west face of the Catinaccio (Rosengarten) that most people reach by cable car: a short, steep climb through the woods to one of the classic views of the Fassa Dolomites, with three huts on the plateau.",
+      waterDescription: "OSM maps a drinking fountain at the start in Vigo and another on the lanes above the village; the path crosses the Ruf de Pantl in the woods, and the huts at Ciampedìe have water. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Vigo and on the busy plateau of Ciampedìe.",
+      tips: "Start in the centre of Vigo di Fassa: 2.8 km and about 580 m up to Ciampedìe, then the same way back, about 3 h 45 in all, measured by ORMA. The path is steep: the cable car from Vigo reaches Ciampedìe too, if your dog would rather ride down.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E544 Vigo di Fassa / Vich – Rifugio Ciampedìe", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.420341, lng: 11.67333, label: "The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts" },
+      desc: "SAT path 544 from the centre of Vigo di Fassa, steeply up through the woods to the meadows and huts of Ciampedìe under the Catinaccio: 5.7 km there and back with 578 m of climb, about 3 h 45."
+    },
+    'fiemme-sat-lavaze-pala-di-santa': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo di Lavazè – Pala di Santa”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Ville di Fiemme (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 40 m of service road at the pass; the rest is forest track (about 1.1 km) and mountain path (about 2.5 km). OSM gives the path no sac_scale; the register grades it E, and the last stretch to the summit is open and stony, so it carries the T2 caution. The line is OSM hiking route 574 (relation 7208037, reg_ref E574), 3.62 km against the register’s 3.72 km, drawn from the pass. The SAT register gives no climb or time: the climb is the summit (2,493 m) above the pass (1,807 m), 686 m, because the EU-DEM 25 m profile rounds off the summit (619 m), and the time is DIN 33466 on it. Shade 27% on OSM woods. Photo: the view from the summit of the Pala di Santa, 21 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo di Lavazè – Baito dei Bissi – Pala di Santa (Ville di Fiemme, Val di Fiemme)",
+      distance: 7.4,
+      elevation: 686,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between the Passo di Lavazè and the Pala di Santa (3.7 km, grade E), with no climb or time. ORMA walks it from the pass to the summit and back on the same path: 7.4 km with 686 m of climb, about 4 h 35, the climb taken from the heights of the pass and the summit and the time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo di Lavazè (1,807 m), on the road between the Val di Fiemme and the Val d’Ega; there are car parks and a drinking fountain at the pass, by the small Lago di Lavazè.",
+        "sequence": "Follow the red and white signs for SAT path 574 and the Pala di Santa east from the pass, up the forest track through the spruce woods, past the water tanks of the Busa della Neve and a drinking fountain. Above the trees the path climbs the open slopes to the Baito dei Bissi, a small shepherds’ hut at 2,220 m, and then up the grassy ridge to the summit of the Pala di Santa (2,493 m), with the Latemar, the Val di Fiemme and the Lagorai all round. Come back the same way.",
+        "switches": "SAT 574 signs east from the Passo di Lavazè; up the forest track past the Busa della Neve; out of the trees to the Baito dei Bissi; up the grassy ridge to the summit of the Pala di Santa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 574 (relation 7208037, reg_ref E574), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 31 July 2007, 21 m from the line.",
+        route: "Official one-way walk of 3.7 km from The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 574 and the Pala di Santa from the Passo di Lavazè, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 4630769527, 5051805023).",
+        elevation: "Official one way: 3.7 km, grade E, from the Passo di Lavazè (1,807 m) to the summit of the Pala di Santa (2,493 m) (SAT, Catasto dei sentieri al 30.11.2025, path E574). There and back on the same path: 7.4 km with 686 m of climb in all, the height of the summit above the pass (the EU-DEM 25 m model rounds off the summit and reads 619 m), about 4 h 35 by DIN 33466."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E574 “Passo di Lavazè – Pala di Santa”",
+          "No dog rule found online for the Comune di Ville di Fiemme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path above the trees, from the Baito dei Bissi to the summit, is an open, stony mountain path (T2): steep in places, take it slowly with old dogs or dogs not used to mountain paths","The ridge is exposed to sun, wind and storms: on warm days start early, carry water for your dog, and turn back if a storm builds","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Forest track and open mountain path",
+      shadeDescription: "About a quarter shaded: the forest track above the pass runs through spruce woods; the open slopes and the summit ridge are in full sun.",
+      terrainDescription: "A grassy summit at the end of the Lagorai’s western spur, the Pala di Santa is one of the great viewpoints over the Val di Fiemme: from the top the Latemar, the Pale di San Martino, the Lagorai and on a clear day the Adamello and the Ortles are in sight. The way up from the Passo di Lavazè is short and steady, through woods and over open pasture.",
+      waterDescription: "OSM maps drinking fountains at the Passo di Lavazè and on the forest track about 1.6 km from the pass; above the trees there is no water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead at the pass and near the cows on the open slopes.",
+      tips: "Start at the Passo di Lavazè: 3.7 km and about 690 m up to the summit of the Pala di Santa, then the same way back, about 4 h 35 in all, measured by ORMA. Fill your dog’s bottle at the fountain on the forest track: there is none above the trees.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E574 Passo di Lavazè – Pala di Santa", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.354669, lng: 11.492736, label: "The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts" },
+      desc: "SAT path 574 from the Passo di Lavazè through the woods and up the open ridge past the Baito dei Bissi to the summit of the Pala di Santa, one of the great viewpoints over the Val di Fiemme: 7.4 km there and back with 686 m of climb, about 4 h 35."
+    },
+    'fassa-sat-canazei-passo-sella': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Coi – Canazei – Colombela – Rifugio Carlo Valentini”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Canazei (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 400 m of streets in Canazei (Strèda dò Ruf de Antermont), including about 80 m of the main street (Strèda Dolomites); the rest is old cobbled track, forest track and path, OSM sac_scale hiking (T1). The register grades the path E. The line is OSM hiking route 655 (relation 7302362, reg_ref E655), 6.21 km against the register’s 6.28 km, drawn from Canazei. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 19% on OSM woods. Photo: the Marmolada from the slopes below the Passo Sella in June, 31 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Canazei – Val de Antermont – Pradel – Passo Sella – Rifugio Carlo Valentini (Canazei, Val di Fassa)",
+      distance: 12.6,
+      elevation: 742,
+      hours: '5.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Canazei and the Rifugio Carlo Valentini at the Passo Sella (6.3 km, grade E), with no climb or time. ORMA walks it from Canazei to the pass and back on the same path: 12.6 km with 742 m of climb, about 5 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Canazei, by the church of San Floriano and the old wooden houses; there are car parks along the street to the north.",
+        "sequence": "Follow the red and white signs for SAT path 655 and the Passo Sella up the Strèda dò Ruf de Antermont, out of the village into the Val de Antermont. Beside the stream the path passes the waterfall of the Rio Antermont, which falls over columns of basalt. The track climbs on through the woods and then over the open meadows of Pradel, on an old cobbled track, with the Sella group to the right and the Marmolada behind. It ends at the Rifugio Carlo Valentini at the Passo Sella (2,218 m), under the Sassolungo, by the pass road. Come back the same way.",
+        "switches": "SAT 655 signs from the church in Canazei; up the Strèda dò Ruf de Antermont into the Val de Antermont; past the basalt waterfall; up the old cobbled track over the meadows of Pradel; to the Rifugio Valentini at the Passo Sella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 655 (relation 7302362, reg_ref E655), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei (Domthor on Wikimedia Commons, CC BY-SA 4.0), 10 June 2018, 31 m from the line.",
+        route: "Official one-way walk of 6.3 km from The church of San Floriano in the centre of Canazei, where SAT path 655 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 12.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 655 and the Passo Sella from the centre of Canazei, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.1, km 0.2, km 0.9 (OSM nodes 7810377008, 13072004401, 13072004102, 13072003102).",
+        elevation: "Official one way: 6.3 km, grade E, from Canazei (about 1,460 m) to the Rifugio Carlo Valentini at the Passo Sella (2,218 m) (SAT, Catasto dei sentieri al 30.11.2025, path E655). There and back on the same path: 12.6 km with 742 m of climb in all, about 5 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E655 “Coi – Canazei – Colombela – Rifugio Carlo Valentini”",
+          "No dog rule found online for the Comune di Canazei, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is a long walk, 12.6 km with about 740 m of climb: only for fit dogs used to long mountain days; carry food and plenty of water","The meadows of Pradel and the pass are open and sunny, and they are ski slopes in winter: on warm days start early","The walk ends at the Passo Sella by the pass road, which is busy in summer: keep your dog on a lead at the hut and the road","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Old cobbled track, forest track and path",
+      shadeDescription: "Mostly in the sun: only about a fifth of the walk is in the woods of the Val de Antermont; the meadows of Pradel and the pass are open.",
+      terrainDescription: "The old way from Canazei up to the Passo Sella: up the Val de Antermont, past the waterfall of the Rio Antermont over a rare wall of columnar basalt, and over the wide meadows of Pradel on an old cobbled track, between the Sella group and the Sassolungo, with the Marmolada glacier behind all the way.",
+      waterDescription: "OSM maps a drinking fountain on the track about halfway up, below Pradel; the Ruf de Antermont runs beside the lower part, and the Rifugio Valentini at the pass has water. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Canazei, near the cows on the meadows and at the Passo Sella, where the pass road is busy.",
+      tips: "Start at the church of San Floriano in Canazei: 6.3 km and about 740 m up to the Rifugio Valentini at the Passo Sella, then the same way back, about 5 h 30 in all, measured by ORMA. A long day: start early.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E655 Coi – Canazei – Colombela – Rifugio Carlo Valentini", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
+      desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
     }
   };
 
