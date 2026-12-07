@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "misurina-cai-115-rifugio-fonda-savio",
   "name": "Rifugio Fonda Savio in the Cadini di Misurina",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T19:33:21.661Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T22:44:19.849Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 306788,
+  "packageBytes": 306886,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58107,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 508,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Rifugio Fonda Savio in the Cadini di Misurina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 851,
-      "sha256": "5d1aaf5d8e3bc03945088efdc52d5eeb6076dedbcca1b5a9be6d3cbe14dbca37"
+      "bytes": 949,
+      "sha256": "abf17222f4d7942c30733e7753d8ce7191f5c1bb5227af3f5b5eed16526262a5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Fonda Savio in the Cadini di Misurina safety information",
       "url": "safety.json",
       "bytes": 2924,
-      "sha256": "659205593376ab9273478378c0cd33ea437a778fe6755dedd4d22478e283a5e8"
+      "sha256": "6a31c53f64ed480fbb97e74a46d6a0f752e3a5e98aea664f3eb250ccb668e22e"
     }
   ]
 }

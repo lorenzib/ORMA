@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pecol-cai-556-rifugio-coldai",
   "name": "Rifugio Coldai under the Civetta from Pecol",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T19:28:48.164Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T22:39:01.812Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 536291,
+  "packageBytes": 536340,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.38958,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.2,
     "ascentM": 735,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Rifugio Coldai under the Civetta from Pecol stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "c01d81459989a095746cb77ba8449741113bb125d63ffdef014ba5faced30d5b"
+      "bytes": 941,
+      "sha256": "7a873795a222bd90d22c4de0ea29e40b45bd3d345e89ce37ff5f256027f53957"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Coldai under the Civetta from Pecol safety information",
       "url": "safety.json",
       "bytes": 3720,
-      "sha256": "f6e19e012dc806ab0cf36e228360d3f83ad5acf47f3e88679e4e81718ebe2fbd"
+      "sha256": "569cd40fc43cbc35130714bb8f305627b265e1d3f40525e579fb44557e2d4a5f"
     }
   ]
 }
