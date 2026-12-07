@@ -6633,6 +6633,22 @@
       "quote": "Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma · Zona Val Cavallina · Difficoltà E: Escursionistico · Tempi Andata 1:10 Ritorno 1:00 · Dislivelli Salita ca. 500 m Discesa ca. 80 m · Lunghezza circa 2300 metri",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "url": "https://www.outdooractive.com/it/route/805170044/",
+      "publisher": "Dolomiti Superski, the Dolomites lift and tourism consortium, tour “Pecol – Lago e Rifugio Coldai” (published on outdooractive.com and dolomitisuperski.com)",
+      "name": "Pecol Vecchio → Rifugio Coldai",
+      "quote": "strada sterrata che sale da Palafavera in direzione di Casera Pioda (segnavia n.556) · Sulla destra della casera (mt. 1.816) si imbocca il sentiero che salendo a tornanti porta al Rifugio Coldai (mt.2.132)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia",
+      "publisher": "IDM Südtirol – Alto Adige, the official South Tyrol tourism site (suedtirol.info), page “Rifugio Fonda Savio”",
+      "name": "Pian dei Spiriti (Misurina) → Rifugio Fonda Savio",
+      "quote": "Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T20:00:00.000Z"
     }
   }
 }
