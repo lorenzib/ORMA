@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:22:51.950Z",
+  "generatedAt": "2026-12-07T17:18:47.168Z",
   "regions": {
     "dolomites": {
       "trailCount": 473,
@@ -800,8 +800,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 54,
-      "trails": "data/regions/tyrol-trails.js?v=8d0b578ed388",
+      "trailCount": 55,
+      "trails": "data/regions/tyrol-trails.js?v=e13b8a564821",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -856,7 +856,8 @@
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
         "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
-        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf"
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
+        "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=650d932515eb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1718,6 +1719,7 @@
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "katschberg-herzerlweg": "tyrol",
+    "osttirol-waldpfad-lavant": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2624,6 +2626,7 @@
     "fassa-sat-vigo-ciampedie": "ciampedie-vigo-di-fassa",
     "fiemme-sat-lavaze-pala-di-santa": "pala-di-santa-passo-di-lavaze",
     "fassa-sat-canazei-passo-sella": "passo-sella-rifugio-valentini-canazei",
+    "osttirol-waldpfad-lavant": "waldpfad-lavant",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3459,6 +3462,7 @@
     "ciampedie-vigo-di-fassa": "fassa-sat-vigo-ciampedie",
     "pala-di-santa-passo-di-lavaze": "fiemme-sat-lavaze-pala-di-santa",
     "passo-sella-rifugio-valentini-canazei": "fassa-sat-canazei-passo-sella",
+    "waldpfad-lavant": "osttirol-waldpfad-lavant",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -518,6 +518,7 @@
     'osttirol-spazierweg-nikolauskirche': "St. Nikolaus church walk, Matrei",
     'osttirol-themenweg-kreuzweg-virgen': "Kreuzweg to Maria Schnee, Virgen",
     'osttirol-tristachersee-runde': "Round the Tristacher See",
+    'osttirol-waldpfad-lavant': "Lavant forest trail to the Frauenbach waterfall",
     'osttirol-wassererlebnisweg-st-jakob-i-d': "Water trail, St. Jakob in Defereggen",
     'osttirol-weg-der-sinne-virgen': "Weg der Sinne, Virgen",
     'paganella-andalo-tana-ermellino': "Andalo – Tana dell’Ermellino",

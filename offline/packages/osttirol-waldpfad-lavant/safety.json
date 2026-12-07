@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-waldpfad-lavant",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 65,
+    "highestPointM": 740,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.791056,
+    "lng": 12.862089,
+    "label": "Wacht, Lavant"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest is a military training area and is open only at certain times: ask the Osttirol tourist office (+43 50 212 212) before you go, and follow any closure signs.",
+    "The path to the waterfall platform is narrower and has a few steps; in winter it and the platform can be icy: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lavant forest trail to the Frauenbach waterfall": "Sentiero nel bosco di Lavant alla cascata del Frauenbach",
+    "Wacht, Lavant": "Wacht, frazione di Lavant",
+    "The forest is a military training area and is open only at certain times: ask the Osttirol tourist office (+43 50 212 212) before you go, and follow any closure signs.": "Il bosco è un’area di esercitazioni militari ed è aperto solo in certi orari: prima di partire chiedi all’ufficio turistico dell’Osttirol (+43 50 212 212) e rispetta i cartelli di chiusura.",
+    "The path to the waterfall platform is narrower and has a few steps; in winter it and the platform can be icy: keep your dog close there.": "Il sentiero per la piattaforma della cascata è più stretto e ha qualche gradino; d’inverno sentiero e piattaforma possono essere ghiacciati: tieni il cane vicino."
+  }
+}
