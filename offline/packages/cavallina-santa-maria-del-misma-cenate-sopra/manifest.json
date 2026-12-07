@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cavallina-santa-maria-del-misma-cenate-sopra",
   "name": "Santa Maria del Misma from Sant’Ambrogio",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:59:59.164Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T22:03:42.317Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 558881,
+  "packageBytes": 558927,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71318,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.4,
     "ascentM": 580,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Santa Maria del Misma from Sant’Ambrogio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 841,
-      "sha256": "ab885892836c03e01a5d9d728889036da136091604671afd8d7b5900e5d90a70"
+      "bytes": 887,
+      "sha256": "def40f642ae0736dbcbeb21f5d40430724331a44add5ef17c3dcce0a8937f3b6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Maria del Misma from Sant’Ambrogio safety information",
       "url": "safety.json",
       "bytes": 2826,
-      "sha256": "8eaceb47e35ff1489c8530db32187e6415a54305b3823592dcec10ed24320cc9"
+      "sha256": "4e41c0370661ae4f3a8be7bfc8358f65f31cdaaa46b4303456e9d9ce62193473"
     }
   ]
 }

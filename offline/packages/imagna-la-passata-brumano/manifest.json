@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "imagna-la-passata-brumano",
   "name": "La Passata from Brumano",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:57:06.723Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T21:57:17.391Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 992485,
+  "packageBytes": 992534,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83428,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.3,
     "ascentM": 715,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "La Passata from Brumano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "635d0f87f1022b69d019703e8a9fbc533645b48350a4e108e151d1e4aac37fbe"
+      "bytes": 935,
+      "sha256": "a00ebf53e963bf78a198ce3e79be5e88290affe8e6e7081cda47c1a8c91da31e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Passata from Brumano safety information",
       "url": "safety.json",
       "bytes": 2608,
-      "sha256": "72120e06db533b2f5c50cd23d3e6167ee928ce30002d85d168540875283edb60"
+      "sha256": "be7998c29d5a325d960c3ee0abad497ad31a0afd7c1cc27175c036b9c4f154c5"
     }
   ]
 }

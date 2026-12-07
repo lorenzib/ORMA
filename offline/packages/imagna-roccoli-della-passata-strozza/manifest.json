@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "imagna-roccoli-della-passata-strozza",
   "name": "Roccoli della Passata from Strozza",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:58:56.263Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T22:02:05.336Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 446320,
+  "packageBytes": 446420,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7726,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.4,
     "ascentM": 610,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Roccoli della Passata from Strozza stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "1e425b660cbbb98f0ae1b55679351cb2b38d873b3007af0edb208e5ba63c2afd"
+      "bytes": 979,
+      "sha256": "ac2fcd33aa3083f7e19e89a15586c2bb510018f366cc35f5e7f5a310da0f2f5c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Roccoli della Passata from Strozza safety information",
       "url": "safety.json",
       "bytes": 2637,
-      "sha256": "ef343ef3434b164bec1bc73aa4349841c391b4341054bbe375ba26e1016059a7"
+      "sha256": "dbce6688ea9ed1ebae2c3852e48e6431fe86349822ca9a1eaa4f6cb08ef96c81"
     }
   ]
 }

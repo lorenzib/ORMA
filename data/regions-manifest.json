@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:22:04.971Z",
+  "generatedAt": "2026-12-07T22:03:46.329Z",
   "regions": {
     "dolomites": {
       "trailCount": 479,
@@ -609,8 +609,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 42,
-      "trails": "data/regions/lombardy-trails.js?v=ec0997fddbc9",
+      "trailCount": 45,
+      "trails": "data/regions/lombardy-trails.js?v=c4216e1e32bb",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -651,9 +651,12 @@
         "orobie-rifugio-gherardi-regadur-pizzino": "data/trail-details/orobie-rifugio-gherardi-regadur-pizzino.js?v=dd448fbce43a",
         "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=2f0b3bee9c51",
         "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=cd339427d42c",
-        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=554b673bc7cc",
+        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=347095787ec3",
         "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=d373e7eba38d",
-        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=1673eed12d38"
+        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=8b6de1f93c39",
+        "imagna-la-passata-brumano": "data/trail-details/imagna-la-passata-brumano.js?v=6548c7feea93",
+        "imagna-roccoli-della-passata-strozza": "data/trail-details/imagna-roccoli-della-passata-strozza.js?v=f3c00febe109",
+        "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1594,6 +1597,9 @@
     "brembana-monte-molinasco-san-pellegrino": "lombardy",
     "taleggio-avolasio-piani-artavaggio": "lombardy",
     "orobie-baita-camplano-colle-zambla": "lombardy",
+    "imagna-la-passata-brumano": "lombardy",
+    "imagna-roccoli-della-passata-strozza": "lombardy",
+    "cavallina-santa-maria-del-misma-cenate-sopra": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2681,6 +2687,9 @@
     "osttirol-karlsbader-huette-normalweg": "dolomiten-karlsbaderhuette-ueber-normalweg",
     "cadore-zoppe-cai-471-rifugio-venezia": "rifugio-venezia-pelmo-zoppe-di-cadore",
     "val-corpassa-cai-555-rifugio-vazzoler": "rifugio-vazzoler-capanna-trieste-val-corpassa",
+    "imagna-la-passata-brumano": "la-passata-brumano",
+    "imagna-roccoli-della-passata-strozza": "roccoli-della-passata-strozza",
+    "cavallina-santa-maria-del-misma-cenate-sopra": "santa-maria-del-misma-sant-ambrogio",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3535,6 +3544,9 @@
     "dolomiten-karlsbaderhuette-ueber-normalweg": "osttirol-karlsbader-huette-normalweg",
     "rifugio-venezia-pelmo-zoppe-di-cadore": "cadore-zoppe-cai-471-rifugio-venezia",
     "rifugio-vazzoler-capanna-trieste-val-corpassa": "val-corpassa-cai-555-rifugio-vazzoler",
+    "la-passata-brumano": "imagna-la-passata-brumano",
+    "roccoli-della-passata-strozza": "imagna-roccoli-della-passata-strozza",
+    "santa-maria-del-misma-sant-ambrogio": "cavallina-santa-maria-del-misma-cenate-sopra",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
