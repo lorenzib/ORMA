@@ -642,8 +642,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 852 and 850 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Venezia under the Pelmo from Zoppè di Cadore and
     // the Rifugio Vazzoler in the Val Corpassa.
-    expect(catalogue).toHaveLength(852);
-    expect(currentSiteTrails(catalogue)).toHaveLength(850);
+    // Then 855 and 853 with three walks in the Bergamo Prealps from the CAI
+    // Bergamo path register: La Passata from Brumano, the Roccoli della
+    // Passata from Strozza and Santa Maria del Misma from Sant’Ambrogio.
+    expect(catalogue).toHaveLength(855);
+    expect(currentSiteTrails(catalogue)).toHaveLength(853);
   });
 
   test('requires the artwork the public trail page needs',()=>{

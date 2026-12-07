@@ -6609,6 +6609,30 @@
       "quote": "Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "imagna-la-passata-brumano": {
+      "url": "https://caibergamo.it/geoportale/sentieri/576",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 576: Brumano - Passo La Porta - La Passata",
+      "quote": "Sentiero 576: Brumano - Passo La Porta - La Passata · Zona Valle Imagna · Difficoltà E: Escursionistico · Tempi Andata 1:20 Ritorno 1:00 · Dislivelli Salita ca. 520 m Discesa ca. 195 m · Lunghezza circa 3750 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "url": "https://caibergamo.it/geoportale/sentieri/584",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 584: Strozza - Roccoli della Passata",
+      "quote": "Sentiero 584: Strozza - Roccoli della Passata · Zona Valle Imagna · Difficoltà E: Escursionistico · Tempi Andata 1:40 Ritorno 1:00 · Dislivelli Salita ca. 490 m Discesa ca. 120 m · Lunghezza circa 2400 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "url": "https://caibergamo.it/geoportale/sentieri/607",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma",
+      "quote": "Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma · Zona Val Cavallina · Difficoltà E: Escursionistico · Tempi Andata 1:10 Ritorno 1:00 · Dislivelli Salita ca. 500 m Discesa ca. 80 m · Lunghezza circa 2300 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
     }
   }
 }

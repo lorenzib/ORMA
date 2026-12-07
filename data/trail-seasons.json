@@ -1522,6 +1522,18 @@
         "highPoint": 506
       }
     },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "highPoint": 796,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 796
+      }
+    },
     "cembra-castello-segonzano": {
       "highPoint": 665,
       "recommended": {
@@ -4306,6 +4318,30 @@
           "url": "https://www.outdooractive.com/it/r/800338114",
           "accessedAt": "2026-12-07"
         }
+      }
+    },
+    "imagna-la-passata-brumano": {
+      "highPoint": 1224,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1224
+      }
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "highPoint": 706,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 706
       }
     },
     "interlaken-axalp-woodcarvers-trail": {

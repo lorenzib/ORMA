@@ -495,6 +495,12 @@
       ],
       "highPoint": 506
     },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 796
+    },
     "cembra-castello-segonzano": {
       "regions": [
         "IT-32-TN-15"
@@ -1253,6 +1259,18 @@
         "AT-07-04-01"
       ],
       "highPoint": 838
+    },
+    "imagna-la-passata-brumano": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1224
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 706
     },
     "iseo-colmi": {
       "regions": [
