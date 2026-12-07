@@ -15,12 +15,15 @@ Writes:
            paw inside the 66 dp safe circle), monochrome layer for themed
            icons, launch screens
   Web      apple-touch-icon (opaque, square), favicons, manifest icons
-           ("any" with rounded corners, "maskable" full-bleed)
+           ("any" with rounded corners, "maskable" full-bleed), and logo.svg,
+           the rounded tile in the site's top bar and, faded, in its footer
 
 Run from the repository root after changing the logo:
     python3 scripts/build-app-icons.py
 Needs Pillow and numpy. The outputs are committed, so app builds never run it.
 """
+import base64
+import io
 import os
 import sys
 import numpy as np
@@ -118,6 +121,23 @@ def splash(master, width, height, share):
     return canvas
 
 
+def logo_svg(master):
+    """logo.svg: the square master in a rounded tile. The picture is embedded,
+    so the file stays one request and scripts/render-brand-logos.js can lift
+    it out for the marketing files."""
+    png = io.BytesIO()
+    master.resize((1024, 1024), Image.LANCZOS).save(png, 'PNG', optimize=True)
+    data = base64.b64encode(png.getvalue()).decode('ascii')
+    return (
+        '<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ORMA paw logo">\n'
+        '  <defs>\n'
+        '    <clipPath id="orma-tile"><rect x="6" y="6" width="500" height="500" rx="88"/></clipPath>\n'
+        '  </defs>\n'
+        f'  <image href="data:image/png;base64,{data}" width="512" height="512" '
+        'clip-path="url(#orma-tile)" preserveAspectRatio="xMidYMid slice"/>\n'
+        '</svg>\n')
+
+
 def save(img, name):
     img.save(os.path.join(ROOT, name), optimize=True)
 
@@ -169,6 +189,8 @@ def main():
     # rounded corners on transparency; "maskable" icons are full-bleed with
     # the paw inside the safe circle, for Android's installed web app.
     save(master.resize((180, 180), Image.LANCZOS), 'apple-touch-icon.png')
+    with open(os.path.join(ROOT, 'logo.svg'), 'w') as f:
+        f.write(logo_svg(master))
     for size in (16, 32):
         save(rounded(master.resize((size, size), Image.LANCZOS), 0.22), f'favicon-{size}.png')
     for size in (192, 512):
