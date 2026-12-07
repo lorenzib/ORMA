@@ -23,6 +23,7 @@
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
   .hp-guestbar[hidden]{display:none;}
+  .browse-dogline[hidden]{display:none!important;}
   /* Compare explainer, sits with the results, same sage info treatment */
   .browse-compare-note{margin:0 0 12px;padding:12px 15px;background:#fff;border:1px solid var(--paper-line);border-radius:12px;font-size:12.5px;line-height:1.55;color:var(--ink-soft);}
   .browse-compare-note b{font-family:'Bricolage Grotesque',sans-serif;font-size:13.5px;}
@@ -298,6 +299,8 @@
   .browse-chipmenu{position:relative;}
   .browse-chipmenu__list{position:absolute;top:46px;left:0;z-index:60;min-width:200px;padding:6px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
   .browse-chipmenu__list[hidden]{display:none;}
+  .browse-chipmenu--when .browse-chipmenu__list{max-height:min(420px,60vh);overflow-y:auto;}
+  .browse-chipmenu__note{margin:4px 12px 8px;max-width:240px;font:500 12.5px/1.4 'Inter',sans-serif;color:var(--muted,#6B7466);}
   .browse-chipmenu__list button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px 'Inter',sans-serif;text-align:left;cursor:pointer;}
   .browse-chipmenu__list button:hover{background:var(--bg);}
   .browse-chipmenu__list button[aria-pressed="true"]{font-weight:700;}
@@ -363,7 +366,7 @@
     #browseChipRow{display:contents;}
     #browseTools>*:not(.browse-search-group),#browseChipRow>*{flex:none;}
     #browseTools>#browseFiltersWrap{order:1;flex:none;}
-    #browseSeasonChip{order:2;}
+    #browseChipRow>#browseSeasonChip{display:block;order:2;}
     #browseTools>.browse-area-wrap{order:3;}
     #browseChipRow>.browse-chipmenu{order:4;}
     #browseTools>.browse-saved-only{order:5;}
@@ -418,7 +421,7 @@
      are for. Guests get the way to add theirs; members never see that link. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Sentieri</h1>
-  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -458,7 +461,9 @@
          level stay in view; everything else is in Filters, and nothing is
          listed in both. -->
     <div class="browse-chiprow" id="browseChipRow">
-      <button type="button" class="browse-chip" id="browseSeasonChip" aria-pressed="true"><span data-orma-icon="line:season"></span><span data-i18n="browse.chip.goodNow">Adatti ora</span></button>
+      <!-- When (owner, 7 Dec 2026): "Good now" read as a riddle. The visitor
+           picks the month they plan to walk in, or any time. -->
+      <div class="browse-chipmenu browse-chipmenu--when" id="browseSeasonChip" data-chip-menu="when"></div>
       <div class="browse-chipmenu" data-chip-menu="distance"></div>
       <div class="browse-chipmenu" data-chip-menu="level"></div>
     </div>
@@ -609,10 +614,10 @@
 <a href="/it/trails/albeins-klerant-milland-albes-cleran-millan.html" style="display:block;color:inherit;">Albeins-Klerant-Milland - Albes-Cleran-Millan</a>
 <a href="/it/trails/algunder-waalweg.html" style="display:block;color:inherit;">Algunder Waalweg</a>
 <a href="/it/trails/borgo-di-tamion-soraga.html" style="display:block;color:inherit;">Alla scoperta del borgo ladino di Tamion</a>
-<a href="/it/trails/rio-maggiore-levico-terme.html" style="display:block;color:inherit;">Lungo il Rio Maggiore a Levico Terme</a>
+<a href="/it/trails/rio-maggiore-levico-terme.html" style="display:block;color:inherit;">Along the Rio Maggiore in Levico Terme</a>
 <a href="/it/trails/alpe-di-fuciade.html" style="display:block;color:inherit;">Alpe di Fuciade</a>
-<a href="/it/trails/alpe-di-siusi-meadow-loop.html" style="display:block;color:inherit;">Anello dei prati dell’Alpe di Siusi</a>
-<a href="/it/trails/altfasstal-to-wieserhuette.html" style="display:block;color:inherit;">Dall’Altfasstal alla Wieserhütte</a>
+<a href="/it/trails/alpe-di-siusi-meadow-loop.html" style="display:block;color:inherit;">Alpe di Siusi Meadow Loop</a>
+<a href="/it/trails/altfasstal-to-wieserhuette.html" style="display:block;color:inherit;">Altfasstal to the Wieserhütte</a>
 <a href="/it/trails/andalo-tana-ermellino.html" style="display:block;color:inherit;">Andalo – Tana dell’Ermellino</a>
 <a href="/it/trails/anello-dei-colli.html" style="display:block;color:inherit;">Anello dei Colli</a>
 <a href="/it/trails/anello-dei-forti.html" style="display:block;color:inherit;">Anello dei Forti</a>
@@ -626,59 +631,59 @@
 <a href="/it/trails/anello-di-valzalina.html" style="display:block;color:inherit;">Anello di Valzalina</a>
 <a href="/it/trails/anello-molaren-via-nova-marine.html" style="display:block;color:inherit;">Anello Molaren - Via Nova - Marine</a>
 <a href="/it/trails/anello-poit-cordogne-san-giovanni.html" style="display:block;color:inherit;">Anello Poit - Cordognè - San Giovanni</a>
-<a href="/it/trails/annaberger-boden-from-latsch.html" style="display:block;color:inherit;">Annaberger Böden da Latsch</a>
-<a href="/it/trails/antermoia-colac-rina.html" style="display:block;color:inherit;">Da Antermoia a Rina</a>
+<a href="/it/trails/annaberger-boden-from-latsch.html" style="display:block;color:inherit;">Annaberger Böden from Latsch</a>
+<a href="/it/trails/antermoia-colac-rina.html" style="display:block;color:inherit;">Antermoia to Rina</a>
 <a href="/it/trails/anton-schwingshackl-weg.html" style="display:block;color:inherit;">Anton Schwingshackl Weg</a>
 <a href="/it/trails/archeopfad-brixen.html" style="display:block;color:inherit;">Archeopfad Brixen</a>
-<a href="/it/trails/archeton-to-ceresera-cansiglio-forest.html" style="display:block;color:inherit;">Da Archeton a Ceresera nella Foresta del Cansiglio</a>
-<a href="/it/trails/andalo-lake-circuit.html" style="display:block;color:inherit;">Il giro del Lago di Andalo</a>
-<a href="/it/trails/astragal-villa-bosco-secolare.html" style="display:block;color:inherit;">Da Astragal a Villa attraverso il bosco antico</a>
-<a href="/it/trails/aussergsell-innergsell-loop.html" style="display:block;color:inherit;">Anello Außergsell – Innergsell</a>
-<a href="/it/trails/bastione-santa-maria-maddalena-riva-del-garda.html" style="display:block;color:inherit;">Bastione, Santa Maria Maddalena e Foci di San Giacomo</a>
+<a href="/it/trails/archeton-to-ceresera-cansiglio-forest.html" style="display:block;color:inherit;">Archeton to Ceresera in the Cansiglio forest</a>
+<a href="/it/trails/andalo-lake-circuit.html" style="display:block;color:inherit;">Around the Lago di Andalo</a>
+<a href="/it/trails/astragal-villa-bosco-secolare.html" style="display:block;color:inherit;">Astragal to Villa through the old forest</a>
+<a href="/it/trails/aussergsell-innergsell-loop.html" style="display:block;color:inherit;">Außergsell – Innergsell loop</a>
+<a href="/it/trails/bastione-santa-maria-maddalena-riva-del-garda.html" style="display:block;color:inherit;">Bastione, Santa Maria Maddalena and the Foci di San Giacomo</a>
 <a href="/it/trails/birmehlweg-sentiero-birmehl.html" style="display:block;color:inherit;">Birmehlweg - Sentiero Birmehl</a>
 <a href="/it/trails/bivacco-malga-baselga.html" style="display:block;color:inherit;">Bivacco Malga Baselga</a>
-<a href="/it/trails/bloseggweg-loop-schenna.html" style="display:block;color:inherit;">Anello del Bloseggweg da Schenna</a>
-<a href="/it/trails/bocca-dei-vaioni-dalle-viote-del-bondone.html" style="display:block;color:inherit;">Bocca dei Vaioni dalle Viote del Bondone</a>
-<a href="/it/trails/giro-del-belvedere-boniprati.html" style="display:block;color:inherit;">Giro del Belvedere: Boniprati e Malga Baite</a>
-<a href="/it/trails/borest-pisciadu-waterfall.html" style="display:block;color:inherit;">Borest – cascata del Pisciadú</a>
-<a href="/it/trails/brach-pieve-di-marebbe.html" style="display:block;color:inherit;">Da Brach a Pieve di Marebbe</a>
-<a href="/it/trails/brandis-waalweg-lana.html" style="display:block;color:inherit;">Brandis-Waalweg, da Lana alla cascata di Brandis</a>
-<a href="/it/trails/brentonico-cazzano.html" style="display:block;color:inherit;">Da Brentonico a Cazzano tra i vigneti</a>
+<a href="/it/trails/bloseggweg-loop-schenna.html" style="display:block;color:inherit;">Bloseggweg loop from Schenna</a>
+<a href="/it/trails/bocca-dei-vaioni-dalle-viote-del-bondone.html" style="display:block;color:inherit;">Bocca dei Vaioni from the Viote del Bondone</a>
+<a href="/it/trails/giro-del-belvedere-boniprati.html" style="display:block;color:inherit;">Boniprati and Malga Baite loop</a>
+<a href="/it/trails/borest-pisciadu-waterfall.html" style="display:block;color:inherit;">Borest – Pisciadú waterfall</a>
+<a href="/it/trails/brach-pieve-di-marebbe.html" style="display:block;color:inherit;">Brach to Pieve di Marebbe</a>
+<a href="/it/trails/brandis-waalweg-lana.html" style="display:block;color:inherit;">Brandis-Waalweg, Lana to the Brandis waterfall</a>
+<a href="/it/trails/brentonico-cazzano.html" style="display:block;color:inherit;">Brentonico to Cazzano through the vineyards</a>
 <a href="/it/trails/bunkerweg.html" style="display:block;color:inherit;">Bunkerweg</a>
-<a href="/it/trails/cadine-sorasas-trento.html" style="display:block;color:inherit;">Cadine, il Sorasas e le sue postazioni della Grande Guerra</a>
-<a href="/it/trails/camminando-nella-pace-rovereto.html" style="display:block;color:inherit;">Camminando nella Pace, da Castel Dante alla Campana dei Caduti</a>
-<a href="/it/trails/carisolo-old-village.html" style="display:block;color:inherit;">Il borgo antico di Carisolo</a>
+<a href="/it/trails/cadine-sorasas-trento.html" style="display:block;color:inherit;">Cadine, the Sorasas and its First World War posts</a>
+<a href="/it/trails/camminando-nella-pace-rovereto.html" style="display:block;color:inherit;">Camminando nella Pace, Castel Dante to the Campana dei Caduti</a>
+<a href="/it/trails/carisolo-old-village.html" style="display:block;color:inherit;">Carisolo old village</a>
 <a href="/it/trails/carl-toldt-weg.html" style="display:block;color:inherit;">Carl-Toldt-Weg</a>
-<a href="/it/trails/castello-di-andraz.html" style="display:block;color:inherit;">Al Castello di Andraz, andata e ritorno</a>
+<a href="/it/trails/castello-di-andraz.html" style="display:block;color:inherit;">Castello di Andraz</a>
 <a href="/it/trails/castello-di-botestagno.html" style="display:block;color:inherit;">Castello di Botestagno</a>
 <a href="/it/trails/cavalese-panoramic-walk.html" style="display:block;color:inherit;">Cavalese - Passeggiata panoramica</a>
-<a href="/it/trails/chegul-passo-cimirlo-marzola.html" style="display:block;color:inherit;">Anello del Chegul dal Passo Cimirlo</a>
-<a href="/it/trails/ciampedie-vigo-di-fassa.html" style="display:block;color:inherit;">Ciampedìe da Vigo di Fassa</a>
-<a href="/it/trails/cima-gogna-zamberlan.html" style="display:block;color:inherit;">Da Cima Gogna a Zamberlan</a>
-<a href="/it/trails/cima-marzola-dal-rifugio-maranza.html" style="display:block;color:inherit;">Cima Marzola dal Rifugio Maranza</a>
+<a href="/it/trails/chegul-passo-cimirlo-marzola.html" style="display:block;color:inherit;">Chegul loop from the Passo Cimirlo</a>
+<a href="/it/trails/ciampedie-vigo-di-fassa.html" style="display:block;color:inherit;">Ciampedìe from Vigo di Fassa</a>
+<a href="/it/trails/cima-gogna-zamberlan.html" style="display:block;color:inherit;">Cima Gogna to Zamberlan</a>
+<a href="/it/trails/cima-marzola-dal-rifugio-maranza.html" style="display:block;color:inherit;">Cima Marzola from the Rifugio Maranza</a>
 <a href="/it/trails/cimabanche-plaetzwiese.html" style="display:block;color:inherit;">Cimabanche – Plätzwiese</a>
-<a href="/it/trails/cinque-torri-three-refuges-assisted-circuit.html" style="display:block;color:inherit;">Giro dei tre rifugi alle Cinque Torri, con la seggiovia</a>
-<a href="/it/trails/hofern-circular-walk-kiens.html" style="display:block;color:inherit;">Escursione circolare a Corti</a>
-<a href="/it/trails/cogolo-santa-lucia.html" style="display:block;color:inherit;">Da Cogolo alla chiesa di Santa Lucia</a>
+<a href="/it/trails/cinque-torri-three-refuges-assisted-circuit.html" style="display:block;color:inherit;">Cinque Torri three-refuges assisted circuit</a>
+<a href="/it/trails/hofern-circular-walk-kiens.html" style="display:block;color:inherit;">Circular walk at Hofern</a>
+<a href="/it/trails/cogolo-santa-lucia.html" style="display:block;color:inherit;">Cogolo to the Santa Lucia church</a>
 <a href="/it/trails/varena-spianez-loop.html" style="display:block;color:inherit;">Col passeggino tra Varena e Spianez</a>
 <a href="/it/trails/col-raiser-seceda.html" style="display:block;color:inherit;">Col Raiser – Seceda</a>
-<a href="/it/trails/malga-ces-to-colbricon-lakes.html" style="display:block;color:inherit;">I Laghi di Colbricon da Malga Ces</a>
-<a href="/it/trails/colfosco-rifugio-puez.html" style="display:block;color:inherit;">Da Colfosco al Rifugio Puez</a>
-<a href="/it/trails/compatsch-wiedner-eck-loop.html" style="display:block;color:inherit;">Anello Compatsch – Wiedner Eck</a>
+<a href="/it/trails/malga-ces-to-colbricon-lakes.html" style="display:block;color:inherit;">Colbricon lakes from Malga Ces</a>
+<a href="/it/trails/colfosco-rifugio-puez.html" style="display:block;color:inherit;">Colfosco to the Rifugio Puez</a>
+<a href="/it/trails/compatsch-wiedner-eck-loop.html" style="display:block;color:inherit;">Compatsch – Wiedner Eck loop</a>
 <a href="/it/trails/corvara-colfosco.html" style="display:block;color:inherit;">Corvara – Colfosco</a>
 <a href="/it/trails/corvara-la-villa.html" style="display:block;color:inherit;">Corvara – La Villa</a>
-<a href="/it/trails/counts-path-steinhaus.html" style="display:block;color:inherit;">Sentiero del Conte sopra Steinhaus</a>
-<a href="/it/trails/cristauta-seceda-monte-pic.html" style="display:block;color:inherit;">Cristauta – Seceda per il Monte Pic</a>
-<a href="/it/trails/cristo-pensante-monte-castellazzo.html" style="display:block;color:inherit;">Il Cristo Pensante sul Monte Castellazzo</a>
-<a href="/it/trails/ortisei-cudan-dumat.html" style="display:block;color:inherit;">Da Cudan a Dumat sopra Ortisei</a>
+<a href="/it/trails/counts-path-steinhaus.html" style="display:block;color:inherit;">Count’s path above Steinhaus</a>
+<a href="/it/trails/cristauta-seceda-monte-pic.html" style="display:block;color:inherit;">Cristauta – Seceda over Monte Pic</a>
+<a href="/it/trails/cristo-pensante-monte-castellazzo.html" style="display:block;color:inherit;">Cristo Pensante on Monte Castellazzo</a>
+<a href="/it/trails/ortisei-cudan-dumat.html" style="display:block;color:inherit;">Cudan to Dumat above Ortisei</a>
 <a href="/it/trails/alba-penia.html" style="display:block;color:inherit;">Da Alba a Penìa</a>
 <a href="/it/trails/da-canazei-a-penia.html" style="display:block;color:inherit;">Da Canazei a Penìa</a>
 <a href="/it/trails/moena-soraga-someda.html" style="display:block;color:inherit;">Da Moena a Soraga, la natura a due passi da casa</a>
 <a href="/it/trails/baita-monte-pat-malga-vernera.html" style="display:block;color:inherit;">Dalla Baita Monte Pat a Malga Vernera</a>
 <a href="/it/trails/dolomitenblickrunde.html" style="display:block;color:inherit;">Dolomitenblickrunde</a>
-<a href="/it/trails/dolomiti-in-miniatura-san-tomaso.html" style="display:block;color:inherit;">Le Dolomiti in miniatura di San Tomaso Agordino</a>
-<a href="/it/trails/dolorama-genova-to-resciesa.html" style="display:block;color:inherit;">Dolorama tappa 3: dal Rifugio Genova al Resciesa</a>
-<a href="/it/trails/dorferrunde-natz-raas-schabs-viums.html" style="display:block;color:inherit;">Dörferrunde: Natz, Raas, Schabs e Viums</a>
+<a href="/it/trails/dolomiti-in-miniatura-san-tomaso.html" style="display:block;color:inherit;">Dolomites in Miniature, San Tomaso Agordino</a>
+<a href="/it/trails/dolorama-genova-to-resciesa.html" style="display:block;color:inherit;">Dolorama stage 3: Rifugio Genova to Resciesa</a>
+<a href="/it/trails/dorferrunde-natz-raas-schabs-viums.html" style="display:block;color:inherit;">Dörferrunde: Natz, Raas, Schabs and Viums</a>
 <a href="/it/trails/dorferrundweg.html" style="display:block;color:inherit;">Dörferrundweg</a>
 <a href="/it/trails/dorferrundweg-vintl.html" style="display:block;color:inherit;">Dörferrundweg (Vintl)</a>
 <a href="/it/trails/dorfrundweg-giro-del-paese.html" style="display:block;color:inherit;">Dorfrundweg - Giro del Paese</a>
@@ -687,40 +692,40 @@
 <a href="/it/trails/dorfrundweg-niedertal.html" style="display:block;color:inherit;">Dorfrundweg Niedertal</a>
 <a href="/it/trails/dorfrundweg-rasen.html" style="display:block;color:inherit;">Dorfrundweg Rasen</a>
 <a href="/it/trails/dorfrundweg-st-sigmund.html" style="display:block;color:inherit;">Dorfrundweg St. Sigmund</a>
-<a href="/it/trails/earth-pyramids-platten-percha.html" style="display:block;color:inherit;">Piramidi di terra di Plata</a>
+<a href="/it/trails/earth-pyramids-platten-percha.html" style="display:block;color:inherit;">Earth pyramids of Platten</a>
 <a href="/it/trails/sotecordes.html" style="display:block;color:inherit;">Escursione di Sotecordes</a>
 <a href="/it/trails/familienrundweg.html" style="display:block;color:inherit;">Familienrundweg</a>
-<a href="/it/trails/fane-alm-to-brixner-huette.html" style="display:block;color:inherit;">Dalla Fane Alm alla Brixner Hütte</a>
-<a href="/it/trails/fenn-promenade.html" style="display:block;color:inherit;">Passeggiata del Fenn</a>
-<a href="/it/trails/fie-laghetto-di-fie-siusi.html" style="display:block;color:inherit;">Da Fiè a Siusi passando per il Laghetto di Fiè</a>
+<a href="/it/trails/fane-alm-to-brixner-huette.html" style="display:block;color:inherit;">Fane Alm to the Brixner Hütte</a>
+<a href="/it/trails/fenn-promenade.html" style="display:block;color:inherit;">Fenn Promenade</a>
+<a href="/it/trails/fie-laghetto-di-fie-siusi.html" style="display:block;color:inherit;">Fiè to Siusi by the Laghetto di Fiè</a>
 <a href="/it/trails/fiera-pieve.html" style="display:block;color:inherit;">Fiera-Pieve</a>
 <a href="/it/trails/fischleintal-sextner-stein.html" style="display:block;color:inherit;">Fischleintal – Sextner Stein</a>
 <a href="/it/trails/flaaser-rundweg.html" style="display:block;color:inherit;">Flaaser Rundweg</a>
-<a href="/it/trails/forcella-zumeles-val-padeon.html" style="display:block;color:inherit;">Forcella Zumeles e Val Padeon</a>
-<a href="/it/trails/algund-forst-marlinger-waalweg.html" style="display:block;color:inherit;">Forst e il Marlinger Waalweg da Algund</a>
+<a href="/it/trails/forcella-zumeles-val-padeon.html" style="display:block;color:inherit;">Forcella Zumeles and Val Padeon</a>
+<a href="/it/trails/algund-forst-marlinger-waalweg.html" style="display:block;color:inherit;">Forst and the Marlinger Waalweg from Algund</a>
 <a href="/it/trails/fort-mitterberg-helmhanghuette.html" style="display:block;color:inherit;">Fort Mitterberg – Helmhanghütte</a>
-<a href="/it/trails/forte-delle-benne-levico-terme.html" style="display:block;color:inherit;">Forte delle Benne sopra Levico Terme</a>
-<a href="/it/trails/forte-strino-malga-verniana-saviana.html" style="display:block;color:inherit;">Da Forte Strino a Malga Verniana e Malga Saviana</a>
-<a href="/it/trails/bosentino-castel-vigolo.html" style="display:block;color:inherit;">Da Bosentino a Castel Vigolo</a>
-<a href="/it/trails/forte-belvedere-strada-nuova-val-d-astico.html" style="display:block;color:inherit;">Dal Forte Belvedere per la Strada Nuova sopra la Val d’Astico</a>
-<a href="/it/trails/gionghi-baita-belem-belvedere.html" style="display:block;color:inherit;">Da Gionghi per i boschi di Belém al Belvedere</a>
-<a href="/it/trails/masi-di-cavalese-malga-salanzada-cascata-di-cavalese.html" style="display:block;color:inherit;">Da Masi di Cavalese alla Cascata di Cavalese per Malga Salanzada</a>
-<a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">Da Nosellari al Lago di Lavarone</a>
-<a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">Da Passo Sommo al Forte Sommo Alto</a>
-<a href="/it/trails/raas-to-raiermoos-biotope.html" style="display:block;color:inherit;">Da Raas al biotopo Raiermoos</a>
-<a href="/it/trails/serrada-forra-del-lupo-forte-dosso-delle-somme.html" style="display:block;color:inherit;">Da Serrada per la Forra del Lupo al Forte Dosso delle Somme</a>
-<a href="/it/trails/st-sigmund-kiens-issinger-weiher-and-back.html" style="display:block;color:inherit;">Da San Sigismondo al Lago d’Issengo</a>
-<a href="/it/trails/lake-carezza-to-haeusler-sam-hut.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam</a>
-<a href="/it/trails/lake-carezza-to-haeusler-sam-hut-winter.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam d’inverno</a>
-<a href="/it/trails/malga-bissina-lago-di-campo-passo-campo.html" style="display:block;color:inherit;">Dalla diga di Malga Bissina al Passo Campo per il Lago di Campo</a>
-<a href="/it/trails/vi-open-air-museum-goma-pass-and-back.html" style="display:block;color:inherit;">Da Vì al Passo Göma</a>
-<a href="/it/trails/castel-thun-ton.html" style="display:block;color:inherit;">Da Vigo di Ton a Castel Thun</a>
+<a href="/it/trails/forte-delle-benne-levico-terme.html" style="display:block;color:inherit;">Forte delle Benne above Levico Terme</a>
+<a href="/it/trails/forte-strino-malga-verniana-saviana.html" style="display:block;color:inherit;">Forte Strino to Malga Verniana and Malga Saviana</a>
+<a href="/it/trails/bosentino-castel-vigolo.html" style="display:block;color:inherit;">From Bosentino to Castel Vigolo</a>
+<a href="/it/trails/forte-belvedere-strada-nuova-val-d-astico.html" style="display:block;color:inherit;">From Forte Belvedere down the Strada Nuova above the Val d’Astico</a>
+<a href="/it/trails/gionghi-baita-belem-belvedere.html" style="display:block;color:inherit;">From Gionghi through the Belém woods to the Belvedere</a>
+<a href="/it/trails/masi-di-cavalese-malga-salanzada-cascata-di-cavalese.html" style="display:block;color:inherit;">From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada</a>
+<a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">From Nosellari to the Lago di Lavarone</a>
+<a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">From Passo Sommo to Forte Sommo Alto</a>
+<a href="/it/trails/raas-to-raiermoos-biotope.html" style="display:block;color:inherit;">From Raas to the Raiermoos biotope</a>
+<a href="/it/trails/serrada-forra-del-lupo-forte-dosso-delle-somme.html" style="display:block;color:inherit;">From Serrada through the Forra del Lupo to Forte Dosso delle Somme</a>
+<a href="/it/trails/st-sigmund-kiens-issinger-weiher-and-back.html" style="display:block;color:inherit;">From St. Sigmund to the Issinger Weiher</a>
+<a href="/it/trails/lake-carezza-to-haeusler-sam-hut.html" style="display:block;color:inherit;">From the Lago di Carezza to the Häusler Sam hut</a>
+<a href="/it/trails/lake-carezza-to-haeusler-sam-hut-winter.html" style="display:block;color:inherit;">From the Lago di Carezza to the Häusler Sam hut in winter</a>
+<a href="/it/trails/malga-bissina-lago-di-campo-passo-campo.html" style="display:block;color:inherit;">From the Malga Bissina dam to Passo Campo by the Lago di Campo</a>
+<a href="/it/trails/vi-open-air-museum-goma-pass-and-back.html" style="display:block;color:inherit;">From Vì to the Göma pass</a>
+<a href="/it/trails/castel-thun-ton.html" style="display:block;color:inherit;">From Vigo di Ton to Castel Thun</a>
 <a href="/it/trails/furnacia-la-crusc.html" style="display:block;color:inherit;">Furnacia – La Crusc</a>
-<a href="/it/trails/percorso-geologico-val-di-rabbi.html" style="display:block;color:inherit;">Percorso geologico in Val di Rabbi</a>
+<a href="/it/trails/percorso-geologico-val-di-rabbi.html" style="display:block;color:inherit;">Geology trail in the Val di Rabbi</a>
 <a href="/it/trails/geotrail-bula-pufels-bulla.html" style="display:block;color:inherit;">Geotrail Bula - Pufels - Bulla</a>
 <a href="/it/trails/cavalese-castello-di-fiemme-loop.html" style="display:block;color:inherit;">Giro ad anello Cavalese - Castello di Fiemme</a>
 <a href="/it/trails/giro-dei-capitelli-kapellenrunde.html" style="display:block;color:inherit;">Giro dei Capitelli - Kapellenrunde</a>
-<a href="/it/trails/giro-dei-ponti-noce-mezzolombardo.html" style="display:block;color:inherit;">Giro dei Ponti lungo il Noce</a>
+<a href="/it/trails/giro-dei-ponti-noce-mezzolombardo.html" style="display:block;color:inherit;">Giro dei Ponti along the Noce</a>
 <a href="/it/trails/giro-del-belvedere-giustino.html" style="display:block;color:inherit;">Giro del Belvedere</a>
 <a href="/it/trails/giro-del-fausior.html" style="display:block;color:inherit;">Giro del Fausior</a>
 <a href="/it/trails/giro-del-sasso-lungo.html" style="display:block;color:inherit;">Giro del Sasso Lungo</a>
@@ -731,14 +736,14 @@
 <a href="/it/trails/gratschenbergrunde.html" style="display:block;color:inherit;">Gratschenbergrunde</a>
 <a href="/it/trails/grosse-schlossrunde.html" style="display:block;color:inherit;">Große Schlossrunde</a>
 <a href="/it/trails/gsieser-talblickweg.html" style="display:block;color:inherit;">Gsieser Talblickweg</a>
-<a href="/it/trails/gustav-mahler-path-toblach.html" style="display:block;color:inherit;">Sentiero Gustav Mahler</a>
+<a href="/it/trails/gustav-mahler-path-toblach.html" style="display:block;color:inherit;">Gustav Mahler path</a>
 <a href="/it/trails/haus-der-berge-laerchenhuette.html" style="display:block;color:inherit;">Haus der Berge – Lärchenhütte</a>
 <a href="/it/trails/helm-vierschach.html" style="display:block;color:inherit;">Helm – Vierschach</a>
 <a href="/it/trails/helm-waldruhe-sexten.html" style="display:block;color:inherit;">Helm – Waldruhe – Sexten</a>
 <a href="/it/trails/herrnsteig.html" style="display:block;color:inherit;">Herrnsteig</a>
 <a href="/it/trails/hinzlweg.html" style="display:block;color:inherit;">Hinzlweg</a>
-<a href="/it/trails/hirzer-alms-loop-klammeben.html" style="display:block;color:inherit;">Anello delle malghe dell’Hirzer da Klammeben</a>
-<a href="/it/trails/historic-ortisei.html" style="display:block;color:inherit;">Ortisei storica</a>
+<a href="/it/trails/hirzer-alms-loop-klammeben.html" style="display:block;color:inherit;">Hirzer alms loop from Klammeben</a>
+<a href="/it/trails/historic-ortisei.html" style="display:block;color:inherit;">Historic Ortisei</a>
 <a href="/it/trails/historische-rundwanderung-teis.html" style="display:block;color:inherit;">Historische Rundwanderung Teis</a>
 <a href="/it/trails/hofeweg.html" style="display:block;color:inherit;">Höfeweg</a>
 <a href="/it/trails/pradi-da-le-fior.html" style="display:block;color:inherit;">I Pradi da le Fior</a>
@@ -754,13 +759,13 @@
 <a href="/it/trails/sentiero-vecchi-mestieri-grumes.html" style="display:block;color:inherit;">Il Sentiero dei vecchi mestieri – da Grumes</a>
 <a href="/it/trails/innichen-haselsberg-toblach.html" style="display:block;color:inherit;">Innichen – Haselsberg – Toblach</a>
 <a href="/it/trails/innichen-waldkapelle-sexten.html" style="display:block;color:inherit;">Innichen – Waldkapelle – Sexten</a>
-<a href="/it/trails/paese-fantasma-ischiazza-da-pradel.html" style="display:block;color:inherit;">Il paese fantasma di Ischiazza da Pradel</a>
-<a href="/it/trails/javre-pelugo-cycle-path-loop.html" style="display:block;color:inherit;">Anello sulla ciclabile Javrè – Pelugo</a>
-<a href="/it/trails/jolanda-baita-messnerjoch.html" style="display:block;color:inherit;">Da Jolanda alla Baita Messnerjoch</a>
-<a href="/it/trails/kaiserstein-baita-masare.html" style="display:block;color:inherit;">Da Kaiserstein alla Baita Masarè</a>
+<a href="/it/trails/paese-fantasma-ischiazza-da-pradel.html" style="display:block;color:inherit;">Ischiazza ghost village from Pradel</a>
+<a href="/it/trails/javre-pelugo-cycle-path-loop.html" style="display:block;color:inherit;">Javrè – Pelugo cycle path loop</a>
+<a href="/it/trails/jolanda-baita-messnerjoch.html" style="display:block;color:inherit;">Jolanda to the Baita Messnerjoch</a>
+<a href="/it/trails/kaiserstein-baita-masare.html" style="display:block;color:inherit;">Kaiserstein to the Baita Masarè</a>
 <a href="/it/trails/kastanienwaal-schlanders.html" style="display:block;color:inherit;">Kastanienwaal, Schlanders</a>
-<a href="/it/trails/kastelaz-promenade.html" style="display:block;color:inherit;">Passeggiata del Kastelaz</a>
-<a href="/it/trails/kastelruth-bear-trap-loop.html" style="display:block;color:inherit;">Anello della trappola per orsi di Kastelruth</a>
+<a href="/it/trails/kastelaz-promenade.html" style="display:block;color:inherit;">Kastelaz Promenade</a>
+<a href="/it/trails/kastelruth-bear-trap-loop.html" style="display:block;color:inherit;">Kastelruth bear-trap loop</a>
 <a href="/it/trails/kirchensteig.html" style="display:block;color:inherit;">Kirchensteig</a>
 <a href="/it/trails/kleine-schlossrunde.html" style="display:block;color:inherit;">Kleine Schlossrunde</a>
 <a href="/it/trails/kranterrunde.html" style="display:block;color:inherit;">Kranterrunde</a>
@@ -771,92 +776,92 @@
 <a href="/it/trails/la-val-prati-di-rit.html" style="display:block;color:inherit;">La Val – Prati di Rit</a>
 <a href="/it/trails/via-della-frutta-antica.html" style="display:block;color:inherit;">La via della frutta antica</a>
 <a href="/it/trails/la-villa-lech-da-sompunt.html" style="display:block;color:inherit;">La Villa – Lech da Sompunt</a>
-<a href="/it/trails/lacerta-prima-valdaora-di-sopra.html" style="display:block;color:inherit;">Sulle tracce della Lacerta Prima a Valdaora di Sopra</a>
-<a href="/it/trails/laghi-di-colbricon-malga-rolle.html" style="display:block;color:inherit;">Laghi di Colbricon da Malga Rolle</a>
+<a href="/it/trails/lacerta-prima-valdaora-di-sopra.html" style="display:block;color:inherit;">Lacerta Prima theme trail at Valdaora di Sopra</a>
+<a href="/it/trails/laghi-di-colbricon-malga-rolle.html" style="display:block;color:inherit;">Laghi di Colbricon from Malga Rolle</a>
 <a href="/it/trails/lago-dei-caprioli-malga-alta-fazzon.html" style="display:block;color:inherit;">Lago dei Caprioli – Malga Alta di Fazzon</a>
 <a href="/it/trails/lago-di-braies-gruenwaldalm.html" style="display:block;color:inherit;">Lago di Braies – Grünwaldalm</a>
-<a href="/it/trails/lago-di-braies-seeweg-circuit.html" style="display:block;color:inherit;">Giro del Lago di Braies (Seeweg)</a>
-<a href="/it/trails/lago-di-carezza-loop.html" style="display:block;color:inherit;">Anello del Lago di Carezza</a>
-<a href="/it/trails/lago-di-erdemolo-palu-del-fersina.html" style="display:block;color:inherit;">Lago di Erdemolo da Palù del Fersina</a>
-<a href="/it/trails/lago-juribrutto-malga-vallazza.html" style="display:block;color:inherit;">Lago di Juribrutto da Malga Vallazza</a>
-<a href="/it/trails/lago-di-molveno-loop.html" style="display:block;color:inherit;">Anello del Lago di Molveno</a>
+<a href="/it/trails/lago-di-braies-seeweg-circuit.html" style="display:block;color:inherit;">Lago di Braies Seeweg circuit</a>
+<a href="/it/trails/lago-di-carezza-loop.html" style="display:block;color:inherit;">Lago di Carezza Loop</a>
+<a href="/it/trails/lago-di-erdemolo-palu-del-fersina.html" style="display:block;color:inherit;">Lago di Erdemolo from Palù del Fersina</a>
+<a href="/it/trails/lago-juribrutto-malga-vallazza.html" style="display:block;color:inherit;">Lago di Juribrutto from Malga Vallazza</a>
+<a href="/it/trails/lago-di-molveno-loop.html" style="display:block;color:inherit;">Lago di Molveno loop</a>
 <a href="/it/trails/lago-di-nambino-walk.html" style="display:block;color:inherit;">Lago di Nambino</a>
-<a href="/it/trails/lago-di-sorapis-trail.html" style="display:block;color:inherit;">Sentiero del Lago di Sorapis</a>
-<a href="/it/trails/lago-di-tenno-canale.html" style="display:block;color:inherit;">Dal Lago di Tenno a Canale</a>
-<a href="/it/trails/lago-di-tret-giro-del-lago-plazze.html" style="display:block;color:inherit;">Giro del Lago di Tret da Plazze di Tret</a>
-<a href="/it/trails/lago-di-tret-anello-tret.html" style="display:block;color:inherit;">Anello del Lago di Tret da Tret</a>
-<a href="/it/trails/lago-di-valda-torbiera-da-valda.html" style="display:block;color:inherit;">La torbiera del Lago di Valda da Valda</a>
+<a href="/it/trails/lago-di-sorapis-trail.html" style="display:block;color:inherit;">Lago di Sorapis Trail</a>
+<a href="/it/trails/lago-di-tenno-canale.html" style="display:block;color:inherit;">Lago di Tenno to Canale</a>
+<a href="/it/trails/lago-di-tret-giro-del-lago-plazze.html" style="display:block;color:inherit;">Lago di Tret from Plazze di Tret, round the lake</a>
+<a href="/it/trails/lago-di-tret-anello-tret.html" style="display:block;color:inherit;">Lago di Tret loop from Tret</a>
+<a href="/it/trails/lago-di-valda-torbiera-da-valda.html" style="display:block;color:inherit;">Lago di Valda bog from Valda</a>
 <a href="/it/trails/lago-ritorto.html" style="display:block;color:inherit;">Lago Ritorto</a>
-<a href="/it/trails/lake-bergsee-from-burgeis.html" style="display:block;color:inherit;">Il Bergsee da Burgeis</a>
-<a href="/it/trails/lake-carezza-to-stadlalm.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Stadlalm</a>
-<a href="/it/trails/lake-neves-to-ponte-di-ghiaccio-hut.html" style="display:block;color:inherit;">Dal Lago di Neves al Rifugio Ponte di Ghiaccio</a>
+<a href="/it/trails/lake-bergsee-from-burgeis.html" style="display:block;color:inherit;">Lake Bergsee from Burgeis</a>
+<a href="/it/trails/lake-carezza-to-stadlalm.html" style="display:block;color:inherit;">Lake Carezza to the Stadlalm</a>
+<a href="/it/trails/lake-neves-to-ponte-di-ghiaccio-hut.html" style="display:block;color:inherit;">Lake Neves to the Ponte di Ghiaccio hut</a>
 <a href="/it/trails/lang-erl-weg.html" style="display:block;color:inherit;">Lang-Erl-Weg</a>
 <a href="/it/trails/langer-rundweg-am-karer-see.html" style="display:block;color:inherit;">Langer Rundweg am Karer See</a>
-<a href="/it/trails/latschanderwaal-latsch-to-kastelbell.html" style="display:block;color:inherit;">Latschanderwaal, da Latsch a Kastelbell</a>
-<a href="/it/trails/latzfons-high-trail.html" style="display:block;color:inherit;">Alta via di Latzfons</a>
+<a href="/it/trails/latschanderwaal-latsch-to-kastelbell.html" style="display:block;color:inherit;">Latschanderwaal, Latsch to Kastelbell</a>
+<a href="/it/trails/latzfons-high-trail.html" style="display:block;color:inherit;">Latzfons high trail</a>
 <a href="/it/trails/cascatelle-di-ziano.html" style="display:block;color:inherit;">Le Cascatelle di Ziano di Fiemme</a>
 <a href="/it/trails/erbe-della-salute-grauno.html" style="display:block;color:inherit;">Le erbe della salute</a>
 <a href="/it/trails/lech-sant.html" style="display:block;color:inherit;">Lech Sant</a>
-<a href="/it/trails/ledro-land-art-pur.html" style="display:block;color:inherit;">Alla scoperta di Ledro Land Art</a>
-<a href="/it/trails/leitenwaal-berkwaal-schluderns.html" style="display:block;color:inherit;">Leitenwaal e Berkwaal, Schluderns</a>
+<a href="/it/trails/ledro-land-art-pur.html" style="display:block;color:inherit;">Ledro Land Art in the Pur pine wood</a>
+<a href="/it/trails/leitenwaal-berkwaal-schluderns.html" style="display:block;color:inherit;">Leitenwaal and Berkwaal, Schluderns</a>
 <a href="/it/trails/campiglio-malga-ritort.html" style="display:block;color:inherit;">Madonna di Campiglio – Malga Ritort</a>
 <a href="/it/trails/campiglio-monte-spinale.html" style="display:block;color:inherit;">Madonna di Campiglio – Monte Spinale</a>
-<a href="/it/trails/maiser-moschwald-alms-falzeben.html" style="display:block;color:inherit;">Anello delle malghe Maiser e Moschwald da Falzeben</a>
+<a href="/it/trails/maiser-moschwald-alms-falzeben.html" style="display:block;color:inherit;">Maiser and Moschwald alms loop from Falzeben</a>
 <a href="/it/trails/maiser-waalweg.html" style="display:block;color:inherit;">Maiser Waalweg</a>
-<a href="/it/trails/maistatt-loop-niederdorf.html" style="display:block;color:inherit;">Anello di Maistatt</a>
+<a href="/it/trails/maistatt-loop-niederdorf.html" style="display:block;color:inherit;">Maistatt loop</a>
 <a href="/it/trails/malga-aloch-pozza.html" style="display:block;color:inherit;">Malga Aloch e Masc Aloch</a>
-<a href="/it/trails/malga-fraul-belvedere-anterivo.html" style="display:block;color:inherit;">Malga Fraul e il belvedere su Anterivo</a>
-<a href="/it/trails/malga-frommer-ochsenhuette.html" style="display:block;color:inherit;">Da Malga Frommer alla Baita Ochsenhütte</a>
-<a href="/it/trails/malga-masi-fravort-rifugio-erterle.html" style="display:block;color:inherit;">Malga Masi e la dorsale del Fravort dal Rifugio Erterle</a>
-<a href="/it/trails/malga-palu-dal-fontanino-val-del-monte.html" style="display:block;color:inherit;">Malga Palù dal Fontanino di Celentino</a>
+<a href="/it/trails/malga-fraul-belvedere-anterivo.html" style="display:block;color:inherit;">Malga Fraul and the viewpoint over Anterivo</a>
+<a href="/it/trails/malga-frommer-ochsenhuette.html" style="display:block;color:inherit;">Malga Frommer to the Baita Ochsenhütte</a>
+<a href="/it/trails/malga-masi-fravort-rifugio-erterle.html" style="display:block;color:inherit;">Malga Masi and the Fravort ridge from the Rifugio Erterle</a>
+<a href="/it/trails/malga-palu-dal-fontanino-val-del-monte.html" style="display:block;color:inherit;">Malga Palù from the Fontanino di Celentino</a>
 <a href="/it/trails/malga-ra-stua.html" style="display:block;color:inherit;">Malga Ra Stua</a>
 <a href="/it/trails/malga-strino.html" style="display:block;color:inherit;">Malga Strino</a>
 <a href="/it/trails/marilleva-1400-malga-alta-fazzon.html" style="display:block;color:inherit;">Marilleva 1400 – Malga Alta di Fazzon</a>
 <a href="/it/trails/marlinger-waalweg.html" style="display:block;color:inherit;">Marlinger Waalweg</a>
-<a href="/it/trails/marmot-trail-gruensee-hofern.html" style="display:block;color:inherit;">Sentiero delle marmotte al Lago Verde</a>
+<a href="/it/trails/marmot-trail-gruensee-hofern.html" style="display:block;color:inherit;">Marmot trail to the Grünsee</a>
 <a href="/it/trails/martinsweg.html" style="display:block;color:inherit;">Martinsweg</a>
 <a href="/it/trails/masi-comunicanti-capriana.html" style="display:block;color:inherit;">Masi Comunicanti</a>
-<a href="/it/trails/hoehenweg-texelbahn-to-unterstell.html" style="display:block;color:inherit;">Meraner Höhenweg dalla Texelbahn a Unterstell</a>
-<a href="/it/trails/hoehenweg-west-sonnenberg-farms-partschins.html" style="display:block;color:inherit;">Meraner Höhenweg ovest e i masi del Sonnenberg, Partschins</a>
+<a href="/it/trails/hoehenweg-texelbahn-to-unterstell.html" style="display:block;color:inherit;">Meraner Höhenweg from the Texelbahn to Unterstell</a>
+<a href="/it/trails/hoehenweg-west-sonnenberg-farms-partschins.html" style="display:block;color:inherit;">Meraner Höhenweg west and the Sonnenberg farms, Partschins</a>
 <a href="/it/trails/mittlerer-rundweg-am-karer-see.html" style="display:block;color:inherit;">Mittlerer Rundweg am Karer See</a>
 <a href="/it/trails/molin-de-pezol.html" style="display:block;color:inherit;">Molin de Pèzol</a>
-<a href="/it/trails/monclassico-presson-sundials.html" style="display:block;color:inherit;">Monclassico e Presson, i paesi delle meridiane</a>
-<a href="/it/trails/mont-seuc-to-sporthotel-sonne.html" style="display:block;color:inherit;">Da Mont Sëuc allo Sporthotel Sonne</a>
-<a href="/it/trails/monte-casale-le-quadre-comano.html" style="display:block;color:inherit;">Monte Casale da Le Quadre</a>
-<a href="/it/trails/monte-corno-busa-dei-capitani-nago.html" style="display:block;color:inherit;">Monte Corno e la Busa dei Capitani sopra Nago</a>
-<a href="/it/trails/monte-corno-battisti-trambileno.html" style="display:block;color:inherit;">Monte Corno Battisti dal parcheggio del Sassom</a>
-<a href="/it/trails/monte-macaion-malga-di-fondo.html" style="display:block;color:inherit;">Anello del Monte Macaion da Malga di Fondo</a>
+<a href="/it/trails/monclassico-presson-sundials.html" style="display:block;color:inherit;">Monclassico and Presson, the sundial villages</a>
+<a href="/it/trails/mont-seuc-to-sporthotel-sonne.html" style="display:block;color:inherit;">Mont Sëuc to the Sporthotel Sonne</a>
+<a href="/it/trails/monte-casale-le-quadre-comano.html" style="display:block;color:inherit;">Monte Casale from Le Quadre</a>
+<a href="/it/trails/monte-corno-busa-dei-capitani-nago.html" style="display:block;color:inherit;">Monte Corno and the Busa dei Capitani above Nago</a>
+<a href="/it/trails/monte-corno-battisti-trambileno.html" style="display:block;color:inherit;">Monte Corno Battisti from the Sassom car park</a>
+<a href="/it/trails/monte-macaion-malga-di-fondo.html" style="display:block;color:inherit;">Monte Macaion loop from Malga di Fondo</a>
 <a href="/it/trails/monte-spinale-rifugio-graffer.html" style="display:block;color:inherit;">Monte Spinale – Rifugio Graffer</a>
 <a href="/it/trails/moos-helm.html" style="display:block;color:inherit;">Moos – Helm</a>
-<a href="/it/trails/moso-monte-arnese.html" style="display:block;color:inherit;">Da Moos al Monte Arnese (Hornischeck)</a>
+<a href="/it/trails/moso-monte-arnese.html" style="display:block;color:inherit;">Moos to Monte Arnese (Hornischeck)</a>
 <a href="/it/trails/mortisa-grotte-di-volpera.html" style="display:block;color:inherit;">Mortisa e le Grotte di Volpera</a>
-<a href="/it/trails/muehlbach-to-spinges.html" style="display:block;color:inherit;">Da Mühlbach a Spinges</a>
+<a href="/it/trails/muehlbach-to-spinges.html" style="display:block;color:inherit;">Mühlbach to Spinges</a>
 <a href="/it/trails/muhlenweg.html" style="display:block;color:inherit;">Mühlenweg</a>
-<a href="/it/trails/percorso-multisensoriale-centrale-lago-delle-buse.html" style="display:block;color:inherit;">Percorso multisensoriale da Centrale al Lago delle Buse</a>
+<a href="/it/trails/percorso-multisensoriale-centrale-lago-delle-buse.html" style="display:block;color:inherit;">Multisensory path from Centrale to the Lago delle Buse</a>
 <a href="/it/trails/natur-und-kulturweg.html" style="display:block;color:inherit;">Natur- und Kulturweg</a>
 <a href="/it/trails/naturerlebnispfad-sand-in-taufers.html" style="display:block;color:inherit;">Naturerlebnispfad Sand in Taufers</a>
 <a href="/it/trails/naturerlebnispfad-zans.html" style="display:block;color:inherit;">Naturerlebnispfad Zans</a>
 <a href="/it/trails/naturlehrpfad.html" style="display:block;color:inherit;">Naturlehrpfad</a>
 <a href="/it/trails/niederdorf-bellavista.html" style="display:block;color:inherit;">Niederdorf – Bellavista</a>
-<a href="/it/trails/niederdorf-lanaweg-loop.html" style="display:block;color:inherit;">Anello Niederdorf – Lanaweg</a>
+<a href="/it/trails/niederdorf-lanaweg-loop.html" style="display:block;color:inherit;">Niederdorf – Lanaweg loop</a>
 <a href="/it/trails/niederdorf-mooskirche.html" style="display:block;color:inherit;">Niederdorf – Mooskirche</a>
-<a href="/it/trails/noerderberg-alms-loop-naturns.html" style="display:block;color:inherit;">Anello delle malghe del Nörderberg, Naturns</a>
-<a href="/it/trails/oberkirn-to-verdins-via-prenn.html" style="display:block;color:inherit;">Da Oberkirn a Verdins per Prenn e Untertall</a>
-<a href="/it/trails/olang-welsberg-reservoir-path.html" style="display:block;color:inherit;">Da Olang a Welsberg lungo il bacino</a>
+<a href="/it/trails/noerderberg-alms-loop-naturns.html" style="display:block;color:inherit;">Nörderberg alms loop, Naturns</a>
+<a href="/it/trails/oberkirn-to-verdins-via-prenn.html" style="display:block;color:inherit;">Oberkirn to Verdins via Prenn and Untertall</a>
+<a href="/it/trails/olang-welsberg-reservoir-path.html" style="display:block;color:inherit;">Olang to Welsberg by the reservoir</a>
 <a href="/it/trails/ortise-malga-stabli.html" style="display:block;color:inherit;">Ortisè – Malga Stabli</a>
 <a href="/it/trails/ortisei-passo-sella.html" style="display:block;color:inherit;">Ortisei – Passo Sella</a>
 <a href="/it/trails/ortisei-seurasas.html" style="display:block;color:inherit;">Ortisei – Sëurasas</a>
-<a href="/it/trails/ortisei-valley-promenade.html" style="display:block;color:inherit;">Passeggiata di fondovalle a Ortisei</a>
+<a href="/it/trails/ortisei-valley-promenade.html" style="display:block;color:inherit;">Ortisei valley promenade</a>
 <a href="/it/trails/oswald-von-wolkenstein-weg.html" style="display:block;color:inherit;">Oswald-von-Wolkenstein-Weg</a>
-<a href="/it/trails/pala-di-santa-passo-di-lavaze.html" style="display:block;color:inherit;">Pala di Santa dal Passo di Lavazè</a>
+<a href="/it/trails/pala-di-santa-passo-di-lavaze.html" style="display:block;color:inherit;">Pala di Santa from the Passo di Lavazè</a>
 <a href="/it/trails/pana-raida.html" style="display:block;color:inherit;">Pana Raida</a>
 <a href="/it/trails/panoramarundweg.html" style="display:block;color:inherit;">Panoramarundweg</a>
 <a href="/it/trails/panoramarundweg-concordia-360.html" style="display:block;color:inherit;">Panoramarundweg Concordia 360°</a>
 <a href="/it/trails/panoramaweg-in-feldthurns.html" style="display:block;color:inherit;">Panoramaweg in Feldthurns</a>
 <a href="/it/trails/panoramaweg-burgraviato-merano.html" style="display:block;color:inherit;">Panoramaweg, Burgraviato – Merano</a>
-<a href="/it/trails/panoramaweg-luesen.html" style="display:block;color:inherit;">Sentiero panoramico di Luson</a>
+<a href="/it/trails/panoramaweg-luesen.html" style="display:block;color:inherit;">Panoramaweg, Lüsen</a>
 <a href="/it/trails/panoramaweg-oltradige-bassa-atesina.html" style="display:block;color:inherit;">Panoramaweg, Oltradige – Bassa Atesina</a>
-<a href="/it/trails/olang-bruneck-panoramic-path.html" style="display:block;color:inherit;">Sentiero panoramico da Olang a Bruneck</a>
+<a href="/it/trails/olang-bruneck-panoramic-path.html" style="display:block;color:inherit;">Panoramic path from Olang to Bruneck</a>
 <a href="/it/trails/monte-vederna.html" style="display:block;color:inherit;">Passeggiata a Monte Vederna – Croce degli Alpini</a>
 <a href="/it/trails/dos-paion-monte-corona.html" style="display:block;color:inherit;">Passeggiata al belvedere del Dos Paion sul Monte Corona</a>
 <a href="/it/trails/pra-del-manz-to-anterivo.html" style="display:block;color:inherit;">Passeggiata col passeggino tra i larici verso Anterivo</a>
@@ -865,54 +870,54 @@
 <a href="/it/trails/passeggiata-gourmet-cortina.html" style="display:block;color:inherit;">Passeggiata gourmet</a>
 <a href="/it/trails/rio-gambis-cavalese.html" style="display:block;color:inherit;">Passeggiata insolita lungo il Rio Gambis</a>
 <a href="/it/trails/ciajeole-malga-roncac-moena.html" style="display:block;color:inherit;">Passi nella storia: da Ciajeole a Malga Roncac</a>
-<a href="/it/trails/cimabanche-forcella-lerosa.html" style="display:block;color:inherit;">Da Passo Cimabanche a Forcella Lerosa</a>
-<a href="/it/trails/passo-cinque-croci-val-campelle.html" style="display:block;color:inherit;">Passo Cinque Croci da Ponte Conseria</a>
-<a href="/it/trails/costalunga-to-lake-carezza.html" style="display:block;color:inherit;">Da Passo Costalunga al Lago di Carezza</a>
-<a href="/it/trails/passo-duran-rifugio-carestiato.html" style="display:block;color:inherit;">Escursione al Rifugio Carestiato</a>
-<a href="/it/trails/passo-giau-to-rifugio-nuvolau.html" style="display:block;color:inherit;">Da Passo Giau al Rifugio Nuvolau</a>
-<a href="/it/trails/malga-costa-passo-lavaze.html" style="display:block;color:inherit;">Da Passo Lavazè a Malga Costa, andata e ritorno</a>
-<a href="/it/trails/passo-nigra-baita-messnerjoch.html" style="display:block;color:inherit;">Da Passo Nigra alla Baita Messnerjoch</a>
-<a href="/it/trails/passo-nigra-malga-hagner.html" style="display:block;color:inherit;">Da Passo Nigra alla Malga Hagner Alm</a>
-<a href="/it/trails/passo-nigra-to-tiers.html" style="display:block;color:inherit;">Da Passo Nigra a Tiers passando per il maso Jocher</a>
+<a href="/it/trails/cimabanche-forcella-lerosa.html" style="display:block;color:inherit;">Passo Cimabanche to Forcella Lerosa</a>
+<a href="/it/trails/passo-cinque-croci-val-campelle.html" style="display:block;color:inherit;">Passo Cinque Croci from Ponte Conseria</a>
+<a href="/it/trails/costalunga-to-lake-carezza.html" style="display:block;color:inherit;">Passo Costalunga to Lake Carezza</a>
+<a href="/it/trails/passo-duran-rifugio-carestiato.html" style="display:block;color:inherit;">Passo Duran to the Rifugio Carestiato</a>
+<a href="/it/trails/passo-giau-to-rifugio-nuvolau.html" style="display:block;color:inherit;">Passo Giau to Rifugio Nuvolau</a>
+<a href="/it/trails/malga-costa-passo-lavaze.html" style="display:block;color:inherit;">Passo Lavazè to Malga Costa</a>
+<a href="/it/trails/passo-nigra-baita-messnerjoch.html" style="display:block;color:inherit;">Passo Nigra to the Baita Messnerjoch</a>
+<a href="/it/trails/passo-nigra-malga-hagner.html" style="display:block;color:inherit;">Passo Nigra to the Malga Hagner Alm</a>
+<a href="/it/trails/passo-nigra-to-tiers.html" style="display:block;color:inherit;">Passo Nigra to Tiers by the Jocher farm</a>
 <a href="/it/trails/passo-oclini-gurndin-isi.html" style="display:block;color:inherit;">Passo Oclini, tra il Corno Nero e il Corno Bianco</a>
-<a href="/it/trails/passo-sella-rifugio-valentini-canazei.html" style="display:block;color:inherit;">Passo Sella e Rifugio Valentini da Canazei</a>
+<a href="/it/trails/passo-sella-rifugio-valentini-canazei.html" style="display:block;color:inherit;">Passo Sella and Rifugio Valentini from Canazei</a>
 <a href="/it/trails/tonale-forte-mero.html" style="display:block;color:inherit;">Passo Tonale – Forte Mero</a>
-<a href="/it/trails/tonale-forte-mero-forte-zaccarana.html" style="display:block;color:inherit;">Passo Tonale – Forte Mero e Forte Zaccarana</a>
-<a href="/it/trails/malga-pioda-pecol.html" style="display:block;color:inherit;">Da Pecòl a Malga Pioda, andata e ritorno</a>
+<a href="/it/trails/tonale-forte-mero-forte-zaccarana.html" style="display:block;color:inherit;">Passo Tonale – Forte Mero and Forte Zaccarana</a>
+<a href="/it/trails/malga-pioda-pecol.html" style="display:block;color:inherit;">Pecòl to Malga Pioda</a>
 <a href="/it/trails/pederoa-masi-picedac-costa.html" style="display:block;color:inherit;">Pederoa – Picedac – Costa</a>
-<a href="/it/trails/peio-paese-lago-covel.html" style="display:block;color:inherit;">Da Peio Paese al Lago Covel</a>
+<a href="/it/trails/peio-paese-lago-covel.html" style="display:block;color:inherit;">Peio Paese to Lago Covel</a>
 <a href="/it/trails/percorso-verde-primiero.html" style="display:block;color:inherit;">Percorso Verde (I percorsi del benessere)</a>
-<a href="/it/trails/piancavallo-malghe-loop.html" style="display:block;color:inherit;">Anello delle malghe di Piancavallo</a>
-<a href="/it/trails/pietralba-petersberger-leger.html" style="display:block;color:inherit;">Da Pietralba al Petersberger Leger</a>
+<a href="/it/trails/piancavallo-malghe-loop.html" style="display:block;color:inherit;">Piancavallo Malghe Loop</a>
+<a href="/it/trails/pietralba-petersberger-leger.html" style="display:block;color:inherit;">Pietralba to the Petersberger Leger</a>
 <a href="/it/trails/planetenweg-sentiero-dei-pianeti.html" style="display:block;color:inherit;">Planetenweg - Sentiero dei pianeti</a>
-<a href="/it/trails/russis-to-passo-delle-erbe.html" style="display:block;color:inherit;">Da Ponte Russis al Passo delle Erbe</a>
+<a href="/it/trails/russis-to-passo-delle-erbe.html" style="display:block;color:inherit;">Ponte Russis to Passo delle Erbe</a>
 <a href="/it/trails/ponte-su-funi.html" style="display:block;color:inherit;">Ponte su Funi Rio San Piero da Mezzano</a>
-<a href="/it/trails/pontesei-rifugio-bosconero.html" style="display:block;color:inherit;">Da Pontesei al Rifugio Bosconero</a>
+<a href="/it/trails/pontesei-rifugio-bosconero.html" style="display:block;color:inherit;">Pontesei to the Rifugio Bosconero</a>
 <a href="/it/trails/poststeig.html" style="display:block;color:inherit;">Poststeig</a>
-<a href="/it/trails/pozza-canto-acqua-winter.html" style="display:block;color:inherit;">Pozza lungo l’Avisio d’inverno</a>
+<a href="/it/trails/pozza-canto-acqua-winter.html" style="display:block;color:inherit;">Pozza along the Avisio in winter</a>
 <a href="/it/trails/pragser-wildsee-rossalm.html" style="display:block;color:inherit;">Pragser Wildsee – Rossalm</a>
-<a href="/it/trails/pragser-wildsee-huts-circuit.html" style="display:block;color:inherit;">Giro dei rifugi del Pragser Wildsee</a>
+<a href="/it/trails/pragser-wildsee-huts-circuit.html" style="display:block;color:inherit;">Pragser Wildsee huts circuit</a>
 <a href="/it/trails/prato-di-sorte-moena.html" style="display:block;color:inherit;">Prato di Sorte</a>
 <a href="/it/trails/prato-piazza-platzwiese.html" style="display:block;color:inherit;">Prato Piazza (Plätzwiese)</a>
-<a href="/it/trails/proazei-auronzo.html" style="display:block;color:inherit;">Anello di Proazei sopra il lago di Auronzo</a>
-<a href="/it/trails/promenadenweg-tiers.html" style="display:block;color:inherit;">Promenadenweg, Tires</a>
-<a href="/it/trails/punta-larici-pregasina.html" style="display:block;color:inherit;">Punta Larici sopra Pregasina</a>
-<a href="/it/trails/pyramidenrundweg-steinegg.html" style="display:block;color:inherit;">Giro delle piramidi di terra a Collepietra</a>
+<a href="/it/trails/proazei-auronzo.html" style="display:block;color:inherit;">Proazei loop above Lake Auronzo</a>
+<a href="/it/trails/promenadenweg-tiers.html" style="display:block;color:inherit;">Promenadenweg, Tiers</a>
+<a href="/it/trails/punta-larici-pregasina.html" style="display:block;color:inherit;">Punta Larici above Pregasina</a>
+<a href="/it/trails/pyramidenrundweg-steinegg.html" style="display:block;color:inherit;">Pyramidenrundweg, Steinegg</a>
 <a href="/it/trails/rafeil-rundweg.html" style="display:block;color:inherit;">Rafeil-Rundweg</a>
 <a href="/it/trails/raida-dl-luech.html" style="display:block;color:inherit;">Raida dl luech</a>
-<a href="/it/trails/ranui-to-zannes.html" style="display:block;color:inherit;">Da Ranui a Zannes</a>
-<a href="/it/trails/raststeinweg-loop-schenna.html" style="display:block;color:inherit;">Anello del Raststeinweg, Schenna</a>
+<a href="/it/trails/ranui-to-zannes.html" style="display:block;color:inherit;">Ranui to Zannes</a>
+<a href="/it/trails/raststeinweg-loop-schenna.html" style="display:block;color:inherit;">Raststeinweg loop, Schenna</a>
 <a href="/it/trails/resciesa-brogles.html" style="display:block;color:inherit;">Resciesa – Brogles</a>
-<a href="/it/trails/resciesa-summit-loop.html" style="display:block;color:inherit;">Anello della cima del Resciesa</a>
-<a href="/it/trails/val-noana-rifugio-fonteghi-to-rifugio-boz.html" style="display:block;color:inherit;">Il Rifugio Boz dal Rifugio Fonteghi in Val Noana</a>
-<a href="/it/trails/rifugio-contrin-alba-canazei.html" style="display:block;color:inherit;">Rifugio Contrin da Alba (Canazei)</a>
+<a href="/it/trails/resciesa-summit-loop.html" style="display:block;color:inherit;">Resciesa summit loop</a>
+<a href="/it/trails/val-noana-rifugio-fonteghi-to-rifugio-boz.html" style="display:block;color:inherit;">Rifugio Boz from Rifugio Fonteghi in Val Noana</a>
+<a href="/it/trails/rifugio-contrin-alba-canazei.html" style="display:block;color:inherit;">Rifugio Contrin from Alba (Canazei)</a>
 <a href="/it/trails/fazzon-lago-dei-caprioli.html" style="display:block;color:inherit;">Rifugio Fazzon – Lago dei Caprioli</a>
-<a href="/it/trails/rifugio-maranza-bindesi-trento.html" style="display:block;color:inherit;">Rifugio Maranza dal Rifugio Bindesi</a>
-<a href="/it/trails/rifugio-segantini-loop.html" style="display:block;color:inherit;">Anello del Rifugio Segantini</a>
-<a href="/it/trails/sesvenna-hut-to-malles.html" style="display:block;color:inherit;">Dal Rifugio Sesvenna a Mals</a>
-<a href="/it/trails/rifugio-sette-selle-palu-del-fersina.html" style="display:block;color:inherit;">Rifugio Sette Selle da Palù del Fersina</a>
+<a href="/it/trails/rifugio-maranza-bindesi-trento.html" style="display:block;color:inherit;">Rifugio Maranza from the Rifugio Bindesi</a>
+<a href="/it/trails/rifugio-segantini-loop.html" style="display:block;color:inherit;">Rifugio Segantini loop</a>
+<a href="/it/trails/sesvenna-hut-to-malles.html" style="display:block;color:inherit;">Rifugio Sesvenna to Mals</a>
+<a href="/it/trails/rifugio-sette-selle-palu-del-fersina.html" style="display:block;color:inherit;">Rifugio Sette Selle from Palù del Fersina</a>
 <a href="/it/trails/rifugio-stavel-denza.html" style="display:block;color:inherit;">Rifugio Stavel – Francesco Denza</a>
-<a href="/it/trails/val-canali-rifugio-treviso-loop.html" style="display:block;color:inherit;">L’anello del Rifugio Treviso in Val Canali</a>
+<a href="/it/trails/val-canali-rifugio-treviso-loop.html" style="display:block;color:inherit;">Rifugio Treviso loop in Val Canali</a>
 <a href="/it/trails/roda-de-armentara.html" style="display:block;color:inherit;">Roda de Armentara</a>
 <a href="/it/trails/roda-de-cherz.html" style="display:block;color:inherit;">Roda de Cherz</a>
 <a href="/it/trails/roda-dles-viles.html" style="display:block;color:inherit;">Roda dles Viles</a>
@@ -932,34 +937,34 @@
 <a href="/it/trails/rundweg-st-magdalena.html" style="display:block;color:inherit;">Rundweg St. Magdalena</a>
 <a href="/it/trails/sagenweg-sentiero-delle-leggende.html" style="display:block;color:inherit;">Sagenweg - Sentiero delle leggende</a>
 <a href="/it/trails/san-cassiano-pralongia-corvara.html" style="display:block;color:inherit;">San Cassiano – Pralongiá – Corvara</a>
-<a href="/it/trails/san-giacomo-ortisei.html" style="display:block;color:inherit;">San Giacomo da Ortisei</a>
-<a href="/it/trails/san-giovanni-bivacco-arcioni-biacesa.html" style="display:block;color:inherit;">San Giovanni e il Bivacco Arcioni sopra Biacesa</a>
-<a href="/it/trails/san-giuliano-garzone-vacarsa-lakes.html" style="display:block;color:inherit;">Laghi di San Giuliano, Garzonè e Vacarsa</a>
+<a href="/it/trails/san-giacomo-ortisei.html" style="display:block;color:inherit;">San Giacomo from Ortisei</a>
+<a href="/it/trails/san-giovanni-bivacco-arcioni-biacesa.html" style="display:block;color:inherit;">San Giovanni and the Bivacco Arcioni above Biacesa</a>
+<a href="/it/trails/san-giuliano-garzone-vacarsa-lakes.html" style="display:block;color:inherit;">San Giuliano, Garzonè and Vacarsa lakes</a>
 <a href="/it/trails/san-leonardo-lisignago.html" style="display:block;color:inherit;">San Leonardo e le campagne di Lisignago</a>
-<a href="/it/trails/condino-san-lorenzo-grande-guerra.html" style="display:block;color:inherit;">San Lorenzo sopra Condino, sui sentieri della Grande Guerra</a>
-<a href="/it/trails/st-lorenzen-maria-saalen.html" style="display:block;color:inherit;">Da San Lorenzo a Maria Sares</a>
+<a href="/it/trails/condino-san-lorenzo-grande-guerra.html" style="display:block;color:inherit;">San Lorenzo above Condino, by the paths of the Great War</a>
+<a href="/it/trails/st-lorenzen-maria-saalen.html" style="display:block;color:inherit;">San Lorenzo to Maria Sares</a>
 <a href="/it/trails/san-martino-bosco-scolpito.html" style="display:block;color:inherit;">San Martino – Bosco Scolpito</a>
 <a href="/it/trails/malga-ces.html" style="display:block;color:inherit;">San Martino di Castrozza - Malga Ces</a>
 <a href="/it/trails/malga-crel.html" style="display:block;color:inherit;">San Martino di Castrozza - Malga Crel</a>
 <a href="/it/trails/malga-valcigolera.html" style="display:block;color:inherit;">San Martino di Castrozza - Malga Valcigolera</a>
 <a href="/it/trails/val-di-roda-prati-col.html" style="display:block;color:inherit;">San Martino di Castrozza - Val di Roda - Prati Col</a>
-<a href="/it/trails/san-vigilio-senter-dei-cavai.html" style="display:block;color:inherit;">San Vigilio e il Senter dei Cavai</a>
-<a href="/it/trails/san-vigilio-le-dla-creda.html" style="display:block;color:inherit;">Da San Vigilio a Lé dla Creda</a>
-<a href="/it/trails/pian-de-namos-auronzo.html" style="display:block;color:inherit;">Da Santa Caterina a Pian de Namos, andata e ritorno</a>
-<a href="/it/trails/pian-di-barco-auronzo.html" style="display:block;color:inherit;">Da Santa Caterina a Pian di Barco, andata e ritorno</a>
+<a href="/it/trails/san-vigilio-senter-dei-cavai.html" style="display:block;color:inherit;">San Vigilio and the Senter dei Cavai</a>
+<a href="/it/trails/san-vigilio-le-dla-creda.html" style="display:block;color:inherit;">San Vigilio to Lé dla Creda</a>
+<a href="/it/trails/pian-de-namos-auronzo.html" style="display:block;color:inherit;">Santa Caterina to Pian de Namos</a>
+<a href="/it/trails/pian-di-barco-auronzo.html" style="display:block;color:inherit;">Santa Caterina to Pian di Barco</a>
 <a href="/it/trails/santa-cristina-passo-sella.html" style="display:block;color:inherit;">Santa Cristina – Passo Sella</a>
-<a href="/it/trails/santa-cristina-farms-path.html" style="display:block;color:inherit;">Sentiero dei masi di Santa Cristina</a>
+<a href="/it/trails/santa-cristina-farms-path.html" style="display:block;color:inherit;">Santa Cristina farms path</a>
 <a href="/it/trails/santa-croce-brogles.html" style="display:block;color:inherit;">Santa Croce – Brogles</a>
-<a href="/it/trails/val-del-ri-mezzolombardo-fai.html" style="display:block;color:inherit;">SAT 602B in Val del Ri, da Mezzolombardo verso Fai della Paganella</a>
-<a href="/it/trails/sentiero-del-rio-torto-monterovere.html" style="display:block;color:inherit;">SAT E299 lungo il Rio Torto da Monterovere</a>
+<a href="/it/trails/val-del-ri-mezzolombardo-fai.html" style="display:block;color:inherit;">SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella</a>
+<a href="/it/trails/sentiero-del-rio-torto-monterovere.html" style="display:block;color:inherit;">SAT E299 down the Rio Torto from Monterovere</a>
 <a href="/it/trails/schluderbach-duerrensteinhuette.html" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
-<a href="/it/trails/schnalswaal-kastelbell-to-staben.html" style="display:block;color:inherit;">Schnalswaal, da Kastelbell a Staben</a>
-<a href="/it/trails/seceda-ridge-trail.html" style="display:block;color:inherit;">Sentiero di cresta del Seceda</a>
-<a href="/it/trails/seceda-via-rifugio-firenze.html" style="display:block;color:inherit;">Seceda passando per il Rifugio Firenze</a>
+<a href="/it/trails/schnalswaal-kastelbell-to-staben.html" style="display:block;color:inherit;">Schnalswaal, Kastelbell to Staben</a>
+<a href="/it/trails/seceda-ridge-trail.html" style="display:block;color:inherit;">Seceda Ridge Trail</a>
+<a href="/it/trails/seceda-via-rifugio-firenze.html" style="display:block;color:inherit;">Seceda via the Rifugio Firenze</a>
 <a href="/it/trails/seerundweg.html" style="display:block;color:inherit;">Seerundweg</a>
 <a href="/it/trails/seerundweg-antholzer-see.html" style="display:block;color:inherit;">Seerundweg Antholzer See</a>
 <a href="/it/trails/seeweg-val-d-ultimo.html" style="display:block;color:inherit;">Seeweg, Val d'Ultimo</a>
-<a href="/it/trails/selva-way-of-the-cross.html" style="display:block;color:inherit;">Via Crucis di Selva</a>
+<a href="/it/trails/selva-way-of-the-cross.html" style="display:block;color:inherit;">Selva Way of the Cross</a>
 <a href="/it/trails/senter-dei-popi-madonna-del-lares.html" style="display:block;color:inherit;">Senter dei Popi – Madonna del Lares</a>
 <a href="/it/trails/sentiero-botanico-grauno-capriana.html" style="display:block;color:inherit;">Sentiero botanico naturalistico</a>
 <a href="/it/trails/sentiero-del-sabadalt.html" style="display:block;color:inherit;">Sentiero del Sabadalt</a>
@@ -970,122 +975,122 @@
 <a href="/it/trails/seurasas.html" style="display:block;color:inherit;">Sëurasas</a>
 <a href="/it/trails/sexten-gasthof-panorama.html" style="display:block;color:inherit;">Sexten – Gasthof Panorama</a>
 <a href="/it/trails/sexten-innerfeldtal.html" style="display:block;color:inherit;">Sexten – Innerfeldtal</a>
-<a href="/it/trails/sexten-innichen-there-and-back.html" style="display:block;color:inherit;">Sexten – Innichen, andata e ritorno</a>
+<a href="/it/trails/sexten-innichen-there-and-back.html" style="display:block;color:inherit;">Sexten – Innichen and back</a>
 <a href="/it/trails/sexten-waldkapelle.html" style="display:block;color:inherit;">Sexten – Waldkapelle</a>
 <a href="/it/trails/sextener-rundweg.html" style="display:block;color:inherit;">Sextener Rundweg</a>
 <a href="/it/trails/siror.html" style="display:block;color:inherit;">Siror</a>
 <a href="/it/trails/sissiweg-sentiero-sissi.html" style="display:block;color:inherit;">Sissiweg - Sentiero Sissi</a>
-<a href="/it/trails/siusi-geological-mile.html" style="display:block;color:inherit;">Il miglio geologico di Siusi</a>
-<a href="/it/trails/unterstell-farms-loop-naturns.html" style="display:block;color:inherit;">Anello dei masi del Sonnenberg da Unterstell, Naturns</a>
+<a href="/it/trails/siusi-geological-mile.html" style="display:block;color:inherit;">Siusi geological mile</a>
+<a href="/it/trails/unterstell-farms-loop-naturns.html" style="display:block;color:inherit;">Sonnenberg farms loop from Unterstell, Naturns</a>
 <a href="/it/trails/sonnenberger-panoramaweg-sentiero.html" style="display:block;color:inherit;">Sonnenberger Panoramaweg - Sentiero</a>
-<a href="/it/trails/sonnenrundweg-stuls.html" style="display:block;color:inherit;">Anello del Sonnenrundweg a Stuls</a>
-<a href="/it/trails/sorafurcia-plan-de-corones.html" style="display:block;color:inherit;">Da Sorafurcia a Plan de Corones, andata e ritorno</a>
+<a href="/it/trails/sonnenrundweg-stuls.html" style="display:block;color:inherit;">Sonnenrundweg loop at Stuls</a>
+<a href="/it/trails/sorafurcia-plan-de-corones.html" style="display:block;color:inherit;">Sorafurcia to Plan de Corones</a>
 <a href="/it/trails/st-agatha-rundweg.html" style="display:block;color:inherit;">St. Agatha Rundweg</a>
-<a href="/it/trails/stabnerwaal-staben-to-tschars.html" style="display:block;color:inherit;">Stabnerwaal, da Staben a Tschars</a>
+<a href="/it/trails/stabnerwaal-staben-to-tschars.html" style="display:block;color:inherit;">Stabnerwaal, Staben to Tschars</a>
 <a href="/it/trails/steger-buhel-runde.html" style="display:block;color:inherit;">Steger-Bühel-Runde</a>
 <a href="/it/trails/steine-erzahlen.html" style="display:block;color:inherit;">Steine erzählen</a>
-<a href="/it/trails/steinegg-osservatorio-winter.html" style="display:block;color:inherit;">Da Steinegg all’osservatorio di Gummer d’inverno</a>
+<a href="/it/trails/steinegg-osservatorio-winter.html" style="display:block;color:inherit;">Steinegg to the Gummer observatory in winter</a>
 <a href="/it/trails/steinegger-hohenweg.html" style="display:block;color:inherit;">Steinegger Höhenweg</a>
-<a href="/it/trails/steinhaus-panoramic-path.html" style="display:block;color:inherit;">Sentiero panoramico di Steinhaus</a>
-<a href="/it/trails/steinmeile-valdaora.html" style="display:block;color:inherit;">Sentiero tematico “Steinmeile” a Valdaora di Sotto</a>
+<a href="/it/trails/steinhaus-panoramic-path.html" style="display:block;color:inherit;">Steinhaus panoramic path</a>
+<a href="/it/trails/steinmeile-valdaora.html" style="display:block;color:inherit;">Steinmeile stone trail</a>
 <a href="/it/trails/sui-pascoli-di-malga-vernera.html" style="display:block;color:inherit;">Sui Pascoli di Malga Vernera</a>
 <a href="/it/trails/antichi-pastori-erranti-vigo.html" style="display:block;color:inherit;">Sulla via degli antichi pastori erranti</a>
 <a href="/it/trails/giotto-della-val-di-fassa-mazzin-pera.html" style="display:block;color:inherit;">Sulle tracce dei dipinti del Giotto della Val di Fassa</a>
 <a href="/it/trails/talrundweg.html" style="display:block;color:inherit;">Talrundweg</a>
-<a href="/it/trails/taser-hoehenweg-haashof-schenna.html" style="display:block;color:inherit;">Taser Höhenweg fino all’Haashof, Schenna</a>
-<a href="/it/trails/aschbach-st-vigil-terrainkur-1.html" style="display:block;color:inherit;">Sentiero Terrainkur 1, da Aschbach a St. Vigil</a>
-<a href="/it/trails/altfasstal-wieserhuette-winter.html" style="display:block;color:inherit;">La Valle Altafossa fino al Rifugio Wieser d’inverno</a>
-<a href="/it/trails/anterselva-di-mezzo-alta-via-malga-berger.html" style="display:block;color:inherit;">L’anello dell’Alta Via di Anterselva di Mezzo</a>
-<a href="/it/trails/via-del-castello-dercolo-castel-belasi.html" style="display:block;color:inherit;">Via del castello tra Dercolo e Castel Belasi</a>
-<a href="/it/trails/castagneti-di-darzo-storo.html" style="display:block;color:inherit;">I castagneti di Darzo</a>
-<a href="/it/trails/anello-del-colle-di-tenna.html" style="display:block;color:inherit;">Anello del Colle di Tenna</a>
-<a href="/it/trails/carezza-elisabeth-promenade-winter.html" style="display:block;color:inherit;">La Passeggiata Elisabetta a Carezza d’inverno</a>
-<a href="/it/trails/trincee-nagia-grom-mori.html" style="display:block;color:inherit;">Le trincee della Grande Guerra sul Nagià Grom</a>
-<a href="/it/trails/percorso-forra-del-lupo-da-zencheri.html" style="display:block;color:inherit;">Il percorso della Forra del Lupo da Zencheri</a>
-<a href="/it/trails/monte-brione-forts-riva-del-garda.html" style="display:block;color:inherit;">I forti del Monte Brione sopra Riva del Garda</a>
-<a href="/it/trails/gais-waalweg-loop.html" style="display:block;color:inherit;">Anello del sentiero della roggia di Gais</a>
-<a href="/it/trails/giro-del-tomazol-lanzino.html" style="display:block;color:inherit;">Il Giro del Tomazol da Lanzino</a>
-<a href="/it/trails/eremo-e-lago-di-san-colombano.html" style="display:block;color:inherit;">Eremo e Lago di San Colombano</a>
-<a href="/it/trails/nova-levante-jocher-farm-loop.html" style="display:block;color:inherit;">L’anello del maso Jocher sopra Nova Levante</a>
-<a href="/it/trails/kienberg-legends-loop.html" style="display:block;color:inherit;">Anello delle leggende del Kienberg</a>
-<a href="/it/trails/ledro-trek-low-pieve-mezzolago-loop.html" style="display:block;color:inherit;">Il Ledro Trek Low da Pieve a Mezzolago</a>
-<a href="/it/trails/lake-carezza-long-loop.html" style="display:block;color:inherit;">Il percorso circolare lungo al Lago di Carezza</a>
-<a href="/it/trails/madonna-del-feles-parco-delle-fratte.html" style="display:block;color:inherit;">Il percorso della Madonna del Feles nel Parco delle Fratte</a>
-<a href="/it/trails/altopiano-di-vezzena-anello-del-verle.html" style="display:block;color:inherit;">Giro delle malghe attorno al Verle sull’Altopiano di Vezzena</a>
-<a href="/it/trails/alta-val-calamento-malga-cagnon.html" style="display:block;color:inherit;">Le malghe dell’alta Val Calamento, da Malga Valtrighetta</a>
-<a href="/it/trails/lungo-la-storia-del-baldo-da-polsa.html" style="display:block;color:inherit;">Lungo la storia del Baldo da Polsa: Corno della Paura e Monte Vignola</a>
-<a href="/it/trails/giro-dei-piani-di-bosentino.html" style="display:block;color:inherit;">Il giro dei Piani di Bosentino</a>
-<a href="/it/trails/frommer-alm-piazza-walther-mountain-cinema.html" style="display:block;color:inherit;">Il cinema di montagna Piazza Walther dalla Malga Frommer</a>
-<a href="/it/trails/anello-pomarolo-savignano.html" style="display:block;color:inherit;">L’anello Pomarolo–Savignano</a>
-<a href="/it/trails/riserva-naturale-fontanazzo-selva-di-grigno.html" style="display:block;color:inherit;">Gli stagni della Riserva naturale del Fontanazzo a Selva di Grigno</a>
-<a href="/it/trails/cascata-rio-bianco-stenico.html" style="display:block;color:inherit;">La Cascata del Rio Bianco e il BoscoArteStenico</a>
-<a href="/it/trails/roggia-di-calavino.html" style="display:block;color:inherit;">La Roggia di Calavino</a>
-<a href="/it/trails/fai-della-paganella-sentiero-ardito-alberto.html" style="display:block;color:inherit;">Il Sentiero Ardito Alberto a Fai della Paganella</a>
-<a href="/it/trails/sentiero-dell-olivo-arco.html" style="display:block;color:inherit;">Il Sentiero dell’Olivo ad Arco</a>
-<a href="/it/trails/strada-dei-pescatori-lago-di-levico.html" style="display:block;color:inherit;">La Strada dei Pescatori al Lago di Levico</a>
-<a href="/it/trails/anello-tre-rifugi-ra-stua.html" style="display:block;color:inherit;">Anello dei tre rifugi da Malga Ra Stua</a>
+<a href="/it/trails/taser-hoehenweg-haashof-schenna.html" style="display:block;color:inherit;">Taser Höhenweg to the Haashof, Schenna</a>
+<a href="/it/trails/aschbach-st-vigil-terrainkur-1.html" style="display:block;color:inherit;">Terrainkur path 1, Aschbach to St. Vigil</a>
+<a href="/it/trails/altfasstal-wieserhuette-winter.html" style="display:block;color:inherit;">The Altfass valley to the Wieserhütte in winter</a>
+<a href="/it/trails/anterselva-di-mezzo-alta-via-malga-berger.html" style="display:block;color:inherit;">The Antholz Mittertal high walk loop</a>
+<a href="/it/trails/via-del-castello-dercolo-castel-belasi.html" style="display:block;color:inherit;">The castle road from Dercolo to Castel Belasi</a>
+<a href="/it/trails/castagneti-di-darzo-storo.html" style="display:block;color:inherit;">The chestnut woods of Darzo</a>
+<a href="/it/trails/anello-del-colle-di-tenna.html" style="display:block;color:inherit;">The Colle di Tenna loop</a>
+<a href="/it/trails/carezza-elisabeth-promenade-winter.html" style="display:block;color:inherit;">The Elisabeth Promenade at Carezza in winter</a>
+<a href="/it/trails/trincee-nagia-grom-mori.html" style="display:block;color:inherit;">The First World War trenches of the Nagià Grom</a>
+<a href="/it/trails/percorso-forra-del-lupo-da-zencheri.html" style="display:block;color:inherit;">The Forra del Lupo trench loop from Zencheri</a>
+<a href="/it/trails/monte-brione-forts-riva-del-garda.html" style="display:block;color:inherit;">The forts of Monte Brione above Riva del Garda</a>
+<a href="/it/trails/gais-waalweg-loop.html" style="display:block;color:inherit;">The Gais channel path loop</a>
+<a href="/it/trails/giro-del-tomazol-lanzino.html" style="display:block;color:inherit;">The Giro del Tomazol from Lanzino</a>
+<a href="/it/trails/eremo-e-lago-di-san-colombano.html" style="display:block;color:inherit;">The hermitage and lake of San Colombano</a>
+<a href="/it/trails/nova-levante-jocher-farm-loop.html" style="display:block;color:inherit;">The Jocher farm loop above Nova Levante</a>
+<a href="/it/trails/kienberg-legends-loop.html" style="display:block;color:inherit;">The Kienberg legends loop</a>
+<a href="/it/trails/ledro-trek-low-pieve-mezzolago-loop.html" style="display:block;color:inherit;">The Ledro Trek Low from Pieve to Mezzolago</a>
+<a href="/it/trails/lake-carezza-long-loop.html" style="display:block;color:inherit;">The long loop at the Lago di Carezza</a>
+<a href="/it/trails/madonna-del-feles-parco-delle-fratte.html" style="display:block;color:inherit;">The Madonna del Feles walk in the Parco delle Fratte</a>
+<a href="/it/trails/altopiano-di-vezzena-anello-del-verle.html" style="display:block;color:inherit;">The malghe loop around the Verle hill on the Vezzena plateau</a>
+<a href="/it/trails/alta-val-calamento-malga-cagnon.html" style="display:block;color:inherit;">The malghe of the upper Val Calamento, from Malga Valtrighetta</a>
+<a href="/it/trails/lungo-la-storia-del-baldo-da-polsa.html" style="display:block;color:inherit;">The Monte Baldo peace path from Polsa: Corno della Paura and Monte Vignola</a>
+<a href="/it/trails/giro-dei-piani-di-bosentino.html" style="display:block;color:inherit;">The Piani di Bosentino loop</a>
+<a href="/it/trails/frommer-alm-piazza-walther-mountain-cinema.html" style="display:block;color:inherit;">The Piazza Walther mountain cinema from the Frommer Alm</a>
+<a href="/it/trails/anello-pomarolo-savignano.html" style="display:block;color:inherit;">The Pomarolo–Savignano loop</a>
+<a href="/it/trails/riserva-naturale-fontanazzo-selva-di-grigno.html" style="display:block;color:inherit;">The ponds of the Fontanazzo nature reserve at Selva di Grigno</a>
+<a href="/it/trails/cascata-rio-bianco-stenico.html" style="display:block;color:inherit;">The Rio Bianco waterfall and BoscoArteStenico</a>
+<a href="/it/trails/roggia-di-calavino.html" style="display:block;color:inherit;">The Roggia di Calavino gorge</a>
+<a href="/it/trails/fai-della-paganella-sentiero-ardito-alberto.html" style="display:block;color:inherit;">The Sentiero Ardito Alberto at Fai della Paganella</a>
+<a href="/it/trails/sentiero-dell-olivo-arco.html" style="display:block;color:inherit;">The Sentiero dell’Olivo in Arco</a>
+<a href="/it/trails/strada-dei-pescatori-lago-di-levico.html" style="display:block;color:inherit;">The Strada dei Pescatori on Lake Levico</a>
+<a href="/it/trails/anello-tre-rifugi-ra-stua.html" style="display:block;color:inherit;">Three-hut loop from Malga Ra Stua</a>
 <a href="/it/trails/tione-bolbeno-madonna-del-lares.html" style="display:block;color:inherit;">Tione – Bolbeno – Madonna del Lares</a>
-<a href="/it/trails/cascata-di-tret-punto-panoramico.html" style="display:block;color:inherit;">Al punto panoramico della Cascata di Tret</a>
+<a href="/it/trails/cascata-di-tret-punto-panoramico.html" style="display:block;color:inherit;">To the Tret waterfall viewpoint</a>
 <a href="/it/trails/toblach-lago-di-dobbiaco.html" style="display:block;color:inherit;">Toblach – Lago di Dobbiaco</a>
 <a href="/it/trails/toblacher-hohenweg.html" style="display:block;color:inherit;">Toblacher Höhenweg</a>
 <a href="/it/trails/tonadico.html" style="display:block;color:inherit;">Tonadico</a>
 <a href="/it/trails/torggeleweg.html" style="display:block;color:inherit;">Törggeleweg</a>
 <a href="/it/trails/transacqua.html" style="display:block;color:inherit;">Transacqua</a>
-<a href="/it/trails/tre-cime-di-lavaredo-classic-circuit.html" style="display:block;color:inherit;">Il giro classico delle Tre Cime di Lavaredo</a>
-<a href="/it/trails/troi-da-la-tambres-ortisei.html" style="display:block;color:inherit;">Troi da la Tambres sopra Ortisei, andata e ritorno</a>
-<a href="/it/trails/monte-pana-troi-unika.html" style="display:block;color:inherit;">Troi Unika, sentiero d’arte sul Monte Pana</a>
+<a href="/it/trails/tre-cime-di-lavaredo-classic-circuit.html" style="display:block;color:inherit;">Tre Cime di Lavaredo classic circuit</a>
+<a href="/it/trails/troi-da-la-tambres-ortisei.html" style="display:block;color:inherit;">Troi da la Tambres, Ortisei</a>
+<a href="/it/trails/monte-pana-troi-unika.html" style="display:block;color:inherit;">Troi Unika art trail on Monte Pana</a>
 <a href="/it/trails/tru-di-artisc.html" style="display:block;color:inherit;">Tru di artisć</a>
 <a href="/it/trails/tru-di-lec.html" style="display:block;color:inherit;">Tru di Lëc</a>
 <a href="/it/trails/tru-dles-liondes.html" style="display:block;color:inherit;">Tru dles Liondes</a>
 <a href="/it/trails/tru-dles-viles.html" style="display:block;color:inherit;">Tru dles Viles</a>
 <a href="/it/trails/uciei-de-freines.html" style="display:block;color:inherit;">Uciei de Frëines</a>
-<a href="/it/trails/umes-hofer-alpl-malga-tuff.html" style="display:block;color:inherit;">Anello di Umes, Hofer Alpl e Malga Tuff</a>
-<a href="/it/trails/umser-rundweg-ums.html" style="display:block;color:inherit;">Sentiero circolare di Umes</a>
-<a href="/it/trails/albiano-lago-di-santa-colomba.html" style="display:block;color:inherit;">Salendo al Lago di Santa Colomba da Albiano</a>
-<a href="/it/trails/piramidi-di-segonzano-terrazzo-panoramico.html" style="display:block;color:inherit;">Al terrazzo panoramico sulle Piramidi di Segonzano</a>
-<a href="/it/trails/rifugio-caldenave-val-campelle.html" style="display:block;color:inherit;">Dalla Val Campelle al Rifugio Caldenave</a>
-<a href="/it/trails/val-d-algone-malga-nambi-malga-movlina.html" style="display:block;color:inherit;">Val d’Algone: da Malga Nambi a Malga Movlina</a>
+<a href="/it/trails/umes-hofer-alpl-malga-tuff.html" style="display:block;color:inherit;">Umes, Hofer Alpl and Malga Tuff loop</a>
+<a href="/it/trails/umser-rundweg-ums.html" style="display:block;color:inherit;">Umser Rundweg, Ums</a>
+<a href="/it/trails/albiano-lago-di-santa-colomba.html" style="display:block;color:inherit;">Up to the Lago di Santa Colomba from Albiano</a>
+<a href="/it/trails/piramidi-di-segonzano-terrazzo-panoramico.html" style="display:block;color:inherit;">Up to the viewing terrace over the Piramidi di Segonzano</a>
+<a href="/it/trails/rifugio-caldenave-val-campelle.html" style="display:block;color:inherit;">Val Campelle to the Rifugio Caldenave</a>
+<a href="/it/trails/val-d-algone-malga-nambi-malga-movlina.html" style="display:block;color:inherit;">Val d’Algone: from Malga Nambi to Malga Movlina</a>
 <a href="/it/trails/val-d-anna.html" style="display:block;color:inherit;">Val d’Anna</a>
 <a href="/it/trails/val-di-cembra-coast-to-coast.html" style="display:block;color:inherit;">Val di Cembra coast to coast</a>
-<a href="/it/trails/val-di-fumo-malga-bissina-rifugio.html" style="display:block;color:inherit;">Val di Fumo: dalla diga di Malga Bissina al Rifugio Val di Fumo</a>
-<a href="/it/trails/val-di-funes-panorama-trail.html" style="display:block;color:inherit;">Sentiero panoramico della Val di Funes</a>
-<a href="/it/trails/val-genova-cascate-nardis-lares.html" style="display:block;color:inherit;">Val Genova: dalla Cascata Nardis alle Cascate di Lares</a>
-<a href="/it/trails/val-san-nicolo-cascate-jonta.html" style="display:block;color:inherit;">Val San Nicolò fino alle cascate di Jonta, andata e ritorno</a>
-<a href="/it/trails/oberolang-alte-goste.html" style="display:block;color:inherit;">Da Valdaora di Sopra all’Alte Goste</a>
-<a href="/it/trails/niederolang-bad-bergfall.html" style="display:block;color:inherit;">Da Valdaora di Sotto a Bad Bergfall</a>
+<a href="/it/trails/val-di-fumo-malga-bissina-rifugio.html" style="display:block;color:inherit;">Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo</a>
+<a href="/it/trails/val-di-funes-panorama-trail.html" style="display:block;color:inherit;">Val di Funes Panorama Trail</a>
+<a href="/it/trails/val-genova-cascate-nardis-lares.html" style="display:block;color:inherit;">Val Genova: from the Cascata Nardis to the Lares waterfalls</a>
+<a href="/it/trails/val-san-nicolo-cascate-jonta.html" style="display:block;color:inherit;">Val San Nicolò to the Jonta waterfalls</a>
+<a href="/it/trails/oberolang-alte-goste.html" style="display:block;color:inherit;">Valdaora di Sopra to the Alte Goste</a>
+<a href="/it/trails/niederolang-bad-bergfall.html" style="display:block;color:inherit;">Valdaora di Sotto to Bad Bergfall</a>
 <a href="/it/trails/valina-amola-segantini-cornisello.html" style="display:block;color:inherit;">Valina d’Amola – Segantini – Cornisello</a>
-<a href="/it/trails/vallesinella-cascate-malga-brenta-bassa.html" style="display:block;color:inherit;">Vallesinella: le Cascate di Mezzo e di Sotto e Malga Brenta Bassa</a>
-<a href="/it/trails/valley-floor-path-gais-uttenheim-and-back.html" style="display:block;color:inherit;">Sentiero di fondovalle da Gais verso Molini</a>
+<a href="/it/trails/vallesinella-cascate-malga-brenta-bassa.html" style="display:block;color:inherit;">Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa</a>
+<a href="/it/trails/valley-floor-path-gais-uttenheim-and-back.html" style="display:block;color:inherit;">Valley-floor path from Gais towards Mühlen</a>
 <a href="/it/trails/vallunga.html" style="display:block;color:inherit;">Vallunga</a>
 <a href="/it/trails/valser-rundweg.html" style="display:block;color:inherit;">Valser Rundweg</a>
 <a href="/it/trails/via-crucis-santa-cristina.html" style="display:block;color:inherit;">Via Crucis, Santa Cristina</a>
 <a href="/it/trails/vigo-borgo-dei-patins.html" style="display:block;color:inherit;">Vigo, borgo dei patins</a>
 <a href="/it/trails/vogelweider-rundweg.html" style="display:block;color:inherit;">Vogelweider Rundweg</a>
-<a href="/it/trails/voels-voelser-weiher-winter.html" style="display:block;color:inherit;">Da Völs al Völser Weiher d’inverno</a>
-<a href="/it/trails/voeran-to-hafling.html" style="display:block;color:inherit;">Da Vöran a Hafling passando per lo stagno di Bruggen</a>
+<a href="/it/trails/voels-voelser-weiher-winter.html" style="display:block;color:inherit;">Völs to the Völser Weiher in winter</a>
+<a href="/it/trails/voeran-to-hafling.html" style="display:block;color:inherit;">Vöran to Hafling past the Bruggen pond</a>
 <a href="/it/trails/walderlebnispfad-aschbach.html" style="display:block;color:inherit;">Walderlebnispfad Aschbach</a>
-<a href="/it/trails/passeggiata-intorno-al-colle-santa-lucia.html" style="display:block;color:inherit;">Passeggiata intorno al Colle di Santa Lucia</a>
+<a href="/it/trails/passeggiata-intorno-al-colle-santa-lucia.html" style="display:block;color:inherit;">Walk round the Colle di Santa Lucia</a>
 <a href="/it/trails/wallburgweg.html" style="display:block;color:inherit;">Wallburgweg</a>
 <a href="/it/trails/waltner-rundweg-18.html" style="display:block;color:inherit;">Waltner Rundweg 18</a>
 <a href="/it/trails/wildbad-innichen.html" style="display:block;color:inherit;">Wildbad Innichen</a>
-<a href="/it/trails/percorso-della-fauna-val-di-peio.html" style="display:block;color:inherit;">Percorso della fauna in Val di Peio</a>
+<a href="/it/trails/percorso-della-fauna-val-di-peio.html" style="display:block;color:inherit;">Wildlife trail in the Val di Peio</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Savoia, Francia</p>
 <a href="/it/trails/albanne.html" style="display:block;color:inherit;">Albanne</a>
 <a href="/it/trails/albannette-petite-boucle.html" style="display:block;color:inherit;">Albannette petite boucle</a>
 <a href="/it/trails/au-fil-de-l-arvan.html" style="display:block;color:inherit;">Au fil de l'Arvan</a>
 <a href="/it/trails/balade-du-plateau-d-assy-au-lac-vert.html" style="display:block;color:inherit;">Balade du Plateau d'Assy au Lac Vert</a>
 <a href="/it/trails/beaumollard.html" style="display:block;color:inherit;">Beaumollard</a>
-<a href="/it/trails/belavoine-cernix-to-paravy.html" style="display:block;color:inherit;">Strada di Bel’Avoine, da Le Cernix a Paravy</a>
-<a href="/it/trails/boucle-de-la-fullie-from-praz-gelaz.html" style="display:block;color:inherit;">Anello della Fullie da Praz-Gelaz</a>
+<a href="/it/trails/belavoine-cernix-to-paravy.html" style="display:block;color:inherit;">Bel’Avoine road, Le Cernix to Paravy</a>
+<a href="/it/trails/boucle-de-la-fullie-from-praz-gelaz.html" style="display:block;color:inherit;">Boucle de la Fullie from Praz-Gelaz</a>
 <a href="/it/trails/boucle-des-cascades.html" style="display:block;color:inherit;">Boucle des cascades</a>
 <a href="/it/trails/boucle-du-lac-de-la-thuile.html" style="display:block;color:inherit;">Boucle du Lac de la Thuile</a>
 <a href="/it/trails/boucle-du-lac-vert.html" style="display:block;color:inherit;">Boucle du Lac Vert</a>
 <a href="/it/trails/boucle-du-marais-des-chassettes.html" style="display:block;color:inherit;">Boucle du Marais des Chassettes</a>
 <a href="/it/trails/boucle-du-moulin-de-cornet.html" style="display:block;color:inherit;">Boucle du Moulin de Cornet</a>
 <a href="/it/trails/boucle-du-taillefer.html" style="display:block;color:inherit;">Boucle du Taillefer</a>
-<a href="/it/trails/chalets-brules-crest-voland.html" style="display:block;color:inherit;">Pista d’alpeggio dei Chalets Brûlés, Crest-Voland</a>
-<a href="/it/trails/chalets-de-doran-loop-from-plan-chevallier.html" style="display:block;color:inherit;">Anello degli Chalets de Doran da Plan Chevallier</a>
-<a href="/it/trails/chatillon-sur-cluses-to-cluses-and-back.html" style="display:block;color:inherit;">Da Châtillon-sur-Cluses giù a Cluses e ritorno</a>
+<a href="/it/trails/chalets-brules-crest-voland.html" style="display:block;color:inherit;">Chalets Brûlés pasture track, Crest-Voland</a>
+<a href="/it/trails/chalets-de-doran-loop-from-plan-chevallier.html" style="display:block;color:inherit;">Chalets de Doran loop from Plan Chevallier</a>
+<a href="/it/trails/chatillon-sur-cluses-to-cluses-and-back.html" style="display:block;color:inherit;">Châtillon-sur-Cluses down to Cluses and back</a>
 <a href="/it/trails/chemin-des-diligences.html" style="display:block;color:inherit;">Chemin des Diligences</a>
 <a href="/it/trails/circuit-beatrice-de-savoie.html" style="display:block;color:inherit;">Circuit Béatrice de Savoie</a>
 <a href="/it/trails/circuit-de-la-comtesse-cecile.html" style="display:block;color:inherit;">Circuit de la Comtesse Cécile</a>
@@ -1096,24 +1101,24 @@
 <a href="/it/trails/cret-de-la-parenche.html" style="display:block;color:inherit;">Crêt de la Parenche</a>
 <a href="/it/trails/cret-de-taliere.html" style="display:block;color:inherit;">Crêt de Talière</a>
 <a href="/it/trails/croix-de-pralognan.html" style="display:block;color:inherit;">Croix de Pralognan</a>
-<a href="/it/trails/croix-du-berger-from-lac-des-fees.html" style="display:block;color:inherit;">Croix du Berger dal Lac des Fées</a>
-<a href="/it/trails/croix-du-nivolet-along-the-ridge-from-la-feclaz.html" style="display:block;color:inherit;">Croix du Nivolet per le creste da La Féclaz</a>
-<a href="/it/trails/fornet-waterfall-loop-val-disere.html" style="display:block;color:inherit;">Anello della cascata del Fornet da Le Fornet</a>
+<a href="/it/trails/croix-du-berger-from-lac-des-fees.html" style="display:block;color:inherit;">Croix du Berger from the Lac des Fées</a>
+<a href="/it/trails/croix-du-nivolet-along-the-ridge-from-la-feclaz.html" style="display:block;color:inherit;">Croix du Nivolet along the ridge from La Féclaz</a>
+<a href="/it/trails/fornet-waterfall-loop-val-disere.html" style="display:block;color:inherit;">Fornet waterfall loop from Le Fornet</a>
 <a href="/it/trails/itineraire-de-decouverte-historique.html" style="display:block;color:inherit;">Itinéraire de découverte historique</a>
 <a href="/it/trails/itineraire-decouverte-de-la-nature.html" style="display:block;color:inherit;">Itinéraire découverte de la nature</a>
 <a href="/it/trails/la-croix-des-salles.html" style="display:block;color:inherit;">La Croix des Salles</a>
 <a href="/it/trails/la-galoppaz-par-la-combe-servenne.html" style="display:block;color:inherit;">La Galoppaz par la Combe Servenne</a>
-<a href="/it/trails/grande-berge-from-plan-de-la-lai.html" style="display:block;color:inherit;">La Grande Berge dal Plan de la Lai</a>
+<a href="/it/trails/grande-berge-from-plan-de-la-lai.html" style="display:block;color:inherit;">La Grande Berge from the Plan de la Lai</a>
 <a href="/it/trails/la-maitaz.html" style="display:block;color:inherit;">La Maïtaz</a>
-<a href="/it/trails/la-pierre-fendue-loop-from-lintre.html" style="display:block;color:inherit;">Anello della Pierre Fendue da Lintre</a>
+<a href="/it/trails/la-pierre-fendue-loop-from-lintre.html" style="display:block;color:inherit;">La Pierre Fendue loop from Lintre</a>
 <a href="/it/trails/la-plagne.html" style="display:block;color:inherit;">La Plagne</a>
 <a href="/it/trails/lac-blanc.html" style="display:block;color:inherit;">Lac Blanc</a>
-<a href="/it/trails/lac-d-armancette-from-la-frasse.html" style="display:block;color:inherit;">Lac d’Armancette da La Frasse</a>
+<a href="/it/trails/lac-d-armancette-from-la-frasse.html" style="display:block;color:inherit;">Lac d’Armancette from La Frasse</a>
 <a href="/it/trails/lac-de-darbon.html" style="display:block;color:inherit;">Lac de Darbon</a>
-<a href="/it/trails/lac-de-gers-from-the-pont-de-lededian.html" style="display:block;color:inherit;">Lac de Gers dal Pont de Lédédian</a>
+<a href="/it/trails/lac-de-gers-from-the-pont-de-lededian.html" style="display:block;color:inherit;">Lac de Gers from the Pont de Lédédian</a>
 <a href="/it/trails/lac-de-pramol.html" style="display:block;color:inherit;">Lac de Pramol</a>
-<a href="/it/trails/lac-de-saint-guerin-shore-path.html" style="display:block;color:inherit;">Sentiero sulla riva del Lac de Saint-Guérin</a>
-<a href="/it/trails/lac-des-cerces-and-the-three-lakes-from-plan-lachat.html" style="display:block;color:inherit;">Lac des Cerces e i tre laghi da Plan Lachat</a>
+<a href="/it/trails/lac-de-saint-guerin-shore-path.html" style="display:block;color:inherit;">Lac de Saint-Guérin shore path</a>
+<a href="/it/trails/lac-des-cerces-and-the-three-lakes-from-plan-lachat.html" style="display:block;color:inherit;">Lac des Cerces and the three lakes from Plan Lachat</a>
 <a href="/it/trails/lacs-du-chardonnet.html" style="display:block;color:inherit;">Lacs du Chardonnet</a>
 <a href="/it/trails/le-balcon-des-plagnes.html" style="display:block;color:inherit;">Le Balcon des Plagnes</a>
 <a href="/it/trails/le-belvedere-saint-pierre-d-albigny.html" style="display:block;color:inherit;">Le Belvédère (Saint-Pierre-d'Albigny)</a>
@@ -1124,88 +1129,88 @@
 <a href="/it/trails/le-terroir-de-serpoliere.html" style="display:block;color:inherit;">Le terroir de Serpolière</a>
 <a href="/it/trails/le-tour-de-l-armelaz.html" style="display:block;color:inherit;">Le tour de l'Armélaz</a>
 <a href="/it/trails/le-tour-des-hameaux-de-montandre-champessuit-et-grenis.html" style="display:block;color:inherit;">Le tour des hameaux de Montandré, Champessuit et Grenis</a>
-<a href="/it/trails/les-charmes-de-seythenex-loop.html" style="display:block;color:inherit;">Anello di Les Charmes de Seythenex</a>
+<a href="/it/trails/les-charmes-de-seythenex-loop.html" style="display:block;color:inherit;">Les Charmes de Seythenex loop</a>
 <a href="/it/trails/les-marais-d-albens.html" style="display:block;color:inherit;">Les Marais d'Albens</a>
-<a href="/it/trails/montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny.html" style="display:block;color:inherit;">Anello di Montbenoit e La Barme da Saint-Pierre-d’Albigny</a>
+<a href="/it/trails/montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny.html" style="display:block;color:inherit;">Montbenoit and La Barme loop from Saint-Pierre-d’Albigny</a>
 <a href="/it/trails/ombres-sur-l-alpage.html" style="display:block;color:inherit;">Ombres sur l'Alpage</a>
-<a href="/it/trails/plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge.html" style="display:block;color:inherit;">Plateau des Prés per La Balme da Notre-Dame-de-la-Gorge</a>
-<a href="/it/trails/rochebrune-crests-loop-from-le-leutaz.html" style="display:block;color:inherit;">Anello delle creste di Rochebrune da Le Leutaz</a>
+<a href="/it/trails/plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge.html" style="display:block;color:inherit;">Plateau des Prés by La Balme from Notre-Dame-de-la-Gorge</a>
+<a href="/it/trails/rochebrune-crests-loop-from-le-leutaz.html" style="display:block;color:inherit;">Rochebrune crests loop from Le Leutaz</a>
 <a href="/it/trails/route-du-lac.html" style="display:block;color:inherit;">Route du Lac</a>
-<a href="/it/trails/saint-pierre-dentremont-corbel-loop.html" style="display:block;color:inherit;">Anello da Saint-Pierre-d’Entremont a Corbel</a>
-<a href="/it/trails/sentier-de-lornaz-loop-from-verchaix.html" style="display:block;color:inherit;">Anello del Sentier de Lornaz da Verchaix</a>
+<a href="/it/trails/saint-pierre-dentremont-corbel-loop.html" style="display:block;color:inherit;">Saint-Pierre-d’Entremont to Corbel loop</a>
+<a href="/it/trails/sentier-de-lornaz-loop-from-verchaix.html" style="display:block;color:inherit;">Sentier de Lornaz loop from Verchaix</a>
 <a href="/it/trails/sentier-des-buis.html" style="display:block;color:inherit;">Sentier des Buis</a>
 <a href="/it/trails/sentier-des-ecureuils.html" style="display:block;color:inherit;">Sentier des Écureuils</a>
 <a href="/it/trails/sentier-des-patriotes.html" style="display:block;color:inherit;">Sentier des Patriotes</a>
 <a href="/it/trails/sentier-eco-sylve-de-poingt-ravier.html" style="display:block;color:inherit;">Sentier éco-sylve de Poingt-Ravier</a>
-<a href="/it/trails/val-pelouse-crest-path-perriere-refuge.html" style="display:block;color:inherit;">Sentiero di cresta di Val Pelouse e rifugio della Perrière</a>
+<a href="/it/trails/val-pelouse-crest-path-perriere-refuge.html" style="display:block;color:inherit;">Val Pelouse crest path and Perrière refuge</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Alpi francesi, Francia</p>
-<a href="/it/trails/alpage-des-cloutons-loop-saint-honore-1500.html" style="display:block;color:inherit;">Anello dell’Alpage des Cloutons da Saint-Honoré 1500</a>
+<a href="/it/trails/alpage-des-cloutons-loop-saint-honore-1500.html" style="display:block;color:inherit;">Alpage des Cloutons loop from Saint-Honoré 1500</a>
 <a href="/it/trails/balcons-de-rambaud.html" style="display:block;color:inherit;">Balcons de Rambaud</a>
-<a href="/it/trails/canal-de-l-adroit-loop-from-colmars.html" style="display:block;color:inherit;">Anello del Canal de l’Adroit da Colmars</a>
-<a href="/it/trails/clelles-canal-loop.html" style="display:block;color:inherit;">Anello del canale di Clelles</a>
-<a href="/it/trails/clos-raffin-loop-from-le-chazelet.html" style="display:block;color:inherit;">Anello di Clos Raffin da Le Chazelet</a>
-<a href="/it/trails/col-d-anelle-from-saint-dalmas-le-selvage.html" style="display:block;color:inherit;">Col d’Anelle da Saint-Dalmas-le-Selvage</a>
-<a href="/it/trails/couzon-loop-saint-pierre-de-chartreuse.html" style="display:block;color:inherit;">Anello del Couzon da Saint-Pierre-de-Chartreuse</a>
-<a href="/it/trails/fort-dauphin-and-fort-des-trois-tetes-from-la-vachette.html" style="display:block;color:inherit;">Fort Dauphin e Fort des Trois Têtes da La Vachette</a>
-<a href="/it/trails/fort-du-murier-loop-gieres.html" style="display:block;color:inherit;">Anello del Fort du Murier sopra Gières</a>
-<a href="/it/trails/gresse-valley-loop-miribel-lanchatre.html" style="display:block;color:inherit;">Anello della valle della Gresse da Miribel-Lanchâtre</a>
-<a href="/it/trails/lac-de-roue-belvederes-from-arvieux.html" style="display:block;color:inherit;">I belvedere del Lac de Roue da Arvieux</a>
-<a href="/it/trails/lac-de-souliers-from-the-casse-deserte.html" style="display:block;color:inherit;">Lac de Souliers dalla Casse Déserte</a>
-<a href="/it/trails/lac-des-beraudes-from-laval.html" style="display:block;color:inherit;">Lac des Béraudes da Laval</a>
-<a href="/it/trails/lac-des-chiens-from-le-bourget.html" style="display:block;color:inherit;">Lac des Chiens da Le Bourget</a>
-<a href="/it/trails/lac-du-crachet-from-crevoux.html" style="display:block;color:inherit;">Lac du Crachet da Crévoux</a>
-<a href="/it/trails/lac-lavoir-from-the-granges-de-la-vallee-etroite.html" style="display:block;color:inherit;">Lac Lavoir dalle Granges della Vallée Étroite</a>
-<a href="/it/trails/lac-long-and-lac-rond-loop-from-laval.html" style="display:block;color:inherit;">Anello del Lac Long e del Lac Rond da Laval</a>
-<a href="/it/trails/laval-to-the-refuge-des-drayeres.html" style="display:block;color:inherit;">Da Laval al Refuge des Drayères</a>
-<a href="/it/trails/les-metairies-loop-from-la-condamine.html" style="display:block;color:inherit;">Anello delle Métairies da La Condamine</a>
-<a href="/it/trails/les-terrassettes-from-boscodon-abbey.html" style="display:block;color:inherit;">Les Terrassettes dall’abbazia di Boscodon</a>
-<a href="/it/trails/les-vistes-loop-from-fouillouse.html" style="display:block;color:inherit;">Anello delle Vistes da Fouillouse</a>
-<a href="/it/trails/moliere-plateau-loop-autrans.html" style="display:block;color:inherit;">Anello dell’altopiano di Molière sopra Autrans</a>
-<a href="/it/trails/port-saint-pierre-from-le-sauze-du-lac.html" style="display:block;color:inherit;">Port Saint-Pierre da Le Sauze-du-Lac</a>
-<a href="/it/trails/sentier-de-la-rochaille-from-meyronnes.html" style="display:block;color:inherit;">Sentier de la Rochaille da Meyronnes</a>
-<a href="/it/trails/hamlets-of-vallouise-and-pelvoux.html" style="display:block;color:inherit;">Le frazioni di Vallouise e Pelvoux</a>
+<a href="/it/trails/canal-de-l-adroit-loop-from-colmars.html" style="display:block;color:inherit;">Canal de l’Adroit loop from Colmars</a>
+<a href="/it/trails/clelles-canal-loop.html" style="display:block;color:inherit;">Clelles canal loop</a>
+<a href="/it/trails/clos-raffin-loop-from-le-chazelet.html" style="display:block;color:inherit;">Clos Raffin loop from Le Chazelet</a>
+<a href="/it/trails/col-d-anelle-from-saint-dalmas-le-selvage.html" style="display:block;color:inherit;">Col d’Anelle from Saint-Dalmas-le-Selvage</a>
+<a href="/it/trails/couzon-loop-saint-pierre-de-chartreuse.html" style="display:block;color:inherit;">Couzon loop from Saint-Pierre-de-Chartreuse</a>
+<a href="/it/trails/fort-dauphin-and-fort-des-trois-tetes-from-la-vachette.html" style="display:block;color:inherit;">Fort Dauphin and Fort des Trois Têtes from La Vachette</a>
+<a href="/it/trails/fort-du-murier-loop-gieres.html" style="display:block;color:inherit;">Fort du Murier loop above Gières</a>
+<a href="/it/trails/gresse-valley-loop-miribel-lanchatre.html" style="display:block;color:inherit;">Gresse valley loop from Miribel-Lanchâtre</a>
+<a href="/it/trails/lac-de-roue-belvederes-from-arvieux.html" style="display:block;color:inherit;">Lac de Roue belvederes from Arvieux</a>
+<a href="/it/trails/lac-de-souliers-from-the-casse-deserte.html" style="display:block;color:inherit;">Lac de Souliers from the Casse Déserte</a>
+<a href="/it/trails/lac-des-beraudes-from-laval.html" style="display:block;color:inherit;">Lac des Béraudes from Laval</a>
+<a href="/it/trails/lac-des-chiens-from-le-bourget.html" style="display:block;color:inherit;">Lac des Chiens from Le Bourget</a>
+<a href="/it/trails/lac-du-crachet-from-crevoux.html" style="display:block;color:inherit;">Lac du Crachet from Crévoux</a>
+<a href="/it/trails/lac-lavoir-from-the-granges-de-la-vallee-etroite.html" style="display:block;color:inherit;">Lac Lavoir from the Granges de la Vallée Étroite</a>
+<a href="/it/trails/lac-long-and-lac-rond-loop-from-laval.html" style="display:block;color:inherit;">Lac Long and Lac Rond loop from Laval</a>
+<a href="/it/trails/laval-to-the-refuge-des-drayeres.html" style="display:block;color:inherit;">Laval to the Refuge des Drayères</a>
+<a href="/it/trails/les-metairies-loop-from-la-condamine.html" style="display:block;color:inherit;">Les Métairies loop from La Condamine</a>
+<a href="/it/trails/les-terrassettes-from-boscodon-abbey.html" style="display:block;color:inherit;">Les Terrassettes from Boscodon Abbey</a>
+<a href="/it/trails/les-vistes-loop-from-fouillouse.html" style="display:block;color:inherit;">Les Vistes loop from Fouillouse</a>
+<a href="/it/trails/moliere-plateau-loop-autrans.html" style="display:block;color:inherit;">Molière plateau loop above Autrans</a>
+<a href="/it/trails/port-saint-pierre-from-le-sauze-du-lac.html" style="display:block;color:inherit;">Port Saint-Pierre from Le Sauze-du-Lac</a>
+<a href="/it/trails/sentier-de-la-rochaille-from-meyronnes.html" style="display:block;color:inherit;">Sentier de la Rochaille from Meyronnes</a>
+<a href="/it/trails/hamlets-of-vallouise-and-pelvoux.html" style="display:block;color:inherit;">The hamlets of Vallouise and Pelvoux</a>
 <a href="/it/trails/tour-de-chichilianne-loop.html" style="display:block;color:inherit;">Tour de Chichilianne</a>
-<a href="/it/trails/tour-du-bois-from-la-batie-vieille.html" style="display:block;color:inherit;">Tour du Bois da La Bâtie-Vieille</a>
+<a href="/it/trails/tour-du-bois-from-la-batie-vieille.html" style="display:block;color:inherit;">Tour du Bois from La Bâtie-Vieille</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Lombardia, Italia</p>
 <a href="/it/trails/arnoga-rifugio-federico-val-viola.html" style="display:block;color:inherit;">Arnoga – Rifugio Federico, Val Viola</a>
-<a href="/it/trails/funghi-di-terra-asso-rezzago.html" style="display:block;color:inherit;">Da Asso ai funghi di terra di Rezzago</a>
-<a href="/it/trails/colle-della-maresana-bergamo.html" style="display:block;color:inherit;">Da Bergamo al Colle della Maresana, andata e ritorno</a>
-<a href="/it/trails/brogno-nuvolone-viewpoint.html" style="display:block;color:inherit;">Da Brogno al belvedere del Nuvolone</a>
-<a href="/it/trails/brunate-churches-loop.html" style="display:block;color:inherit;">Anello delle chiese di Brunate</a>
-<a href="/it/trails/campo-moro-passo-di-campagneda.html" style="display:block;color:inherit;">Da Campo Moro al Passo di Campagneda</a>
-<a href="/it/trails/caglio-campoe-cassina-enco.html" style="display:block;color:inherit;">Da Campoè a Cassina Enco</a>
-<a href="/it/trails/case-di-viso-scursai-loop-pezzo.html" style="display:block;color:inherit;">Case di Viso e anello degli Scursai da Pezzo</a>
-<a href="/it/trails/caslino-derba-and-the-lambro.html" style="display:block;color:inherit;">Caslino d’Erba e il Lambro</a>
-<a href="/it/trails/chiareggio-rifugi-porro-ventina.html" style="display:block;color:inherit;">Da Chiareggio ai rifugi Porro e Ventina</a>
-<a href="/it/trails/cima-rest-formaggio-tombea-magasa.html" style="display:block;color:inherit;">Cima Rest, dove nasce il formaggio Tombea, andata e ritorno</a>
-<a href="/it/trails/eupilio-madonna-della-neve.html" style="display:block;color:inherit;">Eupilio e la Madonna della Neve</a>
-<a href="/it/trails/isola-laghi-del-baldiscio.html" style="display:block;color:inherit;">Da Isola ai laghi del Baldiscio</a>
-<a href="/it/trails/lasnigo-barni-crezzo-lake.html" style="display:block;color:inherit;">Lasnigo, Barni e il lago di Crezzo</a>
-<a href="/it/trails/monte-bestone-tremosine-loop.html" style="display:block;color:inherit;">Il Monte Bestone sopra Tremosine</a>
-<a href="/it/trails/monte-di-brianza-loop-valgreghentino.html" style="display:block;color:inherit;">Anello del Monte di Brianza da Valgreghentino</a>
-<a href="/it/trails/monte-scioscia-viewpoint-loop.html" style="display:block;color:inherit;">Anello del belvedere del Monte Scioscia</a>
-<a href="/it/trails/montevecchia-hills-loop-cernusco-station.html" style="display:block;color:inherit;">Anello delle colline di Montevecchia dalla stazione di Cernusco</a>
-<a href="/it/trails/nesso-budanchen-waterfall-loop.html" style="display:block;color:inherit;">Da Nesso alla cascata di Budanchen</a>
-<a href="/it/trails/passo-del-giovo-rifugio-sommafiume.html" style="display:block;color:inherit;">Dal Passo del Giovo al Rifugio Sommafiume</a>
-<a href="/it/trails/piani-di-artavaggio-reggetto.html" style="display:block;color:inherit;">Da Reggetto ai Piani di Artavaggio, andata e ritorno</a>
-<a href="/it/trails/rifugio-bozzi-case-di-viso-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Bozzi da Case di Viso, andata e ritorno</a>
-<a href="/it/trails/rifugio-prabello-swiss-border-loop.html" style="display:block;color:inherit;">Al Rifugio Prabello, lungo la frontiera</a>
-<a href="/it/trails/rifugio-val-malza-sant-apollonia-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Val Malza da Sant’Apollonia, andata e ritorno</a>
-<a href="/it/trails/giro-panoramico-riva-di-solto.html" style="display:block;color:inherit;">Giro panoramico di Riva di Solto</a>
-<a href="/it/trails/i-colmi-santa-maria-del-giogo.html" style="display:block;color:inherit;">Da Santa Maria del Giogo ai Colmi, andata e ritorno</a>
+<a href="/it/trails/funghi-di-terra-asso-rezzago.html" style="display:block;color:inherit;">Asso to the earth pyramids of Rezzago</a>
+<a href="/it/trails/colle-della-maresana-bergamo.html" style="display:block;color:inherit;">Bergamo to the Colle della Maresana</a>
+<a href="/it/trails/brogno-nuvolone-viewpoint.html" style="display:block;color:inherit;">Brogno to the Nuvolone viewpoint</a>
+<a href="/it/trails/brunate-churches-loop.html" style="display:block;color:inherit;">Brunate churches loop</a>
+<a href="/it/trails/campo-moro-passo-di-campagneda.html" style="display:block;color:inherit;">Campo Moro to the Passo di Campagneda</a>
+<a href="/it/trails/caglio-campoe-cassina-enco.html" style="display:block;color:inherit;">Campoè to Cassina Enco</a>
+<a href="/it/trails/case-di-viso-scursai-loop-pezzo.html" style="display:block;color:inherit;">Case di Viso and the Scursai loop from Pezzo</a>
+<a href="/it/trails/caslino-derba-and-the-lambro.html" style="display:block;color:inherit;">Caslino d’Erba and the Lambro</a>
+<a href="/it/trails/chiareggio-rifugi-porro-ventina.html" style="display:block;color:inherit;">Chiareggio to the Porro and Ventina huts</a>
+<a href="/it/trails/cima-rest-formaggio-tombea-magasa.html" style="display:block;color:inherit;">Cima Rest, where Tombea cheese is made</a>
+<a href="/it/trails/eupilio-madonna-della-neve.html" style="display:block;color:inherit;">Eupilio and the Madonna della Neve</a>
+<a href="/it/trails/isola-laghi-del-baldiscio.html" style="display:block;color:inherit;">Isola to the Baldiscio lakes</a>
+<a href="/it/trails/lasnigo-barni-crezzo-lake.html" style="display:block;color:inherit;">Lasnigo, Barni and the Crezzo lake</a>
+<a href="/it/trails/monte-bestone-tremosine-loop.html" style="display:block;color:inherit;">Monte Bestone above Tremosine</a>
+<a href="/it/trails/monte-di-brianza-loop-valgreghentino.html" style="display:block;color:inherit;">Monte di Brianza loop from Valgreghentino</a>
+<a href="/it/trails/monte-scioscia-viewpoint-loop.html" style="display:block;color:inherit;">Monte Scioscia viewpoint loop</a>
+<a href="/it/trails/montevecchia-hills-loop-cernusco-station.html" style="display:block;color:inherit;">Montevecchia hills loop from Cernusco station</a>
+<a href="/it/trails/nesso-budanchen-waterfall-loop.html" style="display:block;color:inherit;">Nesso to the Budanchen waterfall</a>
+<a href="/it/trails/passo-del-giovo-rifugio-sommafiume.html" style="display:block;color:inherit;">Passo del Giovo to the Rifugio Sommafiume</a>
+<a href="/it/trails/piani-di-artavaggio-reggetto.html" style="display:block;color:inherit;">Reggetto to the Piani di Artavaggio</a>
+<a href="/it/trails/rifugio-bozzi-case-di-viso-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Bozzi from Case di Viso</a>
+<a href="/it/trails/rifugio-prabello-swiss-border-loop.html" style="display:block;color:inherit;">Rifugio Prabello on the Swiss border</a>
+<a href="/it/trails/rifugio-val-malza-sant-apollonia-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Val Malza from Sant’Apollonia</a>
+<a href="/it/trails/giro-panoramico-riva-di-solto.html" style="display:block;color:inherit;">Riva di Solto panoramic loop</a>
+<a href="/it/trails/i-colmi-santa-maria-del-giogo.html" style="display:block;color:inherit;">Santa Maria del Giogo to I Colmi</a>
 <a href="/it/trails/sentiero-del-viandante-varenna-bellano.html" style="display:block;color:inherit;">Sentiero del Viandante: Varenna – Bellano</a>
-<a href="/it/trails/piramidi-di-zone-riserva-naturale.html" style="display:block;color:inherit;">Le Piramidi di Zone</a>
-<a href="/it/trails/lago-d-idro-lakeside-path-idro-to-rocca-d-anfo.html" style="display:block;color:inherit;">La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo</a>
-<a href="/it/trails/limone-sentiero-del-sole-ciclopedonale.html" style="display:block;color:inherit;">Il Sentiero del Sole e la ciclopedonale sul Garda a Limone</a>
-<a href="/it/trails/limone-cascata-di-sopino.html" style="display:block;color:inherit;">La cascata di Sopino dal lungolago di Limone sul Garda</a>
-<a href="/it/trails/santuario-di-montecastello-tignale.html" style="display:block;color:inherit;">Anello del santuario di Montecastello, Tignale</a>
-<a href="/it/trails/val-brandet-sant-antonio-corteno-golgi.html" style="display:block;color:inherit;">Val Brandet da Sant’Antonio, andata e ritorno</a>
-<a href="/it/trails/valle-delle-cartiere-toscolano-maderno.html" style="display:block;color:inherit;">Nella Valle delle Cartiere, Toscolano Maderno, andata e ritorno</a>
+<a href="/it/trails/piramidi-di-zone-riserva-naturale.html" style="display:block;color:inherit;">The earth pyramids of Zone</a>
+<a href="/it/trails/lago-d-idro-lakeside-path-idro-to-rocca-d-anfo.html" style="display:block;color:inherit;">The lakeside path from Idro to the Rocca d’Anfo</a>
+<a href="/it/trails/limone-sentiero-del-sole-ciclopedonale.html" style="display:block;color:inherit;">The Sentiero del Sole and the cycle path above Lake Garda at Limone</a>
+<a href="/it/trails/limone-cascata-di-sopino.html" style="display:block;color:inherit;">The Sopino waterfall from the lakefront of Limone sul Garda</a>
+<a href="/it/trails/santuario-di-montecastello-tignale.html" style="display:block;color:inherit;">Tignale to the Montecastello sanctuary</a>
+<a href="/it/trails/val-brandet-sant-antonio-corteno-golgi.html" style="display:block;color:inherit;">Val Brandet from Sant’Antonio</a>
+<a href="/it/trails/valle-delle-cartiere-toscolano-maderno.html" style="display:block;color:inherit;">Valle delle Cartiere, the paper-mill valley</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Friuli Venezia Giulia, Italia</p>
 <a href="/it/trails/anello-casera-vas-monte-buoi.html" style="display:block;color:inherit;">Anello Casera Vas - Casera Monte Buoi</a>
 <a href="/it/trails/anello-lago-di-verzegnis.html" style="display:block;color:inherit;">Anello del Lago di Verzegnis</a>
 <a href="/it/trails/raunis-cascate-belepeit.html" style="display:block;color:inherit;">Borgo Raunis e le cascate del rio Belepeit</a>
-<a href="/it/trails/rifugio-siera-longrone-sappada.html" style="display:block;color:inherit;">Da Cima Sappada al Rifugio Siera per il bosco del Longrone, andata e ritorno</a>
+<a href="/it/trails/rifugio-siera-longrone-sappada.html" style="display:block;color:inherit;">Cima Sappada to Rifugio Siera through the Longrone forest</a>
 <a href="/it/trails/col-dei-piais-claut.html" style="display:block;color:inherit;">Col dei Piais</a>
 <a href="/it/trails/monte-rest-da-passo-rest.html" style="display:block;color:inherit;">Dal Passo Rest al Monte Rest</a>
 <a href="/it/trails/fontanon-di-goriuda.html" style="display:block;color:inherit;">Fontanon di Goriuda</a>
@@ -1220,224 +1225,224 @@
 <a href="/it/trails/salita-casera-canin.html" style="display:block;color:inherit;">Salita a Casera Canin: balcone panoramico sulla val Resia</a>
 <a href="/it/trails/venzone-anello-delle-chiesette.html" style="display:block;color:inherit;">Sentiero Natura - Anello delle chiesette di Venzone</a>
 <a href="/it/trails/ta-lipa-pot-stolvizza.html" style="display:block;color:inherit;">Ta Lipa Pot - Percorso breve</a>
-<a href="/it/trails/piana-di-gemona-silans-spring-to-the-scluses-basin.html" style="display:block;color:inherit;">La piana di Gemona: dalla fontana di Silans agli Sclusés</a>
+<a href="/it/trails/piana-di-gemona-silans-spring-to-the-scluses-basin.html" style="display:block;color:inherit;">The plain of Gemona: from the Silans spring to the Sclusés basin</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Valle d'Aosta, Italia</p>
-<a href="/it/trails/alpenzu-walser-villages.html" style="display:block;color:inherit;">Alpenzù Piccolo e Alpenzù Grande</a>
-<a href="/it/trails/champoluc-mascognaz-waterfall.html" style="display:block;color:inherit;">Champoluc – cascata di Mascognaz</a>
-<a href="/it/trails/lago-blu-blanchard-ayas.html" style="display:block;color:inherit;">Lago Blu da Blanchard (Val d’Ayas)</a>
-<a href="/it/trails/lago-place-moulin-prarayer-bionaz.html" style="display:block;color:inherit;">Lago di Place Moulin fino a Prarayer (Bionaz)</a>
+<a href="/it/trails/alpenzu-walser-villages.html" style="display:block;color:inherit;">Alpenzù Piccolo and Alpenzù Grande</a>
+<a href="/it/trails/champoluc-mascognaz-waterfall.html" style="display:block;color:inherit;">Champoluc – Mascognaz waterfall</a>
+<a href="/it/trails/lago-blu-blanchard-ayas.html" style="display:block;color:inherit;">Lago Blu from Blanchard (Val d’Ayas)</a>
+<a href="/it/trails/lago-place-moulin-prarayer-bionaz.html" style="display:block;color:inherit;">Lago di Place Moulin to Prarayer (Bionaz)</a>
 <a href="/it/trails/periasc-antagnod.html" style="display:block;color:inherit;">Périasc – Antagnod</a>
 <a href="/it/trails/ru-courtaud-ayas.html" style="display:block;color:inherit;">Rû Courtaud</a>
 <a href="/it/trails/sentiero-della-regina-gressoney.html" style="display:block;color:inherit;">Sentiero della Regina</a>
 <a href="/it/trails/strada-lombarda-gressoney.html" style="display:block;color:inherit;">Strada Lombarda</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Piemonte, Italia</p>
-<a href="/it/trails/alice-meugliano-lakes-val-di-chy.html" style="display:block;color:inherit;">I laghi di Alice e Meugliano in Val di Chy</a>
-<a href="/it/trails/alpe-toglie-mattie.html" style="display:block;color:inherit;">Alpe Toglie da Mattie, andata e ritorno</a>
-<a href="/it/trails/ameno-anello-azzurro-mills-of-the-agogna.html" style="display:block;color:inherit;">Anello Azzurro di Ameno, i mulini dell’Agogna</a>
-<a href="/it/trails/bric-berciassa-loop-from-tetto-sales.html" style="display:block;color:inherit;">Anello del Bric Berciassa da Tetto Sales</a>
-<a href="/it/trails/gta-campello-monti-rimella.html" style="display:block;color:inherit;">Da Campello Monti a Rimella per la Bocchetta</a>
-<a href="/it/trails/campello-monti-alpe-fornale.html" style="display:block;color:inherit;">Da Campello Monti all’Alpe Fornale di Sopra</a>
-<a href="/it/trails/campello-monti-colle-usciolo.html" style="display:block;color:inherit;">Da Campello Monti al Colle dell’Usciolo</a>
-<a href="/it/trails/campello-monti-lago-capezzone.html" style="display:block;color:inherit;">Da Campello Monti al Lago del Capezzone</a>
-<a href="/it/trails/carboneri-frais-sentiero-dei-franchi-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2B: dalle Case Carboneri al Frais sul Sentiero dei Franchi</a>
-<a href="/it/trails/cassinelle-to-monte-del-ratto.html" style="display:block;color:inherit;">Da Cassinelle al Monte del Ratto</a>
-<a href="/it/trails/cervatto-madonna-del-balmone.html" style="display:block;color:inherit;">Da Cervatto alla Madonna del Balmone</a>
-<a href="/it/trails/carbonaie-path-talucco.html" style="display:block;color:inherit;">Sentiero delle Carbonaie al Talucco</a>
-<a href="/it/trails/chiotetti-loop-bruzolo.html" style="display:block;color:inherit;">Anello dei Chiotetti a Bruzolo</a>
-<a href="/it/trails/cima-bossola-valchiusella.html" style="display:block;color:inherit;">Cima Bossola in Valchiusella</a>
-<a href="/it/trails/colle-della-boaria-from-vallone-di-san-giovanni.html" style="display:block;color:inherit;">Colle della Boaria dal Vallone di San Giovanni</a>
-<a href="/it/trails/colletto-della-lausa-loop-from-entracque.html" style="display:block;color:inherit;">Anello del Colletto della Lausa da Entracque</a>
-<a href="/it/trails/fondo-tissone-tallorno-loop.html" style="display:block;color:inherit;">Anello Fondo, Tissone e Tallorno in Valchiusella</a>
-<a href="/it/trails/forte-santa-chiara-giaglione.html" style="display:block;color:inherit;">Forte di Santa Chiara da Giaglione, andata e ritorno</a>
-<a href="/it/trails/giro-del-ginepro-carcoforo.html" style="display:block;color:inherit;">Giro del Ginepro da Carcoforo</a>
-<a href="/it/trails/gravere-madonna-della-losa-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2: da Gravere a Madonna della Losa</a>
-<a href="/it/trails/gravere-madonna-della-losa-direct-path-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2A: da Gravere a Madonna della Losa per la via diretta</a>
-<a href="/it/trails/hamlets-loop-from-cappella-dell-olocco.html" style="display:block;color:inherit;">Il giro delle borgate dalla Cappella dell’Olocco</a>
-<a href="/it/trails/colli-pietrosi-loop-alfiano-natta.html" style="display:block;color:inherit;">Anello dei Colli Pietrosi da Alfiano Natta</a>
-<a href="/it/trails/juniper-trail-foresto.html" style="display:block;color:inherit;">Sentiero dei Ginepri a Foresto</a>
-<a href="/it/trails/balme-lago-afframont.html" style="display:block;color:inherit;">Il Lago Afframont dal Villaggio Albaron</a>
-<a href="/it/trails/lower-owl-trail-venaus.html" style="display:block;color:inherit;">Sentiero dei Gufi basso a Venaus, andata e ritorno</a>
-<a href="/it/trails/madonna-della-losa-meana-di-susa-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 3: da Madonna della Losa a Meana di Susa</a>
-<a href="/it/trails/mergozzo-to-montorfano-sentiero-azzurro.html" style="display:block;color:inherit;">Da Mergozzo a Montorfano lungo il Sentiero Azzurro</a>
-<a href="/it/trails/monte-galero-loop-from-bocchino-delle-meraviglie.html" style="display:block;color:inherit;">Anello del Monte Galero dal Bocchino delle Meraviglie</a>
-<a href="/it/trails/monte-giarolo-loop-from-volpara.html" style="display:block;color:inherit;">Anello del Monte Giarolo da Volpara</a>
-<a href="/it/trails/mulino-turcin-loop-lanzo.html" style="display:block;color:inherit;">Anello del Mulino Turcin a Lanzo Torinese</a>
-<a href="/it/trails/old-val-di-chy-lugnacco.html" style="display:block;color:inherit;">L’antica Val di Chy da Lugnacco</a>
-<a href="/it/trails/orrido-chouque-margrit-chianocco.html" style="display:block;color:inherit;">L’Orrido e il Chouqué di Margrit a Chianocco</a>
-<a href="/it/trails/pergolas-chestnut-woods-settimo-vittone.html" style="display:block;color:inherit;">Tra pergole e castagneti a Settimo Vittone</a>
-<a href="/it/trails/villar-focchiardo-pian-dell-orso.html" style="display:block;color:inherit;">Il Pian dell’Orso dall’Alpe Fumavecchia</a>
-<a href="/it/trails/rifugio-alpetto-vallone-bule-loop-meire-dacant.html" style="display:block;color:inherit;">Anello del Rifugio Alpetto e del Vallone Bulé da Meire Dacant</a>
-<a href="/it/trails/geat-montebenedetto-loop-san-giorio.html" style="display:block;color:inherit;">Anello del Rifugio GEAT e della Certosa di Montebenedetto</a>
-<a href="/it/trails/rifugio-soria-ellena-from-san-giacomo-di-entracque.html" style="display:block;color:inherit;">Rifugio Soria Ellena da San Giacomo di Entracque</a>
-<a href="/it/trails/rocchetta-tanaro-natural-park-loop.html" style="display:block;color:inherit;">Anello del Parco naturale di Rocchetta Tanaro</a>
-<a href="/it/trails/san-mauro-torinese-basilica-di-superga.html" style="display:block;color:inherit;">Da San Mauro Torinese alla Basilica di Superga</a>
-<a href="/it/trails/sentier8-loop-mompantero.html" style="display:block;color:inherit;">Il Sentier8 a Mompantero</a>
-<a href="/it/trails/sentiero-dei-ciclamini-macra.html" style="display:block;color:inherit;">Sentiero dei Ciclamini da Macra</a>
+<a href="/it/trails/alice-meugliano-lakes-val-di-chy.html" style="display:block;color:inherit;">Alice and Meugliano Lakes, Val di Chy</a>
+<a href="/it/trails/alpe-toglie-mattie.html" style="display:block;color:inherit;">Alpe Toglie, Mattie</a>
+<a href="/it/trails/ameno-anello-azzurro-mills-of-the-agogna.html" style="display:block;color:inherit;">Ameno Anello Azzurro, the mills of the Agogna</a>
+<a href="/it/trails/bric-berciassa-loop-from-tetto-sales.html" style="display:block;color:inherit;">Bric Berciassa loop from Tetto Sales</a>
+<a href="/it/trails/gta-campello-monti-rimella.html" style="display:block;color:inherit;">Campello Monti to Rimella over the Bocchetta</a>
+<a href="/it/trails/campello-monti-alpe-fornale.html" style="display:block;color:inherit;">Campello Monti to the Alpe Fornale di Sopra</a>
+<a href="/it/trails/campello-monti-colle-usciolo.html" style="display:block;color:inherit;">Campello Monti to the Colle dell’Usciolo</a>
+<a href="/it/trails/campello-monti-lago-capezzone.html" style="display:block;color:inherit;">Campello Monti to the Lago del Capezzone</a>
+<a href="/it/trails/carboneri-frais-sentiero-dei-franchi-tino-aime.html" style="display:block;color:inherit;">Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)</a>
+<a href="/it/trails/cassinelle-to-monte-del-ratto.html" style="display:block;color:inherit;">Cassinelle to Monte del Ratto</a>
+<a href="/it/trails/cervatto-madonna-del-balmone.html" style="display:block;color:inherit;">Cervatto to the Madonna del Balmone</a>
+<a href="/it/trails/carbonaie-path-talucco.html" style="display:block;color:inherit;">Charcoal Kilns Path, Talucco</a>
+<a href="/it/trails/chiotetti-loop-bruzolo.html" style="display:block;color:inherit;">Chiotetti Loop, Bruzolo</a>
+<a href="/it/trails/cima-bossola-valchiusella.html" style="display:block;color:inherit;">Cima Bossola, Valchiusella</a>
+<a href="/it/trails/colle-della-boaria-from-vallone-di-san-giovanni.html" style="display:block;color:inherit;">Colle della Boaria from the Vallone di San Giovanni</a>
+<a href="/it/trails/colletto-della-lausa-loop-from-entracque.html" style="display:block;color:inherit;">Colletto della Lausa loop from Entracque</a>
+<a href="/it/trails/fondo-tissone-tallorno-loop.html" style="display:block;color:inherit;">Fondo, Tissone and Tallorno Loop, Valchiusella</a>
+<a href="/it/trails/forte-santa-chiara-giaglione.html" style="display:block;color:inherit;">Forte di Santa Chiara, Giaglione</a>
+<a href="/it/trails/giro-del-ginepro-carcoforo.html" style="display:block;color:inherit;">Giro del Ginepro from Carcoforo</a>
+<a href="/it/trails/gravere-madonna-della-losa-tino-aime.html" style="display:block;color:inherit;">Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)</a>
+<a href="/it/trails/gravere-madonna-della-losa-direct-path-tino-aime.html" style="display:block;color:inherit;">Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)</a>
+<a href="/it/trails/hamlets-loop-from-cappella-dell-olocco.html" style="display:block;color:inherit;">Hamlets loop from the Cappella dell’Olocco</a>
+<a href="/it/trails/colli-pietrosi-loop-alfiano-natta.html" style="display:block;color:inherit;">I Colli Pietrosi loop from Alfiano Natta</a>
+<a href="/it/trails/juniper-trail-foresto.html" style="display:block;color:inherit;">Juniper Trail, Foresto</a>
+<a href="/it/trails/balme-lago-afframont.html" style="display:block;color:inherit;">Lake Afframont from Villaggio Albaron</a>
+<a href="/it/trails/lower-owl-trail-venaus.html" style="display:block;color:inherit;">Lower Owl Trail, Venaus</a>
+<a href="/it/trails/madonna-della-losa-meana-di-susa-tino-aime.html" style="display:block;color:inherit;">Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)</a>
+<a href="/it/trails/mergozzo-to-montorfano-sentiero-azzurro.html" style="display:block;color:inherit;">Mergozzo to Montorfano along the Sentiero Azzurro</a>
+<a href="/it/trails/monte-galero-loop-from-bocchino-delle-meraviglie.html" style="display:block;color:inherit;">Monte Galero loop from the Bocchino delle Meraviglie</a>
+<a href="/it/trails/monte-giarolo-loop-from-volpara.html" style="display:block;color:inherit;">Monte Giarolo loop from Volpara</a>
+<a href="/it/trails/mulino-turcin-loop-lanzo.html" style="display:block;color:inherit;">Mulino Turcin Loop, Lanzo Torinese</a>
+<a href="/it/trails/old-val-di-chy-lugnacco.html" style="display:block;color:inherit;">Old Val di Chy, Lugnacco</a>
+<a href="/it/trails/orrido-chouque-margrit-chianocco.html" style="display:block;color:inherit;">Orrido and Chouqué di Margrit, Chianocco</a>
+<a href="/it/trails/pergolas-chestnut-woods-settimo-vittone.html" style="display:block;color:inherit;">Pergolas and Chestnut Woods, Settimo Vittone</a>
+<a href="/it/trails/villar-focchiardo-pian-dell-orso.html" style="display:block;color:inherit;">Pian dell’Orso from Alpe Fumavecchia</a>
+<a href="/it/trails/rifugio-alpetto-vallone-bule-loop-meire-dacant.html" style="display:block;color:inherit;">Rifugio Alpetto and Vallone Bulé loop from Meire Dacant</a>
+<a href="/it/trails/geat-montebenedetto-loop-san-giorio.html" style="display:block;color:inherit;">Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio</a>
+<a href="/it/trails/rifugio-soria-ellena-from-san-giacomo-di-entracque.html" style="display:block;color:inherit;">Rifugio Soria Ellena from San Giacomo di Entracque</a>
+<a href="/it/trails/rocchetta-tanaro-natural-park-loop.html" style="display:block;color:inherit;">Rocchetta Tanaro natural park loop</a>
+<a href="/it/trails/san-mauro-torinese-basilica-di-superga.html" style="display:block;color:inherit;">San Mauro Torinese to the Basilica di Superga</a>
+<a href="/it/trails/sentier8-loop-mompantero.html" style="display:block;color:inherit;">Sentier8, Mompantero</a>
+<a href="/it/trails/sentiero-dei-ciclamini-macra.html" style="display:block;color:inherit;">Sentiero dei Ciclamini loop from Macra</a>
 <a href="/it/trails/sentiero-del-gioco-santo-stefano-roero.html" style="display:block;color:inherit;">Sentiero del Gioco, Santo Stefano Roero</a>
-<a href="/it/trails/sentiero-del-redio-corio.html" style="display:block;color:inherit;">Il Sentiero del Redìo a Corio</a>
-<a href="/it/trails/sentiero-delle-anime-traversella.html" style="display:block;color:inherit;">Sentiero delle Anime a Traversella</a>
-<a href="/it/trails/villar-dora-gir-dla-seja.html" style="display:block;color:inherit;">Il Gir d’la Seja intorno alla collina della Seja</a>
-<a href="/it/trails/mines-of-traversella.html" style="display:block;color:inherit;">Le miniere di Traversella</a>
-<a href="/it/trails/giaveno-selvaggio-bagagera.html" style="display:block;color:inherit;">L’anello di Selvaggio per Borgata Bagagera</a>
-<a href="/it/trails/condove-sentiero-dei-morti.html" style="display:block;color:inherit;">Il Sentiero dei Morti da Mocchie a Lajetto</a>
-<a href="/it/trails/giaveno-sentiero-antica-frontiera.html" style="display:block;color:inherit;">Il Sentiero dell’Antica Frontiera per il Colle del Besso</a>
-<a href="/it/trails/treville-loop-balcony-on-the-alps.html" style="display:block;color:inherit;">Anello di Treville, un balcone sulle Alpi</a>
-<a href="/it/trails/vineyards-almond-trees-loop-giaglione.html" style="display:block;color:inherit;">Le alture delle viti e dei mandorli a Giaglione</a>
+<a href="/it/trails/sentiero-del-redio-corio.html" style="display:block;color:inherit;">Sentiero del Redìo, Corio</a>
+<a href="/it/trails/sentiero-delle-anime-traversella.html" style="display:block;color:inherit;">Sentiero delle Anime, Traversella</a>
+<a href="/it/trails/villar-dora-gir-dla-seja.html" style="display:block;color:inherit;">The Gir d’la Seja round the Seja hill</a>
+<a href="/it/trails/mines-of-traversella.html" style="display:block;color:inherit;">The Mines of Traversella</a>
+<a href="/it/trails/giaveno-selvaggio-bagagera.html" style="display:block;color:inherit;">The Selvaggio loop by Borgata Bagagera</a>
+<a href="/it/trails/condove-sentiero-dei-morti.html" style="display:block;color:inherit;">The Sentiero dei Morti from Mocchie to Lajetto</a>
+<a href="/it/trails/giaveno-sentiero-antica-frontiera.html" style="display:block;color:inherit;">The Sentiero dell’Antica Frontiera by the Colle del Besso</a>
+<a href="/it/trails/treville-loop-balcony-on-the-alps.html" style="display:block;color:inherit;">Treville loop, a balcony on the Alps</a>
+<a href="/it/trails/vineyards-almond-trees-loop-giaglione.html" style="display:block;color:inherit;">Vineyards and Almond Trees Loop, Giaglione</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Veneto, Italia</p>
-<a href="/it/trails/archeovia-campetto-cima-marana.html" style="display:block;color:inherit;">Archeovia dal Campetto a Cima Marana, andata e ritorno</a>
-<a href="/it/trails/faigo-san-michele-malcesine-loop.html" style="display:block;color:inherit;">Faigo e San Michele sopra Malcesine</a>
-<a href="/it/trails/forte-enna-loop-torrebelvicino.html" style="display:block;color:inherit;">Anello del Forte Enna sopra Torrebelvicino</a>
-<a href="/it/trails/marana-passo-della-porta-cai-203.html" style="display:block;color:inherit;">Catena delle Tre Croci, sentiero CAI 203: da Marana al Passo della Porta</a>
-<a href="/it/trails/muccion-loop-valdagno.html" style="display:block;color:inherit;">Anello del Mucciòn sopra Valdagno</a>
-<a href="/it/trails/rifugio-bertagnoli-passo-laghetto-cai-204.html" style="display:block;color:inherit;">Catena delle Tre Croci, sentiero CAI 204: dal Rifugio Bertagnoli al Passo Laghetto</a>
-<a href="/it/trails/roccoli-path-muccion.html" style="display:block;color:inherit;">Sentiero dei Roccoli dal Mucciòn</a>
+<a href="/it/trails/archeovia-campetto-cima-marana.html" style="display:block;color:inherit;">Archeovia Campetto to Cima Marana</a>
+<a href="/it/trails/faigo-san-michele-malcesine-loop.html" style="display:block;color:inherit;">Faigo and San Michele above Malcesine</a>
+<a href="/it/trails/forte-enna-loop-torrebelvicino.html" style="display:block;color:inherit;">Forte Enna Loop above Torrebelvicino</a>
+<a href="/it/trails/marana-passo-della-porta-cai-203.html" style="display:block;color:inherit;">Marana to Passo della Porta (CAI 203)</a>
+<a href="/it/trails/muccion-loop-valdagno.html" style="display:block;color:inherit;">Mucciòn Loop above Valdagno</a>
+<a href="/it/trails/rifugio-bertagnoli-passo-laghetto-cai-204.html" style="display:block;color:inherit;">Rifugio Bertagnoli to Passo Laghetto (CAI 204)</a>
+<a href="/it/trails/roccoli-path-muccion.html" style="display:block;color:inherit;">Roccoli Path from the Mucciòn</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Liguria, Italia</p>
-<a href="/it/trails/agueta-lago-della-tina.html" style="display:block;color:inherit;">Da Agueta al Lago della Tina</a>
-<a href="/it/trails/varigotti-balcone-sul-mare.html" style="display:block;color:inherit;">Il Balcone sul Mare sopra Varigotti</a>
-<a href="/it/trails/biassa-sant-antonio-monesteroli.html" style="display:block;color:inherit;">Da Biassa a Monesteroli per la Scala grande</a>
-<a href="/it/trails/casa-del-romano-monte-antola.html" style="display:block;color:inherit;">Da Casa del Romano al Monte Antola</a>
-<a href="/it/trails/cascata-del-serpente-forte-geremia-loop-from-masone.html" style="display:block;color:inherit;">Anello della Cascata del Serpente e del Forte Geremia da Masone</a>
-<a href="/it/trails/colle-del-telegrafo-cigoletta-av5t.html" style="display:block;color:inherit;">Dal Colle del Telegrafo alla Cigoletta sul crinale delle Cinque Terre (AV5T)</a>
-<a href="/it/trails/colle-di-nava-passo-di-prale.html" style="display:block;color:inherit;">Dal Colle di Nava al Passo di Prale</a>
-<a href="/it/trails/manarola-sella-monte-marvede-path-506.html" style="display:block;color:inherit;">Da Manarola alla Sella del Monte Marvede (sentiero 506)</a>
-<a href="/it/trails/montenero-sanctuary-riomaggiore.html" style="display:block;color:inherit;">Dal Santuario di Montenero a Riomaggiore</a>
-<a href="/it/trails/piampaludo-monte-rama.html" style="display:block;color:inherit;">Da Piampaludo al Monte Rama</a>
-<a href="/it/trails/portofino-vetta-paraggi-portofino-loop.html" style="display:block;color:inherit;">Anello da Portofino Vetta per Paraggi e Portofino</a>
-<a href="/it/trails/righi-trensasco.html" style="display:block;color:inherit;">Dal Righi a Trensasco, andata e ritorno</a>
-<a href="/it/trails/sestri-levante-punta-manara.html" style="display:block;color:inherit;">Da Sestri Levante a Punta Manara</a>
-<a href="/it/trails/foresta-della-deiva-sassello.html" style="display:block;color:inherit;">L’anello della Foresta della Deiva</a>
-<a href="/it/trails/vara-inferiore-monte-argentea.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Argentea</a>
-<a href="/it/trails/vara-inferiore-monte-rama.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Rama</a>
-<a href="/it/trails/velva-monte-alpe-di-maissana.html" style="display:block;color:inherit;">Dal Santuario di Velva al Monte Alpe di Maissana</a>
+<a href="/it/trails/agueta-lago-della-tina.html" style="display:block;color:inherit;">Agueta and the Lago della Tina</a>
+<a href="/it/trails/varigotti-balcone-sul-mare.html" style="display:block;color:inherit;">Balcone sul Mare above Varigotti</a>
+<a href="/it/trails/biassa-sant-antonio-monesteroli.html" style="display:block;color:inherit;">Biassa to Monesteroli by the great stairway</a>
+<a href="/it/trails/casa-del-romano-monte-antola.html" style="display:block;color:inherit;">Casa del Romano to Monte Antola</a>
+<a href="/it/trails/cascata-del-serpente-forte-geremia-loop-from-masone.html" style="display:block;color:inherit;">Cascata del Serpente and Forte Geremia loop from Masone</a>
+<a href="/it/trails/colle-del-telegrafo-cigoletta-av5t.html" style="display:block;color:inherit;">Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)</a>
+<a href="/it/trails/colle-di-nava-passo-di-prale.html" style="display:block;color:inherit;">Colle di Nava to Passo di Prale</a>
+<a href="/it/trails/manarola-sella-monte-marvede-path-506.html" style="display:block;color:inherit;">Manarola to the Sella del Monte Marvede (path 506)</a>
+<a href="/it/trails/montenero-sanctuary-riomaggiore.html" style="display:block;color:inherit;">Montenero sanctuary to Riomaggiore</a>
+<a href="/it/trails/piampaludo-monte-rama.html" style="display:block;color:inherit;">Piampaludo to Monte Rama</a>
+<a href="/it/trails/portofino-vetta-paraggi-portofino-loop.html" style="display:block;color:inherit;">Portofino Vetta, Paraggi and Portofino loop</a>
+<a href="/it/trails/righi-trensasco.html" style="display:block;color:inherit;">Righi to Trensasco</a>
+<a href="/it/trails/sestri-levante-punta-manara.html" style="display:block;color:inherit;">Sestri Levante to Punta Manara</a>
+<a href="/it/trails/foresta-della-deiva-sassello.html" style="display:block;color:inherit;">The Foresta della Deiva loop</a>
+<a href="/it/trails/vara-inferiore-monte-argentea.html" style="display:block;color:inherit;">Vara Inferiore to Monte Argentea</a>
+<a href="/it/trails/vara-inferiore-monte-rama.html" style="display:block;color:inherit;">Vara Inferiore to Monte Rama</a>
+<a href="/it/trails/velva-monte-alpe-di-maissana.html" style="display:block;color:inherit;">Velva sanctuary to Monte Alpe di Maissana</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Alpi austriache, Austria</p>
-<a href="/it/trails/wanderung-entlang-dem-achweg.html" style="display:block;color:inherit;">Lungo l’Achweg nella valle di Leutasch</a>
-<a href="/it/trails/sueduferweg-millstaetter-see.html" style="display:block;color:inherit;">Lungo la riva sud del Millstätter See da Seeboden</a>
-<a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld</a>
-<a href="/it/trails/winterspaziergang-um-den-thiersee.html" style="display:block;color:inherit;">Passeggiata intorno al Thiersee</a>
-<a href="/it/trails/auernig-ridge-walk-nassfeld.html" style="display:block;color:inherit;">Passeggiata in cresta sull’Auernig, Nassfeld</a>
-<a href="/it/trails/kals-childrens-nature-trail.html" style="display:block;color:inherit;">Sentiero natura per bambini, Kals</a>
-<a href="/it/trails/naggler-alm-climb-weissensee.html" style="display:block;color:inherit;">Salita alla Naggler Alm, Weissensee</a>
-<a href="/it/trails/ederplan-runde-vom-parkplatz-stronach.html" style="display:block;color:inherit;">Giro dell’Ederplan da Stronach</a>
-<a href="/it/trails/franz-josephs-hoehe-loop-weissensee.html" style="display:block;color:inherit;">Anello della Franz-Josephs-Höhe, Weissensee</a>
-<a href="/it/trails/burgarena-finkenstein.html" style="display:block;color:inherit;">Da Faak intorno al Kanzianiberg ai ruderi del castello di Finkenstein</a>
-<a href="/it/trails/hundsmarhof.html" style="display:block;color:inherit;">Da Heiligengeist all’Hundsmarhof</a>
-<a href="/it/trails/rundwanderung-aussichtsplattform-brunschkopf-moesern.html" style="display:block;color:inherit;">Da Mösern intorno al Brunschkopf fino alla piattaforma panoramica</a>
-<a href="/it/trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">Da Ostbach per il Muggenmoos fino alla Wildmoosalm</a>
-<a href="/it/trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">Da Seefeld oltre il Wildsee fino all’Hochleithenkopf</a>
-<a href="/it/trails/rundwanderung-wildmoos-lottenseehuette.html" style="display:block;color:inherit;">Dal Möserer See per il Wildmoos fino alla Lottenseehütte</a>
-<a href="/it/trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Passeggiata lungo il Gail, Maria Luggau</a>
-<a href="/it/trails/genoesns-bruendl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Genösn’s Bründl, Weissensee</a>
-<a href="/it/trails/wanderung-zur-gaistalalm-tillfussalm.html" style="display:block;color:inherit;">Nella Gaistal fino alla Gaistalalm e alla Tillfussalm</a>
-<a href="/it/trails/koednitz-culture-walk-kals.html" style="display:block;color:inherit;">Passeggiata culturale di Ködnitz, Kals</a>
-<a href="/it/trails/kreuzweg-klaunz-matrei.html" style="display:block;color:inherit;">Kreuzweg fino a Klaunz, Matrei</a>
-<a href="/it/trails/kreuzweg-maria-schnee-virgen.html" style="display:block;color:inherit;">Kreuzweg fino a Maria Schnee, Virgen</a>
-<a href="/it/trails/neusach-east-shore-lakeside-walk-weissensee.html" style="display:block;color:inherit;">Da Neusach alla sponda est per la Kleine Steinwand, Weissensee</a>
-<a href="/it/trails/obersee-staller-sattel-loop.html" style="display:block;color:inherit;">Anello dell’Obersee allo Staller Sattel</a>
-<a href="/it/trails/rundwanderung-gleirschhoehe.html" style="display:block;color:inherit;">Giro della Gleirschhöhe da Scharnitz</a>
-<a href="/it/trails/rothns-bichl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Rothn’s Bichl, Weissensee</a>
-<a href="/it/trails/w27-winterrundwanderung-moeserer-see.html" style="display:block;color:inherit;">Giro del Möserer See da Mösern</a>
-<a href="/it/trails/reintalersee-kramsach.html" style="display:block;color:inherit;">Giro del Reintaler See</a>
-<a href="/it/trails/tristachersee-runde.html" style="display:block;color:inherit;">Giro del Tristacher See</a>
-<a href="/it/trails/rundwanderung-um-den-weidachsee.html" style="display:block;color:inherit;">Giro del Weidachsee</a>
-<a href="/it/trails/schloss-weissenstein-matrei.html" style="display:block;color:inherit;">Anello dello Schloss Weißenstein, Matrei</a>
+<a href="/it/trails/wanderung-entlang-dem-achweg.html" style="display:block;color:inherit;">Along the Achweg in the Leutasch valley</a>
+<a href="/it/trails/sueduferweg-millstaetter-see.html" style="display:block;color:inherit;">Along the south shore of the Millstätter See from Seeboden</a>
+<a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Alpine cheese walk, Sonnenalpe Nassfeld</a>
+<a href="/it/trails/winterspaziergang-um-den-thiersee.html" style="display:block;color:inherit;">Around the Thiersee</a>
+<a href="/it/trails/auernig-ridge-walk-nassfeld.html" style="display:block;color:inherit;">Auernig ridge walk, Nassfeld</a>
+<a href="/it/trails/kals-childrens-nature-trail.html" style="display:block;color:inherit;">Children’s nature trail, Kals</a>
+<a href="/it/trails/naggler-alm-climb-weissensee.html" style="display:block;color:inherit;">Climb to the Naggler Alm, Weissensee</a>
+<a href="/it/trails/ederplan-runde-vom-parkplatz-stronach.html" style="display:block;color:inherit;">Ederplan round from Stronach</a>
+<a href="/it/trails/franz-josephs-hoehe-loop-weissensee.html" style="display:block;color:inherit;">Franz-Josephs-Höhe loop, Weissensee</a>
+<a href="/it/trails/burgarena-finkenstein.html" style="display:block;color:inherit;">From Faak round the Kanzianiberg to the Finkenstein castle ruins</a>
+<a href="/it/trails/hundsmarhof.html" style="display:block;color:inherit;">From Heiligengeist to the Hundsmarhof</a>
+<a href="/it/trails/rundwanderung-aussichtsplattform-brunschkopf-moesern.html" style="display:block;color:inherit;">From Mösern round the Brunschkopf to its viewing platform</a>
+<a href="/it/trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">From Ostbach through the Muggenmoos to the Wildmoosalm</a>
+<a href="/it/trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">From Seefeld past the Wildsee to the Hochleithenkopf</a>
+<a href="/it/trails/rundwanderung-wildmoos-lottenseehuette.html" style="display:block;color:inherit;">From the Möserer See over the Wildmoos to the Lottenseehütte</a>
+<a href="/it/trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Gail river walk, Maria Luggau</a>
+<a href="/it/trails/genoesns-bruendl-loop-weissensee.html" style="display:block;color:inherit;">Genösn’s Bründl loop, Weissensee</a>
+<a href="/it/trails/wanderung-zur-gaistalalm-tillfussalm.html" style="display:block;color:inherit;">Into the Gaistal to the Gaistalalm and the Tillfussalm</a>
+<a href="/it/trails/koednitz-culture-walk-kals.html" style="display:block;color:inherit;">Ködnitz culture walk, Kals</a>
+<a href="/it/trails/kreuzweg-klaunz-matrei.html" style="display:block;color:inherit;">Kreuzweg to Klaunz, Matrei</a>
+<a href="/it/trails/kreuzweg-maria-schnee-virgen.html" style="display:block;color:inherit;">Kreuzweg to Maria Schnee, Virgen</a>
+<a href="/it/trails/neusach-east-shore-lakeside-walk-weissensee.html" style="display:block;color:inherit;">Neusach to the east shore by the Kleine Steinwand, Weissensee</a>
+<a href="/it/trails/obersee-staller-sattel-loop.html" style="display:block;color:inherit;">Obersee loop at the Staller Sattel</a>
+<a href="/it/trails/rundwanderung-gleirschhoehe.html" style="display:block;color:inherit;">Over the Gleirschhöhe from Scharnitz</a>
+<a href="/it/trails/rothns-bichl-loop-weissensee.html" style="display:block;color:inherit;">Rothn’s Bichl loop, Weissensee</a>
+<a href="/it/trails/w27-winterrundwanderung-moeserer-see.html" style="display:block;color:inherit;">Round the Möserer See from Mösern</a>
+<a href="/it/trails/reintalersee-kramsach.html" style="display:block;color:inherit;">Round the Reintaler See</a>
+<a href="/it/trails/tristachersee-runde.html" style="display:block;color:inherit;">Round the Tristacher See</a>
+<a href="/it/trails/rundwanderung-um-den-weidachsee.html" style="display:block;color:inherit;">Round the Weidachsee</a>
+<a href="/it/trails/schloss-weissenstein-matrei.html" style="display:block;color:inherit;">Schloss Weißenstein loop, Matrei</a>
 <a href="/it/trails/slow-trail-weissensee.html" style="display:block;color:inherit;">Slow Trail Weissensee</a>
-<a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">Passeggiata alla chiesa di St. Nikolaus, Matrei</a>
-<a href="/it/trails/techendorf-kreuzwirt-walk-weissensee.html" style="display:block;color:inherit;">Da Techendorf al Kreuzwirt, Weissensee</a>
-<a href="/it/trails/warmbad-birkenhainrunde.html" style="display:block;color:inherit;">L’anello del Birkenhain a Warmbad</a>
-<a href="/it/trails/alpbacher-heimatweg.html" style="display:block;color:inherit;">L’anello dell’Heimatweg intorno ad Alpbach</a>
-<a href="/it/trails/herzerlweg-zur-gamskogelhuette.html" style="display:block;color:inherit;">L’Herzerlweg dal Katschberg alla Gamskogelhütte</a>
-<a href="/it/trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">L’anello panoramico dell’Hölltal sopra Reith</a>
-<a href="/it/trails/kultour-burgenweg-alpbachtal.html" style="display:block;color:inherit;">L’anello dei castelli KulTour da Rattenberg</a>
-<a href="/it/trails/w30-winterwanderung-friedensweg.html" style="display:block;color:inherit;">Il Sentiero della Pace intorno al Möserer See fino alla Campana della Pace</a>
-<a href="/it/trails/tschiernock-hoehenrundweg-sommereggerhuette.html" style="display:block;color:inherit;">Il giro alto del Tschiernock dalla Sommereggerhütte</a>
-<a href="/it/trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">Il Vogelgrand dal Passo Stalle</a>
-<a href="/it/trails/archaeologie-pfad-warmbad.html" style="display:block;color:inherit;">Il sentiero archeologico di Warmbad sul Tscheltschnigkogel</a>
-<a href="/it/trails/baumkirchner-tal-leichte-wanderung.html" style="display:block;color:inherit;">Attraverso il Baumkirchner Tal</a>
-<a href="/it/trails/wanderung-zur-haemmermoosalm.html" style="display:block;color:inherit;">Escursione alla Hämmermoosalm</a>
-<a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
-<a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Anello del Tuffbad, Lesachtal</a>
-<a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Sentiero natura delle cascate dell’Umbal</a>
-<a href="/it/trails/berglsteiner-see-leichter-lernen-wanderweg.html" style="display:block;color:inherit;">Al lago Berglsteiner See</a>
-<a href="/it/trails/ruine-khuenburg-rw-n15.html" style="display:block;color:inherit;">Ai ruderi di Khünburg sopra il Pressegger See</a>
-<a href="/it/trails/wanderung-zur-wildmoosalm.html" style="display:block;color:inherit;">Alla Wildmoosalm da Seefeld</a>
-<a href="/it/trails/urschitz-loop-weissensee.html" style="display:block;color:inherit;">Anello dell’Urschitz, Weissensee</a>
-<a href="/it/trails/wasserleben-nature-trail-weissensee.html" style="display:block;color:inherit;">Sentiero natura Was(s)erleben, sponda est del Weissensee</a>
-<a href="/it/trails/water-trail-st-jakob-defereggen.html" style="display:block;color:inherit;">Sentiero dell’acqua, St. Jakob in Defereggen</a>
+<a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">St. Nikolaus church walk, Matrei</a>
+<a href="/it/trails/techendorf-kreuzwirt-walk-weissensee.html" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
+<a href="/it/trails/warmbad-birkenhainrunde.html" style="display:block;color:inherit;">The Birkenhain loop at Warmbad</a>
+<a href="/it/trails/alpbacher-heimatweg.html" style="display:block;color:inherit;">The Heimatweg loop round Alpbach</a>
+<a href="/it/trails/herzerlweg-zur-gamskogelhuette.html" style="display:block;color:inherit;">The Herzerlweg from the Katschberg to the Gamskogelhütte</a>
+<a href="/it/trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
+<a href="/it/trails/kultour-burgenweg-alpbachtal.html" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
+<a href="/it/trails/w30-winterwanderung-friedensweg.html" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
+<a href="/it/trails/tschiernock-hoehenrundweg-sommereggerhuette.html" style="display:block;color:inherit;">The Tschiernock high round from the Sommereggerhütte</a>
+<a href="/it/trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">The Vogelgrand from Passo Stalle</a>
+<a href="/it/trails/archaeologie-pfad-warmbad.html" style="display:block;color:inherit;">The Warmbad archaeology trail over the Tscheltschnigkogel</a>
+<a href="/it/trails/baumkirchner-tal-leichte-wanderung.html" style="display:block;color:inherit;">Through the Baumkirchner Tal</a>
+<a href="/it/trails/wanderung-zur-haemmermoosalm.html" style="display:block;color:inherit;">To the Hämmermoosalm</a>
+<a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">To the Obernberger See</a>
+<a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
+<a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Umbal Falls nature walk</a>
+<a href="/it/trails/berglsteiner-see-leichter-lernen-wanderweg.html" style="display:block;color:inherit;">Up to the Berglsteiner See</a>
+<a href="/it/trails/ruine-khuenburg-rw-n15.html" style="display:block;color:inherit;">Up to the Khünburg ruins above the Pressegger See</a>
+<a href="/it/trails/wanderung-zur-wildmoosalm.html" style="display:block;color:inherit;">Up to the Wildmoosalm from Seefeld</a>
+<a href="/it/trails/urschitz-loop-weissensee.html" style="display:block;color:inherit;">Urschitz loop, Weissensee</a>
+<a href="/it/trails/wasserleben-nature-trail-weissensee.html" style="display:block;color:inherit;">Was(s)erleben nature trail, Weissensee east shore</a>
+<a href="/it/trails/water-trail-st-jakob-defereggen.html" style="display:block;color:inherit;">Water trail, St. Jakob in Defereggen</a>
 <a href="/it/trails/weg-der-sinne-virgen.html" style="display:block;color:inherit;">Weg der Sinne, Virgen</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Svizzera</p>
-<a href="/it/trails/alix-puzzle-trail-valendas.html" style="display:block;color:inherit;">Percorso enigmi Alix a Valendas</a>
-<a href="/it/trails/alp-grum-to-cavaglia-via-lagh-da-palu.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per il Lagh da Palü</a>
-<a href="/it/trails/alp-grum-to-cavaglia-via-stablini.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per Stablini</a>
-<a href="/it/trails/morgins-bee-trail-along-the-vieze-and-back.html" style="display:block;color:inherit;">Il sentiero delle api lungo la Vièze da Morgins</a>
-<a href="/it/trails/miege-bisse-neuf-venthone-loop.html" style="display:block;color:inherit;">Anello del Bisse-Neuf da Miège per Venthône</a>
-<a href="/it/trails/blueme-tower-from-sigriswil-and-back.html" style="display:block;color:inherit;">Alla torre panoramica Blueme da Sigriswil</a>
-<a href="/it/trails/schwanden-blueme-tower-loop-sigriswil.html" style="display:block;color:inherit;">Anello della torre Blueme da Schwanden</a>
-<a href="/it/trails/san-grato-botanical-path-carona.html" style="display:block;color:inherit;">Il sentiero botanico del Parco San Grato</a>
-<a href="/it/trails/breggia-gorge-castel-san-pietro-morbio-and-back.html" style="display:block;color:inherit;">Le Gole della Breggia da Castel San Pietro a Morbio Inferiore</a>
-<a href="/it/trails/brigels-lake-loop.html" style="display:block;color:inherit;">Anello del lago di Brigels</a>
-<a href="/it/trails/chastalet-loop-from-gsteig.html" style="display:block;color:inherit;">Giro di Chastalet da Gsteig</a>
-<a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Anello della penisola di Chastè da Sils</a>
-<a href="/it/trails/arcegno-energy-places-loop.html" style="display:block;color:inherit;">I luoghi energetici di Arcegno</a>
-<a href="/it/trails/eulalia-gian-plaiv-trail-zuoz.html" style="display:block;color:inherit;">Sentiero Eulalia e Gian Plaiv, Zuoz</a>
-<a href="/it/trails/chandolin-lac-noir-illsee-loop.html" style="display:block;color:inherit;">Da Chandolin al Lac Noir e all’Illsee</a>
-<a href="/it/trails/fuorcla-surlej-from-murtel.html" style="display:block;color:inherit;">Fuorcla Surlej da Murtèl</a>
-<a href="/it/trails/gasterntal-loop-from-selden-to-gantboedeli.html" style="display:block;color:inherit;">Anello del Gasterntal da Selden a Gantbödeli</a>
-<a href="/it/trails/guarda-to-ardez.html" style="display:block;color:inherit;">Da Guarda ad Ardez</a>
-<a href="/it/trails/hahnenmoos-pass-from-berglaeger.html" style="display:block;color:inherit;">Passo Hahnenmoos da Bergläger per Bütschi</a>
-<a href="/it/trails/hahnensee-from-murtel-to-st-moritz.html" style="display:block;color:inherit;">Hahnensee, da Murtèl a St. Moritz</a>
-<a href="/it/trails/harder-kulm-from-interlaken-ost.html" style="display:block;color:inherit;">Harder Kulm da Interlaken Ost</a>
-<a href="/it/trails/bois-de-finges-hills-loop-sierre.html" style="display:block;color:inherit;">Le colline del Bois de Finges</a>
-<a href="/it/trails/iseltwald-panorama-loop.html" style="display:block;color:inherit;">Anello panoramico di Iseltwald</a>
-<a href="/it/trails/la-cuorta-loop-brigels-waltensburg.html" style="display:block;color:inherit;">Anello La Cuorta da Brigels a Waltensburg</a>
-<a href="/it/trails/la-senda-nature-trail-samedan.html" style="display:block;color:inherit;">Sentiero natura La Senda, Samedan</a>
-<a href="/it/trails/lago-bianco-loop-from-ospizio-bernina.html" style="display:block;color:inherit;">Anello del Lago Bianco dall’Ospizio Bernina</a>
-<a href="/it/trails/lago-di-poschiavo-loop-from-le-prese.html" style="display:block;color:inherit;">Anello del Lago di Poschiavo da Le Prese</a>
-<a href="/it/trails/lake-st-moritz-shore-loop.html" style="display:block;color:inherit;">Anello sulla riva del Lago di St. Moritz</a>
-<a href="/it/trails/lavaux-vineyards-cully-epesses-rivaz-and-back.html" style="display:block;color:inherit;">Vigneti del Lavaux da Cully a Rivaz</a>
-<a href="/it/trails/champoussin-legende-de-frachette-loop.html" style="display:block;color:inherit;">Anello della Leggenda di Frâchette sopra Champoussin</a>
-<a href="/it/trails/leissigen-suspension-bridge-and-meielisalp-loop.html" style="display:block;color:inherit;">Anello del ponte sospeso di Leissigen e della Meielisalp</a>
-<a href="/it/trails/lueschersee-glaspass-loop-tschappina.html" style="display:block;color:inherit;">Anello del lago Lüscher e del Glaspass</a>
-<a href="/it/trails/meierhof-miraniga-pifal-loop.html" style="display:block;color:inherit;">Anello di Meierhof, Miraniga e Pifal</a>
-<a href="/it/trails/morteratsch-glacier-path.html" style="display:block;color:inherit;">Sentiero del ghiacciaio del Morteratsch</a>
-<a href="/it/trails/muoschbachweg-iseltwald.html" style="display:block;color:inherit;">Muoschbachweg da Iseltwald</a>
-<a href="/it/trails/murtel-to-surlej-via-alpetta.html" style="display:block;color:inherit;">Da Murtèl a Surlej per Alpetta</a>
-<a href="/it/trails/naul-walk-from-brigels-and-back.html" style="display:block;color:inherit;">Passeggiata di Naul da Brigels</a>
-<a href="/it/trails/melide-carona-old-path-and-back.html" style="display:block;color:inherit;">Il sentiero dei morti da Melide a Carona</a>
-<a href="/it/trails/olive-path-castagnola-gandria-and-back.html" style="display:block;color:inherit;">Sentiero dell’olivo da Castagnola a Gandria</a>
-<a href="/it/trails/passeggiare-in-capriasca-tesserete-loop.html" style="display:block;color:inherit;">Passeggiare in Capriasca da Tesserete</a>
-<a href="/it/trails/wangs-pfarrer-kuenzle-trail-loop.html" style="display:block;color:inherit;">Sentiero del parroco Künzle a Wangs</a>
-<a href="/it/trails/path-of-the-senses-vico-morcote.html" style="display:block;color:inherit;">Il sentiero dei sensi a Vico Morcote</a>
-<a href="/it/trails/plaun-da-plaids-from-brigels-and-back.html" style="display:block;color:inherit;">Plaun da Plaids da Brigels</a>
-<a href="/it/trails/s-charl-to-alp-sesvenna-and-back.html" style="display:block;color:inherit;">Da S-charl all’Alp Sesvenna, andata e ritorno</a>
-<a href="/it/trails/sargans-mels-vineyard-path-and-back.html" style="display:block;color:inherit;">Percorso del vino Sargans – Mels</a>
-<a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder dalla Diavolezza</a>
-<a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
-<a href="/it/trails/senggflueweg-iseltwald.html" style="display:block;color:inherit;">Senggflueweg da Iseltwald</a>
-<a href="/it/trails/sentiero-delle-meraviglie-novaggio.html" style="display:block;color:inherit;">Il Sentiero delle meraviglie da Novaggio</a>
-<a href="/it/trails/sigriswil-suspension-bridge-and-gummi-gorge-loop.html" style="display:block;color:inherit;">Ponte panoramico di Sigriswil e gola di Gumi</a>
-<a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
-<a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Percorso storico di Survitg da Brigels</a>
-<a href="/it/trails/st-luc-to-chandolin-historic-trail-and-back.html" style="display:block;color:inherit;">Il sentiero storico da St-Luc a Chandolin</a>
-<a href="/it/trails/grimentz-roua-round.html" style="display:block;color:inherit;">Il giro di Roua a Grimentz</a>
-<a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
-<a href="/it/trails/val-susauna-from-chapella.html" style="display:block;color:inherit;">Val Susauna da Chapella</a>
-<a href="/it/trails/vella-triel-loop.html" style="display:block;color:inherit;">Anello da Vella a Triel</a>
-<a href="/it/trails/vna-to-ramosch-on-the-old-path.html" style="display:block;color:inherit;">Da Vnà a Ramosch sul sentiero antico</a>
-<a href="/it/trails/vna-to-val-sinestra.html" style="display:block;color:inherit;">Da Vnà alla Val Sinestra</a>
-<a href="/it/trails/wimmis-to-oey-and-back.html" style="display:block;color:inherit;">Da Wimmis a Oey, la passeggiata dei bucaneve</a>
-<a href="/it/trails/axalp-woodcarvers-trail-hinterburgseeli-and-back.html" style="display:block;color:inherit;">Sentiero degli intagliatori dall’Axalp all’Hinterburgseeli</a>
-<a href="/it/trails/zernez-to-brail.html" style="display:block;color:inherit;">Da Zernez a Brail</a>
-<a href="/it/trails/zweisimmen-castles-trail-loop.html" style="display:block;color:inherit;">Percorso dei castelli di Zweisimmen</a>
+<a href="/it/trails/alix-puzzle-trail-valendas.html" style="display:block;color:inherit;">Alix puzzle trail at Valendas</a>
+<a href="/it/trails/alp-grum-to-cavaglia-via-lagh-da-palu.html" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Lagh da Palü</a>
+<a href="/it/trails/alp-grum-to-cavaglia-via-stablini.html" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Stablini</a>
+<a href="/it/trails/morgins-bee-trail-along-the-vieze-and-back.html" style="display:block;color:inherit;">Bee trail along the Vièze from Morgins</a>
+<a href="/it/trails/miege-bisse-neuf-venthone-loop.html" style="display:block;color:inherit;">Bisse-Neuf loop from Miège by Venthône</a>
+<a href="/it/trails/blueme-tower-from-sigriswil-and-back.html" style="display:block;color:inherit;">Blueme lookout tower from Sigriswil</a>
+<a href="/it/trails/schwanden-blueme-tower-loop-sigriswil.html" style="display:block;color:inherit;">Blueme tower loop from Schwanden</a>
+<a href="/it/trails/san-grato-botanical-path-carona.html" style="display:block;color:inherit;">Botanical path in the San Grato park</a>
+<a href="/it/trails/breggia-gorge-castel-san-pietro-morbio-and-back.html" style="display:block;color:inherit;">Breggia gorge from Castel San Pietro to Morbio Inferiore</a>
+<a href="/it/trails/brigels-lake-loop.html" style="display:block;color:inherit;">Brigels lake loop</a>
+<a href="/it/trails/chastalet-loop-from-gsteig.html" style="display:block;color:inherit;">Chastalet loop from Gsteig</a>
+<a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Chastè peninsula loop from Sils</a>
+<a href="/it/trails/arcegno-energy-places-loop.html" style="display:block;color:inherit;">Energy places of Arcegno</a>
+<a href="/it/trails/eulalia-gian-plaiv-trail-zuoz.html" style="display:block;color:inherit;">Eulalia and Gian Plaiv trail, Zuoz</a>
+<a href="/it/trails/chandolin-lac-noir-illsee-loop.html" style="display:block;color:inherit;">From Chandolin to the Lac Noir and the Illsee</a>
+<a href="/it/trails/fuorcla-surlej-from-murtel.html" style="display:block;color:inherit;">Fuorcla Surlej from Murtèl</a>
+<a href="/it/trails/gasterntal-loop-from-selden-to-gantboedeli.html" style="display:block;color:inherit;">Gasterntal loop from Selden to Gantbödeli</a>
+<a href="/it/trails/guarda-to-ardez.html" style="display:block;color:inherit;">Guarda to Ardez</a>
+<a href="/it/trails/hahnenmoos-pass-from-berglaeger.html" style="display:block;color:inherit;">Hahnenmoos pass from Bergläger by Bütschi</a>
+<a href="/it/trails/hahnensee-from-murtel-to-st-moritz.html" style="display:block;color:inherit;">Hahnensee from Murtèl to St. Moritz</a>
+<a href="/it/trails/harder-kulm-from-interlaken-ost.html" style="display:block;color:inherit;">Harder Kulm from Interlaken Ost</a>
+<a href="/it/trails/bois-de-finges-hills-loop-sierre.html" style="display:block;color:inherit;">Hills of the Bois de Finges</a>
+<a href="/it/trails/iseltwald-panorama-loop.html" style="display:block;color:inherit;">Iseltwald panorama loop</a>
+<a href="/it/trails/la-cuorta-loop-brigels-waltensburg.html" style="display:block;color:inherit;">La Cuorta loop from Brigels to Waltensburg</a>
+<a href="/it/trails/la-senda-nature-trail-samedan.html" style="display:block;color:inherit;">La Senda nature trail, Samedan</a>
+<a href="/it/trails/lago-bianco-loop-from-ospizio-bernina.html" style="display:block;color:inherit;">Lago Bianco loop from Ospizio Bernina</a>
+<a href="/it/trails/lago-di-poschiavo-loop-from-le-prese.html" style="display:block;color:inherit;">Lago di Poschiavo loop from Le Prese</a>
+<a href="/it/trails/lake-st-moritz-shore-loop.html" style="display:block;color:inherit;">Lake St. Moritz shore loop</a>
+<a href="/it/trails/lavaux-vineyards-cully-epesses-rivaz-and-back.html" style="display:block;color:inherit;">Lavaux vineyards from Cully to Rivaz</a>
+<a href="/it/trails/champoussin-legende-de-frachette-loop.html" style="display:block;color:inherit;">Légende de Frâchette loop above Champoussin</a>
+<a href="/it/trails/leissigen-suspension-bridge-and-meielisalp-loop.html" style="display:block;color:inherit;">Leissigen suspension bridge and Meielisalp loop</a>
+<a href="/it/trails/lueschersee-glaspass-loop-tschappina.html" style="display:block;color:inherit;">Lüschersee and Glaspass loop</a>
+<a href="/it/trails/meierhof-miraniga-pifal-loop.html" style="display:block;color:inherit;">Meierhof, Miraniga and Pifal loop</a>
+<a href="/it/trails/morteratsch-glacier-path.html" style="display:block;color:inherit;">Morteratsch glacier path</a>
+<a href="/it/trails/muoschbachweg-iseltwald.html" style="display:block;color:inherit;">Muoschbachweg from Iseltwald</a>
+<a href="/it/trails/murtel-to-surlej-via-alpetta.html" style="display:block;color:inherit;">Murtèl to Surlej via Alpetta</a>
+<a href="/it/trails/naul-walk-from-brigels-and-back.html" style="display:block;color:inherit;">Naul walk from Brigels</a>
+<a href="/it/trails/melide-carona-old-path-and-back.html" style="display:block;color:inherit;">Old path from Melide to Carona</a>
+<a href="/it/trails/olive-path-castagnola-gandria-and-back.html" style="display:block;color:inherit;">Olive path from Castagnola to Gandria</a>
+<a href="/it/trails/passeggiare-in-capriasca-tesserete-loop.html" style="display:block;color:inherit;">Passeggiare in Capriasca from Tesserete</a>
+<a href="/it/trails/wangs-pfarrer-kuenzle-trail-loop.html" style="display:block;color:inherit;">Pastor Künzle trail at Wangs</a>
+<a href="/it/trails/path-of-the-senses-vico-morcote.html" style="display:block;color:inherit;">Path of the senses at Vico Morcote</a>
+<a href="/it/trails/plaun-da-plaids-from-brigels-and-back.html" style="display:block;color:inherit;">Plaun da Plaids from Brigels</a>
+<a href="/it/trails/s-charl-to-alp-sesvenna-and-back.html" style="display:block;color:inherit;">S-charl to Alp Sesvenna and back</a>
+<a href="/it/trails/sargans-mels-vineyard-path-and-back.html" style="display:block;color:inherit;">Sargans – Mels vineyard path</a>
+<a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder from Diavolezza</a>
+<a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Scuol to Ftan</a>
+<a href="/it/trails/senggflueweg-iseltwald.html" style="display:block;color:inherit;">Senggflueweg from Iseltwald</a>
+<a href="/it/trails/sentiero-delle-meraviglie-novaggio.html" style="display:block;color:inherit;">Sentiero delle meraviglie from Novaggio</a>
+<a href="/it/trails/sigriswil-suspension-bridge-and-gummi-gorge-loop.html" style="display:block;color:inherit;">Sigriswil suspension bridge and Gummi gorge</a>
+<a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Surlej waterfall and Lake Silvaplana loop</a>
+<a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Survitg history path from Brigels</a>
+<a href="/it/trails/st-luc-to-chandolin-historic-trail-and-back.html" style="display:block;color:inherit;">The historic trail from St-Luc to Chandolin</a>
+<a href="/it/trails/grimentz-roua-round.html" style="display:block;color:inherit;">The Roua round in Grimentz</a>
+<a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia from Foroglio and back</a>
+<a href="/it/trails/val-susauna-from-chapella.html" style="display:block;color:inherit;">Val Susauna from Chapella</a>
+<a href="/it/trails/vella-triel-loop.html" style="display:block;color:inherit;">Vella to Triel loop</a>
+<a href="/it/trails/vna-to-ramosch-on-the-old-path.html" style="display:block;color:inherit;">Vnà to Ramosch on the old path</a>
+<a href="/it/trails/vna-to-val-sinestra.html" style="display:block;color:inherit;">Vnà to Val Sinestra</a>
+<a href="/it/trails/wimmis-to-oey-and-back.html" style="display:block;color:inherit;">Wimmis to Oey snowdrop walk</a>
+<a href="/it/trails/axalp-woodcarvers-trail-hinterburgseeli-and-back.html" style="display:block;color:inherit;">Woodcarvers’ trail from Axalp to the Hinterburgseeli</a>
+<a href="/it/trails/zernez-to-brail.html" style="display:block;color:inherit;">Zernez to Brail</a>
+<a href="/it/trails/zweisimmen-castles-trail-loop.html" style="display:block;color:inherit;">Zweisimmen castles trail</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Alpi Bavaresi, Germania</p>
-<a href="/it/trails/ueber-die-huberspitz-zur-gindelalm.html" style="display:block;color:inherit;">Da Hausham per la Huberspitz fino alla Gindelalm</a>
-<a href="/it/trails/schwarzentenn-winter.html" style="display:block;color:inherit;">Da Kreuth Klamm per la valle dello Schwarzenbach alla Schwarzentenn-Alm</a>
-<a href="/it/trails/baumgartenschneid-vom-alpbachtal.html" style="display:block;color:inherit;">Dall’Alpbachtal sulla Baumgartenschneid e giù per il Riederstein</a>
-<a href="/it/trails/zum-soinsee-aus-dem-ursprungtal.html" style="display:block;color:inherit;">Dall’Ursprungtal al lago Soinsee</a>
-<a href="/it/trails/hohe-bleick-unternogg.html" style="display:block;color:inherit;">Da Unternogg alla Niederbleick e alla Hohe Bleick</a>
-<a href="/it/trails/bankerlweg-aschau.html" style="display:block;color:inherit;">Il Bankerlweg, il sentiero delle panchine sopra Aschau im Chiemgau</a>
-<a href="/it/trails/baernsee-naturerlebnisweg-winter.html" style="display:block;color:inherit;">Il sentiero naturalistico del Bärnsee vicino ad Aschau im Chiemgau</a>
-<a href="/it/trails/bayrischzeller-hoehenweg.html" style="display:block;color:inherit;">Il sentiero alto di Bayrischzell per il Seeberg e intorno al Sillberg</a>
-<a href="/it/trails/barrierefreier-wanderweg-um-den-spitzingsee.html" style="display:block;color:inherit;">Il sentiero pianeggiante intorno allo Spitzingsee</a>
+<a href="/it/trails/ueber-die-huberspitz-zur-gindelalm.html" style="display:block;color:inherit;">From Hausham over the Huberspitz to the Gindelalm</a>
+<a href="/it/trails/schwarzentenn-winter.html" style="display:block;color:inherit;">From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm</a>
+<a href="/it/trails/baumgartenschneid-vom-alpbachtal.html" style="display:block;color:inherit;">From the Alpbachtal up the Baumgartenschneid and down by the Riederstein</a>
+<a href="/it/trails/zum-soinsee-aus-dem-ursprungtal.html" style="display:block;color:inherit;">From the Ursprungtal up to the Soinsee</a>
+<a href="/it/trails/hohe-bleick-unternogg.html" style="display:block;color:inherit;">From Unternogg to the Niederbleick and the Hohe Bleick</a>
+<a href="/it/trails/bankerlweg-aschau.html" style="display:block;color:inherit;">The Bankerlweg bench path above Aschau im Chiemgau</a>
+<a href="/it/trails/baernsee-naturerlebnisweg-winter.html" style="display:block;color:inherit;">The Bärnsee nature trail near Aschau im Chiemgau</a>
+<a href="/it/trails/bayrischzeller-hoehenweg.html" style="display:block;color:inherit;">The Bayrischzell high path over the Seeberg and round the Sillberg</a>
+<a href="/it/trails/barrierefreier-wanderweg-um-den-spitzingsee.html" style="display:block;color:inherit;">The level path round the Spitzingsee</a>
 <!-- TRAIL-INDEX-END -->
     </div>
   </details>
@@ -1608,13 +1613,13 @@
     function seasonTags(trail){
       const words = window.DoloPawsTrailSeasonWords;
       if(!words) return '';
-      const chip = words.seasonChip(trail.season, new Date().getMonth() + 1, true);
+      const chip = words.seasonChip(trail.season, planMonth(), true);
       if(!chip) return '';
       // Seasonal risks to dogs, only in the months they apply.
-      const dog = (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, new Date().getMonth() + 1) : [])
+      const dog = (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, planMonth()) : [])
         .map(risk => `<span class="browse-season browse-season--dog">${esc(risk.label)}</span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
-      const sunTag = words.winterSunTag ? words.winterSunTag(trail.season, new Date().getMonth() + 1) : null;
+      const sunTag = words.winterSunTag ? words.winterSunTag(trail.season, planMonth()) : null;
       const sun = sunTag ? `<span class="browse-season browse-season--sun-${sunTag.kind}">${esc(sunTag.label)}</span>` : '';
       return `<span class="browse-season browse-season--${chip.out ? 'out' : 'best'}">${esc(chip.label)}</span>${dog}${sun}`;
     }
@@ -1634,6 +1639,15 @@
     // The "Show them" line under a search: also list the walks hidden this
     // month as out of season. In the address as season=all.
     let seasonAll = false;
+    // The month the visitor plans to walk in (the When menu), '' for now. In
+    // the address as month=3.
+    let monthValue = '';
+    const nowMonth = () => new Date().getMonth() + 1;
+    const planMonth = () => Number(monthValue) || nowMonth();
+    const monthWord = m => {
+      const words = window.DoloPawsTrailSeasonWords;
+      return words && typeof words.monthName === 'function' ? words.monthName(m) : String(m);
+    };
     let currentFavorites = {};
     let mapBoundsFilter = null;
     let selectedTrailId = '';
@@ -1827,6 +1841,7 @@
       access.value = canonical.access || '';
       minMatchValue = canonical.minMatch || '';
       seasonAll = canonical.season === 'all';
+      monthValue = seasonAll ? '' : (canonical.month || '');
       // A guest's dog lives on the device. Unless the URL names a dog (the
       // preset chips and the homepage search do), score for that dog, the way
       // the homepage and the trail pages already do; otherwise the banner
@@ -1856,6 +1871,7 @@
         access: access.value,
         minMatch: minMatchValue,
         season: seasonAll ? 'all' : '',
+        month: seasonAll ? '' : monthValue,
         dog: dogValue,
         page,
       };
@@ -2040,6 +2056,7 @@
         access: access.value,
         minMatch: minMatchValue,
         season: seasonAll ? 'all' : '',
+        month: seasonAll ? '' : monthValue,
         dog: dogValue,
         page,
       };
@@ -2055,6 +2072,7 @@
           Object.entries(COLLECTIONS).map(([key, collection]) => [key, collection.filter])
         ),
         score: matchScore,
+        month: planMonth(),
         chairliftSafe: !!(adapters && typeof adapters.chairliftSafe === 'function' && adapters.chairliftSafe(activeDogProfile())),
       };
     }
@@ -2092,7 +2110,7 @@
       // The walks to go on now come first; those out of season this month
       // follow, in the same order (trail-season-words.js inSeasonFirst).
       const words = window.DoloPawsTrailSeasonWords;
-      const seasoned = words ? words.inSeasonFirst(ranked, trail => trail.season, new Date().getMonth() + 1) : ranked;
+      const seasoned = words ? words.inSeasonFirst(ranked, trail => trail.season, planMonth()) : ranked;
       // A walk whose name matches the search comes before one that is only in
       // the place; walks that match alike keep the order above.
       const finder = window.DoloPawsTrailSearch;
@@ -2130,7 +2148,11 @@
         ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), { ...filterOptions(), anyQuery: true }) : [];
       if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
       // "more" only when some walks are listed above it.
-      const words = !query
+      const words = monthValue
+        ? (hidden.length === 1
+          ? bt('browse.offSeason.monthOne', '1 more walk is out of season in {month}.', { month: monthWord(planMonth()) })
+          : bt('browse.offSeason.monthMany', '{n} more walks are out of season in {month}.', { n: hidden.length, month: monthWord(planMonth()) }))
+        : !query
         ? (hidden.length === 1
           ? bt('browse.offSeason.anyOne', '1 more walk is out of season now.')
           : bt('browse.offSeason.anyMany', '{n} more walks are out of season now.', { n: hidden.length }))
@@ -2256,7 +2278,6 @@
     }
 
     // Phone-width: rating / distance / water condense behind one Filters chip.
-    const seasonChip = document.getElementById('browseSeasonChip');
     let openChipMenu = '';
     // Distance and Trail level: a chip that opens a short list. The
     // chip carries the choice once one is made, and turns dark like the rest.
@@ -2269,6 +2290,14 @@
         level: { label:bt('browse.filters.terrain', 'Trail level'), cur:terrain.value, any:'', pick:v => { terrain.value = v; },
           opts:[['', bt('browse.filters.anySteepness', 'Any level')], ['soft', bt('hp.filters.gentle', 'Easy only')], ['mixed', bt('hp.filters.mixed', 'Up to moderate')], ['rocky', bt('hp.filters.rocky', 'Demanding is okay')]],
           other:() => selected(terrain) },
+        when: { label:bt('browse.when.label', 'When'), cur:seasonAll ? 'all' : monthValue, any:'',
+          shown:bt('browse.when.now', 'Now'),
+          note:bt('browse.when.note', 'Shows the walks in season that month: snow, lifts, huts and dog rules.'),
+          pick:v => { seasonAll = v === 'all'; monthValue = v === 'all' || Number(v) === nowMonth() ? '' : v; },
+          opts:[['', bt('browse.when.nowMonth', 'Now ({month})', { month: monthWord(nowMonth()) })]]
+            .concat(Array.from({ length: 11 }, (_, i) => { const m = (nowMonth() + i) % 12 + 1; return [String(m), bt('browse.when.in', 'In {month}', { month: monthWord(m) })]; }))
+            .concat([['all', bt('browse.when.any', 'Any time')]]),
+          other:() => '' },
       };
       document.querySelectorAll('[data-chip-menu]').forEach(host => {
         const key = host.dataset.chipMenu;
@@ -2277,8 +2306,11 @@
         const on = String(def.cur) !== String(def.any);
         const chosen = def.opts.find(([v]) => String(v) === String(def.cur));
         const open = openChipMenu === key;
-        host.innerHTML = `<button type="button" class="browse-chip" aria-haspopup="true" aria-expanded="${open}" aria-pressed="${on}"><span>${esc(on ? (chosen ? chosen[1] : def.other()) : def.label)}</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>` +
+        const icon = key === 'when' ? '<span data-orma-icon="line:season"></span>' : '';
+        const resting = def.shown ? def.label + ': ' + def.shown : def.label;
+        host.innerHTML = `<button type="button" class="browse-chip" aria-haspopup="true" aria-expanded="${open}" aria-pressed="${on}">${icon}<span>${esc(on ? (chosen ? chosen[1] : def.other()) : resting)}</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>` +
           `<div class="browse-chipmenu__list" role="group" aria-label="${esc(def.label)}"${open ? '' : ' hidden'}>` +
+          (def.note ? `<p class="browse-chipmenu__note">${esc(def.note)}</p>` : '') +
           def.opts.map(([v, label]) => `<button type="button" data-chip-value="${esc(v)}" aria-pressed="${String(v) === String(def.cur)}">${esc(label)}</button>`).join('') + '</div>';
         host.querySelector('.browse-chip').addEventListener('click', event => {
           event.stopPropagation();
@@ -2299,11 +2331,6 @@
     }
     document.addEventListener('click', () => { if(openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
     document.addEventListener('keydown', event => { if(event.key === 'Escape' && openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
-    if(seasonChip) seasonChip.addEventListener('click', () => {
-      seasonAll = !seasonAll;
-      page = 1;
-      renderPage('push');
-    });
     // The bar stays in view while the list scrolls, and the map sits right
     // under it: the map needs the bar's real height, which changes when the
     // row wraps or the active-filter chips appear.
@@ -2315,15 +2342,17 @@
     window.addEventListener('resize', syncBarHeight);
 
     function syncFiltersChip(){
-      if(seasonChip) seasonChip.setAttribute('aria-pressed', String(!seasonAll));
       renderChipMenus();
       const dogLine = document.getElementById('browseDogLineText');
       const addDog = document.getElementById('browseAddDog');
       const named = guestDog();
+      const dogLineRow = document.getElementById('browseDogLine');
+      // A guest who named their dog gets the site's "Save {name}'s profile"
+      // banner instead of a size line (owner, 7 Dec 2026): the heading
+      // already says whose walks these are.
+      if(dogLineRow) dogLineRow.hidden = !!named;
       if(named){
-        // "Medium, adult · Change": Change goes back to the homepage question.
-        if(dogLine) dogLine.textContent = guestDogFacts(named.profile) || bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
-        if(addDog){ addDog.href = '/?dog=1'; addDog.textContent = bt('browse.dog.change', 'Change'); }
+        if(dogLine) dogLine.textContent = '';
       } else {
         if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
         // Back to this view, filters and all, once the dog is added.
@@ -2869,6 +2898,7 @@
     clear.addEventListener('click', () => {
       search.value = '';
       seasonAll = false;
+      monthValue = '';
       risk.value = distance.value = 'all';
       countryValue = 'all';
       regionValue = 'all';
