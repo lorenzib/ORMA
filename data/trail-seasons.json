@@ -8548,6 +8548,18 @@
         "highPoint": 868
       }
     },
+    "osttirol-waldpfad-lavant": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "highPoint": 1424,
       "snow": {

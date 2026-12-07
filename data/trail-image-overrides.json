@@ -9206,6 +9206,23 @@
       }
     },
     {
+      "id": "osttirol-waldpfad-lavant",
+      "approvedReviewId": "commons-osttirol-waldpfad-lavant-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "heroImage": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "imageAlt": "A thin waterfall dropping into a small turquoise pool between smooth, water-worn grey limestone walls",
+        "imageCredit": "The Frauenbach waterfall from the viewing platform",
+        "imageCreditText": "The Frauenbach waterfall from the viewing platform by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frauenbach_Wasserfall-04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-wassererlebnisweg-st-jakob-i-d",
       "approvedReviewId": "commons-osttirol-wassererlebnisweg-st-jakob-i-d-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",

@@ -617,8 +617,10 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    expect(catalogue).toHaveLength(833);
-    expect(currentSiteTrails(catalogue)).toHaveLength(831);
+    // Then 834 and 832 with a forest round from Lavant to the Frauenbach
+    // waterfall at the eastern foot of the Lienz Dolomites.
+    expect(catalogue).toHaveLength(834);
+    expect(currentSiteTrails(catalogue)).toHaveLength(832);
   });
 
   test('requires the artwork the public trail page needs',()=>{

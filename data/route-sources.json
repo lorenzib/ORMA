@@ -6457,6 +6457,14 @@
       "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "osttirol-waldpfad-lavant": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Waldpfad Lavant",
+      "quote": "Leicht · Gehzeit 1:00 h · Distanz 3,5 km · Aufstieg 65 hm · Abstieg 65 hm · “Der Waldpfad Lavant startet im Ortsteil Wacht der Gemeinde Lavant und führt zuerst über einen breiten Schotterweg, dann weiter über einen etwas schmäleren, aber leicht begehbaren Steig zum Frauenbach Wasserfall.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
     }
   }
 }

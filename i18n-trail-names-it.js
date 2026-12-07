@@ -548,6 +548,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "osttirol-spazierweg-nikolauskirche": "Passeggiata alla chiesa di St. Nikolaus, Matrei",
   "osttirol-themenweg-kreuzweg-virgen": "Kreuzweg fino a Maria Schnee, Virgen",
   "osttirol-tristachersee-runde": "Giro del Tristacher See",
+  "osttirol-waldpfad-lavant": "Sentiero nel bosco di Lavant alla cascata del Frauenbach",
   "osttirol-wassererlebnisweg-st-jakob-i-d": "Sentiero dell’acqua, St. Jakob in Defereggen",
   "osttirol-weg-der-sinne-virgen": "Weg der Sinne, Virgen",
   "paganella-andalo-tana-ermellino": "Andalo – Tana dell’Ermellino",

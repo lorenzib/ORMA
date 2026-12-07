@@ -96265,6 +96265,75 @@
       ],
       startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
       desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
+    },
+    'osttirol-waldpfad-lavant': {
+      // Hand audit: 7 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com), screen of 4 December 2026, owner calls of 7 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Waldpfad Lavant”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Lavant (a lead order whose map can be seen only at the commune office; owner, 7 December 2026: state a lead for the whole walk, as for Absam). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). The board says access is possible only at certain times because of military exercises and asks walkers to check with the Osttirol tourist office first; no timetable is published, so the walk carries that caution (owner, 7 December 2026). Roads: 190 m of minor asphalt road at the start (5%); the rest 2.06 km of gravel track, 1.36 km of path and 30 m of steps, no sac_scale on OSM (T1). High point 727 m, so it counts as a winter walk. Built on the board’s own GPX: a forest round with the 191 m out and back to the waterfall platform at km 0.95 that the board’s own line walks twice, 3.64 km drawn against 3.5 km published.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Lavant – Frauenbach waterfall (Lienz Dolomites)",
+      distance: 3.5,
+      elevation: 65,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A forest round with a short out-and-back to the waterfall platform, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Wacht, the hamlet of Lavant at the foot of the Lienz Dolomites, where the Tourismusverband Osttirol starts the walk. Ask the Osttirol tourist office before you go: the forest is used for military exercises and is open only at certain times.",
+        "sequence": "Leave Wacht on the broad gravel track into the forest. Turn off onto the narrower, easy path that climbs gently to the Frauenbach waterfall under the north face of the Hochstadel, and walk out to the viewing platform over the falls and the pools the water has carved in the rock. Go back the same short way to the gravel track, then follow it along the Frauenbach through the north-eastern part of the forest, past the carved wooden animals of the nature trail, back to Wacht.",
+        "switches": "Broad gravel track from Wacht into the forest; the narrower path to the Frauenbach waterfall; out to the viewing platform and back to the gravel track; along the Frauenbach through the north-eastern forest; back to Wacht.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Waldpfad Lavant (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Frauenbach waterfall from the viewing platform (Muck on Wikimedia Commons, CC BY-SA 4.0), 28 June 2023, 18 m from the line.",
+        route: "Official loop of 3.5 km from Wacht, Lavant, as the Tourismusverband Osttirol on osttirol.com publishes it; the stored line is drawn on 15 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Wacht, follow the broad gravel track into the forest and the narrower path to the viewing platform at the Frauenbach waterfall, go back the same short way to the gravel track, and follow it along the Frauenbach through the north-eastern part of the forest back to Wacht.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.5 km, 65 m of climb and descent (Tourismusverband Osttirol). EU-DEM puts the line between 645 m and 727 m with 78 m of climb. The line ORMA drew from the board’s own GPX measures 3.64 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Waldpfad Lavant” (its tour page, with figures and GPX)",
+          "Gemeinde Lavant: the commune has a lead order whose map of the stretches concerned can be seen only at the commune office (oesterreich.gv.at, ORMA Austrian standard note). Owner decision, 7 December 2026: state the stricter rule, a lead for the whole walk, as for Absam’s map-only zones",
+          "Tourismusverband Osttirol, Waldpfad Lavant tour page (read 7 December 2026): „Zutritt aufgrund von Militärübungen nur zu bestimmten Zeiten möglich! Bitte informiere dich vorher in der Tourismusinformation Osttirol.“ No timetable is published online",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on the line (7 December 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest is a military training area and is open only at certain times: ask the Osttirol tourist office (+43 50 212 212) before you go, and follow any closure signs","The path to the waterfall platform is narrower and has a few steps; in winter it and the platform can be icy: keep your dog close there"],
+      terrainType: "Gravel track and forest path",
+      shadeDescription: "Almost all shaded: the walk runs through the forest; only the start in Wacht is open.",
+      terrainDescription: "A short, nearly flat forest round from Lavant at the eastern foot of the Lienz Dolomites to the Frauenbach waterfall, where a viewing platform looks onto the falls under the north face of the Hochstadel and the smooth pools the water has worn into the rock. Carved wooden animals along the way make it a family nature trail.",
+      waterDescription: "The Frauenbach runs beside much of the walk, but the platform is above the falls: bring water and a bowl.",
+      dogNotes: "Lavant has a lead order whose map can be seen only at the commune office, so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Wacht, Lavant: about 3.5 km on gravel track and forest path, about 1 h. Check with the Osttirol tourist office (+43 50 212 212, info@osttirol.com) that the forest is open before you go: it is a military training area.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Waldpfad Lavant", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.95,"note":"Out to the viewing platform at the Frauenbach waterfall and back to the gravel track, as the page says (“Wieder zurück am Schotterweg führt der Weg weiter”) and the board’s own GPX goes."}],
+      startPoint: { lat: 46.791056, lng: 12.862089, label: "Wacht, Lavant" },
+      desc: "A short forest round from Lavant to the viewing platform at the Frauenbach waterfall under the Hochstadel, and back along the stream. 3.5 km, about 1 h."
     }
   };
 

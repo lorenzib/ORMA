@@ -3576,6 +3576,11 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "osttirol-waldpfad-lavant": {
+      "name": "Lavant forest trail to the Frauenbach waterfall",
+      "slug": "waldpfad-lavant",
+      "gloss": "from the Wacht part of Lavant on a gravel track and a narrower path to the viewing platform at the Frauenbach waterfall, and back through the forest along the Frauenbach"
     }
   }
 }
