@@ -1230,6 +1230,21 @@
         "highPoint": 2600
       }
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "highPoint": 1943,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1943
+      }
+    },
     "campiglio-bissina-passo-campo": {
       "highPoint": 2251,
       "snow": {
@@ -11698,6 +11713,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1783
+      }
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "highPoint": 1711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1711
       }
     },
     "val-genova-nardis-lares": {

@@ -3662,6 +3662,16 @@
       "slug": "dolomiten-karlsbaderhuette-ueber-normalweg",
       "gloss": "from the Dolomitenhütte up the hut track to the Instein Alm and on by the waymarked path to the Karlsbader Hütte at the Laserzsee, in the heart of the Lienz Dolomites, and back the same way"
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "name": "Rifugio Venezia under the Pelmo from Zoppè di Cadore",
+      "slug": "rifugio-venezia-pelmo-zoppe-di-cadore",
+      "gloss": "CAI path 471 from the hamlet of Sagui above Zoppè di Cadore, up a forest track and then a mountain path through larch woods and the meadows of Ciampe de Rutorto to the Passo di Rutorto and the Rifugio Venezia – Alba Maria De Luca under the south face of the Pelmo, and back the same way"
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
+      "slug": "rifugio-vazzoler-capanna-trieste-val-corpassa",
+      "gloss": "CAI path 555 from the Rifugio Capanna Trieste in the Val Corpassa above Listolade, up the gravel track past waterfalls and springs through the woods under the Civetta to the Rifugio Mario Vazzoler and its alpine garden, and back the same way"
+    },
     "imagna-la-passata-brumano": {
       "name": "La Passata from Brumano",
       "slug": "la-passata-brumano",

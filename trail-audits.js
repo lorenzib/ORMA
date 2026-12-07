@@ -97438,6 +97438,142 @@
       startPoint: { lat: 46.789946, lng: 12.784018, label: "Dolomitenhütte car park (1,620 m), Tristach" },
       desc: "A mountain walk from the Dolomitenhütte up the hut track and a waymarked path to the Karlsbader Hütte at the Laserzsee, among the peaks of the Lienz Dolomites, and back the same way. 8.8 km, about 4 h 30."
     },
+    'cadore-zoppe-cai-471-rifugio-venezia': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Zoppè di Cadore and Vodo di Cadore (no commune dog rule found online for either: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; forest track about 2.6 km, then path about 1.7 km, OSM sac_scale mountain_hiking (T2) for about 1.6 km below the pass: caution line. The line is OSM hiking route 471 (relation 5454092, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,490 m at Sagui to 1,935 m at the hut, known height 1,946 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zoppè di Cadore – Sagui – Passo di Rutorto – Rifugio Venezia (Monte Pelmo, Cadore)",
+      distance: 8.6,
+      elevation: 516,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 471 runs one way, from Sagui above Zoppè to the Rifugio Venezia (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 516 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Sagui, at the top of Zoppè di Cadore, the small village under the Pelmo reached by road from Forno di Zoldo or from Vodo di Cadore. Park with care at the end of the road; OSM maps a drinking fountain just after the start.",
+        "sequence": "Follow the red and white signs for CAI path 471 and the Rifugio Venezia. The path starts as a forest track beside the Ru di Giaz stream and climbs through larch and spruce woods. Higher up it becomes a mountain path that crosses the meadows of Ciampe de Rutorto and climbs to the Passo di Rutorto, at about 1,930 m, under the huge south face of the Pelmo. A few minutes on, past a memorial to John Ball, who first climbed the Pelmo in 1857, you reach the Rifugio Venezia – Alba Maria De Luca. Come back the same way.",
+        "switches": "CAI 471 signs from Sagui; the forest track beside the Ru di Giaz; the mountain path over the Ciampe de Rutorto meadows; the Passo di Rutorto; past the John Ball memorial to the Rifugio Venezia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line",
+            "url": "https://www.rifugiovenezia.it/come-arrivare/",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line) (2015 Michael 2015 on Wikimedia Commons, CC BY-SA 4.0), 31 October 2015, 11 m from the line.",
+        route: "Official one-way walk of 4.3 km from The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 471 and the Rifugio Venezia from Sagui above Zoppè di Cadore, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.2 (OSM nodes 3678044997, 11569442946, 11569442949).",
+        elevation: "CAI path 471 one way: 4.3 km from Sagui (about 1,490 m) to the Rifugio Venezia (1,946 m), grade T on OSM. There and back on the same path: 8.6 km with 516 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rifugio Venezia – Alba Maria De Luca (CAI Venezia), “Come arrivare”: “Da Saguì (Zoppè di Cadore) – 1.460 m. Si segue il sentiero 471 fino al Passo di Rutòrto. Segnavia CAI n. 471. Tempo 1:45 – 2 ore”",
+          "No dog rule found online for the Comuni di Zoppè di Cadore and Vodo di Cadore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km below the Passo di Rutorto of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The pass and the hut are open and high (about 1,950 m): the weather can turn fast, so bring a layer for you and water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there","Mountain bikes use the path too (the hut says it has been restored for them): keep your dog close and step aside when a bike comes"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded on the way up through larch and spruce woods; open on the Ciampe de Rutorto meadows, at the pass and at the hut.",
+      terrainDescription: "A quiet way to a historic hut of the Dolomites: from the last houses of Zoppè di Cadore through the woods under the Pelmo, the “throne of the gods”, to the meadows of Ciampe de Rutorto and the pass where the Rifugio Venezia sits under the mountain’s great south face, with views across to the Antelao and the Cristallo.",
+      waterDescription: "OSM maps a drinking fountain just after the start, and the Ru di Giaz runs beside the lower track; the Rifugio Venezia serves food and drink in summer. Bring water and a bowl for your dog for the upper path.",
+      dogNotes: "Keep your dog on a lead near the cows and at the hut.",
+      tips: "Start at Sagui above Zoppè di Cadore: 4.3 km and about 450 m up to the Rifugio Venezia, then the same way back, about 3 h 50 in all, measured by ORMA. Best from June to October, when the path is free of snow.",
+      sourceLinks: [
+        { label: "CAI path 471: Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo (OpenStreetMap)", url: "https://www.rifugiovenezia.it/come-arrivare/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 471 (relation 5454092), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/5454092" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.38741, lng: 12.170666, label: "The hamlet of Sagui above Zoppè di Cadore, where CAI path 471 starts" },
+      desc: "CAI path 471 from Zoppè di Cadore through the woods and the Ciampe de Rutorto meadows to the Passo di Rutorto and the Rifugio Venezia under the Pelmo: 8.6 km there and back with 516 m of climb, about 3 h 50."
+    },
+    'val-corpassa-cai-555-rifugio-vazzoler': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Rifugio Capanna Trieste → Rifugio Vazzoler”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Taibon Agordino (no commune dog rule found online: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; the whole line is the hut’s gravel service track (OSM highway=track, sac_scale hiking, T1). The line is OSM hiking route 555 (relation 1616465, operator Club Alpino Italiano, cai_scale T), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,131 m at the Capanna Trieste, 1,726 m at the hut, known heights 1,135 m and 1,714 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Corpassa – Capanna Trieste – Rifugio Vazzoler (Civetta, Agordino)",
+      distance: 8.5,
+      elevation: 593,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 555 runs one way, from the Capanna Trieste to the Rifugio Vazzoler (4.3 km). ORMA walks it there and back on the same track: 8.5 km with 593 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Capanna Trieste, at the end of the narrow road that climbs the Val Corpassa from Listolade, between Agordo and Alleghe. OSM maps a car park by the hut.",
+        "sequence": "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler up the gravel track. It crosses the Corpassa stream at the Pont dele Caiade and climbs in bends through the woods, past the small Capanna Dottor Ginetto and two waterfalls in the Val dei Cantói, then past the spring of Sàs de la Despénsa and the clearings of Pian dele Taie and Pian dei Péz, with the towers of the Civetta growing above. The track ends at the Rifugio Mario Vazzoler, beside the Antonio Segni alpine garden. Come back the same way.",
+        "switches": "CAI 555 signs from the Capanna Trieste; over the Pont dele Caiade; up the bends past the Capanna Dottor Ginetto and the waterfalls; past the Sàs de la Despénsa spring and Pian dei Péz; the Rifugio Vazzoler; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line",
+            "url": "https://venetoaroundme.regione.veneto.it/en/node/105021",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Vazzoler, where the walk turns back (Hans Braam on Wikimedia Commons, CC BY 3.0), 6 September 2014, 1 m from the line.",
+        route: "Official one-way walk of 4.3 km from The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 555 and the Rifugio Vazzoler from the Capanna Trieste in the Val Corpassa, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5, km 1.7, km 4.1 (OSM nodes 4976017594, 9994633460, 12142240834).",
+        elevation: "CAI path 555 one way: 4.3 km from the Rifugio Capanna Trieste (1,135 m) to the Rifugio Vazzoler (1,714 m), grade T on OSM. There and back on the same track: 8.5 km with 593 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, Veneto Around Me, “Rifugio Mario Vazzoler”: “Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)”",
+          "No dog rule found online for the Comune di Taibon Agordino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The gravel track is the hut’s service road: keep your dog close when a vehicle passes","The track is steady but steep in places, about 600 m of climb: take it slowly on warm days and give your dog water","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Gravel mountain track",
+      shadeDescription: "Mostly in spruce, beech and larch woods; open at the clearings near the top and at the hut.",
+      terrainDescription: "The classic way into the south side of the Civetta: a wide gravel track that climbs steadily up the wild Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler, right under the Torre Venezia and the Torre Trieste. Beside the hut is a small alpine garden with the flowers of the Dolomites.",
+      waterDescription: "Two waterfalls and the spring of Sàs de la Despénsa are next to the track, and OSM maps a drinking fountain at the Rifugio Vazzoler, which serves food and drink in summer. Bring water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead at the car park and at the hut, and when a vehicle passes.",
+      tips: "Start at the Capanna Trieste in the Val Corpassa: 4.3 km and about 590 m up to the Rifugio Vazzoler, then the same way back, about 4 h 15 in all, measured by ORMA. The road into the Val Corpassa is narrow: drive slowly.",
+      sourceLinks: [
+        { label: "CAI path 555: Rifugio Capanna Trieste → Rifugio Vazzoler (OpenStreetMap)", url: "https://venetoaroundme.regione.veneto.it/en/node/105021" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 555 (relation 1616465), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/1616465" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.344121, lng: 12.031634, label: "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts" },
+      desc: "CAI path 555 up the gravel track of the Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler under the towers of the Civetta: 8.5 km there and back with 593 m of climb, about 4 h 15."
+    },
     'imagna-la-passata-brumano': {
       // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
       // the CAI Bergamo path register (Geoportale): “Sentiero 576: Brumano - Passo La Porta - La Passata”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).

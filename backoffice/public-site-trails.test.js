@@ -639,11 +639,14 @@ describe('the existing-site verification boundary',()=>{
     // register: the Baita Camplano from the Colle di Zambla.
     // Then 850 and 848 with the Karlsbader Hütte from the Dolomitenhütte,
     // in the heart of the Lienz Dolomites.
-    // Then 853 and 851 with three walks in the Bergamo Prealps from the CAI
+    // Then 852 and 850 with two Belluno Dolomites walks on CAI waymarked
+    // paths: the Rifugio Venezia under the Pelmo from Zoppè di Cadore and
+    // the Rifugio Vazzoler in the Val Corpassa.
+    // Then 855 and 853 with three walks in the Bergamo Prealps from the CAI
     // Bergamo path register: La Passata from Brumano, the Roccoli della
     // Passata from Strozza and Santa Maria del Misma from Sant’Ambrogio.
-    expect(catalogue).toHaveLength(853);
-    expect(currentSiteTrails(catalogue)).toHaveLength(851);
+    expect(catalogue).toHaveLength(855);
+    expect(currentSiteTrails(catalogue)).toHaveLength(853);
   });
 
   test('requires the artwork the public trail page needs',()=>{
