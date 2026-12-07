@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "trailId": "fassa-val-freida",
-  "name": "Sulle tracce dei pastori all'imbocco della Val Freida",
+  "trailId": "val-corpassa-cai-555-rifugio-vazzoler",
+  "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
   "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:36:09.323Z",
+  "generatedAt": "2026-12-07T18:07:25.163Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 299180,
+  "packageBytes": 244411,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 46.3759,
-    "west": 11.81245,
-    "north": 46.38649,
-    "east": 11.83804
+    "south": 46.34053,
+    "west": 12.02565,
+    "north": 46.36114,
+    "east": 12.04931
   },
   "image": {
     "width": 1200,
-    "height": 720
+    "height": 1515
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 720
+    "height": 1515
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 464,
-    "edgeCount": 464,
-    "trailNodeCount": 73,
+    "nodeCount": 562,
+    "edgeCount": 565,
+    "trailNodeCount": 258,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 2.7,
-    "ascentM": 116,
+    "pointCount": 15,
+    "distanceKm": 8.5,
+    "ascentM": 593,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sulle tracce dei pastori all'imbocco della Val Freida OSM offline map",
+      "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa OSM offline map",
       "url": "map.svg",
-      "bytes": 143848,
-      "sha256": "b88f4c99f6c3b14464ce71ab8727ce65caadd10045c6572bd59c97e3fe33c9e8"
+      "bytes": 57988,
+      "sha256": "db5874185fafdba270781c853331561e06c096cf043b8729cacf08a58d208c89"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sulle tracce dei pastori all'imbocco della Val Freida route",
+      "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa route",
       "url": "route.geojson",
-      "bytes": 8696,
-      "sha256": "256af248ca3f4a72c3c06af36f97041eff51bb7ea066615e5da1078d5bdb638b"
+      "bytes": 34083,
+      "sha256": "b7e79a7a66bfb800e54ad6ef3079a52fdc8c1af726d1fc265690ad1432559f89"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sulle tracce dei pastori all'imbocco della Val Freida routable footpath corridor",
+      "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 22729,
-      "sha256": "add5c959b3536194c9b7eb589395476613db172f4df8fd9a7854d7929ad53ac2"
+      "bytes": 27091,
+      "sha256": "37fb07f76d59e5e3b144e12b5453ee63fe90647830afc0ef9498918e9d7f9165"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sulle tracce dei pastori all'imbocco della Val Freida stored route elevation profile",
+      "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 833,
-      "sha256": "fec6c5783f6e5f91609b2619e8aaab5e341695257bf4d6b41f4278401b41ec1f"
+      "bytes": 903,
+      "sha256": "a4319bf77cbe6b3ba7f002146ffa32daa8065a96f4c8c44949a9511b1fe69210"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Sulle tracce dei pastori all'imbocco della Val Freida safety information",
+      "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa safety information",
       "url": "safety.json",
-      "bytes": 1841,
-      "sha256": "68399a5c94afc42ffabb46b1b7ba912c660721f9f49864d31d073a711692df75"
+      "bytes": 3113,
+      "sha256": "2373f1d259f4e075f0f85078bc5cb1c23d467217fbbf37e3f700e690ae1394e7"
     }
   ]
 }

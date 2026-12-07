@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "trailId": "fassa-moena-soraga-acqua",
-  "name": "Da Moena a Soraga, dove l'acqua ha segnato la storia",
+  "trailId": "cadore-zoppe-cai-471-rifugio-venezia",
+  "name": "Rifugio Venezia under the Pelmo from Zoppè di Cadore",
   "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:36:09.625Z",
+  "generatedAt": "2026-12-07T18:07:24.482Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 792867,
+  "packageBytes": 527509,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 46.37313,
-    "west": 11.64914,
-    "north": 46.39714,
-    "east": 11.67526
+    "south": 46.38374,
+    "west": 12.14436,
+    "north": 46.41894,
+    "east": 12.18264
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3008,
-    "edgeCount": 3046,
-    "trailNodeCount": 139,
+    "nodeCount": 3335,
+    "edgeCount": 3338,
+    "trailNodeCount": 319,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 15,
-    "distanceKm": 4.7,
-    "ascentM": 139,
+    "distanceKm": 8.6,
+    "ascentM": 516,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Da Moena a Soraga, dove l'acqua ha segnato la storia OSM offline map",
+      "label": "Rifugio Venezia under the Pelmo from Zoppè di Cadore OSM offline map",
       "url": "map.svg",
-      "bytes": 495134,
-      "sha256": "3bb3f84728e573cdbed2e5be9377a775530f3ff58fe47c739170680f98464bee"
+      "bytes": 203197,
+      "sha256": "2e476275106aa2f878eed5d04a84f6595a781408b7e1679452358d991b78e0a2"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Da Moena a Soraga, dove l'acqua ha segnato la storia route",
+      "label": "Rifugio Venezia under the Pelmo from Zoppè di Cadore route",
       "url": "route.geojson",
-      "bytes": 20925,
-      "sha256": "ac94c547d626fc7e6e96d983e5da7fdfb6fcd346b9936e939faa7a22458db3ad"
+      "bytes": 40704,
+      "sha256": "87ec893a1b992e5f39d3136d699bff3d352e1951a2b312ca6b042a15e569feb1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Da Moena a Soraga, dove l'acqua ha segnato la storia routable footpath corridor",
+      "label": "Rifugio Venezia under the Pelmo from Zoppè di Cadore routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 152139,
-      "sha256": "81ce9aa1412394501a4ad3e3e60b6b22ec8015b6b3058cf553ae8a1413ca6b20"
+      "bytes": 158156,
+      "sha256": "f8849da4fdda44c68cc48a85511a179d52481c3433fcccbce176f45a63468956"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Da Moena a Soraga, dove l'acqua ha segnato la storia stored route elevation profile",
+      "label": "Rifugio Venezia under the Pelmo from Zoppè di Cadore stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "7766efdf1a1c138069309055b04ab33db5450ce9eb0c732dd63e11be903db211"
+      "bytes": 900,
+      "sha256": "eb1f8128eee506856640a1a3d3e8de78a476882d53f2cb0062aac7c402b764de"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Da Moena a Soraga, dove l'acqua ha segnato la storia safety information",
+      "label": "Rifugio Venezia under the Pelmo from Zoppè di Cadore safety information",
       "url": "safety.json",
-      "bytes": 2546,
-      "sha256": "a34f2bf60a2c48f3c297432305836af6a1e00f7f2b960834bfe4ab690b6709b9"
+      "bytes": 3319,
+      "sha256": "c1cabe8e96d469460a1ebd03e92c0af6c14a6a5c8deae377d81d0221d515d827"
     }
   ]
 }
