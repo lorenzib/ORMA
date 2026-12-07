@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-vigo-ciampedie",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 578,
+    "highestPointM": 1977,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 46.420341,
+    "lng": 11.67333,
+    "label": "The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4193159,
+      "lng": 11.673558,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4215704,
+      "lng": 11.6727466,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.420462,
+      "lng": 11.6734283,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.420298,
+      "lng": 11.6729909,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4239533,
+      "lng": 11.668981,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.8 km of the walk is a steep mountain path (T2) through the woods: rocky and steep in places, take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down.",
+    "Ciampedìe is busy in summer, with the cable car, a children’s park and three huts: keep your dog on a lead on the plateau.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ciampedìe from Vigo di Fassa": "Ciampedìe da Vigo di Fassa",
+    "The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts": "Il centro di Vigo di Fassa, vicino all’ufficio turistico, dove parte il sentiero SAT 544",
+    "About 1.8 km of the walk is a steep mountain path (T2) through the woods: rocky and steep in places, take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down.": "Circa 1,8 km del percorso sono un ripido sentiero di montagna (T2) nel bosco: sassoso e ripido a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna, e con attenzione in discesa.",
+    "Ciampedìe is busy in summer, with the cable car, a children’s park and three huts: keep your dog on a lead on the plateau.": "D’estate il Ciampedìe è affollato, con la funivia, un parco giochi e tre rifugi: tieni il cane al guinzaglio sull’altopiano.",
+    "In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves.": "D’estate le mucche possono pascolare vicino al sentiero e ai rifugi: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

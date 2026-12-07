@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-blanchard-lago-blu",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 487,
+    "highestPointM": 2210,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.86555,
+    "lng": 7.729263,
+    "label": "The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8664549,
+      "lng": 7.7288562,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8851358,
+      "lng": 7.7405177,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2 km of the walk is mountain path (T2) above Beau Bois: stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.",
+    "The upper part, from Plan de Verraz to the lake, is open and sunny: on warm days start early and carry water for your dog.",
+    "In summer cows may graze on the meadows of Plan de Verraz: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago Blu from Blanchard (Val d’Ayas)": "Lago Blu da Blanchard (Val d’Ayas)",
+    "The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts": "La frazione di Blanchard sopra Saint-Jacques, in fondo alla Val d’Ayas, dove parte il sentiero 7",
+    "About 2 km of the walk is mountain path (T2) above Beau Bois: stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.": "Circa 2 km del percorso sono sentiero di montagna (T2) sopra Beau Bois: sassoso e ripido a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "The upper part, from Plan de Verraz to the lake, is open and sunny: on warm days start early and carry water for your dog.": "La parte alta, dal Plan de Verraz al lago, è aperta e soleggiata: nelle giornate calde parti presto e porta acqua per il cane.",
+    "In summer cows may graze on the meadows of Plan de Verraz: keep your dog on a short lead near the herds and away from calves.": "D’estate sui prati del Plan de Verraz possono pascolare le mucche: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}
