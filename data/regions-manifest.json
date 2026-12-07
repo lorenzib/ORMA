@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:13:55.056Z",
+  "generatedAt": "2026-12-07T17:51:43.805Z",
   "regions": {
     "dolomites": {
-      "trailCount": 476,
-      "trails": "data/regions/dolomites-trails.js?v=d087b7cd92ef",
+      "trailCount": 477,
+      "trails": "data/regions/dolomites-trails.js?v=28cc7ad7d8af",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -481,6 +481,7 @@
         "fassa-sat-san-pellegrino-passo-valles": "data/trail-details/fassa-sat-san-pellegrino-passo-valles.js?v=a451ff9e979f",
         "campiglio-sat-vallesinella-tuckett": "data/trail-details/campiglio-sat-vallesinella-tuckett.js?v=55134f80111d",
         "campiglio-sat-vallesinella-groste": "data/trail-details/campiglio-sat-vallesinella-groste.js?v=46708bb6c2aa",
+        "fiemme-sat-bancoline-monte-cucal": "data/trail-details/fiemme-sat-bancoline-monte-cucal.js?v=377f7fcaa15c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -606,8 +607,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 38,
-      "trails": "data/regions/lombardy-trails.js?v=750f709c3e7d",
+      "trailCount": 41,
+      "trails": "data/regions/lombardy-trails.js?v=b60dfefdc612",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -646,7 +647,10 @@
         "orobie-laghi-ponteranica-piani-avaro": "data/trail-details/orobie-laghi-ponteranica-piani-avaro.js?v=bf527b1937da",
         "orobie-passo-branchino-mezzeno": "data/trail-details/orobie-passo-branchino-mezzeno.js?v=a73aec1ed605",
         "orobie-rifugio-gherardi-regadur-pizzino": "data/trail-details/orobie-rifugio-gherardi-regadur-pizzino.js?v=83c08cacf9bb",
-        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=e8b044cef4a6"
+        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=e8b044cef4a6",
+        "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=e81d59748673",
+        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=3f57313b8185",
+        "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=5cb56fdea13b"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1442,6 +1446,7 @@
     "fassa-sat-san-pellegrino-passo-valles": "dolomites",
     "campiglio-sat-vallesinella-tuckett": "dolomites",
     "campiglio-sat-vallesinella-groste": "dolomites",
+    "fiemme-sat-bancoline-monte-cucal": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1578,6 +1583,9 @@
     "orobie-passo-branchino-mezzeno": "lombardy",
     "orobie-rifugio-gherardi-regadur-pizzino": "lombardy",
     "orobie-cima-di-grem-plassa-zambla": "lombardy",
+    "orobie-lago-moro-foppolo": "lombardy",
+    "brembana-monte-molinasco-san-pellegrino": "lombardy",
+    "taleggio-avolasio-piani-artavaggio": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2654,6 +2662,10 @@
     "orobie-passo-branchino-mezzeno": "passo-branchino-baite-di-mezzeno",
     "orobie-rifugio-gherardi-regadur-pizzino": "rifugio-gherardi-bocchetta-regadur-pizzino",
     "orobie-cima-di-grem-plassa-zambla": "cima-di-grem-plassa-di-zambla",
+    "fiemme-sat-bancoline-monte-cucal": "monte-cucal-bancoline",
+    "orobie-lago-moro-foppolo": "lago-moro-foppolo",
+    "brembana-monte-molinasco-san-pellegrino": "monte-molinasco-san-pellegrino-terme",
+    "taleggio-avolasio-piani-artavaggio": "piani-di-artavaggio-avolasio",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3499,6 +3511,10 @@
     "passo-branchino-baite-di-mezzeno": "orobie-passo-branchino-mezzeno",
     "rifugio-gherardi-bocchetta-regadur-pizzino": "orobie-rifugio-gherardi-regadur-pizzino",
     "cima-di-grem-plassa-di-zambla": "orobie-cima-di-grem-plassa-zambla",
+    "monte-cucal-bancoline": "fiemme-sat-bancoline-monte-cucal",
+    "lago-moro-foppolo": "orobie-lago-moro-foppolo",
+    "monte-molinasco-san-pellegrino-terme": "brembana-monte-molinasco-san-pellegrino",
+    "piani-di-artavaggio-avolasio": "taleggio-avolasio-piani-artavaggio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
