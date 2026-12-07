@@ -6593,6 +6593,22 @@
       "quote": "Mittel · Trittsicherheit erforderlich · Gehzeit 4:30 h (Aufstieg 2:30 h, Abstieg 2:00 h) · Distanz 4,4 km · Aufstieg 640 hm · Beste Jahreszeit Mai–September",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "url": "https://www.rifugiovenezia.it/come-arrivare/",
+      "publisher": "Rifugio Venezia – Alba Maria De Luca, the hut of the CAI Venezia section (rifugiovenezia.it)",
+      "name": "Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo",
+      "quote": "Da Saguì (Zoppè di Cadore) – 1.460 m · Si segue il sentiero 471 fino al Passo di Rutòrto · Segnavia CAI n. 471 · Tempo 1:45 – 2 ore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "url": "https://venetoaroundme.regione.veneto.it/en/node/105021",
+      "publisher": "Regione del Veneto, Veneto Around Me (the regional tourism portal)",
+      "name": "Rifugio Capanna Trieste → Rifugio Vazzoler",
+      "quote": "Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
     }
   }
 }

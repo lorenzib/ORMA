@@ -639,8 +639,11 @@ describe('the existing-site verification boundary',()=>{
     // register: the Baita Camplano from the Colle di Zambla.
     // Then 850 and 848 with the Karlsbader Hütte from the Dolomitenhütte,
     // in the heart of the Lienz Dolomites.
-    expect(catalogue).toHaveLength(850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(848);
+    // Then 852 and 850 with two Belluno Dolomites walks on CAI waymarked
+    // paths: the Rifugio Venezia under the Pelmo from Zoppè di Cadore and
+    // the Rifugio Vazzoler in the Val Corpassa.
+    expect(catalogue).toHaveLength(852);
+    expect(currentSiteTrails(catalogue)).toHaveLength(850);
   });
 
   test('requires the artwork the public trail page needs',()=>{
