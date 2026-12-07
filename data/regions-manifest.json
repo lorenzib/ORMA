@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:22:51.950Z",
+  "generatedAt": "2026-12-07T18:13:35.056Z",
   "regions": {
     "dolomites": {
-      "trailCount": 473,
-      "trails": "data/regions/dolomites-trails.js?v=102edf6549d0",
+      "trailCount": 475,
+      "trails": "data/regions/dolomites-trails.js?v=bd3e42e0ba08",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -372,7 +372,7 @@
         "auronzo-namos": "data/trail-details/auronzo-namos.js?v=bbb523db7c50",
         "alleghe-dolomiti-in-miniatura": "data/trail-details/alleghe-dolomiti-in-miniatura.js?v=5c56005e48fb",
         "dolomitiunesco-val-san-nicolo": "data/trail-details/dolomitiunesco-val-san-nicolo.js?v=02f9d0231212",
-        "dolomitiunesco-pecol-malga-pioda": "data/trail-details/dolomitiunesco-pecol-malga-pioda.js?v=004b414bcaf8",
+        "dolomitiunesco-pecol-malga-pioda": "data/trail-details/dolomitiunesco-pecol-malga-pioda.js?v=383c2e281bdf",
         "dolomitiunesco-lavaze-malga-costa": "data/trail-details/dolomitiunesco-lavaze-malga-costa.js?v=b74d683f10b1",
         "seiseralm-umser-rundweg": "data/trail-details/seiseralm-umser-rundweg.js?v=b6631ca7b628",
         "seiseralm-promenadenweg-tiers": "data/trail-details/seiseralm-promenadenweg-tiers.js?v=f439ba83b63e",
@@ -388,7 +388,7 @@
         "tenno-lago-di-tenno-canale": "data/trail-details/tenno-lago-di-tenno-canale.js?v=161e786d0ad5",
         "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
         "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
-        "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
+        "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=5acb7b658bd2",
         "stenico-cascata-rio-bianco": "data/trail-details/stenico-cascata-rio-bianco.js?v=0d1a5b04cb73",
         "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
         "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
@@ -478,6 +478,8 @@
         "fassa-sat-vigo-ciampedie": "data/trail-details/fassa-sat-vigo-ciampedie.js?v=2ea9f8caad1d",
         "fiemme-sat-lavaze-pala-di-santa": "data/trail-details/fiemme-sat-lavaze-pala-di-santa.js?v=4eee144f250e",
         "fassa-sat-canazei-passo-sella": "data/trail-details/fassa-sat-canazei-passo-sella.js?v=d8e6d71f6b15",
+        "cadore-zoppe-cai-471-rifugio-venezia": "data/trail-details/cadore-zoppe-cai-471-rifugio-venezia.js?v=add9e510e5c8",
+        "val-corpassa-cai-555-rifugio-vazzoler": "data/trail-details/val-corpassa-cai-555-rifugio-vazzoler.js?v=84e71db9b6f5",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1429,6 +1431,8 @@
     "fassa-sat-vigo-ciampedie": "dolomites",
     "fiemme-sat-lavaze-pala-di-santa": "dolomites",
     "fassa-sat-canazei-passo-sella": "dolomites",
+    "cadore-zoppe-cai-471-rifugio-venezia": "dolomites",
+    "val-corpassa-cai-555-rifugio-vazzoler": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2624,6 +2628,8 @@
     "fassa-sat-vigo-ciampedie": "ciampedie-vigo-di-fassa",
     "fiemme-sat-lavaze-pala-di-santa": "pala-di-santa-passo-di-lavaze",
     "fassa-sat-canazei-passo-sella": "passo-sella-rifugio-valentini-canazei",
+    "cadore-zoppe-cai-471-rifugio-venezia": "rifugio-venezia-pelmo-zoppe-di-cadore",
+    "val-corpassa-cai-555-rifugio-vazzoler": "rifugio-vazzoler-capanna-trieste-val-corpassa",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3459,6 +3465,8 @@
     "ciampedie-vigo-di-fassa": "fassa-sat-vigo-ciampedie",
     "pala-di-santa-passo-di-lavaze": "fiemme-sat-lavaze-pala-di-santa",
     "passo-sella-rifugio-valentini-canazei": "fassa-sat-canazei-passo-sella",
+    "rifugio-venezia-pelmo-zoppe-di-cadore": "cadore-zoppe-cai-471-rifugio-venezia",
+    "rifugio-vazzoler-capanna-trieste-val-corpassa": "val-corpassa-cai-555-rifugio-vazzoler",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

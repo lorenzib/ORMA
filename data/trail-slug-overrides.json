@@ -3576,6 +3576,16 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "name": "Rifugio Venezia under the Pelmo from Zoppè di Cadore",
+      "slug": "rifugio-venezia-pelmo-zoppe-di-cadore",
+      "gloss": "CAI path 471 from the hamlet of Sagui above Zoppè di Cadore, up a forest track and then a mountain path through larch woods and the meadows of Ciampe de Rutorto to the Passo di Rutorto and the Rifugio Venezia – Alba Maria De Luca under the south face of the Pelmo, and back the same way"
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
+      "slug": "rifugio-vazzoler-capanna-trieste-val-corpassa",
+      "gloss": "CAI path 555 from the Rifugio Capanna Trieste in the Val Corpassa above Listolade, up the gravel track past waterfalls and springs through the woods under the Civetta to the Rifugio Mario Vazzoler and its alpine garden, and back the same way"
     }
   }
 }

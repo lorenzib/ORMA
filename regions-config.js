@@ -46,6 +46,8 @@
     ['Arabba', 46.4977, 11.8747, 'Val Badia', 'dolomites', 'belluno'],
     ['Alleghe', 46.4066, 12.0209, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Agordo', 46.2820, 12.0330, 'Belluno – Agordino', 'dolomites', 'belluno'],
+    ['Zoppè di Cadore', 46.3865, 12.1707, 'Cadore – Zoppè di Cadore', 'dolomites', 'belluno'],
+    ['Capanna Trieste / Val Corpassa', 46.3441, 12.0316, 'Agordino – Val Corpassa', 'dolomites', 'belluno'],
     ['Belluno', 46.1420, 12.2167, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Pieve di Cadore', 46.4276, 12.3730, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Forno di Zoldo / Val di Zoldo', 46.3486, 12.1846, 'Val di Zoldo', 'dolomites', 'belluno'],

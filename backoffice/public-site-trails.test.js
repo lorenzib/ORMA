@@ -617,8 +617,11 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    expect(catalogue).toHaveLength(833);
-    expect(currentSiteTrails(catalogue)).toHaveLength(831);
+    // Then 835 and 833 with two Belluno Dolomites walks on CAI waymarked
+    // paths: the Rifugio Venezia under the Pelmo from Zoppè di Cadore and
+    // the Rifugio Vazzoler in the Val Corpassa.
+    expect(catalogue).toHaveLength(835);
+    expect(currentSiteTrails(catalogue)).toHaveLength(833);
   });
 
   test('requires the artwork the public trail page needs',()=>{

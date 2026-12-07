@@ -364,6 +364,13 @@
       ],
       "highPoint": 2600
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "regions": [
+        "IT-34-BL-01",
+        "IT-34-BL-04"
+      ],
+      "highPoint": 1943
+    },
     "camonica-rifugio-bozzi": {
       "regions": [
         "IT-25-BS-01",
@@ -3298,6 +3305,12 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1783
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1711
     },
     "val-genova-nardis-lares": {
       "regions": [

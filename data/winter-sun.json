@@ -346,6 +346,11 @@
       "noSunShare": 0,
       "points": 8
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "camonica-rifugio-bozzi": {
       "hours": 4.8,
       "noSunShare": 0,
@@ -3244,6 +3249,11 @@
     "val-campelle-rifugio-caldenave": {
       "hours": 0.8,
       "noSunShare": 0.4,
+      "points": 20
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "hours": 4.3,
+      "noSunShare": 0,
       "points": 20
     },
     "val-genova-nardis-lares": {

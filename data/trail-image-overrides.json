@@ -1312,6 +1312,23 @@
       }
     },
     {
+      "id": "cadore-zoppe-cai-471-rifugio-venezia",
+      "approvedReviewId": "commons-cadore-zoppe-cai-471-rifugio-venezia-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zoppe-rifugio-venezia-pelmo.jpg",
+        "heroImage": "images/trails/zoppe-rifugio-venezia-pelmo.jpg",
+        "imageAlt": "A small mountain hut with a dark roof and solar panels on a grassy knoll among dwarf pines and golden larches, with jagged pale grey peaks behind under a deep blue sky",
+        "imageCredit": "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line)",
+        "imageCreditText": "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line) by 2015 Michael 2015",
+        "imageCreator": "2015 Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Venezia,_1946_m_und_Cristallogruppe.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "camonica-rifugio-bozzi",
       "approvedReviewId": "commons-camonica-rifugio-bozzi-on-route",
       "approvedAt": "2026-11-23T12:00:00.000Z",
@@ -11905,6 +11922,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Malga_Caldenave_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-corpassa-cai-555-rifugio-vazzoler",
+      "approvedReviewId": "commons-val-corpassa-cai-555-rifugio-vazzoler-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-corpassa-rifugio-vazzoler.jpg",
+        "heroImage": "images/trails/val-corpassa-rifugio-vazzoler.jpg",
+        "imageAlt": "A large stone mountain hut with red shutters, a wooden balcony and flowers by the door, its sign reading CAI Sez. di Conegliano Rifugio Mario Vazzoler, with larches behind",
+        "imageCredit": "The Rifugio Vazzoler, where the walk turns back",
+        "imageCreditText": "The Rifugio Vazzoler, where the walk turns back by Hans Braam",
+        "imageCreator": "Hans Braam",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Vazzoler,_32027_Taibon_Agordino,_Province_of_Belluno,_Italy.jpg",
         "imageSourceType": "licensed-source"
       }
     },
