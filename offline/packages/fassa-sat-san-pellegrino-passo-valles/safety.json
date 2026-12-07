@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-san-pellegrino-passo-valles",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 528,
+    "highestPointM": 2227,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 13
+  },
+  "trailhead": {
+    "lat": 46.378345,
+    "lng": 11.794132,
+    "label": "Passo San Pellegrino, by the church of Sant’Antonio, where SAT path 658 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3775322,
+      "lng": 11.793577,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3418794,
+      "lng": 11.8025766,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk starts beside the pass road at Passo San Pellegrino, busy in summer: keep your dog on a short lead until you leave the road.",
+    "About 3.9 km of the path is mountain path (T2): narrow and uneven in places; take it slowly with old dogs or dogs not used to mountain paths.",
+    "The walk is almost all open, with little shade: on warm days start early and carry plenty of water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Valles from Passo San Pellegrino": "Passo Valles da Passo San Pellegrino",
+    "Passo San Pellegrino, by the church of Sant’Antonio, where SAT path 658 starts": "Passo San Pellegrino, vicino alla chiesa di Sant’Antonio, dove parte il sentiero SAT 658",
+    "The walk starts beside the pass road at Passo San Pellegrino, busy in summer: keep your dog on a short lead until you leave the road.": "Il percorso parte accanto alla strada del Passo San Pellegrino, trafficata d’estate: tieni il cane al guinzaglio corto finché non lasci la strada.",
+    "About 3.9 km of the path is mountain path (T2): narrow and uneven in places; take it slowly with old dogs or dogs not used to mountain paths.": "Circa 3,9 km del percorso sono sentiero di montagna (T2): stretto e irregolare a tratti; vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "The walk is almost all open, with little shade: on warm days start early and carry plenty of water for your dog.": "Il percorso è quasi tutto scoperto, con poca ombra: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}

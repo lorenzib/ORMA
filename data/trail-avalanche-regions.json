@@ -1710,32 +1710,6 @@
       ],
       "highPoint": 2524
     },
-    "orobie-cima-di-grem-plassa-zambla": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1957
-    },
-    "orobie-laghi-ponteranica-piani-avaro": {
-      "regions": [
-        "IT-25-BG-01"
-      ],
-      "highPoint": 2105
-    },
-    "orobie-passo-branchino-mezzeno": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1782
-    },
-    "orobie-rifugio-gherardi-regadur-pizzino": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1831
-    },
     "osm-10220399": {
       "regions": [
         "IT-32-BZ-15"
