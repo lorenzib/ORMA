@@ -155,10 +155,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     if(!root) return;
     let count = null;
     let body = '';
-    if(state === 'signed-out'){
-      body = message(tx('Log in to see your saved trails'), tx('Tap the heart on any trail to keep it here.'),
-        `<button type="button" class="app-saved-btn" data-login>${esc(tx('Log in'))}</button>`);
-    } else if(state === 'loading'){
+    if(state === 'loading'){
       body = `<p class="app-saved-status" role="status">${esc(tx('Loading your saved trails…'))}</p>`;
     } else if(state === 'error'){
       body = message(tx('Your saved trails did not load'), tx('They are still safe. Check your connection and try again.'),
@@ -168,11 +165,23 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
       count = good.length + notToday.length;
       const missing = Object.keys(favs).filter(id => favs[id] && !catalogue().some(trail => trail.id === id)).length;
       if(!count){
-        body = message(tx('Nothing saved yet'), tx('Tap the heart on any trail to keep it here.'),
-          `<a class="app-saved-btn" href="index.html">${esc(tx('Explore trails'))}</a>`);
+        const dogName = profile && profile.name;
+        body = guest
+          ? message(dogName ? tx('Keep a shortlist for {name}', { name:dogName }) : tx('Keep a trail shortlist'),
+            dogName ? tx('Tap the heart on any trail and it’s here, ranked for {name}.', { name:dogName })
+              : tx('Tap the heart on any trail and it’s here, ranked for your dog.'),
+            `<a class="app-saved-btn" href="index.html">${esc(tx('Explore trails'))}</a>`)
+          : message(tx('Nothing saved yet'), tx('Tap the heart on any trail to keep it here.'),
+            `<a class="app-saved-btn" href="index.html">${esc(tx('Explore trails'))}</a>`);
       }
       if(good.length) body += `<h2 class="app-saved-label">${esc(tx('Good today'))} · ${good.length}</h2>${good.map(row => card(row, false)).join('')}`;
       if(notToday.length) body += `<h2 class="app-saved-label">${esc(tx('Not today'))} · ${notToday.length}</h2>${notToday.map(row => card(row, true)).join('')}`;
+      if(guest && count){
+        const dogName = profile && profile.name;
+        body += `<p class="app-saved-status app-saved-phone">${esc(dogName
+          ? tx('Kept on this phone. Saving {name}’s profile keeps them on any phone.', { name:dogName })
+          : tx('Kept on this phone. A free account keeps them on any phone.'))}</p>`;
+      }
       if(missing) body += `<p class="app-saved-status">${esc(missing === 1
         ? tx('1 saved trail is not available right now. It stays saved.')
         : tx('{count} saved trails are not available right now. They stay saved.', { count:missing }))}</p>`;
@@ -189,16 +198,31 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
       '</div>';
   }
 
+  let guest = false;
+  // The dog a guest described on this phone, unless it is still unnamed.
+  function guestDog(){
+    try {
+      const dog = JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile') || 'null');
+      if(!dog || typeof dog !== 'object') return null;
+      const named = dog.name && !['your dog', 'il tuo cane'].includes(String(dog.name).trim().toLowerCase());
+      return named ? dog : Object.assign({}, dog, { name:null });
+    } catch(e){ return null; }
+  }
+
   function load(){
     const auth = window.DoloPawsAuth;
     note = '';
     if(!auth || !auth.currentUser){
-      state = 'signed-out';
-      favs = {};
-      profile = null;
+      // A guest's trails are saved on this phone (guest-favorites.js),
+      // ranked for the dog they described.
+      guest = true;
+      favs = window.ORMAGuestFavorites ? window.ORMAGuestFavorites.read() : {};
+      profile = guestDog();
+      state = 'ready';
       draw();
       return;
     }
+    guest = false;
     state = 'loading';
     draw();
     Promise.all([auth.getFavorites(), auth.getDogProfile()]).then(([nextFavs, nextProfile]) => {
@@ -220,12 +244,15 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     }
     if(event.target.closest('[data-retry]')){ load(); return; }
     const remove = event.target.closest('[data-remove]');
-    if(!remove || busy || !window.DoloPawsAuth) return;
+    if(!remove || busy || (!guest && !window.DoloPawsAuth)) return;
     const next = Object.assign({}, favs);
     delete next[remove.dataset.remove];
     busy = true;
     remove.disabled = true;
-    window.DoloPawsAuth.setFavorites(next).then(saved => {
+    const write = guest
+      ? Promise.resolve(!!(window.ORMAGuestFavorites && window.ORMAGuestFavorites.write(next)))
+      : window.DoloPawsAuth.setFavorites(next);
+    write.then(saved => {
       if(!saved) throw new Error('save failed');
       favs = next;
       note = '';

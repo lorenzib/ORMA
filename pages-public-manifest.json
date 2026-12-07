@@ -148,6 +148,7 @@
     "reviews.html",
     "robots.txt",
     "route-adjust.js",
+    "guest-favorites.js",
     "route-drafts.js",
     "route-fit.js",
     "route-guidance-sources.js",
