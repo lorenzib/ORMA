@@ -15,13 +15,48 @@ describe('shared navigation hardening', () => {
     window.eval(mobileNav);
   });
 
-  test('adds an accessible mobile menu control', () => {
-    const toggle = document.querySelector('.mobile-nav-toggle');
-    expect(toggle).not.toBeNull();
-    expect(toggle.getAttribute('aria-controls')).toBe('primaryNavigation');
-    expect(toggle.getAttribute('aria-expanded')).toBe('false');
-    expect(toggle.getAttribute('aria-label')).toBe('Open menu');
-    expect(toggle.getAttribute('data-i18n-aria-label')).toBe('mobile.openMenu');
+  test('builds the green bar search after the logo, sending ?search= to the Trails page', () => {
+    const nav = document.querySelector('.topnav');
+    const form = nav.querySelector(':scope > .topbar-search');
+    expect(form).not.toBeNull();
+    expect(nav.querySelector('.brand').nextElementSibling).toBe(form);
+    expect(form.getAttribute('action')).toBe('browse-trails.html');
+    expect(form.getAttribute('method')).toBe('get');
+    const input = form.querySelector('input[type="search"]');
+    expect(input.name).toBe('search');
+    expect(input.placeholder).toBe('Search trails');
+    expect(input.getAttribute('data-i18n-ph')).toBe('topbar.search.ph');
+    // Only the search in the pill: no area picker (owner, 5 Dec).
+    expect(form.querySelector('.topbar-area')).toBeNull();
+    // No emoji in the bar: the pictures are line drawings.
+    expect(form.innerHTML).not.toMatch(/\p{Extended_Pictographic}/u);
+    // Rendering again (sign-in, late dictionary) never adds a second search.
+    window.dispatchEvent(new CustomEvent('dolopaws-auth-changed', { detail:{ user:null } }));
+    expect(nav.querySelectorAll('.topbar-search')).toHaveLength(1);
+  });
+
+  test('the hamburger is gone; phones get a five-tab bar with the current section marked', () => {
+    expect(document.querySelector('.mobile-nav-toggle')).toBeNull();
+    const bar = document.querySelector('.site-tabbar');
+    expect(bar).not.toBeNull();
+    expect(document.body.classList.contains('has-site-tabbar')).toBe(true);
+    expect([...bar.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')])).toEqual([
+      ['Trails', 'browse-trails.html'],
+      ['Collections', 'collections.html'],
+      ['Record', 'walk.html'],
+      ['Saved', 'saved.html'],
+      ['My walks', 'journal.html'],
+    ]);
+    bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
+  });
+
+  test('a guest sees the five sections and Log in, with no Record button or dog pill', () => {
+    const links = document.querySelector('.topnav .links');
+    expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
+      .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
+    expect(links.querySelector('#accountBtn')).not.toBeNull();
+    expect(links.querySelector('.topnav-record')).toBeNull();
+    expect(links.querySelector('.nav-userwrap')).toBeNull();
   });
 
   test('adds a skip link that focuses the main content', () => {
@@ -196,7 +231,7 @@ describe('shared navigation hardening', () => {
     // beside the location summary, not in a menu that duplicates them.
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
-    expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
+    expect([...links.querySelectorAll(':scope > a:not(.topnav-record)')].map(a => a.textContent))
       .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
 
     // Record a walk and Draw a route are reachable from the menu, and log
@@ -392,7 +427,7 @@ describe('shared navigation hardening', () => {
     expect(footer.dataset.focusedFooter).toBe('true');
   });
 
-  test('keeps one notification bell outside the menu after auth refresh', async () => {
+  test('a member gets Record a walk, one bell and the dog pill; Dog safety and notifications are in the dog menu for phones', async () => {
     // Use a fresh window so event listeners installed by earlier test runs
     // cannot manufacture duplicate renders that a real page never has.
     const frame = document.createElement('iframe');
@@ -400,20 +435,23 @@ describe('shared navigation hardening', () => {
     const isolated = frame.contentWindow;
     isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="index.html">ORMA</a><div class="links"></div></nav>';
     isolated.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ name:'Eddie', dogs:[] }));
-    isolated.matchMedia = jest.fn().mockReturnValue({
-      matches:true,
-      addEventListener:jest.fn(),
-    });
     isolated.eval(mobileNav);
     isolated.dispatchEvent(new isolated.CustomEvent('dolopaws-auth-changed', { detail:{ user:{ uid:'user-1' } } }));
     await new Promise(resolve => setTimeout(resolve, 0));
 
     const nav = isolated.document.querySelector('.topnav');
-    const bell = nav.querySelector(':scope > .nav-bellwrap');
-    expect(bell).not.toBeNull();
+    const links = nav.querySelector('.links');
+    const order = [...links.children].map(el => el.className);
+    expect(order.slice(5)).toEqual(['topnav-record', 'nav-bellwrap', 'nav-userwrap']);
+    expect(links.querySelectorAll('.topnav-record')).toHaveLength(1);
+    expect(links.querySelector('.topnav-record').getAttribute('href')).toBe('walk.html');
+    expect(links.querySelector('.topnav-record').textContent).toBe('Record a walk');
     expect(nav.querySelectorAll('.nav-bellwrap')).toHaveLength(1);
-    expect(nav.querySelector('.links .nav-bellwrap')).toBeNull();
-    expect(bell.nextElementSibling).toBe(nav.querySelector('.mobile-nav-toggle'));
+    expect(nav.querySelector('.nav-user-name').textContent).toBe('Eddie');
+    const phoneOnly = [...nav.querySelectorAll('.nav-dogmenu .nav-phone-only')].map(a => a.getAttribute('href'));
+    expect(phoneOnly).toEqual(['safety-guide.html', 'account.html#notifications']);
+
+    const bell = nav.querySelector('.nav-bellwrap');
     expect(bell.querySelector('button').getAttribute('data-i18n-aria-label')).toBe('mobile.notifications');
     isolated.dispatchEvent(new isolated.CustomEvent('dolopaws-notifications-changed', {
       detail:{ unread:3 }
@@ -423,6 +461,62 @@ describe('shared navigation hardening', () => {
       detail:{ unread:0 }
     }));
     expect(bell.querySelector('.nav-bell-badge')).toBeNull();
+  });
+
+  test('on the Trails page the bar drives the page search and opens the page Area chooser', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.document.body.innerHTML = `
+      <nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>
+      <input id="browseSearch" value="braies"><button id="browseSearchBtn">Search</button>
+      <button id="browseAreaBtn" aria-expanded="false"><span id="browseAreaLabel">Dolomites</span></button>`;
+    const typed = [];
+    isolated.document.getElementById('browseSearch').addEventListener('input', event => typed.push(event.target.value));
+    const searched = jest.fn();
+    isolated.document.getElementById('browseSearchBtn').addEventListener('click', searched);
+    const opened = jest.fn();
+    isolated.document.getElementById('browseAreaBtn').addEventListener('click', opened);
+    isolated.eval(mobileNav);
+
+    const form = isolated.document.querySelector('.topbar-search');
+    const input = form.querySelector('input');
+    expect(isolated.document.body.classList.contains('topbar-drives-page-search')).toBe(true);
+    input.value = 'seceda';
+    input.dispatchEvent(new isolated.Event('input', { bubbles:true }));
+    expect(typed).toEqual(['seceda']);
+    form.dispatchEvent(new isolated.Event('submit', { bubbles:true, cancelable:true }));
+    expect(searched).toHaveBeenCalledTimes(1);
+    expect(opened).not.toHaveBeenCalled();
+  });
+
+  test('the signed-in homepage bar gets the same search after its logo', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.document.body.innerHTML = `
+      <nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>
+      <div id="returningCustomerHomepage"><header class="li-top"><a class="li-brand" href="/">ORMA</a><nav class="li-nav"></nav></header></div>`;
+    isolated.eval(mobileNav);
+    const top = isolated.document.querySelector('.li-top');
+    expect(top.querySelector('.li-brand').nextElementSibling.className).toBe('topbar-search');
+    expect(top.querySelector('.topbar-search').getAttribute('action')).toBe('/browse-trails.html');
+  });
+
+  test('the iPhone app uses the same tab bar, with Trails on its map and list', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.document.documentElement.classList.add('orma-app');
+    isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>';
+    isolated.eval(mobileNav);
+    const bar = isolated.document.querySelector('.site-tabbar');
+    expect(bar).not.toBeNull();
+    expect([...bar.querySelectorAll('a')].map(link => link.getAttribute('href').replace(/^.*\//, '')))
+      .toEqual(['index.html', 'collections.html', 'walk.html', 'saved.html', 'journal.html']);
+    expect(isolated.document.body.classList.contains('app-tabs')).toBe(true);
   });
 });
 

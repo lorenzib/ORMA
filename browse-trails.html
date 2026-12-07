@@ -270,7 +270,10 @@
   .browse-dogline a:hover{text-decoration:underline;}
   .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
-  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  /* The bar, its divider, the map and the list keep the same left and
+     right edges as the title row (5 Dec: they used to bleed into the
+     page gutter, so the page looked pushed to one side). */
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0;padding:12px 0;border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
   #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
   #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
   .browse-area-wrap{position:relative;flex:none;}
@@ -319,11 +322,12 @@
     .browse-location-breadcrumb{display:none;}
     /* Each chip in the row shows its own state; Clear filters is by the count. */
     .browse-active-chips{display:none;}
-    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0;border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
     .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
-    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane{overflow:visible;padding:18px 0 96px 24px;border-left:0;background:none;}
     .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
-    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+    /* Three cards a row once the list is wide enough (about 1800 px+). */
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
   }
   /* Phones and tablets: the chips take several rows, so the bar scrolls
      away with the page instead of holding a third of the screen. */
@@ -398,7 +402,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.nav.browse">Trails</span>
+  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -666,7 +670,6 @@
 <a href="trail.html?id=ortisei-cudan-dumat" style="display:block;color:inherit;">Cudan to Dumat above Ortisei</a>
 <a href="trail.html?id=alba-penia" style="display:block;color:inherit;">Da Alba a Penìa</a>
 <a href="trail.html?id=da-canazei-a-penia" style="display:block;color:inherit;">Da Canazei a Penìa</a>
-<a href="trail.html?id=moena-soraga-avisio" style="display:block;color:inherit;">Da Moena a Soraga, dove l'acqua ha segnato la storia</a>
 <a href="trail.html?id=moena-soraga-someda" style="display:block;color:inherit;">Da Moena a Soraga, la natura a due passi da casa</a>
 <a href="trail.html?id=baita-monte-pat-malga-vernera" style="display:block;color:inherit;">Dalla Baita Monte Pat a Malga Vernera</a>
 <a href="trail.html?id=dolomitenblickrunde" style="display:block;color:inherit;">Dolomitenblickrunde</a>
@@ -981,7 +984,6 @@
 <a href="trail.html?id=sui-pascoli-di-malga-vernera" style="display:block;color:inherit;">Sui Pascoli di Malga Vernera</a>
 <a href="trail.html?id=antichi-pastori-erranti-vigo" style="display:block;color:inherit;">Sulla via degli antichi pastori erranti</a>
 <a href="trail.html?id=giotto-della-val-di-fassa-mazzin-pera" style="display:block;color:inherit;">Sulle tracce dei dipinti del Giotto della Val di Fassa</a>
-<a href="trail.html?id=val-freida-san-pellegrino" style="display:block;color:inherit;">Sulle tracce dei pastori all'imbocco della Val Freida</a>
 <a href="trail.html?id=talrundweg" style="display:block;color:inherit;">Talrundweg</a>
 <a href="trail.html?id=taser-hoehenweg-haashof-schenna" style="display:block;color:inherit;">Taser Höhenweg to the Haashof, Schenna</a>
 <a href="trail.html?id=aschbach-st-vigil-terrainkur-1" style="display:block;color:inherit;">Terrainkur path 1, Aschbach to St. Vigil</a>
@@ -1214,8 +1216,6 @@
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Valle d'Aosta, Italy</p>
 <a href="trail.html?id=alpenzu-walser-villages" style="display:block;color:inherit;">Alpenzù Piccolo and Alpenzù Grande</a>
 <a href="trail.html?id=champoluc-mascognaz-waterfall" style="display:block;color:inherit;">Champoluc – Mascognaz waterfall</a>
-<a href="trail.html?id=lago-blu-blanchard-ayas" style="display:block;color:inherit;">Lago Blu from Blanchard (Val d’Ayas)</a>
-<a href="trail.html?id=lago-place-moulin-prarayer-bionaz" style="display:block;color:inherit;">Lago di Place Moulin to Prarayer (Bionaz)</a>
 <a href="trail.html?id=periasc-antagnod" style="display:block;color:inherit;">Périasc – Antagnod</a>
 <a href="trail.html?id=ru-courtaud-ayas" style="display:block;color:inherit;">Rû Courtaud</a>
 <a href="trail.html?id=sentiero-della-regina-gressoney" style="display:block;color:inherit;">Sentiero della Regina</a>
@@ -1299,7 +1299,7 @@
 <a href="trail.html?id=vara-inferiore-monte-argentea" style="display:block;color:inherit;">Vara Inferiore to Monte Argentea</a>
 <a href="trail.html?id=vara-inferiore-monte-rama" style="display:block;color:inherit;">Vara Inferiore to Monte Rama</a>
 <a href="trail.html?id=velva-monte-alpe-di-maissana" style="display:block;color:inherit;">Velva sanctuary to Monte Alpe di Maissana</a>
-<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tyrol &amp; Carinthia, Austria</p>
+<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Austrian Alps, Austria</p>
 <a href="trail.html?id=wanderung-entlang-dem-achweg" style="display:block;color:inherit;">Along the Achweg in the Leutasch valley</a>
 <a href="trail.html?id=sueduferweg-millstaetter-see" style="display:block;color:inherit;">Along the south shore of the Millstätter See from Seeboden</a>
 <a href="trail.html?id=alpine-cheese-walk-sonnenalpe-nassfeld" style="display:block;color:inherit;">Alpine cheese walk, Sonnenalpe Nassfeld</a>
@@ -1335,6 +1335,7 @@
 <a href="trail.html?id=techendorf-kreuzwirt-walk-weissensee" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
 <a href="trail.html?id=warmbad-birkenhainrunde" style="display:block;color:inherit;">The Birkenhain loop at Warmbad</a>
 <a href="trail.html?id=alpbacher-heimatweg" style="display:block;color:inherit;">The Heimatweg loop round Alpbach</a>
+<a href="trail.html?id=herzerlweg-zur-gamskogelhuette" style="display:block;color:inherit;">The Herzerlweg from the Katschberg to the Gamskogelhütte</a>
 <a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
 <a href="trail.html?id=kultour-burgenweg-alpbachtal" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
 <a href="trail.html?id=w30-winterwanderung-friedensweg" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
@@ -1417,6 +1418,16 @@
 <a href="trail.html?id=axalp-woodcarvers-trail-hinterburgseeli-and-back" style="display:block;color:inherit;">Woodcarvers’ trail from Axalp to the Hinterburgseeli</a>
 <a href="trail.html?id=zernez-to-brail" style="display:block;color:inherit;">Zernez to Brail</a>
 <a href="trail.html?id=zweisimmen-castles-trail-loop" style="display:block;color:inherit;">Zweisimmen castles trail</a>
+<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Bavarian Alps, Germany</p>
+<a href="trail.html?id=ueber-die-huberspitz-zur-gindelalm" style="display:block;color:inherit;">From Hausham over the Huberspitz to the Gindelalm</a>
+<a href="trail.html?id=schwarzentenn-winter" style="display:block;color:inherit;">From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm</a>
+<a href="trail.html?id=baumgartenschneid-vom-alpbachtal" style="display:block;color:inherit;">From the Alpbachtal up the Baumgartenschneid and down by the Riederstein</a>
+<a href="trail.html?id=zum-soinsee-aus-dem-ursprungtal" style="display:block;color:inherit;">From the Ursprungtal up to the Soinsee</a>
+<a href="trail.html?id=hohe-bleick-unternogg" style="display:block;color:inherit;">From Unternogg to the Niederbleick and the Hohe Bleick</a>
+<a href="trail.html?id=bankerlweg-aschau" style="display:block;color:inherit;">The Bankerlweg bench path above Aschau im Chiemgau</a>
+<a href="trail.html?id=baernsee-naturerlebnisweg-winter" style="display:block;color:inherit;">The Bärnsee nature trail near Aschau im Chiemgau</a>
+<a href="trail.html?id=bayrischzeller-hoehenweg" style="display:block;color:inherit;">The Bayrischzell high path over the Seeberg and round the Sillberg</a>
+<a href="trail.html?id=barrierefreier-wanderweg-um-den-spitzingsee" style="display:block;color:inherit;">The level path round the Spitzingsee</a>
 <!-- TRAIL-INDEX-END -->
     </div>
   </details>
@@ -1487,7 +1498,7 @@
 
 <script src="orma-icons.js?v=20261204-1"></script>
 <script src="mobile-nav.js?v=20261204-1"></script>
-<script src="i18n.js?v=20261204-21"></script>
+<script src="i18n.js?v=20261205-3"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -2392,6 +2403,12 @@
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
+    }
+    // The top bar's "All areas" picker on every other page links here as
+    // #area: the page opens with the Area chooser open.
+    if(window.location.hash === '#area' && areaBtn){
+      setAreaOpen(true);
+      if(areaBtn.scrollIntoView) areaBtn.scrollIntoView({ block:'center' });
     }
     if(filtersBtn){
       filtersBtn.addEventListener('click', () => setAreaOpen(false));

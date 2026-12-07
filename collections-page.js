@@ -132,7 +132,7 @@
     { value:'veneto', label:tx('Veneto'), countryCode:'IT' },
     { value:'liguria', label:tx('Liguria'), countryCode:'IT' },
     { value:'frenchalps', label:tx('French Alps'), countryCode:'FR' },
-    { value:'tyrol', label:tx('Tyrol & Carinthia'), countryCode:'AT' },
+    { value:'tyrol', label:tx('Austrian Alps'), countryCode:'AT' },
     { value:'switzerland', label:tx('Switzerland'), countryCode:'CH' },
     { value:'bavaria', label:tx('Bavarian Alps'), countryCode:'DE' },
   ];

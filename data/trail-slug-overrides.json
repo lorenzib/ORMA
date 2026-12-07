@@ -3487,15 +3487,65 @@
       "slug": "sentiero-dei-ciclamini-macra",
       "gloss": "a sunny waymarked loop from Macra in the Maira valley through the old hamlets of Langra, Caricatori, Camoglieres and Villar, on mule tracks and woodland paths where cyclamen flower in August and September"
     },
-    "aosta-place-moulin-prarayer": {
-      "name": "Lago di Place Moulin to Prarayer (Bionaz)",
-      "slug": "lago-place-moulin-prarayer-bionaz",
-      "gloss": "the waymarked lakeside track from the Place Moulin dam at the head of the Valpelline, almost level along the turquoise reservoir, past waterfalls, wayside shrines and the old houses of La Lè and Les Ley, to the meadows and hut of Prarayer, and back the same way"
+    "winter-kreuth-schwarzentenn": {
+      "name": "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm",
+      "slug": "schwarzentenn-winter",
+      "gloss": "a walk on the forest road (path 604), cleared in winter, from the Kreuth Klamm car park up the Schwarzenbach valley to the Schwarzentenn-Alm, and back the same way"
+    },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "name": "The level path round the Spitzingsee",
+      "slug": "barrierefreier-wanderweg-um-den-spitzingsee",
+      "gloss": "a level loop from the car park on the east shore through the village of Spitzingsee, along the lake promenade past the church and the Wurzhütte, through the forest on the far shore and back past the Taubensteinbahn"
+    },
+    "hausham-huberspitz-gindelalm": {
+      "name": "From Hausham over the Huberspitz to the Gindelalm",
+      "slug": "ueber-die-huberspitz-zur-gindelalm",
+      "gloss": "a loop from Hausham along the Schlierach, up past the Café Huberalm to the Huberspitz, on a quiet forest path to the Gindelalm pastures, down past the Hennererhof and back along the slopes above Schliersee and Hausham"
+    },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "name": "The Bayrischzell high path over the Seeberg and round the Sillberg",
+      "slug": "bayrischzeller-hoehenweg",
+      "gloss": "a loop from Bayrischzell up the Seeberg to the Neuhütte, down to the Niederhofer Alm, round the Sillberg on a forest road to the Sillberghaus, and back down the Ursprungtal on the valley path"
+    },
+    "tegernsee-baumgartenschneid": {
+      "name": "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein",
+      "slug": "baumgartenschneid-vom-alpbachtal",
+      "gloss": "a loop from the Alpbachtal in Tegernsee up forest road 685 past the Alpbachalm to the Sagfleckl pass, past the Baumgartenalm to the top of the Baumgartenschneid, west along the broad ridge and steeply down to the Riederstein, then by the Galaun and path 686 back to the Alpbachtal"
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "name": "From the Ursprungtal up to the Soinsee",
+      "slug": "zum-soinsee-aus-dem-ursprungtal",
+      "gloss": "from the Sillbach car park in the Ursprungtal on a narrow path and in zigzags up to the forest road, into the high valley below the Ruchenköpfe, past the alms and over a rise down to the Soinsee, and back the same way"
+    },
+    "katschberg-herzerlweg": {
+      "name": "The Herzerlweg from the Katschberg to the Gamskogelhütte",
+      "slug": "herzerlweg-zur-gamskogelhuette",
+      "gloss": "a family round from the Katschberg pass above the Landal chalets and through the gate onto path 19, the Herzerlweg, past the Marienkapelle with its fence of wooden hearts to the Gamskogelhütte, and back down the summer sled road into the Lungau and through the tunnel to the pass"
+    },
+    "aschau-baernsee-naturerlebnisweg": {
+      "name": "The Bärnsee nature trail near Aschau im Chiemgau",
+      "slug": "baernsee-naturerlebnisweg-winter",
+      "gloss": "a level walk from the car park by the moor bathing place below the Café Pauli along the Bärnsee nature trail with its information boards, over the meadows to the Bärnsee, along the reedy shore on the boardwalk and back"
+    },
+    "aschau-bankerlweg": {
+      "name": "The Bankerlweg bench path above Aschau im Chiemgau",
+      "slug": "bankerlweg-aschau",
+      "gloss": "a panoramic path above Hohenaschau past twenty themed benches and eleven relaxation stations, over the meadows to Pölching with views of the Hohenaschau castle, the parish church and the Kampenwand, and back the same way"
+    },
+    "unternogg-hohe-bleick": {
+      "name": "From Unternogg to the Niederbleick and the Hohe Bleick",
+      "slug": "hohe-bleick-unternogg",
+      "gloss": "from the Halbammer car park by the Unternogg forester’s house on the Königsstraße up forest roads past the Saulochhütte, on a narrow path past the Lähnbachhütte to the Niederbleick viewpoint and on to the wooded top of the Hohe Bleick, and back the same way"
     },
     "aosta-blanchard-lago-blu": {
       "name": "Lago Blu from Blanchard (Val d’Ayas)",
       "slug": "lago-blu-blanchard-ayas",
       "gloss": "waymarked path 7 from the hamlet of Blanchard above Saint-Jacques, past the old houses of Beau Bois and up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa glaciers, and back the same way"
+    },
+    "aosta-place-moulin-prarayer": {
+      "name": "Lago di Place Moulin to Prarayer (Bionaz)",
+      "slug": "lago-place-moulin-prarayer-bionaz",
+      "gloss": "the waymarked lakeside track from the Place Moulin dam at the head of the Valpelline, almost level along the turquoise reservoir, past waterfalls, wayside shrines and the old houses of La Lè and Les Ley, to the meadows and hut of Prarayer, and back the same way"
     }
   }
 }

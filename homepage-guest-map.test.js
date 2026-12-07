@@ -21,9 +21,17 @@ describe('guest homepage: ideas first', () => {
     expect(css).not.toContain('.hp-map-section');
   });
 
-  test('a card opens the Trails page on its map', () => {
-    expect(controller).toContain('<a class="hp-mapcard" href="browse-trails.html#map">');
-    expect(controller).toContain("t('hp.map.title', 'Every walk, coloured for your dog')");
+  // Owner, 5 Dec 2026: a preview instead of three steps and a map card. A
+  // drawn map in the match colours and one real walk with its verdict and the
+  // things that decided it.
+  test('the preview shows a drawn map and one scored walk, and opens the Trails page on its map', () => {
+    expect(controller).toContain('<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">');
+    expect(controller).toContain("tx('How a walk fits your dog')");
+    expect(controller).toContain("tx('How a walk fits {name}', { name: state.custom.meta.name })");
+    expect(controller).toContain("decision.present(verdict.recommendation, { translate: window.t, dogName: dog })");
+    expect(controller).toContain("'<a class=\"hp-how-link\" href=\"how-scoring-works.html\">' + esc(tx('How ORMA scores a walk →'))");
+    expect(controller).not.toContain('hp-mapcard');
+    expect(controller).not.toContain('hp-steps');
     expect(read('browse-trails.html')).toMatch(/if\(window\.location\.hash === '#map'\)\{\s*const mapView = document\.querySelector\('\[data-browse-view="map"\]'\);\s*if\(mapView\) mapView\.click\(\);/);
   });
 
@@ -32,20 +40,37 @@ describe('guest homepage: ideas first', () => {
     expect(controller).toContain('catalogue.fitsMonth(c, month)');
     expect(controller).toContain('PAUSED_FEATURE_COUNTRIES.indexOf(c.countryCode) !== -1');
     expect(controller).toContain('used[cover.t.imageIcon] = true;');
-    // Two across on a phone, so never an odd tile left alone.
-    expect(controller).toContain('ideas.slice(0, ideas.length >= 4 ? 4 : (ideas.length >= 2 ? 2 : 0))');
+    // A sliding rail (owner, 5 Dec 2026), so an odd count is fine.
+    expect(controller).toContain('var tiles = ideas.slice(0, 7);');
     expect(controller).toContain('href="collections.html">');
   });
 
-  test('tiles are four across, two on a phone, and nothing runs off the side', () => {
-    expect(css).toContain('.hp-ideas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}');
-    expect(css).toMatch(/@media \(max-width:900px\)\{\s*\.hp-ideas-grid\{grid-template-columns:repeat\(2,minmax\(0,1fr\)\);\}/);
+  // Owner, 5 Dec 2026: "tiles that slide and peek". Four across on a wide
+  // screen, the rest a swipe or an arrow away; each tile peeks at its three
+  // best walks for the chosen dog.
+  test('ideas slide in a rail with arrows, and each tile peeks at its best walks', () => {
+    expect(css).toContain('.hp-ideas-grid.hp-ideas-rail{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 60px) / 4);');
+    expect(css).toContain('scroll-snap-type:x mandatory');
+    expect(controller).toContain('id="hpIdeasRail"');
+    expect(controller).toContain('data-action="ideas-prev"');
+    expect(controller).toContain('data-action="ideas-next"');
+    expect(controller).toMatch(/a === 'ideas-prev' \|\| a === 'ideas-next'/);
+    expect(controller).toContain('function ideaWalks(idea)');
+    expect(controller).toContain("tx('Best for {name}'");
+    expect(controller).toContain('hp-idea-peek');
   });
 
-  test('on a phone the week\'s walks are compact rows with the verdict beside the photo', () => {
-    expect(css).toContain('.hp-featured .hp-ccard.tcard{flex-direction:row;align-items:stretch;min-height:100px;}');
-    expect(css).toContain('.hp-featured .hp-ccard .tcard__photo{position:static;flex:0 0 100px;width:100px;aspect-ratio:auto;}');
-    expect(css).toContain('.hp-featured .hp-coll-sub,.hp-featured .hp-coll-rank-row{display:none;}');
+  // White is for what can be tapped (owner, 5 Dec 2026): the collection is
+  // the first tile, twice as wide, not a white panel of its own.
+  test('this week\'s collection is the first, wide tile and there is no featured block', () => {
+    expect(controller).toContain("lead = { wide: true, kicker: tx('This week’s collection'), title: featuredCollection.title, image: featuredCollection.coverImage,");
+    expect(controller).toContain("href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id), collection: featuredCollection };");
+    expect(controller).toContain('return lead ? [lead].concat(tiles) : tiles;');
+    expect(controller).toContain('el.content.innerHTML = ideasHtml + previewHtml(feat);');
+    expect(controller).not.toContain('hp-featured');
+    expect(css).toContain('.hp-ideas-grid--lead{grid-template-columns:repeat(6,minmax(0,1fr));}');
+    expect(css).toContain('.hp-ideas-grid--lead .hp-idea--wide{grid-column:span 2;}');
+    expect(css).not.toContain('.hp-featured{');
     expect(controller).toContain("el.content.addEventListener('click', onContentClick);");
   });
 
@@ -53,10 +78,10 @@ describe('guest homepage: ideas first', () => {
   // the Winter walks collection, two tiles used photographs of the featured
   // walks, and two covers were village streets.
   test('nothing on the page is shown twice, and covers are landscapes', () => {
-    // The featured walks' photographs are taken before any tile is chosen.
-    expect(controller).toContain('var ideas = weeklyIdeas(collection, feat);');
+    // The collection's own cover is taken before any tile is chosen.
+    expect(controller).toContain('var ideas = weeklyIdeas(collection, []);');
+    expect(controller).toContain('used[featuredCollection.coverImage] = true;');
     expect(controller).toContain("(featuredWalks || []).forEach(function (entry) { if (entry.t.imageIcon) used[entry.t.imageIcon] = true; });");
-    expect(controller.indexOf('var feat = featured(collection);')).toBeLessThan(controller.indexOf('var ideas = weeklyIdeas(collection, feat);'));
     // A tile is never the theme of the collection featured below it.
     expect(controller).toContain('if (chip.theme && featuredCollection && chip.theme === featuredCollection.id) return;');
     // Covers are named landscapes; a place tile needs one or is left out.
@@ -74,4 +99,36 @@ describe('guest homepage: ideas first', () => {
     const index = read('data/search-index.js');
     expect(ids.filter(id => !index.includes('"' + id + '"'))).toEqual([]);
   });
+  // Owner, 5 Dec 2026, "1. Score on route": the walk's own line with the
+  // places that change its score, and a dog switch that re-scores it.
+  test('the route preview marks where the score is decided and re-scores for each dog', () => {
+    expect(controller).toContain('function routePlaces(t, rows)');
+    expect(controller).toContain("tx('Steepest stretch · {pct}%'");
+    expect(controller).toContain("tx('Highest point · {m} m'");
+    expect(controller).toContain('function routeWalk()');
+    expect(controller).toContain('function withDog(key, work)');
+    // Places that share a spot keep both labels readable (start and water, 6 Dec).
+    expect(controller).toContain('var marks = labels + placed.map(');
+    expect(css).toContain('.hp-route-mark rect,.hp-route-mark path,.hp-route-mark text:not(.hp-route-sign){display:none;}');
+    expect(controller).toContain('data-action="route-dog"');
+    expect(controller).toContain("a === 'route-dog'");
+    expect(css).toContain('.hp-route-card{');
+    expect(css).toMatch(/@media \(max-width:520px\)\{[^}]*\.hp-route-key\{/);
+  });
+
+  // Owner, 6 Dec 2026: the drawn background was "not accurate, just a
+  // sketch". The route sits on the trail page's map (explore-map.js) with the
+  // walk line in its fit colour; the marks are drawn in the map's own pixels;
+  // the drawing stays as the fallback; a dog switch keeps the same map.
+  test('the route preview is drawn on the real map, marks on the line', () => {
+    expect(controller).toContain('<span class="hp-route-basemap" id="hpRouteMap"></span><span class="hp-route-overlay">');
+    expect(controller).toContain("explore.setSelected(map, shown.t, { routeColor: shown.colour, fit: false });");
+    expect(controller).toContain('xy: function (p) { var q = map.project([Number(p[1]), Number(p[0])]); return [q.x, q.y]; },');
+    expect(controller).toContain('runtime.whenVisible(slot, function () {');
+    expect(controller).toContain('slot.parentNode.replaceChild(old, slot);');
+    expect(controller).toMatch(/section\.outerHTML = previewHtml\(featured\(weeklyCollection\(\)\)\);\s*mountRouteMap\(\);/);
+    expect(controller).toMatch(/el\.content\.innerHTML = ideasHtml \+ previewHtml\(feat\);\s*mountRouteMap\(\);/);
+    expect(css).toContain('.hp-route-basemap,.hp-route-basemap.maplibregl-map,.hp-route-overlay{position:absolute;inset:0;display:block;}');
+  });
+
 });

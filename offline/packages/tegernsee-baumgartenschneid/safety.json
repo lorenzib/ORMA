@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tegernsee-baumgartenschneid",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.5,
+    "ascentM": 653,
+    "highestPointM": 1335,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 47.712547,
+    "lng": 11.766362,
+    "label": "Walkers’ car park at the Schießstätte (Alpbachtal), Tegernsee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path over the summit and the descent to the Riederstein are mountain paths, steep in places, with steps (T2, 3.2 km): take them slowly with your dog on a short lead.",
+    "The Riederstein chapel stands on a rock pinnacle above the lake: keep your dog close there.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein": "Dall’Alpbachtal sulla Baumgartenschneid e giù per il Riederstein",
+    "Walkers’ car park at the Schießstätte (Alpbachtal), Tegernsee": "Parcheggio per escursionisti della Schießstätte (Alpbachtal), Tegernsee",
+    "The path over the summit and the descent to the Riederstein are mountain paths, steep in places, with steps (T2, 3.2 km): take them slowly with your dog on a short lead.": "Il sentiero sulla cima e la discesa al Riederstein sono sentieri di montagna, ripidi in alcuni punti, con gradini (T2, 3,2 km): procedi con calma con il cane al guinzaglio corto.",
+    "The Riederstein chapel stands on a rock pinnacle above the lake: keep your dog close there.": "La cappella del Riederstein sta su un pinnacolo di roccia sopra il lago: tieni il cane vicino.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

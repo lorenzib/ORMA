@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "katschberg-herzerlweg",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 196,
+    "highestPointM": 1854,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 47.058122,
+    "lng": 13.614398,
+    "label": "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "At the start and the end you walk on the Katschberghöhe road and through a short road tunnel under the pass, where cars also drive: keep your dog on a short lead there.",
+    "Path 19 goes through a gate onto the Katschberg pastures: in summer there may be cattle; keep your dog on a short lead, give the cattle room and close the gate behind you.",
+    "The way down is the Gamskogelhütte sled run in winter: walk this round only when the snow has gone, from late spring to autumn.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Herzerlweg from the Katschberg to the Gamskogelhütte": "L’Herzerlweg dal Katschberg alla Gamskogelhütte",
+    "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg": "Ufficio turistico (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg",
+    "At the start and the end you walk on the Katschberghöhe road and through a short road tunnel under the pass, where cars also drive: keep your dog on a short lead there.": "All’inizio e alla fine cammini sulla strada della Katschberghöhe e in una breve galleria stradale sotto il passo, dove passano anche le auto: tieni il cane al guinzaglio corto.",
+    "Path 19 goes through a gate onto the Katschberg pastures: in summer there may be cattle; keep your dog on a short lead, give the cattle room and close the gate behind you.": "Il sentiero 19 passa da un cancello sui pascoli del Katschberg: in estate possono esserci mucche; tieni il cane al guinzaglio corto, lascia spazio al bestiame e chiudi il cancello dietro di te.",
+    "The way down is the Gamskogelhütte sled run in winter: walk this round only when the snow has gone, from late spring to autumn.": "La discesa in inverno è la pista da slittino della Gamskogelhütte: fai questo giro solo quando la neve se n’è andata, dalla tarda primavera all’autunno."
+  }
+}

@@ -6314,19 +6314,99 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T01:00:00.000Z"
     },
-    "aosta-place-moulin-prarayer": {
-      "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
-      "publisher": "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register) (mappe.regione.vda.it)",
-      "name": "Place Moulin - Rifugio Prarayer",
-      "quote": "Sentiero Place Moulin - Rifugio Prarayer (BIONAZ) · Partenza da Place Moulin · Arrivo a Rifugio Prarayer · Segnavia 9 - 10 · Difficoltà T · Quota partenza 2011 m · Quota arrivo 2002 m · Dislivello positivo 34 m · Dislivello negativo 0 m · Lunghezza 4558 m · Periodo migliore Giugno-settembre · Tempo di andata 1h13 · Tempo di ritorno 1h10",
+    "winter-kreuth-schwarzentenn": {
+      "url": "https://www.outdooractive.com/de/r/1358948",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Schwarzentenn",
+      "quote": "Winterwandern · Leicht · Strecke 7,8 km · Dauer 3:00 h · Aufstieg 210 hm · Abstieg 210 hm · Beste Jahreszeit Dez–Apr · “Ab dem Parkplatz ist der Weg einfach zu finden und durchgängig maschinell geräumt.”",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-05T21:00:00.000Z"
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "url": "https://www.outdooractive.com/de/r/43521562",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Barrierefreier Wanderweg um den Spitzingsee",
+      "quote": "Leicht · Strecke 2,8 km · Dauer 0:50 h · Aufstieg 18 hm · Abstieg 18 hm · Beste Jahreszeit Jan–Dez · “Auch im Winter möglich, allerdings ist mit Glätte und Rutschgefahr zu rechnen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "hausham-huberspitz-gindelalm": {
+      "url": "https://www.outdooractive.com/de/r/1370717",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Über die Huberspitz zur Gindelalm",
+      "quote": "Mittel · Strecke 12 km · Dauer 4:00 h · Aufstieg 503 hm · Abstieg 503 hm · Beste Jahreszeit Apr–Okt · “Diese Rundtour führt uns auf einsamen Wegen von Hausham bis zu den Gindelalmen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "url": "https://www.outdooractive.com/de/r/1370692",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Bayrischzeller Höhenweg",
+      "quote": "Mittel · Strecke 15,2 km · Dauer 5:00 h · Aufstieg 643 hm · Abstieg 643 hm · Beste Jahreszeit Apr–Okt · “Schöner Weg, anfangs Pfad, später teils Forststraße”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "tegernsee-baumgartenschneid": {
+      "url": "https://www.outdooractive.com/de/r/1398883",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Baumgartenschneid vom Alpbachtal",
+      "quote": "Bergtour · Mittel · Strecke 11,5 km · Dauer 5:00 h · Aufstieg 653 hm · Abstieg 653 hm · Beste Jahreszeit Apr–Okt · “Ideale Tour für heisse Sommertage.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "url": "https://www.outdooractive.com/de/r/804939094",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Zum Soinsee aus dem Ursprungtal",
+      "quote": "Mittel · Strecke 11,3 km · Dauer 4:15 h · Aufstieg 728 hm · Abstieg 728 hm · Beste Jahreszeit Mai–Okt · “Auf gleichem Weg gelangen wir wieder zurück zum Ausgangspunkt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "katschberg-herzerlweg": {
+      "url": "https://www.outdooractive.com/de/r/1498587",
+      "publisher": "Region Katschberg Lieser-Maltatal (on Outdooractive)",
+      "name": "19, 97 Herzerlweg zur Gamskogelhütte",
+      "quote": "Leicht · Strecke 3,8 km · Dauer 1:30 h · Aufstieg 196 hm · Abstieg 196 hm · Höchster Punkt Gamskogelhütte, 1.850 m · Tiefster Punkt 1.654 m · “Die Wanderroute für die ganze Familie. Gemütlich und herrliche Aussicht.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-05T01:00:00.000Z"
+    },
+    "aschau-baernsee-naturerlebnisweg": {
+      "url": "https://www.outdooractive.com/it/r/64671361",
+      "publisher": "Tourist Info Aschau im Chiemgau (on Outdooractive)",
+      "name": "Winterwanderung Bärnsee Naturerlebnisweg",
+      "quote": "Facile · Distanza 2,8 km · Durata 0:40 h · Salita 1 m · Discesa 5 m · “La bella escursione attraverso l’area protetta paesaggisticamente al lago Bärnsee viene battuta a seconda della neve oppure è anche piacevole da fare senza neve.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
+    },
+    "aschau-bankerlweg": {
+      "url": "https://www.outdooractive.com/it/r/17346644",
+      "publisher": "Tourist Info Aschau im Chiemgau (on Outdooractive)",
+      "name": "Bankerlweg – Bayerischer Entschleunigungsweg",
+      "quote": "Facile · Distanza 1,7 km · Durata 1:00 h · Salita 39 m · Discesa 41 m · “In inverno il percorso viene battuto e presenta solo una piccola modifica sul percorso tramite la panchina n. 64, il ‘Trono del Confine’.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
+    },
+    "unternogg-hohe-bleick": {
+      "url": "https://www.outdooractive.com/it/r/3954427",
+      "publisher": "Naturpark Ammergauer Alpen e.V. (on Outdooractive)",
+      "name": "Bergtour – Hohe Bleick",
+      "quote": "Facile · Distanza 14,6 km · Durata 6:00 h · Salita 794 m · Discesa 792 m · “Escursione attraverso boschi con due vette al limite più a nord delle Alpi.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
     },
     "aosta-blanchard-lago-blu": {
       "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
       "publisher": "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register) (mappe.regione.vda.it)",
       "name": "Blanchard - Lago Blu",
       "quote": "Sentiero Blanchard - Lago Blu (AYAS) · Partenza da Blanchard · Arrivo a Lago blu · Segnavia 7 · Difficoltà E · Quota partenza 1731 m · Quota arrivo 2297 m · Dislivello positivo 575 m · Dislivello negativo 0 m · Lunghezza 4296 m · Periodo migliore giugno, luglio, agosto, settembre · Tempo di andata 1h59 · Tempo di ritorno 1h19",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-05T21:00:00.000Z"
+    },
+    "aosta-place-moulin-prarayer": {
+      "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
+      "publisher": "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register) (mappe.regione.vda.it)",
+      "name": "Place Moulin - Rifugio Prarayer",
+      "quote": "Sentiero Place Moulin - Rifugio Prarayer (BIONAZ) · Partenza da Place Moulin · Arrivo a Rifugio Prarayer · Segnavia 9 - 10 · Difficoltà T · Quota partenza 2011 m · Quota arrivo 2002 m · Dislivello positivo 34 m · Dislivello negativo 0 m · Lunghezza 4558 m · Periodo migliore Giugno-settembre · Tempo di andata 1h13 · Tempo di ritorno 1h10",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T21:00:00.000Z"
     }

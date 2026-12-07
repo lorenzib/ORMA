@@ -424,40 +424,34 @@ img,svg{max-width:100%;height:auto;}
 }
 
 /* ---------- NAV ---------- */
-/* Sticky header, two states sharing one dark alpine-green bar (2026-07
-   design revamp — the cream member bar is gone):
-   · logged out (default) — light links + white "Log in" pill;
-   · logged in — `.nav-authed` added by mobile-nav.js swaps the pill for
-     the bell + dog pill; links stay the same. */
+/* The top bar (owner, 5 Dec 2026: option C, "Green bar, your dog on the
+   right"). Same bar on every page: forest green, the ORMA logo and wordmark
+   (no page name beside it, the page's own title says it), a white search
+   pill, the five sections with the current one on a lighter pill, then
+   Record a walk, the bell and the dog pill; a guest sees Log in instead.
+   mobile-nav.js builds the search, the links and the account controls. */
 .topnav{
   position:sticky;
   top:0;
   z-index:50;
   display:flex;
   align-items:center;
-  justify-content:space-between;
-  /* Brand hugs the left edge, links the right — no centered clamp. */
-  padding:20px 32px;
-  background:rgba(38,53,42,.94);
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
+  gap:14px;
+  min-height:68px;
+  box-sizing:border-box;
+  padding:0 20px;
+  background:#2E4034;
   border-bottom:1px solid rgba(242,238,226,.09);
 }
 .topnav .brand{
-  font:600 27px 'Bricolage Grotesque',sans-serif;
-  color:#F2EEE2;
+  font:700 25px/1 'Bricolage Grotesque',sans-serif;
+  letter-spacing:.01em;
+  color:#fff;
   text-decoration:none;
   display:inline-flex;
   align-items:center;
-  gap:14px;
-}
-html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
-.topnav .brand::after{
-  content:'| Dog Trails & Terrain Guide';
-  font:600 14px/1.2 'Inter',sans-serif;
-  letter-spacing:.015em;
-  color:#DCE1D4;
-  white-space:nowrap;
+  gap:10px;
+  flex:none;
 }
 .topnav .brand .brand-mark{
   width:40px;
@@ -470,12 +464,14 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   place-items:center;
 }
 .topnav .brand img{
-  width:40px;
-  height:40px;
-  border-radius:10px;
+  width:46px;
+  height:46px;
+  border-radius:11px;
   display:block;
 }
-.topnav .links{display:flex;gap:30px;align-items:center;font-family:'Inter',sans-serif;font-size:14.5px;font-weight:400;color:#DCE1D4;}
+/* Older cached pages may still carry the page name; the bar never shows it. */
+.topnav .topnav-page{display:none;}
+.topnav .links{display:flex;gap:2px;align-items:center;margin-left:auto;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#DCE1D4;}
 .topnav .links a{
   color:#DCE1D4;
   text-decoration:none;
@@ -483,54 +479,81 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   align-items:center;
   gap:6px;
 }
-.topnav .links a:hover,.topnav .links a.active{color:#fff;font-weight:500;}
-/* Current page named in the header as plain text — a quiet divider + label
-   next to the brand, never a button. Inherits the bar's text colour so it
-   works on both the dark guest bar and the cream member bar. */
-.topnav .topnav-page{
-  margin-left:14px;margin-right:auto;padding-left:14px;border-left:1px solid currentColor;
-  font:600 13px 'Inter',sans-serif;color:#F2EEE2;opacity:.72;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:230px;
-  align-self:center;
-}
-/* On a phone the name was cut short ("How scoring …") and the page title
-   right below says the same thing, so the bar keeps to the brand. */
-@media (max-width:700px){.topnav .topnav-page{display:none;}}
-/* On inner pages the page name replaces the brand tagline — never both. */
-.topnav:has(.topnav-page) .brand::after{content:none;}
-.mobile-nav-toggle{display:none;}
+.topnav .links > a{padding:9px;border-radius:10px;white-space:nowrap;}
+.topnav .links a:hover,.topnav .links a.active{color:#fff;}
+.topnav .links > a.active{background:rgba(255,255,255,.12);}
 .topnav .links .nav-phone-only{display:none;}
-/* Tablet: guest labels + language pill outgrow one row well before the
-   700px hamburger kicks in — tighten and allow a graceful wrap. */
-@media (max-width:1150px) and (min-width:701px){
-  .topnav{flex-wrap:wrap;gap:10px 14px;padding-top:12px;padding-bottom:12px;}
-  .topnav .brand{font-size:23px;}
-  .topnav .brand::after{font-size:12.5px;}
-  .topnav .links{gap:14px 18px;font-size:13px;flex-wrap:wrap;}
-  .account-btn{padding:8px 14px;}
+
+/* Search pill: the magnifier and the field, nothing else. */
+.topbar-search{
+  display:flex;align-items:center;flex:0 1 270px;min-width:220px;max-width:280px;
+  height:46px;box-sizing:border-box;margin:0 0 0 18px;padding:0 16px;
+  border-radius:var(--radius-pill);background:#fff;color:#2E4034;
 }
+.topbar-search:focus-within{box-shadow:0 0 0 3px rgba(241,227,184,.85);}
+.topbar-icon{flex:none;display:block;}
+.topbar-field{display:flex;align-items:center;gap:8px;flex:1;min-width:0;color:#7A857C;cursor:text;}
+.topbar-field input{
+  flex:1;min-width:0;height:36px;padding:0;border:0;outline:0;background:transparent;
+  font:400 15px 'Inter',sans-serif;color:#2E4034;-webkit-appearance:none;appearance:none;
+}
+.topbar-field input::placeholder{color:#6F7A71;}
+/* On the Trails page the bar's search is the page's search. */
+body.topbar-drives-page-search .browse-search-group{display:none;}
+
+/* Record a walk: the one coloured button. Buttons are soft rectangles. */
+.topnav .links > a.topnav-record,
+.li-top a.topnav-record{
+  display:inline-flex;align-items:center;gap:8px;height:44px;box-sizing:border-box;
+  margin-left:10px;padding:0 16px;border-radius:var(--btn-radius,10px);
+  background:#F1E3B8;color:#2E4034;font:600 15px 'Inter',sans-serif;text-decoration:none;white-space:nowrap;
+}
+.topnav .links > a.topnav-record:hover,
+.li-top a.topnav-record:hover{background:#F6ECCB;color:#2E4034;}
 .account-btn{
-  min-height:36px;
+  min-height:44px;
   box-sizing:border-box;
-  padding:0 16px;
-  border-radius:var(--btn-radius);
-  background:#F7F4EB;
-  color:#1b1f19;
+  padding:0 18px;
+  border-radius:var(--btn-radius,10px);
+  background:#F1E3B8;
+  color:#2E4034;
   font-weight:600;
   font-family:'Inter',sans-serif;
-  font-size:13.5px;
+  font-size:15px;
   border:none;
   cursor:pointer;
   text-decoration:none;
   display:inline-flex;
   align-items:center;
+  white-space:nowrap;
+  flex:none;
 }
-.account-btn:hover{opacity:.9;}
+.topnav .links .account-btn{margin-left:10px;}
+.account-btn:hover{background:#F6ECCB;}
 
-/* The login pill can be an <a> on static pages — keep its text dark on
-   the dark guest bar despite the generic light link color above. */
+/* The login control can be an <a> on static pages; keep its text dark on
+   the green bar despite the light link colour above. */
 .topnav .links a.account-btn,
-.topnav .links a.account-btn:hover{color:#1b1f19;font-weight:600;}
+.topnav .links a.account-btn:hover{color:#2E4034;font-weight:600;}
+
+/* Tablets: the same bar, tighter. The wordmark, Record's words and the dog's
+   name step back to their icons first; below 980px
+   the search narrows so it and the sections stay on one row. */
+@media (max-width:1240px) and (min-width:701px){
+  .topnav{gap:10px;padding:0 16px;}
+  .topnav .brand{font-size:0;gap:0;}
+  .topbar-search{flex:0 1 250px;min-width:210px;margin-left:12px;}
+  .topnav .links{font-size:14px;}
+  .topnav .links > a{padding:9px 7px;}
+  .topnav .links > a.topnav-record{padding:0 12px;}
+  .topnav-record-label,.topnav .nav-user-name{display:none;}
+}
+@media (max-width:980px) and (min-width:701px){
+  .topnav{gap:8px;padding:0 12px;}
+  .topbar-search{flex:1 1 170px;min-width:150px;max-width:220px;padding:0 12px;margin-left:8px;}
+  .topnav .links{font-size:13px;gap:0;}
+  .topnav .links > a{padding:8px 6px;}
+}
 
 /* Language toggle (injected by i18n.js) */
 .topnav .links .lang-toggle{border:1.5px solid rgba(242,238,226,.4);color:#F2EEE2;}
@@ -538,7 +561,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 /* Bell — quiet icon button on the dark bar, dropdown "What's new" */
 .nav-bellwrap{position:relative;display:inline-flex;}
 .nav-bell{
-  width:38px;height:38px;border-radius:50%;
+  width:40px;height:40px;border-radius:10px;
   border:none;
   background:none;color:#F2EEE2;
   display:grid;place-items:center;cursor:pointer;position:relative;
@@ -570,16 +593,20 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 /* Dog pill — avatar + dog name, translucent on the dark bar; opens the
    shared "Switch dog" panel */
 .nav-userwrap{position:relative;display:inline-flex;}
+.topnav .links .nav-bellwrap{margin-left:6px;}
+.topnav .links .nav-userwrap{margin-left:4px;}
 .nav-user{
-  display:inline-flex;align-items:center;gap:9px;
-  padding:5px 12px 5px 6px;border-radius:999px;
-  border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);
+  display:inline-flex;align-items:center;gap:8px;
+  padding:4px 10px 4px 4px;border-radius:999px;
+  border:0;background:rgba(255,255,255,.1);
   text-decoration:none;color:#fff;cursor:pointer;
-  font:700 13px 'Inter',sans-serif;
+  font:600 15px 'Inter',sans-serif;
 }
 .topnav .links a.nav-user{color:#fff;}
-.nav-user:hover{border-color:rgba(255,255,255,.55);color:#fff;}
-.nav-user-caret{color:rgba(255,255,255,.7);font-size:11px;}
+.nav-user:hover{background:rgba(255,255,255,.18);color:#fff;}
+.nav-user-caret{display:inline-flex;color:rgba(255,255,255,.75);}
+/* The dog's round picture in the bar: cream, like the Record button. */
+.nav-user > .nav-user-avatar{width:38px;height:38px;line-height:38px;font-size:15px;background-color:#F1E3B8;color:#2E4034;}
 .nav-dogmenu{
   position:absolute;right:0;top:calc(100% + 8px);z-index:70;
   width:260px;max-width:calc(100vw - 24px);
@@ -718,8 +745,6 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   /* Comfortable tap targets */
   .adj-pill, .area-pill{padding:10px 16px !important;}
   .fav-btn{padding:11px 22px;}
-  .topnav .links{gap:16px;font-size:12.5px;}
-  .topnav .brand img{width:36px;height:36px;}
 }
 .teaser h2{
   font-size:22px;
@@ -1052,70 +1077,52 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width:700px){
-  .topnav{padding:12px 20px;}
-  .topnav .brand{font-size:22px;gap:10px;}
-  .topnav .brand img{width:38px;height:38px;}
-  .topnav .brand::after,.li-brand::after{display:none;}
-  .mobile-nav-toggle{
-    width:44px;
-    height:44px;
-    padding:0;
-    border:1px solid rgba(242,238,226,.35);
-    border-radius:12px;
-    background:transparent;
-    color:#F2EEE2;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:5px;
-    cursor:pointer;
-  }
-  .mobile-nav-toggle span{width:19px;height:2px;border-radius:2px;background:currentColor;transition:transform .16s ease,opacity .16s ease;}
-  .mobile-nav-open .mobile-nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  .mobile-nav-open .mobile-nav-toggle span:nth-child(2){opacity:0;}
-  .mobile-nav-open .mobile-nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-  .topnav .links{
-    position:absolute;
-    top:100%;
-    left:0;
-    right:0;
-    display:none;
-    flex-direction:column;
-    align-items:stretch;
-    gap:4px;
-    padding:10px 20px 18px;
-    /* Solid, not .98: the open menu sits over the "Add your dog" banner,
-       and the header's backdrop blur let that text show through. */
-    background:#26352A;
-    border-bottom:1px solid rgba(242,238,226,.14);
-    box-shadow:0 12px 24px rgba(27,31,25,.18);
-    font-size:15px;
-  }
-  .topnav.mobile-nav-open .links{display:flex;}
+  /* Phones: the logo, the search pill and the dog's round picture (or Log
+     in); the sections are in the tab bar along the bottom. */
+  .topnav{gap:10px;min-height:62px;padding:10px 12px;}
+  .topnav .brand{font-size:0;gap:0;}
+  .topnav .brand img{width:46px;height:46px;border-radius:11px;}
+  /* The pill leaves the bar room to breathe: Log in or the dog sits at the
+     far right, not squeezed against it. */
+  .topbar-search{flex:0 1 190px;min-width:0;max-width:190px;height:42px;padding:0 12px;margin-left:4px;}
+  .topnav .links{margin-left:auto;gap:0;}
+  .topnav .links > a:not(.account-btn),
+  .topnav .links > .nav-bellwrap{display:none;}
+  .topnav .links .account-btn{margin-left:0;min-height:42px;padding:0 14px;}
+  .topnav .links .nav-userwrap{margin-left:0;}
+  .nav-user{padding:0;background:none;}
+  .nav-user:hover{background:none;}
+  .topnav .nav-user-name,.topnav .nav-user-caret{display:none;}
+  .nav-user > .nav-user-avatar{width:38px;height:38px;line-height:38px;}
   .topnav .links .nav-phone-only{display:flex;}
-  .topnav .links a{min-height:44px;padding:10px 12px;border-radius:10px;}
-  .topnav .links a:hover,.topnav .links a.active{background:rgba(255,255,255,.09);}
-  .topnav .links .account-btn{width:100%;min-height:44px;margin:4px 0 0;text-align:center;justify-content:center;}
-  .topnav .links > div{display:block !important;width:100%;}
-  .topnav .links > div > button{width:100%;min-height:44px;text-align:center;}
-  /* Member controls keep their compact shape inside the mobile sheet.
-     The sheet itself scrolls — the dog switcher plus its menu items can
-     outgrow a phone screen. */
-  .topnav .links{max-height:calc(100dvh - 72px);overflow-y:auto;}
-  /* The bell sits in the header bar itself, left of the hamburger —
-     notifications are visible first thing, no menu required. Sized to
-     match the toggle. */
-  .topnav > .nav-bellwrap{display:flex;margin-left:auto;margin-right:10px;}
-  .topnav > .nav-bellwrap > button.nav-bell{
-    width:44px;height:44px;border-radius:12px;border:1px solid rgba(242,238,226,.35);
-    background:transparent;color:#F2EEE2;display:flex;align-items:center;justify-content:center;
+  .nav-dogmenu{
+    position:fixed;top:calc(var(--topnav-sticky-offset,62px) + 4px);right:8px;left:auto;
+    width:min(300px,calc(100vw - 16px));
+    max-height:calc(100dvh - var(--topnav-sticky-offset,62px) - 84px);overflow-y:auto;
   }
-  .topnav > .nav-bellwrap .nav-bell-badge{position:absolute;top:4px;right:4px;}
-  .topnav > .nav-bellwrap .nav-bell-menu{position:absolute;top:calc(100% + 8px);right:0;width:min(320px,86vw);}
-  .nav-bell-menu{position:static;width:100%;margin-top:6px;box-shadow:none;}
-  .topnav .links .nav-user{min-height:48px;justify-content:flex-start;text-align:left;}
-  .nav-dogmenu{position:static;width:100%;margin-top:6px;box-shadow:none;}
+}
+/* The phone tab bar (mobile-nav.js): Trails, Collections, Record, Saved,
+   My walks. Only on phones, and in the iPhone app. */
+.site-tabbar{display:none;}
+@media (max-width:700px){
+  .site-tabbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:55;
+    display:flex;align-items:stretch;justify-content:space-around;
+    padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));
+    background:#fff;border-top:1px solid var(--paper-line);
+  }
+  .site-tab{
+    flex:1 1 0;min-width:0;min-height:48px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    color:#59695D;text-decoration:none;font:500 12px/1.2 'Inter',sans-serif;text-align:center;
+  }
+  .site-tab-text{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .site-tab[aria-current="page"]{color:#2E4034;font-weight:600;}
+  body.has-site-tabbar{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px));}
+  body.has-site-tabbar .dw-toast,
+  body.has-site-tabbar .orma-saved-note{bottom:calc(74px + env(safe-area-inset-bottom,0px));}
+  body.mtrail-active .site-tabbar{display:none;}
+  body.mtrail-active.has-site-tabbar{padding-bottom:0;}
 }
 
 /* ---------- BROWSE COLLECTIONS (browse-trails.html#collections) ---------- */
@@ -2878,13 +2885,17 @@ body[data-homepage-view="returning"] .hp-quote{display:none;}
    four valley names reads as an offer rather than a guess. */
 .li-search-kick{padding:8px 12px 4px;color:var(--ink-soft);font:800 9.5px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;}
 
-/* ---------- dark app header (AppShell design) ---------- */
+/* ---------- the signed-in homepage's copy of the top bar ----------
+   Same bar as .topnav (owner, 5 Dec: option C); this copy keeps the What's
+   new feed and the dog menu script.js wires on the homepage. */
 .li-top{
   display:flex;
   align-items:center;
-  gap:20px;
-  padding:12px 24px;
-  background:var(--ink);
+  gap:14px;
+  min-height:68px;
+  box-sizing:border-box;
+  padding:0 20px;
+  background:#2E4034;
   border-bottom:1px solid rgba(242,238,226,.09);
   flex:none;
   position:relative;
@@ -2892,29 +2903,35 @@ body[data-homepage-view="returning"] .hp-quote{display:none;}
 }
 .li-brand{
   font-family:'Bricolage Grotesque',sans-serif;
-  font-weight:600;
-  font-size:24px;
-  color:#F2EEE2;
+  font-weight:700;
+  font-size:25px;
+  line-height:1;
+  letter-spacing:.01em;
+  color:#fff;
   display:inline-flex;
   align-items:center;
-  gap:12px;
+  gap:10px;
   text-decoration:none;
   flex:none;
 }
-.li-brand img{width:36px;height:36px;border-radius:9px;}
-html[lang="it"] .li-brand::after{content:'| Sentieri e terreni per cani';}
-.li-brand::after{
-  content:'| Dog Trails & Terrain Guide';
-  font:600 13px/1.2 'Inter',sans-serif;
-  letter-spacing:.015em;
-  color:#DCE1D4;
-  white-space:nowrap;
+.li-brand img{width:46px;height:46px;border-radius:11px;}
+.li-nav{display:flex;align-items:center;gap:2px;margin-left:auto;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#DCE1D4;}
+.li-nav a{color:#DCE1D4;text-decoration:none;white-space:nowrap;padding:9px;border-radius:10px;}
+.li-nav a:hover{color:#fff;}
+.li-top a.topnav-record{margin-left:4px;}
+@media (max-width:1240px) and (min-width:701px){
+  .li-top{gap:10px;padding:0 16px;}
+  .li-brand{font-size:0;gap:0;}
+  .li-nav{font-size:14px;}
+  .li-nav a{padding:9px 7px;}
+  .li-top a.topnav-record{padding:0 12px;}
+  .li-top .topnav-record-label,.li-top .li-account-name{display:none;}
 }
-/* Links sit on the right with the bell + dog pill, mirroring the site
-   header (brand far left · everything else far right). */
-.li-nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-family:'Inter',sans-serif;font-size:14px;color:#DCE1D4;}
-.li-nav a{color:#DCE1D4;text-decoration:none;white-space:nowrap;}
-.li-nav a:hover{color:#fff;font-weight:500;}
+@media (max-width:980px) and (min-width:701px){
+  .li-top{gap:8px;padding:0 12px;}
+  .li-nav{font-size:13px;}
+  .li-nav a{padding:8px 6px;}
+}
 .li-top .li-top-spacer{display:none;}
 
 /* Legacy greeting data host. The visible context now lives in the compact
@@ -3196,7 +3213,7 @@ html[lang="it"] .li-brand::after{content:'| Sentieri e terreni per cani';}
 @media(min-width:701px){.li-cond{display:none !important;}}
 /* What's-new bell on the dark header */
 .li-bell{
-  position:relative;width:38px;height:38px;border-radius:50%;
+  position:relative;width:40px;height:40px;border-radius:10px;
   border:none;background:none;color:#F2EEE2;
   display:grid;place-items:center;cursor:pointer;
 }
@@ -3291,15 +3308,17 @@ html[lang="it"] .li-brand::after{content:'| Sentieri e terreni per cani';}
   display:flex;
   align-items:center;
   gap:8px;
-  padding:4px 12px 4px 4px;
-  border:1px solid rgba(255,255,255,.28);
+  padding:4px 10px 4px 4px;
+  border:0;
   border-radius:var(--radius-pill);
   background:rgba(255,255,255,.1);
   cursor:pointer;
   font-family:'Inter',sans-serif;
 }
-.li-account:hover{border-color:rgba(255,255,255,.55);}
-.li-account-name{font-size:13px;font-weight:700;color:#fff;}
+.li-account:hover{background:rgba(255,255,255,.18);}
+.li-account-name{font-size:15px;font-weight:600;color:#fff;}
+.li-account > .li-avatar{width:38px;height:38px;font-size:15px;background-color:#F1E3B8;color:#2E4034;}
+.li-account .li-caret{color:rgba(255,255,255,.75);}
 .li-avatar{
   width:30px;
   height:30px;

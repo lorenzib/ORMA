@@ -187,13 +187,6 @@
       ],
       "highPoint": 2257
     },
-    "aosta-blanchard-lago-blu": {
-      "regions": [
-        "IT-23-AO-06",
-        "IT-23-AO-25"
-      ],
-      "highPoint": 2210
-    },
     "aosta-champoluc-cascata-mascognaz": {
       "regions": [
         "IT-23-AO-07"
@@ -205,13 +198,6 @@
         "IT-23-AO-07"
       ],
       "highPoint": 1699
-    },
-    "aosta-place-moulin-prarayer": {
-      "regions": [
-        "IT-23-AO-19",
-        "IT-23-AO-20"
-      ],
-      "highPoint": 2054
     },
     "aosta-ru-courtaud": {
       "regions": [

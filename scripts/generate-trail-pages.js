@@ -425,7 +425,7 @@ function displayStartLabel(t, label) {
   return L('Suggested start from map data, {label}. Check current access before travelling.', { label: tr(plainStartLabel(tr(label))) });
 }
 
-const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Tyrol & Carinthia, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany' };
+const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany' };
 const REGION_COUNTRY = { savoy: 'FR', tyrol: 'AT', switzerland: 'CH', bavaria: 'DE' };
 
 // REGION_LABEL in the page's language (the browse index stays English).
@@ -439,7 +439,7 @@ function regionLabelText(region) {
     case 'veneto': return L('Veneto, Italy');
     case 'liguria': return L('Liguria, Italy');
     case 'frenchalps': return L('French Alps, France');
-    case 'tyrol': return L('Tyrol & Carinthia, Austria');
+    case 'tyrol': return L('Austrian Alps, Austria');
     case 'switzerland': return L('Switzerland');
     case 'bavaria': return L('Bavarian Alps, Germany');
     default: return L('Dolomites, Italy');

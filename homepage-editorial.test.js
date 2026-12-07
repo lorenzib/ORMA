@@ -37,7 +37,6 @@ describe('guest homepage editorial structure', () => {
     expect(html).toContain('class="hp-guestbar-cta hp-dog-profile-cta"');
     expect(html).not.toContain('images/orma-add-your-dog-freddy.jpg');
     expect(html).not.toContain('class="hp-guestbar-cta-media"');
-    expect(controller).toContain('class="hp-coll-profile-cta hp-dog-profile-cta"');
     expect(read('mobile-nav.js')).toContain("profile.className = 'dog-profile-banner__action hp-dog-profile-cta'");
     expect(read('mobile-nav.js')).toContain('topnav.parentNode.insertBefore(banner, topnav.nextSibling)');
     expect(css).toContain('.dog-profile-banner{');
@@ -74,20 +73,16 @@ describe('guest homepage editorial structure', () => {
     expect(browse).not.toContain('hp-guestbar--homepage');
   });
 
-  // Ideas first (owner, 4 Dec 2026): tiles, the week's walks, the map card,
-  // then how ORMA works in three lines. The mission block is gone.
-  test('orders ideas, weekly feature, map card and method as one short page', () => {
+  // Ideas, then a preview (owner, 5 Dec 2026): tiles with the week's
+  // collection first, then one scored walk beside a drawn map.
+  test('orders ideas and the preview as one short page', () => {
     const controller = read('homepage-search.js');
     const ideas = controller.indexOf('<section class="hp-ideas"');
-    const featured = controller.indexOf('<section class="hp-featured"');
-    const map = controller.indexOf('<a class="hp-mapcard"');
-    const method = controller.indexOf('<section class="hp-steps"');
+    const preview = controller.indexOf('<section class="hp-preview hp-route"');
 
     expect(ideas).toBeGreaterThan(-1);
-    expect(featured).toBeGreaterThan(ideas);
-    expect(map).toBeGreaterThan(featured);
-    expect(method).toBeGreaterThan(map);
-    expect(controller).toContain('el.content.innerHTML = ideasHtml + featuredHtml + mapHtml + stepsHtml;');
+    expect(preview).toBeGreaterThan(-1);
+    expect(controller).toContain('el.content.innerHTML = ideasHtml + previewHtml(feat);');
     expect(controller).not.toContain('hp-mission');
   });
 
@@ -98,9 +93,7 @@ describe('guest homepage editorial structure', () => {
     expect(html.indexOf('collections-data.js')).toBeLessThan(html.indexOf('homepage-search.js'));
     expect(controller).toContain('DoloPawsCollections');
     expect(controller).toContain('catalogue.trailsFor(collection, trails)');
-    expect(controller).toContain("'collections.html?collection=' + encodeURIComponent(collection.id)");
-    expect(controller).toContain('class="hp-featured-title-link"');
-    expect(controller).toContain("tx('See all {count} trails in this collection →', { count: featCollectionCount })");
+    expect(controller).toContain("'collections.html?collection=' + encodeURIComponent(featuredCollection.id)");
     expect(controller).not.toContain('var THEMES');
   });
 
@@ -109,44 +102,36 @@ describe('guest homepage editorial structure', () => {
     expect(read('homepage-search.js')).not.toContain('announceCount');
   });
 
-  test('homepage trail cards are the one shared trail card', () => {
-    const css = read('styles.css');
-    const js = read('homepage-search.js');
-
-    // Same chips and verdict in words, no percentage.
-    expect(js).not.toContain('MATCH FOR YOUR DOG');
-    expect(js).toContain('class="hp-ccard tcard"');
-    expect(js).toContain('tcard__chips');
-    expect(js).toContain("browse-season--' + (chip.out ? 'out' : 'best')");
-    expect(js).toContain("tr('browse.card.forDog', 'For {name}'");
-    expect(js).toContain('shared.verdictFor(rec)');
-    // The verdict sits on the photo, coloured by its tone.
-    expect(js).toContain("'<span class=\"tcard__verdict tcard__verdict--' + verdict.tone");
-    expect(css).toContain('.tcard__verdict{position:absolute;');
-    expect(css).toContain('.tcard__verdict--good{color:#9A6518;}');
-    expect(css).not.toContain('.hp-ccard-match');
-  });
-
-  test('explains the method in three short lines, without pictures', () => {
+  test('the preview walk carries the shared verdict, said for the dog being browsed with', () => {
     const css = read('homepage-editorial.css');
     const js = read('homepage-search.js');
 
-    expect(js).toContain("tx('We assess the trail')");
-    expect(js).toContain("tx('You add your dog')");
-    expect(js).toContain("tx('We explain the match')");
+    expect(js).not.toContain('MATCH FOR YOUR DOG');
+    expect(js).toContain("tr('browse.card.forDog', 'For {name}'");
+    expect(js).toContain('shared.verdictFor(rec)');
+    expect(js).toContain("hp-preview-verdict hp-preview-verdict--' + esc(walk.verdict.tone)");
+    expect(css).toContain('.hp-preview-verdict--good{background:var(--safety-caution-soft);color:var(--safety-caution);}');
+    expect(read('styles.css')).not.toContain('.hp-ccard-match');
+  });
+
+  test('shows the method with one walk instead of describing it', () => {
+    const css = read('homepage-editorial.css');
+    const js = read('homepage-search.js');
+
+    expect(js).toContain("tx('How ORMA scores a walk →')");
     expect(js).toContain('href="how-scoring-works.html"');
+    expect(js).not.toContain("tx('We assess the trail')");
     expect(js).not.toContain('orma-how-assess');
     expect(js).not.toContain('hp-howcard');
-    expect(css).toContain('.hp-steps-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));');
+    expect(css).not.toContain('.hp-steps');
     expect(css).not.toContain('.hp-howcard');
-    expect(css).toContain('.hp-coll-profile-cta{width:auto;min-height:36px;');
   });
 
   test('uses the shared wider website canvas', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
-    expect(read('index.html')).toContain('homepage-editorial.css?v=20261204-24');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261204-45');
+    expect(read('index.html')).toContain('homepage-editorial.css?v=20261206-3');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261206-3');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');

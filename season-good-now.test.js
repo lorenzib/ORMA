@@ -58,7 +58,9 @@ describe('where it is used', () => {
     // Audit 6: both go through the one season chip, which says when it is back.
     expect(read('trail-blueprint.js')).toContain('seasonChip(');
     expect(read('browse-trails.html')).toContain('seasonChip(');
-    expect(read('homepage-search.js')).toContain('seasonChip(');
+    // The guest homepage has no trail cards since 5 Dec 2026 (ideas, then one
+    // preview walk from a collection that suits the month), so no tag there.
+    expect(read('homepage-search.js')).not.toContain('tcard__chips');
     expect(read('scripts/generate-trail-pages.js')).toContain("L('Out of season · back in {month}'");
   });
 });

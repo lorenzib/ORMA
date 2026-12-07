@@ -46,7 +46,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     const dictionary = read('i18n.js');
     const browse = read('browse-trails.html');
     for(const key of ['browse.chairlifts.label','browse.chairlifts.title','hp.wizard.chairlift.question','hp.wizard.chairlift.note','hp.wizard.chairlift.never','hp.wizard.chairlift.ok','hp.wizard.chairlift.summary']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'browse.chairlifts.label': 'Includi percorsi con seggiovia'");
     expect(dictionary).toContain("'hp.wizard.chairlift.question': 'Sta tranquillo in braccio a te su una seggiovia aperta?'");
@@ -57,7 +57,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
   test('the whole quick wizard carries Italian copy', () => {
     const dictionary = read('i18n.js');
     for(const key of ['hp.wizard.title','hp.wizard.step','hp.wizard.next','hp.wizard.seeTrails','hp.wizard.name','hp.wizard.size','hp.wizard.energy','hp.wizard.terrain','hp.wizard.heat','hp.wizard.summary','hp.wizard.done.title','hp.wizard.done.lead','hp.wizard.done.save','hp.wizard.done.note']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'hp.wizard.title': 'Parlaci del tuo cane'");
     expect(dictionary).toContain("'hp.wizard.done.title': 'Il profilo di {name} è pronto'");
@@ -70,7 +70,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
   test('the guest bar carries Italian copy', () => {
     const dictionary = read('i18n.js');
     for(const key of ['hp.guest.kicker','hp.guest.medium.title','hp.guest.medium.sub','hp.guest.addDog','hp.guest.custom.title','hp.guest.custom.cta','hp.guest.preview.title','browse.guest.title','browse.guest.sub']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     // The mission block left the homepage with the ideas-first layout (4 Dec 2026).
     expect(dictionary).not.toContain("'hp.mission.title'");
@@ -83,7 +83,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
   test('the search card, filter panel and suggestions carry Italian copy', () => {
     const dictionary = read('i18n.js');
     for(const key of ['hp.search.ph','hp.search.go','hp.search.previewAs','hp.popular.label','hp.preset.medium.name','hp.filters.button','hp.filters.title','hp.filters.minMatchFor','hp.filters.showCount','hp.filters.dayHikes','hp.filters.rocky','hp.count.one','hp.count.many','hp.sug.topFor','hp.sug.seeAll','hp.results.matching','hp.results.rankedFor','hp.results.empty']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'hp.preset.medium.name': 'Cane di taglia media'");
     expect(dictionary).toContain("'hp.sug.topFor': 'Migliori abbinamenti per {name}'");
@@ -104,7 +104,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     const dictionary = read('i18n.js');
     const browse = read('browse-trails.html');
     for(const key of ['browse.search.ph','browse.search.go','browse.geo.country','browse.geo.allCountries','browse.filters.button','browse.filters.showCount','browse.quick.shade','browse.saved.onlySaved','browse.view.list','browse.map.searchArea','browse.results.ofTotal','browse.compare.count','browse.compare.go','browse.card.forDog','browse.card.waterMany','browse.empty.title','browse.empty.remove','browse.coll.shady.title']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
     expect(browse).toContain('data-i18n-ph="browse.search.ph"');
@@ -113,7 +113,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
       expect(dictionary.split(`'${key}'`).length).toBe(3);
     }
     for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(browse).toContain('data-browse-view="list" aria-pressed="true" data-i18n="browse.view.list">List</button>');
     expect(browse).toContain("bt('browse.compare.count', '{n} of 3 selected', { n: selected.length })");
@@ -151,7 +151,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261204-45');
+    expect(html).toContain('homepage-search.js?v=20261206-3');
     expect(html).toContain('guest-context.js?v=20261030-1');
     expect(read('browse-trails.html')).toContain('guest-context.js?v=20261030-1');
   });

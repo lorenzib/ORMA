@@ -690,6 +690,48 @@
         "highPoint": 250
       }
     },
+    "aschau-baernsee-naturerlebnisweg": {
+      "highPoint": 610,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourist Info Aschau im Chiemgau, Winterwanderung Bärnsee Naturerlebnisweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/64671361",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
+    "aschau-bankerlweg": {
+      "highPoint": 682,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourist Info Aschau im Chiemgau, Bankerlweg – Bayerischer Entschleunigungsweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/17346644",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
     "ascona-locarno-arcegno-energy-places": {
       "highPoint": 445,
       "snow": {
@@ -753,6 +795,43 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/812604280",
           "accessedAt": "2026-11-12"
+        }
+      }
+    },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "highPoint": 1225,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Bayrischzeller Höhenweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1370692",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "highPoint": 1506,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Zum Soinsee aus dem Ursprungtal (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/804939094",
+          "accessedAt": "2026-12-04"
         }
       }
     },
@@ -3567,6 +3646,25 @@
         "highPoint": 838
       }
     },
+    "hausham-huberspitz-gindelalm": {
+      "highPoint": 1271,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Über die Huberspitz zur Gindelalm (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1370717",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "haut-giffre-chatillon-sur-cluses-to-cluses": {
       "highPoint": 749,
       "recommended": {
@@ -4124,6 +4222,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1042
+      }
+    },
+    "katschberg-herzerlweg": {
+      "highPoint": 1854,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1854
       }
     },
     "kiens-hofern-rundweg": {
@@ -9984,6 +10097,30 @@
         }
       }
     },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "highPoint": 1128,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Barrierefreier Wanderweg um den Spitzingsee (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/43521562",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "steinegg-pyramidenrundweg": {
       "highPoint": 983,
       "snow": {
@@ -10139,6 +10276,25 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/804474829",
           "accessedAt": "2026-11-19"
+        }
+      }
+    },
+    "tegernsee-baumgartenschneid": {
+      "highPoint": 1335,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Baumgartenschneid vom Alpbachtal (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1398883",
+          "accessedAt": "2026-12-04"
         }
       }
     },
@@ -11066,6 +11222,24 @@
         ],
         "likelihood": "likely",
         "highPoint": 1729
+      }
+    },
+    "unternogg-hohe-bleick": {
+      "highPoint": 1573,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Ammergauer Alpen, Bergtour – Hohe Bleick (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/3954427",
+          "accessedAt": "2026-12-05"
+        }
       }
     },
     "val-borbera-monte-giarolo": {
@@ -13111,6 +13285,42 @@
       "yearRound": {
         "decided": "2026-12-04",
         "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: tracks, footways and paths, quiet lanes 23%; the nearest piste is over 20 m away and none is crossed. Summer months: the board’s summer walk to the Elisabeth Monument."
+      }
+    },
+    "winter-kreuth-schwarzentenn": {
+      "highPoint": 1037,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Schwarzentenn (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1358948",
+          "accessedAt": "2026-12-04"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": {
+            "label": "Alpenregion Tegernsee Schliersee, Bodenerlebnispfad Schwarzenbachtal (Outdooractive, best season)",
+            "url": "https://www.outdooractive.com/de/r/31225728",
+            "accessedAt": "2026-12-05"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-05",
+        "why": "OSM tracks the whole way (forest road 604, no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run on the line (OSM pistes; the Seekarkreuz ski-touring route shares the forest road but is not a piste), the board does not close it in summer, and roads (420 m unclassified access road), dog rules and size pass the summer checks. Summer months: the board’s Bodenerlebnispfad Schwarzenbachtal on the same forest road and valley path (83% of this line)."
       }
     },
     "winter-maranza-valle-altafossa": {
