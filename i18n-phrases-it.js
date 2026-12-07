@@ -514,6 +514,7 @@ window.ORMA_PHRASES_IT = {
   "Good": "Buono",
   "Cold": "Freddo",
   "Freezing": "Gelo",
+  "Is it too cold for your dog?": "Fa troppo freddo per il tuo cane?",
   "{day} stays below freezing. Check for ice between the toes and dry the paws after.": "{day} resta sotto zero. Controlla che non si formi ghiaccio tra le dita e asciuga le zampe dopo.",
   "Good to know": "Da sapere",
   "The Google login window was closed before finishing.": "La finestra di accesso Google è stata chiusa prima di terminare.",

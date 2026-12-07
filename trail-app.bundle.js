@@ -22324,7 +22324,9 @@ if(document.querySelector('.td2')){
             noteEl.innerHTML = tx('{day} is warm. Walk early and carry extra water.', { day: `<b style="color:#8A5A16">${heatDay}</b>` });
             noteEl.hidden = false;
           } else if (noteEl && coldDay) {
-            noteEl.innerHTML = tx('{day} stays below freezing. Check for ice between the toes and dry the paws after.', { day: `<b style="color:#8A5A16">${coldDay}</b>` });
+            const coldGuide = (isItalian() ? '/it/guides/' : '/guides/') + 'winter-walks-with-your-dog.html#how-cold';
+            noteEl.innerHTML = tx('{day} stays below freezing. Check for ice between the toes and dry the paws after.', { day: `<b style="color:#8A5A16">${coldDay}</b>` })
+              + ` <a href="${coldGuide}" style="color:inherit;font-weight:600;">${tx('Is it too cold for your dog?')} →</a>`;
             noteEl.hidden = false;
           }
         }
