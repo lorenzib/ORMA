@@ -96955,6 +96955,281 @@
       ],
       startPoint: { lat: 45.917341, lng: 9.79431, label: "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts" },
       desc: "CAI path 237 from Plassa above Zambla Alta across the sunny pastures below the Pizzo Arera to the cross on the Cima di Grem at 2,049 m: 11.2 km there and back with 450 m of climb, about 3 h 10."
+    },
+    'fiemme-sat-bancoline-monte-cucal': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 3).
+      // the SAT path register (Catasto dei sentieri SAT): “Bancoline (Strada Provinciale 620) – Monte Cucal”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Ville di Fiemme (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 7 Dec 2026). Roads: none; the start is beside the SS620 (Passo di Lavazè road) at Bancoline, and the line is forest track (about 0.4 km) and path (about 2.8 km), of which about 2.1 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 503 (relation 7206238, reg_ref E503), 3.25 km against the register’s 3.31 km, walked from Bancoline (the OSM relation runs from the summit). The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 87% on OSM woods (ways and multipolygons). Photo: the ruin of the old Cucal hut in the larch meadow below the summit, 5 m from the line, about 2.9 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bancoline – Passo di Pramadiccio – Monte Cucal (Ville di Fiemme, Val di Fiemme)",
+      distance: 6.6,
+      elevation: 322,
+      hours: '2.55',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Bancoline on the Lavazè road and Monte Cucal (3.3 km, grade E), with no climb or time. ORMA walks it there and back on the same path from Bancoline: 6.6 km with 322 m of climb, about 2 h 35, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bancoline, on the Passo di Lavazè road (SS620) above Varena, where the forest road to Monte Cucal leaves the road.",
+        "sequence": "Follow the red and white signs for SAT path 503 and Monte Cucal into the woods on the forest road, then on the path climbing through spruce and larch woods to the Passo di Pramadiccio, a wooded saddle. From the saddle the path climbs on along the wooded ridge to the meadows of Monte Cucal, past the ruin of the old Cucal hut, to the summit (1,704 m). Come back the same way.",
+        "switches": "SAT 503 signs from Bancoline on the Lavazè road; up the forest road and the path through the woods; over the Passo di Pramadiccio; along the wooded ridge to the meadows and the old hut; to the top of Monte Cucal; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 503 (relation 7206238, reg_ref E503), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 2 June 2010, 5 m from the line.",
+        route: "Official one-way walk of 3.3 km from Bancoline on the Passo di Lavazè road, where SAT path 503 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 503 and Monte Cucal from Bancoline, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.3 km, grade E, between Bancoline on the Passo di Lavazè road and the top of Monte Cucal (1,704 m) (SAT, Catasto dei sentieri al 30.11.2025, path E503). There and back on the same path: 6.6 km with 322 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E503 “Bancoline (Strada Provinciale 620) – Monte Cucal”",
+          "Comune di Ville di Fiemme: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km of the path is mountain path (T2) through the woods, with roots and stones: take it slowly with old dogs and with care on the way down","The start is beside the Passo di Lavazè road: keep your dog on a short lead until you are on the forest road"],
+      terrainType: "Forest track and woodland path",
+      shadeDescription: "Shaded almost all the way: the path climbs through spruce and larch woods; only the small meadows near the top are open.",
+      terrainDescription: "A quiet walk in the woods above the Val di Fiemme: from the Lavazè road over a wooded saddle and up a gentle ridge to the larch meadows and the old hut of Monte Cucal, a wooded summit that few walkers reach.",
+      waterDescription: "OSM maps no fountain or stream on the line and there is no hut on the way. Bring all the water you and your dog need, and a bowl.",
+      dogNotes: "Keep your dog on a lead at the start beside the road.",
+      tips: "Start at Bancoline on the Passo di Lavazè road above Varena: 3.3 km and about 320 m of climbing to the top of Monte Cucal, then the same way back, about 2 h 35 in all, measured by ORMA. The woods keep it cool on warm days.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E503 Bancoline (Strada Provinciale 620) – Monte Cucal", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.316615, lng: 11.47779, label: "Bancoline on the Passo di Lavazè road, where SAT path 503 starts" },
+      desc: "SAT path 503 from Bancoline on the Lavazè road through the woods over the Passo di Pramadiccio to the larch meadows and the top of Monte Cucal above the Val di Fiemme: 6.6 km there and back with 322 m of climb, about 2 h 35."
+    },
+    'orobie-lago-moro-foppolo': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 2).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 204: Foppolo - Lago Moro”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Foppolo (no commune dog rule found online: national rule). Most of the line is in the Parco delle Orobie Bergamasche; no Natura 2000 site on the line (Regione Lombardia map services, 11 points). Roads: 50 m of village lane at the start; then 6.25 km of track and 2.5 km of path, of which 5.8 km is graded T2 (OSM sac_scale mountain_hiking): caution line. The register grades the path E. The walk runs through the Foppolo ski area: the register names the Monte Toro ski tow and the Montebello station as landmarks only; the walk rides no lift. The register recommends April to October. EU-DEM check: 547 m up. The drawn line measures 8.8 km. Photo: the wooden sign for the Rifugio Montebello and the Lago Moro beside the path, Commons, 9 m from the line, October 2021.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Foppolo – Passo Dordona track – Montebello – Val Carisole – Lago Moro (Foppolo, Alta Valle Brembana)",
+      distance: 9,
+      elevation: 570,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Foppolo to the Lago Moro (about 4.5 km, about 570 m up, 1 h 40 out and 1 h 10 back). ORMA walks it there and back on the same path: 9 km with 570 m of climb, about 2 h 50.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the end of the paved road at the top of Foppolo, at about 1,650 m; the register suggests parking in Via Cortivo.",
+        "sequence": "Take the gravel track for the Passo di Dordona and start climbing beside the Monte Toro ski tow; the path follows the track in stretches. Leave the track for good at about 1,850 m, cross the side of Monte Toro eastwards and, after a steep climb, reach the Montebello station (2,084 m), where path 203 crosses. Carry on across the head of the Val Carisole on an easy path along the slope and, after a last short climb, reach the Lago Moro (about 2,235 m), where path 204A goes on round the lakes. Come back the same way.",
+        "switches": "Passo Dordona track from the top of Foppolo; off the track at about 1,850 m, east across the side of Monte Toro and up to the Montebello; along the head of the Val Carisole to the Lago Moro; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 204 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/204",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The wooden sign for the Rifugio Montebello and the Lago Moro, on path 204 above Foppolo (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 10 October 2021, 9 m from the line.",
+        route: "Official one-way walk of 4.5 km from The end of the paved road at the top of Foppolo (Via Cortivo, about 1,650 m), where the Passo Dordona track starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 204, the Montebello and the Lago Moro from Foppolo, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 4.5 km, about 570 m up, E, from about 1,650 m at Foppolo by the Montebello (2,084 m) to about 2,235 m at the Lago Moro, 1 h 40 out and 1 h 10 back (CAI Bergamo, Geoportale, path 204). There and back on the same path: 9 km with 570 m of climb, about 2 h 50 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 204: Foppolo - Lago Moro” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Foppolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Most of the line is in the Parco delle Orobie Bergamasche; no Natura 2000 site on the line (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5.8 km of the walk is graded T2 (mountain path), with a steep climb to the Montebello: take it slowly with old dogs or dogs not used to mountain paths","There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog","The walk crosses the Foppolo ski area: in winter the slopes are ski runs, so keep to the register’s April to October","The lake is at about 2,235 m: snow can lie on the path into early summer and come back in autumn"],
+      terrainType: "Gravel track, then mountain path",
+      shadeDescription: "In full sun: the whole walk is on open slopes above the tree line.",
+      terrainDescription: "A high walk above Foppolo, at the head of the Valle Brembana: up the Passo Dordona track, across the side of Monte Toro to the Montebello and along the head of the Val Carisole to the Lago Moro, a mountain lake at about 2,235 m.",
+      waterDescription: "No fountain is mapped on the way; the Lago Moro is at the top. Bring plenty of water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the Passo Dordona track, which vehicles may use, and near any grazing animals.",
+      tips: "Start at the end of the paved road at the top of Foppolo: 4.5 km and about 570 m up to the Lago Moro, then the same way back, about 2 h 50 in all as the CAI Bergamo register gives it. The register recommends April to October.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 204: Foppolo - Lago Moro", url: "https://caibergamo.it/geoportale/sentieri/204" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.047254, lng: 9.756185, label: "The end of the paved road at the top of Foppolo (Via Cortivo, about 1,650 m), where the Passo Dordona track starts" },
+      desc: "CAI path 204 from the top of Foppolo up the Passo Dordona track and across Monte Toro to the Montebello and the Lago Moro at about 2,235 m: 9 km there and back with 570 m of climb, about 2 h 50."
+    },
+    'brembana-monte-molinasco-san-pellegrino': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 2).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Communes: San Pellegrino Terme (Regolamento di Polizia Urbana of 28 Sept 2022, art. 13 c. 5: a lead, and a muzzle where needed) and, at the top, San Giovanni Bianco (no dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, 11 points). Roads: none of tertiary class or above; 2.56 km of quiet asphalt lanes in all (Via Torre and the lane between Pradello, Alino and Ca’ Boffelli, where the register says the mule track was replaced by the road), under a third of the walk; the rest is mule track, path and forest track, with 1.24 km graded T2 (OSM sac_scale mountain_hiking) below the summit: caution line. The register grades the path E and recommends it all year. Size: 800 m of climb, inside the 810 m limit; EU-DEM check 740 m. The register’s GPX runs from the summit down; the line is drawn from the same track reversed (file in the batch folder). Photo: the CAI signpost at Ca’ Boffelli, Commons, 4 m from the line, February 2021, no snow.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "San Pellegrino Terme (Pernazzaro, Via Torre) – Pradello – Alino – Ca’ Boffelli – Monte Molinasco (San Pellegrino Terme and San Giovanni Bianco, Valle Brembana)",
+      distance: 9,
+      elevation: 800,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from San Pellegrino Terme to Monte Molinasco (about 4.5 km, about 800 m up, 2 h 30 out and 1 h 30 back). ORMA walks it there and back on the same path: 9 km with 800 m of climb, about 4 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Via Torre, in Pernazzaro, the area north of the new spa of San Pellegrino Terme; the register suggests parking along Via Fratelli Milesi.",
+        "sequence": "The path climbs to just below the viewpoint of Torre and carries on along a mule track to the hamlet of Pradello. From here the mule track has been replaced by the paved lane as far as Alino, a hamlet below a saddle. From Alino follow the lane for a first stretch and then a mule track again up to Ca’ Boffelli, where path 506B arrives from Sussia. At Ca’ Boffelli go up to the right on a vehicle track. Near a wooden crucifix a path leads in a few minutes to the clearing with the hut of the Gruppo Alpini of San Giovanni Bianco; from there it is about ten minutes to the three crosses and the chapel of the Molinasco (1,179 m), with a view over San Giovanni Bianco and the middle Valle Brembana. Come back the same way.",
+        "switches": "Up from Via Torre below the Torre viewpoint; mule track to Pradello; paved lane to Alino; lane, then mule track to Ca’ Boffelli; right on the vehicle track; path at the wooden crucifix to the Alpini hut and the crosses on Monte Molinasco; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 506C (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/506c",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The trail signpost at Ca’ Boffelli, on path 506C to Monte Molinasco (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 27 February 2021, 4 m from the line.",
+        route: "Official one-way walk of 4.5 km from Via Torre in Pernazzaro, at the north end of San Pellegrino Terme (about 400 m), where path 506C starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white signs for path 506C and Monte Molinasco from San Pellegrino Terme, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 4.5 km, about 800 m up, E, from about 400 m at San Pellegrino Terme to 1,179 m on Monte Molinasco, 2 h 30 out and 1 h 30 back (CAI Bergamo, Geoportale, path 506C). There and back on the same path: 9 km with 800 m of climb, about 4 h with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco” (path sheet, IODL 2.0)",
+          "Comune di San Pellegrino Terme, Regolamento di Polizia Urbana (Consiglio Comunale, 28 September 2022), art. 13 c. 5: “E’ fatto obbligo: di utilizzare il guinzaglio per impedire che i cani o altri animali vaghino liberamente senza controllo e, ove sia necessario, anche dell’apposita museruola”. No dog rule found online for the Comune di San Giovanni Bianco, at the summit, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["San Pellegrino Terme asks for dogs on a lead on public ground, with a muzzle where needed","About 2.5 km of the walk is on quiet paved lanes between Pradello, Alino and Ca’ Boffelli, shared with local cars: keep your dog on a short lead there","The last 600 m to the summit is mountain path (T2), and old mule tracks can be slippery when wet or covered in leaves: take it slowly","It is a long, steady climb of 800 m on a south-facing slope: in summer start early and carry plenty of water for your dog","In winter the upper part can hold snow or ice for some days after a cold spell"],
+      terrainType: "Mule tracks, quiet lanes and woodland path",
+      shadeDescription: "Mostly shaded: about three quarters of the walk is in woods; the lanes around the hamlets and the meadows near Ca’ Boffelli are open.",
+      terrainDescription: "A steady climb out of the Valle Brembana on old mule tracks, from the spa town of San Pellegrino Terme through woods and small hamlets to the three crosses and the chapel on Monte Molinasco, a viewpoint over San Giovanni Bianco and the middle valley. The path is looked after by the GESP, the walkers’ group of San Pellegrino.",
+      waterDescription: "No fountain is mapped on the path: fill up in San Pellegrino Terme and bring a bowl for your dog.",
+      dogNotes: "San Pellegrino Terme asks for a lead on public ground; keep your dog on a short lead on the lanes and in the hamlets.",
+      tips: "Start in Via Torre at the north end of San Pellegrino Terme: 4.5 km and about 800 m up to Monte Molinasco, then the same way back, about 4 h in all as the CAI Bergamo register gives it. The register recommends the path all year.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 506C: San Pellegrino - Alino - Cà Boffelli - Monte Molinasco", url: "https://caibergamo.it/geoportale/sentieri/506c" },
+        { label: "Comune di San Pellegrino Terme, Regolamento di Polizia Urbana (28 September 2022)", url: "https://halleyweb.com/c016190/zf/index.php/atti-generali/index/download-file/atto/3/voce/49" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.844633, lng: 9.664361, label: "Via Torre in Pernazzaro, at the north end of San Pellegrino Terme (about 400 m), where path 506C starts" },
+      desc: "CAI path 506C from San Pellegrino Terme up old mule tracks through woods and hamlets to the three crosses on Monte Molinasco at 1,179 m: 9 km there and back with 800 m of climb, about 4 h."
+    },
+    'taleggio-avolasio-piani-artavaggio': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 2).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Communes: Vedeseta and, at the Piani di Artavaggio, Moggio (LC); no dog rule found online for either: national rule. Only the last stretch at the Piani di Artavaggio is in the Parco delle Orobie Bergamasche and its ZPS IT2060401 (Regione Lombardia map services, 2 of 11 points), with no rule on walkers’ dogs. Roads: 320 m of village street in Avolasio and a 20 m touch of the SP25; the rest is the forest road (14 km of OSM track, concrete and gravel, with passing places) and 700 m of path (T1). The register grades the path E and says the path has in fact been replaced by the gravel road to the Piani di Artavaggio. Size: 15.4 km, inside the 15.5 km limit; the drawn line measures 15.1 km. Climb: the register gives about 600 m; EU-DEM measures 703 m there and back, the road rising and falling a little along the ridge. No board months: the season is the snow estimate. Photo: the gravel track arriving at the Piani di Artavaggio, Commons, 5 m from the line, August 2024.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Avolasio – Prato Giugno – Passo della Sella – Piani di Artavaggio (Vedeseta and Moggio, Val Taleggio)",
+      distance: 15.4,
+      elevation: 600,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Avolasio to the Piani di Artavaggio (about 7.7 km, about 600 m up, 2 h 30 out and 1 h 50 back). ORMA walks it there and back on the same road: 15.4 km with 600 m of climb, about 4 h 20.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Avolasio (1,050 m), a hamlet above Vedeseta in the Val Taleggio.",
+        "sequence": "Take the forest road that leaves from the church: the register says it has in fact replaced the old path. It climbs steadily through the wood, then passes Prato Giugno (1,250 m) and the Sella (1,350 m). From there the way is more open and the views wider: the road carries on along the ridge between the Val Taleggio and the Valsassina to the Piani di Artavaggio (1,641 m), where it meets path 150. Come back the same way.",
+        "switches": "Forest road from the church of Avolasio; up through the wood to Prato Giugno; over the Sella; along the ridge between the Val Taleggio and the Valsassina to the Piani di Artavaggio; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 151 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/151",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel track arriving at the Piani di Artavaggio, where the walk turns back (Kaitu on Wikimedia Commons, CC0 1.0), 10 August 2024, 5 m from the line.",
+        route: "Official one-way walk of 7.7 km from The church of Avolasio above Vedeseta (1,050 m), where the forest road to the Piani di Artavaggio starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 15.1 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 151 and the Piani di Artavaggio from Avolasio, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 7.7 km, about 600 m up, E, from 1,050 m at the church of Avolasio by Prato Giugno (1,250 m) and the Sella (1,350 m) to 1,641 m at the Piani di Artavaggio, 2 h 30 out and 1 h 50 back (CAI Bergamo, Geoportale, path 151). There and back on the same road: 15.4 km with 600 m of climb, about 4 h 20 with the register’s two times added. The road rises and falls a little along the ridge, so expect some more climb than the register’s figure."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Vedeseta and the Comune di Moggio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Only the last stretch at the Piani di Artavaggio is in the Parco delle Orobie Bergamasche and its ZPS IT2060401 (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["It is a long walk, 15.4 km there and back: plan about 4 h 20 of walking and turn back earlier at Prato Giugno or the Sella with old or untrained dogs","The forest road is used by vehicles and has concrete stretches: keep your dog close when one passes","The upper half along the ridge is open and sunny: on warm days start early and carry plenty of water for your dog","In summer cows may graze around the Sella and on the Piani di Artavaggio: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Forest road, gravel and concrete",
+      shadeDescription: "Partly shaded: the first climb from Avolasio is in the wood; from the Sella on the road runs over open ridge and pasture.",
+      terrainDescription: "A long, easy-going climb on a forest road from the hamlet of Avolasio in the Val Taleggio to the Piani di Artavaggio, a wide pasture plateau on the divide with the Valsassina. The first part is in the wood; beyond the Sella the road follows the ridge with open views on both sides.",
+      waterDescription: "OSM maps a drinking fountain (the Fontanella di Gianni) and a spring beside the road on the upper part. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog close when vehicles pass on the forest road, and on a lead near the cows on the Piani di Artavaggio.",
+      tips: "Start at the church of Avolasio above Vedeseta: 7.7 km and about 600 m up on the forest road to the Piani di Artavaggio, then the same way back, about 4 h 20 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio", url: "https://caibergamo.it/geoportale/sentieri/151" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.891758, lng: 9.519905, label: "The church of Avolasio above Vedeseta (1,050 m), where the forest road to the Piani di Artavaggio starts" },
+      desc: "CAI path 151, the forest road from Avolasio above Vedeseta through woods and along the ridge to the pastures of the Piani di Artavaggio at 1,641 m: 15.4 km there and back with 600 m of climb, about 4 h 20."
     }
   };
 
