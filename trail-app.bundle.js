@@ -8708,6 +8708,14 @@ function effectiveOverrides(profile, adjustOverride){
     ['Edolo', 46.1780, 10.3330, 'Val Camonica', 'lombardy', 'brescia'],
     ['Ponte di Legno', 46.2590, 10.5100, 'Val Camonica', 'lombardy', 'brescia'],
     ['Vedeseta / Val Taleggio', 45.8920, 9.5390, 'Val Taleggio', 'lombardy', 'bergamo'],
+    // Val Brembana and its side valley, the Val Serina: without them the Orobie
+    // walks above Foppolo and Cusio were labelled Valtellina and Lake Como.
+    ['Foppolo', 46.0430, 9.7590, 'Val Brembana', 'lombardy', 'bergamo'],
+    ['Cusio / Piani dell\'Avaro', 45.9900, 9.6030, 'Val Brembana', 'lombardy', 'bergamo'],
+    ['Piazza Brembana', 45.9480, 9.6740, 'Val Brembana', 'lombardy', 'bergamo'],
+    ['Roncobello', 45.9560, 9.7520, 'Val Brembana', 'lombardy', 'bergamo'],
+    ['San Pellegrino Terme', 45.8400, 9.6660, 'Val Brembana', 'lombardy', 'bergamo'],
+    ['Oltre il Colle / Val Serina', 45.8890, 9.7690, 'Val Serina', 'lombardy', 'bergamo'],
     ['Bergamo', 45.6983, 9.6773, 'Bergamo hills', 'lombardy', 'bergamo'],
     ['Montevecchia / Cernusco Lombardone', 45.7050, 9.3800, 'Brianza hills', 'lombardy', 'lecco'],
     ['Sulzano / Lake Iseo', 45.6890, 10.1000, 'Lake Iseo', 'lombardy', 'brescia'],
