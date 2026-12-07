@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-passo-branchino-mezzeno",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 240,
+    "highestPointM": 1782,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 17
+  },
+  "trailhead": {
+    "lat": 45.965145,
+    "lng": 9.800212,
+    "label": "The car park at the Baite di Mezzeno above Roncobello (Capovalle), about 1,600 m, where path 219 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.5 km of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.",
+    "The upper half is open pasture in full sun: on warm days start early and carry water for your dog.",
+    "In summer cows may graze at the Casera di Mezzeno and on the pastures of the pass: keep your dog on a short lead near the herds and away from calves.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)": "Passo Branchino dalle Baite di Mezzeno (Sentiero delle Farfalle)",
+    "The car park at the Baite di Mezzeno above Roncobello (Capovalle), about 1,600 m, where path 219 starts": "Il parcheggio presso le Baite di Mezzeno sopra Roncobello (Capovalle), a circa 1.600 m, dove parte il sentiero 219",
+    "About 3.5 km of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.": "Circa 3,5 km del percorso sono sentiero di montagna (T2): sassoso e ripido a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "The upper half is open pasture in full sun: on warm days start early and carry water for your dog.": "La metà alta è pascolo aperto in pieno sole: nelle giornate calde parti presto e porta acqua per il cane.",
+    "In summer cows may graze at the Casera di Mezzeno and on the pastures of the pass: keep your dog on a short lead near the herds and away from calves.": "D’estate le mucche possono pascolare alla Casera di Mezzeno e sui pascoli del passo: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

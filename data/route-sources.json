@@ -6458,6 +6458,94 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
     },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pas de Sen Pelegrin – Passo Valles",
+      "quote": "Catasto SAT · E658 · PAS DE SEN PELEGRIN · PASSO VALLES · Difficoltà E · Lunghezza 6390 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vallesinella – Rif. “F.F. Tuckett e Q. Sella”",
+      "quote": "Catasto SAT · O317 · VALLESINELLA · RIF. “F.F.TUCKETT e Q. SELLA” · Difficoltà E · Lunghezza 4290 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sentiero della Corna Rossa: Vallesinella – Rif. Grostè “Giorgio Graffer”",
+      "quote": "Catasto SAT · O382 · SENTIERO DELLA CORNA ROSSA · VALLESINELLA · RIF. GROSTÉ “GIORGIO GRAFFER” · Difficoltà E · Lunghezza 5230 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "url": "https://www.outdooractive.com/it/r/27841887",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Haritzersteig e Bricciusweg",
+      "quote": "Media · Distanza 5,3 km · Durata 2:17 h · Salita 351 m · Discesa 24 m · Punto più alto 1.648 m · Punto più basso 1.297 m · “L’escursione non è difficile, ma in alcuni punti è un po’ esposta.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "heiligenblut-jungfernsprung": {
+      "url": "https://www.outdooractive.com/it/r/800338114",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Escursione Heiligenblut – Jungfernsprung",
+      "quote": "Facile · Distanza 5 km · Durata 1:20 h · Salita 1 m · Discesa 195 m · Punto più alto 1.290 m · Punto più basso 1.094 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "url": "https://www.outdooractive.com/it/r/102622557",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Percorso ad anello delle 17 erbe",
+      "quote": "Facile · Distanza 8,7 km · Durata 3:00 h · Salita 246 m · Discesa 246 m · Punto più alto 707 m · Punto più basso 590 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "url": "https://caibergamo.it/geoportale/sentieri/109",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 109: Piani dell’Avaro - Laghi di Ponteranica",
+      "quote": "Sentiero 109: Piani dell’Avaro - Laghi di Ponteranica · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Tempi Andata 1:15 Ritorno 0:50 · Dislivelli Salita ca. 410 m Discesa ca. 0 m · Lunghezza circa 2800 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T13:00:00.000Z"
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "url": "https://caibergamo.it/geoportale/sentieri/219",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 219: Baite di Mezzeno - Passo Branchino (sentiero delle Farfalle)",
+      "quote": "Sentiero 219: Baite di Mezzeno - Passo Branchino (sentiero delle Farfalle) · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Esposizione Nord-ovest · Periodo consigliato maggio-ottobre · Tempi Andata 0:50 Ritorno 0:40 · Dislivelli Salita ca. 240 m Discesa ca. 0 m · Lunghezza circa 2600 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T13:00:00.000Z"
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "url": "https://caibergamo.it/geoportale/sentieri/120",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 120: Pizzino - Rifugio Gherardi - Bocchetta di Regadur",
+      "quote": "Sentiero 120: Pizzino - Rifugio Gherardi - Bocchetta di Regadur · Zona Val Taleggio · Difficoltà E: Escursionistico · Periodo consigliato aprile-ottobre · Tempi Andata 1:50 Ritorno 1:15 · Dislivelli Salita ca. 582 m Discesa ca. 14 m · Lunghezza circa 4400 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T13:00:00.000Z"
+    },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "url": "https://caibergamo.it/geoportale/sentieri/237",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 237: Rifugio SABA - Cima di Grem",
+      "quote": "Sentiero 237: Rifugio SABA - Cima di Grem · Zona Val Serina · Difficoltà E: Escursionistico · Esposizione Varie · Periodo consigliato aprile-ottobre · Tempi Andata 1:50 Ritorno 1:20 · Dislivelli Salita ca. 450 m Discesa ca. 0 m · Quota massima circa 2049 m · Quota minima circa 1600 m · Lunghezza circa 5600 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T13:00:00.000Z"
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Bancoline (Strada Provinciale 620) – Monte Cucal",
+      "quote": "Catasto SAT · E503 · BANCOLINE SP 620 · MONTE CUCAL · Difficoltà E · Lunghezza 3310 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
     "orobie-lago-moro-foppolo": {
       "url": "https://caibergamo.it/geoportale/sentieri/204",
       "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",

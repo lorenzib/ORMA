@@ -938,6 +938,23 @@
       }
     },
     {
+      "id": "berg-drautal-17-kraeuter-rundweg",
+      "approvedReviewId": "commons-berg-drautal-17-kraeuter-rundweg-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/berg-drautal-st-athanasius.jpg",
+        "heroImage": "images/trails/berg-drautal-st-athanasius.jpg",
+        "imageAlt": "A white Gothic church with a steep shingled roof and a slender spire standing alone in a meadow, with wooded mountains and a pointed peak behind under a clear blue sky",
+        "imageCredit": "The church of St. Athanasius in the meadows of the Drau valley, on the walk",
+        "imageCreditText": "The church of St. Athanasius in the meadows of the Drau valley, on the walk by Uoaei1",
+        "imageCreator": "Uoaei1",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Berg_im_Drautal_St._Athanasius_20250702.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bern-adelboden-buetschi-hahnenmoos",
       "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
@@ -1512,6 +1529,40 @@
         "imageLicence": "CC BY-SA 3.0 de",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Spinale_NO.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-sat-vallesinella-groste",
+      "approvedReviewId": "mapillary-campiglio-sat-vallesinella-groste-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/campiglio-sat-vallesinella-groste.jpg",
+        "heroImage": "images/trails/campiglio-sat-vallesinella-groste.jpg",
+        "imageAlt": "A narrow dirt path crosses a sunny mountain meadow with boulders towards a small wooden hut and a bench, with spruce woods all around",
+        "imageCredit": "The path at the Malga Vallesinella di Sopra, about 1.6 km from Vallesinella, on the walk",
+        "imageCreditText": "The path at the Malga Vallesinella di Sopra, about 1.6 km from Vallesinella, on the walk by ursus",
+        "imageCreator": "ursus",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=9116798148333522",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-sat-vallesinella-tuckett",
+      "approvedReviewId": "commons-campiglio-sat-vallesinella-tuckett-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/campiglio-sat-vallesinella-tuckett.jpg",
+        "heroImage": "images/trails/campiglio-sat-vallesinella-tuckett.jpg",
+        "imageAlt": "A stone mountain hut with blue and white shutters and a wooden fence on pale limestone rock, with snowy peaks and green valleys behind under a clear blue sky",
+        "imageCredit": "The Rifugio Tuckett, where the walk turns back",
+        "imageCreditText": "The Rifugio Tuckett, where the walk turns back by Michael 2015",
+        "imageCreator": "Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Tuckett,_2272_m,_2014-07-03.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2978,6 +3029,23 @@
       }
     },
     {
+      "id": "fassa-sat-san-pellegrino-passo-valles",
+      "approvedReviewId": "commons-fassa-sat-san-pellegrino-passo-valles-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-san-pellegrino-passo-valles.jpg",
+        "heroImage": "images/trails/fassa-sat-san-pellegrino-passo-valles.jpg",
+        "imageAlt": "Golden autumn pastures in evening light rise to a rocky ridge, with the pale rock towers of the Pale di San Martino behind under a blue sky with white clouds",
+        "imageCredit": "The Pale di San Martino from the path, about 1.6 km before Passo Valles",
+        "imageCreditText": "The Pale di San Martino from the path, about 1.6 km before Passo Valles by Hans Braam",
+        "imageCreator": "Hans Braam",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dolomites_-_Alta_Via_2,_Stage_05-11_Rifugio_Castiglioni_to_Rifugio_Passo_di_Valles_-_panoramio_(2).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fassa-sat-vigo-ciampedie",
       "approvedReviewId": "commons-fassa-sat-vigo-ciampedie-on-route",
       "approvedAt": "2026-12-06T12:00:00.000Z",
@@ -3246,6 +3314,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:38040_Valfloriana,_Province_of_Trento,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-sat-bancoline-monte-cucal",
+      "approvedReviewId": "commons-fiemme-sat-bancoline-monte-cucal-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "heroImage": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "imageAlt": "A low ruined stone wall in a green meadow among tall larches and spruces, with piles of branches on the grass",
+        "imageCredit": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk",
+        "imageCreditText": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ex_baito_del_cucal_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4317,6 +4402,40 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wangs_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "heiligenblut-haritzersteig-bricciuskapelle",
+      "approvedReviewId": "commons-heiligenblut-haritzersteig-bricciuskapelle-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bricciuskapelle-haritzersteig.jpg",
+        "heroImage": "images/trails/bricciuskapelle-haritzersteig.jpg",
+        "imageAlt": "A small white chapel with a shingled roof and a painted cross on a green slope, with a dry-stone wall and wooden steps in front and spruce woods behind under a blue sky",
+        "imageCredit": "The Bricciuskapelle and its spring, at the end of the walk",
+        "imageCreditText": "The Bricciuskapelle and its spring, at the end of the walk by FkMohr",
+        "imageCreator": "FkMohr",
+        "imageLicence": "CC BY-SA 3.0 DE",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bricciuskapelle-S.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "heiligenblut-jungfernsprung",
+      "approvedReviewId": "commons-heiligenblut-jungfernsprung-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heiligenblut-village-glockner.jpg",
+        "heroImage": "images/trails/heiligenblut-village-glockner.jpg",
+        "imageAlt": "An alpine village with a tall white church spire among wooden houses and hotels on a green slope, with forested mountainsides and a snow-capped peak behind under a blue sky",
+        "imageCredit": "Heiligenblut and its church below the Großglockner, at the start of the walk",
+        "imageCreditText": "Heiligenblut and its church below the Großglockner, at the start of the walk by C.Stadler/Bwag",
+        "imageCreator": "C.Stadler/Bwag",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9Fglockner_(2).JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6462,6 +6581,40 @@
       }
     },
     {
+      "id": "orobie-cima-di-grem-plassa-zambla",
+      "approvedReviewId": "commons-orobie-cima-di-grem-plassa-zambla-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-grem-signpost-237.jpg",
+        "heroImage": "images/trails/orobie-grem-signpost-237.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 237 Cima di Grem, above a narrow path that crosses autumn-brown grassy slopes below pale limestone rocks under a clear blue sky",
+        "imageCredit": "The CAI signpost on path 237 below the Baita Camplano, pointing to the Cima di Grem",
+        "imageCreditText": "The CAI signpost on path 237 below the Baita Camplano, pointing to the Cima di Grem by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20221029-grem-107.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-laghi-ponteranica-piani-avaro",
+      "approvedReviewId": "commons-orobie-laghi-ponteranica-piani-avaro-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-piani-avaro-lago.jpg",
+        "heroImage": "images/trails/orobie-piani-avaro-lago.jpg",
+        "imageAlt": "A still mountain pond reflecting brown autumn slopes and larch woods, with a white hut on the pasture behind it and snowy peaks in the distance under a clear blue sky",
+        "imageCredit": "The small lake on the Piani dell’Avaro, where the walk starts",
+        "imageCreditText": "The small lake on the Piani dell’Avaro, where the walk starts by Pier B.",
+        "imageCreator": "Pier B.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cusio_Lago_ai_Piani_dell'Avaro_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "orobie-lago-moro-foppolo",
       "approvedReviewId": "commons-orobie-lago-moro-foppolo-on-route",
       "approvedAt": "2026-12-07T15:00:00.000Z",
@@ -6475,6 +6628,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20211010-lago_moro-075.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-passo-branchino-mezzeno",
+      "approvedReviewId": "commons-orobie-passo-branchino-mezzeno-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-mezzeno-signpost-219.jpg",
+        "heroImage": "images/trails/orobie-mezzeno-signpost-219.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 219 Passo Branchino, beside a stony path that climbs between green slopes dotted with larches under a blue sky with a few clouds",
+        "imageCredit": "The CAI signpost at the Baite di Mezzeno, where path 219 to the Passo Branchino starts",
+        "imageCreditText": "The CAI signpost at the Baite di Mezzeno, where path 219 to the Passo Branchino starts by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20220824-mezzeno-103.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-rifugio-gherardi-regadur-pizzino",
+      "approvedReviewId": "commons-orobie-rifugio-gherardi-regadur-pizzino-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-gherardi-signpost-120.jpg",
+        "heroImage": "images/trails/orobie-gherardi-signpost-120.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 120 Bocchetta Regadur, on a grassy mountain pasture with scattered limestone rocks and a rounded summit behind under a deep blue sky",
+        "imageCredit": "The CAI signpost on the pastures by the Rifugio Gherardi, on path 120 to the Bocchetta di Regadur",
+        "imageCreditText": "The CAI signpost on the pastures by the Rifugio Gherardi, on path 120 to the Bocchetta di Regadur by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20221002-corno_zuccone_sud-050.jpg",
         "imageSourceType": "licensed-source"
       }
     },

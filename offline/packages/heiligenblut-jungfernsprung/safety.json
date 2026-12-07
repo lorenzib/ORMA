@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heiligenblut-jungfernsprung",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 196,
+    "highestPointM": 1311,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 47.038677,
+    "lng": 12.844556,
+    "label": "The village square of Heiligenblut am Großglockner, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The short path up to the waterfall platform is steeper, and spray makes it wet and slippery: keep your dog close there.",
+    "The first part runs on village lanes and service roads: keep your dog on a lead where cars pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Heiligenblut to the Jungfernsprung waterfall": "Da Heiligenblut alla cascata del Jungfernsprung",
+    "The village square of Heiligenblut am Großglockner, the published start": "La piazza di Heiligenblut am Großglockner, la partenza ufficiale",
+    "The short path up to the waterfall platform is steeper, and spray makes it wet and slippery: keep your dog close there.": "Il breve sentiero fino alla piattaforma della cascata è più ripido, e gli spruzzi lo rendono bagnato e scivoloso: lì tieni il cane vicino.",
+    "The first part runs on village lanes and service roads: keep your dog on a lead where cars pass.": "La prima parte corre su vie di paese e strade di servizio: tieni il cane al guinzaglio dove passano le auto."
+  }
+}
