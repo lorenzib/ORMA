@@ -333,9 +333,12 @@ html.orma-app #liFiltersMenu .li-seg--choices .li-segbtn.on small{color:#C9D3C6;
 /* Record: Plan a route sits beside Start walk until a walk begins. */
 html.orma-app .wr-plan:not([hidden]){display:flex;align-items:center;justify-content:center;text-decoration:none;}
 
-/* My walks (journal.html): the website footer (about ORMA, links, social)
-   doesn't belong on an app tab, as on Explore, Saved and You (owner, 7 Dec). */
-html.orma-app body:has(#jnTitle) .site-footer{display:none !important;}
+/* No website footer (about ORMA, link lists, social) in the app (owner,
+   7 Dec), on every page from the first paint. Settings (the account page
+   opened from You's gear) keeps it: that is where Privacy, Terms, About and
+   Contact stay reachable. The account page opened plainly is the You tab,
+   which hides it above (html.app-plain). */
+html.orma-app body:not(:has(.acct-wrap)) .site-footer{display:none !important;}
 
 /* Walk finished (app-walk-done.js): one short card over the journal page,
    for both the Record tab and a trail's hike mode. The journal's own photo

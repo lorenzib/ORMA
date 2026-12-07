@@ -131,9 +131,9 @@ describe('first paint (7 Dec): no website flash before the app scripts run', () 
   });
 });
 
-describe('My walks in the app', () => {
-  test('has no website footer (owner, 7 Dec)', () => {
-    expect(read('app-shell.css')).toContain('html.orma-app body:has(#jnTitle) .site-footer{display:none !important;}');
+describe('the website footer in the app', () => {
+  test('is hidden on every page except Settings (owner, 7 Dec)', () => {
+    expect(read('app-shell.css')).toContain('html.orma-app body:not(:has(.acct-wrap)) .site-footer{display:none !important;}');
   });
 });
 
