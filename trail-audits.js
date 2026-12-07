@@ -97574,6 +97574,211 @@
       startPoint: { lat: 46.344121, lng: 12.031634, label: "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts" },
       desc: "CAI path 555 up the gravel track of the Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler under the towers of the Civetta: 8.5 km there and back with 593 m of climb, about 4 h 15."
     },
+    'imagna-la-passata-brumano': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 576: Brumano - Passo La Porta - La Passata”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Communes: Brumano, with the ridge stretch on the border with Sant’Omobono Terme. No dog rule found online for either commune (Brumano publishes no police or animal regulation; Sant’Omobono Terme’s only police item, the Regolamento del Servizio di Polizia Locale of 17 June 2026, does not mention dogs): national rule. Two of six points fall in the ZPS IT2060301 Monte Resegone (Regione Lombardia map services); no park or reserve. Roads: none of tertiary class or above; about 580 m in all on the quiet paved lane that serves the farmsteads above Brumano (the register calls it residents only), the rest is path, 6.6 km of it graded T2 (OSM sac_scale mountain_hiking): caution line. The 60 m of T3 in the analysis is a side path touching the line at La Passata, not on the walk. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 1,250 m applies. The register’s figures agree with its own heights (916 m to 1,244 m with a dip after the Passo La Porta: 520 m up, 195 m down); EU-DEM, sampled coarsely, gives 459 m up over the whole walk. The drawn line measures 7.26 km. No overlap with a walk on main or an open batch. Photo: a large tree in the meadows above Brumano, Commons, 8 m from the line, August 2021.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Brumano – Passo La Porta – La Passata (Brumano, Valle Imagna)",
+      distance: 7.5,
+      elevation: 715,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Brumano to La Passata (about 3.75 km, about 520 m up and 195 m down, 1 h 20 out and 1 h back). ORMA walks it there and back on the same path: 7.5 km with 715 m of climb, about 2 h 20.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start from the car park after the cemetery of Brumano, near the fountain (916 m).",
+        "sequence": "Take the path to the left of the road, near a small valley; the first part is shared with path 587. Climb through meadows and farmsteads, crossing a few times the paved lane that serves them (residents only). Following the waymarks, pass a small group of houses and reach the paved lane, which you follow to the hairpin; then go into the wood as far as a hut, where path 587 for the Resegone leaves to the right. Keep left through wood and then meadow, pass below a huge old beech (a protected tree) and reach the paved lane again. Follow it a short way to its end (1,080 m) and carry on through the wood, fairly level, to the Passo La Porta (1,126 m), where path 586 goes down to the left towards Rota Imagna. After a short descent carry on through the wood without much climbing, past the junction with path 575 from Valsecca, and with a short climb reach the gap of La Passata (1,244 m), where the path meets path 571. Come back the same way.",
+        "switches": "Path left of the road from the car park after the cemetery of Brumano; up through meadows and farmsteads, crossing the lane; along the lane to the hairpin; into the wood to the hut, left where 587 leaves; below the old beech to the end of the lane; level through the wood to the Passo La Porta; short descent, past path 575, short climb to La Passata; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 576 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/576",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A large old tree in the meadows above Brumano, on path 576 (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 15 August 2021, 8 m from the line.",
+        route: "Official one-way walk of 3.75 km from The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 7.3 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 576, the Passo La Porta and La Passata from Brumano, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 3.75 km, about 520 m up and 195 m down, E, from 916 m at Brumano by the Passo La Porta (1,126 m) to 1,244 m at La Passata, 1 h 20 out and 1 h back (CAI Bergamo, Geoportale, path 576). There and back on the same path: 7.5 km with 715 m of climb (the register’s climb and descent added), about 2 h 20 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 576: Brumano - Passo La Porta - La Passata” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Brumano or, on the ridge, the Comune di Sant’Omobono Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Part of the line is in the ZPS IT2060301 Monte Resegone (Regione Lombardia map services, checked 7 Dec 2026); the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs. No park or reserve on the line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is graded T2 (mountain path), narrow and stony or rooty in places in the wood: take it slowly and keep your dog close","The path crosses and briefly follows a paved lane used by residents’ cars above Brumano: keep your dog on a short lead there","The way out goes down after the Passo La Porta, so there is some climbing on the way back too","In summer animals may graze in the meadows around the farmsteads: keep your dog on a short lead near them","In winter the path can hold snow or ice"],
+      terrainType: "Meadow and woodland path, with short stretches of quiet lane",
+      shadeDescription: "Mostly shaded: after the meadows above Brumano the path stays in the wood nearly all the way.",
+      terrainDescription: "A quiet path at the head of the Valle Imagna, below the south side of the Resegone: up through the meadows and farmsteads above Brumano, past a huge old beech, then almost level through the woods to the Passo La Porta and on to the gap of La Passata on the ridge.",
+      waterDescription: "There is a fountain at the car park where the walk starts; none is mapped further on, so bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the lane and near grazing animals.",
+      tips: "Start at the car park after the cemetery of Brumano: 3.75 km and about 520 m up to La Passata, then the same way back, about 2 h 20 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 576: Brumano - Passo La Porta - La Passata", url: "https://caibergamo.it/geoportale/sentieri/576" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.856061, lng: 9.498707, label: "The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts" },
+      desc: "CAI path 576 from Brumano through meadows and farmsteads and then the woods below the Resegone to the Passo La Porta and La Passata at 1,244 m: 7.5 km there and back with 715 m of climb, about 2 h 20."
+    },
+    'imagna-roccoli-della-passata-strozza': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 584: Strozza - Roccoli della Passata”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Strozza. Its Regolamento di Polizia Urbana (C.C. 9 of 29 May 2020), art. 36, asks for a lead in urban areas and places open to the public, and for a muzzle to be carried: lead line. No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, 6 points). Roads: the line only touches the SP14 at the lay-by where it starts (about 10 m); then the Ponte del Chitò and about 200 m of the compacted cycle path, the rest is woodland path, 3 km of it graded T2 (OSM sac_scale mountain_hiking): caution line. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 740 m applies. The register’s onward options to Monte Ubione are not part of path 584 and are not built. EU-DEM, sampled coarsely, gives 458 m up over the whole walk against the register’s 490 m up and 120 m down. The drawn line measures 4.35 km. No overlap with a walk on main or an open batch. Photo: the Ponte del Chitò, Commons, 4 m from the line, August 2021.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Strozza – Ponte del Chitò – Roccoli della Passata (Strozza, Valle Imagna)",
+      distance: 4.8,
+      elevation: 610,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Strozza to the Roccoli della Passata (about 2.4 km, about 490 m up and 120 m down, 1 h 40 out and 1 h back). ORMA walks it there and back on the same path: 4.8 km with 610 m of climb, about 2 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start just outside the village of Strozza, where the register gives a small lay-by beside the road.",
+        "sequence": "Cross the Ponte del Chitò, a bold stone canal bridge protected by railings, and carry on along the easy cycle path. After about 200 metres turn left onto a steep path, which eases later on, always in woods of chestnut and fir. The path then leaves the wood on a knoll with a view, a small hut and a couple of roccoli (old bird-catching towers); it goes back into the wood and before long comes out on an open shelf with a view, where it meets path 571 of the Valle Imagna. A few roccoli stand here, which is why the place is called the Roccoli della Passata. Come back the same way.",
+        "switches": "Over the Ponte del Chitò and along the cycle path; left after about 200 m onto the steep path; up through chestnut and fir woods to the knoll with the hut and the roccoli; back into the wood and out on the shelf of the Roccoli della Passata; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 584 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/584",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Ponte del Chitò at Strozza, which the walk crosses at the start (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 8 August 2021, 4 m from the line.",
+        route: "Official one-way walk of 2.4 km from The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 584 and the Roccoli della Passata from Strozza, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.4 km, about 490 m up and 120 m down, E, from Strozza to the Roccoli della Passata, 1 h 40 out and 1 h back (CAI Bergamo, Geoportale, path 584). There and back on the same path: 4.8 km with 610 m of climb (the register’s climb and descent added), about 2 h 40 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 584: Strozza - Roccoli della Passata” (path sheet, IODL 2.0)",
+          "Comune di Strozza, Regolamento di Polizia Urbana (Consiglio Comunale n. 9 of 29 May 2020), art. 36 “Cani”: in urban areas and places open to the public “è obbligatorio l’uso del guinzaglio e, nei casi previsti dalla normativa vigente, anche della museruola. Il detentore dei cani di qualsiasi razza deve comunque avere sempre con sé una museruola”",
+          "No park, reserve or Natura 2000 site on the line (Regione Lombardia map services, checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Strozza asks for dogs on a lead in places open to the public, and for a muzzle to be carried","The path is steep at the start and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when leaves or rain make it slippery","The Ponte del Chitò is a high, narrow canal bridge with railings: keep your dog on a short lead on it","The first 200 m after the bridge are on a cycle path: keep your dog beside you","The roccoli and the hut on the way are private: keep your dog on the path"],
+      terrainType: "Canal bridge and cycle path, then steep woodland path",
+      shadeDescription: "Shaded nearly all the way: the path stays in chestnut and fir woods except on the knoll and the shelf at the top.",
+      terrainDescription: "A short, steep climb out of the lower Valle Imagna: over the old stone canal bridge of the Ponte del Chitò, then up through chestnut and fir woods to a knoll with a hut and roccoli and on to the open shelf of the Roccoli della Passata, named after the passage of migrating birds.",
+      waterDescription: "No fountain is mapped on the path: fill up in Strozza and bring a bowl for your dog.",
+      dogNotes: "Strozza asks for a lead in places open to the public and a muzzle carried; keep your dog on a short lead on the bridge.",
+      tips: "Start at the lay-by just outside Strozza: 2.4 km and about 490 m up to the Roccoli della Passata, then the same way back, about 2 h 40 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 584: Strozza - Roccoli della Passata", url: "https://caibergamo.it/geoportale/sentieri/584" },
+        { label: "Comune di Strozza, Regolamento di Polizia Urbana (C.C. 9 of 29 May 2020)", url: "https://www.halleyweb.com/c016208/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/3" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.777473, lng: 9.580046, label: "The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts" },
+      desc: "CAI path 584 from Strozza over the Ponte del Chitò and up through chestnut and fir woods to the Roccoli della Passata below Monte Ubione: 4.8 km there and back with 610 m of climb, about 2 h 40."
+    },
+    'cavallina-santa-maria-del-misma-cenate-sopra': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 4).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Cenate Sopra, a member of the Unione Comunale dei Colli, whose Regolamento di Polizia Urbana (Assemblea dell’Unione n. 9 of 12 July 2023), art. 22, asks for dogs on a lead on public ground: lead line. The line stays outside the Riserva Naturale Valpredina (the WWF reserve to the west, which bans dogs even on a lead; nearest boundary about 730 m) and outside the ZSC IT2060016 Valpredina e Misma (about 310 m away near the sanctuary), tested against Regione Lombardia’s polygons; no park, reserve or Natura 2000 site on the line (map services, 6 points). Roads: none of tertiary class or above; about 180 m of Via Sant’Ambrogio at the start and a steep concrete farm track, the rest is woodland path, about 4 km graded T2 (OSM sac_scale mountain_hiking): caution line. The register grades the path E and gives no recommended period, so no season is set: the builder’s snow estimate for a high point of about 825 m applies. The register’s figures agree with its own heights (400 m to 823 m); EU-DEM, sampled coarsely, gives 434 m up over the whole walk. The drawn line measures 4.45 km. No overlap with a walk on main or an open batch. Photo: the sanctuary of Santa Maria del Misma, Commons, 7 m from the line, July 2006.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Ambrogio – Plasso – Santa Maria del Misma (Cenate Sopra, Val Cavallina)",
+      distance: 4.6,
+      elevation: 580,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Sant’Ambrogio to Santa Maria del Misma (about 2.3 km, about 500 m up and 80 m down, 1 h 10 out and 1 h back). ORMA walks it there and back on the same path: 4.6 km with 580 m of climb, about 2 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little square of the hamlet of Sant’Ambrogio in Cenate Sopra (400 m), where you can park near the church.",
+        "sequence": "Follow the road as far as an agriturismo. Go right up the steep concrete track, then leave it following the signs for Santa Maria di Misma. The path runs through a wood of hop hornbeam, hornbeam, downy oak and cornel. After a hairpin to the left it reaches the drinking trough of Plasso. Here and there the wood opens into small clearings from which you glimpse the top of Monte Misma. After a few more hairpins climb the steps beside the Ca’ Nigra, then carry on as the slope eases and in a few minutes reach the lonely sanctuary of Santa Maria di Misma (823 m). Come back the same way.",
+        "switches": "Along the road from the square of Sant’Ambrogio to the agriturismo; right up the steep concrete track; off it at the signs for Santa Maria di Misma; up through the wood, hairpin left to the trough of Plasso; more hairpins and the steps beside the Ca’ Nigra; easier slope to the sanctuary; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 607 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/607",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The sanctuary of Santa Maria del Misma, where the walk turns back (Luigi Chiesa on Wikimedia Commons, CC BY 3.0), 9 July 2006, 7 m from the line.",
+        route: "Official one-way walk of 2.3 km from The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 607 and Santa Maria di Misma from Sant’Ambrogio, as the CAI Bergamo register numbers it (the first part is shared with path 609); come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.3 km, about 500 m up and 80 m down, E, from 400 m at Sant’Ambrogio to 823 m at the sanctuary of Santa Maria di Misma, 1 h 10 out and 1 h back (CAI Bergamo, Geoportale, path 607). There and back on the same path: 4.6 km with 580 m of climb (the register’s climb and descent added), about 2 h 10 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma” (path sheet, IODL 2.0)",
+          "Unione Comunale dei Colli (Cenate Sopra is a member), Regolamento di Polizia Urbana (Assemblea dell’Unione n. 9 of 12 July 2023), art. 22 “Conduzione dei cani”: “Chiunque, a qualsiasi titolo, conduce cani su suolo o di uso pubblico deve: a) tenere l’animale a guinzaglio”; art. 1.2 applies it to all public areas and private areas in public use",
+          "The line stays outside the Riserva Naturale Valpredina, whose visitor rules read “Divieto di accesso ai cani anche se condotti al guinzaglio”, and outside the ZSC IT2060016 Valpredina e Misma (Regione Lombardia map services, checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In Cenate Sopra dogs must be on a lead on public ground (police regulation of the Unione Comunale dei Colli)","Dogs are not allowed in the Valpredina nature reserve, west of this path, even on a lead: stay on path 607","The path is steep, with hairpins and a flight of steps, and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when it is wet","The first stretch is on the hamlet road and a steep concrete farm track: keep your dog on a short lead there","The sanctuary is a place of worship with a refuge beside it: keep your dog close and quiet around the buildings"],
+      terrainType: "Hamlet road and concrete track, then steep woodland path",
+      shadeDescription: "Shaded nearly all the way: the path climbs in the wood, with only small clearings.",
+      terrainDescription: "A short, steep woodland climb on the south side of Monte Misma, above Cenate Sopra: from the hamlet of Sant’Ambrogio up through hornbeam and oak woods, past the drinking trough of Plasso and the Ca’ Nigra, to the lonely stone sanctuary of Santa Maria del Misma.",
+      waterDescription: "The register names a drinking trough for animals at Plasso; no drinking fountain is mapped on the path, so bring water and a bowl for your dog.",
+      dogNotes: "Dogs must be on a lead on public ground in Cenate Sopra; the Valpredina reserve to the west does not admit dogs.",
+      tips: "Start at the little square of Sant’Ambrogio in Cenate Sopra: 2.3 km and about 500 m up to the sanctuary, then the same way back, about 2 h 10 in all as the CAI Bergamo register gives it.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma", url: "https://caibergamo.it/geoportale/sentieri/607" },
+        { label: "Unione Comunale dei Colli, Regolamento di Polizia Urbana (Assemblea n. 9 of 12 July 2023)", url: "https://www.unionedeicolli.it/.galleries/documenti/atti/REGOLAMENTO_POLIZIA_URBANA_MODIFICHE_PARERE_ASL__1_.pdf" },
+        { label: "Oasi WWF Valpredina: visitor rules (no dogs in the reserve)", url: "https://www.valpredina.eu/area-protetta/norme-di-fruizione/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.716888, lng: 9.828233, label: "The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts" },
+      desc: "CAI path 607 from Sant’Ambrogio in Cenate Sopra up through hornbeam and oak woods to the lonely sanctuary of Santa Maria del Misma at 823 m: 4.6 km there and back with 580 m of climb, about 2 h 10."
+    },
     'pecol-cai-556-rifugio-coldai': {
       // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 2).
       // the CAI waymarked path network (OpenStreetMap waymarked routes): “Pecol Vecchio → Rifugio Coldai”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).

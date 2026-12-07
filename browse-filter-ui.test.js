@@ -138,7 +138,7 @@ describe('Browse filter UI', () => {
     // Owner, 3 Dec (layout B): four choices stay in the row and everything
     // else is in Filters, with nothing listed in both.
     expect(tools.querySelector(':scope > #browseChipRow #browseSeasonChip')).not.toBeNull();
-    expect([...tools.querySelectorAll(':scope > #browseChipRow [data-chip-menu]')].map(el => el.dataset.chipMenu)).toEqual(['distance', 'level']);
+    expect([...tools.querySelectorAll(':scope > #browseChipRow [data-chip-menu]')].map(el => el.dataset.chipMenu)).toEqual(['when', 'distance', 'level']);
     ['browseQuickShade', 'browseWater', 'browseChairlifts', 'browseMultiDay', 'brMatchSeg'].forEach(id => {
       expect(filters.querySelector('#' + id)).not.toBeNull();
     });
@@ -452,13 +452,35 @@ describe('Browse filter UI', () => {
     expect(window.location.search).toContain('distance=u5');
   });
 
-  test('Good now is on by default and switches the out-of-season walks back in', () => {
+  // Owner, 7 Dec 2026: "Good now" became When, so a walk can be planned for
+  // another month: now by default, any coming month, or any time.
+  test('When is now by default, plans another month, or shows any time', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
-    const chip = window.document.getElementById('browseSeasonChip');
-    expect(chip.getAttribute('aria-pressed')).toBe('true');
-    chip.click();
-    expect(chip.getAttribute('aria-pressed')).toBe('false');
+    const doc = window.document;
+    const chip = () => doc.querySelector('[data-chip-menu="when"] .browse-chip');
+    expect(chip().getAttribute('aria-pressed')).toBe('false');
+    expect(chip().textContent.trim()).toBe('When: Now');
+    const options = [...doc.querySelectorAll('[data-chip-menu="when"] [data-chip-value]')];
+    expect(options).toHaveLength(13);
+    const next = String(new Date().getMonth() + 2 > 12 ? 1 : new Date().getMonth() + 2);
+    doc.querySelector(`[data-chip-menu="when"] [data-chip-value="${next}"]`).click();
+    expect(window.location.search).toContain('month=' + next);
+    expect(chip().getAttribute('aria-pressed')).toBe('true');
+    expect(chip().textContent.trim()).toMatch(/^In /);
+    doc.querySelector('[data-chip-menu="when"] [data-chip-value="all"]').click();
     expect(window.location.search).toContain('season=all');
+    expect(window.location.search).not.toContain('month=');
+    expect(chip().textContent.trim()).toBe('Any time');
+  });
+
+  test('opening Filters closes an open When list', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
+    const doc = window.document;
+    doc.querySelector('[data-chip-menu="when"] .browse-chip').click();
+    expect(doc.querySelector('[data-chip-menu="when"] .browse-chipmenu__list').hidden).toBe(false);
+    doc.getElementById('browseFiltersBtn').click();
+    expect(doc.getElementById('browseFiltersMenu').hidden).toBe(false);
+    expect(doc.querySelector('[data-chip-menu="when"] .browse-chipmenu__list').hidden).toBe(true);
   });
 
   test('selecting a trail opens the persistent comparison tray', () => {

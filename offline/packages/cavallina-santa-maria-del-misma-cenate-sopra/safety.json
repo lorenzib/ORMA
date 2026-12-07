@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cavallina-santa-maria-del-misma-cenate-sopra",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 580,
+    "highestPointM": 837,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 45.716888,
+    "lng": 9.828233,
+    "label": "The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In Cenate Sopra dogs must be on a lead on public ground (police regulation of the Unione Comunale dei Colli).",
+    "Dogs are not allowed in the Valpredina nature reserve, west of this path, even on a lead: stay on path 607.",
+    "The path is steep, with hairpins and a flight of steps, and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when it is wet.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Maria del Misma from Sant’Ambrogio": "Santa Maria del Misma da Sant’Ambrogio",
+    "The little square of Sant’Ambrogio, a hamlet of Cenate Sopra (400 m), with parking near the church, where path 607 starts": "La piazzetta di Sant’Ambrogio, frazione di Cenate Sopra (400 m), con parcheggio nei pressi della chiesa, dove parte il sentiero 607",
+    "In Cenate Sopra dogs must be on a lead on public ground (police regulation of the Unione Comunale dei Colli).": "A Cenate Sopra i cani vanno tenuti al guinzaglio sul suolo pubblico (regolamento di polizia dell’Unione Comunale dei Colli).",
+    "Dogs are not allowed in the Valpredina nature reserve, west of this path, even on a lead: stay on path 607.": "Nella riserva naturale Valpredina, a ovest di questo sentiero, i cani non sono ammessi nemmeno al guinzaglio: resta sul sentiero 607.",
+    "The path is steep, with hairpins and a flight of steps, and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when it is wet.": "Il sentiero è ripido, con tornanti e una scalinata, e in gran parte classificato T2 (sentiero di montagna): vai piano, ancora di più in discesa e con il bagnato."
+  }
+}
