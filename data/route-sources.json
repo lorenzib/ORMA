@@ -6457,6 +6457,30 @@
       "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pas de Sen Pelegrin – Passo Valles",
+      "quote": "Catasto SAT · E658 · PAS DE SEN PELEGRIN · PASSO VALLES · Difficoltà E · Lunghezza 6390 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vallesinella – Rif. “F.F. Tuckett e Q. Sella”",
+      "quote": "Catasto SAT · O317 · VALLESINELLA · RIF. “F.F.TUCKETT e Q. SELLA” · Difficoltà E · Lunghezza 4290 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sentiero della Corna Rossa: Vallesinella – Rif. Grostè “Giorgio Graffer”",
+      "quote": "Catasto SAT · O382 · SENTIERO DELLA CORNA ROSSA · VALLESINELLA · RIF. GROSTÉ “GIORGIO GRAFFER” · Difficoltà E · Lunghezza 5230 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T12:00:00.000Z"
     }
   }
 }

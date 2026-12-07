@@ -3576,6 +3576,21 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "name": "Passo Valles from Passo San Pellegrino",
+      "slug": "passo-valles-passo-san-pellegrino",
+      "gloss": "SAT path 658 from Passo San Pellegrino, east over the open pastures under Col Margherita and past Lago Cavia, to Passo Valles under the Pale di San Martino, and back the same way"
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "name": "Rifugio Tuckett from Vallesinella",
+      "slug": "rifugio-tuckett-vallesinella",
+      "gloss": "SAT path 317 from the Vallesinella car park above Madonna di Campiglio, up through the woods past the Rifugio Casinei and over the open slopes to the Rifugio Tuckett e Sella under the Castelletto, in the Brenta Dolomites, and back the same way"
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "name": "Rifugio Graffer (Grostè) from Vallesinella",
+      "slug": "rifugio-graffer-groste-vallesinella",
+      "gloss": "SAT path 382, the Sentiero della Corna Rossa, from the Vallesinella car park above Madonna di Campiglio, past the Malga Vallesinella di Sopra and up through the woods and pastures to the Rifugio Graffer at the Grostè, under the Brenta Dolomites, and back the same way"
     }
   }
 }

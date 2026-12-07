@@ -1499,6 +1499,40 @@
       }
     },
     {
+      "id": "campiglio-sat-vallesinella-groste",
+      "approvedReviewId": "mapillary-campiglio-sat-vallesinella-groste-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/campiglio-sat-vallesinella-groste.jpg",
+        "heroImage": "images/trails/campiglio-sat-vallesinella-groste.jpg",
+        "imageAlt": "A narrow dirt path crosses a sunny mountain meadow with boulders towards a small wooden hut and a bench, with spruce woods all around",
+        "imageCredit": "The path at the Malga Vallesinella di Sopra, about 1.6 km from Vallesinella, on the walk",
+        "imageCreditText": "The path at the Malga Vallesinella di Sopra, about 1.6 km from Vallesinella, on the walk by ursus",
+        "imageCreator": "ursus",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=9116798148333522",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-sat-vallesinella-tuckett",
+      "approvedReviewId": "commons-campiglio-sat-vallesinella-tuckett-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/campiglio-sat-vallesinella-tuckett.jpg",
+        "heroImage": "images/trails/campiglio-sat-vallesinella-tuckett.jpg",
+        "imageAlt": "A stone mountain hut with blue and white shutters and a wooden fence on pale limestone rock, with snowy peaks and green valleys behind under a clear blue sky",
+        "imageCredit": "The Rifugio Tuckett, where the walk turns back",
+        "imageCreditText": "The Rifugio Tuckett, where the walk turns back by Michael 2015",
+        "imageCreator": "Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Tuckett,_2272_m,_2014-07-03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "campiglio-trekking-al-lago-di-nambino",
       "approvedReviewId": "mapillary-campiglio-trekking-al-lago-di-nambino-on-route",
       "approvedAt": "2026-10-28T11:00:00.000Z",
@@ -2957,6 +2991,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marmolada_in_Giugno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-san-pellegrino-passo-valles",
+      "approvedReviewId": "commons-fassa-sat-san-pellegrino-passo-valles-on-route",
+      "approvedAt": "2026-12-07T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-san-pellegrino-passo-valles.jpg",
+        "heroImage": "images/trails/fassa-sat-san-pellegrino-passo-valles.jpg",
+        "imageAlt": "Golden autumn pastures in evening light rise to a rocky ridge, with the pale rock towers of the Pale di San Martino behind under a blue sky with white clouds",
+        "imageCredit": "The Pale di San Martino from the path, about 1.6 km before Passo Valles",
+        "imageCreditText": "The Pale di San Martino from the path, about 1.6 km before Passo Valles by Hans Braam",
+        "imageCreator": "Hans Braam",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dolomites_-_Alta_Via_2,_Stage_05-11_Rifugio_Castiglioni_to_Rifugio_Passo_di_Valles_-_panoramio_(2).jpg",
         "imageSourceType": "licensed-source"
       }
     },
