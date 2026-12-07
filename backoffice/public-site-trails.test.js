@@ -617,10 +617,26 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    // Then 834 and 832 with a forest round from Lavant to the Frauenbach
+    // Then 836 and 834 with three walks from the SAT path register: Passo
+    // Valles from Passo San Pellegrino, and the Rifugio Tuckett and the
+    // Rifugio Graffer at the Grostè from Vallesinella above Madonna di
+    // Campiglio.
+    // Then 839 and 837 with three walks from the Hohe Tauern national-park
+    // region in Carinthia: the Haritzersteig to the Bricciuskapelle and the
+    // Jungfernsprung from Heiligenblut, and the 17-herbs round from Berg im
+    // Drautal.
+    // Then 843 and 841 with four Orobie walks from the CAI Bergamo path
+    // register: the Laghi di Ponteranica, the Passo Branchino, the Rifugio
+    // Gherardi and the Cima di Grem.
+    // Then 844 and 842 with one walk from the SAT path register: Monte
+    // Cucal from Bancoline above the Val di Fiemme.
+    // Then 847 and 845 with three walks from the CAI Bergamo path register:
+    // the Lago Moro from Foppolo, Monte Molinasco from San Pellegrino Terme
+    // and the Piani di Artavaggio from Avolasio.
+    // Then 848 and 846 with a forest round from Lavant to the Frauenbach
     // waterfall at the eastern foot of the Lienz Dolomites.
-    expect(catalogue).toHaveLength(834);
-    expect(currentSiteTrails(catalogue)).toHaveLength(832);
+    expect(catalogue).toHaveLength(848);
+    expect(currentSiteTrails(catalogue)).toHaveLength(846);
   });
 
   test('requires the artwork the public trail page needs',()=>{

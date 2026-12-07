@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heiligenblut-haritzersteig-bricciuskapelle",
+  "distanceKm": 10.4,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1296
+    },
+    {
+      "km": 0.8,
+      "elev": 1432
+    },
+    {
+      "km": 1.6,
+      "elev": 1438
+    },
+    {
+      "km": 2.4,
+      "elev": 1528
+    },
+    {
+      "km": 3.2,
+      "elev": 1604
+    },
+    {
+      "km": 3.9,
+      "elev": 1603
+    },
+    {
+      "km": 4.7,
+      "elev": 1631
+    },
+    {
+      "km": 5.5,
+      "elev": 1632
+    },
+    {
+      "km": 6.3,
+      "elev": 1613
+    },
+    {
+      "km": 7.1,
+      "elev": 1620
+    },
+    {
+      "km": 7.9,
+      "elev": 1559
+    },
+    {
+      "km": 8.7,
+      "elev": 1440
+    },
+    {
+      "km": 9.5,
+      "elev": 1419
+    },
+    {
+      "km": 10.3,
+      "elev": 1306
+    },
+    {
+      "km": 10.4,
+      "elev": 1296
+    }
+  ]
+}
