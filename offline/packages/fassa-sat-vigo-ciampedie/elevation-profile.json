@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-vigo-ciampedie",
+  "distanceKm": 5.5,
+  "ascentM": 578,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1406
+    },
+    {
+      "km": 0.5,
+      "elev": 1478
+    },
+    {
+      "km": 0.9,
+      "elev": 1569
+    },
+    {
+      "km": 1.3,
+      "elev": 1599
+    },
+    {
+      "km": 1.7,
+      "elev": 1753
+    },
+    {
+      "km": 2.1,
+      "elev": 1848
+    },
+    {
+      "km": 2.5,
+      "elev": 1953
+    },
+    {
+      "km": 2.9,
+      "elev": 1977
+    },
+    {
+      "km": 3.3,
+      "elev": 1888
+    },
+    {
+      "km": 3.8,
+      "elev": 1753
+    },
+    {
+      "km": 4.2,
+      "elev": 1599
+    },
+    {
+      "km": 4.6,
+      "elev": 1560
+    },
+    {
+      "km": 5,
+      "elev": 1478
+    },
+    {
+      "km": 5.4,
+      "elev": 1406
+    },
+    {
+      "km": 5.5,
+      "elev": 1406
+    }
+  ]
+}

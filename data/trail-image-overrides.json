@@ -581,6 +581,23 @@
       }
     },
     {
+      "id": "aosta-blanchard-lago-blu",
+      "approvedReviewId": "commons-aosta-blanchard-lago-blu-on-route",
+      "approvedAt": "2026-12-05T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-blanchard-lago-blu.jpg",
+        "heroImage": "images/trails/aosta-blanchard-lago-blu.jpg",
+        "imageAlt": "A turquoise mountain lake with a stony shore and small larches in front, steep rocky slopes and larch woods behind and snowy peaks under a blue sky",
+        "imageCredit": "The Lago Blu in the Val d’Ayas, where the walk turns back",
+        "imageCreditText": "The Lago Blu in the Val d’Ayas, where the walk turns back by Franco56",
+        "imageCreator": "Franco56",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Blu_in_val_d'Ayas.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "aosta-champoluc-cascata-mascognaz",
       "approvedReviewId": "commons-aosta-champoluc-cascata-mascognaz-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -611,6 +628,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Martino_-_Antagnod_(Ayas).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "aosta-place-moulin-prarayer",
+      "approvedReviewId": "commons-aosta-place-moulin-prarayer-on-route",
+      "approvedAt": "2026-12-05T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-place-moulin-prarayer.jpg",
+        "heroImage": "images/trails/aosta-place-moulin-prarayer.jpg",
+        "imageAlt": "Mountain huts on a green meadow at the head of a turquoise lake, with larch woods in front and a stream and slopes behind",
+        "imageCredit": "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back",
+        "imageCreditText": "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back by Francofranco56",
+        "imageCreator": "Francofranco56",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Prarayer.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -1363,6 +1397,23 @@
       }
     },
     {
+      "id": "campiglio-condino-san-lorenzo",
+      "approvedReviewId": "mapillary-campiglio-condino-san-lorenzo-on-route",
+      "approvedAt": "2026-12-06T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-808950028.jpg",
+        "heroImage": "images/trails/trentino-808950028.jpg",
+        "imageAlt": "A path covered in brown autumn leaves curves between low dry-stone walls through a slope of thin trees, grass and pale limestone rocks",
+        "imageCredit": "The path between low stone walls in the woods above the church of San Lorenzo, on the walk",
+        "imageCreditText": "The path between low stone walls in the woods above the church of San Lorenzo, on the walk by zonta72",
+        "imageCreator": "zonta72",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=546369523012591",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio",
       "approvedReviewId": "commons-campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -1512,6 +1563,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=523338610375339",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-vallesinella-malga-brenta-bassa",
+      "approvedReviewId": "mapillary-campiglio-vallesinella-malga-brenta-bassa-on-route",
+      "approvedAt": "2026-12-06T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-51385799.jpg",
+        "heroImage": "images/trails/trentino-51385799.jpg",
+        "imageAlt": "Two white waterfalls drop over a dark rock ledge in a steep spruce forest above a stone hut with gazebos, umbrellas and picnic tables on a gravel path",
+        "imageCredit": "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk",
+        "imageCreditText": "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk by paracetamolo",
+        "imageCreator": "paracetamolo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=496245021731772",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2859,6 +2927,57 @@
       }
     },
     {
+      "id": "fassa-sat-alba-rifugio-contrin",
+      "approvedReviewId": "commons-fassa-sat-alba-rifugio-contrin-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-alba-rifugio-contrin.jpg",
+        "heroImage": "images/trails/fassa-sat-alba-rifugio-contrin.jpg",
+        "imageAlt": "A stone mountain hut with red shutters and a wooden roof, its green sign reading Rifugio Contrin, flags on a line and larches and rock walls behind under a blue sky",
+        "imageCredit": "The Rifugio Contrin, the Alpini hut where the walk turns back",
+        "imageCreditText": "The Rifugio Contrin, the Alpini hut where the walk turns back by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Contrin_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-canazei-passo-sella",
+      "approvedReviewId": "commons-fassa-sat-canazei-passo-sella-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-canazei-passo-sella.jpg",
+        "heroImage": "images/trails/fassa-sat-canazei-passo-sella.jpg",
+        "imageAlt": "A green mountain slope in front of a wide snowy glacier and dark rock peaks, with big white clouds in a blue sky",
+        "imageCredit": "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei",
+        "imageCreditText": "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei by Domthor",
+        "imageCreator": "Domthor",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marmolada_in_Giugno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-vigo-ciampedie",
+      "approvedReviewId": "commons-fassa-sat-vigo-ciampedie-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-vigo-ciampedie.jpg",
+        "heroImage": "images/trails/fassa-sat-vigo-ciampedie.jpg",
+        "imageAlt": "A gravel path across a green meadow with walkers and a dog, a wooden hut and larches, and the pale rock towers of the Catinaccio under a deep blue sky",
+        "imageCredit": "The meadows of Ciampedìe under the Catinaccio, where the walk turns back",
+        "imageCreditText": "The meadows of Ciampedìe under the Catinaccio, where the walk turns back by Adert",
+        "imageCreator": "Adert",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gruppo_del_Catinaccio_-_Ciampedie2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fassa-segreti-di-una-volta",
       "approvedReviewId": "commons-fassa-segreti-di-una-volta-on-route",
       "approvedAt": "2026-10-26T15:00:00.000Z",
@@ -3110,6 +3229,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:38040_Valfloriana,_Province_of_Trento,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-sat-lavaze-pala-di-santa",
+      "approvedReviewId": "commons-fiemme-sat-lavaze-pala-di-santa-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-lavaze-pala-di-santa.jpg",
+        "heroImage": "images/trails/fiemme-sat-lavaze-pala-di-santa.jpg",
+        "imageAlt": "A view from a mountain top down wooded slopes and a rocky crest to a green valley with villages, and long ranges of mountains under white clouds and a blue sky",
+        "imageCredit": "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back",
+        "imageCreditText": "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dalla_pala_di_santa_il_cucal,_e_il_il_cornon,_sullo_sfondo_il_lagorai_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

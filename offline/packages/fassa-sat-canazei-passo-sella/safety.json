@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-canazei-passo-sella",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.6,
+    "ascentM": 742,
+    "highestPointM": 2164,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 19
+  },
+  "trailhead": {
+    "lat": 46.476281,
+    "lng": 11.771043,
+    "label": "The church of San Floriano in the centre of Canazei, where SAT path 655 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4765179,
+      "lng": 11.7698895,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4758247,
+      "lng": 11.7737394,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.477325,
+      "lng": 11.7744814,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4828681,
+      "lng": 11.7788805,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4953991,
+      "lng": 11.7799393,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "This is a long walk, 12.6 km with about 740 m of climb: only for fit dogs used to long mountain days; carry food and plenty of water.",
+    "The meadows of Pradel and the pass are open and sunny, and they are ski slopes in winter: on warm days start early.",
+    "The walk ends at the Passo Sella by the pass road, which is busy in summer: keep your dog on a lead at the hut and the road.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Sella and Rifugio Valentini from Canazei": "Passo Sella e Rifugio Valentini da Canazei",
+    "The church of San Floriano in the centre of Canazei, where SAT path 655 starts": "La chiesa di San Floriano nel centro di Canazei, dove parte il sentiero SAT 655",
+    "This is a long walk, 12.6 km with about 740 m of climb: only for fit dogs used to long mountain days; carry food and plenty of water.": "È un percorso lungo, 12,6 km con circa 740 m di dislivello: solo per cani allenati alle lunghe giornate in montagna; porta cibo e molta acqua.",
+    "The meadows of Pradel and the pass are open and sunny, and they are ski slopes in winter: on warm days start early.": "I prati di Pradel e il passo sono aperti e soleggiati, e d’inverno sono piste da sci: nelle giornate calde parti presto.",
+    "The walk ends at the Passo Sella by the pass road, which is busy in summer: keep your dog on a lead at the hut and the road.": "Il percorso arriva al Passo Sella accanto alla strada del passo, trafficata d’estate: tieni il cane al guinzaglio al rifugio e sulla strada."
+  }
+}

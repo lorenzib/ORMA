@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-alba-rifugio-contrin",
+  "distanceKm": 9.3,
+  "ascentM": 486,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1497
+    },
+    {
+      "km": 0.7,
+      "elev": 1622
+    },
+    {
+      "km": 1.4,
+      "elev": 1748
+    },
+    {
+      "km": 2.1,
+      "elev": 1760
+    },
+    {
+      "km": 2.8,
+      "elev": 1794
+    },
+    {
+      "km": 3.6,
+      "elev": 1825
+    },
+    {
+      "km": 4.2,
+      "elev": 1916
+    },
+    {
+      "km": 4.9,
+      "elev": 1933
+    },
+    {
+      "km": 5.7,
+      "elev": 1842
+    },
+    {
+      "km": 6.4,
+      "elev": 1784
+    },
+    {
+      "km": 7.1,
+      "elev": 1778
+    },
+    {
+      "km": 7.8,
+      "elev": 1739
+    },
+    {
+      "km": 8.5,
+      "elev": 1658
+    },
+    {
+      "km": 9.2,
+      "elev": 1514
+    },
+    {
+      "km": 9.3,
+      "elev": 1497
+    }
+  ]
+}
