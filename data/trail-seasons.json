@@ -3123,6 +3123,20 @@
         }
       }
     },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "highPoint": 1687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1687
+      }
+    },
     "fiemme-sat-lavaze-pala-di-santa": {
       "highPoint": 2388,
       "snow": {
@@ -9256,6 +9270,22 @@
           "url": "https://www.outdooractive.com/it/r/810399072",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "primiero-sat-vallazza-iuribrutto": {
+      "highPoint": 2325,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2325
       }
     },
     "primiero-siror": {

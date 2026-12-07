@@ -617,8 +617,10 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    expect(catalogue).toHaveLength(833);
-    expect(currentSiteTrails(catalogue)).toHaveLength(831);
+    // Then 835 and 833 with two walks from the SAT path register: the Lago
+    // di Iuribrutto from the Malga Vallazza and Monte Cucal from Bancoline.
+    expect(catalogue).toHaveLength(835);
+    expect(currentSiteTrails(catalogue)).toHaveLength(833);
   });
 
   test('requires the artwork the public trail page needs',()=>{

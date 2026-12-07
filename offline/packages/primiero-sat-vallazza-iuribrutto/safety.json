@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-sat-vallazza-iuribrutto",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 505,
+    "highestPointM": 2325,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 7
+  },
+  "trailhead": {
+    "lat": 46.341148,
+    "lng": 11.790445,
+    "label": "The Malga Vallazza agritur on the Passo Valles road, where SAT path 631 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole path is mountain path (T2), steep and stony in places: take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down.",
+    "The slopes are open, with almost no shade: on warm days start early and carry water for your dog.",
+    "In summer cows may graze near the path and the malga: keep your dog on a short lead near the herds and away from calves.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Iuribrutto from Malga Vallazza": "Lago di Iuribrutto da Malga Vallazza",
+    "The Malga Vallazza agritur on the Passo Valles road, where SAT path 631 starts": "L’agritur Malga Vallazza sulla strada di Passo Valles, dove parte il sentiero SAT 631",
+    "The whole path is mountain path (T2), steep and stony in places: take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down.": "Tutto il percorso è sentiero di montagna (T2), ripido e sassoso a tratti: vai piano con cani anziani o non abituati ai sentieri di montagna, e con attenzione in discesa.",
+    "The slopes are open, with almost no shade: on warm days start early and carry water for your dog.": "I pendii sono aperti, quasi senza ombra: nelle giornate calde parti presto e porta acqua per il cane.",
+    "In summer cows may graze near the path and the malga: keep your dog on a short lead near the herds and away from calves.": "D’estate le mucche possono pascolare vicino al sentiero e alla malga: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

@@ -3576,6 +3576,16 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "primiero-sat-vallazza-iuribrutto": {
+      "name": "Lago di Iuribrutto from Malga Vallazza",
+      "slug": "lago-di-iuribrutto-malga-vallazza",
+      "gloss": "SAT path 631 from the Malga Vallazza agritur on the Passo Valles road, up the open slopes of the Paneveggio – Pale di San Martino park, with the Pale di San Martino behind, to the small Lago di Iuribrutto under the Cima di Iuribrutto, and back the same way"
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "name": "Monte Cucal from Bancoline (Passo di Lavazè road)",
+      "slug": "monte-cucal-bancoline",
+      "gloss": "SAT path 503 from Bancoline on the Passo di Lavazè road, up through the spruce and larch woods past the Passo di Pramadiccio to the meadows and the old hut of Monte Cucal, a wooded summit above the Val di Fiemme, and back the same way"
     }
   }
 }

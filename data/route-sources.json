@@ -6457,6 +6457,22 @@
       "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "primiero-sat-vallazza-iuribrutto": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Vallazza – Lago di Iuribrutto/Gereburt",
+      "quote": "Catasto SAT · E631 · MALGA VALLAZZA · LAGO DI IURIBRUTTO · Difficoltà E · Lunghezza 2700 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Bancoline (Strada Provinciale 620) – Monte Cucal",
+      "quote": "Catasto SAT · E503 · BANCOLINE SP 620 · MONTE CUCAL · Difficoltà E · Lunghezza 3310 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T15:00:00.000Z"
     }
   }
 }

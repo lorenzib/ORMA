@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:22:51.950Z",
+  "generatedAt": "2026-12-07T16:11:21.660Z",
   "regions": {
     "dolomites": {
-      "trailCount": 473,
-      "trails": "data/regions/dolomites-trails.js?v=102edf6549d0",
+      "trailCount": 475,
+      "trails": "data/regions/dolomites-trails.js?v=52e09af8fd00",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -478,6 +478,8 @@
         "fassa-sat-vigo-ciampedie": "data/trail-details/fassa-sat-vigo-ciampedie.js?v=2ea9f8caad1d",
         "fiemme-sat-lavaze-pala-di-santa": "data/trail-details/fiemme-sat-lavaze-pala-di-santa.js?v=4eee144f250e",
         "fassa-sat-canazei-passo-sella": "data/trail-details/fassa-sat-canazei-passo-sella.js?v=d8e6d71f6b15",
+        "primiero-sat-vallazza-iuribrutto": "data/trail-details/primiero-sat-vallazza-iuribrutto.js?v=b86228e127d2",
+        "fiemme-sat-bancoline-monte-cucal": "data/trail-details/fiemme-sat-bancoline-monte-cucal.js?v=377f7fcaa15c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1429,6 +1431,8 @@
     "fassa-sat-vigo-ciampedie": "dolomites",
     "fiemme-sat-lavaze-pala-di-santa": "dolomites",
     "fassa-sat-canazei-passo-sella": "dolomites",
+    "primiero-sat-vallazza-iuribrutto": "dolomites",
+    "fiemme-sat-bancoline-monte-cucal": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2624,6 +2628,8 @@
     "fassa-sat-vigo-ciampedie": "ciampedie-vigo-di-fassa",
     "fiemme-sat-lavaze-pala-di-santa": "pala-di-santa-passo-di-lavaze",
     "fassa-sat-canazei-passo-sella": "passo-sella-rifugio-valentini-canazei",
+    "primiero-sat-vallazza-iuribrutto": "lago-di-iuribrutto-malga-vallazza",
+    "fiemme-sat-bancoline-monte-cucal": "monte-cucal-bancoline",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3459,6 +3465,8 @@
     "ciampedie-vigo-di-fassa": "fassa-sat-vigo-ciampedie",
     "pala-di-santa-passo-di-lavaze": "fiemme-sat-lavaze-pala-di-santa",
     "passo-sella-rifugio-valentini-canazei": "fassa-sat-canazei-passo-sella",
+    "lago-di-iuribrutto-malga-vallazza": "primiero-sat-vallazza-iuribrutto",
+    "monte-cucal-bancoline": "fiemme-sat-bancoline-monte-cucal",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

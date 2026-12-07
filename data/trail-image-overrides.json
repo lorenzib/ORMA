@@ -3233,6 +3233,23 @@
       }
     },
     {
+      "id": "fiemme-sat-bancoline-monte-cucal",
+      "approvedReviewId": "commons-fiemme-sat-bancoline-monte-cucal-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "heroImage": "images/trails/fiemme-sat-bancoline-monte-cucal.jpg",
+        "imageAlt": "A low ruined stone wall in a green meadow among tall larches and spruces, with piles of branches on the grass",
+        "imageCredit": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk",
+        "imageCreditText": "The ruin of the old Cucal hut in the larch meadow below the top of Monte Cucal, on the walk by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ex_baito_del_cucal_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fiemme-sat-lavaze-pala-di-santa",
       "approvedReviewId": "commons-fiemme-sat-lavaze-pala-di-santa-on-route",
       "approvedAt": "2026-12-06T12:00:00.000Z",
@@ -9916,6 +9933,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=478044334140139",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "primiero-sat-vallazza-iuribrutto",
+      "approvedReviewId": "commons-primiero-sat-vallazza-iuribrutto-on-route",
+      "approvedAt": "2026-12-07T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-sat-vallazza-iuribrutto.jpg",
+        "heroImage": "images/trails/primiero-sat-vallazza-iuribrutto.jpg",
+        "imageAlt": "A rocky autumn slope with red and green alpenrose and a few larches, a road winding through the valley below, and the grey rock towers of the Pale di San Martino under white clouds",
+        "imageCredit": "Cima Venegia and the Pale di San Martino from the path, about 1.3 km from the Malga Vallazza",
+        "imageCreditText": "Cima Venegia and the Pale di San Martino from the path, about 1.3 km from the Malga Vallazza by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cima_venegia_con_dietro_il_gruppo_delle_pale_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
