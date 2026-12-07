@@ -617,12 +617,16 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    // Then 836 and 834 with three walks from the Hohe Tauern national-park
+    // Then 836 and 834 with three walks from the SAT path register: Passo
+    // Valles from Passo San Pellegrino, and the Rifugio Tuckett and the
+    // Rifugio Graffer at the Grostè from Vallesinella above Madonna di
+    // Campiglio.
+    // Then 839 and 837 with three walks from the Hohe Tauern national-park
     // region in Carinthia: the Haritzersteig to the Bricciuskapelle and the
     // Jungfernsprung from Heiligenblut, and the 17-herbs round from Berg im
     // Drautal.
-    expect(catalogue).toHaveLength(836);
-    expect(currentSiteTrails(catalogue)).toHaveLength(834);
+    expect(catalogue).toHaveLength(839);
+    expect(currentSiteTrails(catalogue)).toHaveLength(837);
   });
 
   test('requires the artwork the public trail page needs',()=>{
