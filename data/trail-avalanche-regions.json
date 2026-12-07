@@ -1742,6 +1742,13 @@
       ],
       "highPoint": 2524
     },
+    "orobie-baita-camplano-colle-zambla": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1720
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "regions": [
         "IT-25-BG-01",
@@ -2505,6 +2512,13 @@
       ],
       "highPoint": 1340
     },
+    "osttirol-karlsbader-huette-normalweg": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 2173
+    },
     "osttirol-kinder-naturerlebnispfad-kals-ag": {
       "regions": [
         "AT-07-26",
@@ -2572,6 +2586,13 @@
         "AT-07-29-02"
       ],
       "highPoint": 868
+    },
+    "osttirol-waldpfad-lavant": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 740
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "regions": [

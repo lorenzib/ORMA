@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-baita-camplano-colle-zambla",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 600,
+    "highestPointM": 1720,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.887097,
+    "lng": 9.797743,
+    "label": "The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths.",
+    "Most of the walk is graded T2 (mountain path), stony in the wood and narrow in places on the slope above the Parina stream: take it slowly and keep your dog close.",
+    "It is a long walk, 13 km there and back: plan about 3 h 40 of walking, and turn back at the Baita di Monte di Zambla with old or untrained dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baita Camplano from the Colle di Zambla": "Baita Camplano dal Colle di Zambla",
+    "The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts": "Il piccolo parcheggio al Colle di Zambla (1.264 m), sulla strada tra Oltre il Colle e Oneta, dove parte il sentiero 238",
+    "Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths.": "Oltre il Colle chiede i cani al guinzaglio di non più di 3 m, oppure con la museruola, sul suolo pubblico, che comprende strade rurali e sentieri.",
+    "Most of the walk is graded T2 (mountain path), stony in the wood and narrow in places on the slope above the Parina stream: take it slowly and keep your dog close.": "Gran parte del percorso è classificata T2 (sentiero di montagna), sassoso nel bosco e stretto a tratti sul versante sopra il torrente Parina: vai piano e tieni il cane vicino.",
+    "It is a long walk, 13 km there and back: plan about 3 h 40 of walking, and turn back at the Baita di Monte di Zambla with old or untrained dogs.": "È un percorso lungo, 13 km andata e ritorno: calcola circa 3 h 40 di cammino, e torna indietro alla Baita di Monte di Zambla con cani anziani o poco allenati."
+  }
+}
