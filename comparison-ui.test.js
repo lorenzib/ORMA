@@ -22,19 +22,21 @@ describe('Trail comparison journey', () => {
 
   test('comparison includes every decision row and an explicit unknown state', () => {
     [
-      'Dog match', 'Reasons & cautions', 'Distance', 'Elevation',
-      'Expected time', 'Terrain', 'Exposure', 'Shade', 'Heat', 'Water',
-      'Surface hazards', 'Dog restrictions', 'Verification',
+      'Match for {name}', 'Reasons & cautions', 'Distance', 'Climb',
+      'Time', 'Steepness', 'Exposure', 'Shade', 'Heat', 'Water',
+      'Surface hazards', 'Dog rules', 'Verification',
     ].forEach(label => expect(controller).toContain(label));
     expect(page).toContain('.compare-cell--unknown');
     // The intro names the word the unknown cells actually show ("Not listed").
-    expect(page).toContain('Where a row says “Not listed”, ORMA doesn’t have that fact yet');
+    expect(page).toContain('“Not listed” means ORMA does not have that fact yet');
+    // The row label already says what is missing; the cell says only "Not listed".
+    expect(source('comparison-model.js')).toContain("cell(tx('Not listed'), 'unknown')");
   });
 
-  test('a reader with no dog sees a general comparison, not "Compared for Medium dog"', () => {
+  test('a reader with no dog sees a match for a medium dog, not "for Medium dog"', () => {
     expect(controller).toContain("name:tx('Medium dog'), general:true");
     expect(controller).toContain('activeProfile.name && !activeProfile.general');
-    expect(controller).toContain("tx('General comparison: no dog added')");
+    expect(controller).toContain("tx('Match for a medium dog')");
   });
 
   test('uses the same wide responsive canvas as Collections', () => {

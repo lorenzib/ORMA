@@ -52,7 +52,14 @@ describe('primary section page headers', () => {
     expect(css).toMatch(/\.section-page-head h1\s*\{[^}]*font-size:var\(--text-title\);/s);
   });
 
-  test.each(['collections.html', 'safety-guide.html', 'journal.html'])('%s follows the Browse trails horizontal canvas', file => {
+  // Pages you read rather than scan sit in one centred column (7 Dec 2026).
+  test('journal.html uses the narrow reading column for its title and content', () => {
+    document.body.innerHTML = fs.readFileSync(path.join(__dirname, 'journal.html'), 'utf8');
+    expect(document.querySelector('.section-page-head').classList.contains('page-narrow')).toBe(true);
+    expect(document.querySelector('.section-page-wrap').classList.contains('page-narrow')).toBe(true);
+  });
+
+  test.each(['collections.html', 'safety-guide.html'])('%s follows the Browse trails horizontal canvas', file => {
     document.body.innerHTML = fs.readFileSync(path.join(__dirname, file), 'utf8');
 
     expect(document.querySelector('.section-page-head').classList.contains('browse-canvas-head')).toBe(true);

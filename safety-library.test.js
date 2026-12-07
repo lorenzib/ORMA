@@ -29,8 +29,9 @@ describe('Safety library', () => {
 
   test('keeps the safety header aligned with the shared page-header scale', () => {
     expect(document.querySelector('.sg-hero').classList.contains('section-page-head')).toBe(true);
-    expect(document.querySelector('.sg-hero-copy').textContent.length).toBeGreaterThan(300);
-    expect(document.querySelector('.sg-hero-copy').textContent).toContain('recognise early warning signs');
+    // One line under the title (7 Dec 2026), not a paragraph.
+    expect(document.querySelector('.sg-hero-copy').textContent.length).toBeLessThan(140);
+    expect(document.querySelector('.sg-hero-copy').textContent).toContain('before you leave');
     // A readable line length rather than a paragraph running edge to edge.
     expect(html).toMatch(/\.sg-hero-copy\{[^}]*width:100%;[^}]*max-width:none/s);
     expect(html).not.toContain('ORMA mountain guidance');
