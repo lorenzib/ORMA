@@ -103,7 +103,7 @@
 
 
   // The engine's own verdict in the words every other ORMA page uses
-  // ("Strong option", "Good with care", "Low match"). The cards and the map
+  // (match-verdict.js owns them). The cards and the map
   // used to say "Low risk / Higher risk" from safetyLevel: a second
   // vocabulary on a page whose colours already meant the match.
   function verdictOf(trail){
