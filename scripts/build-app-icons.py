@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draw every ORMA app icon from one clean source: the 4096 paw cut-out
-(images/brand/merch/orma-paw-4096.png), its pad drawn as a mountain in the
-site's colours (scripts/paw_mountain.py), on the flat logo green.
+(images/brand/merch/orma-paw-4096.png), redrawn as a warm-grey paw on a green
+paw-shaped back (scripts/paw_mountain.py), on the flat logo green.
 
 The old source, images/brand/orma-icon-2048.png, is a rounded tile with a
 transparent margin and JPEG noise in its green; icons cut from it showed a
@@ -51,7 +51,7 @@ ROUND_REACH = 0.41            # a circular icon (ic_launcher_round)
 
 
 def load_paw():
-    """The mountain-filled paw, saved as a brand file for other uses."""
+    """The redrawn paw, saved as a brand file for other uses."""
     paw = paw_mountain.mountain_paw(PAW)
     paw.save(PAW_OUT, optimize=True)
     return paw
@@ -100,7 +100,7 @@ def rounded(img, radius_ratio):
 
 def monochrome(layer):
     """Android 13 themed icon: the paw's shape in one colour, with the pale
-    snow and toes more solid than the dark valley, so the mountain still shows."""
+    pad and toes more solid than the green behind them, so the mountain still shows."""
     rgba = np.asarray(layer).astype(np.float32)
     light = rgba[..., :3].mean(axis=2)
     ink = np.clip((light - 60) / 120, 0.5, 1) * (rgba[..., 3] / 255)
