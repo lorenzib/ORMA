@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "imagna-la-passata-brumano",
+  "distanceKm": 7.3,
+  "ascentM": 715,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 919
+    },
+    {
+      "km": 0.6,
+      "elev": 1008
+    },
+    {
+      "km": 1.1,
+      "elev": 1097
+    },
+    {
+      "km": 1.7,
+      "elev": 1134
+    },
+    {
+      "km": 2.2,
+      "elev": 1144
+    },
+    {
+      "km": 2.8,
+      "elev": 1224
+    },
+    {
+      "km": 3.3,
+      "elev": 1195
+    },
+    {
+      "km": 3.9,
+      "elev": 1223
+    },
+    {
+      "km": 4.4,
+      "elev": 1185
+    },
+    {
+      "km": 5,
+      "elev": 1122
+    },
+    {
+      "km": 5.5,
+      "elev": 1129
+    },
+    {
+      "km": 6.1,
+      "elev": 1111
+    },
+    {
+      "km": 6.6,
+      "elev": 1028
+    },
+    {
+      "km": 7.2,
+      "elev": 940
+    },
+    {
+      "km": 7.3,
+      "elev": 919
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cavallina-santa-maria-del-misma-cenate-sopra",
+  "distanceKm": 4.4,
+  "ascentM": 580,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 420
+    },
+    {
+      "km": 0.3,
+      "elev": 478
+    },
+    {
+      "km": 0.7,
+      "elev": 536
+    },
+    {
+      "km": 1,
+      "elev": 610
+    },
+    {
+      "km": 1.4,
+      "elev": 688
+    },
+    {
+      "km": 1.7,
+      "elev": 708
+    },
+    {
+      "km": 2,
+      "elev": 796
+    },
+    {
+      "km": 2.4,
+      "elev": 796
+    },
+    {
+      "km": 2.7,
+      "elev": 748
+    },
+    {
+      "km": 3,
+      "elev": 688
+    },
+    {
+      "km": 3.4,
+      "elev": 640
+    },
+    {
+      "km": 3.7,
+      "elev": 575
+    },
+    {
+      "km": 4.1,
+      "elev": 504
+    },
+    {
+      "km": 4.4,
+      "elev": 420
+    }
+  ]
+}

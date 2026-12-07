@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "imagna-la-passata-brumano",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.5,
+    "ascentM": 715,
+    "highestPointM": 1224,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 45.856061,
+    "lng": 9.498707,
+    "label": "The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is graded T2 (mountain path), narrow and stony or rooty in places in the wood: take it slowly and keep your dog close.",
+    "The path crosses and briefly follows a paved lane used by residents’ cars above Brumano: keep your dog on a short lead there.",
+    "The way out goes down after the Passo La Porta, so there is some climbing on the way back too.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Passata from Brumano": "La Passata da Brumano",
+    "The car park after the cemetery of Brumano, by the fountain (916 m), where path 576 starts": "Il parcheggio dopo il cimitero di Brumano, presso la fontana (916 m), dove parte il sentiero 576",
+    "Most of the walk is graded T2 (mountain path), narrow and stony or rooty in places in the wood: take it slowly and keep your dog close.": "Gran parte del percorso è classificata T2 (sentiero di montagna), stretto e a tratti sassoso o con radici nel bosco: vai piano e tieni il cane vicino.",
+    "The path crosses and briefly follows a paved lane used by residents’ cars above Brumano: keep your dog on a short lead there.": "Il sentiero attraversa e segue per brevi tratti una stradina asfaltata usata dalle auto dei residenti sopra Brumano: lì tieni il cane al guinzaglio corto.",
+    "The way out goes down after the Passo La Porta, so there is some climbing on the way back too.": "All’andata si scende dopo il Passo La Porta, quindi c’è un po’ di salita anche al ritorno."
+  }
+}

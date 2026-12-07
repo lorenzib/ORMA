@@ -639,8 +639,11 @@ describe('the existing-site verification boundary',()=>{
     // register: the Baita Camplano from the Colle di Zambla.
     // Then 850 and 848 with the Karlsbader Hütte from the Dolomitenhütte,
     // in the heart of the Lienz Dolomites.
-    expect(catalogue).toHaveLength(850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(848);
+    // Then 853 and 851 with three walks in the Bergamo Prealps from the CAI
+    // Bergamo path register: La Passata from Brumano, the Roccoli della
+    // Passata from Strozza and Santa Maria del Misma from Sant’Ambrogio.
+    expect(catalogue).toHaveLength(853);
+    expect(currentSiteTrails(catalogue)).toHaveLength(851);
   });
 
   test('requires the artwork the public trail page needs',()=>{
