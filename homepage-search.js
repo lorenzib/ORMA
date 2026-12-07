@@ -881,8 +881,10 @@
     });
     return { path: path, places: places };
   }
-  function routeSvg(route) {
-    var W = 600, H = 380, pad = 46;
+  // `onMap` is the real map's projection ({ W, H, xy }): the marks are drawn
+  // in its pixels over its own route line, so no drawn line or contours.
+  function routeSvg(route, onMap) {
+    var W = onMap ? onMap.W : 600, H = onMap ? onMap.H : 380, pad = 46;
     var lats = route.path.map(function (p) { return p[0]; }).concat(route.places.map(function (p) { return p.at[0]; }));
     var lngs = route.path.map(function (p) { return p[1]; }).concat(route.places.map(function (p) { return p.at[1]; }));
     var minLat = Math.min.apply(null, lats), maxLat = Math.max.apply(null, lats);
@@ -891,7 +893,7 @@
     var spanX = Math.max((maxLng - minLng) * k, 1e-6), spanY = Math.max(maxLat - minLat, 1e-6);
     var scale = Math.min((W - pad * 2) / spanX, (H - pad * 2) / spanY);
     var ox = (W - spanX * scale) / 2, oy = (H - spanY * scale) / 2;
-    var xy = function (p) { return [ox + (p[1] - minLng) * k * scale, oy + (maxLat - p[0]) * scale]; };
+    var xy = onMap ? onMap.xy : function (p) { return [ox + (p[1] - minLng) * k * scale, oy + (maxLat - p[0]) * scale]; };
     var d = route.path.map(function (p, i) { var q = xy(p); return (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join('');
     var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
     var colour = { ok: c.good || '#4A7856', cost: c.poor || '#9C3A25', '': '#27352B' };
@@ -902,8 +904,9 @@
     var boxes = [], dots = [];
     var placed = route.places.map(function (p) {
       var q = xy(p.at);
-      var left = q[0] > W * 0.6;
       var w = Math.min(230, 16 + p.label.length * 7.4);
+      // On the side with room, so a label near the edge never covers its dot.
+      var left = q[0] - 16 - w >= 4 && (q[0] > W * 0.6 || q[0] + 16 + w > W - 4);
       var bx = left ? q[0] - 16 - w : q[0] + 16;
       bx = Math.max(4, Math.min(W - w - 4, bx));
       var cx = q[0], cy = q[1];
@@ -938,11 +941,89 @@
       var y = 30 + i * 55;
       return '<path d="M-10 ' + y + ' C150 ' + (y - 24) + ' 260 ' + (y + 26) + ' 380 ' + (y - 6) + ' S560 ' + (y - 30) + ' 620 ' + (y - 8) + '"/>';
     }).join('');
-    return '<svg class="hp-route-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + esc(tx('The walk’s route with the places that change its score')) + '">' +
-      '<g fill="none" stroke="#C9D4BE" stroke-width="1.2">' + contours + '</g>' +
-      '<path d="' + d + '" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>' +
-      '<path d="' + d + '" fill="none" stroke="#9C3A25" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>' +
+    return '<svg class="hp-route-svg" viewBox="0 0 ' + Math.round(W) + ' ' + Math.round(H) + '" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + esc(tx('The walk’s route with the places that change its score')) + '">' +
+      (onMap ? '' :
+        '<g fill="none" stroke="#C9D4BE" stroke-width="1.2">' + contours + '</g>' +
+        '<path d="' + d + '" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>' +
+        '<path d="' + d + '" fill="none" stroke="#9C3A25" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>') +
       marks + '</svg>';
+  }
+  // The route on a real map (owner, 6 Dec: the drawn background was "not
+  // accurate, just a sketch"): the trail page's base, marked network and
+  // contours, and its walk line in the walk's fit colour (explore-map.js).
+  // The marks are drawn again in the map's own pixels so they sit on the
+  // line. The drawing above stays until the map is ready, and if it fails.
+  // The map is a picture: the card is the link. It is kept when a dog switch
+  // re-renders the card, so only the colour and the marks change.
+  var routeMap = null;
+  var routeShown = null;
+  function routeColour(verdict) {
+    var style = window.ORMAMapStyle;
+    var fit = verdict && style && typeof style.fitForCategory === 'function' ? style.fitForCategory(verdict.category) : '';
+    if (fit && style.MATCH_COLOURS && style.MATCH_COLOURS[fit]) return style.MATCH_COLOURS[fit];
+    return '#9C3A25';
+  }
+  function drawRouteMarks() {
+    var shown = routeShown;
+    var map = routeMap && routeMap.map;
+    if (!shown || !map || !routeMap.ready) return;
+    var box = map.getContainer();
+    var host = box.parentNode && box.parentNode.querySelector('.hp-route-overlay');
+    if (!host || !box.clientWidth || !box.clientHeight) return;
+    host.innerHTML = routeSvg(shown.route, {
+      W: box.clientWidth, H: box.clientHeight,
+      xy: function (p) { var q = map.project([Number(p[1]), Number(p[0])]); return [q.x, q.y]; },
+    });
+    box.parentNode.classList.add('hp-route-map--real');
+  }
+  function syncRouteMap() {
+    var shown = routeShown;
+    var map = routeMap && routeMap.map;
+    if (!shown || !map || !routeMap.ready) return;
+    var explore = window.ORMAExploreMap;
+    explore.setSelected(map, shown.t, { routeColor: shown.colour, fit: false });
+    if (routeMap.id !== String(shown.t.id)) {
+      var bounds = new window.maplibregl.LngLatBounds();
+      shown.route.path.concat(shown.route.places.map(function (p) { return p.at; }))
+        .forEach(function (p) { bounds.extend([Number(p[1]), Number(p[0])]); });
+      map.fitBounds(bounds, { padding: 46, maxZoom: 16, duration: 0 });
+      routeMap.id = String(shown.t.id);
+    }
+    drawRouteMarks();
+  }
+  function mountRouteMap() {
+    var slot = document.getElementById('hpRouteMap');
+    var shown = routeShown;
+    if (!slot) return;
+    // A dog switch: the same map moves into the new card.
+    if (routeMap && routeMap.map) {
+      var old = routeMap.map.getContainer();
+      slot.parentNode.replaceChild(old, slot);
+      old.id = 'hpRouteMap';
+      routeMap.map.resize();
+      syncRouteMap();
+      return;
+    }
+    var explore = window.ORMAExploreMap;
+    var runtime = window.DoloPawsMapRuntime;
+    if (!shown || !explore || !runtime) return;
+    routeMap = { map: null, ready: false, id: '' };
+    var mine = routeMap;
+    runtime.whenVisible(slot, function () {
+      var box = document.getElementById('hpRouteMap');
+      if (routeMap !== mine || !box || !window.maplibregl) return null;
+      var map = new window.maplibregl.Map(explore.mapOptions({ container: box, interactive: false }));
+      mine.map = map;
+      map.on('load', function () {
+        Promise.resolve(explore.setupBase(map)).then(function (beforeIds) {
+          explore.addTrailLayers(map, beforeIds, { colour: '#9AA19C' });
+          mine.ready = true;
+          syncRouteMap();
+        }).catch(function () {});
+      });
+      map.on('resize', drawRouteMarks);
+      return map;
+    }, { rootMargin: '400px 0px' });
   }
   var routeWalkCache = null;
   function routeWalk() {
@@ -975,6 +1056,7 @@
     });
     if (!walk) return '';
     var route = routePlaces(walk.t, walk.rows);
+    routeShown = route ? { t: walk.t, route: route, colour: routeColour(walk.verdict) } : null;
     var title = state.dog === 'custom' && state.custom
       ? tx('How a walk fits {name}', { name: state.custom.meta.name })
       : tx('How a walk fits your dog');
@@ -996,7 +1078,8 @@
       '<p class="hp-route-lede">' + esc(tx('Pick a dog: the same walk scores differently. The marks show where things happen on the route.')) + '</p>' +
       '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Score it for')) + '"><span>' + esc(tx('Score it for')) + '</span>' + dogs + '</div>' +
       '<div class="hp-preview-card hp-route-card">' +
-        '<a class="hp-preview-map hp-route-map" href="' + esc(trailHref(walk.t)) + '">' + (route ? routeSvg(route) : '') + '</a>' +
+        '<a class="hp-preview-map hp-route-map" href="' + esc(trailHref(walk.t)) + '">' +
+          (route ? '<span class="hp-route-basemap" id="hpRouteMap"></span><span class="hp-route-overlay">' + routeSvg(route) + '</span>' : '') + '</a>' +
         (route ? '<ul class="hp-route-key">' + route.places.map(function (p) {
           return '<li class="hp-route-key--' + esc(p.tone || 'plain') + '"><i>' + (p.kind === 'start' ? 'S' : p.tone === 'cost' ? '\u2212' : p.tone === 'ok' ? '+' : '\u25B2') + '</i>' + esc(p.label) + '</li>';
         }).join('') + '</ul>' : '') +
@@ -1051,6 +1134,7 @@
       // Ideas, then the preview. White is only for what can be tapped: the
       // tiles and the preview card. Headings sit on the page.
       el.content.innerHTML = ideasHtml + previewHtml(feat);
+      mountRouteMap();
     }
   }
 
@@ -1435,6 +1519,7 @@
         var section = document.getElementById('hpRoute');
         if (section) {
           section.outerHTML = previewHtml(featured(weeklyCollection()));
+          mountRouteMap();
           var again = document.querySelector('#hpRoute [data-dog="' + routeDog + '"]');
           if (again) again.focus({ preventScroll: true });
         }

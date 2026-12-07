@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-condino-san-lorenzo",
+  "distanceKm": 4.1,
+  "ascentM": 223,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 419
+    },
+    {
+      "km": 0.3,
+      "elev": 417
+    },
+    {
+      "km": 0.6,
+      "elev": 461
+    },
+    {
+      "km": 0.9,
+      "elev": 506
+    },
+    {
+      "km": 1.3,
+      "elev": 504
+    },
+    {
+      "km": 1.6,
+      "elev": 578
+    },
+    {
+      "km": 1.9,
+      "elev": 494
+    },
+    {
+      "km": 2.2,
+      "elev": 461
+    },
+    {
+      "km": 2.5,
+      "elev": 474
+    },
+    {
+      "km": 2.8,
+      "elev": 439
+    },
+    {
+      "km": 3.1,
+      "elev": 428
+    },
+    {
+      "km": 3.4,
+      "elev": 422
+    },
+    {
+      "km": 3.7,
+      "elev": 419
+    },
+    {
+      "km": 4,
+      "elev": 417
+    },
+    {
+      "km": 4.1,
+      "elev": 419
+    }
+  ]
+}

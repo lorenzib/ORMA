@@ -857,24 +857,6 @@
       ],
       "highPoint": 1547
     },
-    "fassa-sat-alba-rifugio-contrin": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1933
-    },
-    "fassa-sat-canazei-passo-sella": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 2164
-    },
-    "fassa-sat-vigo-ciampedie": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1977
-    },
     "fassa-segreti-di-una-volta": {
       "regions": [
         "IT-32-TN-16"
@@ -966,12 +948,6 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1999
-    },
-    "fiemme-sat-lavaze-pala-di-santa": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 2388
     },
     "fiemme-scalata-alle-malghette": {
       "regions": [
