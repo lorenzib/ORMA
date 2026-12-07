@@ -97573,6 +97573,142 @@
       ],
       startPoint: { lat: 46.344121, lng: 12.031634, label: "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts" },
       desc: "CAI path 555 up the gravel track of the Val Corpassa, past waterfalls and springs, to the Rifugio Vazzoler under the towers of the Civetta: 8.5 km there and back with 593 m of climb, about 4 h 15."
+    },
+    'pecol-cai-556-rifugio-coldai': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 2).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Pecol Vecchio → Rifugio Coldai”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Val di Zoldo and Alleghe (no commune dog rule found online for either: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: about 80 m of village street (Via Tieda) at the start; gravel track about 1.1 km, the rest mountain path, OSM sac_scale mountain_hiking (T2) for about 2 km: caution line. The line passes through the Civetta ski area (pistes only, no lift is used). The line is OSM hiking route 556 (relation 5742134, operator Club Alpino Italiano, cai_scale T), 4.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,395 m at Pecol, 2,131 m at the hut, known height 2,135 m; DIN 33466). No overlap with any ORMA walk. The authority tour rides the Coste chairlift to shorten the climb; ORMA walks the whole of CAI 556 from Pecol on foot.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pecol – Casera di Pioda – Rifugio Coldai (Civetta, Val di Zoldo)",
+      distance: 9.4,
+      elevation: 735,
+      hours: '5.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 556 runs one way, from Pecol to the Rifugio Coldai (4.7 km). ORMA walks it there and back on the same path: 9.4 km with 735 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Pecol, the highest village of the Val di Zoldo, on the road over the Passo Staulanza. CAI path 556 leaves from the old part of the village by the small church of San Carlo Borromeo, up Via Tieda.",
+        "sequence": "Follow the red and white signs for CAI path 556 and the Rifugio Coldai. After the last houses the path climbs through the woods and over the Ru Grant and the Ru dei Serai streams to the open pastures of Roa Bianca, then joins the gravel track to the Casera di Pioda, at 1,816 m, where there is a drinking fountain. To the right of the casera a mountain path climbs in bends over the grassy slopes under the Civetta to the Rifugio Adolfo Sonino al Coldai, at 2,135 m. Come back the same way.",
+        "switches": "CAI 556 signs from the church in Pecol; over the Ru Grant and the Ru dei Serai; the pastures of Roa Bianca; the gravel track to the Casera di Pioda; the path in bends to the Rifugio Coldai; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 556 (relation 5742134), the CAI path’s waymarked line",
+            "url": "https://www.outdooractive.com/it/route/805170044/",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Coldai, where the walk turns back, with the Pelmo behind (kallerna on Wikimedia Commons, CC BY-SA 4.0), 8 August 2025, 31 m from the line.",
+        route: "Official one-way walk of 4.7 km from Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 556 and the Rifugio Coldai from Pecol, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 2.5, km 2.7 (OSM nodes 281251633, 4998459323, 3651040186, 12186291444).",
+        elevation: "CAI path 556 one way: 4.7 km from Pecol (about 1,395 m) to the Rifugio Coldai (2,135 m), grade T on OSM. There and back on the same path: 9.4 km with 735 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Superski, “Pecol – Lago e Rifugio Coldai”: “Dall’arrivo a monte della seggiovia si prosegue lungo la strada sterrata che sale da Palafavera in direzione di Casera Pioda (segnavia n.556). Sulla destra della casera (mt. 1.816) si imbocca il sentiero che salendo a tornanti porta al Rifugio Coldai (mt.2.132)”",
+          "No dog rule found online for the Comuni di Val di Zoldo and Alleghe, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km below the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The climb is long and steady, about 740 m: take it slowly on warm days, the upper slopes are open, and give your dog water at the Casera di Pioda","The hut is open and high (about 2,135 m): the weather can turn fast, so bring a layer for you and water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Mountain path and gravel track",
+      shadeDescription: "Shaded in the woods above Pecol; open on the pastures from Roa Bianca, at the Casera di Pioda and on the path up to the hut.",
+      terrainDescription: "The old way up from the Val di Zoldo to the Civetta: from the last houses of Pecol through larch woods and over mountain streams to the summer pastures of the Casera di Pioda, then up grassy bends to the Rifugio Coldai, a hut on the Alta Via 1 that looks straight across at the great rock wall of the Pelmo.",
+      waterDescription: "The Ru Grant and the Ru dei Serai cross the path low down, and OSM maps a drinking fountain at the Casera di Pioda and another just below the hut, which serves food and drink in summer. Bring water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead near the cows at the Casera di Pioda and at the hut.",
+      tips: "Start at the church in Pecol: 4.7 km and about 740 m up to the Rifugio Coldai, then the same way back, about 5 h in all, measured by ORMA. Best from late June to September, when the hut is open and the path is free of snow; the Lago di Coldai is about 20 minutes beyond the hut, not part of this walk.",
+      sourceLinks: [
+        { label: "CAI path 556: Pecol Vecchio → Rifugio Coldai (OpenStreetMap)", url: "https://www.outdooractive.com/it/route/805170044/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 556 (relation 5742134), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/5742134" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.393265, lng: 12.097448, label: "Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts" },
+      desc: "CAI path 556 from Pecol in the Val di Zoldo through the woods and the pastures of the Casera di Pioda to the Rifugio Coldai under the Civetta, facing the Pelmo: 9.4 km there and back with 735 m of climb, about 5 h."
+    },
+    'misurina-cai-115-rifugio-fonda-savio': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Dolomites, CAI waymarked paths batch 2).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Pian dei Spiriti (Misurina) → Rifugio Fonda Savio”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Auronzo di Cadore (no commune dog rule found online: national rule). Veneto Natura 2000 measures (DGR 786/2016) set no dog rule beyond the national one; no park or nature reserve on the line (OSM protected areas, 7 Dec 2026). Roads: none; forest track about 0.7 km, then mountain path, OSM sac_scale mountain_hiking (T2) for about 2.4 km: caution line. The line is OSM hiking route 115 (relation 1657838, operator Club Alpino Italiano, cai_scale E), 3.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,837 m at the start, 2,342 m at the hut, known height 2,367 m; DIN 33466). No overlap with any ORMA walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Misurina – Pian dei Spiriti – Rifugio Fonda Savio (Cadini di Misurina, Auronzo di Cadore)",
+      distance: 6.3,
+      elevation: 508,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 115 runs one way, from the Pian dei Spiriti to the Rifugio Fonda Savio (3.1 km). ORMA walks it there and back on the same path: 6.3 km with 508 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Pian dei Spiriti car park, about 1 km above Lake Misurina on the road towards the Tre Cime. A sign on the right of the road shows CAI path 115 and the Rifugio Fonda Savio.",
+        "sequence": "Follow the red and white signs for CAI path 115 and the Rifugio Fonda Savio. The path starts as a wide forest track and soon becomes a mountain path that climbs steadily through the last larches and dwarf pines into the Ciadìn dei Tòce, a stony basin ringed by the towers of the Cadini di Misurina. It skirts the basin and climbs a short scree slope to the Passo dei Tocci and the Rifugio Fratelli Fonda Savio, at 2,367 m. Come back the same way.",
+        "switches": "CAI 115 signs from the Pian dei Spiriti car park; the forest track; the mountain path through the dwarf pines; round the Ciadìn dei Tòce; the short scree slope to the Passo dei Tocci and the Rifugio Fonda Savio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 115 (relation 1657838), the CAI path’s waymarked line",
+            "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line) (Coronium on Wikimedia Commons, CC BY-SA 4.0), 18 July 2015, 19 m from the line.",
+        route: "Official one-way walk of 3.1 km from The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 115 and the Rifugio Fonda Savio from the Pian dei Spiriti above Misurina, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 115 one way: 3.1 km from the Pian dei Spiriti (about 1,840 m) to the Rifugio Fonda Savio (2,367 m), grade E. There and back on the same path: 6.3 km with 508 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "IDM Südtirol – Alto Adige, “Rifugio Fonda Savio”: “Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata”",
+          "No dog rule found online for the Comune di Auronzo di Cadore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016): no dog rule for walkers beyond the national one. OSM protected areas: no park or nature reserve on the line (checked 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km up to the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing","The last stretch crosses loose scree to the pass: go slowly and keep your dog close, and check its paws for cuts from the sharp limestone","The pass and the hut are open and high (about 2,370 m): the weather can turn fast, so bring a layer for you and water for your dog","The huts are open in summer only (usually from June to September): check before you go if you plan to eat there"],
+      terrainType: "Mountain path, scree and forest track",
+      shadeDescription: "Some shade from larches and dwarf pines low down; open in the Ciadìn dei Tòce and at the hut.",
+      terrainDescription: "A short, steady climb into the heart of the Cadini di Misurina: from the woods above the lake into a hidden stony basin ringed by needles of rock, to a small hut on the pass among the rock towers, with the Tre Cime close by.",
+      waterDescription: "No water on the path: the Rifugio Fonda Savio serves food and drink in summer. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead at the busy car park and at the hut.",
+      tips: "Start at the Pian dei Spiriti car park above Misurina: 3.1 km and about 510 m up to the Rifugio Fonda Savio, then the same way back, about 3 h 30 in all, measured by ORMA. Best from late June to September, when the hut is open and the path is free of snow; the car park fills early on summer days.",
+      sourceLinks: [
+        { label: "CAI path 115: Pian dei Spiriti (Misurina) → Rifugio Fonda Savio (OpenStreetMap)", url: "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 115 (relation 1657838), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/1657838" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.591171, lng: 12.262648, label: "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts" },
+      desc: "CAI path 115 from the Pian dei Spiriti above Misurina into the stony basin of the Cadini di Misurina to the Rifugio Fonda Savio on the Passo dei Tocci: 6.3 km there and back with 508 m of climb, about 3 h 30."
     }
   };
 

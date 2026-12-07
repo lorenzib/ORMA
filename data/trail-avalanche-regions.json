@@ -1717,6 +1717,12 @@
       ],
       "highPoint": 984
     },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 2289
+    },
     "monterovere-rio-torto": {
       "regions": [
         "IT-32-TN-06",
@@ -2675,6 +2681,12 @@
         "IT-32-TN-06"
       ],
       "highPoint": 1581
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 2130
     },
     "peio-fontanino-malga-palu": {
       "regions": [

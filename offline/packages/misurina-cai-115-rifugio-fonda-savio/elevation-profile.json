@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "misurina-cai-115-rifugio-fonda-savio",
+  "distanceKm": 6.2,
+  "ascentM": 508,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1844
+    },
+    {
+      "km": 0.5,
+      "elev": 1889
+    },
+    {
+      "km": 1,
+      "elev": 1941
+    },
+    {
+      "km": 1.4,
+      "elev": 2087
+    },
+    {
+      "km": 1.9,
+      "elev": 2078
+    },
+    {
+      "km": 2.4,
+      "elev": 2191
+    },
+    {
+      "km": 2.8,
+      "elev": 2289
+    },
+    {
+      "km": 3.3,
+      "elev": 2289
+    },
+    {
+      "km": 3.8,
+      "elev": 2206
+    },
+    {
+      "km": 4.3,
+      "elev": 2107
+    },
+    {
+      "km": 4.7,
+      "elev": 2040
+    },
+    {
+      "km": 5.2,
+      "elev": 1965
+    },
+    {
+      "km": 5.7,
+      "elev": 1896
+    },
+    {
+      "km": 6.2,
+      "elev": 1844
+    }
+  ]
+}
