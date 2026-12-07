@@ -6005,6 +6005,22 @@
         "highPoint": 984
       }
     },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "highPoint": 2289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2289
+      }
+    },
     "monferrato-alfiano-natta-colli-pietrosi": {
       "highPoint": 442,
       "snow": {
@@ -9084,6 +9100,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1581
+      }
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "highPoint": 2130,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2130
       }
     },
     "peio-fontanino-malga-palu": {
