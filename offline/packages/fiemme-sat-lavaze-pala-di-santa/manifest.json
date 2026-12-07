@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "fiemme-sat-lavaze-pala-di-santa",
   "name": "Pala di Santa from the Passo di Lavazè",
-  "version": "2026.12.06-beta.1",
-  "generatedAt": "2026-12-06T20:28:43.093Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T10:18:07.148Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 415499,
@@ -217,7 +217,7 @@
       "label": "Pala di Santa from the Passo di Lavazè routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53991,
-      "sha256": "2bad957b829ee445f5213bdbb50b128821347b18a3f4dcfa81e37f7a169841a6"
+      "sha256": "9d75697fe7e6ba31a9aa7d7c9ee3ceb7b4ac280b6d6b5f0300b56e20491c6e2e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Pala di Santa from the Passo di Lavazè safety information",
       "url": "safety.json",
       "bytes": 3178,
-      "sha256": "22f8789488fd05a0ae40c92769e5638d7acdb669c6e13367df6726e91f1bd181"
+      "sha256": "9091f851babc2c1a9968017ea1cdd0be29c39e7ecc031a10a11eddb6e4abb68b"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "fassa-sat-alba-rifugio-contrin",
-  "generatedAt": "2026-12-06T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-06",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

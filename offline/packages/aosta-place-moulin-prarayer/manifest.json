@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-place-moulin-prarayer",
   "name": "Lago di Place Moulin to Prarayer (Bionaz)",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T20:19:08.935Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T10:14:07.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 437828,
@@ -217,7 +217,7 @@
       "label": "Lago di Place Moulin to Prarayer (Bionaz) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108938,
-      "sha256": "a034b5c5c3faf69cc09f7040b49186a1cc820a9c2999196079e3392a081d67e8"
+      "sha256": "3115bca9b7ffa0c42635de792ef56e82104e72d3a798a8edc719cbd3dcc487fe"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lago di Place Moulin to Prarayer (Bionaz) safety information",
       "url": "safety.json",
       "bytes": 2875,
-      "sha256": "258357e2e021d2e5380555dc64bc37d5785a09cbb04ddbe515471a03ce9db429"
+      "sha256": "3a8bc183d6babdb867816c6efdc9873eee5154b189cb9cb9e18c213287e09420"
     }
   ]
 }

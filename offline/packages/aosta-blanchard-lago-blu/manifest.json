@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-blanchard-lago-blu",
   "name": "Lago Blu from Blanchard (Val d’Ayas)",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T20:48:11.764Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T10:13:27.319Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 456305,
@@ -217,7 +217,7 @@
       "label": "Lago Blu from Blanchard (Val d’Ayas) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 134411,
-      "sha256": "0de1fdd0cd1d066ebd39fd782bbe89cbd9ed640c702f21fa9249c18b99e23598"
+      "sha256": "5c044d7f4ee6bfc6f0b28fa436783663d3f4a1949ffed97dc5bb9813e22ee5cd"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lago Blu from Blanchard (Val d’Ayas) safety information",
       "url": "safety.json",
       "bytes": 3113,
-      "sha256": "47c9da74bfd3f473da2b1d26e7733c1eeebd0fa25687eaf03d1b6427735d64bc"
+      "sha256": "3913e8cd2da595f776c18659fa556ad5bc76463ff0a78acec4db57c1e491a45f"
     }
   ]
 }

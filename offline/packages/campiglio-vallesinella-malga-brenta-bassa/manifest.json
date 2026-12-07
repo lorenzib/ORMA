@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "campiglio-vallesinella-malga-brenta-bassa",
   "name": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa",
-  "version": "2026.12.06-beta.1",
-  "generatedAt": "2026-12-06T19:43:40.346Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T10:10:57.188Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 394732,
@@ -217,7 +217,7 @@
       "label": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66668,
-      "sha256": "f20fcf2f80148e35ecaade686c07f15326a1e536f3a9f7df66ac2e04cecd8a5e"
+      "sha256": "2c6fc0ce3d3da150525f96a8b9c2bc453cee519ec88e023ca6785c94d7baa425"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa safety information",
       "url": "safety.json",
       "bytes": 2928,
-      "sha256": "68acd58c6fb01719f71d7eeb5879e04f60f1d44fd28cb6edb2e3b93855677e0c"
+      "sha256": "14c58138a55c5a68caadde31d68853f79fdc7f2f247b8cf0bfa4f8e8746c60a0"
     }
   ]
 }
