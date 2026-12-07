@@ -114,6 +114,12 @@ describe('the app Explore screen', () => {
   });
 });
 
+describe('My walks in the app', () => {
+  test('has no website footer (owner, 7 Dec)', () => {
+    expect(read('app-shell.css')).toContain('html.orma-app body:has(#jnTitle) .site-footer{display:none !important;}');
+  });
+});
+
 describe('the app Trails screen', () => {
   test('is the website page itself: nothing is moved or restyled', () => {
     document.body.innerHTML = '<nav class="topnav"></nav>'
