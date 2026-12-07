@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-laghi-ponteranica-piani-avaro",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 410,
+    "highestPointM": 2105,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.006182,
+    "lng": 9.597978,
+    "label": "The Piani dell’Avaro above Cusio, by the Rifugio albergo Monte Avaro (1,702 m), where path 109 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.",
+    "There is no shade at all: on warm days start early and carry water for your dog.",
+    "In summer cows may graze on the Piani dell’Avaro: keep your dog on a short lead near the herds and away from calves.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Laghi di Ponteranica from the Piani dell’Avaro": "Laghi di Ponteranica dai Piani dell’Avaro",
+    "The Piani dell’Avaro above Cusio, by the Rifugio albergo Monte Avaro (1,702 m), where path 109 starts": "I Piani dell’Avaro sopra Cusio, presso il Rifugio albergo Monte Avaro (1.702 m), dove parte il sentiero 109",
+    "Most of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths.": "Gran parte del percorso è sentiero di montagna (T2): sassoso e ripido a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "There is no shade at all: on warm days start early and carry water for your dog.": "Non c’è ombra: nelle giornate calde parti presto e porta acqua per il cane.",
+    "In summer cows may graze on the Piani dell’Avaro: keep your dog on a short lead near the herds and away from calves.": "D’estate ai Piani dell’Avaro possono pascolare le mucche: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

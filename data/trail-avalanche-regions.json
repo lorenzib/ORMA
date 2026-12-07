@@ -993,12 +993,6 @@
       ],
       "highPoint": 1999
     },
-    "fiemme-sat-bancoline-monte-cucal": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 1687
-    },
     "fiemme-sat-lavaze-pala-di-santa": {
       "regions": [
         "IT-32-TN-09"
@@ -2765,12 +2759,6 @@
         "IT-32-TN-13"
       ],
       "highPoint": 1628
-    },
-    "primiero-sat-vallazza-iuribrutto": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 2325
     },
     "primiero-siror": {
       "regions": [
