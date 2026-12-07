@@ -131,6 +131,12 @@ describe('first paint (7 Dec): no website flash before the app scripts run', () 
   });
 });
 
+describe('the website footer in the app', () => {
+  test('is hidden on every page except Settings (owner, 7 Dec)', () => {
+    expect(read('app-shell.css')).toContain('html.orma-app body:not(:has(.acct-wrap)) .site-footer{display:none !important;}');
+  });
+});
+
 describe('the app Trails screen', () => {
   test('is the website page itself: nothing is moved or restyled', () => {
     document.body.innerHTML = '<nav class="topnav"></nav>'
