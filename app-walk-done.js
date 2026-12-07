@@ -196,7 +196,7 @@
           `<p class="app-walk-done-private">${esc(label('hike.suitPrivate', 'Private. It never becomes a public review.'))}</p>` +
           `<div class="app-walk-done-details" hidden>${detailsHtml()}</div>` +
         '</div>' : '') +
-        `<button type="button" class="app-walk-done-photo" data-go="photo"><span aria-hidden="true">📷</span>${esc(tx('Add a photo'))}</button>` +
+        `<button type="button" class="app-walk-done-photo" data-go="photo"><span aria-hidden="true">${window.ORMAIcons ? window.ORMAIcons.line('camera') : ''}</span>${esc(tx('Add a photo'))}</button>` +
         '<p class="app-walk-done-status" role="status" aria-live="polite"></p>' +
       '</div>' +
       '<div class="app-walk-done-foot">' +

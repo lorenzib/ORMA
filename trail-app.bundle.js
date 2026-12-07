@@ -9344,38 +9344,38 @@ function num(value){
 // Built on each popup so the labels follow the page language.
 function poiLabels(){
   return {
-    restaurant: tx('🍽️ Restaurant'),
-    fast_food: tx('🍔 Fast food'),
-    cafe: tx('☕ Café'),
-    bar: tx('🍺 Bar'),
-    pub: tx('🍻 Pub'),
-    biergarten: tx('🍺 Beer garden'),
-    ice_cream: tx('🍦 Ice cream'),
-    bakery: tx('🥐 Bakery'),
-    alpine_hut: tx('🏔️ Mountain hut (rifugio)'),
-    wilderness_hut: tx('🛖 Bivouac'),
-    shelter: tx('⛺ Shelter'),
-    viewpoint: tx('👀 Viewpoint'),
-    attraction: tx('⭐ Attraction'),
-    hotel: tx('🏨 Hotel'),
-    guest_house: tx('🏡 Guest house'),
-    camp_site: tx('🏕️ Campsite'),
-    parking: tx('🅿️ Parking'),
-    bus_stop: tx('🚌 Bus stop'),
-    bus_station: tx('🚌 Bus station'),
-    station: tx('🚉 Station'),
-    drinking_water: tx('🚰 Drinking water'),
-    spring: tx('💧 Spring'),
-    peak: tx('⛰️ Peak'),
-    supermarket: tx('🛒 Supermarket'),
-    pharmacy: tx('💊 Pharmacy'),
-    hospital: tx('🏥 Hospital'),
-    bank: tx('🏦 Bank'),
-    museum: tx('🏛️ Museum'),
-    castle: tx('🏰 Castle'),
-    church: tx('⛪ Church'),
-    chapel: tx('⛪ Chapel'),
-    information: tx('ℹ️ Information'),
+    restaurant: tx('Restaurant'),
+    fast_food: tx('Fast food'),
+    cafe: tx('Café'),
+    bar: tx('Bar'),
+    pub: tx('Pub'),
+    biergarten: tx('Beer garden'),
+    ice_cream: tx('Ice cream'),
+    bakery: tx('Bakery'),
+    alpine_hut: tx('Mountain hut (rifugio)'),
+    wilderness_hut: tx('Bivouac'),
+    shelter: tx('Shelter'),
+    viewpoint: tx('Viewpoint'),
+    attraction: tx('Attraction'),
+    hotel: tx('Hotel'),
+    guest_house: tx('Guest house'),
+    camp_site: tx('Campsite'),
+    parking: tx('Parking'),
+    bus_stop: tx('Bus stop'),
+    bus_station: tx('Bus station'),
+    station: tx('Station'),
+    drinking_water: tx('Drinking water'),
+    spring: tx('Natural Spring'),
+    peak: tx('Peak'),
+    supermarket: tx('Supermarket'),
+    pharmacy: tx('Pharmacy'),
+    hospital: tx('Hospital'),
+    bank: tx('Bank'),
+    museum: tx('Museum'),
+    castle: tx('Castle'),
+    church: tx('Church'),
+    chapel: tx('Chapel'),
+    information: tx('Information'),
   };
 }
 
@@ -9383,9 +9383,9 @@ function poiLabel(props){
   const key = props.subclass || props.class || '';
   const labels = poiLabels();
   if (labels[key]) return labels[key];
-  if (!key) return tx('📍 Place');
+  if (!key) return tx('Place');
   const pretty = String(key).replace(/_/g, ' ');
-  return '📍 ' + pretty.charAt(0).toUpperCase() + pretty.slice(1);
+  return pretty.charAt(0).toUpperCase() + pretty.slice(1);
 }
 
 // OSM data can contain anything, never inject it into popups as raw HTML.
@@ -9400,21 +9400,21 @@ function escHtml(s){
 function buildDetailLines(tags){
   if (!tags) return '';
   let html = '';
-  if (tags.opening_hours) html += `<br>🕐 ${escHtml(tags.opening_hours)}`;
+  if (tags.opening_hours) html += `<br>${escHtml(tags.opening_hours)}`;
   const phone = tags.phone || tags['contact:phone'];
-  if (phone) html += `<br>📞 <a href="tel:${escHtml(String(phone).replace(/\s/g,''))}">${escHtml(phone)}</a>`;
+  if (phone) html += `<br><a href="tel:${escHtml(String(phone).replace(/\s/g,''))}">${escHtml(phone)}</a>`;
   const site = tags.website || tags['contact:website'] || tags.url;
   if (site && /^https?:\/\//.test(site))
-    html += `<br>🔗 <a href="${escHtml(site)}" target="_blank" rel="noopener">${tx('Website')}</a>`;
+    html += `<br><a href="${escHtml(site)}" target="_blank" rel="noopener">${tx('Website')}</a>`;
   if (tags.cuisine)
-    html += `<br>🍴 ${escHtml(String(tags.cuisine).split(';').join(', ').replace(/_/g,' '))}`;
-  if (tags.dog === 'yes') html += `<br>🐕 ${tx('Dogs welcome')}`;
-  else if (tags.dog === 'leashed') html += `<br>🦮 ${tx('Dogs on a lead')}`;
-  else if (tags.dog === 'no') html += `<br>🚫 ${tx('No dogs')}`;
+    html += `<br>${escHtml(String(tags.cuisine).split(';').join(', ').replace(/_/g,' '))}`;
+  if (tags.dog === 'yes') html += `<br>${tx('Dogs welcome')}`;
+  else if (tags.dog === 'leashed') html += `<br>${tx('Dogs on a lead')}`;
+  else if (tags.dog === 'no') html += `<br>${tx('No dogs')}`;
   // e.g. "it:Lago di Braies" → link to Italian Wikipedia article
   if (tags.wikipedia && /^[a-z]{2,3}:./.test(tags.wikipedia)){
     const [lang, ...title] = tags.wikipedia.split(':');
-    html += `<br>📖 <a href="https://${escHtml(lang)}.wikipedia.org/wiki/${encodeURIComponent(title.join(':'))}" target="_blank" rel="noopener">Wikipedia</a>`;
+    html += `<br><a href="https://${escHtml(lang)}.wikipedia.org/wiki/${encodeURIComponent(title.join(':'))}" target="_blank" rel="noopener">Wikipedia</a>`;
   }
   return html;
 }
@@ -9447,7 +9447,7 @@ function makeBasemapPoisClickable(map){
     const lng = coords[0], lat = coords[1];
 
     let baseHtml = `<b>${escHtml(name)}</b><br>${poiLabel(p)}`;
-    if (p.ele) baseHtml += `<br>⛰️ ${escHtml(num(p.ele))} m`;
+    if (p.ele) baseHtml += `<br>${escHtml(num(p.ele))} m`;
 
     // No per-POI source link: an osm.org object page is a mappers' database
     // view, not visitor information, and the map corner already carries the
@@ -12833,7 +12833,7 @@ function initHikeMode(map, trail, options){
   const startBtn = document.createElement('button');
   const hikeLabel = (key, fallback) => {
     const text = window.t ? window.t(key) : fallback;
-    return String(text || fallback).replace(/^\s*🐾\s*/, '');
+    return String(text || fallback);
   };
   const hikeButtonHtml = label => `<svg viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:currentColor;"><path d="M12 18.2c-2.4 0-4.2-1.5-4.2-3.6 0-1.4 1.1-2.5 2.5-2.5.7 0 1.2.3 1.7.7.5-.4 1-.7 1.7-.7 1.4 0 2.5 1.1 2.5 2.5 0 2.1-1.8 3.6-4.2 3.6Z"></path><circle cx="6.7" cy="10.4" r="1.7"></circle><circle cx="10.2" cy="8" r="1.7"></circle><circle cx="13.8" cy="8" r="1.7"></circle><circle cx="17.3" cy="10.4" r="1.7"></circle></svg>${label}`;
   startBtn.type = 'button';
@@ -12872,7 +12872,7 @@ function initHikeMode(map, trail, options){
   banner.id = 'mapHikeOffRoute';
   banner.setAttribute('role', 'group');
   banner.setAttribute('aria-label', tx('Off-route warning'));
-  banner.textContent = window.t ? window.t('hike.offRoute') : '⚠️ Off route';
+  banner.textContent = window.t ? window.t('hike.offRoute') : 'Off route';
   banner.style.cssText = 'position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:7;width:max-content;max-width:min(92%,520px);padding:9px 16px;border-radius:12px;background:#9C3A25;color:#fff;font-size:12.5px;font-weight:700;line-height:1.4;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35);display:none;';
   container.appendChild(banner);
 
@@ -13842,7 +13842,7 @@ function initHikeMode(map, trail, options){
     overlay.setAttribute('aria-labelledby', 'hkTitle');
     overlay.innerHTML = `
       <div class="hk-card">
-        <div class="hk-avatar"${dog.photo ? ` style="background-image:url(${dog.photo});"` : ''}>${dog.photo ? '' : esc(dogName.charAt(0).toUpperCase() || '🐾')}</div>
+        <div class="hk-avatar"${dog.photo ? ` style="background-image:url(${dog.photo});"` : ''}>${dog.photo ? '' : (esc(dogName.charAt(0).toUpperCase()) || (window.ORMAIcons ? window.ORMAIcons.print('dog') : ''))}</div>
         <h1 class="hk-title" id="hkTitle">${esc(window.t('hike.completedTitle', {name: dogName}))}</h1>
         <p class="hk-sub">${esc(trailDisplayName(trail))}</p>
         ${proof ? `<p class="hk-proof ${proof.proof ? 'is-proven' : ''}">${esc(proof.proof
@@ -15692,7 +15692,7 @@ function initDetailPois(map, trail){
  * trail-reports.js, community dog-safety flags on the trail detail page.
  *
  * Renders active flags as banners in a "Trail reports" section, places
- * km-tagged flags as ⚠️ markers on the route map, and provides the
+ * km-tagged flags as markers on the route map, and provides the
  * "Report something" modal (structured flag types, optional position
  * slider, short note).
  *
@@ -15706,12 +15706,12 @@ function initDetailPois(map, trail){
  */
 
 const FLAG_TYPES = {
-  'guard-dogs-livestock': { icon: '🐑', label: 'Livestock guard dogs on route', severe: true },
-  'dangerous-terrain':    { icon: '⚠️', label: 'Terrain dangerous for dogs',    severe: true },
-  'not-dog-friendly':     { icon: '🚫', label: 'Not dog-friendly',              severe: true },
-  'water-dry':            { icon: '💧', label: 'Water source dry',              severe: false },
-  'lift-refused-dog':     { icon: '🚡', label: 'Lift refused a dog',            severe: false },
-  'other':                { icon: '📝', label: 'Other',                          severe: false },
+  'guard-dogs-livestock': { label: 'Livestock guard dogs on route', severe: true },
+  'dangerous-terrain':    { label: 'Terrain dangerous for dogs',    severe: true },
+  'not-dog-friendly':     { label: 'Not dog-friendly',              severe: true },
+  'water-dry':            { label: 'Water source dry',              severe: false },
+  'lift-refused-dog':     { label: 'Lift refused a dog',            severe: false },
+  'other':                { label: 'Other',                          severe: false },
 };
 
 // Script-written wording goes through i18n.js; the English sentence is its own key.
@@ -19064,7 +19064,7 @@ function renderAllLifts(map, options){
       const note = publicLiftNote(p.note);
       new maplibregl.Popup({ offset: 10 })
         .setLngLat(e.lngLat)
-        .setHTML(`<b>🚡 ${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
+        .setHTML(`<b>${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
         .addTo(map);
     });
   });
@@ -19077,7 +19077,7 @@ function renderAllLifts(map, options){
 // start, so a loop's km 0 can land mid-slope, far from any access.
 // Before rendering, look up real amenity=parking spots around the route
 // (Overpass, cached locally for 30 days) and rotate the loop so km 0
-// sits at the path point nearest a parking area. Everything downstream, // 🚩 flag, directions, arrows, weather anchor, hike mode, follows the
+// sits at the path point nearest a parking area. Everything downstream, // flag, directions, arrows, weather anchor, hike mode, follows the
 // rotated order automatically. Falls back silently to the imported order
 // when no parking is close enough or the lookup fails or times out.
 // ============================================================

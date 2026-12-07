@@ -1253,7 +1253,7 @@ function renderAllLifts(map, options){
       const note = publicLiftNote(p.note);
       new maplibregl.Popup({ offset: 10 })
         .setLngLat(e.lngLat)
-        .setHTML(`<b>🚡 ${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
+        .setHTML(`<b>${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
         .addTo(map);
     });
   });
@@ -1266,7 +1266,7 @@ function renderAllLifts(map, options){
 // start, so a loop's km 0 can land mid-slope, far from any access.
 // Before rendering, look up real amenity=parking spots around the route
 // (Overpass, cached locally for 30 days) and rotate the loop so km 0
-// sits at the path point nearest a parking area. Everything downstream, // 🚩 flag, directions, arrows, weather anchor, hike mode, follows the
+// sits at the path point nearest a parking area. Everything downstream, // flag, directions, arrows, weather anchor, hike mode, follows the
 // rotated order automatically. Falls back silently to the imported order
 // when no parking is close enough or the lookup fails or times out.
 // ============================================================

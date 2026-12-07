@@ -367,7 +367,7 @@ function renderGondolas(map, sourceId, options){
     [g.from, g.to].forEach(station => {
       const el = window.DoloPawsIcons
         ? window.DoloPawsIcons.createMarkerElement('lifts', { color: '#4E90A8' })
-        : Object.assign(document.createElement('div'), { className: 'dp-marker', textContent: '🚡' });
+        : Object.assign(document.createElement('div'), { className: 'dp-marker', innerHTML: window.ORMAIcons ? window.ORMAIcons.print('cable-car') : '' });
       el.style.visibility = visible ? 'visible' : 'hidden';
       const marker = new maplibregl.Marker({ element: el })
         .setLngLat([station.lng, station.lat])
@@ -695,11 +695,11 @@ function addWaterSourcesLayers(map) {
     
     // Determine water type
     let waterType = emTx('Water Source');
-    if (props.amenity === 'drinking_water') waterType = '🚰 ' + emTx('Drinking Fountain');
-    else if (props.amenity === 'fountain') waterType = '⛲ ' + emTx('Fountain');
-    else if (props.natural === 'spring') waterType = '💧 ' + emTx('Natural Spring');
-    else if (props.man_made === 'water_tap') waterType = '🚪 ' + emTx('Water Tap');
-    else if (props.amenity === 'water_point') waterType = '💦 ' + emTx('Water Point');
+    if (props.amenity === 'drinking_water') waterType = emTx('Drinking Fountain');
+    else if (props.amenity === 'fountain') waterType = emTx('Fountain');
+    else if (props.natural === 'spring') waterType = emTx('Natural Spring');
+    else if (props.man_made === 'water_tap') waterType = emTx('Water Tap');
+    else if (props.amenity === 'water_point') waterType = emTx('Water Point');
 
     // Build popup content
     let content = `<b>${waterType}</b>`;
@@ -1165,30 +1165,30 @@ function addPoiLayerSet(map, sourceId, prefix, circleColor, clusterColor, iconGr
 
     let placeType = emTx('Place');
     if (props.tourism === 'alpine_hut') placeType = `${emIcon('hut')} ${emTx('Mountain Hut (Rifugio)')}`;
-    else if (props.tourism === 'wilderness_hut') placeType = '🛖 ' + emTx('Wilderness Hut / Bivouac');
-    else if (props.amenity === 'shelter') placeType = '⛺ ' + emTx('Shelter');
-    else if (props.amenity === 'bar') placeType = '🍺 Bar';
-    else if (props.amenity === 'pub') placeType = '🍻 Pub';
-    else if (props.amenity === 'cafe') placeType = '☕ Café';
+    else if (props.tourism === 'wilderness_hut') placeType = emTx('Wilderness Hut / Bivouac');
+    else if (props.amenity === 'shelter') placeType = emTx('Shelter');
+    else if (props.amenity === 'bar') placeType = 'Bar';
+    else if (props.amenity === 'pub') placeType = 'Pub';
+    else if (props.amenity === 'cafe') placeType = 'Café';
     else if (props.amenity === 'restaurant') placeType = `${emIcon('food')} ${emTx('Restaurant')}`;
-    else if (props.amenity === 'fast_food') placeType = '🍔 ' + emTx('Fast food');
-    else if (props.amenity === 'ice_cream') placeType = '🍦 ' + emTx('Ice cream');
-    else if (props.amenity === 'biergarten') placeType = '🍺 ' + emTx('Beer garden');
+    else if (props.amenity === 'fast_food') placeType = emTx('Fast food');
+    else if (props.amenity === 'ice_cream') placeType = emTx('Ice cream');
+    else if (props.amenity === 'biergarten') placeType = emTx('Beer garden');
 
     let content = `<b>${placeType}</b>`;
     if (props.name) content += `<br><b>${props.name}</b>`;
     if (props.ele) content += `<br><span class="dp-inline-status">${emIcon('mountain')}<span>${emTx('{m} m elevation', { m:props.ele })}</span></span>`;
-    if (props.cuisine) content += `<br>🍴 ${String(props.cuisine).split(';').join(', ').replace(/_/g, ' ')}`;
-    if (props.opening_hours) content += `<br>🕐 ${props.opening_hours}`;
-    if (props.phone || props['contact:phone']) content += `<br>📞 ${props.phone || props['contact:phone']}`;
+    if (props.cuisine) content += `<br>${String(props.cuisine).split(';').join(', ').replace(/_/g, ' ')}`;
+    if (props.opening_hours) content += `<br>${props.opening_hours}`;
+    if (props.phone || props['contact:phone']) content += `<br>${props.phone || props['contact:phone']}`;
     if (props.website || props['contact:website']) {
       const url = props.website || props['contact:website'];
-      content += `<br>🔗 <a href="${url}" target="_blank" rel="noopener">${emTx('Website')}</a>`;
+      content += `<br><a href="${url}" target="_blank" rel="noopener">${emTx('Website')}</a>`;
     }
     if (props.dog === 'yes') content += `<br><span class="dp-inline-status">${emIcon('dog')}<span>${emTx('Dogs welcome')}</span></span>`;
-    else if (props.dog === 'leashed') content += `<br>🦮 ${emTx('Dogs on a lead')}`;
-    else if (props.dog === 'no') content += `<br>🚫 ${emTx('No dogs')}`;
-    if (props.outdoor_seating && props.outdoor_seating !== 'no') content += `<br>🪑 ${emTx('Outdoor seating')}`;
+    else if (props.dog === 'leashed') content += `<br>${emTx('Dogs on a lead')}`;
+    else if (props.dog === 'no') content += `<br>${emTx('No dogs')}`;
+    if (props.outdoor_seating && props.outdoor_seating !== 'no') content += `<br>${emTx('Outdoor seating')}`;
     const coordinates = feature.geometry.coordinates.slice(0, 2);
     const place = {
       id: String(props['@id'] || `${props.amenity || props.tourism || 'place'}-${coordinates.map(value => Number(value).toFixed(5)).join('-')}`),
