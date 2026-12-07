@@ -628,8 +628,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 843 and 841 with four Orobie walks from the CAI Bergamo path
     // register: the Laghi di Ponteranica, the Passo Branchino, the Rifugio
     // Gherardi and the Cima di Grem.
-    expect(catalogue).toHaveLength(843);
-    expect(currentSiteTrails(catalogue)).toHaveLength(841);
+    // Then 844 and 842 with the Karlsbader Hütte from the Dolomitenhütte,
+    // in the heart of the Lienz Dolomites.
+    expect(catalogue).toHaveLength(844);
+    expect(currentSiteTrails(catalogue)).toHaveLength(842);
   });
 
   test('requires the artwork the public trail page needs',()=>{

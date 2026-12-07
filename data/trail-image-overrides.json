@@ -9223,6 +9223,23 @@
       }
     },
     {
+      "id": "osttirol-karlsbader-huette-normalweg",
+      "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-karlsbader-laserz.jpg",
+        "heroImage": "images/trails/lienz-karlsbader-laserz.jpg",
+        "imageAlt": "A gravel track running past a small wooden shelter and a boulder, below long grey scree slopes and jagged limestone peaks, with a few larches in the foreground",
+        "imageCredit": "The hut track below the Laserz peaks, near the Karlsbader Hütte",
+        "imageCreditText": "The hut track below the Laserz peaks, near the Karlsbader Hütte by Ирина Шатова",
+        "imageCreator": "Ирина Шатова",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Little_hut_near_Karlsbader_H%C3%BCtte_in_Lienzer_Dolomits.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-kinder-naturerlebnispfad-kals-ag",
       "approvedReviewId": "commons-osttirol-kinder-naturerlebnispfad-kals-ag-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",

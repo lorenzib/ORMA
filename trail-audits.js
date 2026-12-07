@@ -96955,6 +96955,74 @@
       ],
       startPoint: { lat: 45.917341, lng: 9.79431, label: "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts" },
       desc: "CAI path 237 from Plassa above Zambla Alta across the sunny pastures below the Pizzo Arera to the cross on the Cima di Grem at 2,049 m: 11.2 km there and back with 450 m of climb, about 3 h 10."
+    },
+    'osttirol-karlsbader-huette-normalweg': {
+      // Hand audit: 7 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com), re-screen of 7 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Dolomiten - Karlsbaderhütte über Normalweg”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Tristach (lead on every path and forest road outside the village, commune ordinance of 15 May 2020), the whole line (Nominatim at five points). No protected area on the line: it passes 11 m from the edge of the Landschaftsschutzgebiet Kerschbaumeralmtal und Galitzenbachgraben and 180 m from a grouse protection zone (OSM); RIS has no Tyrolean protected-area dog rule. Roads: 60 m of car-park road and the Dolomitenstraße at the start; then 3.1 km of the Karlsbader Hütte access track (closed to traffic) and 5.4 km of path tagged sac_scale mountain_hiking (T2, caution line); the board grades it Mittel, sure-footedness needed. The start is the Dolomitenhütte car park at the end of the Dolomitenstraße toll road from Tristach, which the hut keeps open nearly all year (Osttirol hut list: open 28 November 2025 – 1 November 2026); no lift. The page gives 4.4 km one way, 640 m up, 2:30 up and 2:00 down; the board’s GPX already goes there and back: 8.53 km drawn against 8.8 km.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Tristach – Dolomitenhütte – Karlsbader Hütte (Lienz Dolomites)",
+      distance: 8.8,
+      elevation: 640,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it: up the hut track and the path to the Karlsbader Hütte, and back down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Dolomitenhütte (1,620 m), at the end of the Dolomitenstraße toll road from Tristach, where the Tourismusverband Osttirol starts the walk. In summer a hiking bus runs there on Sundays and Wednesdays.",
+        "sequence": "Take the access track to the Karlsbader Hütte, closed to traffic, up the valley past the Premstall to the Instein Alm and its memorial chapel, about 1.4 km. From the Instein Alm follow the waymarked path, which climbs more steeply and cuts across the bends of the track several times, past the Marcherstein memorial, up to the Karlsbader Hütte (2,260 m) by the Laserzsee, under the peaks of the Laserz group. Come back down the same way.",
+        "switches": "The hut access track from the Dolomitenhütte car park past the Premstall to the Instein Alm; the waymarked path across the bends of the track, past the Marcherstein memorial, to the Karlsbader Hütte at the Laserzsee; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Dolomiten - Karlsbaderhütte über Normalweg (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hut track below the Laserz peaks, near the Karlsbader Hütte (Ирина Шатова on Wikimedia Commons, CC BY-SA 4.0), 9 August 2017, 17 m from the line.",
+        route: "Official one-way walk of 4.4 km from Dolomitenhütte car park (1,620 m), Tristach, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Dolomitenhütte car park, follow the access track signed for the Karlsbader Hütte to the Instein Alm, then the waymarked path that cuts its bends up to the Karlsbader Hütte at the Laserzsee, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.4 km one way, 640 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,611 m and 2,204 m with 622 m of climb. The line ORMA drew from the board’s own GPX measures 8.53 km there and back."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Dolomiten - Karlsbaderhütte über Normalweg” (its tour page, with figures and GPX)",
+          "Gemeinde Tristach, Verordnung über Pflichten der Hundehalter, Gemeinderat 15 May 2020 (tristach.at, read 4 December 2026), § 1: outside the village, dogs on a lead on all public roads, walking paths, hiking paths and forest roads, except the stretches marked yellow on the attached map",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026). OSM (7 December 2026): the line stays outside the Landschaftsschutzgebiet Kerschbaumeralmtal und Galitzenbachgraben (11 m from its edge) and 180 m from the nearest grouse protection zone (Schutzzone Birkhuhn/Auerhuhn)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Above the Instein Alm the path is a mountain path (T2), narrow and steep in places, with loose scree: keep your dog close and take care on the way down","Cattle may graze round the Instein Alm in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Gravel hut track and rocky mountain path",
+      shadeDescription: "Mostly open: a little shade from larches and spruce on the track at the start; above the Instein Alm the path crosses open scree and meadow.",
+      terrainDescription: "A climb into the heart of the Lienz Dolomites, from the Dolomitenhütte above Tristach up the quiet hut track to the Instein Alm, then on a waymarked mountain path through scree and alpine meadow to the Karlsbader Hütte by the Laserzsee, ringed by the pale limestone towers of the Laserz group.",
+      waterDescription: "The Dolomitenhütte at the start and the Karlsbader Hütte at the top serve food and drink when they are open; the Karlsbader Hütte is a summer hut. There is little running water on the way: bring water and a bowl.",
+      dogNotes: "Tristach, which the whole walk belongs to, orders a lead on every path and forest road outside the village (commune ordinance of 15 May 2020), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Dolomitenhütte car park, at the end of the Dolomitenstraße toll road from Tristach (or by the summer hiking bus on Sundays and Wednesdays): about 8.8 km there and back with 640 m of climb, about 4 h 30. The board’s best season is May to September; snow can lie by the Laserzsee into June.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Dolomiten - Karlsbaderhütte über Normalweg", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.789946, lng: 12.784018, label: "Dolomitenhütte car park (1,620 m), Tristach" },
+      desc: "A mountain walk from the Dolomitenhütte up the hut track and a waymarked path to the Karlsbader Hütte at the Laserzsee, among the peaks of the Lienz Dolomites, and back the same way. 8.8 km, about 4 h 30."
     }
   };
 

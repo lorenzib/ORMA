@@ -549,6 +549,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "osm-9675994": "St. Agatha Rundweg",
   "osm-9933643": "Le Lac Vert",
   "osm-9937537": "Le Mont Jovet",
+  "osttirol-karlsbader-huette-normalweg": "Karlsbader Hütte dalla Dolomitenhütte",
   "osttirol-kinder-naturerlebnispfad-kals-ag": "Sentiero natura per bambini, Kals",
   "osttirol-kulturweg-koednitz": "Passeggiata culturale di Ködnitz, Kals",
   "osttirol-naturkraftweg-umbalfaelle": "Sentiero natura delle cascate dell’Umbal",
