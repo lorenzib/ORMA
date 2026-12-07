@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-baita-camplano-colle-zambla",
+  "distanceKm": 12.6,
+  "ascentM": 600,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1261
+    },
+    {
+      "km": 1,
+      "elev": 1236
+    },
+    {
+      "km": 1.9,
+      "elev": 1314
+    },
+    {
+      "km": 2.9,
+      "elev": 1411
+    },
+    {
+      "km": 3.8,
+      "elev": 1450
+    },
+    {
+      "km": 4.8,
+      "elev": 1474
+    },
+    {
+      "km": 5.8,
+      "elev": 1707
+    },
+    {
+      "km": 6.7,
+      "elev": 1720
+    },
+    {
+      "km": 7.7,
+      "elev": 1506
+    },
+    {
+      "km": 8.6,
+      "elev": 1430
+    },
+    {
+      "km": 9.6,
+      "elev": 1422
+    },
+    {
+      "km": 10.5,
+      "elev": 1350
+    },
+    {
+      "km": 11.5,
+      "elev": 1239
+    },
+    {
+      "km": 12.5,
+      "elev": 1274
+    },
+    {
+      "km": 12.6,
+      "elev": 1261
+    }
+  ]
+}

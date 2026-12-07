@@ -96955,6 +96955,76 @@
       ],
       startPoint: { lat: 45.917341, lng: 9.79431, label: "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts" },
       desc: "CAI path 237 from Plassa above Zambla Alta across the sunny pastures below the Pizzo Arera to the cross on the Cima di Grem at 2,049 m: 11.2 km there and back with 450 m of climb, about 3 h 10."
+    },
+    'orobie-baita-camplano-colle-zambla': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 3).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)”, drawn there and back on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Oltre il Colle, with the last stretch on the border with Premolo. Oltre il Colle’s dog regulation (C.C. 8 of 31 March 2006) asks for dogs on a lead (at most 3 m) or with a muzzle on public ground, which includes rural ways of public passage (art. 2 and 4): lead line. Most of the line is in the Parco delle Orobie Bergamasche; the upper part is in its ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, 11 points); neither the park nor the site measures (DGR X/1029/2013) have a rule on walkers’ dogs. Roads: a 20 m touch of the SP27 at the pass and about 1 km of quiet lane to the Santella and the Cascine Sinelli (partly unpaved); the rest is track and path, with 10.7 km graded T2 (OSM sac_scale mountain_hiking): caution line, no T3. The register grades the path E and recommends April to October. The register page also describes how to go on from the Baita Camplano to the Rifugio Capanna 2000 on path 237; that is an onward option, not part of path 238, whose GPX ends at the Baita Camplano. EU-DEM check: 584 m up. The drawn line measures 12.6 km. It shares its first 1.3 km with path 223 and meets ORMA’s Cima di Grem walk (path 237) only at the Baita Camplano. Photo: the woodland path with the wooden Alpe Zambla sign, Commons, 5 m from the line, September 2024.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Colle di Zambla – La Santella – Cascine Sinelli – Baita di Monte di Zambla – Baita Camplano (Oltre il Colle, Val Serina)",
+      distance: 13,
+      elevation: 600,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Colle di Zambla to the Baita Camplano (about 6.5 km, about 600 m up, 2 h 10 out and 1 h 30 back). ORMA walks it there and back on the same path: 13 km with 600 m of climb, about 3 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colle di Zambla (1,264 m), where the register suggests the small car park beside the road.",
+        "sequence": "Follow the lane north (signs). At the first fork keep right and you soon reach a wayside shrine to the Madonna di Caravaggio, the Santella (1,251 m, 5 minutes). Go on to the right, where a pylon carries the 223/238 waymark, level at first and then downhill to the fork at the Cascine Sinelli (1,238 m), which you see a little above on the left. Carry on straight downhill for about 20 metres to the end of the gravel, where two paths leave: take the left one (the right one goes to the Rifugio Alpe Grem). Go straight on at the next fork; at the third, path 238 leaves path 223 and goes left. At the following fork turn sharp left and come out on the wide pastures of the Monte di Zambla; keep the same direction to the gravel access track and climb in 15 easy minutes to the Baita di Monte di Zambla. The path goes on above the hut to the north (red-and-white arrow on the wall) and soon enters the wood. Almost level, with gentle ups and downs, it crosses the side of the Cima di Grem and then, as the wood thins, of the Cimetto, with the Parina stream below on the left. Over grassy steps it soon joins path 237; follow the signs up gently for about 10 minutes to the wide pastures of the Baita Camplano (1,830 m). Come back the same way.",
+        "switches": "North on the lane from the Colle di Zambla; right at the first fork to the Santella; right, down to the Cascine Sinelli and the end of the gravel; left path, straight on, then left where 238 leaves 223; sharp left to the pastures and up the track to the Baita di Monte di Zambla; north through the wood along the side of the Cima di Grem; onto path 237 and up to the Baita Camplano; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 238 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/238",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 3 September 2024, 5 m from the line.",
+        route: "Official one-way walk of 6.5 km from The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 41 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 238 and the Baita Camplano from the Colle di Zambla, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 6.5 km, about 600 m up, E, from 1,264 m at the Colle di Zambla by the Cascine Sinelli (1,238 m) to 1,830 m at the Baita Camplano, 2 h 10 out and 1 h 30 back (CAI Bergamo, Geoportale, path 238). There and back on the same path: 13 km with 600 m of climb, about 3 h 40 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)” (path sheet, IODL 2.0)",
+          "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006), art. 4: on public ground dogs must be kept “al guinzaglio o muniti di idonea museruola”, the lead at most 3 m; art. 2 counts rural ways of public passage as public ground",
+          "Most of the line is in the Parco delle Orobie Bergamasche, and the upper part in its ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026). The measures for the ZSC (DGR X/1029/2013) have no rule on walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths","Most of the walk is graded T2 (mountain path), stony in the wood and narrow in places on the slope above the Parina stream: take it slowly and keep your dog close","It is a long walk, 13 km there and back: plan about 3 h 40 of walking, and turn back at the Baita di Monte di Zambla with old or untrained dogs","In summer cows may graze on the pastures of the Monte di Zambla and around the Baita Camplano: keep your dog on a short lead near the herds and away from calves","The upper pastures are open and sunny: on warm days carry plenty of water for your dog"],
+      terrainType: "Lane and track, then mountain path through wood and pasture",
+      shadeDescription: "Partly shaded: the woods below and above the Baita di Monte di Zambla give shade on nearly half the walk; the pastures are open.",
+      terrainDescription: "A long, quiet way from the Colle di Zambla into the hills below the Pizzo Arera: past old farmsteads to the pastures of the Monte di Zambla, then an almost level path through the woods along the side of the Cima di Grem, high above the Parina stream, to the wide pastures of the Baita Camplano.",
+      waterDescription: "No drinking fountain is mapped on the way: bring plenty of water and a bowl for your dog.",
+      dogNotes: "Oltre il Colle asks for a lead of at most 3 m, or a muzzle, on public ground; keep your dog on a short lead near the herds.",
+      tips: "Start at the small car park at the Colle di Zambla: 6.5 km and about 600 m up to the Baita Camplano, then the same way back, about 3 h 40 in all as the CAI Bergamo register gives it. The register recommends April to October.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)", url: "https://caibergamo.it/geoportale/sentieri/238" },
+        { label: "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006)", url: "https://www.comune.oltreilcolle.bg.it/c016146/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/11" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.887097, lng: 9.797743, label: "The small car park at the Colle di Zambla (1,264 m), on the road between Oltre il Colle and Oneta, where path 238 starts" },
+      desc: "CAI path 238 from the Colle di Zambla past old farmsteads and the pastures of the Monte di Zambla, then through the woods along the side of the Cima di Grem to the Baita Camplano at 1,830 m: 13 km there and back with 600 m of climb, about 3 h 40."
     }
   };
 

@@ -389,6 +389,7 @@
     'nassfeld-ruine-khuenburg': "Up to the Khünburg ruins above the Pressegger See",
     'nosellari-lago-di-lavarone': "From Nosellari to the Lago di Lavarone",
     'nuvolau': "Passo Giau to Rifugio Nuvolau",
+    'orobie-baita-camplano-colle-zambla': "Baita Camplano from the Colle di Zambla",
     'orobie-cima-di-grem-plassa-zambla': "Cima di Grem from Plassa di Zambla",
     'orobie-laghi-ponteranica-piani-avaro': "Laghi di Ponteranica from the Piani dell’Avaro",
     'orobie-passo-branchino-mezzeno': "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)",

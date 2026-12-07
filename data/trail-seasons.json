@@ -6040,6 +6040,25 @@
         "highPoint": 2524
       }
     },
+    "orobie-baita-camplano-colle-zambla": {
+      "highPoint": 1720,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 238: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/238",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "highPoint": 1957,
       "recommended": {

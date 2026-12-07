@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:13:55.056Z",
+  "generatedAt": "2026-12-07T17:51:23.832Z",
   "regions": {
     "dolomites": {
       "trailCount": 476,
@@ -606,8 +606,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 38,
-      "trails": "data/regions/lombardy-trails.js?v=750f709c3e7d",
+      "trailCount": 39,
+      "trails": "data/regions/lombardy-trails.js?v=642946f7110d",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -646,7 +646,8 @@
         "orobie-laghi-ponteranica-piani-avaro": "data/trail-details/orobie-laghi-ponteranica-piani-avaro.js?v=bf527b1937da",
         "orobie-passo-branchino-mezzeno": "data/trail-details/orobie-passo-branchino-mezzeno.js?v=a73aec1ed605",
         "orobie-rifugio-gherardi-regadur-pizzino": "data/trail-details/orobie-rifugio-gherardi-regadur-pizzino.js?v=83c08cacf9bb",
-        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=e8b044cef4a6"
+        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=e8b044cef4a6",
+        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=27bff8ae4147"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1578,6 +1579,7 @@
     "orobie-passo-branchino-mezzeno": "lombardy",
     "orobie-rifugio-gherardi-regadur-pizzino": "lombardy",
     "orobie-cima-di-grem-plassa-zambla": "lombardy",
+    "orobie-baita-camplano-colle-zambla": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2654,6 +2656,7 @@
     "orobie-passo-branchino-mezzeno": "passo-branchino-baite-di-mezzeno",
     "orobie-rifugio-gherardi-regadur-pizzino": "rifugio-gherardi-bocchetta-regadur-pizzino",
     "orobie-cima-di-grem-plassa-zambla": "cima-di-grem-plassa-di-zambla",
+    "orobie-baita-camplano-colle-zambla": "baita-camplano-colle-di-zambla",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3499,6 +3502,7 @@
     "passo-branchino-baite-di-mezzeno": "orobie-passo-branchino-mezzeno",
     "rifugio-gherardi-bocchetta-regadur-pizzino": "orobie-rifugio-gherardi-regadur-pizzino",
     "cima-di-grem-plassa-di-zambla": "orobie-cima-di-grem-plassa-zambla",
+    "baita-camplano-colle-di-zambla": "orobie-baita-camplano-colle-zambla",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

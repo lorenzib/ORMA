@@ -6547,6 +6547,23 @@
       }
     },
     {
+      "id": "orobie-baita-camplano-colle-zambla",
+      "approvedReviewId": "commons-orobie-baita-camplano-colle-zambla-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "heroImage": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "imageAlt": "A stony path with flat slabs of rock climbing through a bright green beech wood, with a small wooden sign reading Alpe Zambla on a post in the middle",
+        "imageCredit": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla",
+        "imageCreditText": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240903-capanna2k_zambla-044.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "orobie-cima-di-grem-plassa-zambla",
       "approvedReviewId": "commons-orobie-cima-di-grem-plassa-zambla-on-route",
       "approvedAt": "2026-12-07T13:00:00.000Z",

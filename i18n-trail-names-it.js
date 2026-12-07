@@ -388,6 +388,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "nassfeld-ruine-khuenburg": "Ai ruderi di Khünburg sopra il Pressegger See",
   "nosellari-lago-di-lavarone": "Da Nosellari al Lago di Lavarone",
   "nuvolau": "Da Passo Giau al Rifugio Nuvolau",
+  "orobie-baita-camplano-colle-zambla": "Baita Camplano dal Colle di Zambla",
   "orobie-cima-di-grem-plassa-zambla": "Cima di Grem da Plassa di Zambla",
   "orobie-laghi-ponteranica-piani-avaro": "Laghi di Ponteranica dai Piani dell’Avaro",
   "orobie-passo-branchino-mezzeno": "Passo Branchino dalle Baite di Mezzeno (Sentiero delle Farfalle)",

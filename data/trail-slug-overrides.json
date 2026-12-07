@@ -3626,6 +3626,11 @@
       "name": "Cima di Grem from Plassa di Zambla",
       "slug": "cima-di-grem-plassa-di-zambla",
       "gloss": "CAI path 237 from Plassa above Zambla Alta, up a farm track to the Baita Zuccone and across the sunny south side of the Pizzo Arera to the Baita Camplano and the Bocchetta di Grem, with a last short pull to the cross on the Cima di Grem at 2,049 m, and back the same way"
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "name": "Baita Camplano from the Colle di Zambla",
+      "slug": "baita-camplano-colle-di-zambla",
+      "gloss": "CAI path 238 from the Colle di Zambla, past the Santella and the Cascine Sinelli, up to the pastures and the Baita di Monte di Zambla and through the woods along the side of the Cima di Grem above the Parina stream to the wide pastures of the Baita Camplano at 1,830 m, and back the same way"
     }
   }
 }
