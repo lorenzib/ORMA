@@ -1087,6 +1087,30 @@
         "highPoint": 449
       }
     },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "highPoint": 1117,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 506C: recommended period all year",
+          "url": "https://caibergamo.it/geoportale/sentieri/506C",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "brentonico-cazzano": {
       "highPoint": 698,
       "snow": {
@@ -3190,6 +3214,20 @@
           "url": "https://www.outdooractive.com/it/r/811025075",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "highPoint": 1687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1687
       }
     },
     "fiemme-sat-lavaze-pala-di-santa": {
@@ -6040,6 +6078,25 @@
         "highPoint": 2524
       }
     },
+    "orobie-baita-camplano-colle-zambla": {
+      "highPoint": 1720,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 238: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/238",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "highPoint": 1957,
       "recommended": {
@@ -6073,6 +6130,25 @@
         ],
         "likelihood": "likely",
         "highPoint": 2105
+      }
+    },
+    "orobie-lago-moro-foppolo": {
+      "highPoint": 2183,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 204: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/204",
+          "accessedAt": "2026-12-07"
+        }
       }
     },
     "orobie-passo-branchino-mezzeno": {
@@ -8742,6 +8818,18 @@
         "highPoint": 868
       }
     },
+    "osttirol-waldpfad-lavant": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "highPoint": 1424,
       "snow": {
@@ -10549,6 +10637,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1617
+      }
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "highPoint": 1598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1598
       }
     },
     "talucco-ecomuseo-carbonaie": {
