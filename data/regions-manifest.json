@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:51:43.805Z",
+  "generatedAt": "2026-12-07T18:21:30.379Z",
   "regions": {
     "dolomites": {
       "trailCount": 477,
@@ -607,8 +607,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 41,
-      "trails": "data/regions/lombardy-trails.js?v=b60dfefdc612",
+      "trailCount": 42,
+      "trails": "data/regions/lombardy-trails.js?v=5f4dc97b51c6",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -650,7 +650,8 @@
         "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=e8b044cef4a6",
         "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=e81d59748673",
         "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=3f57313b8185",
-        "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=5cb56fdea13b"
+        "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=5cb56fdea13b",
+        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=27bff8ae4147"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -811,8 +812,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 57,
-      "trails": "data/regions/tyrol-trails.js?v=c0c302ba613d",
+      "trailCount": 59,
+      "trails": "data/regions/tyrol-trails.js?v=fc57c389e4dc",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -870,7 +871,9 @@
         "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
         "heiligenblut-haritzersteig-bricciuskapelle": "data/trail-details/heiligenblut-haritzersteig-bricciuskapelle.js?v=58b76c02e977",
         "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe023d03ad1",
-        "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=d0022c46928d"
+        "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=d0022c46928d",
+        "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=650d932515eb",
+        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=0ef78fd97f13"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1586,6 +1589,7 @@
     "orobie-lago-moro-foppolo": "lombardy",
     "brembana-monte-molinasco-san-pellegrino": "lombardy",
     "taleggio-avolasio-piani-artavaggio": "lombardy",
+    "orobie-baita-camplano-colle-zambla": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1746,6 +1750,8 @@
     "heiligenblut-haritzersteig-bricciuskapelle": "tyrol",
     "heiligenblut-jungfernsprung": "tyrol",
     "berg-drautal-17-kraeuter-rundweg": "tyrol",
+    "osttirol-waldpfad-lavant": "tyrol",
+    "osttirol-karlsbader-huette-normalweg": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2666,6 +2672,9 @@
     "orobie-lago-moro-foppolo": "lago-moro-foppolo",
     "brembana-monte-molinasco-san-pellegrino": "monte-molinasco-san-pellegrino-terme",
     "taleggio-avolasio-piani-artavaggio": "piani-di-artavaggio-avolasio",
+    "osttirol-waldpfad-lavant": "waldpfad-lavant",
+    "orobie-baita-camplano-colle-zambla": "baita-camplano-colle-di-zambla",
+    "osttirol-karlsbader-huette-normalweg": "dolomiten-karlsbaderhuette-ueber-normalweg",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3515,6 +3524,9 @@
     "lago-moro-foppolo": "orobie-lago-moro-foppolo",
     "monte-molinasco-san-pellegrino-terme": "brembana-monte-molinasco-san-pellegrino",
     "piani-di-artavaggio-avolasio": "taleggio-avolasio-piani-artavaggio",
+    "waldpfad-lavant": "osttirol-waldpfad-lavant",
+    "baita-camplano-colle-di-zambla": "orobie-baita-camplano-colle-zambla",
+    "dolomiten-karlsbaderhuette-ueber-normalweg": "osttirol-karlsbader-huette-normalweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

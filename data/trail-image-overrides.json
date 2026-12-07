@@ -6581,6 +6581,23 @@
       }
     },
     {
+      "id": "orobie-baita-camplano-colle-zambla",
+      "approvedReviewId": "commons-orobie-baita-camplano-colle-zambla-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "heroImage": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "imageAlt": "A stony path with flat slabs of rock climbing through a bright green beech wood, with a small wooden sign reading Alpe Zambla on a post in the middle",
+        "imageCredit": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla",
+        "imageCreditText": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240903-capanna2k_zambla-044.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "orobie-cima-di-grem-plassa-zambla",
       "approvedReviewId": "commons-orobie-cima-di-grem-plassa-zambla-on-route",
       "approvedAt": "2026-12-07T13:00:00.000Z",
@@ -9274,6 +9291,23 @@
       }
     },
     {
+      "id": "osttirol-karlsbader-huette-normalweg",
+      "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-karlsbader-laserz.jpg",
+        "heroImage": "images/trails/lienz-karlsbader-laserz.jpg",
+        "imageAlt": "A gravel track running past a small wooden shelter and a boulder, below long grey scree slopes and jagged limestone peaks, with a few larches in the foreground",
+        "imageCredit": "The hut track below the Laserz peaks, near the Karlsbader Hütte",
+        "imageCreditText": "The hut track below the Laserz peaks, near the Karlsbader Hütte by Ирина Шатова",
+        "imageCreator": "Ирина Шатова",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Little_hut_near_Karlsbader_H%C3%BCtte_in_Lienzer_Dolomits.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-kinder-naturerlebnispfad-kals-ag",
       "approvedReviewId": "commons-osttirol-kinder-naturerlebnispfad-kals-ag-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -9423,6 +9457,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2019_Osttirol_1201_Tristacher_See.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-waldpfad-lavant",
+      "approvedReviewId": "commons-osttirol-waldpfad-lavant-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "heroImage": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "imageAlt": "A thin waterfall dropping into a small turquoise pool between smooth, water-worn grey limestone walls",
+        "imageCredit": "The Frauenbach waterfall from the viewing platform",
+        "imageCreditText": "The Frauenbach waterfall from the viewing platform by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frauenbach_Wasserfall-04.jpg",
         "imageSourceType": "licensed-source"
       }
     },

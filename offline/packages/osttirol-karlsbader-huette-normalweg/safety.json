@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-karlsbader-huette-normalweg",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 640,
+    "highestPointM": 2173,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 46.789946,
+    "lng": 12.784018,
+    "label": "Dolomitenhütte car park (1,620 m), Tristach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Above the Instein Alm the path is a mountain path (T2), narrow and steep in places, with loose scree: keep your dog close and take care on the way down.",
+    "Cattle may graze round the Instein Alm in summer: keep your dog on a short lead there and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Karlsbader Hütte from the Dolomitenhütte": "Karlsbader Hütte dalla Dolomitenhütte",
+    "Dolomitenhütte car park (1,620 m), Tristach": "Parcheggio della Dolomitenhütte (1.620 m), Tristach",
+    "Above the Instein Alm the path is a mountain path (T2), narrow and steep in places, with loose scree: keep your dog close and take care on the way down.": "Sopra l’Instein Alm il sentiero è di montagna (T2), stretto e ripido in alcuni punti, con ghiaia instabile: tieni il cane vicino e fai attenzione in discesa.",
+    "Cattle may graze round the Instein Alm in summer: keep your dog on a short lead there and give the herd room.": "D’estate le mucche possono pascolare intorno all’Instein Alm: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}
