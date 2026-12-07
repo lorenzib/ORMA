@@ -297,7 +297,7 @@ describe('the app opens on the map for every visitor', () => {
   const build = fs.readFileSync(path.join(root, 'scripts', 'build-app.js'), 'utf8');
 
   test('app pages are marked before anything draws', () => {
-    expect(APP_FLAG_TAG).toBe("<script>document.documentElement.classList.add('orma-app');</script>");
+    expect(APP_FLAG_TAG).toBe("<script>(function(d){d.classList.add('orma-app');if(!location.search&&!location.hash)d.classList.add('app-plain');})(document.documentElement);</script>");
     expect(build).toContain('${APP_FLAG_TAG}\\n${APP_DEVICE_TAG}\\n${APP_SHELL_TAG}');
   });
 

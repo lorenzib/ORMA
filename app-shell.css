@@ -9,6 +9,38 @@
    measures the header's height, makes room for it too. */
 .topnav{border-top:env(safe-area-inset-top,0px) solid transparent;}
 
+/* First paint (7 Dec). The scripts that turn a website page into an app
+   screen are deferred, so the website version used to show for a moment
+   first. These rules apply from the first paint what those scripts do later.
+   - Header: the search pill (mobile-nav.js) gets its space reserved, and
+     Log in / the dog's initials wait until the header is drawn, so a
+     signed-in dog never flashes "Log in". body.has-site-tabbar is added
+     once mobile-nav.js has finished.
+   - Explore: the homepage's own bar, greeting, dog banner and footer, which
+     homepage-mobile.js (body.mhome-active) and app-screens.js hide, and the
+     page's search, which app-screens.js moves into the header.
+   - Saved and You opened plainly (html.app-plain, set in <head> by
+     scripts/build-app.js): the website page that app-saved.js / app-you.js
+     cover with their own screen. */
+@media (max-width:700px){
+  html.orma-app body:not(.has-site-tabbar) > .topnav .links{visibility:hidden;}
+  html.orma-app body:not(.has-site-tabbar) > .topnav > .brand::after{content:"";flex:none;width:180px;height:36px;margin-left:22px;border-radius:999px;background:#fff;}
+  html.orma-app body:has(#returningCustomerHomepage) .li-top,
+  html.orma-app body:has(#returningCustomerHomepage) .li-greetbar,
+  html.orma-app body:has(#returningCustomerHomepage) .dog-profile-banner,
+  html.orma-app body:has(#returningCustomerHomepage) .hp-quote,
+  html.orma-app body:has(#returningCustomerHomepage) .site-footer,
+  html.orma-app body:has(#returningCustomerHomepage) #liToolbar .li-search{display:none !important;}
+}
+html.app-plain body:has(#savedTrailsPane) .dog-profile-banner,
+html.app-plain body:has(#savedTrailsPane) .wrap,
+html.app-plain body:has(#savedTrailsPane) .ep-mfooter,
+html.app-plain body:has(#savedTrailsPane) .site-footer,
+html.app-plain body:has(.acct-wrap) .dog-profile-banner,
+html.app-plain body:has(.acct-wrap) .acct-wrap,
+html.app-plain body:has(.acct-wrap) .ep-mfooter,
+html.app-plain body:has(.acct-wrap) .site-footer{display:none !important;}
+
 /* The footer tells website visitors how to add ORMA to their home screen.
    Inside the app that advice is meaningless. */
 .hp-footer-get{display:none;}
