@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-vallesinella-malga-brenta-bassa",
+  "distanceKm": 6.8,
+  "ascentM": 348,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1518
+    },
+    {
+      "km": 0.5,
+      "elev": 1464
+    },
+    {
+      "km": 1.1,
+      "elev": 1413
+    },
+    {
+      "km": 1.6,
+      "elev": 1362
+    },
+    {
+      "km": 2.1,
+      "elev": 1254
+    },
+    {
+      "km": 2.6,
+      "elev": 1221
+    },
+    {
+      "km": 3.1,
+      "elev": 1184
+    },
+    {
+      "km": 3.6,
+      "elev": 1227
+    },
+    {
+      "km": 4.1,
+      "elev": 1264
+    },
+    {
+      "km": 4.6,
+      "elev": 1284
+    },
+    {
+      "km": 5.2,
+      "elev": 1341
+    },
+    {
+      "km": 5.7,
+      "elev": 1374
+    },
+    {
+      "km": 6.2,
+      "elev": 1449
+    },
+    {
+      "km": 6.7,
+      "elev": 1529
+    },
+    {
+      "km": 6.8,
+      "elev": 1518
+    }
+  ]
+}

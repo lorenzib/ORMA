@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-place-moulin-prarayer",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.1,
+    "ascentM": 34,
+    "highestPointM": 2054,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.899745,
+    "lng": 7.489793,
+    "label": "The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9188882,
+      "lng": 7.5252036,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9212106,
+      "lng": 7.5320759,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The lakeside track is open to the hut’s service vehicles: keep your dog close when one passes.",
+    "The reservoir’s shore is steep and its level changes: keep your dog away from the water’s edge.",
+    "In summer cows may graze on the meadows of Prarayer: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Place Moulin to Prarayer (Bionaz)": "Lago di Place Moulin fino a Prarayer (Bionaz)",
+    "The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts": "La diga di Place Moulin in fondo alla strada della Valpelline (Bionaz), dove parte la poderale lungo il lago",
+    "The lakeside track is open to the hut’s service vehicles: keep your dog close when one passes.": "La poderale lungo il lago è aperta ai mezzi di servizio del rifugio: tieni il cane vicino quando ne passa uno.",
+    "The reservoir’s shore is steep and its level changes: keep your dog away from the water’s edge.": "La riva del bacino è ripida e il livello dell’acqua cambia: tieni il cane lontano dal bordo.",
+    "In summer cows may graze on the meadows of Prarayer: keep your dog on a short lead near the herds and away from calves.": "D’estate sui prati di Prarayer possono pascolare le mucche: tieni il cane al guinzaglio corto vicino alle mandrie e lontano dai vitelli."
+  }
+}

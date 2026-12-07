@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-canazei-passo-sella",
+  "distanceKm": 12.4,
+  "ascentM": 742,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1451
+    },
+    {
+      "km": 0.9,
+      "elev": 1615
+    },
+    {
+      "km": 1.9,
+      "elev": 1699
+    },
+    {
+      "km": 2.8,
+      "elev": 1761
+    },
+    {
+      "km": 3.8,
+      "elev": 1970
+    },
+    {
+      "km": 4.7,
+      "elev": 2067
+    },
+    {
+      "km": 5.7,
+      "elev": 2164
+    },
+    {
+      "km": 6.6,
+      "elev": 2156
+    },
+    {
+      "km": 7.5,
+      "elev": 2085
+    },
+    {
+      "km": 8.5,
+      "elev": 1961
+    },
+    {
+      "km": 9.4,
+      "elev": 1804
+    },
+    {
+      "km": 10.3,
+      "elev": 1720
+    },
+    {
+      "km": 11.3,
+      "elev": 1613
+    },
+    {
+      "km": 12.2,
+      "elev": 1460
+    },
+    {
+      "km": 12.4,
+      "elev": 1451
+    }
+  ]
+}

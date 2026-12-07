@@ -136,6 +136,24 @@
         const chips = seasonChips();
         if(chips) row.appendChild(chips);
       }
+      // One search on Explore (owner, 6 Dec): the page's own walk-and-place
+      // search takes the header pill's place, so it keeps its suggestions and
+      // stays on this screen instead of opening the website's Trails list.
+      const search = toolbar && toolbar.querySelector('.li-search');
+      const intoHeader = () => {
+        const pill = document.querySelector('.topnav > .topbar-search');
+        if(!search || !pill) return false;
+        search.classList.add('app-header-search');
+        const input = search.querySelector('input');
+        if(input) input.placeholder = tk('topbar.search.ph', 'Search trails');
+        pill.replaceWith(search);
+        document.body.classList.add('app-search-in-header');
+        return true;
+      };
+      if(search && !intoHeader()){
+        const watch = new MutationObserver(() => { if(intoHeader()) watch.disconnect(); });
+        watch.observe(document.body, { childList:true, subtree:true });
+      }
       // homepage-mobile.js places the map under the toolbar by measuring it on
       // resize; the toolbar's height just changed, and changes again as the
       // greeting and the location note come and go.

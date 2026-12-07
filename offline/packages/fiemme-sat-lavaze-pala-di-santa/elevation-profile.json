@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-sat-lavaze-pala-di-santa",
+  "distanceKm": 7.2,
+  "ascentM": 686,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1804
+    },
+    {
+      "km": 0.6,
+      "elev": 1850
+    },
+    {
+      "km": 1.1,
+      "elev": 1881
+    },
+    {
+      "km": 1.7,
+      "elev": 1935
+    },
+    {
+      "km": 2.2,
+      "elev": 2036
+    },
+    {
+      "km": 2.7,
+      "elev": 2196
+    },
+    {
+      "km": 3.3,
+      "elev": 2344
+    },
+    {
+      "km": 3.8,
+      "elev": 2388
+    },
+    {
+      "km": 4.4,
+      "elev": 2233
+    },
+    {
+      "km": 4.9,
+      "elev": 2075
+    },
+    {
+      "km": 5.5,
+      "elev": 1989
+    },
+    {
+      "km": 6,
+      "elev": 1886
+    },
+    {
+      "km": 6.6,
+      "elev": 1850
+    },
+    {
+      "km": 7.1,
+      "elev": 1804
+    },
+    {
+      "km": 7.2,
+      "elev": 1804
+    }
+  ]
+}
