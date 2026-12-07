@@ -96265,6 +96265,286 @@
       ],
       startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
       desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
+    },
+    'orobie-laghi-ponteranica-piani-avaro': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 1).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 109: Piani dell’Avaro - Laghi di Ponteranica”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Cusio (no commune dog rule found online: national rule). The whole line is in the Parco delle Orobie Bergamasche and its ZPS IT2060401, and most of it in the ZSC IT2060001 Valtorta e Valmoresca (Regione Lombardia map services, 13 points); neither the park nor the site measures (DGR X/1029/2013) have a rule on walkers’ dogs. Roads: none; 1.5 km of farm track and 3.9 km of mountain path (OSM sac_scale mountain_hiking, T2): caution line. The register grades the path E. The register’s length is rounded (“circa 2800 metri”); the drawn line measures 5.4 km there and back. EU-DEM check: 426 m up. No board months on the page: the season is the snow estimate. The register notes that the road beyond the Colle della Maddalena to the Piani dell’Avaro needs a paid day permit (3 €, note of 22 July 2025). Photo: the small lake on the Piani dell’Avaro with the Rifugio Monte Avaro, Commons, 17 m from the line, taken in November without snow.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piani dell’Avaro – path 101 – Laghi di Ponteranica (Cusio, Alta Valle Brembana)",
+      distance: 5.6,
+      elevation: 410,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Piani dell’Avaro to the Laghi di Ponteranica (about 2.8 km, about 410 m up, 1 h 15 out and 50 min back). ORMA walks it there and back on the same path: 5.6 km with 410 m of climb, about 2 h 05.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Piani dell’Avaro, at the end of the road up from Cusio, by the Rifugio albergo Monte Avaro (1,702 m). The register notes that the road beyond the Colle della Maddalena needs a paid day permit, sold at a machine before the toll stretch.",
+        "sequence": "Take the farm track that climbs the slope north of the hotel. After 10 to 15 minutes you reach a signed fork: path 109A goes left towards the Rifugio Benigni; keep right on path 109. It climbs firmly to meet path 101, the Sentiero delle Orobie Occidentali. Turn right (east) along path 101, which keeps its height, to the fork for the lakes. Here path 101 drops away: leave it, bear left, gain a few metres and follow the path across the slope to the hollow of the Laghi di Ponteranica (2,115 m). Come back the same way.",
+        "switches": "Farm track north from the hotel; right on path 109 at the signed fork with 109A; right (east) on path 101 where 109 meets it; left at the fork for the lakes, across the slope to the Laghi di Ponteranica; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 109 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/109",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The small lake on the Piani dell’Avaro, where the walk starts (Pier B. on Wikimedia Commons, CC BY-SA 3.0), 13 November 2011, 17 m from the line.",
+        route: "Official one-way walk of 2.8 km from The Piani dell’Avaro above Cusio, by the Rifugio albergo Monte Avaro (1,702 m), where path 109 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 109 from the Piani dell’Avaro, with a short stretch on path 101, to the Laghi di Ponteranica, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.8 km, about 410 m up, E, from 1,702 m at the Piani dell’Avaro to 2,115 m at the lakes, 1 h 15 out and 50 min back (CAI Bergamo, Geoportale, path 109). There and back on the same path: 5.6 km with 410 m of climb, about 2 h 05 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 109: Piani dell’Avaro - Laghi di Ponteranica” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Cusio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "The whole line is in the Parco delle Orobie Bergamasche and its ZPS IT2060401, and most of it in the ZSC IT2060001 Valtorta e Valmoresca (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026). The measures for the ZSC (DGR X/1029/2013) have no rule on walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths","There is no shade at all: on warm days start early and carry water for your dog","In summer cows may graze on the Piani dell’Avaro: keep your dog on a short lead near the herds and away from calves","The lakes are at 2,115 m: snow can lie on the path into early summer and come back in autumn"],
+      terrainType: "Farm track and mountain path",
+      shadeDescription: "In full sun: the whole walk is on open pasture and scree slopes above the tree line.",
+      terrainDescription: "A short high walk in the western Orobie, from the wide pastures of the Piani dell’Avaro to the Ponteranica lakes, small tarns in a high hollow at 2,115 m. The middle stretch follows the Sentiero delle Orobie Occidentali across the slope.",
+      waterDescription: "There is a pond on the Piani dell’Avaro and the lakes at the top, but no fountain is mapped on the path: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead near the cows on the Piani dell’Avaro.",
+      tips: "Start by the Rifugio albergo Monte Avaro on the Piani dell’Avaro above Cusio: 2.8 km and about 410 m up to the Laghi di Ponteranica, then the same way back, about 2 h 05 in all as the CAI Bergamo register gives it. The road to the Piani dell’Avaro needs a paid day permit.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 109: Piani dell’Avaro - Laghi di Ponteranica", url: "https://caibergamo.it/geoportale/sentieri/109" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.006182, lng: 9.597978, label: "The Piani dell’Avaro above Cusio, by the Rifugio albergo Monte Avaro (1,702 m), where path 109 starts" },
+      desc: "CAI path 109 from the pastures of the Piani dell’Avaro above Cusio up to the Ponteranica lakes at 2,115 m in the western Orobie: 5.6 km there and back with 410 m of climb, about 2 h 05."
+    },
+    'orobie-passo-branchino-mezzeno': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 1).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 219: Baite di Mezzeno - Passo Branchino (sentiero delle Farfalle)”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Roncobello, with the pass on the border with Oltre il Colle (no Roncobello dog rule found online: national rule; Oltre il Colle’s dog regulation, C.C. 8 of 31 March 2006, art. 4, asks for a lead or muzzle on public ground). The whole line is in the Parco delle Orobie Bergamasche and about half of it in the ZPS IT2060401; no ZSC (Regione Lombardia map services, 13 points). Roads: none; 670 m of gravel track at the start, the rest path, of which 3.5 km mountain path (OSM sac_scale mountain_hiking, T2): caution line. The register grades the path E. The register’s length is rounded; the drawn line measures 5.1 km. EU-DEM check: 303 m up there and back (the path drops to the stream first). Photo: the CAI signpost for path 219 at the Baite di Mezzeno, Commons, 2 m from the line, August 2022.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Baite di Mezzeno – Casera di Mezzeno – Baita del Branchino – Passo Branchino (Roncobello, Alta Valle Brembana)",
+      distance: 5.2,
+      elevation: 240,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Baite di Mezzeno to the Passo Branchino (about 2.6 km, about 240 m up, 50 min out and 40 min back). ORMA walks it there and back on the same path: 5.2 km with 240 m of climb, about 1 h 30.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Baite di Mezzeno, at the end of the road up from Roncobello and Capovalle (about 1,600 m), where a CAI signpost points to the Passo Branchino on path 219.",
+        "sequence": "From the car park go down the lane to cross the stream and reach the Casera di Mezzeno. Carry on south on the path, first over meadows and then through woods, climbing steadily to cross the foot of the high rocks of the Corno Branchino. Now out of the wood, you reach the Baita del Branchino. Bearing gradually left, cross easy pastures to the wide saddle of the Passo Branchino (1,821 m), with a fine view of the Lago Branchino just below. Come back the same way.",
+        "switches": "Down the lane from the car park and over the stream to the Casera di Mezzeno; south on path 219 over meadows and through the wood below the Corno Branchino; past the Baita del Branchino; left over the pastures to the Passo Branchino; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 219 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/219",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The CAI signpost at the Baite di Mezzeno, where path 219 to the Passo Branchino starts (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 24 August 2022, 2 m from the line.",
+        route: "Official one-way walk of 2.6 km from The car park at the Baite di Mezzeno above Roncobello (Capovalle), about 1,600 m, where path 219 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 219 and the Passo Branchino from the Baite di Mezzeno, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.6 km, about 240 m up, E, from about 1,600 m at the Baite di Mezzeno to 1,821 m at the Passo Branchino, 50 min out and 40 min back (CAI Bergamo, Geoportale, path 219). There and back on the same path: 5.2 km with 240 m of climb, about 1 h 30 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 219: Baite di Mezzeno - Passo Branchino (sentiero delle Farfalle)” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Roncobello, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. At the pass the line touches the Comune di Oltre il Colle, whose dog regulation (C.C. 8 of 31 March 2006, art. 4) asks for dogs on a lead or with a muzzle on public ground",
+          "The whole line is in the Parco delle Orobie Bergamasche and about half of it in the ZPS IT2060401; no ZSC on the line (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.5 km of the walk is mountain path (T2): stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths","The upper half is open pasture in full sun: on warm days start early and carry water for your dog","In summer cows may graze at the Casera di Mezzeno and on the pastures of the pass: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Short gravel track, then mountain path",
+      shadeDescription: "Mostly in the sun: a stretch of wood below the Corno Branchino gives some shade, the meadows and the pastures of the pass are open.",
+      terrainDescription: "An easy mountain walk above Roncobello, known as the Sentiero delle Farfalle. From the huts of Mezzeno it climbs gently over meadows and through a wood below the high rocks of the Corno Branchino to the wide grassy Passo Branchino, with the Lago Branchino just beyond.",
+      waterDescription: "The path crosses the stream at the Casera di Mezzeno near the start; no fountain is mapped on the way up. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead near the cows at the Casera di Mezzeno and on the pastures of the pass.",
+      tips: "Start at the car park by the Baite di Mezzeno above Roncobello: 2.6 km and about 240 m up to the Passo Branchino, then the same way back, about 1 h 30 in all as the CAI Bergamo register gives it. The register recommends May to October.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 219: Baite di Mezzeno - Passo Branchino (sentiero delle Farfalle)", url: "https://caibergamo.it/geoportale/sentieri/219" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006)", url: "https://www.comune.oltreilcolle.bg.it/c016146/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/11" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.965145, lng: 9.800212, label: "The car park at the Baite di Mezzeno above Roncobello (Capovalle), about 1,600 m, where path 219 starts" },
+      desc: "CAI path 219, the Sentiero delle Farfalle, from the Baite di Mezzeno above Roncobello over meadows and through woods to the grassy Passo Branchino at 1,821 m: 5.2 km there and back with 240 m of climb, about 1 h 30."
+    },
+    'orobie-rifugio-gherardi-regadur-pizzino': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 1).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 120: Pizzino - Rifugio Gherardi - Bocchetta di Regadur”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Taleggio (no commune dog rule found online: national rule). Most of the line is in the Parco delle Orobie Bergamasche and its ZPS IT2060401, and the last stretch below the Bocchetta di Regadur in the ZSC IT2060007 Valle Asinina (Regione Lombardia map services, 13 points); neither the park nor the site measures (DGR X/1029/2013) have a rule on walkers’ dogs. Roads: the line meets the lane at Quindicina for about 20 m; the rest is path: 6.5 km T1 (OSM sac_scale hiking) and 2.05 km mountain path (mountain_hiking, T2) beyond the hut: caution line. The register grades the path E and warns of scree gullies beyond the hut, not to be walked in winter or with snow because of avalanches: hazard line. Climb: 582 m up and 14 m down one way, so 596 m there and back; EU-DEM check 529 m. The drawn line measures 8.6 km. Photo: the CAI signpost for path 120 on the pastures by the Rifugio Gherardi, Commons, 2 m from the line, October 2022.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Quindicina (Pizzino) – Foppalunga – Rifugio Gherardi – Bocchetta di Regadur (Taleggio, Val Taleggio)",
+      distance: 8.8,
+      elevation: 596,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Quindicina above Pizzino to the Bocchetta di Regadur (about 4.4 km, about 582 m up and 14 m down, 1 h 50 out and 1 h 15 back). ORMA walks it there and back on the same path: 8.8 km with 596 m of climb, about 3 h 05.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start just before the hamlet of Quindicina, above Pizzino in the Val Taleggio, where a CAI signpost (1,285 m) marks path 120 leaving the lane on the left.",
+        "sequence": "Take the path up to the left. After a short stretch in the wood it bears right to a pasture with huts and a fine view of the Resegone, then climbs easily to the plateau of the Rifugio Gherardi (1,650 m, about 1 h 10), where path 150A leaves for the Piani di Artavaggio. Carry on north to the former Rifugio Cesare Battisti, where the view opens over the Grigne. Beyond it the path climbs more firmly and crosses the slope among dwarf pines, cutting across a few scree gullies, to the Bocchetta di Regadur (1,850 m), where it meets path 101. Come back the same way.",
+        "switches": "Left off the lane on path 120 at the signpost before Quindicina; up through the wood and over the pastures to the Rifugio Gherardi; north past the former Rifugio Battisti; across the slope and the scree gullies to the Bocchetta di Regadur; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 120 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/120",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The CAI signpost on the pastures by the Rifugio Gherardi, on path 120 to the Bocchetta di Regadur (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 2 October 2022, 2 m from the line.",
+        route: "Official one-way walk of 4.4 km from The CAI signpost just before Quindicina above Pizzino (Taleggio), at 1,285 m, where path 120 leaves the lane, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.6 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 120, the Rifugio Gherardi and the Bocchetta di Regadur from Quindicina, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 4.4 km, about 582 m up and 14 m down, E, from 1,285 m at Quindicina by the Rifugio Gherardi (1,650 m) to 1,850 m at the Bocchetta di Regadur, 1 h 50 out and 1 h 15 back (CAI Bergamo, Geoportale, path 120). There and back on the same path: 8.8 km with 596 m of climb, about 3 h 05 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 120: Pizzino - Rifugio Gherardi - Bocchetta di Regadur” (path sheet, IODL 2.0)",
+          "No dog rule found online for the Comune di Taleggio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Most of the line is in the Parco delle Orobie Bergamasche and its ZPS IT2060401, and the last stretch in the ZSC IT2060007 Valle Asinina (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026). The measures for the ZSC (DGR X/1029/2013) have no rule on walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Beyond the Rifugio Gherardi about 2 km is mountain path (T2) that crosses scree gullies: keep your dog on a lead there and take it slowly","The register warns that the stretch beyond the hut must not be walked in winter or with snow, because avalanches often come down the gullies","Almost the whole walk is open pasture in full sun: on warm days start early and carry water for your dog","In summer cows may graze on the pastures around the Rifugio Gherardi: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Woodland and pasture path, then mountain path",
+      shadeDescription: "Almost all in the sun: only the short wood above Quindicina is shaded; the pastures and the slope below the pass are open.",
+      terrainDescription: "A walk over the high pastures of the Val Taleggio to the Rifugio Gherardi on its wide grassy plateau and on to a pass on the Sentiero delle Orobie Occidentali. The views run from the Resegone to the Grigne. The last stretch crosses a slope of dwarf pines and scree.",
+      waterDescription: "No fountain is mapped on the path; the Rifugio Gherardi, when open, is the only stop. Bring plenty of water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead near the cows around the Rifugio Gherardi and on the scree gullies beyond it.",
+      tips: "Start at the signpost before Quindicina above Pizzino: about 1 h 10 to the Rifugio Gherardi and 4.4 km with about 580 m up to the Bocchetta di Regadur, then the same way back, about 3 h 05 in all as the CAI Bergamo register gives it. The register recommends April to October.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 120: Pizzino - Rifugio Gherardi - Bocchetta di Regadur", url: "https://caibergamo.it/geoportale/sentieri/120" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.920123, lng: 9.58023, label: "The CAI signpost just before Quindicina above Pizzino (Taleggio), at 1,285 m, where path 120 leaves the lane" },
+      desc: "CAI path 120 from Quindicina above Pizzino over the pastures of the Val Taleggio to the Rifugio Gherardi and the Bocchetta di Regadur at 1,850 m: 8.8 km there and back with 596 m of climb, about 3 h 05."
+    },
+    'orobie-cima-di-grem-plassa-zambla': {
+      // Hand audit: 7 December 2026, verified on arrival (new-trail Lombardy, CAI Bergamo register batch 1).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 237: Rifugio SABA - Cima di Grem”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // Commune: Oltre il Colle, with the summit ridge on the border with Gorno, Oneta and Premolo. Oltre il Colle’s dog regulation (C.C. 8 of 31 March 2006) asks for dogs on a lead (at most 3 m) or with a muzzle on public ground, which includes rural ways of public passage (art. 2 and 4): lead line. The whole line is in the Parco delle Orobie Bergamasche, and most of it in the ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, 13 points); neither the park nor the site measures (DGR X/1029/2013) have a rule on walkers’ dogs. Roads: none; 4.2 km of farm track (gravel and concrete) and 7 km of mountain path (OSM sac_scale mountain_hiking, T2): caution line. The register grades the path E. Climb: the register gives about 450 m up and 0 m down for a path that crosses the slope with small ups and downs; EU-DEM measures 547 m up there and back. The drawn line measures 11.2 km. Photo: the CAI signpost where path 237 meets path 238 below the Baita Camplano, Commons, 1 m from the line, October 2022.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plassa di Zambla – Baita Zuccone – Baita Camplano – Bocchetta di Grem – Cima di Grem (Oltre il Colle, Val Serina)",
+      distance: 11.2,
+      elevation: 450,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Plassa di Zambla to the Cima di Grem (about 5.6 km, about 450 m up, 1 h 50 out and 1 h 20 back). ORMA walks it there and back on the same path: 11.2 km with 450 m of climb, about 3 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Plassa above Zambla Alta, at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A.; the register says you can park at Plassa in summer.",
+        "sequence": "Leave on your left path 221, which climbs to the Rifugio Capanna 2000, and follow the farm track that climbs to the right as far as the hairpin at 1,809 m. There leave the track to the right and cross the slope to the Baita Zuccone. From the hut carry on across the south side of the Pizzo Arera until you meet path 238, which comes up from the Colle di Zambla. A short climb leads to the Baita Camplano (1,831 m), where path 240 leaves for Santamaria in Leten. Go on south to look out over the Val Serina again and follow the path across the slope to the Bocchetta di Grem (1,976 m), just below the summit, where paths 223 and 263 meet. A last short pull leads to the Cima di Grem (2,049 m). Come back the same way.",
+        "switches": "Right on the farm track at the start, leaving path 221 on the left; right off the track at the hairpin at 1,809 m to the Baita Zuccone; across the slope to the junction with path 238 and up to the Baita Camplano; south across the slope to the Bocchetta di Grem; up to the Cima di Grem; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 237 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/237",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-07"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-07',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The CAI signpost on path 237 below the Baita Camplano, pointing to the Cima di Grem (Amadvance on Wikimedia Commons, CC BY-SA 4.0), 29 October 2022, 1 m from the line.",
+        route: "Official one-way walk of 5.6 km from Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 237 and the Cima di Grem from Plassa di Zambla, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 5.6 km, about 450 m up, E, from about 1,600 m at Plassa di Zambla to 2,049 m on the Cima di Grem, 1 h 50 out and 1 h 20 back (CAI Bergamo, Geoportale, path 237). There and back on the same path: 11.2 km with 450 m of climb, about 3 h 10 with the register’s two times added. The path crosses the slope with small ups and downs, so expect a little more climb than the register’s figure."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 237: Rifugio SABA - Cima di Grem” (path sheet, IODL 2.0)",
+          "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006), art. 4: on public ground dogs must be kept “al guinzaglio o muniti di idonea museruola”, the lead at most 3 m; art. 2 counts rural ways of public passage as public ground",
+          "The whole line is in the Parco delle Orobie Bergamasche, and most of it in the ZPS IT2060401 and the ZSC IT2060009 Val Nossana – Cima di Grem (Regione Lombardia map services, checked 7 Dec 2026). The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs (read 7 Dec 2026). The measures for the ZSC (DGR X/1029/2013) have no rule on walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-07'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths","About 7 km of the walk is mountain path (T2) across steep grassy slopes: narrow in places, keep your dog close and take it slowly","There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog","In summer cows may graze around the Baita Zuccone and the Baita Camplano: keep your dog on a short lead near the herds","The Cima di Grem is an open summit: keep your dog on a lead at the top"],
+      terrainType: "Farm track, then mountain path across grassy slopes",
+      shadeDescription: "In full sun: the whole walk runs over open pasture on the south side of the Pizzo Arera.",
+      terrainDescription: "A long balcony walk above the Val Serina and the Val del Riso, across the sunny pastures on the south side of the Pizzo Arera to the summit of the Cima di Grem, with its cross.",
+      waterDescription: "OSM maps cattle troughs beside the track and the path, but no drinking fountain: bring plenty of water and a bowl for your dog.",
+      dogNotes: "Oltre il Colle asks for a lead of at most 3 m, or a muzzle, on public ground; keep your dog on a short lead near the herds and on the summit.",
+      tips: "Start at Plassa above Zambla Alta: 5.6 km and about 450 m up to the Cima di Grem, then the same way back, about 3 h 10 in all as the CAI Bergamo register gives it. The register recommends April to October and says you can park at Plassa in summer.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 237: Rifugio SABA - Cima di Grem", url: "https://caibergamo.it/geoportale/sentieri/237" },
+        { label: "Comune di Oltre il Colle, Regolamento per la detenzione di cani (C.C. 8 of 31 March 2006)", url: "https://www.comune.oltreilcolle.bg.it/c016146/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/11" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.917341, lng: 9.79431, label: "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts" },
+      desc: "CAI path 237 from Plassa above Zambla Alta across the sunny pastures below the Pizzo Arera to the cross on the Cima di Grem at 2,049 m: 11.2 km there and back with 450 m of climb, about 3 h 10."
     }
   };
 

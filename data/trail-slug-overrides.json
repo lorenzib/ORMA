@@ -3576,6 +3576,26 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "name": "Laghi di Ponteranica from the Piani dell’Avaro",
+      "slug": "laghi-di-ponteranica-piani-dell-avaro",
+      "gloss": "CAI path 109 from the high pastures of the Piani dell’Avaro above Cusio, up a farm track and a mountain path to the Sentiero delle Orobie and along the slope to the hollow of the Ponteranica lakes at 2,115 m, and back the same way"
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "name": "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)",
+      "slug": "passo-branchino-baite-di-mezzeno",
+      "gloss": "CAI path 219, the Sentiero delle Farfalle, from the Baite di Mezzeno above Roncobello, across the stream to the Casera di Mezzeno and up through meadows and woods below the rocks of the Corno Branchino to the pastures of the Passo Branchino at 1,821 m, and back the same way"
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "name": "Rifugio Gherardi and the Bocchetta di Regadur from Pizzino (Val Taleggio)",
+      "slug": "rifugio-gherardi-bocchetta-regadur-pizzino",
+      "gloss": "CAI path 120 from Quindicina above Pizzino in the Val Taleggio, up through a wood and over pastures with a view of the Resegone to the plateau of the Rifugio Gherardi, and on across the slope among dwarf pines to the Bocchetta di Regadur at 1,850 m, and back the same way"
+    },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "name": "Cima di Grem from Plassa di Zambla",
+      "slug": "cima-di-grem-plassa-di-zambla",
+      "gloss": "CAI path 237 from Plassa above Zambla Alta, up a farm track to the Baita Zuccone and across the sunny south side of the Pizzo Arera to the Baita Camplano and the Bocchetta di Grem, with a last short pull to the cross on the Cima di Grem at 2,049 m, and back the same way"
     }
   }
 }

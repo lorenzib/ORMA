@@ -6445,6 +6445,74 @@
       }
     },
     {
+      "id": "orobie-cima-di-grem-plassa-zambla",
+      "approvedReviewId": "commons-orobie-cima-di-grem-plassa-zambla-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-grem-signpost-237.jpg",
+        "heroImage": "images/trails/orobie-grem-signpost-237.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 237 Cima di Grem, above a narrow path that crosses autumn-brown grassy slopes below pale limestone rocks under a clear blue sky",
+        "imageCredit": "The CAI signpost on path 237 below the Baita Camplano, pointing to the Cima di Grem",
+        "imageCreditText": "The CAI signpost on path 237 below the Baita Camplano, pointing to the Cima di Grem by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20221029-grem-107.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-laghi-ponteranica-piani-avaro",
+      "approvedReviewId": "commons-orobie-laghi-ponteranica-piani-avaro-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-piani-avaro-lago.jpg",
+        "heroImage": "images/trails/orobie-piani-avaro-lago.jpg",
+        "imageAlt": "A still mountain pond reflecting brown autumn slopes and larch woods, with a white hut on the pasture behind it and snowy peaks in the distance under a clear blue sky",
+        "imageCredit": "The small lake on the Piani dell’Avaro, where the walk starts",
+        "imageCreditText": "The small lake on the Piani dell’Avaro, where the walk starts by Pier B.",
+        "imageCreator": "Pier B.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cusio_Lago_ai_Piani_dell'Avaro_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-passo-branchino-mezzeno",
+      "approvedReviewId": "commons-orobie-passo-branchino-mezzeno-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-mezzeno-signpost-219.jpg",
+        "heroImage": "images/trails/orobie-mezzeno-signpost-219.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 219 Passo Branchino, beside a stony path that climbs between green slopes dotted with larches under a blue sky with a few clouds",
+        "imageCredit": "The CAI signpost at the Baite di Mezzeno, where path 219 to the Passo Branchino starts",
+        "imageCreditText": "The CAI signpost at the Baite di Mezzeno, where path 219 to the Passo Branchino starts by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20220824-mezzeno-103.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-rifugio-gherardi-regadur-pizzino",
+      "approvedReviewId": "commons-orobie-rifugio-gherardi-regadur-pizzino-on-route",
+      "approvedAt": "2026-12-07T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-gherardi-signpost-120.jpg",
+        "heroImage": "images/trails/orobie-gherardi-signpost-120.jpg",
+        "imageAlt": "A post of red-and-white CAI trail signs, one reading 120 Bocchetta Regadur, on a grassy mountain pasture with scattered limestone rocks and a rounded summit behind under a deep blue sky",
+        "imageCredit": "The CAI signpost on the pastures by the Rifugio Gherardi, on path 120 to the Bocchetta di Regadur",
+        "imageCreditText": "The CAI signpost on the pastures by the Rifugio Gherardi, on path 120 to the Bocchetta di Regadur by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20221002-corno_zuccone_sud-050.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osm-10116283",
       "approvedReviewId": "hand-audit-osm-10116283",
       "approvedAt": "2026-12-02T12:00:00.000Z",

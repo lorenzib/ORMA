@@ -617,8 +617,11 @@ describe('the existing-site verification boundary',()=>{
     // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
     // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
     // Passo Sella from Canazei.
-    expect(catalogue).toHaveLength(833);
-    expect(currentSiteTrails(catalogue)).toHaveLength(831);
+    // Then 837 and 835 with four Orobie walks from the CAI Bergamo path
+    // register: the Laghi di Ponteranica, the Passo Branchino, the Rifugio
+    // Gherardi and the Cima di Grem.
+    expect(catalogue).toHaveLength(837);
+    expect(currentSiteTrails(catalogue)).toHaveLength(835);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -5935,6 +5935,78 @@
         "highPoint": 2524
       }
     },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "highPoint": 1957,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 237: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/237",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "highPoint": 2105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2105
+      }
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "highPoint": 1782,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 219: recommended period May to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/219",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "highPoint": 1831,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 120: recommended period April to October",
+          "url": "https://caibergamo.it/geoportale/sentieri/120",
+          "accessedAt": "2026-12-07"
+        }
+      }
+    },
     "osm-10116283": {
       "highPoint": 1457,
       "snow": {
