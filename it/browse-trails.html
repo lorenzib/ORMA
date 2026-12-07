@@ -501,11 +501,6 @@
               <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Mostra gli itinerari lunghi di più giorni (oltre 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
             </div>
           </div>
-          <div class="browse-filter-group browse-filter-group--phone">
-            <div class="browse-quick-filters">
-              <button type="button" class="browse-quick-filter" id="browseSavedSheet" aria-pressed="false"><span data-i18n="browse.saved.sheet">Solo salvati</span></button>
-            </div>
-          </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
         </div>
       </div>
@@ -2370,14 +2365,13 @@
       if(!filtersBtn) return;
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
-      // On a phone Distance, Trail level and Saved are inside Filters too,
-      // so they count there.
+      // On a phone Distance and Trail level are inside Filters too, so they
+      // count there. Saved is not: the Saved tab already lists them (owner,
+      // 7 Dec 2026).
       const phoneSheet = typeof window.matchMedia === 'function' && window.matchMedia('(max-width:700px)').matches;
       const outside = ['search','country','region','valley','collection','theme'].concat(phoneSheet ? [] : ['distance','terrain']);
-      const savedSheet = document.getElementById('browseSavedSheet');
-      if(savedSheet) savedSheet.setAttribute('aria-pressed', String(savedOnly));
       const n = filterApi.active(currentFilterState())
-        .filter(item => !outside.includes(item.key)).length + (phoneSheet && savedOnly ? 1 : 0);
+        .filter(item => !outside.includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }
@@ -2887,8 +2881,6 @@
       page = 1;
       renderPage('push');
     });
-    const savedSheetBtn = document.getElementById('browseSavedSheet');
-    if(savedSheetBtn && savedOnlyBtn) savedSheetBtn.addEventListener('click', () => savedOnlyBtn.click());
     if(savedOnlyBtn) savedOnlyBtn.addEventListener('click', () => {
       if(!window.DoloPawsAuth || !window.DoloPawsAuth.currentUser){
         window.location.href = 'saved.html';
