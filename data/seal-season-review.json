@@ -2,6 +2,7 @@
   "contractVersion": "seal-season-review-v1",
   "note": "Verified walks whose text names a lift but that do not ride one, checked by hand: the lift is near the start, passed on the way, an optional ride, or gone. A walk that rides a lift is declared in data/lift-access.json instead. scripts/check-seal-seasons.js reads this list.",
   "liftMentions": {
+    "campiglio-sat-vallesinella-groste": "Ends at the Rifugio Graffer beside the top station of the Grostè cable car, named as an optional ride down to Campiglio; the walk is on foot from Vallesinella and back, and rides no lift.",
     "fassa-sat-alba-rifugio-contrin": "Starts at the Ciampac cable-car car park in Alba and passes the station on foot; rides no lift.",
     "fassa-sat-vigo-ciampedie": "Walks up from Vigo di Fassa on foot; the Vigo–Ciampedìe cable car is only an optional ride down.",
     "osm-21021130": "The Palafour chairlift and the Chardonnet, Replat and Grand Huit lifts are only passed on foot: the walk starts beside the Palafour lower station and climbs on paths; rides no lift.",

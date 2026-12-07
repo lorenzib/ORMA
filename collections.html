@@ -13,7 +13,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261202-95">
-<link rel="stylesheet" href="geo-filters.css?v=20260904-1">
+<link rel="stylesheet" href="collections.css?v=20261207-1">
+<!-- An opened collection has its own title; the list heading never flashes first. -->
+<script>if(/[?&]collection=/.test(location.search))document.documentElement.classList.add('collection-open');</script>
 </head>
 <body>
 <div class="topnav">
@@ -29,27 +31,10 @@
 
 <header class="collections-intro section-page-head content-canvas browse-canvas-head">
   <h1 data-i18n="account.nav.collections">Collections</h1>
-  <p class="section-page-subtitle" data-i18n="page.collections.areabasedShortlistsForPlanningA">Area-based shortlists for planning a few days or a week with your dog. Every collection stays within one country and one region.</p>
+  <p class="section-page-subtitle" data-i18n="page.collections.areabasedShortlistsForPlanningA">Ready-made shortlists for a few days away with your dog.</p>
 </header>
 
 <main class="collections-wrap section-page-wrap content-canvas browse-canvas-wrap">
-  <section class="collection-discovery" aria-label="Search and filter collections" data-i18n-aria-label="page.collections.searchAndFilterCollections">
-    <label class="collection-search">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
-      <input id="collectionSearch" type="search" placeholder="Search collections" aria-label="Search collections" data-i18n-aria-label="page.collections.searchCollections" data-i18n-ph="page.collections.searchCollections">
-    </label>
-    <div class="collection-area-filters" aria-label="Collection location" data-i18n-aria-label="page.collections.collectionLocation">
-      <span class="collection-area-filter area-select-shell geo-filter-control"><select id="collectionCountrySelect" data-compact-label data-control-kicker="Country" data-kicker-until-selected data-i18n-aria-label="a11y.collections.countryFilter" aria-label="Filter collections by country"></select></span>
-      <span class="collection-area-filter area-select-shell geo-filter-control"><select id="collectionRegionSelect" data-compact-label data-control-kicker="Region" data-kicker-until-selected data-i18n-aria-label="a11y.collections.regionFilter" aria-label="Filter collections by region"></select></span>
-      <span class="collection-area-filter area-select-shell geo-filter-control"><select id="collectionValleySelect" data-compact-label data-control-kicker="Valley" data-kicker-until-selected data-i18n-aria-label="a11y.collections.valleyFilter" aria-label="Filter collections by valley"></select></span>
-    </div>
-    <div class="collection-theme-choices" aria-label="Collection themes" data-i18n-aria-label="page.collections.collectionThemes">
-      <button type="button" data-collection-theme="gentle" aria-pressed="false"><span data-dp-icon="gentle" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="page.collections.gentleWalks">Gentle walks</span></button>
-      <button type="button" data-collection-theme="summer" aria-pressed="false"><span data-dp-icon="summer" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="page.collections.summer">Summer</span></button>
-      <button type="button" data-collection-theme="scenic" aria-pressed="false"><span data-dp-icon="scenic" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="page.collections.scenic">Scenic</span></button>
-    </div>
-  </section>
-  <div class="collection-results-meta"><span id="collectionResultCount" aria-live="polite"></span><button id="collectionFiltersClear" type="button" hidden data-i18n="page.collections.clearAllFilters">Clear all filters</button></div>
   <section id="collectionsGrid" class="collections-grid" aria-label="Trail collections" aria-live="polite" data-i18n-aria-label="page.collections.trailCollections"></section>
 </main>
 
@@ -135,10 +120,11 @@
 <script src="route-return.js?v=20261201-10" defer></script>
 <script src="scoring.js?v=20260815-4" defer></script>
 <script src="collections-data.js?v=20261202-60" defer></script>
-<script src="area-dropdown.js?v=20261128-12" defer></script>
+<script src="orma-icons.js?v=20261204-1" defer></script>
+<script src="match-verdict.js?v=20261128-2" defer></script>
 <script src="map-runtime.js?v=20261128-14" defer></script>
 <script src="map-style.js?v=20261120-3" defer></script>
 <script src="trail-season-words.js?v=20261201-64" defer></script>
-<script src="collections-page.js?v=20261202-102" defer></script>
+<script src="collections-page.js?v=20261207-1" defer></script>
 </body>
 </html>
