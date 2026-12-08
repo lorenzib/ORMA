@@ -1088,12 +1088,17 @@
       ? tx('How a walk fits {name}', { name: state.custom.meta.name })
       : tx('How a walk fits your dog');
     var pct = typeof walk.verdict.score === 'number' && isFinite(walk.verdict.score) ? Math.round(walk.verdict.score) + '%' : '';
-    var dogs = routeDogs().map(function (k) {
+    var dogBtn = function (k) {
       var on = k === key;
       var sub = k === 'custom' ? '' : (PRESETS[k] || {}).sub || '';
       return '<button type="button" class="hp-route-dog" data-action="route-dog" data-dog="' + esc(k) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
         esc(routeDogName(k)) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</button>';
-    }).join('');
+    };
+    // The chosen dog first, then the others under a plain prompt, so it is
+    // clear the other chips are there to try.
+    var others = routeDogs().filter(function (k) { return k !== key; });
+    var dogs = '<span>' + esc(tx('Scored for')) + '</span>' + dogBtn(key) +
+      (others.length ? '<span class="hp-route-try">' + esc(tx('Try another dog:')) + '</span>' + others.map(dogBtn).join('') : '');
     var rows = walk.rows.map(function (r) {
       var ok = r.tone === 'ok';
       return '<li class="hp-fit hp-fit--' + (ok ? 'ok' : 'cost') + '"><b>' + esc(r.topic) + '</b>' +
@@ -1102,8 +1107,8 @@
     return '<section class="hp-preview hp-route" id="hpRoute" aria-labelledby="hpPreviewTitle">' +
       '<div class="hp-coll-head"><h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
         '<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">' + esc(tx('Open the full map →')) + '</a></div>' +
-      '<p class="hp-route-lede">' + esc(tx('Pick a dog: the same walk scores differently. The marks show where things happen on the route.')) + '</p>' +
-      '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Score it for')) + '"><span>' + esc(tx('Score it for')) + '</span>' + dogs + '</div>' +
+      '<p class="hp-route-lede">' + esc(tx('The same walk scores differently for each dog. The marks show where things happen on the route.')) + '</p>' +
+      '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Try another dog:')) + '">' + dogs + '</div>' +
       '<div class="hp-preview-card hp-route-card">' +
         '<a class="hp-preview-map hp-route-map" href="' + esc(trailHref(walk.t)) + '">' +
           (route ? '<span class="hp-route-basemap" id="hpRouteMap"></span><span class="hp-route-overlay">' + routeSvg(route) + '</span>' : '') + '</a>' +

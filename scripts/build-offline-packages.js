@@ -19,7 +19,7 @@
  *
  * Which trails: those the site shows as Verified (evidence tier route-audited
  * or field-verified), by the same rule the badge uses. A trail that loses its
- * seal loses its package with --prune. The two pilots are never rebuilt here:
+ * seal, or is withdrawn to a draft, loses its package with --prune. The two pilots are never rebuilt here:
  * their revisions are named by the physical device-test gates.
  *
  * Every package is labelled `source-verified`, the status its trail page shows:
@@ -43,6 +43,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadProductionTrails } = require('./load-production-trails');
+const { adaptLegacyTrail } = require('./trail-adapter');
 const evidence = require('../trust/evidence-v1.js');
 const offlineElevation = require('../offline-elevation.js');
 const routeReturn = require('../route-return.js');
@@ -80,8 +81,16 @@ function isVerified(trail){
   return ['route-audited', 'field-verified'].includes(evidence.tierOf(trail));
 }
 
+// A withdrawn walk keeps its seal but is a draft, off the site, so it gets no
+// package: the routing coverage publishes every packaged graph, and only
+// published trails may be in it (trail-routing-coverage.test.js).
+function isPublished(trail){
+  return adaptLegacyTrail(trail).record.lifecycle === 'published';
+}
+
 function verifiedTrails(trails){
-  return trails.filter(trail => isVerified(trail) && Array.isArray(trail.path) && trail.path.length >= 2);
+  return trails.filter(trail => isVerified(trail) && Array.isArray(trail.path) &&
+    trail.path.length >= 2 && isPublished(trail));
 }
 
 function metresPerDegree(lat){

@@ -4,4 +4,9 @@
     <string name="title_activity_main">ORMA</string>
     <string name="package_name">com.apporma.orma</string>
     <string name="custom_url_scheme">com.apporma.orma</string>
+    <!-- The notification Android shows while a walk records in the background
+         (WalkTrackService.java). -->
+    <string name="walk_track_channel">Walk recording</string>
+    <string name="walk_track_title">Recording your walk</string>
+    <string name="walk_track_text">ORMA keeps recording with the screen off. Open ORMA to pause or finish.</string>
 </resources>
