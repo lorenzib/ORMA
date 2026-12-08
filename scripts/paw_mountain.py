@@ -10,7 +10,7 @@ Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
     dipping in a little between the toes.
 
 The paw is --paper-line from styles.css. The shape behind it is the icon's
-own green (#3D5445), so on the icon only its thin rim shows: an outline in
+own green (#344A3B), so on the icon only its thin rim shows: an outline in
 the paw's colour.
 
 Used by scripts/build-app-icons.py; mountain_paw() returns an RGBA image.
@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 PAW_COLOUR = (222, 221, 208)   # #DEDDD0 --paper-line
-BACK_COLOUR = (61, 84, 69)     # #3D5445, the icon's green (build-app-icons.py GREEN)
+BACK_COLOUR = (52, 74, 59)     # #344A3B, the icon's green (build-app-icons.py GREEN)
 RIM_COLOUR = PAW_COLOUR         # the rim matches the pad and toes
 RIM_WIDTH = 0.02               # the rim around the green, over the paw's height
 TOE_SCALE = 0.78               # toes, against the cut-out's

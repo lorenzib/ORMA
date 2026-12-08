@@ -57,7 +57,7 @@ const stacked = (bg, name, tag) => `
     <span style="font:600 52px/1 'Inter',sans-serif;color:${tag};letter-spacing:.015em;margin-top:-8px">Dog Trails &amp; Terrain Guide</span>
   </div>`;
 
-// Topnav background (--forest, the logo tile's own green), wordmark and tagline colours on dark; --ink and --ink-soft on cream.
+// Topnav background (--forest, a shade lighter than the logo tile), wordmark and tagline colours on dark; --ink and --ink-soft on cream.
 const DARK = ['#3D5445', '#F2EEE2', '#DCE1D4', '#8FA08F'];
 const LIGHT = ['#F6F2E7', '#2E4034', '#59695D', '#A8B2A6'];
 
