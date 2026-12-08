@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T12:27:45.411Z",
+  "generatedAt": "2026-12-08T19:20:03.065Z",
   "regions": {
     "dolomites": {
-      "trailCount": 481,
-      "trails": "data/regions/dolomites-trails.js?v=ee1b10376d69",
+      "trailCount": 484,
+      "trails": "data/regions/dolomites-trails.js?v=76fbc7cae146",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -486,6 +486,9 @@
         "val-corpassa-cai-555-rifugio-vazzoler": "data/trail-details/val-corpassa-cai-555-rifugio-vazzoler.js?v=426357ceb0b9",
         "pecol-cai-556-rifugio-coldai": "data/trail-details/pecol-cai-556-rifugio-coldai.js?v=a9968acbcd6b",
         "misurina-cai-115-rifugio-fonda-savio": "data/trail-details/misurina-cai-115-rifugio-fonda-savio.js?v=d3048ebc5f7c",
+        "bresimo-sat-bordolona-passo-alplaner": "data/trail-details/bresimo-sat-bordolona-passo-alplaner.js?v=ea44a9f8703d",
+        "bresimo-sat-preghena-sella-di-zoccolo": "data/trail-details/bresimo-sat-preghena-sella-di-zoccolo.js?v=25f4e0ede59c",
+        "fassa-sat-passo-costalunga-paolina-hirzelweg": "data/trail-details/fassa-sat-passo-costalunga-paolina-hirzelweg.js?v=8cae68b19403",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1461,6 +1464,9 @@
     "val-corpassa-cai-555-rifugio-vazzoler": "dolomites",
     "pecol-cai-556-rifugio-coldai": "dolomites",
     "misurina-cai-115-rifugio-fonda-savio": "dolomites",
+    "bresimo-sat-bordolona-passo-alplaner": "dolomites",
+    "bresimo-sat-preghena-sella-di-zoccolo": "dolomites",
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2696,6 +2702,9 @@
     "cavallina-santa-maria-del-misma-cenate-sopra": "santa-maria-del-misma-sant-ambrogio",
     "pecol-cai-556-rifugio-coldai": "rifugio-coldai-civetta-pecol",
     "misurina-cai-115-rifugio-fonda-savio": "rifugio-fonda-savio-cadini-misurina",
+    "bresimo-sat-bordolona-passo-alplaner": "passo-alplaner-malga-bordolona",
+    "bresimo-sat-preghena-sella-di-zoccolo": "sella-di-zoccolo-malga-preghena",
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": "rifugio-paolina-hirzelweg-passo-costalunga",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3555,6 +3564,9 @@
     "santa-maria-del-misma-sant-ambrogio": "cavallina-santa-maria-del-misma-cenate-sopra",
     "rifugio-coldai-civetta-pecol": "pecol-cai-556-rifugio-coldai",
     "rifugio-fonda-savio-cadini-misurina": "misurina-cai-115-rifugio-fonda-savio",
+    "passo-alplaner-malga-bordolona": "bresimo-sat-bordolona-passo-alplaner",
+    "sella-di-zoccolo-malga-preghena": "bresimo-sat-preghena-sella-di-zoccolo",
+    "rifugio-paolina-hirzelweg-passo-costalunga": "fassa-sat-passo-costalunga-paolina-hirzelweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

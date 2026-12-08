@@ -6649,6 +6649,30 @@
       "quote": "Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Bordolona di Sotto – Passo Alplaner",
+      "quote": "Catasto SAT · O136 · MALGA BORDOLONA DI SOTTO · PASSO ALPLANER - bivio 12 e 14A-AVS · Difficoltà E · Lunghezza 3980 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T15:00:00.000Z"
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Preghena di Sotto – Sella di Zoccolo",
+      "quote": "Catasto SAT · O118A · MALGA PREGHÉNA DI SOTTO · SELLA DI ZOCCOLO · Difficoltà E · Lunghezza 2610 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T15:00:00.000Z"
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Carezza (Jouf de Ciareja) – quota 2238",
+      "quote": "Catasto SAT · E552 · PASSO CAREZZA - JOUF DE CIAREJA · QUOTA 2238 · Difficoltà E · Lunghezza 4070 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T15:00:00.000Z"
     }
   }
 }

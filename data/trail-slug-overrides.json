@@ -3696,6 +3696,21 @@
       "name": "Rifugio Fonda Savio in the Cadini di Misurina",
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
+    },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "name": "Passo Alplaner from Malga Bordolona (Val di Bresimo)",
+      "slug": "passo-alplaner-malga-bordolona",
+      "gloss": "SAT path 136 from Malga Bordolona di Sotto at the head of the Val di Bresimo, up the open pastures past Malga Bordolona di Sopra to the Passo Alplaner on the ridge to the Val d’Ultimo, and back the same way"
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "name": "Sella di Zoccolo from Malga Preghena (Val di Bresimo)",
+      "slug": "sella-di-zoccolo-malga-preghena",
+      "gloss": "SAT path 118A from Malga Preghena di Sotto in the Val di Bresimo, past the small pond below the malga and up the forest track and the pasture path by Malga Preghena di Sopra to the Sella di Zoccolo on the ridge above the Val di Rabbi, and back the same way"
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "name": "Rifugio Paolina and the Hirzelweg from Passo Costalunga",
+      "slug": "rifugio-paolina-hirzelweg-passo-costalunga",
+      "gloss": "SAT path 552 from the Passo Costalunga (Karerpass) up the slopes below the Roda di Vaèl to the Rifugio Paolina, then along the Hirzelweg (Sentiero del Masarè) under the Rosengarten walls to the junction at 2,238 m, and back the same way"
     }
   }
 }

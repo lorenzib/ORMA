@@ -1261,6 +1261,40 @@
       }
     },
     {
+      "id": "bresimo-sat-bordolona-passo-alplaner",
+      "approvedReviewId": "commons-bresimo-sat-bordolona-passo-alplaner-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bresimo-sat-bordolona-passo-alplaner.jpg",
+        "heroImage": "images/trails/bresimo-sat-bordolona-passo-alplaner.jpg",
+        "imageAlt": "A long stone and timber alpine barn and a small white stone hut on a green pasture, with a gravel track, a cow and grassy slopes with rock outcrops rising behind",
+        "imageCredit": "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner",
+        "imageCreditText": "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner by giovanni bidi",
+        "imageCreator": "giovanni bidi",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_Bordolona_di_Sopra_-_m_2085_slm_-_Bresimo_-_(TN)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bresimo-sat-preghena-sella-di-zoccolo",
+      "approvedReviewId": "commons-bresimo-sat-preghena-sella-di-zoccolo-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bresimo-sat-preghena-sella-di-zoccolo.jpg",
+        "heroImage": "images/trails/bresimo-sat-preghena-sella-di-zoccolo.jpg",
+        "imageAlt": "A gravel track on a dry grassy slope looking down on a small alpine hut and a little pond in a green pasture ringed by larches, with forested mountains under low cloud behind",
+        "imageCredit": "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk",
+        "imageCreditText": "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk by fpaolo71",
+        "imageCreator": "fpaolo71",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Laghetto_di_Malga_Preghena_in_Val_di_Bresimo_(TN)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "brixen-alto-sentiero-di-lazfons",
       "approvedReviewId": "commons-brixen-alto-sentiero-di-lazfons-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -3059,6 +3093,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marmolada_in_Giugno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-passo-costalunga-paolina-hirzelweg",
+      "approvedReviewId": "commons-fassa-sat-passo-costalunga-paolina-hirzelweg-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-passo-costalunga-paolina-hirzelweg.jpg",
+        "heroImage": "images/trails/fassa-sat-passo-costalunga-paolina-hirzelweg.jpg",
+        "imageAlt": "A cream-coloured mountain hut with brown shutters and a dark roof on a gravel terrace, with wild flowers in the foreground and the grey rock towers of the Latemar against a clear blue sky behind",
+        "imageCredit": "The Rifugio Paolina with the Latemar behind, halfway along the walk",
+        "imageCreditText": "The Rifugio Paolina with the Latemar behind, halfway along the walk by Petr1888",
+        "imageCreator": "Petr1888",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Paolinah%C3%BCtte_in_July_2015_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },

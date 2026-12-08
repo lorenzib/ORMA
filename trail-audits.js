@@ -97914,6 +97914,211 @@
       ],
       startPoint: { lat: 46.591171, lng: 12.262648, label: "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts" },
       desc: "CAI path 115 from the Pian dei Spiriti above Misurina into the stony basin of the Cadini di Misurina to the Rifugio Fonda Savio on the Passo dei Tocci: 6.3 km there and back with 508 m of climb, about 3 h 30."
+    },
+    'bresimo-sat-bordolona-passo-alplaner': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Bordolona di Sotto – Passo Alplaner”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bresimo (no commune dog rule found online: national rule); the Passo Alplaner itself is on the border with Ulten (South Tyrol). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026), and the line is outside the Stelvio National Park (OSM relation 300032). Roads: none; the start is the car park of Malga Bordolona di Sotto at the end of the Val di Bresimo road, and the line is path all the way, about 3.8 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 136 (relation 7397294, reg_ref O136), 3.89 km against the register’s 3.98 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). The climb is the height of the Passo Alplaner (2,424 m, OSM) less that of the start at Malga Bordolona di Sotto (1,806 m, OSM), as EU-DEM under-reads the pass (609 m). Water: a fountain at Malga Bordolona di Sopra (OSM drinking_water, 1.4 km) and the Torrente Barnes at 0.9 km. Photo: Malga Bordolona di Sopra and the pastures above it, 3 m from the line, 1.4 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Bordolona di Sotto – Malga Bordolona di Sopra – Passo Alplaner (Bresimo, Val di Non)",
+      distance: 7.8,
+      elevation: 618,
+      hours: '4.27',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Bordolona di Sotto and the Passo Alplaner (4.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.8 km with 618 m of climb, about 4 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Malga Bordolona di Sotto (about 1,810 m), at the end of the road up the Val di Bresimo from Bresimo.",
+        "sequence": "Follow the red and white signs for SAT path 136 and the Passo Alplaner up the pastures, over the Torrente Barnes, to Malga Bordolona di Sopra (2,084 m) with its fountain. Above the malga the path climbs the open grassy slopes of the upper valley to the Passo Alplaner (2,424 m) on the ridge, where the paths to the Val d’Ultimo begin. Come back the same way.",
+        "switches": "SAT 136 signs from the Malga Bordolona di Sotto car park; up the pastures and over the Torrente Barnes; past Malga Bordolona di Sopra and its fountain; up the open slopes to the Passo Alplaner; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 136 (relation 7397294, reg_ref O136), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner (giovanni bidi on Wikimedia Commons, CC BY 3.0), 17 July 2012, 3 m from the line.",
+        route: "Official one-way walk of 3.9 km from The car park at Malga Bordolona di Sotto, at the end of the Val di Bresimo road, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 136 and the Passo Alplaner from Malga Bordolona di Sotto, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.2 (OSM nodes 1348532785, 7772171138).",
+        elevation: "Official one way: 4.0 km, grade E, between Malga Bordolona di Sotto and the Passo Alplaner (2,424 m) (SAT, Catasto dei sentieri al 30.11.2025, path O136). There and back on the same path: 7.8 km with 618 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O136 “Malga Bordolona di Sotto – Passo Alplaner”",
+          "Comune di Bresimo: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026); outside the Stelvio National Park (OSM relation 300032)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 3.8 km of the walk is mountain path (T2) on open slopes, steep in places below the pass: take it slowly with old dogs and with care on the way down","Cows graze the pastures around the two Malga Bordolona huts in summer: keep your dog on a short lead and walk calmly round the herd","The walk is open all the way, with no shade: on warm days start early and carry water for your dog"],
+      terrainType: "Alpine pasture path",
+      shadeDescription: "No shade: the path climbs open pastures and grassy slopes above the tree line all the way to the pass.",
+      terrainDescription: "A quiet high walk at the head of the Val di Bresimo, a side valley of the Val di Non that few walkers know: from the malga at the road end up the summer pastures past a second malga to a grassy pass on the ridge to the Val d’Ultimo.",
+      waterDescription: "There is a fountain at Malga Bordolona di Sopra, 1.4 km from the start, and the path crosses the Torrente Barnes on the way up. Nothing above the upper malga: bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead near the cows at the two malghe.",
+      tips: "Drive up the Val di Bresimo to the car park at Malga Bordolona di Sotto: 3.9 km and about 620 m of climbing to the Passo Alplaner, then the same way back, about 4 h 15 in all, measured by ORMA. Fill up at the fountain of the upper malga.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O136 Malga Bordolona di Sotto – Passo Alplaner", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.432153, lng: 10.888692, label: "The car park at Malga Bordolona di Sotto, at the end of the Val di Bresimo road" },
+      desc: "SAT path 136 from Malga Bordolona di Sotto at the head of the Val di Bresimo up the pastures past Malga Bordolona di Sopra to the Passo Alplaner on the ridge to the Val d’Ultimo: 7.8 km there and back with 618 m of climb, about 4 h 15."
+    },
+    'bresimo-sat-preghena-sella-di-zoccolo': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Preghena di Sotto – Sella di Zoccolo”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bresimo (no commune dog rule found online: national rule); the Sella di Zoccolo is on the border with Rabbi. No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026), and the line is outside the Stelvio National Park (OSM relation 300032). Roads: none; the start is the car park of Malga Preghena di Sotto, at the end of the Val di Bresimo side road, and the line is forest track (about 1.2 km) and path (about 1.3 km), of which about 1.2 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 118A (relation 6308417, reg_ref O118A), 2.55 km against the register’s 2.61 km, walked from Malga Preghena di Sotto (the OSM relation runs from the saddle). The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Photo: the track above Malga Preghena di Sotto with the malga and its pond below, 9 m from the line, 0.25 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Preghena di Sotto – Malga Preghena di Sopra – Sella di Zoccolo (Bresimo, Val di Non)",
+      distance: 5.1,
+      elevation: 515,
+      hours: '3.38',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Preghena di Sotto and the Sella di Zoccolo (2.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path from the lower malga: 5.1 km with 515 m of climb, about 3 h 25, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Malga Preghena di Sotto (about 1,910 m) in the Val di Bresimo, beside the malga and its cheese shop.",
+        "sequence": "Follow the red and white signs for SAT path 118A and the Sella di Zoccolo up the forest track above the malga, with its small pond below you, and on through the larches to Malga Preghena di Sopra (2,080 m). From the upper malga the path climbs the open pasture to the Sella di Zoccolo, a grassy saddle on the ridge above the Val di Rabbi. Come back the same way.",
+        "switches": "SAT 118A signs from the Malga Preghena di Sotto car park; up the forest track above the pond; on to Malga Preghena di Sopra; up the pasture path to the Sella di Zoccolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 118A (relation 6308417, reg_ref O118A), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk (fpaolo71 on Wikimedia Commons, CC BY 3.0), 14 August 2012, 9 m from the line.",
+        route: "Official one-way walk of 2.5 km from The car park at Malga Preghena di Sotto in the Val di Bresimo, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 118A and the Sella di Zoccolo from Malga Preghena di Sotto, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 7764585002).",
+        elevation: "Official one way: 2.6 km, grade E, between Malga Preghena di Sotto and the Sella di Zoccolo (SAT, Catasto dei sentieri al 30.11.2025, path O118A). There and back on the same path: 5.1 km with 515 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O118A “Malga Preghena di Sotto – Sella di Zoccolo”",
+          "Comune di Bresimo: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026); outside the Stelvio National Park (OSM relation 300032)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km of the path is mountain path (T2) on open pasture below the saddle: take it slowly with old dogs and with care on the way down","Cows graze the pastures of the two Malga Preghena huts in summer: keep your dog on a short lead and walk calmly round the herd"],
+      terrainType: "Forest track and pasture path",
+      shadeDescription: "Some shade from the larches on the forest track above the lower malga; the pasture path to the saddle is open.",
+      terrainDescription: "A short climb in the quiet Val di Bresimo: from the lower malga with its pond up a forest track through the larches to the upper malga, then over the open pasture to a grassy saddle with views into the Val di Rabbi.",
+      waterDescription: "OSM maps no fountain on the line; the malga at the start serves food and drink in summer. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead near the cows at the malghe.",
+      tips: "Start at the car park of Malga Preghena di Sotto in the Val di Bresimo: 2.5 km and about 510 m of climbing to the Sella di Zoccolo, then the same way back, about 3 h 25 in all, measured by ORMA. The cheese shop at the malga is open in summer.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O118A Malga Preghena di Sotto – Sella di Zoccolo", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.424379, lng: 10.903945, label: "The car park at Malga Preghena di Sotto in the Val di Bresimo" },
+      desc: "SAT path 118A from Malga Preghena di Sotto in the Val di Bresimo past its pond, up through the larches to Malga Preghena di Sopra and the Sella di Zoccolo above the Val di Rabbi: 5.1 km there and back with 515 m of climb, about 3 h 25."
+    },
+    'fassa-sat-passo-costalunga-paolina-hirzelweg': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo Carezza (Jouf de Ciareja) – quota 2238”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: San Giovanni di Fassa (Trentino) from the pass to the provincial border, then Welschnofen / Nova Levante (South Tyrol), whose dog regulation (GR 73/2023) asks for a lead of at most 1.5 m and a muzzle carried also outside built-up areas, and bans dogs from farmed meadows. No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026). Roads: none; the SAT route leaves the SS241 at the Passo Costalunga up an 80 m asphalt lane that OSM tags private (hotel access; the waymarked route uses it on foot), so ORMA’s line starts at the top of that lane; the line is track and path, of which about 2.3 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The Paolina chairlift ends at the hut and is named only as an optional ride; the walk rides no lift. The line is OSM hiking route 552 (relation 7222443, reg_ref E552), 3.79 km from the top of the lane against the register’s 4.07 km from the road. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Water: the Rifugio Paolina (2.0 km) and a drinking fountain on the Hirzelweg (OSM drinking_water, 3.3 km). Photo: the Rifugio Paolina with the Latemar behind, 10 m from the line, 2.0 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Costalunga – Rifugio Paolina – Hirzelweg (San Giovanni di Fassa and Welschnofen)",
+      distance: 7.6,
+      elevation: 482,
+      hours: '3.52',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between the Passo Carezza (Costalunga) and the junction at 2,238 m on the Hirzelweg (4.1 km, grade E), with no climb or time. ORMA walks it there and back on the same path from the pass: 7.6 km with 482 m of climb, about 3 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo Costalunga (Karerpass, 1,745 m) on the SS241 between Vigo di Fassa and the Lago di Carezza, by the car park at the pass; walk up the short lane where the SAT 552 signs leave the road, about 80 m, to where the path begins.",
+        "sequence": "Follow the red and white signs for SAT path 552, the Rifugio Paolina and the Hirzelweg up the meadows and the ski slopes below the Roda di Vaèl to the Rifugio Paolina (2,125 m), beside the top of the Paolina chairlift. From the hut follow the Hirzelweg (path 549/552, Sentiero del Masarè) north along the foot of the Rosengarten walls, past a drinking fountain, to the junction at 2,238 m below the Passo Vajolon. Come back the same way.",
+        "switches": "SAT 552 signs from the Passo Costalunga; up the meadows to the Rifugio Paolina; north on the Hirzelweg under the Rosengarten walls; past the fountain to the junction at 2,238 m; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 552 (relation 7222443, reg_ref E552), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Paolina with the Latemar behind, halfway along the walk (Petr1888 on Wikimedia Commons, CC BY-SA 4.0), 4 July 2015, 10 m from the line.",
+        route: "Official one-way walk of 3.8 km from The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 552, the Rifugio Paolina and the Hirzelweg from the Passo Costalunga, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.1 (OSM nodes 6822151330).",
+        elevation: "Official one way: 4.1 km, grade E, between the Passo Costalunga (1,745 m) and the junction at 2,238 m on the Hirzelweg (SAT, Catasto dei sentieri al 30.11.2025, path E552). There and back on the same path: 7.6 km with 482 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E552 “Passo Carezza (Jouf de Ciareja) – quota 2238”",
+          "Comune di San Giovanni di Fassa: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Gemeinde Welschnofen, Hundeverordnung (Gemeinderatsbeschluss 73/2023) Art. 4 (lead of at most 1.5 m, muzzle carried, also outside built-up areas) and Art. 8 (no dogs on farmed meadows)",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the walk is mountain path (T2) on open slopes, with stones and roots: take it slowly with old dogs and with care on the way down","In South Tyrol (from the provincial border above the pass) the Welschnofen dog rule asks for a lead of at most 1.5 m and a muzzle carried also outside the villages, and dogs are not allowed on farmed meadows","The Hirzelweg is busy on summer days: keep your dog close where the path is narrow"],
+      terrainType: "Mountain path on open slopes",
+      shadeDescription: "Some shade from the larch and pine woods on the slopes between the pass and the Rifugio Paolina; the Hirzelweg under the Rosengarten is open.",
+      terrainDescription: "A classic balcony walk at the foot of the Rosengarten: from the Passo Costalunga up to the Rifugio Paolina and along the Hirzelweg under the pale walls of the Roda di Vaèl, with the Latemar across the valley the whole way.",
+      waterDescription: "The Rifugio Paolina, 2.0 km from the start, serves food and drink in summer, and there is a drinking fountain on the Hirzelweg about 3.3 km from the start. Bring water and a bowl for the climb to the hut.",
+      dogNotes: "Lead of at most 1.5 m and a muzzle with you in South Tyrol (Welschnofen rule); no dogs on farmed meadows.",
+      tips: "Start at the Passo Costalunga on the road between Vigo di Fassa and the Lago di Carezza: 3.8 km and about 480 m of climbing to the junction on the Hirzelweg, then the same way back, about 3 h 30 in all, measured by ORMA. Stop at the Rifugio Paolina on the way.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E552 Passo Carezza (Jouf de Ciareja) – quota 2238", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.405126, lng: 11.608931, label: "The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241" },
+      desc: "SAT path 552 from the Passo Costalunga up to the Rifugio Paolina and along the Hirzelweg under the Rosengarten walls to the junction at 2,238 m: 7.6 km there and back with 482 m of climb, about 3 h 30."
     }
   };
 
