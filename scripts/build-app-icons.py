@@ -10,6 +10,7 @@ flat and full-bleed, and each icon places the paw for its own mask.
 
 Writes:
   images/brand/orma-icon-square-2048.png   the full-bleed square master
+  images/brand/merch/orma-logo-4096.png    the rounded tile, for print
   iPhone   AppIcon 1024 (opaque, square: iOS rounds it) + launch screen
   Android  legacy + round launcher icons, adaptive foreground (transparent
            paw inside the 66 dp safe circle), monochrome layer for themed
@@ -191,6 +192,9 @@ def main():
     save(master.resize((180, 180), Image.LANCZOS), 'apple-touch-icon.png')
     with open(os.path.join(ROOT, 'logo.svg'), 'w') as f:
         f.write(logo_svg(master))
+    # The rounded tile at print size, drawn straight from the cut-out.
+    rounded(drawn(paw, reach_px, 4096, SQUARE_REACH, sample=1), 96 / 472).save(
+        os.path.join(ROOT, 'images/brand/merch/orma-logo-4096.png'), optimize=True)
     for size in (16, 32):
         save(rounded(master.resize((size, size), Image.LANCZOS), 0.22), f'favicon-{size}.png')
     for size in (192, 512):

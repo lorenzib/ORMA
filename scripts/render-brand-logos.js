@@ -4,14 +4,14 @@
 /**
  * render-brand-logos.js, draw the ORMA logo files used for marketing.
  *
- * logo.svg is not vector artwork: it wraps a single 512px JPEG of the
- * topographic paw. This script lifts that picture out of logo.svg, so the
+ * logo.svg is not vector artwork: it wraps a single 1024px picture of the
+ * paw (scripts/build-app-icons.py). This script lifts that picture out of logo.svg, so the
  * marketing files follow any change to the site logo, and sets the wordmark
  * beside it in the site's own type (Bricolage Grotesque and Inter, from the
  * licensed TTFs already in the repo) and the topnav colours.
  *
- * The paw stays a 512px source however large it is drawn here. It looks right
- * on screens, slides and small print; a poster needs the paw redrawn as vector.
+ * The paw stays a 1024px source however large it is drawn here. It looks right
+ * on screens, slides and small print; for a poster use merch/orma-logo-4096.png.
  *
  * Usage: node scripts/render-brand-logos.js   (writes images/brand/*.png)
  */
@@ -36,8 +36,7 @@ const fontFace = (family, file) => `@font-face{font-family:'${family}';` +
   'font-weight:100 900}';
 const FONT_CSS = fontFace('Bricolage Grotesque', 'BricolageGrotesque.ttf') + fontFace('Inter', 'Inter.ttf');
 
-// Clipped tighter than logo.svg's own 6px inset: at marketing sizes the JPEG's
-// cream corner shows as a sliver against a dark background.
+// Clipped a little tighter than logo.svg's own 6px inset.
 const tile = px => `<svg width="${px}" height="${px}" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">` +
   '<defs><clipPath id="t"><rect x="14" y="14" width="484" height="484" rx="92"/></clipPath></defs>' +
   `<image href="${PAW}" width="512" height="512" clip-path="url(#t)"/></svg>`;
@@ -58,8 +57,8 @@ const stacked = (bg, name, tag) => `
     <span style="font:600 52px/1 'Inter',sans-serif;color:${tag};letter-spacing:.015em;margin-top:-8px">Dog Trails &amp; Terrain Guide</span>
   </div>`;
 
-// Topnav background, wordmark and tagline colours on dark; --ink and --ink-soft on cream.
-const DARK = ['#26352A', '#F2EEE2', '#DCE1D4', '#8FA08F'];
+// Topnav background (--forest, the logo tile's own green), wordmark and tagline colours on dark; --ink and --ink-soft on cream.
+const DARK = ['#3D5445', '#F2EEE2', '#DCE1D4', '#8FA08F'];
 const LIGHT = ['#F6F2E7', '#2E4034', '#59695D', '#A8B2A6'];
 
 const FILES = [
