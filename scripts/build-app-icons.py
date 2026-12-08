@@ -15,8 +15,9 @@ Writes:
            paw inside the 66 dp safe circle), monochrome layer for themed
            icons, launch screens
   Web      apple-touch-icon (opaque, square), favicons, manifest icons
-           ("any" with rounded corners, "maskable" full-bleed), and logo.svg,
-           the rounded tile in the site's top bar and, faded, in its footer
+           ("any" with rounded corners, "maskable" full-bleed), logo.svg
+           (the rounded tile in the site's top bar) and the large faded paw
+           in the site footer's corner
 
 Run from the repository root after changing the logo:
     python3 scripts/build-app-icons.py
@@ -36,6 +37,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAW = os.path.join(ROOT, 'images/brand/merch/orma-paw-4096.png')
 MASTER = os.path.join(ROOT, 'images/brand/orma-icon-square-2048.png')
 PAW_OUT = os.path.join(ROOT, 'images/brand/orma-paw-mountain.png')
+PAW_FOOTER = os.path.join(ROOT, 'images/brand/orma-paw-footer.png')
 GREEN = (56, 66, 57)          # the logo tile's green, #384239
 IOS = os.path.join(ROOT, 'ios/App/App/Assets.xcassets')
 RES = os.path.join(ROOT, 'android/app/src/main/res')
@@ -57,6 +59,10 @@ def load_paw():
     """The redrawn paw, saved as a brand file for other uses."""
     paw = paw_mountain.mountain_paw(PAW)
     paw.save(PAW_OUT, optimize=True)
+    # The large faded paw in the site footer's corner (.hp-footer::after):
+    # 1400 px tall for an 800 px box on a retina screen, few colours, small file.
+    footer = paw.resize((round(paw.width * 1400 / paw.height), 1400), Image.LANCZOS)
+    footer.quantize(48, method=Image.Quantize.FASTOCTREE).save(PAW_FOOTER, optimize=True)
     return paw
 
 
