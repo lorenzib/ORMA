@@ -3111,10 +3111,23 @@ function renderTrail(t){
   }
   async function handleSaveAuth(user){
     if(!user || !window.DoloPawsAuth){
+      // A guest's heart saves on this phone at once (guest-favorites.js);
+      // Saved lists it and sign-up later moves it into the account.
+      const guestSaved = window.ORMAGuestFavorites;
+      if(!guestSaved){
+        saveBtn.onclick = () => {
+          if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        };
+        paintSaveBtn(false);
+        return;
+      }
+      paintSaveBtn(guestSaved.has(t.id));
       saveBtn.onclick = () => {
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        const on = guestSaved.toggle(t.id);
+        if(on === null){ showSaveStatus(window.t('save.error')); return; }
+        paintSaveBtn(on);
+        showSaveStatus(on ? window.t('save.addedOnPhone') : window.t('save.removed'));
       };
-      paintSaveBtn(false);
       return;
     }
     const favorites = await window.DoloPawsAuth.getFavorites();

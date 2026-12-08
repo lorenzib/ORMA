@@ -1,4 +1,4 @@
 /* Italian for the questions iOS asks on ORMA's behalf (English: Info.plist). */
-"NSLocationWhenInUseUsageDescription" = "ORMA usa la tua posizione mentre registri una camminata, per disegnare il percorso e misurare quanta strada hai fatto, e per mostrarti dove sei sulla mappa di un sentiero. Non viene mai condivisa.";
+"NSLocationWhenInUseUsageDescription" = "ORMA usa la tua posizione mentre registri una camminata, per disegnare il percorso e misurare quanta strada hai fatto, anche a schermo bloccato finché non la concludi, e per mostrarti dove sei sulla mappa di un sentiero. Non viene mai condivisa.";
 "NSHealthShareUsageDescription" = "ORMA legge le tue camminate ed escursioni, con i loro percorsi GPS, così puoi aggiungerne una al tuo diario. ORMA non scrive mai in Salute.";
 "NSHealthUpdateUsageDescription" = "ORMA non salva nulla in Salute. Legge le tue camminate ed escursioni solo quando scegli di aggiungerne una al tuo diario.";
