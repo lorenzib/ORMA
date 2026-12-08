@@ -27,7 +27,7 @@
       '<div id="authModal" class="modal-overlay auth-modal-redesign" hidden role="dialog" aria-modal="true" aria-labelledby="authTitle">' +
         // The task-form frame: a slim bar, then one narrow card. No photo.
         '<div class="tf-bar auth-bar">' +
-          '<span class="tf-bar__brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></span>' +
+          '<span class="tf-bar__brand"><img src="logo.svg?v=6" alt=""><span>ORMA</span></span>' +
           '<span></span>' +
           '<button type="button" id="authClose" class="tf-bar__close" aria-label="' + tx('Close') + '"><span>' + tx('Close') + '</span>' +
             '<svg class="orma-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
