@@ -23,7 +23,11 @@
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>ORMA uses your location while you record a walk, to draw your route and measure how far you went, and to show where you are on a trail map. It is never shared.</string>
+	<string>ORMA uses your location while you record a walk, to draw your route and measure how far you went, also with the screen locked until you finish, and to show where you are on a trail map. It is never shared.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
 	<key>NSHealthShareUsageDescription</key>
 	<string>ORMA reads your walks and hikes, and their GPS routes, so you can add one to your walk journal. ORMA never writes to Health.</string>
 	<key>NSHealthUpdateUsageDescription</key>

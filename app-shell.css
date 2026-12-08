@@ -331,7 +331,6 @@ html.orma-app #liFiltersMenu .li-seg--choices .li-segbtn.on small{color:#C9D3C6;
 
 
 /* Record: Plan a route sits beside Start walk until a walk begins. */
-html.orma-app .wr-plan:not([hidden]){display:flex;align-items:center;justify-content:center;text-decoration:none;}
 
 /* No website footer (about ORMA, link lists, social) in the app (owner,
    7 Dec), on every page from the first paint. Settings (the account page
