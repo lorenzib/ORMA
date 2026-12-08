@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "orobie-laghi-ponteranica-piani-avaro",
   "name": "Laghi di Ponteranica from the Piani dell’Avaro",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T13:05:09.874Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T21:56:23.441Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 563636,
+  "packageBytes": 563683,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.00259,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 410,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Laghi di Ponteranica from the Piani dell’Avaro stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "886ef10313ff0e063135d4f3e965a2f388ac28d1b13d8f8cd43824cd66d84ef7"
+      "bytes": 947,
+      "sha256": "85d5b20d40cf2ffea1a53791a62e57dd33385af49295ceaec40ef663f06bb6fc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Laghi di Ponteranica from the Piani dell’Avaro safety information",
       "url": "safety.json",
       "bytes": 2609,
-      "sha256": "eab75ffeae7476cf7dba9efb2c28f51fa62c83350cb355091b7e3f1c98d59ce9"
+      "sha256": "22943a1517917d1528144d5042623d21aff0907636af66817c9e1af39a641e10"
     }
   ]
 }
