@@ -651,8 +651,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 861 and 859 with four Livigno walks from Valtellina Outdoor: the
     // Forcola lakes, the Rifugio Cassana and the Alpe Federia in Val
     // Federia, and the Troi da li Tea above the village.
-    expect(catalogue).toHaveLength(861);
-    expect(currentSiteTrails(catalogue)).toHaveLength(859);
+    // Then 862 and 860 with a Piedmont walk on a CAI waymarked path: the
+    // old mule track from Sant’Ambrogio di Torino to the Sacra di San
+    // Michele.
+    expect(catalogue).toHaveLength(862);
+    expect(currentSiteTrails(catalogue)).toHaveLength(860);
   });
 
   test('requires the artwork the public trail page needs',()=>{

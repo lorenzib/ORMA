@@ -98188,6 +98188,75 @@
       ],
       startPoint: { lat: 46.503123, lng: 10.117957, label: "The P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the published start" },
       desc: "Along the west side of the Livigno valley from Pont Lonch to the Ponte Calcheira, past the old shepherds’ tee between meadows and woods, and back the same way: 13.8 km, 339 m of climb, about 4 h 40."
+    },
+    'valsusa-sant-ambrogio-cai-502-sacra-di-san-michele': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Piedmont, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Sant’Ambrogio – Sacra di San Michele (CAI 502)”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Sant’Ambrogio di Torino (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (CSI Piemonte layers and PCN WMS, 8 Dec 2026). Roads: none tertiary or bigger; about 0.34 km of village lanes and the abbey’s service lane (11%); the rest is the cobbled mule track (1.82 km, OSM mountain_hiking, T2: caution line), path and footway. The line is OSM hiking route 502 (relation 9287695, source survey:CAI, RPE code ETOS5020, cai_scale E), 3.1 km one way, chained with no gaps and drawn from Sant’Ambrogio up; figures measured by ORMA (EU-DEM 25 m: 369 m in Sant’Ambrogio to 902 m at the abbey; DIN 33466). Authority page: Italia.it names the walk from Sant’Ambrogio (about an hour and a half). No overlap with any ORMA walk (the nearest, the Gir dla Seja at Villar Dora, ends 2.9 km away). Shade 73% on OSM woods. Top about 900 m, south-facing: the snow estimate decides the months.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Ambrogio di Torino – San Pietro – Sacra di San Michele (Monte Pirchiriano, Val di Susa)",
+      distance: 6.2,
+      elevation: 532,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 502 runs one way, from Sant’Ambrogio di Torino to the Sacra di San Michele (3.1 km). ORMA walks it there and back on the same path: 6.2 km with 532 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Sant’Ambrogio di Torino, in the lower Susa Valley, by the parish church; the village has a railway station on the Turin–Susa line. The red and white CAI signs for path 502 lead up Via Pirchiriano behind the church.",
+        "sequence": "Follow the CAI 502 signs up through the last houses of the old village to the start of the mule track. The old cobbled mule track climbs in tight bends through oak and chestnut woods, past the stone crosses of the Via Crucis, numbered I to XIV, a wayside shrine to San Michele, a few fountains and nature-trail boards. Above the woods it reaches the hamlet of San Pietro and the Fonte Sant’Anna, then climbs the last stretch past the Piazzale della Croce Nera to the Sacra di San Michele on the top of Monte Pirchiriano. Come back the same way.",
+        "switches": "CAI 502 signs up Via Pirchiriano behind the church; the cobbled mule track and the Via Crucis crosses I to XIV; the San Michele wayside shrine; the hamlet of San Pietro and the Fonte Sant’Anna; the Piazzale della Croce Nera; the Sacra di San Michele; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 502 (relation 9287695), the CAI path’s waymarked line",
+            "url": "https://www.italia.it/it/piemonte/torino/la-sacra-di-san-michele-in-val-di-susa",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Sacra di San Michele above the woods, where the walk turns back (photo of the abbey, a named point on the line) (Mongolo1984 on Wikimedia Commons, CC BY-SA 4.0), 18 August 2021, 34 m from the line.",
+        route: "Official one-way walk of 3.1 km from The parish church of Sant’Ambrogio di Torino, where CAI path 502 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 502 from Sant’Ambrogio di Torino up the old mule track to the Sacra di San Michele, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 502 one way: 3.1 km from Sant’Ambrogio di Torino (about 370 m) to the Sacra di San Michele (about 900 m), grade E. There and back on the same path: 6.2 km with 532 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Italia.it (Ministero del Turismo), “La Sacra di San Michele in Val di Susa”: “Ci sono due itinerari a piedi che richiedono circa un’ora e mezza di cammino. Il primo collega la Sacra al paese di Chiusa di San Michele, l’altro conduce al paese di Sant’Ambrogio”",
+          "No dog rule found online for the Comune di Sant’Ambrogio di Torino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Piemonte (CSI Piemonte) protected-area and Natura 2000 layers and the Ministero dell’Ambiente PCN Natura 2000 layer: no park, reserve or Natura 2000 site on the line; the nearest, the Laghi di Avigliana park, is in the next commune (checked 8 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the climb is the old cobbled mule track (T2), steep and slippery when wet: sure feet needed, and watch your dog’s paws on the stones","The last stretch by San Pietro and the Piazzale della Croce Nera is busy with visitors on fine weekends: keep your dog close","Check at the entrance before you take your dog into the abbey itself: the walk ends outside it"],
+      terrainType: "Cobbled mule track and woodland path",
+      shadeDescription: "Mostly shaded in oak and chestnut woods on the mule track; open in the village, at San Pietro and around the abbey.",
+      terrainDescription: "The old way of the pilgrims to the Sacra di San Michele, the abbey on the rocky top of Monte Pirchiriano that guards the mouth of the Susa Valley: a cobbled mule track that climbs in tight bends from Sant’Ambrogio through oak and chestnut woods, past the fourteen stone crosses of the Via Crucis and nature-trail boards, to the hamlet of San Pietro and the abbey, with wide views over the valley and the Avigliana lakes.",
+      waterDescription: "OSM maps several fountains on the way: on the mule track, at San Pietro, the Fonte Sant’Anna and by the abbey. Bring a bowl for your dog.",
+      dogNotes: "Sant’Ambrogio di Torino publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Sant’Ambrogio di Torino, which has a railway station: 3.1 km and about 530 m up to the Sacra di San Michele, then the same way back, about 3 h 35 in all, measured by ORMA. The mule track is shaded, so it suits warm days; in winter it is usually free of snow.",
+      sourceLinks: [
+        { label: "CAI path 502: Sant’Ambrogio – Sacra di San Michele (CAI 502) (OpenStreetMap)", url: "https://www.italia.it/it/piemonte/torino/la-sacra-di-san-michele-in-val-di-susa" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap hiking route 502 (relation 9287695), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/9287695" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.099222, lng: 7.355839, label: "The parish church of Sant’Ambrogio di Torino, where CAI path 502 starts" },
+      desc: "CAI path 502, the cobbled mule track of the Via Crucis, from Sant’Ambrogio di Torino through the woods of Monte Pirchiriano to the Sacra di San Michele: 6.2 km there and back with 532 m of climb, about 3 h 35."
     }
   };
 
