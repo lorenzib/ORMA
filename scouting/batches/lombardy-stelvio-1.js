@@ -3,7 +3,7 @@
 // These are the first two walks inside the Lombardy sector of the Stelvio National Park that could be read
 // against the park's zoning map (Piano del Parco adopted 2020, Tav. G.2 and G.3): both follow a valley floor in
 // zone C, where the park's Natura 2000 measures (D.g.r. X/5928/2016) do not keep dogs out and ask for a lead.
-// The board publishes both as autumn walks (recommended September to November). Walks in zones A and B follow
+// The board publishes both as autumn walks (recommended September to November); the owner's call of 8 December 2026 adds June to August. Walks in zones A and B follow
 // with the park's seasonal dog window. Funnel, zone readings and holds: shared notes screen-bormio/.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
@@ -27,7 +27,7 @@ const DOG_QUOTE = '“Nel Sito è vietato introdurre cani nelle zone A e B (defi
 const STELVIO_LINK = { label: 'Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio', url: 'https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf' };
 const AREAS = 'Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026)';
 const AREAS_LINK = { label: 'Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services', url: 'https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente' };
-const SEASON_NOTE = 'The board publishes this page as an autumn walk and recommends September to November; ORMA keeps the board’s months.';
+const SEASON_NOTE = 'The board publishes this page as an autumn walk and recommends September to November; on the owner’s call of 8 December 2026 ORMA shows June to November, adding the summer months to the board’s.';
 
 const walks = [
   {
@@ -46,7 +46,7 @@ const walks = [
     distance: 14.44,
     elevation: 394,
     hours: '5.08',
-    comment: 'Commune: Valfurva (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and its middle part in the ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale (Regione Lombardia map services, 5 of 9 points). On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.2, the line drawn on the rendered sheet) the valley road runs in zone C the whole way, along the north edge of the Tresero – Dosso del Vallon reserve’s zones and not inside them. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: the board counts 361 m of asphalt at Niblogo (2.5%); the rest is the gravel valley road (OSM track); no bigger road. A summer shuttle drives the road to the Baita del Pastore (board). OSM sac_scale: untagged. Board grade Media. The board’s line goes to the Baite Campo and back and its 14.5 km, 394 m and 5:05 h are for the round trip; the drawn line measures 14.44 km. The board says the road goes on to the Baita del Pastore for those who wish: an onward option, not part of the walk. The page is the board’s autumn edition and recommends September to November; the months are the board’s. Photo: larch woods and the limestone walls on the north side of the valley, Commons, geotag 7 m from the line, uploaded August 2015.',
+    comment: 'Commune: Valfurva (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and its middle part in the ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale (Regione Lombardia map services, 5 of 9 points). On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.2, the line drawn on the rendered sheet) the valley road runs in zone C the whole way, along the north edge of the Tresero – Dosso del Vallon reserve’s zones and not inside them. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: the board counts 361 m of asphalt at Niblogo (2.5%); the rest is the gravel valley road (OSM track); no bigger road. A summer shuttle drives the road to the Baita del Pastore (board). OSM sac_scale: untagged. Board grade Media. The board’s line goes to the Baite Campo and back and its 14.5 km, 394 m and 5:05 h are for the round trip; the drawn line measures 14.44 km. The board says the road goes on to the Baita del Pastore for those who wish: an onward option, not part of the walk. The page is the board’s autumn edition and recommends September to November; the owner’s call of 8 December 2026 adds June to August, so June to November is shown. Photo: larch woods and the limestone walls on the north side of the valley, Commons, geotag 7 m from the line, uploaded August 2015.',
     routeText: 'Official walk of 14.5 km from the car park at Niblogo up the Val Zebrù to the Baite Campo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (394 m up and down, 5:05 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.',
     startLabel: 'The car park at Niblogo (about 1,610 m), the hamlet above Madonna dei Monti where the road ends, the published start',
     guidance: {
@@ -98,7 +98,7 @@ const walks = [
       { label: 'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.2: zoning map Bormio – Valdisotto – Valfurva', url: 'https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.2_Carta-della-Zonizzazione_25000_Bormio-Valdisotto-Valfurva.pdf' },
       AREAS_LINK,
     ],
-    season: { months: [9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive, recommended months)', url: OA(809249860), accessedAt: '2026-12-08' } },
+    season: { months: [6, 7, 8, 9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive): recommends September to November; June to August added on the owner’s call of 8 December 2026', url: OA(809249860), accessedAt: '2026-12-08' } },
     line: { km: 14.5, ascent: 394, time: '5:05' },
     itName: 'Val Zebrù fino alle Baite Campo da Niblogo',
     it: {
@@ -141,7 +141,7 @@ const walks = [
     distance: 6.09,
     elevation: 375,
     hours: '2.25',
-    comment: 'Commune: Sondalo (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044 (Regione Lombardia map services, 9 of 9 points); no ZSC on the line. On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.3, read by eye on the rendered sheet) the valley floor of the Val di Rezzalo from Fumero to the plain of San Bernardo is a corridor of zone C between slopes in zone B; the mule track stays on the valley floor. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: none; the board counts 3.2 km of gravel road and 420 m of path (the rest unclassified), and about 60 m of lane at the start. OSM sac_scale: untagged. Board grade Media. The board’s line goes to the plain of San Bernardo and back and its 6.1 km, 375 m and 2:15 h are for the round trip; the drawn line measures 6.09 km. The board says one may turn off to the Rifugio La Baita or go on to Merlo: side and onward options, not part of the walk. Parking at Fontanaccia is paid from 1 March to 31 October (board). The page is the board’s autumn edition and recommends September to November; the months are the board’s. Photo: stone huts beside the cobbled mule track where the valley opens onto the plain, Commons, August 2019, no geotag: it matches the Baite Cascis, which OSM maps 9 m from the line about 150 m before its end.',
+    comment: 'Commune: Sondalo (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044 (Regione Lombardia map services, 9 of 9 points); no ZSC on the line. On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.3, the line drawn on the rendered sheet, fitted to about 40–50 m and matched to the sheet’s own track) the valley floor of the Val di Rezzalo from Fumero to the plain of San Bernardo is a corridor of zone C between slopes in zone B; the mule track stays on the valley floor. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: none; the board counts 3.2 km of gravel road and 420 m of path (the rest unclassified), and about 60 m of lane at the start. OSM sac_scale: untagged. Board grade Media. The board’s line goes to the plain of San Bernardo and back and its 6.1 km, 375 m and 2:15 h are for the round trip; the drawn line measures 6.09 km. The board says one may turn off to the Rifugio La Baita or go on to Merlo: side and onward options, not part of the walk. Parking at Fontanaccia is paid from 1 March to 31 October (board). The page is the board’s autumn edition and recommends September to November; the owner’s call of 8 December 2026 adds June to August, so June to November is shown. Photo: stone huts beside the cobbled mule track where the valley opens onto the plain, Commons, August 2019, no geotag: it matches the Baite Cascis, which OSM maps 9 m from the line about 150 m before its end.',
     routeText: 'Official walk of 6.1 km from the car park at Fontanaccia up the Val di Rezzalo to the plain of San Bernardo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (375 m up and down, 2:15 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.',
     startLabel: 'The pay car park at Fontanaccia (1,510 m), at the end of the asphalt road above Fumero, the published start',
     guidance: {
@@ -183,7 +183,7 @@ const walks = [
     desc: 'Into the Val di Rezzalo in the Stelvio National Park from Fontanaccia above Sondalo, up the old mule track beside the stream to the plain of San Bernardo and its little church, and back the same way: 6.1 km, 375 m of climb, about 2 h 15.',
     sources: [
       `Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): ${DOG_QUOTE}`,
-      'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.3 zoning map (Valdisotto – Valfurva – Sondalo – Valcamonica), read by eye on the rendered sheet: the valley floor of the Val di Rezzalo from Fumero to the Malga San Bernardo is a corridor of zone C, with zone B on the slopes either side',
+      'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.3 zoning map (Valdisotto – Valfurva – Sondalo – Valcamonica), with the line drawn on the rendered sheet: the valley floor of the Val di Rezzalo from Fumero to the Malga San Bernardo is a corridor of zone C, with zone B on the slopes either side',
       `${AREAS}: the whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044; no ZSC and no other nature reserve on the line`,
       SEASON_NOTE,
     ],
@@ -192,7 +192,7 @@ const walks = [
       { label: 'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.3: zoning map Sondalo – Valcamonica', url: 'https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.3_Carta-della-Zonizzazione_25000_Sondalo-Valcamonica.pdf' },
       AREAS_LINK,
     ],
-    season: { months: [9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive, recommended months)', url: OA(809249743), accessedAt: '2026-12-08' } },
+    season: { months: [6, 7, 8, 9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive): recommends September to November; June to August added on the owner’s call of 8 December 2026', url: OA(809249743), accessedAt: '2026-12-08' } },
     line: { km: 6.1, ascent: 375, time: '2:15' },
     itName: 'Val di Rezzalo fino alla piana di San Bernardo',
     it: {
