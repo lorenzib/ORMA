@@ -6479,6 +6479,23 @@
       }
     },
     {
+      "id": "misurina-cai-115-rifugio-fonda-savio",
+      "approvedReviewId": "commons-misurina-cai-115-rifugio-fonda-savio-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "heroImage": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "imageAlt": "A white stone mountain hut with a red roof and blue and white shutters on a terrace above pale limestone scree, with an Italian flag on a pole and grey rock peaks behind under a blue sky with white clouds",
+        "imageCredit": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line)",
+        "imageCreditText": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line) by Coronium",
+        "imageCreator": "Coronium",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:FondaSavioHuette_20150718.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "monferrato-alfiano-natta-colli-pietrosi",
       "approvedReviewId": "commons-monferrato-alfiano-natta-colli-pietrosi-on-route",
       "approvedAt": "2026-12-02T18:00:00.000Z",
@@ -9746,6 +9763,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=527744374907161",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "pecol-cai-556-rifugio-coldai",
+      "approvedReviewId": "commons-pecol-cai-556-rifugio-coldai-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pecol-rifugio-coldai.jpg",
+        "heroImage": "images/trails/pecol-rifugio-coldai.jpg",
+        "imageAlt": "A white mountain hut with dark wooden shutters and wooden outbuildings beside a pale limestone crag, a gravel path leading to it across green grass, and the huge layered rock wall of the Pelmo behind under a clear blue sky",
+        "imageCredit": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind",
+        "imageCreditText": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind by kallerna",
+        "imageCreator": "kallerna",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Adolfo_Sonino_al_Coldai.jpg",
         "imageSourceType": "licensed-source"
       }
     },

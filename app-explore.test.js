@@ -120,12 +120,16 @@ describe('the app Explore filters ask three questions', () => {
 });
 
 describe('Record is also where a route is planned', () => {
-  test('Draw a route sits beside Start walk in the app, only before a walk begins', () => {
+  // Owner, 7 Dec 2026: on the website too, either side of Start, the way
+  // Strava's record screen loads a route.
+  test('Follow a saved walk and Draw a route sit beside Start, only before a walk begins', () => {
     const walk = read('walk.html');
-    expect(walk).toContain('<a class="wr-btn wr-btn--ghost wr-plan" id="wrPlan" href="route-planner.html" data-i18n="page.walk.drawRoute">Draw a route</a>');
-    expect(walk).toContain('.wr-plan{display:none;}');
-    expect(read('app-shell.css')).toContain('html.orma-app .wr-plan:not([hidden]){display:flex;');
+    expect(walk).toContain('<a class="wr-side wr-follow" id="wrFollow" href="saved.html">');
+    expect(walk).toContain('<a class="wr-side wr-plan" id="wrPlan" href="route-planner.html">');
+    expect(walk).toContain('<span class="wr-beta" data-i18n="page.walk.beta">Beta</span>');
+    expect(walk).not.toContain('.wr-plan{display:none;}');
     expect(read('walk-page.js')).toContain("if(els.plan) els.plan.hidden = s !== 'idle';");
+    expect(read('walk-page.js')).toContain("if(els.follow) els.follow.hidden = s !== 'idle';");
   });
 
   test('the planner opens where Explore was looking', () => {
