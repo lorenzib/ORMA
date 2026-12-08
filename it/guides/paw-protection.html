@@ -315,6 +315,39 @@
     .paw2-cta{width:100%;}
     .paw2-sources-copy{display:grid;gap:3px;}
   }
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table td,body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table th{background:transparent;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  .safety-guide-article .guide-quick.guide-quick--side{padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  .paw-surfaces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;grid-column:1 / -1;}
+  .paw-surfaces .water-card h2{font-size:1.25rem!important;}
+  body.safety-guide-article main .paw-stop{margin-top:10px!important;color:var(--ink)!important;}
+  body.safety-guide-article main .paw-stop strong{color:var(--safety-caution)!important;}
+  body.safety-guide-article main .winter-layout .water-card.paw-aid{border-left:5px solid var(--safety-caution)!important;}
+  .paw-check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;margin:10px 0 0;padding:0;list-style:none;}
+  .paw-check li{padding-left:0;color:var(--ink-soft);}
+  .paw-check strong{color:var(--ink);}
+  .paw2-shell.content-canvas{padding-top:28px;}
+  @media (max-width:900px){.paw-surfaces{grid-template-columns:1fr;}.paw-check{grid-template-columns:1fr;}}
 </style>
 <link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261207-1">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/guides/paw-protection.html">
@@ -348,130 +381,63 @@
   </header>
 
   <div class="paw2-shell content-canvas">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Scegli qui sotto la superficie principale di oggi e segui i suoi controlli.</li><li>Appoggia il dorso della mano sulla roccia al sole per cinque secondi. Se scotta per te, scotta anche per le zampe.</li><li>Fermati se il cane alza una zampa, la lecca spesso o cambia passo.</li></ul>
-  </section>
-
-    <section class="paw2-surface" id="surface" aria-labelledby="surface-title">
-      <div class="paw2-surface-heading">
-        <div><span class="paw2-kicker">Il fondo</span><h2 id="surface-title">Su cosa cammina oggi?</h2></div>
-        <p>Scegli il terreno su cui il tuo cane camminerà di più.</p>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <div class="paw-surfaces" id="surface">
+        <section class="water-card" id="hot-ground" aria-labelledby="pawHotTitle">
+          <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Terreno caldo</span></div>
+          <h2 id="pawHotTitle">Pietra scaldata dal sole</h2>
+          <p>Può bruciare i polpastrelli anche quando l’aria è fresca. Parti presto o scegli un percorso all’ombra.</p>
+          <p class="paw-stop"><strong>Fermati se</strong> il cane alza le zampe o cerca l’ombra.</p>
+        </section>
+        <section class="water-card" id="sharp-rock" aria-labelledby="pawRockTitle">
+          <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2.5 20l3-7.5 5.5-2 3 5 1 4.5ZM15 20l1.8-5 3.7 1 1 4Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2.5 20l3-7.5 5.5-2 3 5 1 4.5ZM15 20l1.8-5 3.7 1 1 4ZM6.5 15l2.5 1.5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Roccia tagliente</span></div>
+          <h2 id="pawRockTitle">Calcare e ghiaione</h2>
+          <p>Consuma i bordi dei polpastrelli, soprattutto nelle lunghe discese. Vai più piano e accorcia il giro.</p>
+          <p class="paw-stop"><strong>Fermati se</strong> il passo si accorcia o un bordo si sfilaccia.</p>
+        </section>
+        <section class="water-card" id="snow-grit" aria-labelledby="pawSnowTitle">
+          <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Neve e sale</span></div>
+          <h2 id="pawSnowTitle">Neve, ghiaccio e sale</h2>
+          <p>Taglia il pelo delle zampe, togli le palline di neve strada facendo, e sciacqua e asciuga le zampe dopo le strade salate.</p>
+          <p class="paw-stop"><strong>Fermati se</strong> le palline di ghiaccio continuano a formarsi o la pelle è arrossata.</p>
+        </section>
       </div>
 
-      <div class="paw2-surface-grid">
-        <div>
-          <div class="paw2-tabs" role="tablist" aria-label="Fondo del sentiero">
-            <button class="paw2-tab" id="pawTabHot" type="button" role="tab" aria-selected="true" aria-controls="pawPanelHot" data-paw-surface="hot"><span class="paw2-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle class="paw2-icon-fill-secondary" cx="12" cy="12" r="4.5"/><path class="paw2-icon-stroke-primary" stroke-width="2" d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3M4.8 4.8l2.1 2.1M17.1 17.1l2.1 2.1M4.8 19.2l2.1-2.1M17.1 6.9l2.1-2.1"/></svg></span>Terreno caldo</button>
-            <button class="paw2-tab" id="pawTabRock" type="button" role="tab" aria-selected="false" aria-controls="pawPanelRock" data-paw-surface="rock"><span class="paw2-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="paw2-icon-fill-secondary" d="M1.5 19 8.2 6.5 13.5 19Z"/><path class="paw2-icon-fill-primary" d="M8.8 19 15.2 8.3 22.5 19Z"/><path class="paw2-icon-stroke-tertiary" stroke-width="2" d="M8.5 20c1.4-2.4 3.1-3.6 5.1-3.5 1.6.1 2.9.8 4 2.2"/></svg></span>Roccia tagliente</button>
-            <button class="paw2-tab" id="pawTabSnow" type="button" role="tab" aria-selected="false" aria-controls="pawPanelSnow" data-paw-surface="snow"><span class="paw2-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="paw2-icon-stroke-primary" stroke-width="2" d="M12 2v20M7.4 4.7 12 7.4l4.6-2.7M7.4 19.3 12 16.6l4.6 2.7M2 12h20M4.7 7.4 7.4 12l-2.7 4.6M19.3 7.4 16.6 12l2.7 4.6"/><path class="paw2-icon-stroke-secondary" stroke-width="2" d="m4.9 4.9 14.2 14.2M19.1 4.9 4.9 19.1"/><circle class="paw2-icon-fill-secondary" cx="12" cy="12" r="2.1"/></svg></span>Neve e ghiaino</button>
-          </div>
+      <section class="water-card water-card--wide" id="paw-check" aria-labelledby="pawCheckTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">A ogni pausa</span></div>
+        <h2 id="pawCheckTitle">Il controllo delle zampe in 60 secondi</h2>
+        <p>Prima di partire, dopo il primo tratto difficile e di nuovo a casa.</p>
+        <ul class="paw-check">
+          <li><strong>Tra le dita:</strong> sassolini, semi o neve compatta.</li>
+          <li><strong>Bordi dei polpastrelli:</strong> sfilacciati o con un lembo sollevato.</li>
+          <li><strong>Polpastrelli:</strong> zone sottili, lucide o doloranti.</li>
+          <li><strong>Unghie:</strong> scheggiate, spaccate o sanguinanti.</li>
+          <li><strong>Polsi:</strong> graffi dai sassi.</li>
+          <li><strong>Andatura:</strong> guarda dieci passi dopo la pausa.</li>
+        </ul>
+      </section>
 
-          <div class="paw2-panels">
-            <section class="paw2-panel" id="pawPanelHot" role="tabpanel" aria-labelledby="pawTabHot" data-paw-panel="hot">
-              <span class="paw2-kicker">Terreno caldo</span>
-              <h3>Esci quando fa più fresco, o cambia percorso</h3>
-              <p>La pietra al sole può bruciare i cuscinetti anche con l’aria fresca, e resta calda dopo che l’aria si è raffreddata.</p>
-              <ul class="paw2-advice-list">
-                <li><span><strong>Prima:</strong> Guarda se c’è ombra. Appoggia il dorso della mano sul terreno per cinque secondi.</span></li>
-                <li><span><strong>Durante:</strong> Fai le pause all’ombra e ripeti la prova quando cambia il fondo.</span></li>
-                <li class="paw2-advice-stop"><span><strong>Fermati se:</strong> Il cane alza le zampe, cerca ogni angolo d’ombra, si lecca di continuo o cambia passo.</span></li>
-              </ul>
-              <a class="paw2-panel-link" href="heat-overheating.html">Leggi la guida sul caldo →</a>
-            </section>
+      <section class="water-card water-card--wide" id="boots" aria-labelledby="pawBootsTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3ZM16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.8 10.1a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0M13.6 10.1a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0M10.85 11.7h2.3a.45.45 0 0 1 .33.76l-1.15 1.2a.45.45 0 0 1-.66 0l-1.15-1.2a.45.45 0 0 1 .33-.76Z" fill="#2E4034"/><path d="M9.3 14c.7.8 2 .8 2.7-.1.7.9 2 .9 2.7.1 0 1.8-1.1 2.9-2.7 2.9s-2.7-1.1-2.7-2.9Z" fill="#2E4034" stroke="#2E4034" stroke-width="1.1" stroke-linejoin="round"/><path d="M10.7 16.15c.3-.6.8-.9 1.3-.9s1 .3 1.3.9c-.3.5-.8.75-1.3.75s-1-.25-1.3-.75Z" fill="#EE9C8C"/></svg></span><span class="water-card__kicker">Prepararsi</span></div>
+        <h2 id="pawBootsTitle">Scarpette, balsamo e allenamento</h2>
+        <p><strong>Le scarpette</strong> aiutano su ghiaione, neve crostosa e sale, o per portare fuori una zampa ferita. Provale prima a casa e sistemale al primo sfregamento.</p>
+        <p><strong>Il balsamo</strong> mantiene morbidi i polpastrelli ma non li irrobustisce. Usalo la sera prima o dopo, mai subito prima di un terreno roccioso.</p>
+        <p><strong>Allenati</strong> sul terreno vero un po’ alla volta. Cambia una cosa sola: lunghezza, dislivello o fondo.</p>
+      </section>
 
-            <section class="paw2-panel" id="pawPanelRock" role="tabpanel" aria-labelledby="pawTabRock" data-paw-panel="rock" hidden>
-              <span class="paw2-kicker">Roccia tagliente e ghiaione</span>
-              <h3>Vai più piano e accorcia il giro</h3>
-              <p>Il calcare spigoloso e il ghiaione consumano i bordi dei cuscinetti. Le lunghe discese spesso sono più dure per le zampe della salita.</p>
-              <ul class="paw2-advice-list">
-                <li><span><strong>Prima:</strong> Controlla cuscinetti e unghie. Usa solo stivaletti già regolati, a cui il cane è abituato.</span></li>
-                <li><span><strong>Durante:</strong> Controlla dopo il primo tratto accidentato e a ogni pausa.</span></li>
-                <li class="paw2-advice-stop"><span><strong>Fermati se:</strong> Il passo si accorcia, il cane tiene su una zampa, il bordo di un cuscinetto si sfilaccia o un’unghia si rovina.</span></li>
-              </ul>
-              <a class="paw2-panel-link" href="#boots">Quando gli stivaletti aiutano e quando fanno male →</a>
-            </section>
-
-            <section class="paw2-panel" id="pawPanelSnow" role="tabpanel" aria-labelledby="pawTabSnow" data-paw-panel="snow" hidden>
-              <span class="paw2-kicker">Neve, sale e ghiaino</span>
-              <h3>Non lasciare che la neve si accumuli tra le dita</h3>
-              <p>Neve, ghiaccio e sale stradale sfregano tra le dita e seccano i cuscinetti. Il ghiaino può restare nascosto fino al rientro.</p>
-              <ul class="paw2-advice-list">
-                <li><span><strong>Prima:</strong> Spunta il pelo lungo delle zampe, cerca screpolature e porta acqua pulita per sciacquare.</span></li>
-                <li><span><strong>Durante:</strong> Togli piano la neve man mano che si accumula. Sciacqua via ghiaino o sale e asciuga tra le dita.</span></li>
-                <li class="paw2-advice-stop"><span><strong>Fermati se:</strong> Si formano continuamente palline di ghiaccio, la pelle è arrossata, il cane tiene su una zampa o non vuole camminare.</span></li>
-              </ul>
-              <a class="paw2-panel-link" href="#paw-check">Fai il controllo delle zampe in 60 secondi →</a>
-            </section>
-          </div>
-        </div>
-
-        <aside class="paw2-essentials" aria-labelledby="pawEssentialsTitle">
-          <span class="paw2-kicker" id="pawEssentialsTitle">Fai sempre queste tre cose</span>
-          <ol>
-            <li><b>1</b><div><strong>Controlla prima di partire</strong><span>Guarda cuscinetti, unghie e tra tutte le dita.</span></div></li>
-            <li><b>2</b><div><strong>Controlla presto</strong><span>Fermati dopo il primo tratto caldo, tagliente o con ghiaino.</span></div></li>
-            <li><b>3</b><div><strong>Sciacqua, asciuga e ricontrolla</strong><span>Guarda di nuovo la sera stessa e la mattina dopo.</span></div></li>
-          </ol>
-        </aside>
-
-        <aside class="paw2-first-aid" id="call-vet" aria-labelledby="call-vet-title">
-          <div><h2 id="call-vet-title">Un cuscinetto tagliato chiude l’escursione</h2><p>Sciacqua, premi con forza e copri la zampa, poi rientra per la via più breve. Vai subito dal veterinario se sanguina molto, se la ferita è profonda, se c’è qualcosa conficcato o se il cane non riesce a stare in piedi o a camminare.</p></div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="paw2-library" aria-labelledby="pawLibraryTitle">
-      <div class="paw2-library-head"><div><span class="paw2-kicker">Approfondimenti</span><h2 id="pawLibraryTitle">Per saperne di più</h2></div><p>Apri l’argomento che ti serve.</p></div>
-
-      <details class="paw2-detail" id="boots">
-        <summary><span class="paw2-detail-number">01</span><span class="paw2-detail-title"><strong>Scegliere e regolare gli stivaletti</strong><span>Quando aiutano e quando sfregano o scaldano</span></span></summary>
-        <div class="paw2-detail-body">
-          <p>Gli stivaletti non rendono sicuro un percorso sbagliato. Usali per un problema preciso del terreno, dopo averli regolati e provati a casa.</p>
-          <div class="paw2-detail-columns">
-            <section><h3>Gli stivaletti possono aiutare</h3><p>Su ghiaione, neve crostosa e sentieri salati, o per proteggere una zampa ferita al rientro.</p></section>
-            <section><h3>Gli stivaletti possono fare male</h3><p>Se sono nuovi, stretti, pieni di ghiaino o caldi. Al primo sfregamento fermati e sistemali.</p></section>
-          </div>
-          <p><strong>Il balsamo mantiene morbidi i cuscinetti, ma non li rende più resistenti.</strong> Mettilo la sera prima o dopo, mai subito prima di un terreno roccioso.</p>
-        </div>
-      </details>
-
-      <details class="paw2-detail" id="paw-check">
-        <summary><span class="paw2-detail-number">02</span><span class="paw2-detail-title"><strong>Il controllo delle zampe in 60 secondi</strong><span>Sei punti da controllare a ogni pausa</span></span></summary>
-        <div class="paw2-detail-body">
-          <p>Guarda una zampa alla volta, poi confrontale tutte e quattro: cambia il colore, il calore o la sensibilità?</p>
-          <ul>
-            <li><strong>Tra le dita.</strong> Ghiaino, semi, resina o neve compatta.</li>
-            <li><strong>Bordi dei cuscinetti.</strong> Sfilacciature chiare o un lembo sollevato.</li>
-            <li><strong>Cuscinetti.</strong> Zone lucide, sottili o doloranti.</li>
-            <li><strong>Unghie e speroni.</strong> Impigliati, spaccati o che sanguinano.</li>
-            <li><strong>Polsi e cuscinetti carpali.</strong> Escoriazioni da pietre smosse.</li>
-            <li><strong>Come cammina.</strong> Osserva dieci passi dopo la pausa.</li>
-          </ul>
-        </div>
-      </details>
-
-      <details class="paw2-detail" id="conditioning">
-        <summary><span class="paw2-detail-number">03</span><span class="paw2-detail-title"><strong>Abituare le zampe al terreno di montagna</strong><span>Prima il fondo, poi la distanza</span></span></summary>
-        <div class="paw2-detail-body">
-          <p>Camminare tanto ogni giorno non vuol dire avere zampe pronte per calcare o ghiaione. Abitua il cane poco alla volta al fondo che troverà davvero.</p>
-          <ul>
-            <li><strong>Aumenta</strong> il tempo su un terreno che conosce, poi cambia fondo.</li>
-            <li><strong>Prova un giro breve</strong> sul terreno vero, con l’attrezzatura vera.</li>
-            <li><strong>Ricontrolla</strong> andatura e cuscinetti la sera stessa e la mattina dopo.</li>
-            <li><strong>Cambia una cosa alla volta.</strong> Durata, dislivello o fondo, non tutti e tre.</li>
-          </ul>
-        </div>
-      </details>
-
-      <details class="paw2-detail" id="first-aid">
-        <summary><span class="paw2-detail-number">04</span><span class="paw2-detail-title"><strong>Primo soccorso e quando andare dal veterinario</strong><span>Cosa fare con un cuscinetto tagliato, e quando è urgente</span></span></summary>
-        <div class="paw2-detail-body">
-          <p><strong>Smetti di camminare.</strong> Sciacqua con acqua pulita e togli solo lo sporco che si stacca da solo. Non scavare mai per estrarre qualcosa. Premi in modo costante, metti una medicazione non adesiva e non stretta e, se puoi, prendi il cane in braccio.</p>
-          <p>Vai subito dal veterinario in caso di sanguinamento abbondante o che continua dopo 10-15 minuti di pressione costante, ferita profonda o aperta, tessuto esposto, oggetto conficcato in profondità, o se il cane non riesce a stare in piedi o a camminare.</p>
-        </div>
-      </details>
-    </section>
+      <section class="water-card water-card--wide paw-aid" id="call-vet" aria-labelledby="call-vet-title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Primo soccorso</span></div>
+        <h2 id="call-vet-title">Un polpastrello tagliato chiude la camminata</h2>
+        <p>Sciacqua con acqua pulita e premi in modo costante. Copri senza stringere e prendi la via più breve per uscire, portando il cane in braccio se puoi. Non scavare mai per togliere qualcosa di conficcato.</p>
+        <p id="first-aid"><strong>Vai subito dal veterinario</strong> per un sanguinamento forte, un sanguinamento che dura oltre 10–15 minuti di pressione costante, una ferita profonda o aperta, un oggetto conficcato in profondità, o un cane che non riesce a stare in piedi o a camminare.</p>
+      </section>
+    </div>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+      <ul><li>Mano sul terreno per cinque secondi. Troppo caldo per te è troppo caldo per le zampe.</li><li>Controlla le zampe prima di partire, dopo il primo tratto difficile e a casa.</li><li>Fermati se il cane alza una zampa, la lecca molto o cambia passo.</li></ul>
+    </aside>
+  </div>
 
     <nav class="safety-continue" aria-label="Continua nelle Guide di sicurezza">
       <a class="safety-continue__previous" href="water-for-dogs-on-trail.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Guida precedente</span><strong>Acqua sul sentiero</strong></a>
