@@ -777,6 +777,7 @@
     'valsusa-mattie-alpe-toglie': "Alpe Toglie, Mattie",
     'valsusa-mompantero-sentier8': "Sentier8, Mompantero",
     'valsusa-san-giorio-geat-montebenedetto': "Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio",
+    'valsusa-sant-ambrogio-cai-502-sacra-di-san-michele': "The old mule track from Sant’Ambrogio to the Sacra di San Michele",
     'valsusa-venaus-sentiero-gufi-basso': "Lower Owl Trail, Venaus",
     'valsusa-villar-dora-gir-dla-seja': "The Gir d’la Seja round the Seja hill",
     'valsusa-villar-focchiardo-pian-dell-orso': "Pian dell’Orso from Alpe Fumavecchia",
