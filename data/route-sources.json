@@ -6649,6 +6649,46 @@
       "quote": "Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "valtellina-lach-da-la-forcola": {
+      "url": "https://www.outdooractive.com/it/r/804596601",
+      "publisher": "Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by the Ufficio Turistico Livigno)",
+      "name": "I lach da la Forcola",
+      "quote": "Distanza 6,2 km · Durata 2:35 h · Salita 354 m · Discesa 354 m · Punto più alto 2.659 m · Punto più basso 2.306 m · Difficile · Andata e ritorno · Periodo consigliato: giu–set · “Si parte dal parcheggio P10 La Forcola in direzione del sent. N151 che porta a La Co’lma […] Occore predere poi la deviazione sul sent. N153 che sale ancora per giungere ai Lach da la Fo’rcola”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T12:00:00.000Z"
+    },
+    "valtellina-rifugio-cassana-val-federia": {
+      "url": "https://www.outdooractive.com/it/r/804596585",
+      "publisher": "Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by the Ufficio Turistico Livigno)",
+      "name": "Rifugio da Casciana",
+      "quote": "Distanza 6,2 km · Durata 2:46 h · Salita 756 m · Discesa 0 m · Punto più alto 2.605 m · Punto più basso 1.849 m · Media · Periodo consigliato: giu–ott · “attraversato il Rin da Cascia’na, si prende la deviazione a destra sul sent. N172, strada carrabile che sale a tornanti e attraversa al Plan di Mort per poi proseguire fino ai 2.601 m s.l.m. del Rifugio da Cascia’na”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T12:00:00.000Z"
+    },
+    "valtellina-alpe-federia": {
+      "url": "https://www.outdooractive.com/it/r/804595705",
+      "publisher": "Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by the Ufficio Turistico Livigno)",
+      "name": "Cheseira da Fedaria",
+      "quote": "Distanza 11,8 km · Durata 3:20 h · Salita 362 m · Discesa 362 m · Punto più alto 2.210 m · Punto più basso 1.848 m · Media · Andata e ritorno · Periodo consigliato: giu–ott · “Dal Ponte Calcheira P3 si prende il sent. N167 che costeggia il torrente Federia sul lato sinistro, di facile percorribilita’ e completamente rinnovato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T12:00:00.000Z"
+    },
+    "valtellina-troi-da-li-tea": {
+      "url": "https://www.outdooractive.com/it/r/804596178",
+      "publisher": "Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by the Ufficio Turistico Livigno)",
+      "name": "Troi da li Tea",
+      "quote": "Distanza 6,9 km · Durata 2:15 h · Salita 162 m · Discesa 177 m · Punto più alto 2.038 m · Punto più basso 1.861 m · Media · Periodo consigliato: giu–ott · “Si prende a destra il sent. N190 che sale lievemente e percorre l’intero versante ovest della vallata di Livigno, delimitando i campi di proprieta’ coltivati a foraggio con l’area demaniale, generalmente boschiva e caratterizzata dalla presenza delle te’e”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T12:00:00.000Z"
+    },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "url": "https://www.italia.it/it/piemonte/torino/la-sacra-di-san-michele-in-val-di-susa",
+      "publisher": "Italia.it, the official tourism portal of the Ministero del Turismo (ENIT)",
+      "name": "Sant’Ambrogio – Sacra di San Michele (CAI 502)",
+      "quote": "Arrivare camminando · Ci sono due itinerari a piedi che richiedono circa un’ora e mezza di cammino · Il primo collega la Sacra al paese di Chiusa di San Michele, l’altro conduce al paese di Sant’Ambrogio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T20:00:00.000Z"
     }
   }
 }

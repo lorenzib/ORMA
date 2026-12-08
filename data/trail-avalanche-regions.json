@@ -3926,6 +3926,13 @@
       ],
       "highPoint": 1371
     },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 910
+    },
     "valsusa-venaus-sentiero-gufi-basso": {
       "regions": [
         "IT-21-TO-02",
@@ -3940,6 +3947,18 @@
       ],
       "highPoint": 1775
     },
+    "valtellina-alpe-federia": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2219
+    },
+    "valtellina-lach-da-la-forcola": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2660
+    },
     "valtellina-passo-di-campagneda": {
       "regions": [
         "IT-25-SO-02"
@@ -3951,6 +3970,18 @@
         "IT-25-SO-02"
       ],
       "highPoint": 1958
+    },
+    "valtellina-rifugio-cassana-val-federia": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2619
+    },
+    "valtellina-troi-da-li-tea": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2075
     },
     "veneto-archeovia-campetto-cima-marana": {
       "regions": [
