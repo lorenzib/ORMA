@@ -8611,6 +8611,10 @@
       "highPoint": 1514,
       "recommended": {
         "months": [
+          1,
+          2,
+          3,
+          4,
           5,
           6,
           7,
@@ -8621,10 +8625,31 @@
           12
         ],
         "source": {
-          "label": "Alta Badia tourist board",
-          "url": "https://www.altabadia.org/it/tour/detail/oa/sentiero-dei-masi-tru-dles-viles",
-          "accessedAt": "2026-11-06"
+          "label": "Alta Badia tourist board, Escursione invernale a fondovalle tra i paesaggi rurali dell’Alta Badia (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810056058",
+          "accessedAt": "2026-12-08"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source": {
+            "label": "Alta Badia tourist board",
+            "url": "https://www.altabadia.org/it/tour/detail/oa/sentiero-dei-masi-tru-dles-viles",
+            "accessedAt": "2026-11-06"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-08",
+        "why": "The board publishes this walk as a winter walk too: its winter tour (Tru dles Viles between La Villa and Badia, status open, no snowshoes on the equipment list) covers the whole live line. OSM paths, tracks and farm lanes the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 8 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks. Summer months: the board’s summer walk on the same line (this walk’s own record)."
       }
     },
     "osm-9648632": {
