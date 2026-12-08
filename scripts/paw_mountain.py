@@ -3,7 +3,8 @@ Tre Cime skyline, inside a thin outline that follows the paw's shape.
 
 Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - the pad keeps its three peaks, with the small notches smoothed away;
-  - the four toes are plain ovals, a little smaller than in the cut-out;
+  - the four toes are plain egg shapes, a little narrower at the tip and
+    a little smaller than in the cut-out;
   - the contour lines and shading are dropped;
   - one green shape sits behind pad and toes and ties them into a paw,
     dipping in a little between the toes.
@@ -22,6 +23,7 @@ BACK_COLOUR = (61, 84, 69)     # #3D5445, the icon's green (build-app-icons.py G
 RIM_COLOUR = PAW_COLOUR         # the rim matches the pad and toes
 RIM_WIDTH = 0.02               # the rim around the green, over the paw's height
 TOE_SCALE = 0.78               # toes, against the cut-out's
+TOE_TAPER = 0.3                # 0 = oval toes; higher narrows each toe towards its tip
 PAD_SMOOTH = 0.009             # how far the pad's outline is smoothed, over the paw's height
 TOE_SMOOTH = 0.004
 BACK_CLOSE = 0.052            # how far the green shape bridges the gaps between toes and pad
@@ -95,6 +97,28 @@ def _toes(mask):
     return out
 
 
+def _tapered_toe(dx, dy, outward, tw, th):
+    """A toe as an egg: as long and wide as the cut-out's oval, lying the same
+    way, wide at the pad end and narrowing by TOE_TAPER towards the tip."""
+    cov = np.cov(np.vstack([dx, dy]))
+    values, vectors = np.linalg.eigh(cov)
+    axis = vectors[:, 1]
+    if axis @ np.array(outward) < 0:
+        axis = -axis
+    side = np.array([-axis[1], axis[0]])
+    a, b = 2 * np.sqrt(values[1]) * TOE_SCALE, 2 * np.sqrt(values[0]) * TOE_SCALE
+    b *= 1 + 0.35 * TOE_TAPER        # keep the toe about as heavy as the oval
+    u = np.cos(np.linspace(0, np.pi, 200))
+    half = b * np.sqrt(1 - u ** 2) * (1 - TOE_TAPER * u) / (1 + 0.25 * TOE_TAPER)
+    shift = 0.12 * TOE_TAPER * a     # the wide end would otherwise pull the toe towards the pad
+    one = np.outer(u * a + shift, axis)
+    points = np.vstack([one + np.outer(half, side), (one - np.outer(half, side))[::-1]])
+    k = 4
+    img = Image.new('L', (tw * k, th * k), 0)
+    ImageDraw.Draw(img).polygon([(float((x + tw / 2) * k), float((y + th / 2) * k)) for x, y in points], fill=255)
+    return img.resize((tw, th), Image.LANCZOS)
+
+
 def mountain_paw(path):
     src = Image.open(path).convert('RGBA')
     src = src.crop(src.getchannel('A').getbbox())
@@ -111,6 +135,8 @@ def mountain_paw(path):
     paw[room:room + h, room:room + w] = _smooth(alpha * (~blue & solid), PAD_SMOOTH * h)
 
     centres = []
+    pad_ys, pad_xs = np.nonzero(~blue & solid)
+    pad_x, pad_y = pad_xs.mean(), pad_ys.mean()
     for toe in _toes(blue & solid):
         clean = _smooth(toe.astype(np.float32), TOE_SMOOTH * h)
         ys, xs = np.nonzero(clean > 0.5)
@@ -118,7 +144,13 @@ def mountain_paw(path):
         x0, x1, y0, y1 = max(xs.min() - 4, 0), xs.max() + 5, max(ys.min() - 4, 0), ys.max() + 5
         crop = Image.fromarray((clean[y0:y1, x0:x1] * 255).astype(np.uint8), 'L')
         tw, th = round(crop.width * TOE_SCALE), round(crop.height * TOE_SCALE)
-        crop = np.asarray(crop.resize((tw, th), Image.LANCZOS)).astype(np.float32) / 255
+        if TOE_TAPER:
+            side = round(max(tw, th) * 1.6)
+            crop = _tapered_toe(xs - cx, ys - cy, (cx - pad_x, cy - pad_y), side, side)
+            tw = th = side
+        else:
+            crop = crop.resize((tw, th), Image.LANCZOS)
+        crop = np.asarray(crop).astype(np.float32) / 255
         left, top = round(cx - tw / 2) + room, round(cy - th / 2) + room
         centres.append((cx + room, cy + room))
         paw[top:top + th, left:left + tw] = np.maximum(paw[top:top + th, left:left + tw], crop)
