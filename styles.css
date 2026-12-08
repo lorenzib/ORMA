@@ -1929,6 +1929,21 @@ body.map-fs-open{overflow:hidden;}
 .skeleton--light{background:linear-gradient(90deg,rgba(255,255,255,.18) 25%,rgba(255,255,255,.32) 50%,rgba(255,255,255,.18) 75%);background-size:200% 100%;}
 @keyframes dp-shimmer{to{background-position:-200% 0;}}
 @media (prefers-reduced-motion: reduce){ .skeleton{animation:none;} }
+/* While something loads: the faded paw, gently pulsing above the message.
+   It waits a third of a second before showing, so a fast load never flashes it. */
+.od-loading,.browse-map-placeholder{text-align:center;}
+.collection-map-loading{align-content:center;}
+.od-loading::before,.collection-map-loading::before,.browse-map-placeholder::before{
+  content:"";display:block;width:54px;height:56px;margin:0 auto 10px;justify-self:center;
+  background:url('images/brand/orma-paw-footer.png') center/contain no-repeat;
+  opacity:0;filter:grayscale(40%);
+  animation:orma-paw-pulse 1.5s ease-in-out .35s infinite alternate;
+}
+.collection-trail-map[data-map-state="error"] .collection-map-loading::before{display:none;}
+@keyframes orma-paw-pulse{from{opacity:.28;transform:scale(.88);}to{opacity:.72;transform:scale(1);}}
+@media (prefers-reduced-motion: reduce){
+  .od-loading::before,.collection-map-loading::before,.browse-map-placeholder::before{animation:none;opacity:.5;}
+}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto!important;}
   *,*::before,*::after{
