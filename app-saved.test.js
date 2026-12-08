@@ -90,12 +90,37 @@ describe('the app Saved tab', () => {
     expect(hub.querySelector('.app-saved-status').textContent).toMatch(/Could not remove it/);
   });
 
-  test('signed out asks to log in and still offers drawing a route', () => {
+  // 7 Dec 2026: a guest's heart saves on the phone, so Saved shows those
+  // trails instead of a login wall; the guest banner is the one invitation.
+  test('a guest sees nothing-yet as an invitation, not a login wall, and can still draw a route', () => {
+    localStorage.clear();
+    localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Pippy' }));
     const hub = setup({ user:false });
-    expect(hub.querySelector('.app-saved-empty-title').textContent).toBe('Log in to see your saved trails');
+    expect(hub.querySelector('.app-saved-empty-title').textContent).toBe('Keep a shortlist for Pippy');
+    expect(hub.querySelector('.app-saved-empty a').getAttribute('href')).toBe('index.html');
+    expect(hub.querySelector('[data-login]')).toBeNull();
     const route = hub.querySelector('.app-saved-route.is-empty');
     expect(route.getAttribute('href')).toBe('route-planner.html');
     expect(route.textContent).toContain('Draw a route');
+    localStorage.clear();
+  });
+
+  test('a guest\'s trails saved on this phone are listed, ranked, and can be removed', async () => {
+    localStorage.clear();
+    window.eval(read('guest-favorites.js'));
+    window.ORMAGuestFavorites.write({ braies:true, steep:true });
+    const setFavorites = jest.fn();
+    const hub = setup({ user:false, setFavorites });
+    expect(names(hub, '.app-saved-card:not(.is-dim)')).toEqual(['Lago di Braies loop']);
+    expect(names(hub, '.app-saved-card.is-dim')).toEqual(['Steep gully']);
+    expect(hub.querySelector('.app-saved-phone').textContent).toContain('Kept on this phone');
+    hub.querySelector('[data-remove="steep"]').click();
+    await flush();
+    expect(setFavorites).not.toHaveBeenCalled();
+    expect(window.ORMAGuestFavorites.read()).toEqual({ braies:true });
+    expect(names(hub, '.app-saved-card')).toEqual(['Lago di Braies loop']);
+    delete window.ORMAGuestFavorites;
+    localStorage.clear();
   });
 
   test('nothing saved points back to Explore', async () => {

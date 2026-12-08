@@ -35,17 +35,17 @@ describe('shared navigation hardening', () => {
     expect(nav.querySelectorAll('.topbar-search')).toHaveLength(1);
   });
 
-  test('the hamburger is gone; phones get a five-tab bar with the current section marked', () => {
+  // Owner, 7 Dec 2026: four plain tabs, as in the outdoor apps people know.
+  test('the hamburger is gone; phones get a four-tab bar with the current section marked', () => {
     expect(document.querySelector('.mobile-nav-toggle')).toBeNull();
     const bar = document.querySelector('.site-tabbar');
     expect(bar).not.toBeNull();
     expect(document.body.classList.contains('has-site-tabbar')).toBe(true);
     expect([...bar.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')])).toEqual([
-      ['Trails', 'browse-trails.html'],
-      ['Collections', 'collections.html'],
-      ['Record', 'walk.html'],
+      ['Explore', 'browse-trails.html'],
       ['Saved', 'saved.html'],
-      ['My walks', 'journal.html'],
+      ['Record', 'walk.html'],
+      ['Journal', 'dog.html'],
     ]);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
   });
@@ -562,8 +562,30 @@ describe('shared navigation hardening', () => {
     const bar = isolated.document.querySelector('.site-tabbar');
     expect(bar).not.toBeNull();
     expect([...bar.querySelectorAll('a')].map(link => link.getAttribute('href').replace(/^.*\//, '')))
-      .toEqual(['index.html', 'collections.html', 'walk.html', 'saved.html', 'journal.html']);
+      .toEqual(['index.html', 'saved.html', 'walk.html', 'dog.html']);
     expect(isolated.document.body.classList.contains('app-tabs')).toBe(true);
+  });
+
+  test('the last tab is Journal, not the dog\'s name, and a member\'s phone header drops the dog button', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Pippy Belle' }));
+    isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>';
+    isolated.eval(mobileNav);
+    const tab = isolated.document.querySelector('.site-tab--dog');
+    expect(tab.querySelector('.site-tab-text').textContent).toBe('Journal');
+    expect(tab.querySelector('.site-tab-text').getAttribute('data-i18n')).toBe('topbar.tab.journalTab');
+    expect(tab.querySelector('svg.topbar-icon')).not.toBeNull();
+    const css = require('fs').readFileSync(require('path').join(__dirname, 'styles.css'), 'utf8');
+    expect(css).toContain('body.has-site-tabbar .topnav .links .nav-userwrap{display:none;}');
+  });
+
+  test('the journal, offline trails and collections light the right tab', () => {
+    expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';");
+    expect(mobileNav).toContain("return tabbarMode ? 'trails' : 'collections';");
+    expect(mobileNav).toContain("(file === 'walk.html' || file === 'route-planner.html') ? 'record'");
   });
 });
 

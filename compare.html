@@ -13,45 +13,42 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
 <style>
-  .compare-hero{max-width:1200px;margin:0 auto;padding:38px 22px 20px;}
-  .compare-hero h1{margin:10px 0 8px;}
-  .compare-hero p{max-width:700px;color:var(--ink-soft);line-height:1.6;margin:0;}
-  .compare-context{display:inline-flex;margin-top:14px;padding:6px 11px;border-radius:999px;background:var(--sage-dim);font:700 12px 'Inter',sans-serif;color:var(--ink);}
-  .compare-wrap{max-width:1200px;margin:0 auto;padding:0 22px 70px;}
-  .compare-notice{padding:16px 18px;border:1px solid var(--paper-line);border-radius:14px;background:#fff;margin:0 0 16px;color:var(--ink-soft);line-height:1.55;}
-  .compare-notice a{font-weight:800;color:var(--accent);}
-  .compare-scroll{overflow-x:auto;border:1px solid var(--paper-line);border-radius:18px;background:#fff;box-shadow:var(--shadow);overscroll-behavior-inline:contain;}
-  .compare-table{display:grid;grid-template-columns:150px repeat(var(--compare-count),minmax(230px,1fr));min-width:calc(150px + var(--compare-count) * 230px);}
-  .compare-label,.compare-cell{padding:15px 16px;border-bottom:1px solid var(--paper-line);border-right:1px solid var(--paper-line);box-sizing:border-box;}
-  .compare-label{position:sticky;left:0;z-index:2;background:#F7F4EA;color:var(--ink-soft);font:800 11px/1.35 'Inter',sans-serif;letter-spacing:.05em;text-transform:uppercase;}
-  .compare-cell:last-child{border-right:0;}
-  .compare-head{padding:18px 16px;background:#FDFCF8;min-height:160px;}
-  .compare-head h2{font-size:20px;line-height:1.2;margin:5px 0 6px;}
-  .compare-area{font-size:12px;color:var(--ink-soft);min-height:18px;}
-  .compare-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px;}
-  .compare-open,.compare-remove{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 11px;border-radius:9px;font:800 12px 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
-  .compare-open{background:var(--ink);color:#fff;}
-  .compare-remove{border:1px solid var(--paper-line);background:#fff;color:var(--ink);}
-  .compare-cell{font:600 13px/1.5 'Inter',sans-serif;color:var(--ink);background:#fff;}
-  .compare-cell small{display:block;margin-top:5px;color:var(--ink-soft);font-weight:500;line-height:1.45;}
-  .compare-cell--unknown{background:#F1F0EB;color:#65685F;}
-  .compare-cell--unknown::before{content:'?';display:inline-grid;place-items:center;width:18px;height:18px;margin-right:6px;border-radius:50%;background:#D8D7D0;font-weight:900;}
-  .compare-cell--mapped{background:#EEF3F4;color:#405C64;}
-  .compare-cell--caution{background:#FFF4E4;color:#7A4D11;}
-  .compare-empty{text-align:center;padding:48px 20px;border:1px solid var(--paper-line);border-radius:18px;background:#fff;}
-  .compare-empty h2{font-size:24px;margin:0 0 8px;}
-  .compare-empty p{color:var(--ink-soft);margin:0 0 18px;}
-  .compare-empty a{display:inline-flex;padding:11px 17px;border-radius:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;}
+  /* Title, one line, then the table. Facts sit on the cream page; white is
+     kept for the two buttons in each column (7 Dec 2026). */
+  .compare-notice{margin:0 0 16px;color:var(--ink-soft);font:400 16px/1.5 var(--font-sans);}
+  .compare-notice a{font-weight:600;color:var(--accent);}
+  .compare-scroll{overflow-x:auto;border:1px solid var(--paper-line);border-radius:16px;overflow-y:hidden;overscroll-behavior-inline:contain;}
+  .compare-table{display:grid;grid-template-columns:160px repeat(var(--compare-count),minmax(220px,1fr));min-width:calc(160px + var(--compare-count) * 220px);margin-bottom:-1px;}
+  .compare-label,.compare-cell{padding:14px 16px;border-bottom:1px solid var(--paper-line);box-sizing:border-box;}
+  .compare-label{position:sticky;left:0;z-index:2;background:var(--bg);color:var(--ink-soft);font:600 14px/1.4 var(--font-sans);}
+  .compare-head{padding:18px 16px;}
+  .compare-head h2{font-size:var(--text-card);line-height:1.25;margin:0 0 4px;}
+  .compare-area{font-size:14px;color:var(--ink-soft);}
+  .compare-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;}
+  .compare-actions .btn{padding:0 16px;}
+  .compare-remove{background:#fff;border-color:var(--paper-line);color:var(--ink);}
+  .compare-remove:hover{border-color:var(--ink);}
+  .compare-cell{font:500 16px/1.45 var(--font-sans);color:var(--ink);}
+  .compare-cell small{display:block;margin-top:4px;color:var(--ink-soft);font:400 14px/1.45 var(--font-sans);}
+  .compare-cell--unknown{color:#7C8479;font-weight:400;}
+  .compare-cell--caution{color:#7A4D11;font-weight:600;}
+  .compare-cell--match{font-weight:700;}
+  .compare-add{margin-top:16px;background:#fff;border-color:var(--paper-line);color:var(--ink);}
+  .compare-add:hover{border-color:var(--ink);}
+  .compare-empty{padding:28px 0;max-width:520px;}
+  .compare-empty h2{font-size:var(--text-section);margin:0 0 8px;}
+  .compare-empty p{color:var(--ink-soft);margin:0 0 18px;font-size:16px;line-height:1.5;}
   @media(max-width:700px){
-    .compare-hero{padding:25px 14px 16px;}
-    .compare-wrap{padding:0 14px 48px;}
-    .compare-scroll{border-radius:14px;}
-    .compare-table{grid-template-columns:112px repeat(var(--compare-count),minmax(205px,1fr));min-width:calc(112px + var(--compare-count) * 205px);}
+    .compare-table{grid-template-columns:96px repeat(var(--compare-count),minmax(132px,1fr));min-width:calc(96px + var(--compare-count) * 132px);}
     .compare-label,.compare-cell{padding:12px 10px;}
-    .compare-label{font-size:9.5px;}
-    .compare-head h2{font-size:17px;}
+    .compare-label{font-size:12px;}
+    .compare-cell{font-size:15px;}
+    .compare-cell small{font-size:13px;}
+    .compare-head h2{font-size:16px;}
+    .compare-actions{flex-direction:column;}
+    .compare-actions .btn{width:100%;}
   }
 </style>
 </head>
@@ -69,10 +66,8 @@
 
 <header class="compare-hero section-page-head content-canvas browse-canvas-head">
   <ol class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="page.compare.breadcrumb"><li><a id="compareBack" href="browse-trails.html" data-i18n="browse.h1">Trails</a></li><li aria-current="page" data-i18n="browse.compare.go">Compare trails</li></ol>
-  <div class="eyebrow" data-i18n="page.compare.trailDecision">Trail decision</div>
   <h1 data-i18n="browse.compare.go">Compare trails</h1>
-  <p class="section-page-subtitle" data-i18n="page.compare.putTheFactsBesideEach">See the trails side by side. Where a row says “Not listed”, ORMA doesn’t have that fact yet, so don’t count on it being safe.</p>
-  <span id="compareContext" class="compare-context" data-i18n="page.compare.unpersonalizedComparison">General comparison: no dog added</span>
+  <p class="section-page-subtitle" data-i18n="page.compare.putTheFactsBesideEach">“Not listed” means ORMA does not have that fact yet, so don’t count on it.</p>
 </header>
 
 <main class="compare-wrap section-page-wrap content-canvas browse-canvas-wrap">
@@ -145,7 +140,7 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261204-1"></script>
-<script src="i18n.js?v=20261205-3"></script>
+<script src="i18n.js?v=20261207-2"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="breeds-data.js?v=20261126-3" defer></script>
 <script src="trust/evidence-v1.js?v=20261006-2" defer></script>
@@ -163,7 +158,7 @@
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
-<script src="comparison-model.js?v=20261106-2" defer></script>
-<script src="trail-weather-window.js?v=20261106-2" defer></script><script src="homepage-conditions.js?v=20260906-2" defer></script><script src="compare-page.js?v=20261007-1" defer></script>
+<script src="comparison-model.js?v=20261207-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2" defer></script><script src="homepage-conditions.js?v=20260906-2" defer></script><script src="compare-page.js?v=20261207-1" defer></script>
 </body>
 </html>

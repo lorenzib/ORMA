@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
 <style>
   .sc-inline-score{width:100%;max-width:none;margin:16px 0 20px;padding:13px 15px;border:1px solid #DED8CA;border-radius:15px;background:#F8F5EC;display:grid;grid-template-columns:auto minmax(220px,1fr);column-gap:20px;align-items:center;}
   .sc-inline-score>span{grid-column:1;display:block;font:700 10px/1.2 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#5F665E;}
@@ -170,6 +170,34 @@
   @media(max-width:480px){
     .sc-doghead{flex-direction:column;align-items:flex-start;gap:6px;}
   }
+
+  /* Layout A2 (owner, 7 Dec 2026): each step beside a large photo, sides alternate.
+     Headings, scores and the trust list sit on the cream page; white only for things you tap. */
+  .scoring-article .sc-scores .sc-card,.scoring-article .sc-panel{background:none;border:0;box-shadow:none;border-radius:0;padding:0;}
+  .scoring-article .sc-scores .sc-cards{gap:28px;padding-bottom:24px;border-bottom:1px solid var(--paper-line,#E5DECF);}
+  .scoring-article .sc-panel{margin:36px 0 12px;}
+  .scoring-article ul.sc-list{background:none;border:0;border-radius:0;border-top:1px solid var(--paper-line,#E5DECF);}
+  .scoring-article ul.sc-list li{padding:10px 0;}
+  .scoring-article .sc-dogs{background:none;padding:0;gap:16px;}
+  .scoring-article .sc-dogcard{background:none;border:0;border-top:2px solid var(--ink,#22312A);border-radius:0;padding:12px 0 0;}
+  .scoring-article .sc-dogface{width:52px;height:52px;}
+  .sc-step-text{display:flex;flex-direction:column;gap:12px;min-width:0;}
+  .sc-step-text > *{margin-top:0!important;margin-bottom:0!important;}
+  .sc-photo-credit{font-size:12px!important;color:var(--ink-soft,#6b6350);}
+  .sc-photo-credit a{color:inherit;}
+  .scoring-article table.sc-fit{background:none;border:0;border-radius:0;border-top:1px solid var(--paper-line,#E5DECF);}
+  .scoring-article .sc-inline-score{background:none;border:0;padding:0;border-radius:0;}
+  .scoring-article .sc-score-option{min-height:38px;padding:0 16px;border-radius:10px;font-size:14px;background:#fff;border:1px solid var(--paper-line,#E5DECF);color:var(--ink,#22312A);}
+  .scoring-article .sc-score-option[aria-pressed="true"]{border-color:var(--ink,#22312A);box-shadow:inset 0 0 0 1px var(--ink,#22312A);}
+  .scoring-article .sc-score-options{display:flex;flex-wrap:wrap;gap:8px;}
+  @media(min-width:901px){
+    .scoring-article [data-lang-block]{max-width:1080px;}
+    .scoring-article [data-lang-block] > .sc-scores,.scoring-article [data-lang-block] > .sc-panel,.scoring-article .sc-limits{max-width:760px;}
+    .scoring-article .sc-step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:28px;align-items:center;padding-top:44px!important;}
+    .scoring-article .sc-step-photo{max-width:none;width:100%;height:100%;min-height:380px;aspect-ratio:auto;border-radius:20px;margin:0!important;align-self:stretch;}
+    .scoring-article #step-2 .sc-step-photo,.scoring-article #passo-2 .sc-step-photo{order:2;}
+    .scoring-article .sc-step > .sc-more{grid-column:1 / -1;max-width:760px;}
+  }
 </style>
 </head>
 <body data-dog-banner="off">
@@ -203,6 +231,7 @@
 
     <section class="guide-section sc-step" id="step-1">
       <img class="sc-step-photo sc-step-photo--trail-marker" src="images/orma-how-assess.jpg?v=20260821-4" srcset="images/orma-how-assess.jpg?v=20260821-4 1x, images/orma-how-assess-1920.jpg?v=20260821-4 2x" alt="A marked mountain trail crossing rocky alpine terrain" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Step 1</span><h2>We assess the trail</h2></div>
       <p>Before any dog, we record the ground, the effort and the conditions. The ground alone sets the trail level.</p>
       <ul class="sc-list"><li><b>The ground</b><span>surface, drops, scree, cables</span></li><li><b>The effort</b><span>distance, climb, descent</span></li><li><b>The conditions</b><span>shade, heat, water, dog rules</span></li></ul>
@@ -214,19 +243,23 @@
         </div>
         <p class="scoring-card-copy" data-score-explanation aria-live="polite">Tap a level to see what it means.</p>
       </div>
+      </div>
     </section>
 
     <section class="guide-section sc-step" id="step-2">
       <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="A dog standing on a forest trail in the mountains" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Step 2</span><h2>You add your dog</h2></div>
       <p>Fitness sets how far and how high. Age, health and build can lower it. A blank answer never counts for or against a trail.</p>
       <table class="sc-fit"><thead><tr><th></th><th scope="col">Distance</th><th scope="col">Climb</th></tr></thead><tbody><tr><th scope="row">Low fitness</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderate</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">High</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
       <p class="sc-small" id="steepness">A path is steep where it climbs 18% or more for at least 300 m, and gentle under 10%. Steepness counts for low fitness, puppies, seniors and dogs with joint trouble.</p>
       <p class="sc-small">Recall, livestock, traffic and crowds count only if you tell us about them.</p>
+      </div>
     </section>
 
     <section class="guide-section sc-step" id="step-3">
       <img class="sc-step-photo sc-step-photo--walking-pair" src="images/orma-how-match.jpg?v=20260821-4" srcset="images/orma-how-match.jpg?v=20260821-4 1x, images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="A dog and human walking together on a Dolomites trail" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Step 3</span><h2>We explain the match</h2></div>
       <p>Your dog is checked against every fact from Step 1, not just the level. Same trail, two dogs, two scores.</p>
       <div class="sc-dogs" role="group" aria-label="Two dogs on the same trail">
@@ -246,6 +279,8 @@
           <div class="sc-sum"><span>Heat or shade, the larger</span><b>−5</b></div>
           <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Strong option</span><b style="color:#4A7856;">95%</b></div>
         </div>
+      </div>
+        <p class="sc-photo-credit">Dog photos: <a href="https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg" rel="noopener">Franca</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Border_Collie_-_Isla_female_4_years_old.JPG" rel="noopener">Bellpej</a>, CC BY-SA 2.5, via Wikimedia Commons.</p>
       </div>
       <details class="sc-more">
         <summary>Every rule and what it costs</summary>
@@ -300,6 +335,7 @@
 
     <section class="guide-section sc-step" id="passo-1">
       <img class="sc-step-photo sc-step-photo--trail-marker" src="images/orma-how-assess.jpg?v=20260821-4" srcset="images/orma-how-assess.jpg?v=20260821-4 1x, images/orma-how-assess-1920.jpg?v=20260821-4 2x" alt="Un sentiero di montagna segnato che attraversa un terreno alpino roccioso" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 1</span><h2>Valutiamo il sentiero</h2></div>
       <p>Prima di qualsiasi cane, registriamo il terreno, lo sforzo e le condizioni. Il livello del percorso dipende solo dal terreno.</p>
       <ul class="sc-list"><li><b>Il terreno</b><span>fondo, salti, ghiaioni, cavi</span></li><li><b>Lo sforzo</b><span>distanza, salita, discesa</span></li><li><b>Le condizioni</b><span>ombra, caldo, acqua, regole per i cani</span></li></ul>
@@ -311,19 +347,23 @@
         </div>
         <p class="scoring-card-copy" data-score-explanation aria-live="polite">Tocca un livello per scoprirne il significato.</p>
       </div>
+      </div>
     </section>
 
     <section class="guide-section sc-step" id="passo-2">
       <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="Un cane su un sentiero nel bosco in montagna" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 2</span><h2>Aggiungi il tuo cane</h2></div>
       <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Una risposta lasciata in bianco non conta mai né a favore né contro un sentiero.</p>
       <table class="sc-fit"><thead><tr><th></th><th scope="col">Distanza</th><th scope="col">Dislivello</th></tr></thead><tbody><tr><th scope="row">Forma bassa</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderata</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">Alta</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
       <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani anziani e quelli con problemi alle articolazioni.</p>
       <p class="sc-small">Richiamo, bestiame, traffico e folla contano solo se ce ne parli.</p>
+      </div>
     </section>
 
     <section class="guide-section sc-step" id="passo-3">
       <img class="sc-step-photo sc-step-photo--walking-pair" src="images/orma-how-match.jpg?v=20260821-4" srcset="images/orma-how-match.jpg?v=20260821-4 1x, images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="Un cane e una persona che camminano insieme su un sentiero delle Dolomiti" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 3</span><h2>Spieghiamo la compatibilità</h2></div>
       <p>Il tuo cane viene confrontato con tutti i dati del passo 1, non solo con il livello. Stesso sentiero, due cani, due punteggi.</p>
       <div class="sc-dogs" role="group" aria-label="Due cani sullo stesso sentiero">
@@ -343,6 +383,8 @@
           <div class="sc-sum"><span>Caldo o ombra, il più alto</span><b>−5</b></div>
           <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Ottima scelta</span><b style="color:#4A7856;">95%</b></div>
         </div>
+      </div>
+        <p class="sc-photo-credit">Foto dei cani: <a href="https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg" rel="noopener">Franca</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Border_Collie_-_Isla_female_4_years_old.JPG" rel="noopener">Bellpej</a>, CC BY-SA 2.5, da Wikimedia Commons.</p>
       </div>
       <details class="sc-more">
         <summary>Vedi tutte le regole e quanto costano</summary>

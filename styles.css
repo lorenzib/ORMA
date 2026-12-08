@@ -16,7 +16,12 @@
   --accent:#3E7A91;        /* deep glacier — text links, borders, buttons with white text */
   --accent-hover:#33667A;
   --accent-light:#6FA8BE;   /* glacier lake — map markers, light fills */
-  --success:#4A7856;
+  --success:#4A7856;        /* dark green: green text, and fills that carry white text */
+  /* The logo's green (scripts/paw_mountain.py BACK_COLOUR). For fills, dots,
+     map lines and markers. White or --ink text on it is only about 3.3:1, so
+     text on it uses --brand-green-ink (5.0:1) and green text stays --success. */
+  --brand-green:#66997A;
+  --brand-green-ink:#14231A;
   --success-dim:#E4EADF;
   --sage-dim:#E4EADF;
   /* Shared Safety Library states. Keep these semantic tokens centralised so
@@ -1029,8 +1034,8 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   padding:9px 22px;border-radius:var(--radius-pill);font-size:13px;font-weight:700;color:var(--ink-soft);
 }
 .fav-btn:hover{border-color:var(--accent);color:var(--accent);}
-.fav-btn.saved{background:var(--success);border-color:var(--success);color:#fff;}
-.fav-btn.saved:hover{background:#3D6647;border-color:#3D6647;color:#fff;}
+.fav-btn.saved{background:var(--brand-green);border-color:var(--brand-green);color:var(--brand-green-ink);}
+.fav-btn.saved:hover{background:#74A587;border-color:#74A587;color:var(--brand-green-ink);}
 
 .danger-btn{
   background:#E24B4A;color:#fff;border:none;padding:10px 20px;border-radius:10px;
@@ -1092,6 +1097,9 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   .topnav .links > .nav-bellwrap{display:none;}
   .topnav .links .account-btn{margin-left:0;min-height:42px;padding:0 14px;}
   .topnav .links .nav-userwrap{margin-left:0;}
+  /* With the tab bar, the dog and account live under Journal (owner,
+     7 Dec 2026): a member's header keeps no dog button; guests keep Log in. */
+  body.has-site-tabbar .topnav .links .nav-userwrap{display:none;}
   .nav-user{padding:0;background:none;}
   .nav-user:hover{background:none;}
   .topnav .nav-user-name,.topnav .nav-user-caret{display:none;}
@@ -1120,6 +1128,10 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   }
   .site-tab-text{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .site-tab[aria-current="page"]{color:#2E4034;font-weight:600;}
+  /* The current tab's icon sits on a soft pill, as in the system tab bars
+     people know (owner, 7 Dec 2026). */
+  .site-tab-icon{display:flex;align-items:center;justify-content:center;width:52px;height:28px;border-radius:999px;}
+  .site-tab[aria-current="page"] .site-tab-icon{background:#E3EEE6;}
   body.has-site-tabbar{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px));}
   body.has-site-tabbar .dw-toast,
   body.has-site-tabbar .orma-saved-note{bottom:calc(74px + env(safe-area-inset-bottom,0px));}
@@ -2022,7 +2034,7 @@ body.map-fs-open{overflow:hidden;}
 /* ---- Personal trail match and compact planning flow ------------- */
 .personal-match{margin-top:14px;padding:20px 22px;background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
 .personal-match__top{display:flex;align-items:center;gap:16px;}
-.match-dog-avatar{width:68px;height:68px;flex:none;border-radius:50%;background:var(--sage-dim);border:2px solid var(--success);display:grid;place-items:center;overflow:hidden;}
+.match-dog-avatar{width:68px;height:68px;flex:none;border-radius:50%;background:var(--sage-dim);border:2px solid var(--brand-green);display:grid;place-items:center;overflow:hidden;}
 .match-dog-avatar img{width:100%;height:100%;object-fit:cover;}
 .match-dog-avatar svg{width:42px;height:42px;fill:#6B7A6E;}
 .personal-match__copy{min-width:0;flex:1;}
@@ -2473,7 +2485,7 @@ body.map-fs-open{overflow:hidden;}
 .tcard--tall:hover{box-shadow:none;transform:none;border-color:var(--ink);}
 .tcard--tall .tcard__photo{aspect-ratio:16/10;}
 .tcard--tall .tcard__body{gap:8px;padding:14px 16px 12px;}
-.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--safety-safe-soft);color:var(--safety-safe);font:700 13px/1.2 'Inter',sans-serif;}
+.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--brand-green);color:var(--brand-green-ink);font:700 13px/1.2 'Inter',sans-serif;}
 .tcard--tall .tcard__verdict::before{content:none;}
 .tcard--tall .tcard__verdict svg{width:14px;height:14px;flex:none;}
 .tcard--tall .tcard__verdict--good{background:var(--safety-caution-soft);color:var(--safety-caution);}
@@ -3885,7 +3897,7 @@ html.early-member .topnav{display:none;}
 .li-rank-map-key i{display:grid;place-items:center;width:16px;height:16px;border-radius:50%;color:#fff;font:800 8px/1 'Inter',sans-serif;font-style:normal;}
 .li-rank-map-key .is-ranked{background:#34483B;}
 .li-rank-map-key .is-strong,.li-rank-map-key .is-caution,.li-rank-map-key .is-stop{width:8px;height:8px;margin:0 4px;}
-.li-rank-map-key .is-strong{background:#4A7856;}
+.li-rank-map-key .is-strong{background:var(--brand-green);}
 .li-rank-map-key .is-caution{background:#A96F1D;}
 .li-rank-map-key .is-stop{background:#9C3A25;}
 .li-rank-map-key .is-other{width:8px;height:8px;margin:0 4px;background:#9AA19C;opacity:.55;}
@@ -4371,7 +4383,7 @@ html.early-member .topnav{display:none;}
    Deeper pages show where they sit with .crumbs. */
 :root{
   --text-title:32px;
-  --text-title-banner:40px;
+  --text-title-banner:32px;
   --text-section:22px;
   --text-card:17px;
   --text-body:16px;
@@ -4379,7 +4391,22 @@ html.early-member .topnav{display:none;}
   --text-label:12px;
 }
 @media (max-width:760px){
-  :root{--text-title:28px;--text-title-banner:30px;}
+  :root{--text-title:28px;--text-title-banner:28px;}
+}
+/* Two page widths (7 Dec 2026): the wide canvas for lists and maps, and
+   .page-narrow, one centred column for pages you read. The title and the
+   content under it share the same left edge. */
+[class].section-page-head.page-narrow,
+[class].section-page-wrap.page-narrow{
+  max-width:calc(860px + 2 * var(--wrap-gutter));
+  padding-left:var(--wrap-gutter);padding-right:var(--wrap-gutter);
+}
+[class].guide-hero.section-page-head.page-narrow{padding-top:38px;padding-bottom:8px;}
+[class].guide-article.page-narrow{margin-top:18px;}
+.wrap.page-narrow-wrap{max-width:calc(860px + 2 * var(--wrap-gutter));}
+@media (max-width:760px){
+  [class].section-page-head.page-narrow{padding-left:18px;padding-right:18px;}
+  [class].section-page-wrap.page-narrow{padding-left:16px;padding-right:16px;}
 }
 h1.page-title,.page-title{margin:0;font-size:var(--text-title);line-height:1.12;}
 h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);line-height:1.08;}
@@ -4544,3 +4571,44 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
 .orma-saved-note button{width:36px;height:36px;flex:none;border:0;border-radius:50%;background:transparent;color:#fff;font-size:20px;line-height:1;cursor:pointer;}
 .orma-saved-note button:focus-visible,.orma-saved-note a:focus-visible{outline:2px solid #F5F2E8;outline-offset:2px;}
 @media (max-width:700px){.orma-saved-note{flex-wrap:wrap;bottom:calc(86px + env(safe-area-inset-bottom,0px));gap:6px 12px;}}
+
+/* --- Shared pass (7 Dec 2026): the rules every remaining page follows ---
+   One title size, 16 px reading text, soft-rectangle 44 px buttons, and
+   white only for things that can be tapped: messages, facts and
+   information boxes sit on the cream page inside a thin outline. */
+.section-page-subtitle{font-size:var(--text-body);}
+.guide-hero .section-page-subtitle,.compare-hero .section-page-subtitle,.apg-hero .section-page-subtitle,
+.about-hero .section-page-subtitle,.scoring-hero .section-page-subtitle{font-size:var(--text-body)!important;}
+@media (max-width:760px){.section-page-subtitle{font-size:15px;}}
+
+/* Empty messages: straight on the page, left-aligned with the title. */
+.empty-state{align-items:flex-start;text-align:left;padding:8px 0 0;border:0;border-radius:0;background:none;}
+.empty-state__icon{background:none;width:auto;height:auto;justify-content:start;}
+.empty-state__title{margin:12px 0 6px;font-size:var(--text-section);}
+.empty-state__copy{font-size:var(--text-body);line-height:1.5;}
+.empty-state__actions{justify-content:flex-start;gap:10px;margin-top:20px;}
+.empty-state__action{min-height:var(--btn-h);padding:0 20px;border-radius:var(--btn-radius);background:var(--btn-primary);font:600 15px/1.2 'Inter',sans-serif;}
+.empty-state__action:hover{background:var(--btn-primary-hover);}
+.empty-state .fav-btn{min-height:var(--btn-h);padding:0 20px;border-radius:var(--btn-radius);background:#fff;color:var(--ink);font:600 15px/1.2 'Inter',sans-serif;}
+.empty-state--compact{padding:0;}
+.empty-state--compact .empty-state__title{font-size:var(--text-card);}
+
+/* Older button classes take the shared height. */
+.auth-submit,.google-btn{min-height:var(--btn-h);box-sizing:border-box;font-size:15px;font-weight:600;}
+.auth-submit{display:inline-flex;align-items:center;justify-content:center;}
+
+/* The "add your dog" strip: no technical label, a full-height button. */
+.dog-profile-banner__kicker{display:none;}
+.dog-profile-banner__copy>p:last-child{font-size:var(--text-small);}
+.dog-profile-banner .hp-dog-profile-cta{min-height:var(--btn-h);}
+@media (max-width:760px){
+  .dog-profile-banner .hp-dog-profile-cta{min-height:var(--btn-h);padding:0 14px;font-size:14px;}
+  .dog-profile-banner__copy>p:last-child{font-size:13px;}
+}
+
+/* Reading pages (Contact and the older guide shell): text on cream. */
+.guide-section{background:none;border:0;border-radius:0;padding:0;margin-bottom:28px;}
+.guide-section h2{font-size:var(--text-section);}
+.guide-section p,.guide-section li{font-size:var(--text-body);line-height:1.6;opacity:1;}
+.guide-hero .sub{font-size:var(--text-body);}
+.guide-section .btn{margin:6px 0 14px;}

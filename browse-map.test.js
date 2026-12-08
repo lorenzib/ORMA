@@ -73,7 +73,7 @@ describe('Trails page map', () => {
     expect(source).toContain('style.MATCH_COLOURS[fit]');
     expect(source).toContain('explore.setSelected(map, trail || null, { routeColor:trail ? routeColourFor(trail) : null, fit:false });');
     const explore=fs.readFileSync('explore-map.js','utf8');
-    expect(explore).toContain("'line-color':['coalesce',['get','routeColor'],'#4A7856']");
+    expect(explore).toContain("'line-color':['coalesce',['get','routeColor'],'#66997A']");
   });
 
   test('the Trails page map is the homepage map', () => {

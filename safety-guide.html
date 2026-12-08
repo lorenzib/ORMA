@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
 <style>
 .sg-hero{padding-top:32px;padding-bottom:22px;}
 .safety-library-page .hp-prefooter{display:none!important;}
@@ -109,6 +109,20 @@
   .sg-quiz-actions{align-items:stretch;flex-direction:column;}
   .sg-quiz-validation{margin:0;}
 }
+/* Shared pass (7 Dec 2026): the rules and the emergency number are facts,
+   so they sit on the cream page; the quiz button lives in the page instead
+   of floating over a guide title; nothing is set under 12 px. */
+.sg-side.sg-panel{background:none;}
+.sg-kicker,.sg-guide-time{font-size:12px;}
+.sg-emergency .sg-kicker{color:var(--safety-stop);}
+.sg-kicker{color:var(--safety-safe);}
+.sg-rules small,.sg-emergency p,.sg-emergency-call span,.sg-category-head p,.sg-guide-card p,.sg-disclaimer,.sg-quiz-head p,.sg-question legend,.sg-answer,.sg-quiz-validation,.sg-quiz-result-summary,.sg-quiz-recommendations{font-size:14px;}
+.sg-rules b{font-size:16px;}
+.sg-rules li::before{background:#E4E3D6;}
+.sg-hero-copy{font-size:16px;line-height:1.5;}
+.sg-readiness-fab{position:static;width:auto;min-height:64px;margin:0 0 16px;padding:10px 18px 10px 10px;border-radius:12px;box-shadow:none;}
+.sg-readiness-fab:hover{box-shadow:none;}
+@media (max-width:760px){.sg-readiness-fab{width:100%;}}
 </style>
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/safety-guide.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/safety-guide.html">
@@ -130,7 +144,7 @@
 <header class="sg-hero section-page-head content-canvas browse-canvas-head">
   <div class="section-page-head__copy">
     <h1>Dog safety</h1>
-    <p class="sg-hero-copy section-page-subtitle">Mountain conditions can change quickly, and the same route can affect every dog differently. Use this library to plan for heat, altitude, water, terrain and shared spaces; recognise early warning signs; and know when to turn back or seek help. Each guide turns common mountain risks into practical decisions you can make before you leave and while you are on the trail.</p>
+    <p class="sg-hero-copy section-page-subtitle">Short guides to the risks dogs meet in the mountains: what to plan before you leave, and what to do on the trail.</p>
   </div>
 </header>
 

@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Record a walk | ORMA</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="favicon-32.png"><link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="icon" href="favicon-32.png"><link rel="stylesheet" href="styles.css?v=20261207-2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous"/>
@@ -41,7 +41,13 @@
   .wr-btn--finish{background:#C4652F;color:#fff;}
   .wr-btn--ghost{flex:0 0 auto;padding:0 18px;background:transparent;border:1.5px solid rgba(242,238,226,.35);color:#CBD6C8;}
   .wr-btn[hidden]{display:none;}
-  .wr-plan{display:none;}
+  /* Follow a saved walk and Draw a route sit either side of Start while
+     nothing is recording. */
+  .wr-side{flex:0 0 84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:52px;color:#CBD6C8;text-decoration:none;font:600 11.5px/1.25 'Inter',sans-serif;text-align:center;}
+  .wr-side[hidden]{display:none;}
+  .wr-side-icon{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(242,238,226,.35);}
+  .wr-follow{order:-1;}
+  .wr-beta{display:inline-block;padding:0 5px;border-radius:5px;background:#F1E3B8;color:#5A4A12;font-size:10px;font-weight:700;}
   .wr-note{padding:0 16px 8px;font:500 12px 'Inter',sans-serif;color:#8FA391;text-align:center;}
   .wr-gate{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--ink);}
   .wr-gate[hidden]{display:none;}
@@ -80,9 +86,11 @@
   <div class="wr-controls">
     <button type="button" class="wr-btn wr-btn--ghost" id="wrDiscard" hidden data-i18n="hike.discard">Discard</button>
     <button type="button" class="wr-btn wr-btn--start" id="wrStart" data-i18n="page.walk.startWalk">Start recording</button>
-    <!-- The app's Record tab is also where a walk is planned (the app
-         shows this there); the website plans from the homepage map. -->
-    <a class="wr-btn wr-btn--ghost wr-plan" id="wrPlan" href="route-planner.html" data-i18n="page.walk.drawRoute">Draw a route</a>
+    <!-- Record is also where a walk is planned, on the website and in the
+         app (owner, 7 Dec 2026: four tabs, the way Strava's record screen
+         loads a route): follow a saved walk, or draw a new one. -->
+    <a class="wr-side wr-follow" id="wrFollow" href="saved.html"><span class="wr-side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span><span data-i18n="page.walk.followWalk">Follow a saved walk</span></a>
+    <a class="wr-side wr-plan" id="wrPlan" href="route-planner.html"><span class="wr-side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4Z"/><path d="M14 6l3 3"/></svg></span><span><span data-i18n="page.walk.drawRoute">Draw a route</span> <span class="wr-beta" data-i18n="page.walk.beta">Beta</span></span></a>
     <button type="button" class="wr-btn wr-btn--pause" id="wrPause" hidden data-i18n="hike.pause">Pause</button>
     <button type="button" class="wr-btn wr-btn--finish" id="wrFinish" hidden data-i18n="page.walk.finishSave">Finish &amp; save</button>
   </div>
@@ -101,7 +109,7 @@
   </div>
 </div>
 
-<script src="i18n.js?v=20261205-3"></script>
+<script src="i18n.js?v=20261207-2"></script>
 <script src="device-handoff.js?v=20260904-1"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="journal-store.js?v=20261201-53"></script>
