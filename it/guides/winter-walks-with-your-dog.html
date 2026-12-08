@@ -11,7 +11,7 @@
 <meta property="og:title" content="Passeggiate invernali con il cane">
 <meta property="og:description" content="Dove camminare d’inverno, come riconoscere il freddo, sale e ghiaccio sulle zampe, giornate corte e impianti.">
 <meta property="og:url" content="https://www.app-orma.com/it/guides/winter-walks-with-your-dog.html">
-<meta property="og:image" content="https://www.app-orma.com/images/editorial/safety-library/winter-walks-border-collie-v2.jpg">
+<meta property="og:image" content="https://www.app-orma.com/images/editorial/safety-library/winter-walks-forest-track-v3.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
@@ -31,6 +31,32 @@
   .gp-table th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-soft);}
   .scan-meta{display:flex;align-items:center;gap:10px;margin-top:15px;font-size:.72rem;}
   .scan-meta strong{padding:5px 9px;font-size:.68rem;}
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table td,body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table th{background:transparent;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  .safety-guide-article .guide-quick.guide-quick--side{padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .water-card--signs .gp-table,body.safety-guide-article main .water-card--signs .gp-table td{background:transparent!important;}
+  body.safety-guide-article main .water-card--signs .gp-table td:first-child{font-weight:700;white-space:nowrap;}
 </style>
 <link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261208-2">
 <script type="application/ld+json">
@@ -82,8 +108,8 @@
   </div>
 </div>
 
-<header class="guide-hero safety-photo-header section-page-head content-canvas" style="--safety-photo-position:50% 55%;">
-  <img class="safety-photo-header__image" src="../../images/editorial/safety-library/winter-walks-border-collie-v2.jpg" alt="" width="1200" height="801" decoding="async">
+<header class="guide-hero safety-photo-header section-page-head content-canvas" style="--safety-photo-position:62% 88%;">
+  <img class="safety-photo-header__image" src="../../images/editorial/safety-library/winter-walks-forest-track-v3.jpg" alt="" width="1600" height="1033" decoding="async">
   <a class="safety-back-link" href="../safety-guide.html">← Torna alle guide di sicurezza</a>
   <div>
     <div class="safety-topic">Sicurezza del cane / Inverno</div>
@@ -94,57 +120,55 @@
 </header>
 
 <main class="gp-body water-guide-body content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Cammina su sentieri invernali sgomberati. Stai lontano da piste da sci, piste da slittino e piste da fondo.</li><li>A dicembre e gennaio rientra dal sentiero entro le 16 circa.</li><li>Dopo le strade salate sciacqua e asciuga le zampe del cane. Togli la neve tra le dita.</li></ul>
-  </section>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--stop water-card--wide water-card--signs" id="signs-of-cold" aria-labelledby="winterCard2Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Osserva il cane</span></div>
+        <h2 id="winterCard2Title">Segnali di freddo</h2>
+        <table class="gp-table"><tr><td><strong>Freddo</strong></td><td>Tremori, zampe sollevate, rallentamenti, voglia di tornare indietro.</td></tr><tr><td><strong>Troppo freddo</strong></td><td>Sonnolento, goffo, gengive pallide. I tremori possono fermarsi.</td></tr></table>
+        <p>Se vedi la seconda riga: asciuga il cane e portalo al riparo dal vento, avvolgilo in una coperta, scaldalo piano e <strong>chiama il veterinario</strong>.</p>
+      </section>
 
-  <p class="water-guide-lead">Le passeggiate d’inverno sono più corte e più lente. I sentieri sono di neve battuta o ghiaccio, il sole va via presto e il cane si raffredda più in fretta quando vi fermate.</p>
+      <section class="water-card water-card--caution water-card--wide" id="how-cold" aria-labelledby="winterCard0Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Prima di partire</span></div>
+        <h2 id="winterCard0Title">Quanto freddo è troppo freddo?</h2>
+        <p>Quasi tutti i cani stanno bene al freddo finché si muovono. I problemi arrivano nelle pause, con il vento e con il pelo bagnato.</p>
+        <table class="gp-table cold-ladder"><tr><th>Temperatura</th><th>Cani che sentono prima il freddo</th><th>Quasi tutti i cani</th></tr><tr><td><strong>Sopra 7°C</strong></td><td>Nessun problema.</td><td>Nessun problema.</td></tr><tr><td><strong>Da 0 a 7°C</strong></td><td>Possono prendere freddo nelle pause. Porta un cappottino.</td><td>Nessun problema.</td></tr><tr><td><strong>Da −7 a 0°C</strong></td><td>Cappottino addosso e camminata più corta.</td><td>Bene finché si muovono. Pause brevi.</td></tr><tr><td><strong>Sotto −7°C</strong></td><td>Solo uscite brevi.</td><td>Camminate più corte, pause brevi. Controlla il ghiaccio sulle zampe.</td></tr></table>
+        <p><strong>Vento, pioggia o pelo bagnato:</strong> scendi di un gradino nella tabella.</p>
+        <p><strong>Cani che sentono prima il freddo:</strong> cani piccoli, a pelo corto o sottile, cuccioli, cani anziani e cani con dolori articolari o malattie.</p>
+      </section>
 
-  <div class="water-guide-grid">
-    <section class="water-card water-card--caution water-card--wide" id="how-cold" aria-labelledby="winterCard0Title">
-      <span class="water-card__kicker">Prima di partire</span>
-      <h2 id="winterCard0Title">Quanto freddo è troppo freddo?</h2>
-      <p>Quasi tutti i cani stanno bene al freddo finché si muovono. I problemi arrivano nelle pause, con il vento e con il pelo bagnato. Guarda le previsioni per la camminata e trova il tuo gradino.</p>
-      <table class="gp-table cold-ladder"><tr><th>Temperatura</th><th>Cani che sentono prima il freddo</th><th>Quasi tutti i cani</th></tr><tr><td><strong>Sopra 7°C</strong></td><td>Nessun problema.</td><td>Nessun problema.</td></tr><tr><td><strong>Da 0 a 7°C</strong></td><td>Possono prendere freddo nelle pause. Porta un cappottino.</td><td>Nessun problema.</td></tr><tr><td><strong>Da −7 a 0°C</strong></td><td>Cappottino addosso e camminata più corta.</td><td>Bene finché si muovono. Pause brevi.</td></tr><tr><td><strong>Sotto −7°C</strong></td><td>Solo uscite brevi.</td><td>Camminate più corte, pause brevi. Controlla il ghiaccio sulle zampe.</td></tr></table>
-      <p><strong>Vento, pioggia, neve bagnata o pelo bagnato:</strong> scendi di un gradino nella tabella. Un cane che ha fatto il bagno in un torrente o si è rotolato nella neve bagnata è un cane bagnato.</p>
-      <p><strong>Cani che sentono prima il freddo:</strong> cani piccoli, a pelo corto o sottile, cuccioli, cani anziani e cani con dolori articolari o malattie. I cani con un sottopelo folto, come Husky o Bovaro del Bernese, reggono di più.</p>
-    </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard1Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Pianifica</span></div>
+        <h2 id="winterCard1Title">Dove camminare</h2>
+        <p><strong>Sentieri invernali sgomberati.</strong> Scegli i sentieri che l’ente turistico sgombera o batte. La nostra raccolta <a href="../../collections.html?collection=winter-walks">Passeggiate invernali</a> elenca quelli che abbiamo controllato.</p>
+        <p><strong>Non sulle piste da sci.</strong> La legge italiana vieta di camminarci. Attraversale solo nei punti segnalati, in fretta, con il cane al guinzaglio corto.</p>
+        <p><strong>Non sulle piste da fondo.</strong> Le impronte rovinano i binari, e molti sentieri invernali corrono proprio accanto.</p>
+        <p><strong>Piste da slittino.</strong> Evitale. Su un sentiero in comune, cammina sul bordo con il cane al guinzaglio corto.</p>
+      </section>
 
-    <section class="water-card water-card--info" aria-labelledby="winterCard1Title">
-      <span class="water-card__kicker">Pianifica</span>
-      <h2 id="winterCard1Title">Dove camminare</h2>
-      <p><strong>Sentieri invernali sgomberati.</strong> Ogni inverno gli enti turistici sgomberano o battono alcuni sentieri. Sono le passeggiate da scegliere. La nostra raccolta <a href="../../collections.html?collection=winter-walks">Passeggiate invernali con il cane</a> elenca quelle che abbiamo controllato.</p>
-      <p><strong>Non sulle piste da sci.</strong> La legge italiana non permette di camminare sulle piste da sci, salvo urgente necessità. Attraversale solo nei punti segnalati, in fretta, con il cane al guinzaglio corto.</p>
-      <p><strong>Non sulle piste da fondo.</strong> Molti sentieri invernali corrono proprio accanto. L’ente dell’Alpe di Siusi, per esempio, chiede a chi cammina e ai cani di starne fuori. Le impronte rovinano i binari.</p>
-      <p><strong>Piste da slittino.</strong> Evitale. Se un sentiero è in comune con gli slittini, cammina sul bordo in fila con il cane al guinzaglio corto.</p>
-    </section>
+      <section class="water-card water-card--caution water-card--wide" aria-labelledby="winterCard3Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Zampe</span></div>
+        <h2 id="winterCard3Title">Sale, ghiaccio e palline di neve</h2>
+        <p><strong>Il sale</strong> secca e screpola i polpastrelli. Dopo la passeggiata sciacqua e asciuga zampe e pancia, e non lasciare che il cane mangi neve salata.</p>
+        <p><strong>Le palline di neve</strong> tra le dita fanno male. Taglia corto quel pelo e togli la neve strada facendo.</p>
+        <p><strong>L’antigelo</strong> nei parcheggi ha un sapore dolce ed è molto velenoso. Se il cane ne lecca un po’, vai subito dal veterinario.</p>
+      </section>
 
-    <section class="water-card water-card--caution" aria-labelledby="winterCard2Title">
-      <span class="water-card__kicker">Osserva il cane</span>
-      <h2 id="winterCard2Title">Freddo</h2>
-      <p><strong>Chi lo sente prima:</strong> cani piccoli, a pelo corto o sottile, cuccioli, cani anziani e cani con dolori articolari o malattie. Un cappottino aiuta, soprattutto durante le pause.</p>
-      <details class="guide-more"><summary><strong>Segnali e cosa fare</strong><span>Dai tremori all’ipotermia</span></summary><div class="guide-more__body"><table class="gp-table"><tr><th>Fase</th><th>Cosa vedi</th></tr><tr><td>Freddo</td><td>Tremori, zampe sollevate, rallentamenti, guaiti, voglia di tornare indietro.</td></tr><tr><td>Troppo freddo</td><td>Sonnolento o confuso, goffo, gengive pallide. Quando il cane è molto freddo i tremori possono fermarsi.</td></tr></table><p>Asciuga il cane e riparalo dal vento, coprilo con un cappottino o una coperta e scaldalo piano. Chiama il veterinario. Non aspettare.</p></div></details>
-    </section>
-
-    <section class="water-card water-card--caution" aria-labelledby="winterCard3Title">
-      <span class="water-card__kicker">Zampe</span>
-      <h2 id="winterCard3Title">Sale, ghiaccio e palline di neve</h2>
-      <p><strong>Il sale</strong> su strade e parcheggi secca e screpola i polpastrelli. Dopo la passeggiata sciacqua e asciuga zampe, arti e pancia, e non lasciare che il cane mangi neve salata.</p>
-      <p><strong>Le palline di neve</strong> si formano nel pelo tra le dita e fanno male. Taglia corto quel pelo e togli la neve con delicatezza strada facendo. Scarpette o balsamo per zampe aiutano su sale e ghiaccio crostoso.</p>
-      <p><strong>L’antigelo</strong> nei parcheggi ha un sapore dolce ed è molto velenoso. Se il cane ne lecca un po’, vai subito dal veterinario. Altro sulle zampe in <a href="paw-protection.html">Proteggere le zampe</a>.</p>
-    </section>
-
-    <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard4Title">
-      <span class="water-card__kicker">Il giorno della passeggiata</span>
-      <h2 id="winterCard4Title">Giornate corte, ghiaccio e impianti</h2>
-      <p><strong>La luce dura poco.</strong> A metà dicembre a Bolzano e a Cortina il sole tramonta verso le 16:30, e prima nelle valli strette. Parti entro la tarda mattinata e rientra entro le 16 circa. Una luce sul collare aiuta sulla strada per l’auto.</p>
-      <p><strong>Laghi e torrenti gelati.</strong> Tieni il cane lontano dal ghiaccio e al guinzaglio vicino alla riva. Se il cane sfonda il ghiaccio, non seguirlo: chiama il 112.</p>
-      <p><strong>Acqua.</strong> Torrenti e fontane gelano, e la neve non è da bere. Porta l’acqua in una borraccia termica.</p>
-      <p><strong>Le regole valgono anche d’inverno.</strong> In Italia nei luoghi pubblici il cane va tenuto al guinzaglio di massimo 1,5 m, con la museruola a portata di mano. Anche i regolamenti comunali sui cani valgono d’inverno. In Alto Adige la caccia dura fino a metà dicembre, e fuori dai paesi i cani non devono mai vagare liberi.</p>
-      <p><strong>Impianti.</strong> La maggior parte degli impianti delle Dolomiti accetta cani al guinzaglio e con museruola, e alcuni chiedono un piccolo supplemento. Chiedi all’impianto. Vedi <a href="dogs-on-cable-cars.html">In funivia con il cane</a>.</p>
-      <div class="gp-warn"><strong>Valanghe.</strong> Le nostre passeggiate invernali restano su sentieri di fondovalle, lontano dai pendii. Se sali più in alto, leggi prima il bollettino valanghe: <a href="https://valanghe.report" target="_blank" rel="noopener">valanghe.report</a> per Alto Adige e Trentino, ARPAV per le Dolomiti bellunesi. Fuori dai sentieri sgomberati, su terreno a rischio valanghe, la legge chiede di portare ARTVA, pala e sonda.</div>
-    </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard4Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Il giorno della passeggiata</span></div>
+        <h2 id="winterCard4Title">Giornate corte e ghiaccio</h2>
+        <p><strong>Rientra entro le 16.</strong> A metà dicembre il sole tramonta verso le 16:30, e prima nelle valli strette. Una luce sul collare aiuta sulla strada per l’auto.</p>
+        <p><strong>Laghi gelati.</strong> Tieni il cane lontano dal ghiaccio. Se il cane sfonda il ghiaccio, non seguirlo: chiama il 112.</p>
+        <p><strong>Acqua.</strong> La neve non è da bere. Porta l’acqua in una borraccia termica.</p>
+        <p><strong>Regole e impianti.</strong> Guinzaglio e museruola valgono anche d’inverno, e in Alto Adige la caccia dura fino a metà dicembre. Vedi <a href="dog-rules-in-the-mountains.html">Regole per i cani</a> e <a href="dogs-on-cable-cars.html">In funivia con il cane</a>.</p>
+        <div class="gp-warn"><strong>Valanghe.</strong> Le nostre passeggiate invernali restano su sentieri di fondovalle. Se sali più in alto, leggi prima il <a href="https://valanghe.report" target="_blank" rel="noopener">bollettino valanghe</a>.</div>
+      </section>
+    </div>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+      <ul><li>Cammina su sentieri invernali sgomberati. Stai lontano da piste da sci, piste da slittino e piste da fondo.</li><li>A dicembre e gennaio rientra dal sentiero entro le 16 circa.</li><li>Dopo le strade salate sciacqua e asciuga le zampe del cane. Togli la neve tra le dita.</li></ul>
+    </aside>
   </div>
 
   <nav class="safety-continue" aria-label="Continua nelle guide di sicurezza">
@@ -156,7 +180,7 @@
     <summary><span class="safety-sources__heading"><strong>Fonti e riferimenti medici</strong><span>Ultima revisione: dicembre 2026</span></span></summary>
     <div class="safety-sources__body">
       <p>Materiale veterinario consultato: indicazioni di PetMD e della Tufts University su temperatura e taglia del cane, consigli invernali e segnali di ipotermia della PDSA, indicazioni AVMA sulla sicurezza con il freddo e consigli della Blue Cross sui cani in inverno. Regole: legge sugli sport invernali D.Lgs. 40/2021 (art. 24 sul transito a piedi sulle piste, art. 26 sull’attrezzatura per le valanghe), ordinanza del Ministero della Salute del 6 agosto 2013 e proroghe, legge sulla caccia dell’Alto Adige L.P. 14/1987 (art. 4 stagioni, art. 35 cani) e la pagina sui cani dell’ente turistico dell’Alpe di Siusi. Bollettini valanghe: Euregio (valanghe.report) e ARPAV Veneto. Se il tuo cane mostra segnali di freddo o ferite, rivolgiti al veterinario.</p>
-      <p>Foto: il border collie “Griff” su una cima delle Southern Uplands, Beth Loft, CC BY 2.0, ridimensionata (<a href="https://commons.wikimedia.org/wiki/File:Border_Collie_Griff.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>).</p>
+      <p>Foto: una passeggiata sul sentiero Myrstigen, Brastad, W.carter, CC BY-SA 4.0, ridimensionata (<a href="https://commons.wikimedia.org/wiki/File:Woman_walking_her_dog_on_Myrstigen_hiking_track,_Brastad.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>).</p>
       <p class="safety-sources__caveat">Queste sono informazioni generali: non sono una diagnosi e non sostituiscono le cure del veterinario.</p>
     </div>
   </details>
