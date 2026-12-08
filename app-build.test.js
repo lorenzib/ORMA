@@ -276,7 +276,7 @@ describe('the app has a bottom tab bar', () => {
     // the map and list.
     const nav = fs.readFileSync(path.join(root, 'mobile-nav.js'), 'utf8');
     const targets = [...nav.matchAll(/\['\w+', '([\w-]+\.html)', '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1]);
-    expect(targets).toEqual(['browse-trails.html', 'collections.html', 'walk.html', 'saved.html', 'journal.html']);
+    expect(targets).toEqual(['browse-trails.html', 'saved.html', 'walk.html', 'dog.html']);
     expect(nav).toContain("inApp && key === 'trails' ? 'index.html' : href");
     expect([...targets, 'index.html'].filter(target => !files.has(target))).toEqual([]);
     expect(tabbar).not.toContain('app-tab--');

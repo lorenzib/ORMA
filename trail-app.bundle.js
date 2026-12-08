@@ -923,7 +923,7 @@
   // two of them encoded the trail's intrinsic risk while looking exactly like
   // a match tier. A guest on a trail page got one meaning, a signed-in owner
   // another, from the same coloured line.
-  const MATCH_COLOURS = Object.freeze({ good: '#4A7856', fair: '#C98A2E', poor: '#9C3A25' });
+  const MATCH_COLOURS = Object.freeze({ good: '#66997A', fair: '#C98A2E', poor: '#9C3A25' });
   // These are the scoring engine's own boundaries, and they have to stay its
   // own: a trail scoring 62 was called "Possible with cautions" in words and
   // coloured red on the map, and colour is what a reader takes in first.
@@ -2662,6 +2662,75 @@
     initBrowser,
   };
 });
+;
+
+// ---- guest-favorites.js ----
+// A guest's saved trails, kept on this phone (owner, 7 Dec 2026: ♡ saves at
+// once, without an account, as in the outdoor apps people know). The trail
+// page's heart writes here when nobody is signed in; Saved lists them, ranked
+// for the guest's dog; firebase-init.js moves them into the account at sign-in
+// and empties this list (adoptGuestFavorites). Same shape as an account's
+// favorites: { trailId: true }, at most 250 (the account's own limit,
+// firestore.rules).
+(function(root){
+  'use strict';
+  var KEY = 'dolopaws-guest-favorites';
+  var MAX = 250;
+
+  function store(){
+    try { return root && root.localStorage ? root.localStorage : null; } catch(e){ return null; }
+  }
+
+  function clean(value){
+    var out = {};
+    if(!value || typeof value !== 'object' || Array.isArray(value)) return out;
+    Object.keys(value).forEach(function(id){
+      if(value[id] && /^[A-Za-z0-9._-]{1,200}$/.test(id) && Object.keys(out).length < MAX) out[id] = true;
+    });
+    return out;
+  }
+
+  function read(){
+    var s = store();
+    if(!s) return {};
+    try { return clean(JSON.parse(s.getItem(KEY) || '{}')); } catch(e){ return {}; }
+  }
+
+  // Returns false when the phone would not keep it (storage full or off).
+  function write(favorites){
+    var s = store();
+    if(!s) return false;
+    var next = clean(favorites);
+    try {
+      if(Object.keys(next).length) s.setItem(KEY, JSON.stringify(next));
+      else s.removeItem(KEY);
+    } catch(e){ return false; }
+    if(root && typeof root.dispatchEvent === 'function' && typeof root.CustomEvent === 'function'){
+      root.dispatchEvent(new root.CustomEvent('dolopaws-guest-favorites-changed', { detail:{ count:Object.keys(next).length } }));
+    }
+    return true;
+  }
+
+  function has(id){ return !!read()[id]; }
+
+  // Saves or unsaves one trail; returns whether it is saved now, or null
+  // when the phone could not keep the change.
+  function toggle(id){
+    var favorites = read();
+    var on = !favorites[id];
+    if(on){
+      if(Object.keys(favorites).length >= MAX) return null;
+      favorites[id] = true;
+    } else delete favorites[id];
+    return write(favorites) ? on : null;
+  }
+
+  function clear(){ var s = store(); if(s) try { s.removeItem(KEY); } catch(e){} }
+
+  var api = { KEY:KEY, MAX:MAX, read:read, write:write, has:has, toggle:toggle, clear:clear };
+  if(root) root.ORMAGuestFavorites = api;
+  if(typeof module === 'object' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : null);
 ;
 
 // ---- auth-ui.js ----
@@ -7607,6 +7676,108 @@ function breedInsights(name){
     CHAIRLIFT_MAX_KG,
     normalizeLift,
   });
+});
+;
+
+// ---- trail-level.js ----
+(function(root, factory){
+  const api = factory(root);
+  if(typeof module === 'object' && module.exports) module.exports = api;
+  if(root) root.DoloPawsTrailLevel = api;
+})(typeof window !== 'undefined' ? window : globalThis, function(root){
+  'use strict';
+
+  // The trail level: what the ground itself asks of a dog, the same for every
+  // dog. It is the "Trail rating · the mountain" half of How scoring works:
+  // terrain, exposure, hazards. Distance and climb are left out on purpose:
+  // they depend on the dog, and the match score already weighs them against
+  // each dog's profile. Roads, cattle, crowds and bikes are left out too: they
+  // are about the day, not the ground, and stay as "Watch:" notes.
+  //
+  //   Easy       gentle all the way (steepest 300 m stretch under 10%), no
+  //              rough ground, no drops.
+  //   Demanding  drops beside the path; or a very steep stretch (25% or more,
+  //              held for 300 m); or rough ground on a route that is also
+  //              steep (10% or more).
+  //   Moderate   everything in between.
+  //
+  // Owner-approved 2 Dec 2026 on the 659 live walks: 102 Easy, 334 Moderate,
+  // 223 Demanding.
+  const VERY_STEEP_PERCENT = 25;
+  const LEVELS = ['easy', 'moderate', 'demanding'];
+  const LABELS = { easy: 'Easy', moderate: 'Moderate', demanding: 'Demanding' };
+
+  // Caution notes are free text. A note that says there is none ("no steps
+  // or scree") or names a lift ("cable car") is not rough ground.
+  const NOT_A_HAZARD = /\bno (steps|scree|rock)|cable[- ]car/i;
+  const DROPS = /drop|exposed|ledge|cliff|precip|unprotected|vertig|steep (side|slope|bank|edge)s?\b(?! path)/i;
+  const ROUGH = /scree|rock(y)? step|rocky|loose (rock|gravel|stone|scree)|boulder|scrambl|chains?\b|fixed cable|ladder|\bT2\b|need a hand/i;
+
+  function noteText(note){
+    if(typeof note === 'string') return note;
+    if(note && typeof note === 'object') return String(note.text || note.label || note.note || '');
+    return '';
+  }
+
+  function suitabilityOf(trail){
+    const adapters = root && root.DoloPawsRecommendationAdaptersV1;
+    if(adapters && typeof adapters.normalizeTrail === 'function'){
+      return adapters.normalizeTrail(trail).suitability;
+    }
+    return {
+      terrainRank: Number.isFinite(trail && trail.terrainRank) ? trail.terrainRank : null,
+      steepestPercent: null,
+      exposure: trail && typeof trail.exposure === 'boolean' ? trail.exposure : null,
+      surfaceHazards: Array.isArray(trail && trail.surfaceHazards) ? trail.surfaceHazards : [],
+    };
+  }
+
+  const cache = typeof WeakMap === 'function' ? new WeakMap() : null;
+
+  // { level, rank, label, steepRank, steepestPercent, drops, rough } where
+  // drops and rough are the caution note that set them ('' when the trail
+  // record's exposure flag set drops with no note), or null.
+  function assess(trail){
+    if(!trail || typeof trail !== 'object') return null;
+    if(cache && cache.has(trail)) return cache.get(trail);
+    const s = suitabilityOf(trail);
+    // An unmeasured walk with no stored rank reads as moderately steep, as the
+    // cards always have: neither promised gentle nor called steep.
+    const steepRank = [0, 1, 2].includes(s.terrainRank) ? s.terrainRank : 1;
+    const percent = Number.isFinite(s.steepestPercent) ? s.steepestPercent : null;
+    let drops = s.exposure === true ? '' : null;
+    let rough = null;
+    (Array.isArray(s.surfaceHazards) ? s.surfaceHazards : []).forEach(note => {
+      const text = noteText(note).trim();
+      if(!text || NOT_A_HAZARD.test(text)) return;
+      if(DROPS.test(text)){ if(!drops) drops = text; }
+      else if(ROUGH.test(text) && rough === null) rough = text;
+    });
+    const verySteep = steepRank >= 2 && percent !== null && percent >= VERY_STEEP_PERCENT;
+    let rank;
+    if(drops !== null || verySteep || (rough !== null && steepRank >= 1)) rank = 2;
+    else if(steepRank === 0 && rough === null) rank = 0;
+    else rank = 1;
+    const result = Object.freeze({
+      level: LEVELS[rank],
+      rank,
+      label: LABELS[LEVELS[rank]],
+      steepRank,
+      steepestPercent: percent,
+      verySteep,
+      drops,
+      rough,
+    });
+    if(cache) cache.set(trail, result);
+    return result;
+  }
+
+  function rankOf(trail){
+    const result = assess(trail);
+    return result ? result.rank : null;
+  }
+
+  return Object.freeze({ VERY_STEEP_PERCENT, LEVELS, LABELS, assess, rankOf });
 });
 ;
 
@@ -17891,7 +18062,7 @@ function trailSafetyLabel(trail){
 function detailRouteColorForScore(score){
   return window.ORMAMapStyle
     ? window.ORMAMapStyle.matchColour(score)
-    : (score >= 85 ? '#4A7856' : score >= 65 ? '#C98A2E' : '#9C3A25');
+    : (score >= 85 ? '#66997A' : score >= 65 ? '#C98A2E' : '#9C3A25');
 }
 
 // A visitor with no dog yet is scored against the medium-dog profile the site
@@ -19833,7 +20004,10 @@ function renderTrail(t){
     const adapters = window.DoloPawsRecommendationAdaptersV1;
     const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
       ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
-    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
+    // One short word above "Steepness", so the strip's four figures stay on
+    // one line at one size on a phone (7 Dec: "Moderately steep" wrapped).
+    const steepness = Number.isFinite(steepRank)
+      ? [window.t('trail.fact.steep.gentle'), window.t('trail.fact.steep.moderate'), window.t('trail.fact.steep.steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
@@ -20965,10 +21139,23 @@ function renderTrail(t){
   }
   async function handleSaveAuth(user){
     if(!user || !window.DoloPawsAuth){
+      // A guest's heart saves on this phone at once (guest-favorites.js);
+      // Saved lists it and sign-up later moves it into the account.
+      const guestSaved = window.ORMAGuestFavorites;
+      if(!guestSaved){
+        saveBtn.onclick = () => {
+          if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        };
+        paintSaveBtn(false);
+        return;
+      }
+      paintSaveBtn(guestSaved.has(t.id));
       saveBtn.onclick = () => {
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        const on = guestSaved.toggle(t.id);
+        if(on === null){ showSaveStatus(window.t('save.error')); return; }
+        paintSaveBtn(on);
+        showSaveStatus(on ? window.t('save.addedOnPhone') : window.t('save.removed'));
       };
-      paintSaveBtn(false);
       return;
     }
     const favorites = await window.DoloPawsAuth.getFavorites();
@@ -21469,15 +21656,14 @@ if(document.querySelector('.td2')){
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
-    // Safety rating as the same coloured pill the browse cards use.
+    // The trail level (trail-level.js): what the ground asks of any dog, in
+    // grey. Colour belongs to the dog's verdict, so the quiet line never says
+    // "Higher risk" in red beside a green "Strong option" (owner, 2 + 7 Dec).
     const riskLine = $('tdRiskLine');
-    if (riskLine && t.safetyLevel) {
-      const labels = { 'low-risk': tx('Low risk'), 'moderate': tx('Moderate risk'), 'caution': tx('Higher risk') };
-      const baseRisk = labels[t.safetyLevel] || '';
-      const riskText = trust ? trust.riskLabel(t, baseRisk) : baseRisk;
-      riskLine.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
-        ? window.DoloPawsIcons.badgeHtml(t.safetyLevel, riskText)
-        : esc(riskText);
+    const levelOf = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(t);
+    if (riskLine && levelOf) {
+      const levelWords = { easy: tx('Easy trail'), moderate: tx('Moderate trail'), demanding: tx('Demanding trail') };
+      riskLine.innerHTML = `<span class="dp-badge dp-badge--level" title="${esc(tx('Trail level · the ground, for any dog'))}"><span>${esc(levelWords[levelOf.level] || levelOf.label)}</span></span>`;
       riskLine.hidden = false;
     }
     // A route that rides an open chairlift says so at the top, to everyone.
@@ -22204,7 +22390,12 @@ if(document.querySelector('.td2')){
     const CLOUD = '<svg width="18" height="16" viewBox="0 0 24 24" fill="#B7C6C9"><path d="M7 18h10a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6.5 9 4 4 0 0 0 7 18z"></path></svg>';
     const iconFor = (code) => code <= 2 ? SUN : CLOUD;
     // Paw-safety badge from the day's high (same thresholds as the score's heat rules).
-    const dayBadge = (hi) => hi >= 22 ? { t: 'Heat', label: tx('Heat'), bg: '#F5E4C6', fg: '#8A5A16' } : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
+    // Cold counts too: a day that never climbs above 0°C means ice and snow that
+    // ball up between the toes, and -10°C or colder can crack pads.
+    const dayBadge = (hi) => hi >= 22 ? { t: 'Heat', label: tx('Heat'), bg: '#F5E4C6', fg: '#8A5A16' }
+      : hi <= -10 ? { t: 'Freezing', label: tx('Freezing'), bg: '#F3D9D2', fg: '#9C3A25' }
+      : hi <= 0 ? { t: 'Cold', label: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
+      : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
 
     fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m&forecast_days=6&timezone=auto`)
       .then(r => r.json())
@@ -22224,8 +22415,11 @@ if(document.querySelector('.td2')){
           const cur = Math.round(d.current.temperature_2m);
           const tempEl = $('tdCondTemp');
           if (tempEl) tempEl.textContent = cur + '°C';
+          // Hot ground at the top, frozen ground at the bottom: Good only in between.
           const paw = cur >= 28 ? { t: tx('Caution'), bg: '#F3D9D2', fg: '#9C3A25' }
             : cur >= 22 ? { t: tx('Warm'), bg: '#F5E4C6', fg: '#8A5A16' }
+            : cur <= -10 ? { t: tx('Freezing'), bg: '#F3D9D2', fg: '#9C3A25' }
+            : cur <= 0 ? { t: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
             : { t: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
           const pawEl = $('tdCondPaw');
           if (pawEl) { pawEl.textContent = paw.t; pawEl.style.background = paw.bg; pawEl.style.color = paw.fg; }
@@ -22308,12 +22502,14 @@ if(document.querySelector('.td2')){
         // ---- 6-day forecast card ----
         if (fcDays) {
           let heatDay = null;
+          let coldDay = null;
           fcDays.innerHTML = d.daily.time.map((iso, i) => {
             const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'short' });
             const hi = Math.round(d.daily.temperature_2m_max[i]);
             const lo = Math.round(d.daily.temperature_2m_min[i]);
             const b = dayBadge(hi);
             if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
+            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
             return `<div class="td2-fcday${i ? ' brd' : ''}">`
               + `<span class="d${i ? '' : ' now'}">${label}</span>`
               + `<span class="ic">${iconFor(d.daily.weathercode[i])}</span>`
@@ -22324,6 +22520,11 @@ if(document.querySelector('.td2')){
           const noteEl = $('tdForecastNote');
           if (noteEl && heatDay) {
             noteEl.innerHTML = tx('{day} is warm. Walk early and carry extra water.', { day: `<b style="color:#8A5A16">${heatDay}</b>` });
+            noteEl.hidden = false;
+          } else if (noteEl && coldDay) {
+            const coldGuide = (isItalian() ? '/it/guides/' : '/guides/') + 'winter-walks-with-your-dog.html#how-cold';
+            noteEl.innerHTML = tx('{day} stays below freezing. Check for ice between the toes and dry the paws after.', { day: `<b style="color:#8A5A16">${coldDay}</b>` })
+              + ` <a href="${coldGuide}" style="color:inherit;font-weight:600;">${tx('Is it too cold for your dog?')} →</a>`;
             noteEl.hidden = false;
           }
         }

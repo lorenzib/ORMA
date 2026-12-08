@@ -20,7 +20,7 @@ describe('logged-in homepage mapped-route hierarchy', () => {
     expect(script).toContain("colour:window.ORMAMapStyle.matchColourExpression('score'),");
     expect(script).toContain('const catalogueMatchColour = settings.colour;');
     expect(fs.readFileSync(path.join(root, 'map-style.js'), 'utf8'))
-      .toContain("MATCH_COLOURS = Object.freeze({ good: '#4A7856', fair: '#C98A2E', poor: '#9C3A25' })");
+      .toContain("MATCH_COLOURS = Object.freeze({ good: '#66997A', fair: '#C98A2E', poor: '#9C3A25' })");
     expect(script).toMatch(/id: 'trail-paths-orma-line'[\s\S]*?'line-color': \[[\s\S]*?catalogueMatchColour, otherColour/);
     // The shortlist is a thin solid match-colour line on a white edge (owner,
     // 19 Nov: the old 15-20 px translucent bands read as blobs); the other
