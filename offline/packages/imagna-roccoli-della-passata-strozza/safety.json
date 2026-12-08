@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "imagna-roccoli-della-passata-strozza",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 610,
+    "highestPointM": 708,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.777473,
+    "lng": 9.580046,
+    "label": "The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Strozza asks for dogs on a lead in places open to the public, and for a muzzle to be carried.",
+    "The path is steep at the start and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when leaves or rain make it slippery.",
+    "The Ponte del Chitò is a high, narrow canal bridge with railings: keep your dog on a short lead on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Roccoli della Passata from Strozza": "Roccoli della Passata da Strozza",
+    "The small lay-by beside the road just outside Strozza, by the Ponte del Chitò, where path 584 starts": "Il piccolo spiazzo a lato strada appena fuori Strozza, presso il Ponte del Chitò, dove parte il sentiero 584",
+    "Strozza asks for dogs on a lead in places open to the public, and for a muzzle to be carried.": "Strozza chiede i cani al guinzaglio nei luoghi aperti al pubblico e la museruola al seguito.",
+    "The path is steep at the start and most of it is graded T2 (mountain path): take it slowly, more so on the way down and when leaves or rain make it slippery.": "Il sentiero è ripido all’inizio e in gran parte classificato T2 (sentiero di montagna): vai piano, ancora di più in discesa e quando foglie o pioggia lo rendono scivoloso.",
+    "The Ponte del Chitò is a high, narrow canal bridge with railings: keep your dog on a short lead on it.": "Il Ponte del Chitò è un ponte-canale alto e stretto con protezioni: tieni il cane al guinzaglio corto."
+  }
+}

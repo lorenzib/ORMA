@@ -495,6 +495,12 @@
       ],
       "highPoint": 506
     },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 796
+    },
     "cembra-castello-segonzano": {
       "regions": [
         "IT-32-TN-15"
@@ -1254,6 +1260,18 @@
       ],
       "highPoint": 838
     },
+    "imagna-la-passata-brumano": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1224
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 706
+    },
     "iseo-colmi": {
       "regions": [
         "IT-25-BS-02"
@@ -1716,6 +1734,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 984
+    },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 2289
     },
     "monterovere-rio-torto": {
       "regions": [
@@ -2675,6 +2699,12 @@
         "IT-32-TN-06"
       ],
       "highPoint": 1581
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 2130
     },
     "peio-fontanino-malga-palu": {
       "regions": [

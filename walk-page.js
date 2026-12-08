@@ -165,6 +165,20 @@
   }
   // Said as soon as the page opens, map or no map. `account` is what the
   // account said about drafts: nothing yet, or the last sync result.
+  // The app records on with the screen locked (ORMAWalkTrack, app-device.js);
+  // a browser needs the page open, so the note says which.
+  var screenNoteKey = window.ORMAWalkTrack ? 'page.walk.lockTheScreenOk' : 'page.walk.keepTheScreenOnWhile';
+  var screenNoteText = window.ORMAWalkTrack
+    ? 'You can lock your phone. ORMA keeps recording until you pause or finish.'
+    : 'Keep the screen on while recording, background tracking needs the page open.';
+  function screenNote(){ return window.t ? window.t(screenNoteKey) : screenNoteText; }
+  (function noteScreen(){
+    var note = document.getElementById('wrNote');
+    if(!note || !window.ORMAWalkTrack) return;
+    note.setAttribute('data-i18n', screenNoteKey);
+    note.textContent = screenNote();
+  })();
+
   (function notePlannedRoute(){
     var note = document.getElementById('wrNote');
     if(!plannedRoute() || !note) return;
@@ -173,7 +187,7 @@
       var planned = plannedRoute();
       note.removeAttribute('data-i18n');
       if(planned.draft){
-        note.textContent = tx('Your drawn route is on the map.') + ' ' + (window.t ? window.t('page.walk.keepTheScreenOnWhile') : 'Keep the screen on while recording, background tracking needs the page open.');
+        note.textContent = tx('Your drawn route is on the map.') + ' ' + screenNote();
       }else if(!account){
         note.textContent = tx('Looking for your drawn route…');
       }else if(account.guest){
@@ -545,25 +559,54 @@
     }, { enableHighAccuracy:true, maximumAge:5000, timeout:12000 });
   }
 
+  // Positions reach the recorder one at a time from the browser's watch, or
+  // in a batch from the app (ORMAWalkTrack, app-device.js), which records on
+  // with the screen locked and hands over what it kept when the page is back.
+  function takePositions(list){
+    var last = null, lastPos = null, gap = false, accepted = false, weak = false;
+    list.forEach(function(pos){
+      var fix = fixFromPosition(pos);
+      if(!fix) return;
+      var result = recorder.addFix(fix);
+      if(result.gap) gap = true;
+      if(result.accepted || result.reason === 'jitter'){ accepted = true; weak = false; }
+      else weak = true;
+      last = fix; lastPos = pos;
+    });
+    if(!last) return;
+    if(gap){
+      // The phone stopped reporting: a locked screen or another app. Say so,
+      // because the stretch in between is missing from the walk.
+      setGpsText(tx('Recording stopped while the phone was away. That stretch is missing from this walk.'), true);
+    } else {
+      setGpsText(accepted && !weak
+        ? tx('GPS ±{accuracy} m', { accuracy: Math.round(lastPos.coords.accuracy) })
+        : tx('GPS signal is weak, walk on, it will catch up'));
+    }
+    traceUpdate(last);
+    paint();
+  }
+
   function startWatch(){
+    if(watchId != null) return;
+    var track = window.ORMAWalkTrack;
+    if(track){
+      watchId = 'app';
+      track.start(takePositions, function(){
+        setGpsText(tx('Location unavailable, check permissions'));
+      }).catch(function(){
+        // An app without the native recorder: the web view's own watch.
+        if(watchId === 'app'){ watchId = null; startBrowserWatch(); }
+      });
+      return;
+    }
+    startBrowserWatch();
+  }
+
+  function startBrowserWatch(){
     if(watchId != null || !navigator.geolocation) return;
     watchId = navigator.geolocation.watchPosition(function(pos){
-      var fix = {
-        lat: pos.coords.latitude, lng: pos.coords.longitude,
-        accuracy: pos.coords.accuracy, timestamp: pos.timestamp,
-      };
-      var result = recorder.addFix(fix);
-      if(result.gap){
-        // The phone stopped reporting: a locked screen or another app. Say so,
-        // because the stretch in between is missing from the walk.
-        setGpsText(tx('Recording stopped while the phone was away. That stretch is missing from this walk.'), true);
-      } else {
-        setGpsText(result.accepted || result.reason === 'jitter'
-          ? tx('GPS ±{accuracy} m', { accuracy: Math.round(pos.coords.accuracy) })
-          : tx('GPS signal is weak, walk on, it will catch up'));
-      }
-      traceUpdate(fix);
-      paint();
+      takePositions([pos]);
     }, function(){
       setGpsText(tx('Location unavailable, check permissions'));
     }, { enableHighAccuracy: true, maximumAge: 2000, timeout: 15000 });
@@ -630,11 +673,14 @@
   }
 
   function stopWatch(){
-    if(watchId != null && navigator.geolocation) navigator.geolocation.clearWatch(watchId);
+    if(watchId === 'app'){ if(window.ORMAWalkTrack) window.ORMAWalkTrack.stop(); }
+    else if(watchId != null && navigator.geolocation) navigator.geolocation.clearWatch(watchId);
     watchId = null;
   }
 
   function requestWakeLock(){
+    // The app records with the screen locked, so the phone may sleep as usual.
+    if(window.ORMAWalkTrack) return;
     if(!('wakeLock' in navigator)) return;
     navigator.wakeLock.request('screen').then(function(lock){ wakeLock = lock; }).catch(function(){});
   }

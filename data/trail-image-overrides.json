@@ -1686,6 +1686,23 @@
       }
     },
     {
+      "id": "cavallina-santa-maria-del-misma-cenate-sopra",
+      "approvedReviewId": "commons-cavallina-santa-maria-del-misma-cenate-sopra-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cavallina-santa-maria-del-misma.jpg",
+        "heroImage": "images/trails/cavallina-santa-maria-del-misma.jpg",
+        "imageAlt": "The plain stone front of a small old church with an arched wooden door and a round window above it, on a paved terrace shaded by leafy branches, with wooded slopes behind",
+        "imageCredit": "The sanctuary of Santa Maria del Misma, where the walk turns back",
+        "imageCreditText": "The sanctuary of Santa Maria del Misma, where the walk turns back by Luigi Chiesa",
+        "imageCreator": "Luigi Chiesa",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Misma.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-castello-segonzano",
       "approvedReviewId": "commons-cembra-castello-segonzano-on-route",
       "approvedAt": "2026-10-27T15:00:00.000Z",
@@ -4457,6 +4474,40 @@
       }
     },
     {
+      "id": "imagna-la-passata-brumano",
+      "approvedReviewId": "commons-imagna-la-passata-brumano-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/imagna-brumano-meadow-old-tree.jpg",
+        "heroImage": "images/trails/imagna-brumano-meadow-old-tree.jpg",
+        "imageAlt": "A broad, tall tree with dense green foliage standing at the edge of a mown green meadow under a clear blue sky, with a pale rocky ridge just visible behind",
+        "imageCredit": "A large old tree in the meadows above Brumano, on path 576",
+        "imageCreditText": "A large old tree in the meadows above Brumano, on path 576 by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210815-valsecca_rota_explo-035.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "imagna-roccoli-della-passata-strozza",
+      "approvedReviewId": "commons-imagna-roccoli-della-passata-strozza-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/imagna-strozza-ponte-del-chito.jpg",
+        "heroImage": "images/trails/imagna-strozza-ponte-del-chito.jpg",
+        "imageAlt": "A narrow stone canal bridge with a rust-red steel gateway and high mesh railings, reached by a path with a wooden fence through thick green bushes, with wooded hills behind under a blue sky with white clouds",
+        "imageCredit": "The Ponte del Chitò at Strozza, which the walk crosses at the start",
+        "imageCreditText": "The Ponte del Chitò at Strozza, which the walk crosses at the start by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210808-explo_strozza-145.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "interlaken-axalp-woodcarvers-trail",
       "approvedReviewId": "commons-interlaken-axalp-woodcarvers-trail-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",
@@ -6424,6 +6475,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzolombardo_-_Chiesa_di_San_Pietro_-_2023-09-22_23-15-58_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "misurina-cai-115-rifugio-fonda-savio",
+      "approvedReviewId": "commons-misurina-cai-115-rifugio-fonda-savio-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "heroImage": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "imageAlt": "A white stone mountain hut with a red roof and blue and white shutters on a terrace above pale limestone scree, with an Italian flag on a pole and grey rock peaks behind under a blue sky with white clouds",
+        "imageCredit": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line)",
+        "imageCreditText": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line) by Coronium",
+        "imageCreator": "Coronium",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:FondaSavioHuette_20150718.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9695,6 +9763,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=527744374907161",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "pecol-cai-556-rifugio-coldai",
+      "approvedReviewId": "commons-pecol-cai-556-rifugio-coldai-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pecol-rifugio-coldai.jpg",
+        "heroImage": "images/trails/pecol-rifugio-coldai.jpg",
+        "imageAlt": "A white mountain hut with dark wooden shutters and wooden outbuildings beside a pale limestone crag, a gravel path leading to it across green grass, and the huge layered rock wall of the Pelmo behind under a clear blue sky",
+        "imageCredit": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind",
+        "imageCreditText": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind by kallerna",
+        "imageCreator": "kallerna",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Adolfo_Sonino_al_Coldai.jpg",
         "imageSourceType": "licensed-source"
       }
     },
