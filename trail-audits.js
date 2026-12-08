@@ -97914,6 +97914,280 @@
       ],
       startPoint: { lat: 46.591171, lng: 12.262648, label: "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts" },
       desc: "CAI path 115 from the Pian dei Spiriti above Misurina into the stony basin of the Cadini di Misurina to the Rifugio Fonda Savio on the Passo dei Tocci: 6.3 km there and back with 508 m of climb, about 3 h 30."
+    },
+    'valtellina-lach-da-la-forcola': {
+      // Hand audit: 8 December 2026, verified on arrival (Livigno batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “I lach da la Forcola”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Livigno, the whole line (its westernmost point is still in Livigno; the Lej Grand, which the board mentions a little farther on in Switzerland, is not on the line). Livigno’s 2023 police regulation asks for a lead of at most 1.5 m on paths and in rural and grazing areas, and a muzzle carried for medium and large dogs: lead line. Outside the Stelvio National Park; most of the line is in the ZSC IT2040005 Valle della Forcola (Regione Lombardia map services, 7 of 9 points), whose measures (DGR X/1029/2013, Art. 3) ask visitors to keep to the paths with dogs on a lead. Roads: about 100 m beside the pass road at the start (OSM secondary, the board counts 24 m of road); the rest is path. OSM marks 1.7 km mountain_hiking (T2) and the board itself warns of a steep slope where stones can be knocked onto the road below: caution line, no T3. Board grade Difficile. The board’s line goes to the lakes and back and its 6.2 km, 354 m and 2:35 h are for the round trip; the drawn line measures 6.13 km. EU-DEM check: 338 m up. The board recommends June to September: a summer walk at 2,300–2,660 m. Photo: the Valle della Forcola from path N151, Commons, geotag 7 m from the line, September 2017.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "P10 La Forcola – path N151 towards La Colma – path N153 – Lach da la Forcola (Livigno)",
+      distance: 6.13,
+      elevation: 354,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: Valtellina Outdoor publishes the walk from the P10 car park to the Lach da la Forcola and back, 6.2 km with 354 m up and down, 2:35 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the P10 “La Forcola” car park at the Forcola di Livigno pass (2,306 m), the start the board publishes.",
+        "sequence": "Take path N151 in the direction of La Colma, the way into the Val da Fain on the Swiss side. A well-kept path crosses a rather steep slope halfway up: go carefully there so as not to knock stones onto the road below. Then take the turn-off onto path N153, which climbs again to the Lach da la Forcola, the small lakes on the watershed. Come back the same way to the car park.",
+        "switches": "Path N151 from the P10 car park across the slope towards La Colma; turn off onto path N153 and climb to the Lach da la Forcola; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, I lach da la Forcola (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/804596601",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Valle della Forcola from the path between the Forcola di Livigno and La Colma (Capricorn4049 on Wikimedia Commons, CC BY-SA 4.0), 8 September 2017, 7 m from the line.",
+        route: "Official walk of 6.2 km from the P10 car park at the Forcola di Livigno to the Lach da la Forcola and back the same way, as Valtellina Outdoor publishes it on Outdooractive (354 m up and down, 2:35 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.",
+        routeNumbers: "Path N151 from the P10 car park at the Forcola di Livigno towards La Colma, then path N153 up to the Lach da la Forcola, and back the same way, as Valtellina Outdoor describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official round trip: 6.2 km, 354 m up and down, 2:35 h, between 2,306 m and 2,659 m (Valtellina Outdoor, Outdooractive 804596601)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “I lach da la Forcola” (its Outdooractive tour, by the Ufficio Turistico Livigno)",
+          "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (approved by C.C. n. 26 of 31 May 2023), Art. 55 c. 2: on foot and cycle paths, in woodland and rural areas, on grazing land and wherever the public has free access, “è obbligatorio condurre l’animale al guinzaglio ad una misura non superiore a metri 1,50 e portando con sé una museruola, rigida o morbida” (the muzzle for medium and large dogs); dogs may not go on downhill ski pistes, cross-country tracks or paths reserved for bikes. Art. 48 c. 1 d: no walking or running dogs on meadows, public or private, from 25 April until the first hay cut",
+          "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes, measures for the Province of Sondrio sites (among them IT2040003 Val Federia and IT2040005 Valle della Forcola), Art. 3 c. 1 (p. 18): visitors must “seguire e rispettare la sentieristica” and “i cani dovranno essere condotti al guinzaglio ed essere strettamente sorvegliati”",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): the line is outside the Parco Nazionale dello Stelvio and 7 of 9 points are in the ZSC IT2040005 Valle della Forcola; no nature reserve on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km is a mountain path (T2) across a steep slope: wear proper shoes, keep your dog on a short lead and take care not to knock stones onto the road below, as the board warns","The whole walk is above 2,300 m with no shelter: the weather turns quickly and snow can lie into early summer","The first 100 m run beside the pass road: keep your dog close","Ibex and other wild animals are often seen here: keep your dog on the lead and on the path"],
+      terrainType: "A high mountain path over grass and scree",
+      shadeDescription: "No shade: the whole walk is on open slopes above the tree line.",
+      terrainDescription: "A high walk at 2,300–2,660 m from the Forcola di Livigno, the pass between Livigno and the Val Poschiavo: a path across the steep side of the Valle della Forcola and then up to the small, clear lakes that lie side by side on the watershed between Italy and Switzerland, where the board says ibex are easy to meet.",
+      waterDescription: "No drinking water is mapped on the line (OSM): carry water for your dog. The lakes are at the turning point.",
+      dogNotes: "Livigno requires a lead of at most 1.5 m on paths and in rural and grazing areas, and a muzzle carried for medium and large dogs. The walk is inside the Natura 2000 site Valle della Forcola, whose rules also ask for dogs on a lead, closely watched, and for visitors to keep to the paths.",
+      tips: "Start at the P10 car park at the Forcola di Livigno: 6.2 km there and back with 354 m of climb, about 2 h 35 as the board gives. The board recommends June to September.",
+      sourceLinks: [
+        { label: "Outdooractive, I lach da la Forcola (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/804596601" },
+        { label: "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (2023), Art. 48 and 55", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3608/allegati/regolamenti/regolamento-polizia-urbana.pdf" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites (Art. 3, p. 18)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.44181, lng: 10.055347, label: "The P10 “La Forcola” car park at the Forcola di Livigno pass (2,306 m), the published start" },
+      desc: "From the Forcola di Livigno pass across the side of the Valle della Forcola and up to the small lakes on the watershed with Switzerland, and back the same way: 6.2 km, 354 m of climb, about 2 h 35."
+    },
+    'valtellina-rifugio-cassana-val-federia': {
+      // Hand audit: 8 December 2026, verified on arrival (Livigno batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “Rifugio da Casciana”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Livigno. Livigno’s 2023 police regulation asks for a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs: lead line. Outside the Stelvio National Park; the upper part is in the ZSC IT2040002 Motto di Livigno – Val Saliente (Regione Lombardia map services, 6 of 9 points), which is not among the sites of the Province of Sondrio annex of DGR X/1029/2013; the commune’s lead rule covers the whole walk. Roads: about 170 m of lane at the Ponte Calcheira; the rest is the gravel valley track N167 and the track N172; no bigger road. OSM sac_scale: untagged. Board grade Media. Published one way (6.2 km, 756 m up, 2:46 h) with no return given, so walked there and back on the same track: 12.4 km with 756 m of climb, time measured by ORMA (EU-DEM 25 m, DIN 33466: about 5 h 30). EU-DEM check: 748 m up. The drawn line measures 6.17 km one way. It shares its first 3.3 km (54%) with the Alpe Federia walk of this batch. The board recommends June to October: a summer walk, to 2,600 m. Photo: the hairpins of track N172 above Val Federia, Commons, geotag 3 m from the line, June 2011.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "P3 Ponte Calcheira – I Mur – Plan da l’Isoleta – Plan di Mort – Rifugio Cassana (Livigno)",
+      distance: 12.34,
+      elevation: 756,
+      hours: '5.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Valtellina Outdoor publishes this walk one way, from the Ponte Calcheira up to the Rifugio Cassana (6.2 km, 756 m up, 2:46 h), with no return given. ORMA walks it there and back on the same track: 12.4 km with 756 m of climb. The time, about 5 h 30, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the P3 car park at the Ponte Calcheira (1,849 m), at the mouth of Val Federia on the north side of Livigno, the start the board publishes.",
+        "sequence": "Take path N167, an easy renewed track along the left side of the Federia stream. A few dozen metres on is the green picnic area of Luleta, with barbecues. Go on with woods on your side of the valley and, on the other, meadows with houses, tee and the little church of Federia, to the level green of the Plan da l’Isoleta. Soon after, once over the Rin da Casciana stream, take the turn-off on the right onto N172, a track that climbs in hairpins, crosses the Plan di Mort and goes on up to the Rifugio Cassana at 2,601 m, a few hundred metres from the pass of the same name. Come back the same way.",
+        "switches": "Track N167 from the P3 car park along the Federia stream, past Luleta to the Plan da l’Isoleta; over the Rin da Casciana, then right onto track N172; up the hairpins and across the Plan di Mort to the Rifugio Cassana; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Rifugio da Casciana (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/804596585",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hairpins of the track to the Rifugio Cassana, looking down into Val Federia (qwesy qwesy on Wikimedia Commons, CC BY 3.0), 29 June 2011, 3 m from the line.",
+        route: "Official one-way walk of 6.2 km from the P3 car park at the Ponte Calcheira to the Rifugio Cassana, as Valtellina Outdoor publishes it on Outdooractive (756 m up, 2:46 h), with no return given; ORMA walks it there and back on the same track, 12.4 km with 756 m of climb, on the OSM ways along the board’s own line.",
+        routeNumbers: "Path N167 along the Federia stream from the Ponte Calcheira to the Plan da l’Isoleta, then track N172 on the right up to the Rifugio Cassana, as Valtellina Outdoor describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.2 km, 756 m up, 2:46 h, from 1,849 m to 2,605 m (Valtellina Outdoor, Outdooractive 804596585). There and back on the same track: 12.4 km with 756 m of climb; about 5 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the climb only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Rifugio da Casciana” (its Outdooractive tour, by the Ufficio Turistico Livigno)",
+          "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (approved by C.C. n. 26 of 31 May 2023), Art. 55 c. 2: on foot and cycle paths, in woodland and rural areas, on grazing land and wherever the public has free access, “è obbligatorio condurre l’animale al guinzaglio ad una misura non superiore a metri 1,50 e portando con sé una museruola, rigida o morbida” (the muzzle for medium and large dogs); dogs may not go on downhill ski pistes, cross-country tracks or paths reserved for bikes. Art. 48 c. 1 d: no walking or running dogs on meadows, public or private, from 25 April until the first hay cut",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): the line is outside the Parco Nazionale dello Stelvio; 6 of 9 points, from the Rin da Casciana up, are in the ZSC IT2040002 Motto di Livigno – Val Saliente, which is not among the sites listed in the Province of Sondrio annex of DGR X/1029/2013; no nature reserve on the line",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A long climb of 756 m to 2,600 m: start early, carry water and turn back if your dog tires or the weather closes in","The upper track is open and high: the weather turns quickly and snow can lie into early summer","Mountain bikes and the hut’s service vehicles use the tracks: keep your dog close","Cattle graze Val Federia in summer: keep your dog on a short lead and give the herds a wide berth"],
+      terrainType: "A gravel valley track, then a mountain track in hairpins",
+      shadeDescription: "Some shade in the woods along the stream at the start; the climb to the hut is open pasture.",
+      terrainDescription: "A steady climb from 1,849 m in Val Federia, a side valley of Livigno with old tee and a little church, up a track of hairpins over open pasture to the Rifugio Cassana at 2,601 m: a border barracks from the Great War turned into a hut with a restaurant, a few hundred metres below the pass that was once a trade route to the Grisons.",
+      waterDescription: "No drinking water is mapped on the line itself (OSM); the Federia stream runs beside the first stretch and the hut at the top has a restaurant. Carry plenty of water for your dog on the climb.",
+      dogNotes: "Livigno requires a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs. From 25 April until the first hay cut, dogs may not walk or run on the meadows: keep to the track.",
+      tips: "Start at the P3 car park at the Ponte Calcheira: 6.2 km and 756 m up to the Rifugio Cassana as the board lists, 12.4 km there and back, about 5 h 30 by ORMA’s estimate. The board recommends June to October.",
+      sourceLinks: [
+        { label: "Outdooractive, Rifugio da Casciana (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/804596585" },
+        { label: "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (2023), Art. 48 and 55", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3608/allegati/regolamenti/regolamento-polizia-urbana.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.554203, lng: 10.126472, label: "The P3 car park at the Ponte Calcheira (1,849 m), at the mouth of Val Federia in Livigno, the published start" },
+      desc: "From the Ponte Calcheira at Livigno along the Federia stream and up the hairpins to the Rifugio Cassana at 2,601 m, and back the same way: 12.4 km, 756 m of climb, about 5 h 30."
+    },
+    'valtellina-alpe-federia': {
+      // Hand audit: 8 December 2026, verified on arrival (Livigno batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “Cheseira da Fedaria”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Livigno. Livigno’s 2023 police regulation asks for a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs: lead line. Outside the Stelvio National Park; the middle and upper valley are in the ZSC IT2040003 Val Federia and touch the ZSC IT2040002 Motto di Livigno – Val Saliente (Regione Lombardia map services); the measures for Val Federia (DGR X/1029/2013, Art. 3) ask visitors to keep to the paths with dogs on a lead. Roads: about 380 m of lane at the Ponte Calcheira (the board counts 359 m of asphalt, 3%); the rest is the gravel track N167; no bigger road. OSM sac_scale: untagged. Board grade Media. The board’s line goes to the alp and back and its 11.8 km, 362 m and 3:20 h are for the round trip; the drawn line measures 11.85 km. EU-DEM check: 353 m up. It shares its first 3.3 km with the Rifugio Cassana walk of this batch (57% of its one-way length). The board recommends June to October: a summer walk. Photo: the middle of Val Federia looking up the valley, Commons, 8 m from the line, August 2020.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "P3 Ponte Calcheira – I Mur – Plan da l’Isoleta – Baitel da li Cheseira Veglia – Alpe Federia (Livigno)",
+      distance: 11.85,
+      elevation: 362,
+      hours: '3.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: Valtellina Outdoor publishes the walk from the Ponte Calcheira to the Cheseira da Fedaria and back, 11.8 km with 362 m up and down, 3:20 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the P3 car park at the Ponte Calcheira (1,848 m), at the mouth of Val Federia on the north side of Livigno, the start the board publishes.",
+        "sequence": "Take path N167, an easy renewed track along the left side of the Federia stream. A few dozen metres on is the green picnic area of Luleta, with barbecues. Go on with woods on your side of the valley and, on the other, meadows with houses, tee and the little church of Federia, to the level green of the Plan da l’Isoleta. Carry on past the turn-off for the Rifugio Cassana and, a little later, the Baitel da li Cheseira Veglia. From there the track is gentler still, as far as the Cheseira da Fedaria, the renewed dairy alp with a place to eat. Come back the same way.",
+        "switches": "Track N167 from the P3 car park along the Federia stream, past Luleta to the Plan da l’Isoleta; straight on past the turn-off for the Rifugio Cassana and the Baitel da li Cheseira Veglia; on to the Cheseira da Fedaria; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Cheseira da Fedaria (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/804595705",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The middle of Val Federia, looking up the valley (FkMohr on Wikimedia Commons, CC BY-SA 3.0 DE), 6 August 2020, 8 m from the line.",
+        route: "Official walk of 11.8 km from the P3 car park at the Ponte Calcheira up Val Federia to the Cheseira da Fedaria and back the same way, as Valtellina Outdoor publishes it on Outdooractive (362 m up and down, 3:20 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.",
+        routeNumbers: "Path N167 along the Federia stream from the Ponte Calcheira to the Cheseira da Fedaria, as Valtellina Outdoor describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official round trip: 11.8 km, 362 m up and down, 3:20 h, between 1,848 m and 2,210 m (Valtellina Outdoor, Outdooractive 804595705)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Cheseira da Fedaria” (its Outdooractive tour, by the Ufficio Turistico Livigno)",
+          "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (approved by C.C. n. 26 of 31 May 2023), Art. 55 c. 2: on foot and cycle paths, in woodland and rural areas, on grazing land and wherever the public has free access, “è obbligatorio condurre l’animale al guinzaglio ad una misura non superiore a metri 1,50 e portando con sé una museruola, rigida o morbida” (the muzzle for medium and large dogs); dogs may not go on downhill ski pistes, cross-country tracks or paths reserved for bikes. Art. 48 c. 1 d: no walking or running dogs on meadows, public or private, from 25 April until the first hay cut",
+          "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes, measures for the Province of Sondrio sites (among them IT2040003 Val Federia and IT2040005 Valle della Forcola), Art. 3 c. 1 (p. 18): visitors must “seguire e rispettare la sentieristica” and “i cani dovranno essere condotti al guinzaglio ed essere strettamente sorvegliati”",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): the line is outside the Parco Nazionale dello Stelvio; 3 of 9 points are in the ZSC IT2040003 Val Federia and 2 in the ZSC IT2040002 Motto di Livigno – Val Saliente; no nature reserve on the line",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cattle graze the valley and the alp in summer: keep your dog on a short lead and give the herds a wide berth","Mountain bikes and farm vehicles use the track: keep your dog close","Most of the valley is open, with little shade: on hot days start early and carry water"],
+      terrainType: "A gravel valley track with a short asphalt lane at the start",
+      shadeDescription: "Some shade in the woods along the stream at the start; the upper valley is open pasture.",
+      terrainDescription: "A gentle walk up Val Federia, a side valley of Livigno that the board calls rich in traces of farming life: a gravel track beside the stream, with tee of wood and stone and a little church dedicated to the Virgin on the meadows across the water, climbing gradually from 1,848 m to the dairy alp of Federia at 2,210 m.",
+      waterDescription: "Two drinking-water points are mapped beside the track (OSM), and the Federia stream runs next to it for most of the way.",
+      dogNotes: "Livigno requires a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs. The valley is a Natura 2000 site whose rules also ask for dogs on a lead, closely watched, and for visitors to keep to the paths. From 25 April until the first hay cut, dogs may not walk or run on the meadows.",
+      tips: "Start at the P3 car park at the Ponte Calcheira: 11.8 km there and back with 362 m of climb, about 3 h 20 as the board gives. The board recommends June to October.",
+      sourceLinks: [
+        { label: "Outdooractive, Cheseira da Fedaria (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/804595705" },
+        { label: "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (2023), Art. 48 and 55", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3608/allegati/regolamenti/regolamento-polizia-urbana.pdf" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites (Art. 3, p. 18)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.554206, lng: 10.126685, label: "The P3 car park at the Ponte Calcheira (1,848 m), at the mouth of Val Federia in Livigno, the published start" },
+      desc: "Up Val Federia from the Ponte Calcheira at Livigno on the gravel track along the stream to the dairy alp of Federia at 2,210 m, and back the same way: 11.8 km, 362 m of climb, about 3 h 20."
+    },
+    'valtellina-troi-da-li-tea': {
+      // Hand audit: 8 December 2026, verified on arrival (Livigno batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “Troi da li Tea”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Livigno. Livigno’s 2023 police regulation asks for a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs, and keeps dogs off the meadows from 25 April to the first hay cut: lead line. No park, reserve or Natura 2000 site on the line (Regione Lombardia map services). Roads: one 20 m crossing of the Via Palipert (OSM secondary); the board counts about 1 km of asphalt one way (15%), on lanes among the tee; no bigger road. OSM sac_scale: untagged. Board grade Media. Published one way (6.9 km, 162 m up, 177 m down, 2:15 h), ending at the P3 car park, with no return given, so walked there and back on the same path: 13.8 km, climb the board’s up plus down (339 m), time measured by ORMA (EU-DEM 25 m, DIN 33466: about 4 h 40). The EU-DEM reads more climb on this undulating traverse (463 m there and back, 10 m steps). The board mentions ways down to Plaza Placheda and to Livigno by path N193 and a way up to the Carosello 3000: onward options, not part of the walk. It passes below the Carosello ski area; the board recommends June to October: a summer walk. Photo: a stone hut on the path above Livigno, Commons, geotag 21 m from the line, August 2009.
+      // The stored line follows the board’s own line, 98% and 99%.
+      area: "P14 Pont Lonch – Tea da Florin – Tea da Borch – Tea dal Pel – Tea da Rin – Tea dal Plan – P3 Ponte Calcheira (Livigno)",
+      distance: 13.81,
+      elevation: 339,
+      hours: '4.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Valtellina Outdoor publishes this walk one way, from Pont Lonch to the Ponte Calcheira (6.9 km, 162 m up, 177 m down, 2:15 h), with no return given. ORMA walks it there and back on the same path: 13.8 km with 339 m of climb. The time, about 4 h 40, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the start the board publishes.",
+        "sequence": "Take path N190 on the right. It climbs gently and runs along the whole west side of the valley, on the line between the hay meadows and the mostly wooded public land above, among the tee, the shepherds’ old summer houses, standing alone or in small groups. Before the Tee dal Pel you pass the Ristoro Tea da Borch. The path goes on halfway up the slope to the Tea da Rin, then to the Tea dal Plan, and comes down by the Tea da Plazec to the P3 car park at the Ponte Calcheira, at the mouth of Val Federia. Come back the same way.",
+        "switches": "Path N190 on the right from the P14 car park, gently up and along the west side of the valley; past the Tea da Florin, the Ristoro Tea da Borch and the Tee dal Pel; on to the Tea da Rin and the Tea dal Plan; down by the Tea da Plazec to the Ponte Calcheira; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Troi da li Tea (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/804596178",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A stone hut on the path along the west side of the Livigno valley (ulmax on Wikimedia Commons, CC BY 3.0), 15 August 2009, 21 m from the line.",
+        route: "Official one-way walk of 6.9 km from the P14 car park at Pont Lonch along the west side of the Livigno valley to the P3 car park at the Ponte Calcheira, as Valtellina Outdoor publishes it on Outdooractive (162 m up, 177 m down, 2:15 h), with no return given; ORMA walks it there and back on the same path, 13.8 km with 339 m of climb, on the OSM ways along the board’s own line.",
+        routeNumbers: "Path N190, the Troi da li Tea, from Pont Lonch along the west side of the Livigno valley to the Ponte Calcheira, as Valtellina Outdoor describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.9 km, 162 m up and 177 m down, 2:15 h, between 1,861 m and 2,038 m (Valtellina Outdoor, Outdooractive 804596178). There and back on the same path: 13.8 km with 339 m of climb; about 4 h 40 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Troi da li Tea” (its Outdooractive tour, by the Ufficio Turistico Livigno)",
+          "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (approved by C.C. n. 26 of 31 May 2023), Art. 55 c. 2: on foot and cycle paths, in woodland and rural areas, on grazing land and wherever the public has free access, “è obbligatorio condurre l’animale al guinzaglio ad una misura non superiore a metri 1,50 e portando con sé una museruola, rigida o morbida” (the muzzle for medium and large dogs); dogs may not go on downhill ski pistes, cross-country tracks or paths reserved for bikes. Art. 48 c. 1 d: no walking or running dogs on meadows, public or private, from 25 April until the first hay cut",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): no park, nature reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1 km each way is on asphalt lanes among the houses, and the path crosses the Via Palipert once: keep your dog close","The path runs along hay meadows: from 25 April until the first cut dogs may not walk or run on them, so keep to the path","Mountain bikes use parts of the way: keep your dog on the lead"],
+      terrainType: "A hillside path with stretches of gravel track and asphalt lane",
+      shadeDescription: "About a third in the woods above the meadows; the rest is open hillside.",
+      terrainDescription: "A long, gently rolling traverse at 1,860–2,040 m above the west side of Livigno, between the hay meadows and the woods, linking the tee: the old summer houses of the shepherds, built of stone and wood with a room for the hearth and the milk, a cellar and a stable under the hay loft, many of them restored.",
+      waterDescription: "Two drinking-water points are mapped on the line (OSM), and the Ristoro Tea da Borch is on the way.",
+      dogNotes: "Livigno requires a lead of at most 1.5 m on paths and in woodland, rural and grazing areas, and a muzzle carried for medium and large dogs. From 25 April until the first hay cut, dogs may not walk or run on the meadows, public or private: keep your dog on the path.",
+      tips: "Start at the P14 car park at Pont Lonch: 6.9 km one way as the board lists, 13.8 km there and back with 339 m of climb, about 4 h 40 by ORMA’s estimate. The board recommends June to October.",
+      sourceLinks: [
+        { label: "Outdooractive, Troi da li Tea (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/804596178" },
+        { label: "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (2023), Art. 48 and 55", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3608/allegati/regolamenti/regolamento-polizia-urbana.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.503123, lng: 10.117957, label: "The P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the published start" },
+      desc: "Along the west side of the Livigno valley from Pont Lonch to the Ponte Calcheira, past the old shepherds’ tee between meadows and woods, and back the same way: 13.8 km, 339 m of climb, about 4 h 40."
     }
   };
 
