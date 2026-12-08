@@ -1,5 +1,5 @@
-"""The ORMA paw as two flat colours: a warm-grey paw whose pad is the
-Tre Cime skyline, on a green shape that follows the paw's outline.
+"""The ORMA paw in one flat colour: a warm-grey paw whose pad is the
+Tre Cime skyline, inside a thin outline that follows the paw's shape.
 
 Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - the pad keeps its three peaks, with the small notches smoothed away;
@@ -8,9 +8,9 @@ Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - one green shape sits behind pad and toes and ties them into a paw,
     dipping in a little between the toes.
 
-The paw is --paper-line from styles.css. The shape behind it is --success
-(#4A7856), with a thin rim in the paw's own colour that
-keeps it clear of the icon's green (#3D5445).
+The paw is --paper-line from styles.css. The shape behind it is the icon's
+own green (#3D5445), so on the icon only its thin rim shows: an outline in
+the paw's colour.
 
 Used by scripts/build-app-icons.py; mountain_paw() returns an RGBA image.
 """
@@ -18,7 +18,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 PAW_COLOUR = (222, 221, 208)   # #DEDDD0 --paper-line
-BACK_COLOUR = (74, 120, 86)    # #4A7856 --success
+BACK_COLOUR = (61, 84, 69)     # #3D5445, the icon's green (build-app-icons.py GREEN)
 RIM_COLOUR = PAW_COLOUR         # the rim matches the pad and toes
 RIM_WIDTH = 0.02               # the rim around the green, over the paw's height
 TOE_SCALE = 0.78               # toes, against the cut-out's

@@ -18,7 +18,7 @@
   --accent-hover:#33667A;
   --accent-light:#6FA8BE;   /* glacier lake — map markers, light fills */
   --success:#4A7856;        /* dark green: green text, and fills that carry white text */
-  /* The logo's green (scripts/paw_mountain.py BACK_COLOUR). For fills, dots,
+  /* The brand's lighter green. For fills, dots,
      map lines and markers. White or --ink text on it is only about 3.3:1, so
      text on it uses --brand-green-ink (5.0:1) and green text stays --success. */
   --brand-green:#66997A;
