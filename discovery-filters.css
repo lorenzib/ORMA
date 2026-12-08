@@ -113,7 +113,7 @@
      row of chips when nothing scrolls, and the white ring hides them. */
   position:sticky;bottom:0;z-index:2;
   display:block;width:100%;min-height:44px;margin:18px 0 0;padding:12px 16px;
-  border:0;border-radius:12px;background:var(--ink);color:#fff;
+  border:0;border-radius:12px;background:var(--forest,#3D5445);color:#fff;
   font:700 14px 'Inter',sans-serif;cursor:pointer;
   /* Covers the 14px around it and the strip below, so nothing shows
      through under the button while the options scroll. */

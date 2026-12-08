@@ -3717,6 +3717,36 @@
       "slug": "troi-da-li-tea-livigno",
       "gloss": "a balcony path along the whole west side of the Livigno valley, from the Pont Lonch car park past the old shepherds’ summer houses, the tee, of Florin, Borch, Pel, Rin and Plan to the Ponte Calcheira at the mouth of Val Federia, and back the same way"
     },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "name": "The old mule track from Sant’Ambrogio to the Sacra di San Michele",
+      "slug": "sacra-di-san-michele-sant-ambrogio-mulattiera",
+      "gloss": "CAI path 502, the cobbled mule track of the Via Crucis, from Sant’Ambrogio di Torino up through the oak and chestnut woods of Monte Pirchiriano and the hamlet of San Pietro to the Sacra di San Michele, and back the same way"
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "name": "Val Zebrù to the Baite Campo from Niblogo",
+      "slug": "val-zebru-baite-campo-niblogo",
+      "gloss": "a long, easy valley walk in the Stelvio National Park, from the car park at Niblogo above Valfurva along the gravel road of the Val Zebrù, through larch woods and past deep side gullies to the huts of Campo at nearly 2,000 m, and back the same way"
+    },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "name": "Val di Rezzalo to the plain of San Bernardo",
+      "slug": "val-di-rezzalo-san-bernardo-fontanaccia",
+      "gloss": "a climb into a quiet pasture valley of the Stelvio National Park above Sondalo, from the car park at Fontanaccia above Fumero along the old military mule track beside the Rezzalasco stream, through larch woods and past the huts of Pontela and Le Gande to the wide plain of San Bernardo at 1,850 m, and back the same way"
+    },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "name": "Passo Alplaner from Malga Bordolona (Val di Bresimo)",
+      "slug": "passo-alplaner-malga-bordolona",
+      "gloss": "SAT path 136 from Malga Bordolona di Sotto at the head of the Val di Bresimo, up the open pastures past Malga Bordolona di Sopra to the Passo Alplaner on the ridge to the Val d’Ultimo, and back the same way"
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "name": "Sella di Zoccolo from Malga Preghena (Val di Bresimo)",
+      "slug": "sella-di-zoccolo-malga-preghena",
+      "gloss": "SAT path 118A from Malga Preghena di Sotto in the Val di Bresimo, past the small pond below the malga and up the forest track and the pasture path by Malga Preghena di Sopra to the Sella di Zoccolo on the ridge above the Val di Rabbi, and back the same way"
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "name": "Rifugio Paolina and the Hirzelweg from Passo Costalunga",
+      "slug": "rifugio-paolina-hirzelweg-passo-costalunga",
+      "gloss": "SAT path 552 from the Passo Costalunga (Karerpass) up the slopes below the Roda di Vaèl to the Rifugio Paolina, then along the Hirzelweg (Sentiero del Masarè) under the Rosengarten walls to the junction at 2,238 m, and back the same way"
+    },
     "oetztal-stallwiesalm-winter": {
       "name": "Up the winter forest road from Sölden to the Stallwiesalm",
       "slug": "stallwiesalm-winter-walk-soelden",

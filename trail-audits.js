@@ -98189,6 +98189,420 @@
       startPoint: { lat: 46.503123, lng: 10.117957, label: "The P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the published start" },
       desc: "Along the west side of the Livigno valley from Pont Lonch to the Ponte Calcheira, past the old shepherds’ tee between meadows and woods, and back the same way: 13.8 km, 339 m of climb, about 4 h 40."
     },
+    'valsusa-sant-ambrogio-cai-502-sacra-di-san-michele': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Piedmont, CAI waymarked paths batch 1).
+      // the CAI waymarked path network (OpenStreetMap waymarked routes): “Sant’Ambrogio – Sacra di San Michele (CAI 502)”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Sant’Ambrogio di Torino (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (CSI Piemonte layers and PCN WMS, 8 Dec 2026). Roads: none tertiary or bigger; about 0.34 km of village lanes and the abbey’s service lane (11%); the rest is the cobbled mule track (1.82 km, OSM mountain_hiking, T2: caution line), path and footway. The line is OSM hiking route 502 (relation 9287695, source survey:CAI, RPE code ETOS5020, cai_scale E), 3.1 km one way, chained with no gaps and drawn from Sant’Ambrogio up; figures measured by ORMA (EU-DEM 25 m: 369 m in Sant’Ambrogio to 902 m at the abbey; DIN 33466). Authority page: Italia.it names the walk from Sant’Ambrogio (about an hour and a half). No overlap with any ORMA walk (the nearest, the Gir dla Seja at Villar Dora, ends 2.9 km away). Shade 73% on OSM woods. Top about 900 m, south-facing: the snow estimate decides the months.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Ambrogio di Torino – San Pietro – Sacra di San Michele (Monte Pirchiriano, Val di Susa)",
+      distance: 6.2,
+      elevation: 532,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 502 runs one way, from Sant’Ambrogio di Torino to the Sacra di San Michele (3.1 km). ORMA walks it there and back on the same path: 6.2 km with 532 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Sant’Ambrogio di Torino, in the lower Susa Valley, by the parish church; the village has a railway station on the Turin–Susa line. The red and white CAI signs for path 502 lead up Via Pirchiriano behind the church.",
+        "sequence": "Follow the CAI 502 signs up through the last houses of the old village to the start of the mule track. The old cobbled mule track climbs in tight bends through oak and chestnut woods, past the stone crosses of the Via Crucis, numbered I to XIV, a wayside shrine to San Michele, a few fountains and nature-trail boards. Above the woods it reaches the hamlet of San Pietro and the Fonte Sant’Anna, then climbs the last stretch past the Piazzale della Croce Nera to the Sacra di San Michele on the top of Monte Pirchiriano. Come back the same way.",
+        "switches": "CAI 502 signs up Via Pirchiriano behind the church; the cobbled mule track and the Via Crucis crosses I to XIV; the San Michele wayside shrine; the hamlet of San Pietro and the Fonte Sant’Anna; the Piazzale della Croce Nera; the Sacra di San Michele; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 502 (relation 9287695), the CAI path’s waymarked line",
+            "url": "https://www.italia.it/it/piemonte/torino/la-sacra-di-san-michele-in-val-di-susa",
+            "authority": "Club Alpino Italiano (CAI), which keeps and waymarks the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Sacra di San Michele above the woods, where the walk turns back (photo of the abbey, a named point on the line) (Mongolo1984 on Wikimedia Commons, CC BY-SA 4.0), 18 August 2021, 34 m from the line.",
+        route: "Official one-way walk of 3.1 km from The parish church of Sant’Ambrogio di Torino, where CAI path 502 starts, as the CAI waymarked path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 502 from Sant’Ambrogio di Torino up the old mule track to the Sacra di San Michele, as the CAI numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 502 one way: 3.1 km from Sant’Ambrogio di Torino (about 370 m) to the Sacra di San Michele (about 900 m), grade E. There and back on the same path: 6.2 km with 532 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Italia.it (Ministero del Turismo), “La Sacra di San Michele in Val di Susa”: “Ci sono due itinerari a piedi che richiedono circa un’ora e mezza di cammino. Il primo collega la Sacra al paese di Chiusa di San Michele, l’altro conduce al paese di Sant’Ambrogio”",
+          "No dog rule found online for the Comune di Sant’Ambrogio di Torino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Piemonte (CSI Piemonte) protected-area and Natura 2000 layers and the Ministero dell’Ambiente PCN Natura 2000 layer: no park, reserve or Natura 2000 site on the line; the nearest, the Laghi di Avigliana park, is in the next commune (checked 8 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the climb is the old cobbled mule track (T2), steep and slippery when wet: sure feet needed, and watch your dog’s paws on the stones","The last stretch by San Pietro and the Piazzale della Croce Nera is busy with visitors on fine weekends: keep your dog close","Check at the entrance before you take your dog into the abbey itself: the walk ends outside it"],
+      terrainType: "Cobbled mule track and woodland path",
+      shadeDescription: "Mostly shaded in oak and chestnut woods on the mule track; open in the village, at San Pietro and around the abbey.",
+      terrainDescription: "The old way of the pilgrims to the Sacra di San Michele, the abbey on the rocky top of Monte Pirchiriano that guards the mouth of the Susa Valley: a cobbled mule track that climbs in tight bends from Sant’Ambrogio through oak and chestnut woods, past the fourteen stone crosses of the Via Crucis and nature-trail boards, to the hamlet of San Pietro and the abbey, with wide views over the valley and the Avigliana lakes.",
+      waterDescription: "OSM maps several fountains on the way: on the mule track, at San Pietro, the Fonte Sant’Anna and by the abbey. Bring a bowl for your dog.",
+      dogNotes: "Sant’Ambrogio di Torino publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Sant’Ambrogio di Torino, which has a railway station: 3.1 km and about 530 m up to the Sacra di San Michele, then the same way back, about 3 h 35 in all, measured by ORMA. The mule track is shaded, so it suits warm days; in winter it is usually free of snow.",
+      sourceLinks: [
+        { label: "CAI path 502: Sant’Ambrogio – Sacra di San Michele (CAI 502) (OpenStreetMap)", url: "https://www.italia.it/it/piemonte/torino/la-sacra-di-san-michele-in-val-di-susa" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap hiking route 502 (relation 9287695), the CAI path’s waymarked line", url: "https://www.openstreetmap.org/relation/9287695" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.099222, lng: 7.355839, label: "The parish church of Sant’Ambrogio di Torino, where CAI path 502 starts" },
+      desc: "CAI path 502, the cobbled mule track of the Via Crucis, from Sant’Ambrogio di Torino through the woods of Monte Pirchiriano to the Sacra di San Michele: 6.2 km there and back with 532 m of climb, about 3 h 35."
+    },
+    'valtellina-val-zebru-baite-campo': {
+      // Hand audit: 8 December 2026, verified on arrival (Stelvio batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “Foliage autunnale: Val Zebrù”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Valfurva (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and its middle part in the ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale (Regione Lombardia map services, 5 of 9 points). On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.2, the line drawn on the rendered sheet) the valley road runs in zone C the whole way, along the north edge of the Tresero – Dosso del Vallon reserve’s zones and not inside them. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: the board counts 361 m of asphalt at Niblogo (2.5%); the rest is the gravel valley road (OSM track); no bigger road. A summer shuttle drives the road to the Baita del Pastore (board). OSM sac_scale: untagged. Board grade Media. The board’s line goes to the Baite Campo and back and its 14.5 km, 394 m and 5:05 h are for the round trip; the drawn line measures 14.44 km. The board says the road goes on to the Baita del Pastore for those who wish: an onward option, not part of the walk. The page is the board’s autumn edition and recommends September to November; the owner’s call of 8 December 2026 adds June to August, so June to November is shown. Photo: larch woods and the limestone walls on the north side of the valley, Commons, geotag 7 m from the line, uploaded August 2015.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Niblogo (Madonna dei Monti) – Ponte di Peceneccia – Val Zebrù – Baite Campo (Valfurva)",
+      distance: 14.44,
+      elevation: 394,
+      hours: '5.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: Valtellina Outdoor publishes the walk from Niblogo to the Baite Campo and back, 14.5 km with 394 m up and down, 5:05 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the large car park at Niblogo, the hamlet above Madonna dei Monti in Valfurva where the road ends, the start the board publishes.",
+        "sequence": "Go on along the road, which is now gravel, towards the valley. At the Peceneccia bridge keep left: this is the way into the Val Zebrù proper, beside the stream for a short stretch. Follow the gravel road through the thick woods, then past the deep side gullies and over green terraces dotted with huts. The walk ends at the Baite Campo, between 1,950 and 2,000 m, a good place for a rest. Come back the same way to Niblogo.",
+        "switches": "Gravel road from the car park at Niblogo towards the valley; left at the Peceneccia bridge into the Val Zebrù; the valley road through woods, gullies and terraces to the Baite Campo; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/809249860",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road (Vanderlei Bissiato on Wikimedia Commons, CC BY-SA 3.0), 11 August 2015, 7 m from the line.",
+        route: "Official walk of 14.5 km from the car park at Niblogo up the Val Zebrù to the Baite Campo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (394 m up and down, 5:05 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.",
+        routeNumbers: "The gravel valley road of the Val Zebrù from Niblogo, keeping left at the Peceneccia bridge, to the Baite Campo, as Valtellina Outdoor describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official round trip: 14.5 km, 394 m up and down, 5:05 h, between 1,603 m and 1,993 m (Valtellina Outdoor, Outdooractive 809249860)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Foliage autunnale: Val Zebrù” (its Outdooractive tour, by Bormio Marketing)",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, sections 4.7 (ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale) and 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): “Nel Sito è vietato introdurre cani nelle zone A e B (definite nel Piano del Parco)”, except, among others, “cani nell’ambito delle aree di fondovalle e, nel periodo dal 15 luglio al 15 settembre, sui sentieri segnalati; i cani devono comunque essere tenuti al guinzaglio”",
+          "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.2 zoning map (Bormio – Valdisotto – Valfurva), with the line drawn on the rendered sheet: the Val Zebrù road from Niblogo to the Baite Campo runs in zone C",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): the whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and 5 of 9 points are in the ZSC IT2040013; no other nature reserve boundary on the line",
+          "The board publishes this page as an autumn walk and recommends September to November; on the owner’s call of 8 December 2026 ORMA shows June to November, adding the summer months to the board’s.",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A long walk of 14.5 km: allow the whole day, and in autumn plan to be back with plenty of daylight, as the board advises","Stretches of the road are rough, and slippery on wet leaves or on ice on cold autumn mornings: wear proper shoes","In summer a shuttle and service vehicles drive the valley road: keep your dog close","Deer and other wild animals live here undisturbed: keep your dog on the lead and on the road","There are no services along the way: carry food, and water for the stretches between the two water points"],
+      terrainType: "A gravel valley road with a short asphalt stretch at the start",
+      shadeDescription: "About four tenths in the larch woods of the lower valley; the upper terraces are open.",
+      terrainDescription: "One of the wildest valleys of the Stelvio National Park, with steep, rocky sides under summits that often pass 3,400 m: a gravel road climbs gently from 1,600 m through thick woods, past deep gullies and over green terraces with old huts to the Baite Campo at nearly 2,000 m. The board says hoofed animals are easy to meet on the pastures and that the bearded vulture, brought back to the valley, nests here.",
+      waterDescription: "Two drinking-water points are mapped on the line (OSM): one about 1.4 km from the start and one at the Baite Campo. The stream runs near the road for part of the way.",
+      dogNotes: "The walk is in the Stelvio National Park, on the valley floor (zone C on the park’s zoning map). The park’s Natura 2000 rules keep dogs out of zones A and B, which this road does not enter, and ask for dogs to be on a lead here too.",
+      tips: "Start at the car park at Niblogo: 14.5 km there and back with 394 m of climb, about 5 h 05 as the board gives. The board recommends September to November, when the larches turn gold.",
+      sourceLinks: [
+        { label: "Outdooractive, Foliage autunnale: Val Zebrù (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/809249860" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.2: zoning map Bormio – Valdisotto – Valfurva", url: "https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.2_Carta-della-Zonizzazione_25000_Bormio-Valdisotto-Valfurva.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.464584, lng: 10.430482, label: "The car park at Niblogo (about 1,610 m), the hamlet above Madonna dei Monti where the road ends, the published start" },
+      desc: "Up the Val Zebrù in the Stelvio National Park from Niblogo on the gravel valley road, through larch woods to the Baite Campo at nearly 2,000 m, and back the same way: 14.5 km, 394 m of climb, about 5 h 05."
+    },
+    'valtellina-val-di-rezzalo-san-bernardo': {
+      // Hand audit: 8 December 2026, verified on arrival (Stelvio batch 1, walks from Valtellina Outdoor on Outdooractive).
+      // Valtellina Outdoor on Outdooractive: “Foliage Autunnale: Val di Rezzalo”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sondalo (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044 (Regione Lombardia map services, 9 of 9 points); no ZSC on the line. On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.3, the line drawn on the rendered sheet, fitted to about 40–50 m and matched to the sheet’s own track) the valley floor of the Val di Rezzalo from Fumero to the plain of San Bernardo is a corridor of zone C between slopes in zone B; the mule track stays on the valley floor. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: none; the board counts 3.2 km of gravel road and 420 m of path (the rest unclassified), and about 60 m of lane at the start. OSM sac_scale: untagged. Board grade Media. The board’s line goes to the plain of San Bernardo and back and its 6.1 km, 375 m and 2:15 h are for the round trip; the drawn line measures 6.09 km. The board says one may turn off to the Rifugio La Baita or go on to Merlo: side and onward options, not part of the walk. Parking at Fontanaccia is paid from 1 March to 31 October (board). The page is the board’s autumn edition and recommends September to November; the owner’s call of 8 December 2026 adds June to August, so June to November is shown. Photo: stone huts beside the cobbled mule track where the valley opens onto the plain, Commons, August 2019, no geotag: it matches the Baite Cascis, which OSM maps 9 m from the line about 150 m before its end.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontanaccia (Fumero) – Pontela – Le Gande – piana di San Bernardo (Sondalo)",
+      distance: 6.09,
+      elevation: 375,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: Valtellina Outdoor publishes the walk from Fontanaccia to the plain of San Bernardo and back, 6.1 km with 375 m up and down, 2:15 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park at Fontanaccia, at the end of the asphalt road above Fumero (pay parking, at the meter at the start of the hamlet), the start the board publishes.",
+        "sequence": "Take the old mule track of the First World War, which runs beside the Rezzalasco stream and into the conifer woods. Climbing, you pass the huts of Pontela and, farther on, Le Gande. The valley opens little by little into its wide central basin: follow the mule track to the plain of San Bernardo, at about 1,850 m, with its little alpine church and picnic tables. Come back the same way to Fontanaccia.",
+        "switches": "The old mule track from Fontanaccia beside the Rezzalasco stream; up through the woods past Pontela and Le Gande; on to the plain of San Bernardo and its little church; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/809249743",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo (Dispe on Wikimedia Commons, CC BY-SA 4.0), 4 August 2019, 9 m from the line.",
+        route: "Official walk of 6.1 km from the car park at Fontanaccia up the Val di Rezzalo to the plain of San Bernardo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (375 m up and down, 2:15 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.",
+        routeNumbers: "The old military mule track of the Val di Rezzalo from Fontanaccia, beside the Rezzalasco stream, to the plain of San Bernardo, as Valtellina Outdoor describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official round trip: 6.1 km, 375 m up and down, 2:15 h, between 1,510 m and 1,885 m (Valtellina Outdoor, Outdooractive 809249743)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Foliage Autunnale: Val di Rezzalo” (its Outdooractive tour, by Bormio Marketing)",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): “Nel Sito è vietato introdurre cani nelle zone A e B (definite nel Piano del Parco)”, except, among others, “cani nell’ambito delle aree di fondovalle e, nel periodo dal 15 luglio al 15 settembre, sui sentieri segnalati; i cani devono comunque essere tenuti al guinzaglio”",
+          "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.3 zoning map (Valdisotto – Valfurva – Sondalo – Valcamonica), with the line drawn on the rendered sheet: the valley floor of the Val di Rezzalo from Fumero to the Malga San Bernardo is a corridor of zone C, with zone B on the slopes either side",
+          "Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026): the whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044; no ZSC and no other nature reserve on the line",
+          "The board publishes this page as an autumn walk and recommends September to November; on the owner’s call of 8 December 2026 ORMA shows June to November, adding the summer months to the board’s.",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The mule track is rough in places and has some steep climbs; it is slippery after rain or with ice on cold autumn mornings, as the board warns","Cattle graze the valley in summer: keep your dog on a short lead, give the herds a wide berth and close any gate behind you","The huts along the track are lived in and worked in summer: keep your dog close and respect huts and pastures, as the board asks","In autumn the temperature drops quickly in the afternoon: plan to be back with plenty of daylight"],
+      terrainType: "An old cobbled and gravel mule track",
+      shadeDescription: "Nearly half in the conifer woods of the lower valley; the upper basin is open pasture.",
+      terrainDescription: "A side valley of the upper Valtellina inside the Stelvio National Park that the board calls still an authentic valley of summer pastures: an old military mule track climbs from 1,510 m beside the Rezzalasco stream through conifer woods, golden with larches in autumn, past stone huts to the wide green plain of San Bernardo at 1,850 m, with its little alpine church.",
+      waterDescription: "One drinking-water point is mapped on the line (OSM), about 2.3 km from the start, and the Rezzalasco stream runs beside the track.",
+      dogNotes: "The walk is in the Stelvio National Park, on the valley floor (zone C on the park’s zoning map). The park’s Natura 2000 rules keep dogs out of zones A and B, on the slopes either side, so stay on the track, and ask for dogs to be on a lead here too.",
+      tips: "Start at the pay car park at Fontanaccia, above Fumero: 6.1 km there and back with 375 m of climb, about 2 h 15 as the board gives. The board recommends September to November, when the larches turn gold.",
+      sourceLinks: [
+        { label: "Outdooractive, Foliage Autunnale: Val di Rezzalo (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/809249743" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.3: zoning map Sondalo – Valcamonica", url: "https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.3_Carta-della-Zonizzazione_25000_Sondalo-Valcamonica.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.34505, lng: 10.392217, label: "The pay car park at Fontanaccia (1,510 m), at the end of the asphalt road above Fumero, the published start" },
+      desc: "Into the Val di Rezzalo in the Stelvio National Park from Fontanaccia above Sondalo, up the old mule track beside the stream to the plain of San Bernardo and its little church, and back the same way: 6.1 km, 375 m of climb, about 2 h 15."
+    },
+    'bresimo-sat-bordolona-passo-alplaner': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Bordolona di Sotto – Passo Alplaner”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bresimo (no commune dog rule found online: national rule); the Passo Alplaner itself is on the border with Ulten (South Tyrol). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026), and the line is outside the Stelvio National Park (OSM relation 300032). Roads: none; the start is the car park of Malga Bordolona di Sotto at the end of the Val di Bresimo road, and the line is path all the way, about 3.8 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 136 (relation 7397294, reg_ref O136), 3.89 km against the register’s 3.98 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). The climb is the height of the Passo Alplaner (2,424 m, OSM) less that of the start at Malga Bordolona di Sotto (1,806 m, OSM), as EU-DEM under-reads the pass (609 m). Water: a fountain at Malga Bordolona di Sopra (OSM drinking_water, 1.4 km) and the Torrente Barnes at 0.9 km. Photo: Malga Bordolona di Sopra and the pastures above it, 3 m from the line, 1.4 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Bordolona di Sotto – Malga Bordolona di Sopra – Passo Alplaner (Bresimo, Val di Non)",
+      distance: 7.8,
+      elevation: 618,
+      hours: '4.27',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Bordolona di Sotto and the Passo Alplaner (4.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.8 km with 618 m of climb, about 4 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Malga Bordolona di Sotto (about 1,810 m), at the end of the road up the Val di Bresimo from Bresimo.",
+        "sequence": "Follow the red and white signs for SAT path 136 and the Passo Alplaner up the pastures, over the Torrente Barnes, to Malga Bordolona di Sopra (2,084 m) with its fountain. Above the malga the path climbs the open grassy slopes of the upper valley to the Passo Alplaner (2,424 m) on the ridge, where the paths to the Val d’Ultimo begin. Come back the same way.",
+        "switches": "SAT 136 signs from the Malga Bordolona di Sotto car park; up the pastures and over the Torrente Barnes; past Malga Bordolona di Sopra and its fountain; up the open slopes to the Passo Alplaner; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 136 (relation 7397294, reg_ref O136), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner (giovanni bidi on Wikimedia Commons, CC BY 3.0), 17 July 2012, 3 m from the line.",
+        route: "Official one-way walk of 3.9 km from The car park at Malga Bordolona di Sotto, at the end of the Val di Bresimo road, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 136 and the Passo Alplaner from Malga Bordolona di Sotto, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.2 (OSM nodes 1348532785, 7772171138).",
+        elevation: "Official one way: 4.0 km, grade E, between Malga Bordolona di Sotto and the Passo Alplaner (2,424 m) (SAT, Catasto dei sentieri al 30.11.2025, path O136). There and back on the same path: 7.8 km with 618 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O136 “Malga Bordolona di Sotto – Passo Alplaner”",
+          "Comune di Bresimo: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026); outside the Stelvio National Park (OSM relation 300032)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 3.8 km of the walk is mountain path (T2) on open slopes, steep in places below the pass: take it slowly with old dogs and with care on the way down","Cows graze the pastures around the two Malga Bordolona huts in summer: keep your dog on a short lead and walk calmly round the herd","The walk is open all the way, with no shade: on warm days start early and carry water for your dog"],
+      terrainType: "Alpine pasture path",
+      shadeDescription: "No shade: the path climbs open pastures and grassy slopes above the tree line all the way to the pass.",
+      terrainDescription: "A quiet high walk at the head of the Val di Bresimo, a side valley of the Val di Non that few walkers know: from the malga at the road end up the summer pastures past a second malga to a grassy pass on the ridge to the Val d’Ultimo.",
+      waterDescription: "There is a fountain at Malga Bordolona di Sopra, 1.4 km from the start, and the path crosses the Torrente Barnes on the way up. Nothing above the upper malga: bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead near the cows at the two malghe.",
+      tips: "Drive up the Val di Bresimo to the car park at Malga Bordolona di Sotto: 3.9 km and about 620 m of climbing to the Passo Alplaner, then the same way back, about 4 h 15 in all, measured by ORMA. Fill up at the fountain of the upper malga.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O136 Malga Bordolona di Sotto – Passo Alplaner", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.432153, lng: 10.888692, label: "The car park at Malga Bordolona di Sotto, at the end of the Val di Bresimo road" },
+      desc: "SAT path 136 from Malga Bordolona di Sotto at the head of the Val di Bresimo up the pastures past Malga Bordolona di Sopra to the Passo Alplaner on the ridge to the Val d’Ultimo: 7.8 km there and back with 618 m of climb, about 4 h 15."
+    },
+    'bresimo-sat-preghena-sella-di-zoccolo': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Preghena di Sotto – Sella di Zoccolo”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bresimo (no commune dog rule found online: national rule); the Sella di Zoccolo is on the border with Rabbi. No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026), and the line is outside the Stelvio National Park (OSM relation 300032). Roads: none; the start is the car park of Malga Preghena di Sotto, at the end of the Val di Bresimo side road, and the line is forest track (about 1.2 km) and path (about 1.3 km), of which about 1.2 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The line is OSM hiking route 118A (relation 6308417, reg_ref O118A), 2.55 km against the register’s 2.61 km, walked from Malga Preghena di Sotto (the OSM relation runs from the saddle). The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Photo: the track above Malga Preghena di Sotto with the malga and its pond below, 9 m from the line, 0.25 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Preghena di Sotto – Malga Preghena di Sopra – Sella di Zoccolo (Bresimo, Val di Non)",
+      distance: 5.1,
+      elevation: 515,
+      hours: '3.38',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Preghena di Sotto and the Sella di Zoccolo (2.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path from the lower malga: 5.1 km with 515 m of climb, about 3 h 25, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Malga Preghena di Sotto (about 1,910 m) in the Val di Bresimo, beside the malga and its cheese shop.",
+        "sequence": "Follow the red and white signs for SAT path 118A and the Sella di Zoccolo up the forest track above the malga, with its small pond below you, and on through the larches to Malga Preghena di Sopra (2,080 m). From the upper malga the path climbs the open pasture to the Sella di Zoccolo, a grassy saddle on the ridge above the Val di Rabbi. Come back the same way.",
+        "switches": "SAT 118A signs from the Malga Preghena di Sotto car park; up the forest track above the pond; on to Malga Preghena di Sopra; up the pasture path to the Sella di Zoccolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 118A (relation 6308417, reg_ref O118A), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk (fpaolo71 on Wikimedia Commons, CC BY 3.0), 14 August 2012, 9 m from the line.",
+        route: "Official one-way walk of 2.5 km from The car park at Malga Preghena di Sotto in the Val di Bresimo, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 118A and the Sella di Zoccolo from Malga Preghena di Sotto, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 7764585002).",
+        elevation: "Official one way: 2.6 km, grade E, between Malga Preghena di Sotto and the Sella di Zoccolo (SAT, Catasto dei sentieri al 30.11.2025, path O118A). There and back on the same path: 5.1 km with 515 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O118A “Malga Preghena di Sotto – Sella di Zoccolo”",
+          "Comune di Bresimo: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026); outside the Stelvio National Park (OSM relation 300032)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km of the path is mountain path (T2) on open pasture below the saddle: take it slowly with old dogs and with care on the way down","Cows graze the pastures of the two Malga Preghena huts in summer: keep your dog on a short lead and walk calmly round the herd"],
+      terrainType: "Forest track and pasture path",
+      shadeDescription: "Some shade from the larches on the forest track above the lower malga; the pasture path to the saddle is open.",
+      terrainDescription: "A short climb in the quiet Val di Bresimo: from the lower malga with its pond up a forest track through the larches to the upper malga, then over the open pasture to a grassy saddle with views into the Val di Rabbi.",
+      waterDescription: "OSM maps no fountain on the line; the malga at the start serves food and drink in summer. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead near the cows at the malghe.",
+      tips: "Start at the car park of Malga Preghena di Sotto in the Val di Bresimo: 2.5 km and about 510 m of climbing to the Sella di Zoccolo, then the same way back, about 3 h 25 in all, measured by ORMA. The cheese shop at the malga is open in summer.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O118A Malga Preghena di Sotto – Sella di Zoccolo", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.424379, lng: 10.903945, label: "The car park at Malga Preghena di Sotto in the Val di Bresimo" },
+      desc: "SAT path 118A from Malga Preghena di Sotto in the Val di Bresimo past its pond, up through the larches to Malga Preghena di Sopra and the Sella di Zoccolo above the Val di Rabbi: 5.1 km there and back with 515 m of climb, about 3 h 25."
+    },
+    'fassa-sat-passo-costalunga-paolina-hirzelweg': {
+      // Hand audit: 8 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo Carezza (Jouf de Ciareja) – quota 2238”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: San Giovanni di Fassa (Trentino) from the pass to the provincial border, then Welschnofen / Nova Levante (South Tyrol), whose dog regulation (GR 73/2023) asks for a lead of at most 1.5 m and a muzzle carried also outside built-up areas, and bans dogs from farmed meadows. No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 8 Dec 2026). Roads: none; the SAT route leaves the SS241 at the Passo Costalunga up an 80 m asphalt lane that OSM tags private (hotel access; the waymarked route uses it on foot), so ORMA’s line starts at the top of that lane; the line is track and path, of which about 2.3 km OSM sac_scale mountain_hiking (T2): caution line. The register grades the path E. The Paolina chairlift ends at the hut and is named only as an optional ride; the walk rides no lift. The line is OSM hiking route 552 (relation 7222443, reg_ref E552), 3.79 km from the top of the lane against the register’s 4.07 km from the road. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Water: the Rifugio Paolina (2.0 km) and a drinking fountain on the Hirzelweg (OSM drinking_water, 3.3 km). Photo: the Rifugio Paolina with the Latemar behind, 10 m from the line, 2.0 km from the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Costalunga – Rifugio Paolina – Hirzelweg (San Giovanni di Fassa and Welschnofen)",
+      distance: 7.6,
+      elevation: 482,
+      hours: '3.52',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between the Passo Carezza (Costalunga) and the junction at 2,238 m on the Hirzelweg (4.1 km, grade E), with no climb or time. ORMA walks it there and back on the same path from the pass: 7.6 km with 482 m of climb, about 3 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo Costalunga (Karerpass, 1,745 m) on the SS241 between Vigo di Fassa and the Lago di Carezza, by the car park at the pass; walk up the short lane where the SAT 552 signs leave the road, about 80 m, to where the path begins.",
+        "sequence": "Follow the red and white signs for SAT path 552, the Rifugio Paolina and the Hirzelweg up the meadows and the ski slopes below the Roda di Vaèl to the Rifugio Paolina (2,125 m), beside the top of the Paolina chairlift. From the hut follow the Hirzelweg (path 549/552, Sentiero del Masarè) north along the foot of the Rosengarten walls, past a drinking fountain, to the junction at 2,238 m below the Passo Vajolon. Come back the same way.",
+        "switches": "SAT 552 signs from the Passo Costalunga; up the meadows to the Rifugio Paolina; north on the Hirzelweg under the Rosengarten walls; past the fountain to the junction at 2,238 m; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 552 (relation 7222443, reg_ref E552), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Paolina with the Latemar behind, halfway along the walk (Petr1888 on Wikimedia Commons, CC BY-SA 4.0), 4 July 2015, 10 m from the line.",
+        route: "Official one-way walk of 3.8 km from The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 552, the Rifugio Paolina and the Hirzelweg from the Passo Costalunga, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.1 (OSM nodes 6822151330).",
+        elevation: "Official one way: 4.1 km, grade E, between the Passo Costalunga (1,745 m) and the junction at 2,238 m on the Hirzelweg (SAT, Catasto dei sentieri al 30.11.2025, path E552). There and back on the same path: 7.6 km with 482 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E552 “Passo Carezza (Jouf de Ciareja) – quota 2238”",
+          "Comune di San Giovanni di Fassa: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Gemeinde Welschnofen, Hundeverordnung (Gemeinderatsbeschluss 73/2023) Art. 4 (lead of at most 1.5 m, muzzle carried, also outside built-up areas) and Art. 8 (no dogs on farmed meadows)",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas): no park, reserve or Natura 2000 site on the line (checked 8 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the walk is mountain path (T2) on open slopes, with stones and roots: take it slowly with old dogs and with care on the way down","In South Tyrol (from the provincial border above the pass) the Welschnofen dog rule asks for a lead of at most 1.5 m and a muzzle carried also outside the villages, and dogs are not allowed on farmed meadows","The Hirzelweg is busy on summer days: keep your dog close where the path is narrow"],
+      terrainType: "Mountain path on open slopes",
+      shadeDescription: "Some shade from the larch and pine woods on the slopes between the pass and the Rifugio Paolina; the Hirzelweg under the Rosengarten is open.",
+      terrainDescription: "A classic balcony walk at the foot of the Rosengarten: from the Passo Costalunga up to the Rifugio Paolina and along the Hirzelweg under the pale walls of the Roda di Vaèl, with the Latemar across the valley the whole way.",
+      waterDescription: "The Rifugio Paolina, 2.0 km from the start, serves food and drink in summer, and there is a drinking fountain on the Hirzelweg about 3.3 km from the start. Bring water and a bowl for the climb to the hut.",
+      dogNotes: "Lead of at most 1.5 m and a muzzle with you in South Tyrol (Welschnofen rule); no dogs on farmed meadows.",
+      tips: "Start at the Passo Costalunga on the road between Vigo di Fassa and the Lago di Carezza: 3.8 km and about 480 m of climbing to the junction on the Hirzelweg, then the same way back, about 3 h 30 in all, measured by ORMA. Stop at the Rifugio Paolina on the way.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E552 Passo Carezza (Jouf de Ciareja) – quota 2238", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.405126, lng: 11.608931, label: "The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241" },
+      desc: "SAT path 552 from the Passo Costalunga up to the Rifugio Paolina and along the Hirzelweg under the Rosengarten walls to the junction at 2,238 m: 7.6 km there and back with 482 m of climb, about 3 h 30."
+    },
     'oetztal-stallwiesalm-winter': {
       // Hand audit: 8 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 December 2026; Austrian dog standard of 27 October 2026).
       // Ötztal Tourismus on Outdooractive: “Winter hiking trail to Stallwiesalm 100 (not operated in winter)”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).

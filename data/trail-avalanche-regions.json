@@ -1773,24 +1773,6 @@
       ],
       "highPoint": 2524
     },
-    "oetztal-kleblealm-soelden": {
-      "regions": [
-        "AT-07-22"
-      ],
-      "highPoint": 1995
-    },
-    "oetztal-schoenwieshuette-obergurgl": {
-      "regions": [
-        "AT-07-21"
-      ],
-      "highPoint": 2265
-    },
-    "oetztal-stallwiesalm-winter": {
-      "regions": [
-        "AT-07-22"
-      ],
-      "highPoint": 1913
-    },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [
         "IT-25-BG-01",
@@ -3943,6 +3925,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1371
+    },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 910
     },
     "valsusa-venaus-sentiero-gufi-basso": {
       "regions": [

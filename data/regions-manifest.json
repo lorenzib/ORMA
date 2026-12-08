@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:04:34.062Z",
+  "generatedAt": "2026-12-08T19:33:16.937Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
@@ -717,8 +717,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 52,
-      "trails": "data/regions/piedmont-trails.js?v=013c52c31b84",
+      "trailCount": 53,
+      "trails": "data/regions/piedmont-trails.js?v=a2cefce99138",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=8810cfb8133f",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0afdfd7249c0",
@@ -727,7 +727,7 @@
         "valsesia-campello-monti-colle-dell-usciolo": "data/trail-details/valsesia-campello-monti-colle-dell-usciolo.js?v=25a51bbc8494",
         "valsesia-campello-monti-lago-del-capezzone": "data/trail-details/valsesia-campello-monti-lago-del-capezzone.js?v=8deca43496be",
         "lanzo-anello-mulino-turcin": "data/trail-details/lanzo-anello-mulino-turcin.js?v=759df3e425b3",
-        "talucco-ecomuseo-carbonaie": "data/trail-details/talucco-ecomuseo-carbonaie.js?v=f161e7dec146",
+        "talucco-ecomuseo-carbonaie": "data/trail-details/talucco-ecomuseo-carbonaie.js?v=5d8dab28e19a",
         "traversella-sentiero-delle-anime": "data/trail-details/traversella-sentiero-delle-anime.js?v=7504552cce0c",
         "valchiusella-fondo-tissone-tallorno": "data/trail-details/valchiusella-fondo-tissone-tallorno.js?v=8787d90348ed",
         "valsusa-giaglione-vigne-mandorli": "data/trail-details/valsusa-giaglione-vigne-mandorli.js?v=176367b87edc",
@@ -746,11 +746,11 @@
         "valchiusella-alice-laghi": "data/trail-details/valchiusella-alice-laghi.js?v=a055a7623be6",
         "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d416d65dcc23",
         "lanzo-balme-lago-afframont": "data/trail-details/lanzo-balme-lago-afframont.js?v=d28a76664608",
-        "valsangone-selvaggio-bagagera": "data/trail-details/valsangone-selvaggio-bagagera.js?v=58e7eca13f59",
+        "valsangone-selvaggio-bagagera": "data/trail-details/valsangone-selvaggio-bagagera.js?v=615671f4064e",
         "valsusa-villar-focchiardo-pian-dell-orso": "data/trail-details/valsusa-villar-focchiardo-pian-dell-orso.js?v=9cfdbb0e212d",
-        "valsusa-condove-sentiero-dei-morti": "data/trail-details/valsusa-condove-sentiero-dei-morti.js?v=a2c8f29d5033",
-        "valsusa-villar-dora-gir-dla-seja": "data/trail-details/valsusa-villar-dora-gir-dla-seja.js?v=0d2e297be72a",
-        "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=a29f5480e4e9",
+        "valsusa-condove-sentiero-dei-morti": "data/trail-details/valsusa-condove-sentiero-dei-morti.js?v=ea1e453519d7",
+        "valsusa-villar-dora-gir-dla-seja": "data/trail-details/valsusa-villar-dora-gir-dla-seja.js?v=6a485838ee84",
+        "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=16647b818a24",
         "vermenagna-bric-berciassa": "data/trail-details/vermenagna-bric-berciassa.js?v=d150aedcb1e3",
         "valle-pesio-giro-delle-borgate": "data/trail-details/valle-pesio-giro-delle-borgate.js?v=b44d45093da7",
         "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=7bc8803f0fdc",
@@ -771,7 +771,8 @@
         "monferrato-cassinelle-monte-del-ratto": "data/trail-details/monferrato-cassinelle-monte-del-ratto.js?v=2fdf4769490c",
         "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=9de68f95fefe",
         "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=43935483d4b1",
-        "valle-maira-sentiero-dei-ciclamini": "data/trail-details/valle-maira-sentiero-dei-ciclamini.js?v=d988cdcf14b6"
+        "valle-maira-sentiero-dei-ciclamini": "data/trail-details/valle-maira-sentiero-dei-ciclamini.js?v=d988cdcf14b6",
+        "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": "data/trail-details/valsusa-sant-ambrogio-cai-502-sacra-di-san-michele.js?v=36d724e3346a"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -823,8 +824,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 62,
-      "trails": "data/regions/tyrol-trails.js?v=4c521573fcf8",
+      "trailCount": 59,
+      "trails": "data/regions/tyrol-trails.js?v=e63f3403f61c",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -884,10 +885,7 @@
         "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe8b90d2470",
         "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=75a1db915745",
         "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=c02eea5e3c56",
-        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9",
-        "oetztal-stallwiesalm-winter": "data/trail-details/oetztal-stallwiesalm-winter.js?v=f10565499bb4",
-        "oetztal-schoenwieshuette-obergurgl": "data/trail-details/oetztal-schoenwieshuette-obergurgl.js?v=19ebb9524538",
-        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161"
+        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1694,6 +1692,7 @@
     "monferrato-alfiano-natta-colli-pietrosi": "piedmont",
     "roero-sentiero-del-gioco": "piedmont",
     "valle-maira-sentiero-dei-ciclamini": "piedmont",
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1777,9 +1776,6 @@
     "berg-drautal-17-kraeuter-rundweg": "tyrol",
     "osttirol-waldpfad-lavant": "tyrol",
     "osttirol-karlsbader-huette-normalweg": "tyrol",
-    "oetztal-stallwiesalm-winter": "tyrol",
-    "oetztal-schoenwieshuette-obergurgl": "tyrol",
-    "oetztal-kleblealm-soelden": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2714,9 +2710,7 @@
     "valtellina-rifugio-cassana-val-federia": "rifugio-cassana-val-federia-livigno",
     "valtellina-alpe-federia": "alpe-federia-val-federia-livigno",
     "valtellina-troi-da-li-tea": "troi-da-li-tea-livigno",
-    "oetztal-stallwiesalm-winter": "stallwiesalm-winter-walk-soelden",
-    "oetztal-schoenwieshuette-obergurgl": "schoenwieshuette-obergurgl",
-    "oetztal-kleblealm-soelden": "kleblealm-soelden",
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": "sacra-di-san-michele-sant-ambrogio-mulattiera",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3580,9 +3574,7 @@
     "rifugio-cassana-val-federia-livigno": "valtellina-rifugio-cassana-val-federia",
     "alpe-federia-val-federia-livigno": "valtellina-alpe-federia",
     "troi-da-li-tea-livigno": "valtellina-troi-da-li-tea",
-    "stallwiesalm-winter-walk-soelden": "oetztal-stallwiesalm-winter",
-    "schoenwieshuette-obergurgl": "oetztal-schoenwieshuette-obergurgl",
-    "kleblealm-soelden": "oetztal-kleblealm-soelden",
+    "sacra-di-san-michele-sant-ambrogio-mulattiera": "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

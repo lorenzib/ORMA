@@ -51,7 +51,7 @@ describe('editorial trail collections', () => {
     expect(page).not.toContain('id="collectionCountrySelect"');
     expect(page).not.toContain('data-collection-theme');
     expect(page).not.toContain('area-dropdown.js');
-    expect(page).toContain('collections.css?v=20261207-1');
+    expect(page).toContain('collections.css?v=20261208-2');
     expect(page).toContain('match-verdict.js');
     expect(page).not.toContain('Dog essentials');
     expect(controller).toContain('class="coll-lead"');

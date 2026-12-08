@@ -651,12 +651,21 @@ describe('the existing-site verification boundary',()=>{
     // Then 861 and 859 with four Livigno walks from Valtellina Outdoor: the
     // Forcola lakes, the Rifugio Cassana and the Alpe Federia in Val
     // Federia, and the Troi da li Tea above the village.
-    // Then 864 and 862 with three walks from Sölden and Obergurgl in the
+    // Then 862 and 860 with a Piedmont walk on a CAI waymarked path: the
+    // old mule track from Sant’Ambrogio di Torino to the Sacra di San
+    // Michele.
+    // Then 864 and 862 with two valley walks in the Stelvio National Park
+    // from Valtellina Outdoor: the Val Zebrù to the Baite Campo and the Val
+    // di Rezzalo to the plain of San Bernardo.
+    // Then 867 and 865 with three walks from the SAT path register: Passo
+    // Alplaner and Sella di Zoccolo in the Val di Bresimo, and the Rifugio
+    // Paolina and the Hirzelweg from the Passo Costalunga.
+    // Then 870 and 868 with three walks from Sölden and Obergurgl in the
     // Ötztal (the winter forest road to the Stallwiesalm, the stone-pine
     // forest to the Schönwieshütte, and the old alpine path to the
     // Kleblealm).
-    expect(catalogue).toHaveLength(864);
-    expect(currentSiteTrails(catalogue)).toHaveLength(862);
+    expect(catalogue).toHaveLength(870);
+    expect(currentSiteTrails(catalogue)).toHaveLength(868);
   });
 
   test('requires the artwork the public trail page needs',()=>{

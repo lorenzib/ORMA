@@ -13,7 +13,7 @@
   const navigationScript=document.currentScript;
   if(!window.ORMADeviceHandoff&&navigationScript&&navigationScript.src&&!document.querySelector('script[data-orma-device-handoff]')){
     const handoffScript=document.createElement('script');
-    handoffScript.src=new URL('device-handoff.js?v=20260901-1',navigationScript.src).href;
+    handoffScript.src=new URL('device-handoff.js?v=20261208-2',navigationScript.src).href;
     handoffScript.defer=true;
     handoffScript.dataset.ormaDeviceHandoff='true';
     document.head.appendChild(handoffScript);

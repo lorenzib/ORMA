@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-sat-preghena-sella-di-zoccolo",
+  "distanceKm": 5,
+  "ascentM": 515,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1929
+    },
+    {
+      "km": 0.4,
+      "elev": 2027
+    },
+    {
+      "km": 0.8,
+      "elev": 2051
+    },
+    {
+      "km": 1.2,
+      "elev": 2088
+    },
+    {
+      "km": 1.5,
+      "elev": 2124
+    },
+    {
+      "km": 1.9,
+      "elev": 2271
+    },
+    {
+      "km": 2.3,
+      "elev": 2379
+    },
+    {
+      "km": 2.4,
+      "elev": 2415
+    },
+    {
+      "km": 2.6,
+      "elev": 2415
+    },
+    {
+      "km": 3,
+      "elev": 2274
+    },
+    {
+      "km": 3.4,
+      "elev": 2145
+    },
+    {
+      "km": 3.8,
+      "elev": 2112
+    },
+    {
+      "km": 4.2,
+      "elev": 2054
+    },
+    {
+      "km": 4.6,
+      "elev": 2035
+    },
+    {
+      "km": 4.9,
+      "elev": 1948
+    },
+    {
+      "km": 5,
+      "elev": 1929
+    }
+  ]
+}
