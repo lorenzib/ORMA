@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:11:22.987Z",
+  "generatedAt": "2026-12-08T19:33:16.937Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
-      "trails": "data/regions/dolomites-trails.js?v=874fd94b7ece",
+      "trails": "data/regions/dolomites-trails.js?v=ee1b10376d69",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -611,8 +611,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 51,
-      "trails": "data/regions/lombardy-trails.js?v=3b7a1c2264d4",
+      "trailCount": 49,
+      "trails": "data/regions/lombardy-trails.js?v=d85c7c701b8d",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -662,9 +662,7 @@
         "valtellina-lach-da-la-forcola": "data/trail-details/valtellina-lach-da-la-forcola.js?v=939b0fb08aff",
         "valtellina-rifugio-cassana-val-federia": "data/trail-details/valtellina-rifugio-cassana-val-federia.js?v=f39c99c1bf28",
         "valtellina-alpe-federia": "data/trail-details/valtellina-alpe-federia.js?v=6a72532fe417",
-        "valtellina-troi-da-li-tea": "data/trail-details/valtellina-troi-da-li-tea.js?v=3a33da3c9a65",
-        "valtellina-val-zebru-baite-campo": "data/trail-details/valtellina-val-zebru-baite-campo.js?v=401ddafb5978",
-        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=c48f25a35d8c"
+        "valtellina-troi-da-li-tea": "data/trail-details/valtellina-troi-da-li-tea.js?v=3a33da3c9a65"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1615,8 +1613,6 @@
     "valtellina-rifugio-cassana-val-federia": "lombardy",
     "valtellina-alpe-federia": "lombardy",
     "valtellina-troi-da-li-tea": "lombardy",
-    "valtellina-val-zebru-baite-campo": "lombardy",
-    "valtellina-val-di-rezzalo-san-bernardo": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2715,8 +2711,6 @@
     "valtellina-alpe-federia": "alpe-federia-val-federia-livigno",
     "valtellina-troi-da-li-tea": "troi-da-li-tea-livigno",
     "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": "sacra-di-san-michele-sant-ambrogio-mulattiera",
-    "valtellina-val-zebru-baite-campo": "val-zebru-baite-campo-niblogo",
-    "valtellina-val-di-rezzalo-san-bernardo": "val-di-rezzalo-san-bernardo-fontanaccia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3581,8 +3575,6 @@
     "alpe-federia-val-federia-livigno": "valtellina-alpe-federia",
     "troi-da-li-tea-livigno": "valtellina-troi-da-li-tea",
     "sacra-di-san-michele-sant-ambrogio-mulattiera": "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele",
-    "val-zebru-baite-campo-niblogo": "valtellina-val-zebru-baite-campo",
-    "val-di-rezzalo-san-bernardo-fontanaccia": "valtellina-val-di-rezzalo-san-bernardo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

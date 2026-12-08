@@ -787,8 +787,6 @@
     'valtellina-rifugi-porro-e-ventina': "Chiareggio to the Porro and Ventina huts",
     'valtellina-rifugio-cassana-val-federia': "Rifugio Cassana from Val Federia",
     'valtellina-troi-da-li-tea': "Troi da li Tea, the path of the tee above Livigno",
-    'valtellina-val-di-rezzalo-san-bernardo': "Val di Rezzalo to the plain of San Bernardo",
-    'valtellina-val-zebru-baite-campo': "Val Zebrù to the Baite Campo from Niblogo",
     'veneto-anello-del-muccion': "Mucciòn Loop above Valdagno",
     'veneto-archeovia-campetto-cima-marana': "Archeovia Campetto to Cima Marana",
     'veneto-sentiero-dei-roccoli': "Roccoli Path from the Mucciòn",
