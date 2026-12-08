@@ -143,7 +143,11 @@
       }
       return existingBanner;
     }
-    if(document.querySelector('[data-inline-dog-profile],[data-hide-dog-profile-banner]')) return null;
+    // A page with its own dog line keeps it, except where it says the save
+    // banner wins once a guest has named their dog (Trails, owner 7 Dec).
+    if(document.querySelector('[data-hide-dog-profile-banner]')) return null;
+    const inline = document.querySelector('[data-inline-dog-profile]');
+    if(inline && !(inline.hasAttribute('data-save-banner-when-pending') && pendingDogProfile() && !authSummary())) return null;
     const homepageGuestBanner = document.querySelector('.hp-guestbar--homepage');
 
     const banner = document.createElement('section');
@@ -178,7 +182,10 @@
     });
     inner.append(copyBlock, profile);
     banner.appendChild(inner);
-    if(personalisedHomepageHeader) personalisedHomepageHeader.parentNode.insertBefore(banner, personalisedHomepageHeader.nextSibling);
+    // A guest with a named dog sees the guest homepage, not the member one
+    // the personalised header belongs to: the banner goes under the top bar.
+    const guestWithDog = !!pendingDogProfile() && !authSummary();
+    if(personalisedHomepageHeader && !guestWithDog) personalisedHomepageHeader.parentNode.insertBefore(banner, personalisedHomepageHeader.nextSibling);
     else if(topnav) topnav.parentNode.insertBefore(banner, topnav.nextSibling);
     else document.body.insertBefore(banner, document.body.firstChild);
 
@@ -207,7 +214,9 @@
       // The guest homepage already ships the exact prompt and its button
       // opens the in-place wizard. Keep this shared copy ready but hidden
       // until that same page becomes a signed-in/no-dog experience.
-      banner.hidden = hasDogProfile(current) || (!!homepageGuestBanner && !member);
+      // A guest who named their dog is asked to save it on the homepage too
+      // (owner, 7 Dec 2026); without a dog, the homepage's own bar asks.
+      banner.hidden = hasDogProfile(current) || (!!homepageGuestBanner && !member && !pending);
     }
     sync();
     window.addEventListener('dolopaws-i18n-ready', () => sync(), { once:true });

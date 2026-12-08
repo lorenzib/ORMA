@@ -6569,6 +6569,86 @@
       "quote": "Sentiero 151: Avolasio (Vedeseta) - Piani di Artavaggio · Zona Val Taleggio · Difficoltà E: Escursionistico · Tempi Andata 2:30 Ritorno 1:50 · Dislivelli Salita ca. 600 m Discesa ca. 0 m · Lunghezza circa 7700 metri",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T15:00:00.000Z"
+    },
+    "osttirol-waldpfad-lavant": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/waldpfad-lavant",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Waldpfad Lavant",
+      "quote": "Leicht · Gehzeit 1:00 h · Distanz 3,5 km · Aufstieg 65 hm · Abstieg 65 hm · “Der Waldpfad Lavant startet im Ortsteil Wacht der Gemeinde Lavant und führt zuerst über einen breiten Schotterweg, dann weiter über einen etwas schmäleren, aber leicht begehbaren Steig zum Frauenbach Wasserfall.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "url": "https://caibergamo.it/geoportale/sentieri/238",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000)",
+      "quote": "Sentiero 238: Colle di Zambla – La Santella – Cascine Sinelli – Baita Camplano – (Rif. Capanna 2000) · Zona Val Serina · Difficoltà E: Escursionistico · Esposizione Sud-ovest · Periodo consigliato aprile-ottobre · Tempi Andata 2:10 Ritorno 1:30 · Dislivelli Salita ca. 600 m Discesa ca. 0 m · Quota minima circa 1238 m · Lunghezza circa 6500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "osttirol-karlsbader-huette-normalweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/dolomiten-karlsbaderhuette-ueber-normalweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Dolomiten - Karlsbaderhütte über Normalweg",
+      "quote": "Mittel · Trittsicherheit erforderlich · Gehzeit 4:30 h (Aufstieg 2:30 h, Abstieg 2:00 h) · Distanz 4,4 km · Aufstieg 640 hm · Beste Jahreszeit Mai–September",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "url": "https://www.rifugiovenezia.it/come-arrivare/",
+      "publisher": "Rifugio Venezia – Alba Maria De Luca, the hut of the CAI Venezia section (rifugiovenezia.it)",
+      "name": "Zoppè – Località Sagui → Rifugio Venezia-De Luca al Pelmo",
+      "quote": "Da Saguì (Zoppè di Cadore) – 1.460 m · Si segue il sentiero 471 fino al Passo di Rutòrto · Segnavia CAI n. 471 · Tempo 1:45 – 2 ore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "url": "https://venetoaroundme.regione.veneto.it/en/node/105021",
+      "publisher": "Regione del Veneto, Veneto Around Me (the regional tourism portal)",
+      "name": "Rifugio Capanna Trieste → Rifugio Vazzoler",
+      "quote": "Capanna Trieste (a place that can be reached by car on an asphalted road with ample free parking), about 1,30 – 2,00 hours on strada silvopastorale s. 555 (Val Corpassa, La Mussaia)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T18:00:00.000Z"
+    },
+    "imagna-la-passata-brumano": {
+      "url": "https://caibergamo.it/geoportale/sentieri/576",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 576: Brumano - Passo La Porta - La Passata",
+      "quote": "Sentiero 576: Brumano - Passo La Porta - La Passata · Zona Valle Imagna · Difficoltà E: Escursionistico · Tempi Andata 1:20 Ritorno 1:00 · Dislivelli Salita ca. 520 m Discesa ca. 195 m · Lunghezza circa 3750 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "url": "https://caibergamo.it/geoportale/sentieri/584",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 584: Strozza - Roccoli della Passata",
+      "quote": "Sentiero 584: Strozza - Roccoli della Passata · Zona Valle Imagna · Difficoltà E: Escursionistico · Tempi Andata 1:40 Ritorno 1:00 · Dislivelli Salita ca. 490 m Discesa ca. 120 m · Lunghezza circa 2400 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "url": "https://caibergamo.it/geoportale/sentieri/607",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma",
+      "quote": "Sentiero 607: S. Ambrogio (Cenate Sopra) - S. Maria del Misma · Zona Val Cavallina · Difficoltà E: Escursionistico · Tempi Andata 1:10 Ritorno 1:00 · Dislivelli Salita ca. 500 m Discesa ca. 80 m · Lunghezza circa 2300 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T21:00:00.000Z"
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "url": "https://www.outdooractive.com/it/route/805170044/",
+      "publisher": "Dolomiti Superski, the Dolomites lift and tourism consortium, tour “Pecol – Lago e Rifugio Coldai” (published on outdooractive.com and dolomitisuperski.com)",
+      "name": "Pecol Vecchio → Rifugio Coldai",
+      "quote": "strada sterrata che sale da Palafavera in direzione di Casera Pioda (segnavia n.556) · Sulla destra della casera (mt. 1.816) si imbocca il sentiero che salendo a tornanti porta al Rifugio Coldai (mt.2.132)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi3ce92b86e6bd739358ced3c0691c1070.rifugio-fonda-savio.dobbiaco-vecchia",
+      "publisher": "IDM Südtirol – Alto Adige, the official South Tyrol tourism site (suedtirol.info), page “Rifugio Fonda Savio”",
+      "name": "Pian dei Spiriti (Misurina) → Rifugio Fonda Savio",
+      "quote": "Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-07T20:00:00.000Z"
     }
   }
 }

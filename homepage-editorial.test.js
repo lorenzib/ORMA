@@ -67,7 +67,7 @@ describe('guest homepage editorial structure', () => {
 
     // 3 Dec redesign: the wide guest band became one line beside the title.
     expect(browse).not.toContain('hp-guestbar--compact');
-    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile>');
+    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending>');
     expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
     expect(browse).toContain('href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a>');
     expect(browse).not.toContain('hp-guestbar--homepage');

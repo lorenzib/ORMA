@@ -633,8 +633,23 @@ describe('the existing-site verification boundary',()=>{
     // Then 847 and 845 with three walks from the CAI Bergamo path register:
     // the Lago Moro from Foppolo, Monte Molinasco from San Pellegrino Terme
     // and the Piani di Artavaggio from Avolasio.
-    expect(catalogue).toHaveLength(847);
-    expect(currentSiteTrails(catalogue)).toHaveLength(845);
+    // Then 848 and 846 with a forest round from Lavant to the Frauenbach
+    // waterfall at the eastern foot of the Lienz Dolomites.
+    // Then 849 and 847 with one more Orobie walk from the CAI Bergamo path
+    // register: the Baita Camplano from the Colle di Zambla.
+    // Then 850 and 848 with the Karlsbader Hütte from the Dolomitenhütte,
+    // in the heart of the Lienz Dolomites.
+    // Then 852 and 850 with two Belluno Dolomites walks on CAI waymarked
+    // paths: the Rifugio Venezia under the Pelmo from Zoppè di Cadore and
+    // the Rifugio Vazzoler in the Val Corpassa.
+    // Then 855 and 853 with three walks in the Bergamo Prealps from the CAI
+    // Bergamo path register: La Passata from Brumano, the Roccoli della
+    // Passata from Strozza and Santa Maria del Misma from Sant’Ambrogio.
+    // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
+    // paths: the Rifugio Coldai under the Civetta from Pecol and the
+    // Rifugio Fonda Savio in the Cadini di Misurina.
+    expect(catalogue).toHaveLength(857);
+    expect(currentSiteTrails(catalogue)).toHaveLength(855);
   });
 
   test('requires the artwork the public trail page needs',()=>{

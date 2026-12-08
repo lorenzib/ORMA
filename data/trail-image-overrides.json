@@ -1346,6 +1346,23 @@
       }
     },
     {
+      "id": "cadore-zoppe-cai-471-rifugio-venezia",
+      "approvedReviewId": "commons-cadore-zoppe-cai-471-rifugio-venezia-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zoppe-rifugio-venezia-pelmo.jpg",
+        "heroImage": "images/trails/zoppe-rifugio-venezia-pelmo.jpg",
+        "imageAlt": "A small mountain hut with a dark roof and solar panels on a grassy knoll among dwarf pines and golden larches, with jagged pale grey peaks behind under a deep blue sky",
+        "imageCredit": "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line)",
+        "imageCreditText": "The Rifugio Venezia, where the walk turns back (photo of the hut, a named point on the line) by 2015 Michael 2015",
+        "imageCreator": "2015 Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Venezia,_1946_m_und_Cristallogruppe.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "camonica-rifugio-bozzi",
       "approvedReviewId": "commons-camonica-rifugio-bozzi-on-route",
       "approvedAt": "2026-11-23T12:00:00.000Z",
@@ -1665,6 +1682,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castel_Belasi_by_drone_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "cavallina-santa-maria-del-misma-cenate-sopra",
+      "approvedReviewId": "commons-cavallina-santa-maria-del-misma-cenate-sopra-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cavallina-santa-maria-del-misma.jpg",
+        "heroImage": "images/trails/cavallina-santa-maria-del-misma.jpg",
+        "imageAlt": "The plain stone front of a small old church with an arched wooden door and a round window above it, on a paved terrace shaded by leafy branches, with wooded slopes behind",
+        "imageCredit": "The sanctuary of Santa Maria del Misma, where the walk turns back",
+        "imageCreditText": "The sanctuary of Santa Maria del Misma, where the walk turns back by Luigi Chiesa",
+        "imageCreator": "Luigi Chiesa",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Misma.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4440,6 +4474,40 @@
       }
     },
     {
+      "id": "imagna-la-passata-brumano",
+      "approvedReviewId": "commons-imagna-la-passata-brumano-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/imagna-brumano-meadow-old-tree.jpg",
+        "heroImage": "images/trails/imagna-brumano-meadow-old-tree.jpg",
+        "imageAlt": "A broad, tall tree with dense green foliage standing at the edge of a mown green meadow under a clear blue sky, with a pale rocky ridge just visible behind",
+        "imageCredit": "A large old tree in the meadows above Brumano, on path 576",
+        "imageCreditText": "A large old tree in the meadows above Brumano, on path 576 by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210815-valsecca_rota_explo-035.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "imagna-roccoli-della-passata-strozza",
+      "approvedReviewId": "commons-imagna-roccoli-della-passata-strozza-on-route",
+      "approvedAt": "2026-12-07T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/imagna-strozza-ponte-del-chito.jpg",
+        "heroImage": "images/trails/imagna-strozza-ponte-del-chito.jpg",
+        "imageAlt": "A narrow stone canal bridge with a rust-red steel gateway and high mesh railings, reached by a path with a wooden fence through thick green bushes, with wooded hills behind under a blue sky with white clouds",
+        "imageCredit": "The Ponte del Chitò at Strozza, which the walk crosses at the start",
+        "imageCreditText": "The Ponte del Chitò at Strozza, which the walk crosses at the start by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210808-explo_strozza-145.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "interlaken-axalp-woodcarvers-trail",
       "approvedReviewId": "commons-interlaken-axalp-woodcarvers-trail-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",
@@ -6411,6 +6479,23 @@
       }
     },
     {
+      "id": "misurina-cai-115-rifugio-fonda-savio",
+      "approvedReviewId": "commons-misurina-cai-115-rifugio-fonda-savio-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "heroImage": "images/trails/misurina-rifugio-fonda-savio.jpg",
+        "imageAlt": "A white stone mountain hut with a red roof and blue and white shutters on a terrace above pale limestone scree, with an Italian flag on a pole and grey rock peaks behind under a blue sky with white clouds",
+        "imageCredit": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line)",
+        "imageCreditText": "The Rifugio Fonda Savio, where the walk turns back (photo of the hut, a named point on the line) by Coronium",
+        "imageCreator": "Coronium",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:FondaSavioHuette_20150718.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "monferrato-alfiano-natta-colli-pietrosi",
       "approvedReviewId": "commons-monferrato-alfiano-natta-colli-pietrosi-on-route",
       "approvedAt": "2026-12-02T18:00:00.000Z",
@@ -6577,6 +6662,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passo_di_Giau.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-baita-camplano-colle-zambla",
+      "approvedReviewId": "commons-orobie-baita-camplano-colle-zambla-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "heroImage": "images/trails/orobie-alpe-zambla-woodland-path.jpg",
+        "imageAlt": "A stony path with flat slabs of rock climbing through a bright green beech wood, with a small wooden sign reading Alpe Zambla on a post in the middle",
+        "imageCredit": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla",
+        "imageCreditText": "The woodland path above the Colle di Zambla, with the wooden sign for the Alpe Zambla by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240903-capanna2k_zambla-044.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9274,6 +9376,23 @@
       }
     },
     {
+      "id": "osttirol-karlsbader-huette-normalweg",
+      "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-karlsbader-laserz.jpg",
+        "heroImage": "images/trails/lienz-karlsbader-laserz.jpg",
+        "imageAlt": "A gravel track running past a small wooden shelter and a boulder, below long grey scree slopes and jagged limestone peaks, with a few larches in the foreground",
+        "imageCredit": "The hut track below the Laserz peaks, near the Karlsbader Hütte",
+        "imageCreditText": "The hut track below the Laserz peaks, near the Karlsbader Hütte by Ирина Шатова",
+        "imageCreator": "Ирина Шатова",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Little_hut_near_Karlsbader_H%C3%BCtte_in_Lienzer_Dolomits.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-kinder-naturerlebnispfad-kals-ag",
       "approvedReviewId": "commons-osttirol-kinder-naturerlebnispfad-kals-ag-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -9423,6 +9542,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2019_Osttirol_1201_Tristacher_See.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-waldpfad-lavant",
+      "approvedReviewId": "commons-osttirol-waldpfad-lavant-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "heroImage": "images/trails/lienz-frauenbach-wasserfall.jpg",
+        "imageAlt": "A thin waterfall dropping into a small turquoise pool between smooth, water-worn grey limestone walls",
+        "imageCredit": "The Frauenbach waterfall from the viewing platform",
+        "imageCreditText": "The Frauenbach waterfall from the viewing platform by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frauenbach_Wasserfall-04.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9627,6 +9763,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=527744374907161",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "pecol-cai-556-rifugio-coldai",
+      "approvedReviewId": "commons-pecol-cai-556-rifugio-coldai-on-route",
+      "approvedAt": "2026-12-07T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pecol-rifugio-coldai.jpg",
+        "heroImage": "images/trails/pecol-rifugio-coldai.jpg",
+        "imageAlt": "A white mountain hut with dark wooden shutters and wooden outbuildings beside a pale limestone crag, a gravel path leading to it across green grass, and the huge layered rock wall of the Pelmo behind under a clear blue sky",
+        "imageCredit": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind",
+        "imageCreditText": "The Rifugio Coldai, where the walk turns back, with the Pelmo behind by kallerna",
+        "imageCreator": "kallerna",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Adolfo_Sonino_al_Coldai.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -12143,6 +12296,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Malga_Caldenave_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-corpassa-cai-555-rifugio-vazzoler",
+      "approvedReviewId": "commons-val-corpassa-cai-555-rifugio-vazzoler-on-route",
+      "approvedAt": "2026-12-07T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-corpassa-rifugio-vazzoler.jpg",
+        "heroImage": "images/trails/val-corpassa-rifugio-vazzoler.jpg",
+        "imageAlt": "A large stone mountain hut with red shutters, a wooden balcony and flowers by the door, its sign reading CAI Sez. di Conegliano Rifugio Mario Vazzoler, with larches behind",
+        "imageCredit": "The Rifugio Vazzoler, where the walk turns back",
+        "imageCreditText": "The Rifugio Vazzoler, where the walk turns back by Hans Braam",
+        "imageCreator": "Hans Braam",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Vazzoler,_32027_Taibon_Agordino,_Province_of_Belluno,_Italy.jpg",
         "imageSourceType": "licensed-source"
       }
     },
