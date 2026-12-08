@@ -351,6 +351,11 @@
       "noSunShare": 0,
       "points": 8
     },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "camonica-rifugio-bozzi": {
       "hours": 4.8,
       "noSunShare": 0,
@@ -1671,6 +1676,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "hours": 3.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "monferrato-alfiano-natta-colli-pietrosi": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -2591,6 +2601,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "pecol-cai-556-rifugio-coldai": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "peio-fontanino-malga-palu": {
       "hours": 0,
       "noSunShare": 0.9,
@@ -3259,6 +3274,11 @@
     "val-campelle-rifugio-caldenave": {
       "hours": 0.8,
       "noSunShare": 0.4,
+      "points": 20
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "hours": 4.3,
+      "noSunShare": 0,
       "points": 20
     },
     "val-genova-nardis-lares": {

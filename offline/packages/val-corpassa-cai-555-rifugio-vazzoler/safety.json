@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-corpassa-cai-555-rifugio-vazzoler",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 593,
+    "highestPointM": 1711,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.344121,
+    "lng": 12.031634,
+    "label": "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3524411,
+      "lng": 12.0425794,
+      "label": "Sàs de la Despénsa",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3535813,
+      "lng": 12.0410821,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3539754,
+      "lng": 12.0309266,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The gravel track is the hut’s service road: keep your dog close when a vehicle passes.",
+    "The track is steady but steep in places, about 600 m of climb: take it slowly on warm days and give your dog water.",
+    "The huts are open in summer only (usually from June to September): check before you go if you plan to eat there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa": "Rifugio Vazzoler dalla Capanna Trieste in Val Corpassa",
+    "The Rifugio Capanna Trieste at the end of the Val Corpassa road above Listolade, where CAI path 555 starts": "Il Rifugio Capanna Trieste alla fine della strada della Val Corpassa sopra Listolade, dove parte il sentiero CAI 555",
+    "The gravel track is the hut’s service road: keep your dog close when a vehicle passes.": "La strada sterrata è la strada di servizio del rifugio: tieni il cane vicino quando passa un veicolo.",
+    "The track is steady but steep in places, about 600 m of climb: take it slowly on warm days and give your dog water.": "La strada è regolare ma ripida in alcuni tratti, circa 600 m di salita: vai piano nelle giornate calde e dai acqua al cane.",
+    "The huts are open in summer only (usually from June to September): check before you go if you plan to eat there.": "I rifugi sono aperti solo d’estate (di solito da giugno a settembre): controlla prima di partire se pensi di mangiare lì."
+  }
+}
