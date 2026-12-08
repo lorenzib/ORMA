@@ -13,17 +13,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
 <style>
-  .jn-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px;}
-  .jn-stat{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;padding:14px 16px;}
-  .jn-stat b{display:block;font:700 22px/1.1 'Bricolage Grotesque',sans-serif;color:var(--ink);}
-  .jn-stat span{font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;font-weight:700;}
-  .jn-tabs{display:inline-flex;background:var(--card);border:1px solid var(--paper-line);border-radius:999px;padding:3px;}
-  .jn-tabs button{border:none;background:none;padding:7px 16px;border-radius:999px;font:600 12.5px 'Inter',sans-serif;color:var(--ink-soft);cursor:pointer;}
-  .jn-tabs button.active{background:var(--ink);color:#fff;}
+  /* Totals are facts, not buttons: they sit on the cream page inside one
+     thin outline (7 Dec 2026). White is kept for what can be tapped. */
+  .jn-stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--paper-line);border-radius:16px;}
+  .jn-stats:empty{display:none;}
+  .jn-stat{padding:16px 18px;border-left:1px solid var(--paper-line);}
+  .jn-stat:first-child{border-left:0;}
+  .jn-stat b{display:block;font:700 22px/1.15 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .jn-stat span{font-size:14px;color:var(--ink-soft);}
+  .jn-tabs{display:inline-flex;gap:8px;}
+  .jn-first{padding:8px 0 0;max-width:520px;}
+  .jn-first[hidden]{display:none;}
+  .jn-first__icon{display:block;margin-bottom:12px;line-height:0;}
+  .jn-first__icon .orma-icon{width:56px;height:56px;}
+  .jn-first h2{margin:0 0 8px;font-size:var(--text-section);}
+  .jn-first p{margin:0;color:var(--ink-soft);font-size:16px;line-height:1.5;}
+  .jn-first__actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+  .jn-first__actions .btn--secondary{background:#fff;border-color:var(--paper-line);color:var(--ink);}
+  .jn-first__later{margin-top:28px!important;padding-top:18px;border-top:1px solid var(--paper-line);font-size:14px!important;}
+  .jn-none{margin:4px 0 0;color:var(--ink-soft);font-size:16px;}
+  .jn-none[hidden]{display:none;}
+  .jn-walks-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:32px 0 14px;}
+  .jn-walks-bar[hidden]{display:none;}
+  .jn-walks-bar h2{font-size:var(--text-section);margin:0;}
   /* Timeline rows: date gutter outside the card (design WalkJournalScreen) */
-  .jn-cond{background:var(--sage-dim);color:var(--ink);border-radius:999px;padding:3px 10px;font-weight:600;font-size:11px;}
+  .jn-cond{color:var(--ink-soft);font-size:14px;}
   .jn-stars{color:#C99038;letter-spacing:1px;font-size:13px;}
   .jn-again{margin-left:auto;color:var(--accent);font-weight:700;text-decoration:none;font-size:12px;}
   .jn-overlay{position:fixed;inset:0;background:rgba(31,40,33,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:80;}
@@ -128,7 +144,7 @@
   .jn-private-chip:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--brand-green,#66997A);}
   .jn-stats{margin-top:6px;}
   /* SOCIAL-05: the dog passport, stamped only by walks the GPS proved. */
-  .jp{margin-top:22px;padding:18px 18px 16px;background:var(--card);border:1px solid var(--paper-line);border-radius:18px;}
+  .jp{margin-top:22px;padding:18px 18px 16px;border:1px solid var(--paper-line);border-radius:16px;}
   .jp[hidden]{display:none;}
   .jp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
   .jp-head-actions{display:flex;align-items:center;gap:8px;}
@@ -206,31 +222,36 @@
   .jp-of{color:var(--ink-soft);white-space:nowrap;}
   .jp-bar{display:block;height:6px;border-radius:3px;background:#E7ECE3;overflow:hidden;}
   .jp-bar i{display:block;height:100%;background:var(--brand-green,#66997A);border-radius:3px;}
-  .jp-miles{display:flex;flex-wrap:wrap;gap:6px;}
-  .jp-mile{padding:4px 11px;border-radius:999px;background:#F1EFE8;color:var(--ink-soft);font:600 12px/1.4 'Inter',sans-serif;}
-  .jp-mile.is-done{background:#E4EFDF;color:#2F5B3A;}
+  /* Milestones are a plain list with ticks: nothing here can be tapped. */
+  .jp-miles{display:flex;flex-wrap:wrap;gap:6px 22px;}
+  .jp-mile{color:var(--ink-soft);font:400 14px/1.5 'Inter',sans-serif;}
+  .jp-mile.is-done{color:#2F5B3A;font-weight:600;}
   .jp-rule{margin:16px 0 0;font-size:12px;line-height:1.5;color:var(--ink-soft);}
-  .jn-walk{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start;padding:14px;background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
-  .jn-thumb{position:relative;display:grid;place-items:center;width:112px;height:88px;padding:0;overflow:hidden;border:1px dashed #B9C4B6;border-radius:12px;background:#EDF1E9;color:var(--accent);cursor:pointer;}
-  .jn-thumb.has-photo{border-style:solid;border-color:var(--paper-line);}
+  /* One white row per walk: the row opens to show the notes and what you
+     can do with the walk. */
+  .jn-walk{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
+  .jn-row{display:grid;grid-template-columns:88px minmax(0,1fr) 24px;gap:14px;align-items:center;width:100%;padding:12px 14px 12px 12px;border:0;border-radius:16px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;}
+  .jn-row:hover .jn-walk-name{text-decoration:underline;}
+  .jn-row:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .jn-row__go{display:grid;place-items:center;color:var(--ink-soft);transition:transform .15s ease;}
+  .jn-row[aria-expanded="true"] .jn-row__go{transform:rotate(90deg);}
+  .jn-thumb{position:relative;display:grid;place-items:center;width:88px;height:68px;overflow:hidden;border-radius:10px;background:#EDF1E9;color:var(--accent);}
   .jn-thumb img{width:100%;height:100%;object-fit:cover;}
   .jn-thumb svg{width:100%;height:100%;}
-  .jn-thumb-empty{font:400 28px/1 'Inter',sans-serif;}
-  .jn-thumb:hover{border-color:var(--accent);}
-  .jn-thumb:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
-  .jn-walk-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;}
-  .jn-walk h3{margin:0;font-size:16px;}
-  .jn-walk .meta{font-size:12px;color:var(--ink-soft);margin-top:3px;}
-  .jn-walk .note{font-size:13px;color:var(--ink);line-height:1.55;margin:8px 0 0;font-style:italic;}
-  .jn-walk .row2{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:12px;}
-  .jn-need{flex:none;border:0;border-radius:999px;padding:4px 10px;background:#F7EEDC;color:#6E4E14;font:700 11.5px 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
-  .jn-need:hover{background:#F1E2C3;}
-  .jn-gap{margin:6px 0 0;padding-left:9px;border-left:2px solid rgba(196,101,47,.7);color:var(--ink-soft);font:500 11.5px/1.45 'Inter',sans-serif;}
-  .jn-walk-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;}
-  .jn-walk-chips span{padding:3px 9px;border-radius:999px;background:#EEF3EC;color:#2C5C34;font:600 11.5px 'Inter',sans-serif;}
+  .jn-thumb-empty{line-height:0;color:#8A978D;}
+  .jn-walk-name{display:block;font:700 var(--text-card)/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .jn-walk .meta{display:block;font-size:14px;color:var(--ink-soft);margin-top:3px;}
+  .jn-more{padding:0 14px 14px 114px;}
+  .jn-more[hidden]{display:none;}
+  .jn-walk .note{font-size:16px;color:var(--ink);line-height:1.5;margin:0 0 10px;font-style:italic;}
+  .jn-walk .row2{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px;font-size:14px;}
+  .jn-gap{margin:0 0 10px;padding-left:9px;border-left:2px solid rgba(196,101,47,.7);color:var(--ink-soft);font:400 14px/1.45 'Inter',sans-serif;}
+  .jn-walk-chips{display:flex;gap:4px 16px;flex-wrap:wrap;margin:0 0 10px;color:#2C5C34;font:600 14px 'Inter',sans-serif;}
   .jn-faces{display:inline-flex;padding-left:6px;}
-  .jn-face{display:inline-grid;place-items:center;width:24px;height:24px;margin-left:-6px;border:2px solid var(--card);border-radius:50%;background:#DCE8E2;color:#24462E;font:800 10px 'Inter',sans-serif;}
-  .jn-actions{display:inline-flex;gap:12px;flex-wrap:wrap;margin-left:auto;}
+  .jn-face{display:inline-grid;place-items:center;width:26px;height:26px;margin-left:-6px;border:2px solid var(--card);border-radius:50%;background:#DCE8E2;color:#24462E;font:800 10px 'Inter',sans-serif;}
+  .jn-actions{display:flex;gap:8px;flex-wrap:wrap;}
+  .jn-actions .btn{background:#fff;border-color:var(--paper-line);color:var(--ink);text-decoration:none;}
+  .jn-actions .btn:hover{border-color:var(--ink);}
   .jn-after-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;}
   .jn-after-head h2{margin:2px 0 0;font-size:20px;}
   .jn-after-saved{margin:0;color:#2C5C34;font:800 12.5px 'Inter',sans-serif;}
@@ -250,9 +271,13 @@
   .jn-with-add{display:flex;gap:8px;margin-top:10px;}
   .jn-with-add input{flex:1;min-width:0;}
   @media(max-width:520px){
-    .jn-walk{grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px;}
-    .jn-thumb{width:76px;height:64px;}
-    .jn-actions{margin-left:0;}
+    .jn-row{grid-template-columns:72px minmax(0,1fr) 20px;gap:12px;}
+    .jn-thumb{width:72px;height:60px;}
+    .jn-more{padding-left:14px;}
+    .jn-stats{grid-template-columns:1fr 1fr;}
+    .jn-stat:nth-child(odd){border-left:0;}
+    .jn-stat:nth-child(n+3){border-top:1px solid var(--paper-line);}
+    .jn-first__actions .btn{width:100%;}
   }
 </style>
 </head>
@@ -269,46 +294,47 @@
   </div>
 </div>
 
-<header class="section-page-head section-page-head--actions browse-canvas-head">
+<header class="section-page-head section-page-head--actions page-narrow">
   <div class="section-page-head__copy">
     <h1 id="jnTitle" data-i18n="journal.title">My walks</h1>
-    <p id="jnSub" class="section-page-subtitle" data-i18n="journal.subtitle">Keep the route, the conditions and the moments worth remembering, all in one place.</p>
+    <p id="jnSub" class="section-page-subtitle" data-i18n="journal.subtitle">Every walk you and your dog do, kept in one private place.</p>
   </div>
-  <button type="button" id="jnLogBtn" class="auth-submit" style="width:auto;padding:11px 20px;" data-i18n="journal.log">+ Add a past walk</button>
+  <button type="button" id="jnLogBtn" class="btn btn--primary" data-i18n="journal.log">Add a past walk</button>
 </header>
 
-<div class="wrap section-page-wrap browse-canvas-wrap">
+<div class="wrap section-page-wrap page-narrow">
+ <div class="jn-page">
   <div class="jn-stats" id="jnStats"></div>
-  <section class="jp" id="jnPassport" aria-labelledby="jnPassportTitle" hidden></section>
 
-  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 14px;">
-    <div class="jn-walks-head">
-      <h2 style="font-size:19px;margin:0;" data-i18n="journal.walks">Walks</h2>
-      <span class="jn-private-chip" data-i18n="journal.tale.private">Private, saved to your account</span>
-    </div>
+  <div class="jn-walks-bar" id="jnWalksBar" hidden>
+    <h2 data-i18n="journal.walks">Walks</h2>
     <div class="jn-tabs" id="jnTabs">
-      <button type="button" data-f="all" class="active" data-i18n="journal.allTime">All time</button>
-      <button type="button" data-f="month" data-i18n="journal.thisMonth">This month</button>
+      <button type="button" class="chip is-on" data-f="all" aria-pressed="true" data-i18n="journal.allTime">All time</button>
+      <button type="button" class="chip" data-f="month" aria-pressed="false" data-i18n="journal.thisMonth">This month</button>
     </div>
   </div>
 
   <div id="jnTimeline" style="display:flex;flex-direction:column;gap:12px;"></div>
-  <div id="jnEmpty" class="empty-state" hidden>
-    <div class="empty-state__icon" aria-hidden="true"><span data-dp-icon="dog" data-dp-icon-size="20"></span></div>
-    <p class="empty-state__title" data-i18n="journal.empty.title">No walks logged yet</p>
-    <p class="empty-state__copy" id="jnEmptyCopy" data-i18n="journal.empty.copy">Once your dog has been out, add the walk here or record it live with Record a walk, and it'll show up in this list.</p>
-    <div class="empty-state__actions">
-      <button type="button" id="jnEmptyLogBtn" class="empty-state__action" data-i18n="journal.log">+ Add a past walk</button>
-      <button type="button" id="jnEmptyLiveBtn" class="fav-btn" data-i18n="journal.trackLive">Record it live instead</button>
+  <p id="jnNone" class="jn-none" hidden data-i18n="journal.noneThisMonth">No walks this month yet.</p>
+  <section class="jp" id="jnPassport" aria-labelledby="jnPassportTitle" hidden></section>
+  <div id="jnEmpty" class="jn-first" hidden>
+    <span class="jn-first__icon" data-orma-icon="print:dog" aria-hidden="true"></span>
+    <h2 data-i18n="journal.empty.title">No walks yet</h2>
+    <p id="jnEmptyCopy" data-i18n="journal.empty.copy">Record your next walk as you go, or add one you have already done.</p>
+    <div class="jn-first__actions">
+      <button type="button" id="jnEmptyLiveBtn" class="btn btn--primary" data-i18n="journal.trackLive">Record a walk</button>
+      <button type="button" id="jnEmptyLogBtn" class="btn btn--secondary" data-i18n="journal.log">Add a past walk</button>
     </div>
+    <p class="jn-first__later" id="jnEmptyLater" data-i18n="journal.empty.later">After the first walk, your dog’s totals, pawprints and milestones appear here.</p>
   </div>
-  <div id="jnLoggedOut" class="empty-state" hidden>
-    <div class="empty-state__icon" aria-hidden="true"><span data-dp-icon="dog" data-dp-icon-size="22"></span></div>
-    <p class="empty-state__title" data-i18n="journal.signedOut.title">Keep your walks together</p>
+  <div id="jnLoggedOut" class="jn-first" hidden>
+    <span class="jn-first__icon" data-orma-icon="print:dog" aria-hidden="true"></span>
+    <h2 class="empty-state__title" data-i18n="journal.signedOut.title">Keep your walks together</h2>
     <p class="empty-state__copy" data-i18n="journal.signedOut.copy">Log in to build a private journal of the trails you and your dog have walked.</p>
-    <div class="empty-state__actions"><button type="button" id="jnLoginBtn" class="empty-state__action" data-i18n="journal.signedOut.action">Log in</button></div>
+    <div class="jn-first__actions"><button type="button" id="jnLoginBtn" class="btn btn--primary" data-i18n="journal.signedOut.action">Log in</button></div>
   </div>
-  <p id="jnStorageNote" style="margin-top:18px;font-size:11.5px;color:var(--ink-soft);" hidden data-i18n="journal.storage">Journal entries are saved to your ORMA account and kept on this device, so they follow you to another phone.</p>
+  <p id="jnStorageNote" style="margin-top:22px;font-size:14px;color:var(--ink-soft);" hidden data-i18n="journal.storage">Journal entries are saved to your ORMA account and kept on this device, so they follow you to another phone.</p>
+ </div>
 </div>
 
 <!-- Log a walk modal -->
@@ -575,10 +601,11 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261204-1"></script>
-<script src="i18n.js?v=20261205-3"></script>
+<script src="i18n.js?v=20261207-2"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
+<script src="orma-icons.js?v=20261204-1"></script>
 <script src="auth-ui.js?v=20261203-31" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
@@ -904,6 +931,8 @@ document.addEventListener('DOMContentLoaded', function(){
     var outdoors = minutes >= 60
       ? translate('journal.stats.hoursValue', '{h} h', { h: Math.round(minutes / 6) / 10 })
       : translate('journal.stats.minutesValue', '{m} min', { m: minutes });
+    // Nothing to count before the first walk: the page shows one message.
+    if(!all.length){ el.innerHTML = ''; return; }
     el.innerHTML =
       '<div class="jn-stat"><b>' + all.length + '</b><span>' + esc(window.t('journal.stats.walks')) + '</span></div>' +
       '<div class="jn-stat"><b>' + num(Math.round(totalKm * 10) / 10) + ' km</b><span>' + esc(window.t('journal.stats.distance')) + '</span></div>' +
@@ -920,6 +949,11 @@ document.addEventListener('DOMContentLoaded', function(){
     return '<span class="jn-photos">' + icon + count + (e.shareToTrail ? ' · ' + esc(window.t('journal.onTrailPage')) : '') + '</span>';
   }
 
+  function ormaIcon(name, size){
+    var svg = window.ORMAIcons && typeof window.ORMAIcons.html === 'function' ? window.ORMAIcons.html(name) : '';
+    return svg ? svg.replace('<svg ', '<svg style="width:' + size + 'px;height:' + size + 'px" ') : '';
+  }
+
   function initials(name){
     return String(name || '').trim().split(/\s+/).slice(0, 2).map(function(part){ return part.charAt(0).toUpperCase(); }).join('');
   }
@@ -929,7 +963,11 @@ document.addEventListener('DOMContentLoaded', function(){
   function renderTimeline(){
     var list = state.filter === 'month' ? state.entries.filter(function(e){ return thisMonth(e.date); }) : state.entries;
     var box = document.getElementById('jnTimeline');
-    document.getElementById('jnEmpty').hidden = list.length > 0;
+    var none = !state.entries.length;
+    document.getElementById('jnEmpty').hidden = !none;
+    document.getElementById('jnWalksBar').hidden = none;
+    document.getElementById('jnLogBtn').style.display = none ? 'none' : '';
+    document.getElementById('jnNone').hidden = none || list.length > 0;
     box.innerHTML = list.map(function(e){
       var d = new Date(e.date);
       var when = d.toLocaleDateString(document.documentElement.lang || undefined, { day:'numeric', month:'short', year:d.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' });
@@ -940,7 +978,7 @@ document.addEventListener('DOMContentLoaded', function(){
       var thumb = hasPhoto
         ? photoImg(e, photos[0], window.t('journal.walkPhoto')) +
           (photos.length > 1 ? '<span class="jn-thumb-more">+' + (photos.length - 1) + '</span>' : '')
-        : route || '<span class="jn-thumb-empty" aria-hidden="true">+</span>';
+        : route || '<span class="jn-thumb-empty" aria-hidden="true">' + ormaIcon('print:dog', 36) + '</span>';
       var companions = (journalStore() ? journalStore().walkedWithOf(e) : (e.walkedWith || []));
       var faces = companions.length
         ? '<span class="jn-faces" aria-label="' + esc(translate('journal.walkedWithList', 'Walked with {names}', { names: companions.join(', ') })) + '">' +
@@ -956,29 +994,29 @@ document.addEventListener('DOMContentLoaded', function(){
       var ratingHtml = e.rating
         ? '<span class="jn-stars" aria-label="' + esc(translate('journal.ratingValue', '{rating} out of 5', { rating:e.rating })) + '">' + stars(e.rating) + '</span>'
         : '';
-      var link = e.trailId ? '<a class="jn-act" href="trail.html?id=' + encodeURIComponent(e.trailId) + '&from=journal.html">' + esc(window.t('journal.walkAgain')) + '</a>' : '';
+      var link = e.trailId ? '<a class="btn btn--sm" href="trail.html?id=' + encodeURIComponent(e.trailId) + '&from=journal.html">' + esc(window.t('journal.walkAgain')) + '</a>' : '';
+      var open = state.open === e.id;
+      var act = function(attr, label){ return '<button type="button" class="btn btn--sm" ' + attr + '="' + esc(e.id) + '">' + esc(label) + '</button>'; };
+      var extras = (ratingHtml || e.cond || faces)
+        ? '<div class="row2">' + ratingHtml + (e.cond ? '<span class="jn-cond">' + esc(conditionLabel(e.cond)) + '</span>' : '') + faces + '</div>' : '';
       return '<article class="jn-walk">' +
-        '<button type="button" class="jn-thumb' + (hasPhoto ? ' has-photo' : '') + '" data-jn-after="' + esc(e.id) + '" aria-label="' + esc(hasPhoto ? translate('journal.after.changePhotos', 'Change the photos ({count})', { count:photos.length }) : translate('journal.after.addPhotos', 'Add photos', {})) + '">' + thumb + '</button>' +
-        '<div class="jn-walk-body">' +
-          '<div class="jn-walk-top">' +
-            '<h3>' + esc(e.trail || window.t('journal.defaultName')) + '</h3>' +
-            (hasPhoto ? '' : '<button type="button" class="jn-need" data-jn-after="' + esc(e.id) + '">' + esc(translate('journal.after.addPhotos', 'Add photos', {})) + '</button>') +
-          '</div>' +
-          '<div class="meta">' + esc([when, e.region || '', fmtStats(e)].filter(Boolean).join(' · ')) + '</div>' +
+        '<button type="button" class="jn-row" data-jn-open="' + esc(e.id) + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="jnMore-' + esc(e.id) + '">' +
+          '<span class="jn-thumb' + (hasPhoto ? ' has-photo' : '') + '">' + thumb + '</span>' +
+          '<span><span class="jn-walk-name">' + esc(e.trail || window.t('journal.defaultName')) + '</span>' +
+          '<span class="meta">' + esc([when, e.region || '', fmtStats(e)].filter(Boolean).join(' · ')) + '</span></span>' +
+          '<span class="jn-row__go" aria-hidden="true">' + ormaIcon('line:next', 20) + '</span>' +
+        '</button>' +
+        '<div class="jn-more" id="jnMore-' + esc(e.id) + '"' + (open ? '' : ' hidden') + '>' +
           (gaps > 0 ? '<p class="jn-gap">' + esc(translate('journal.tale.gapNote', 'The phone stopped reporting during this walk, so part of the route is missing and is not counted in the distance.', {})) + '</p>' : '') +
           (e.note ? '<p class="note">&ldquo;' + esc(e.note) + '&rdquo;</p>' : '') +
           (chips.length ? '<div class="jn-walk-chips">' + chips.map(function(chip){ return '<span>' + esc(chip) + '</span>'; }).join('') + '</div>' : '') +
-          '<div class="row2">' +
-            ratingHtml +
-            (e.cond ? '<span class="jn-cond">' + esc(conditionLabel(e.cond)) + '</span>' : '') +
-            faces +
-            '<span class="jn-actions">' +
-              '<button type="button" class="jn-act" data-jn-after="' + esc(e.id) + '">' + esc(translate('journal.after.withShort', 'Walked with', {})) + '</button>' +
-              '<button type="button" class="jn-act" data-jn-tale="' + esc(e.id) + '">' + esc(e.tale && Object.keys(e.tale).length ? translate('journal.tale.editFun', 'Edit the fun bits', {}) : translate('journal.tale.addFun', 'Add the fun bits', {})) + '</button>' +
-              '<button type="button" class="jn-act" data-jn-edit="' + esc(e.id) + '">' + esc(window.t('journal.edit')) + '</button>' +
-              '<button type="button" class="jn-act" data-jn-share="' + esc(e.id) + '">' + esc(window.t('journal.share')) + '</button>' +
-              link +
-            '</span>' +
+          extras +
+          '<div class="jn-actions">' +
+            act('data-jn-after', hasPhoto ? translate('journal.after.photosAndCompany', 'Photos and company', {}) : translate('journal.after.addPhotos', 'Add photos', {})) +
+            act('data-jn-tale', e.tale && Object.keys(e.tale).length ? translate('journal.tale.editFun', 'Edit the fun bits', {}) : translate('journal.tale.addFun', 'Add the fun bits', {})) +
+            act('data-jn-edit', window.t('journal.edit')) +
+            act('data-jn-share', window.t('journal.share')) +
+            link +
           '</div>' +
         '</div>' +
       '</article>';
@@ -991,6 +1029,8 @@ document.addEventListener('DOMContentLoaded', function(){
     var el = document.getElementById('jnPassport');
     var passport = window.DoloPawsPassport;
     if(!el || !passport) return;
+    // Pawprints and milestones come in with the first walk.
+    if(!state.entries.length){ el.hidden = true; el.innerHTML = ''; return; }
     var moments = currentMoments();
     el.innerHTML = passport.renderPassport(passport.buildPassport(state.entries, allTrails()), {
       t: function(key, vars){ return window.t(key, vars); },
@@ -1496,6 +1536,18 @@ document.addEventListener('DOMContentLoaded', function(){
 
 
   document.getElementById('jnTimeline').addEventListener('click', function(event){
+    var row = event.target.closest('[data-jn-open]');
+    if(row){
+      var rowId = row.getAttribute('data-jn-open');
+      state.open = state.open === rowId ? null : rowId;
+      this.querySelectorAll('[data-jn-open]').forEach(function(other){
+        var on = other.getAttribute('data-jn-open') === state.open;
+        other.setAttribute('aria-expanded', on ? 'true' : 'false');
+        var more = other.parentNode.querySelector('.jn-more');
+        if(more) more.hidden = !on;
+      });
+      return;
+    }
     var afterBtn = event.target.closest('[data-jn-after]');
     if(afterBtn){
       var walk = entryById(afterBtn.getAttribute('data-jn-after'));
@@ -2050,7 +2102,7 @@ document.addEventListener('DOMContentLoaded', function(){
     var btn = e.target.closest('[data-f]');
     if(!btn) return;
     state.filter = btn.dataset.f;
-    this.querySelectorAll('button').forEach(function(b){ b.classList.toggle('active', b === btn); });
+    this.querySelectorAll('button').forEach(function(b){ b.classList.toggle('is-on', b === btn); b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
     renderTimeline();
   });
 
@@ -2074,6 +2126,8 @@ document.addEventListener('DOMContentLoaded', function(){
       document.getElementById('jnPassport').hidden = true;
       document.getElementById('jnTimeline').innerHTML = '';
       document.getElementById('jnEmpty').hidden = true;
+      document.getElementById('jnWalksBar').hidden = true;
+      document.getElementById('jnNone').hidden = true;
       document.getElementById('jnStorageNote').hidden = true;
       return;
     }
@@ -2130,8 +2184,9 @@ document.addEventListener('DOMContentLoaded', function(){
         dogPhotoData = p.photo || '';
         dogBreed = p.breed || '';
         renderPassport();
-        document.getElementById('jnTitle').textContent = translate('journal.titleFor', '{name}’s walk journal', { name:p.name });
-        document.getElementById('jnEmptyCopy').textContent = translate('journal.empty.copyFor', 'Once {name} has been out, add the walk here or record it live with Record a walk, and it’ll show up in this list.', { name:p.name });
+        // The page keeps the name it has in the menu; the dog is named in the line under it.
+        document.getElementById('jnSub').textContent = translate('journal.subtitleFor', 'Every walk you and {name} do, kept in one private place.', { name:p.name });
+        document.getElementById('jnEmptyLater').textContent = translate('journal.empty.laterFor', 'After the first walk, {name}’s totals, pawprints and milestones appear here.', { name:p.name });
       }
     }).catch(function(){});
     window.DoloPawsAuth.getPublicProfile(uid).then(function(profile){

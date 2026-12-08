@@ -17,10 +17,10 @@ describe('empty states and long-form navigation', () => {
     expect(document.querySelector('#savedEmpty .empty-state__action').textContent).toMatch(/Find a trail/i);
 
     document.body.innerHTML = read('journal.html');
-    expect(document.querySelector('#jnEmpty.empty-state')).not.toBeNull();
+    expect(document.querySelector('#jnEmpty.jn-first')).not.toBeNull();
     // 2026-07 design pass: "+ Log a walk" plus a live-tracking alternative.
     expect(document.getElementById('jnEmptyLogBtn').textContent).toMatch(/add a past walk/i);
-    expect(document.getElementById('jnEmptyLiveBtn').textContent).toMatch(/record it live/i);
+    expect(document.getElementById('jnEmptyLiveBtn').textContent).toMatch(/record a walk/i);
   });
 
   test('journal lifecycle and editing controls are translation-backed', () => {
@@ -36,7 +36,7 @@ describe('empty states and long-form navigation', () => {
     // A saved walk is confirmed in the sheet that opens on it.
     expect(html).toContain('data-i18n="journal.after.saved"');
     expect(html).toContain("window.t('journal.shareError')");
-    expect(html).toContain("translate('journal.titleFor'");
+    expect(html).toContain("translate('journal.subtitleFor'");
   });
 
   test('browse and trail community content provide purposeful empty states', () => {

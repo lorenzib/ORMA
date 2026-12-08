@@ -57,7 +57,7 @@ describe('Safety Library article headers', () => {
     const links = document.querySelectorAll('a.safety-back-link[href="../safety-guide.html"]');
 
     expect(links).toHaveLength(1);
-    expect(links[0].textContent.replace(/\s+/g, ' ').trim()).toBe('← Back to Safety Library');
+    expect(links[0].textContent.replace(/\s+/g, ' ').trim()).toBe('← Dog safety');
   });
 
   test('the cable-car header keeps its original dog-centred focal point across breakpoints', () => {
