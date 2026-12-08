@@ -3696,6 +3696,21 @@
       "name": "Rifugio Fonda Savio in the Cadini di Misurina",
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
+    },
+    "oetztal-stallwiesalm-winter": {
+      "name": "Up the winter forest road from Sölden to the Stallwiesalm",
+      "slug": "stallwiesalm-winter-walk-soelden",
+      "gloss": "from the Freizeit Arena in Sölden along the Granbichlstraße to the car park below the barrier, up the wide prepared forest road through the pine forest to the Stallwiesalm on the quiet, sunny side of Sölden, and back the same way"
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "name": "From Obergurgl through the stone-pine forest to the Schönwieshütte",
+      "slug": "schoenwieshuette-obergurgl",
+      "gloss": "from the centre of Obergurgl south to the stone-pine forest and the wayside cross and bench facing the Nasenwand, up through the 400-year-old stone pines, along the west slope of the Hohe Mut into the Rotmoos valley and over the bridge to the Schönwieshütte, and back the same way"
+    },
+    "oetztal-kleblealm-soelden": {
+      "name": "From Sölden up the old alpine path to the Kleblealm",
+      "slug": "kleblealm-soelden",
+      "gloss": "from the Freizeit Arena in Sölden on the lane to Granbichl, up the wide forest road and the old alpine path, crossing the new road several times, through open forest to the Kleblealm in the Windachtal, and back the same way"
     }
   }
 }

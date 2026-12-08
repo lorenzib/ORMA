@@ -6666,6 +6666,57 @@
       }
     },
     {
+      "id": "oetztal-kleblealm-soelden",
+      "approvedReviewId": "commons-oetztal-kleblealm-soelden-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-kleblealm.jpg",
+        "heroImage": "images/trails/oetztal-kleblealm.jpg",
+        "imageAlt": "A small white chapel with a wooden bell tower beside an old wooden alm house, on a green slope with a few stone pines under a blue sky with white clouds",
+        "imageCredit": "The chapel and the old alm house at the Kleblealm, the turning point",
+        "imageCreditText": "The chapel and the old alm house at the Kleblealm, the turning point by Doronenko",
+        "imageCreator": "Doronenko",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kleble_Alm_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-schoenwieshuette-obergurgl",
+      "approvedReviewId": "commons-oetztal-schoenwieshuette-obergurgl-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-schoenwieshuette.jpg",
+        "heroImage": "images/trails/oetztal-schoenwieshuette.jpg",
+        "imageAlt": "A modern mountain hut clad in wooden shingles, with a glass-fronted terrace and parasols, above a gravel path on an alpine meadow, with bare rocky peaks under a blue sky",
+        "imageCredit": "The Schönwieshütte above Obergurgl, the turning point",
+        "imageCreditText": "The Schönwieshütte above Obergurgl, the turning point by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nwiesh%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-stallwiesalm-winter",
+      "approvedReviewId": "commons-oetztal-stallwiesalm-winter-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-stallwiesalm.jpg",
+        "heroImage": "images/trails/oetztal-stallwiesalm.jpg",
+        "imageAlt": "Wooden alm huts with a sun terrace and a swing on a green meadow behind a split-rail fence, beside a gravel forest road, with snow-streaked mountains across the valley under grey clouds",
+        "imageCredit": "The Stallwiesalm above Sölden, the turning point",
+        "imageCreditText": "The Stallwiesalm above Sölden, the turning point by Lutzto",
+        "imageCreator": "Lutzto",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stallwiesalm-S%C3%B6lden.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "orobie-baita-camplano-colle-zambla",
       "approvedReviewId": "commons-orobie-baita-camplano-colle-zambla-on-route",
       "approvedAt": "2026-12-07T18:00:00.000Z",

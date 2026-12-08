@@ -6649,6 +6649,30 @@
       "quote": "Il rifugio è raggiungibile attraverso il sentiero n.115 Pian degli Spiriti sopra Misurina in 1 ora di camminata",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-07T20:00:00.000Z"
+    },
+    "oetztal-stallwiesalm-winter": {
+      "url": "https://www.outdooractive.com/de/r/23693614",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Winter hiking trail to Stallwiesalm 100 (not operated in winter)",
+      "quote": "Media · Distanza 4,8 km · Durata 2:00 h · Salita 550 m · Discesa 9 m · Punto più alto 1.873 m · Punto più basso 1.348 m · Periodo consigliato gen–apr, nov–dic · “Il sentiero ti conduce lungo una larga strada forestale preparata direttamente fino alla Stallwiesalm.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T18:00:00.000Z"
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "url": "https://www.outdooractive.com/de/r/6842731",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Schönwieshütte - Obergurgl",
+      "quote": "T2 · Media · Distanza 4 km · Durata 1:35 h · Salita 373 m · Discesa 14 m · Punto più alto 2.270 m · Punto più basso 1.892 m · Periodo consigliato giu–set · “in salita pittoresca attraverso il bosco di pini cembro di 400 anni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T18:00:00.000Z"
+    },
+    "oetztal-kleblealm-soelden": {
+      "url": "https://www.outdooractive.com/de/r/7200780",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Kleble Alm",
+      "quote": "Media · Distanza 5,1 km · Durata 2:00 h · Salita 638 m · Discesa 3 m · Punto più alto 2.015 m · Punto più basso 1.348 m · Periodo consigliato giu–set · “Sul vecchio sentiero alpino … si raggiunge la Kleblealm attraverso un bosco rado.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T18:00:00.000Z"
     }
   }
 }

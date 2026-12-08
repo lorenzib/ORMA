@@ -1773,6 +1773,24 @@
       ],
       "highPoint": 2524
     },
+    "oetztal-kleblealm-soelden": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1995
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "regions": [
+        "AT-07-21"
+      ],
+      "highPoint": 2265
+    },
+    "oetztal-stallwiesalm-winter": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1913
+    },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [
         "IT-25-BG-01",

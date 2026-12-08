@@ -97914,6 +97914,210 @@
       ],
       startPoint: { lat: 46.591171, lng: 12.262648, label: "The car park of the Pian dei Spiriti above Misurina, on the road to the Tre Cime, where CAI path 115 starts" },
       desc: "CAI path 115 from the Pian dei Spiriti above Misurina into the stony basin of the Cadini di Misurina to the Rifugio Fonda Savio on the Passo dei Tocci: 6.3 km there and back with 508 m of climb, about 3 h 30."
+    },
+    'oetztal-stallwiesalm-winter': {
+      // Hand audit: 8 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Winter hiking trail to Stallwiesalm 100 (not operated in winter)”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (4.8 km, 550 m up and 9 m down, 2:00 h, Media; “la discesa avviene sullo stesso percorso della salita”): built there and back on the same path (owner rule of 12 November 2026): 9.6 km, 559 m up and down (513 m on the line by EU-DEM, 1,349–1,866 m), about 3 h 55 measured by ORMA (DIN 33466, EU-DEM 25 m). The board’s own line is already drawn there and back (9.36 km on 35 OSM ways, guide 100% / line 100%, 97% walked twice). Commune: Sölden (no commune lead order on oesterreich.gv.at; Tyrol default). Protected areas: the forest road climbs into the Naturpark Ötztal and the Ruhegebiet Stubaier Alpen (OSM); RIS has no Tyrolean protected-area dog rule. Roads: no tertiary or bigger road; the Granbichlstraße residential lane 0.8 km each way (1.6 km, 17%); the rest is the service forest road (Almwanderweg, fine gravel on OSM; the board counts 2.4 km of it as asphalt, 49.8% of the walk, under half), with about 0.5 km of the steeper unmaintained shortcuts on path 699 (mountain_hiking, T2) that the board allows “in caso di buona neve”: caution line, and the forest road is the walk. No ski run, sled run or cross-country track on the line (OSM piste tags within 20 m: none). Winter walk: the board lists it for January to April and November to December, its winter page, and the forest road is prepared; the alm is not run in winter. Photo: the Stallwiesalm, Commons, 8 June 2024, 5 m from the line at the turning point. Owner check: the shortcuts.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sölden – Granbichl – Stallwiesalm (Ötztal)",
+      distance: 9.6,
+      elevation: 559,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from Sölden to the Stallwiesalm (4.8 km, 550 m up, 2:00 h), and comes down the same way. ORMA counts the walk there and back: 9.6 km with 559 m up and 559 m down (the published up and down added). The time, about 3 h 55, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Freizeit Arena in Sölden, where Ötztal Tourismus starts the walk; the car park below the barrier at Granbichl is the shorter start.",
+        "sequence": "Follow the Granbichlstraße up to the hamlet of Granbichl and on to the car park below the barrier. The first two bends are a little steeper, then the wide forest road, prepared in winter, climbs more gently through the pine forest to the turn-off for the Stallwiesalm, on the quiet, sunny side of Sölden. Come back down the same forest road.",
+        "switches": "Up the Granbichlstraße to Granbichl; the car park below the barrier; the prepared forest road through the pine forest; the turn-off to the Stallwiesalm; back down the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Winter hiking trail to Stallwiesalm 100 (not operated in winter) (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/23693614",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Stallwiesalm above Sölden, the turning point (Lutzto on Wikimedia Commons, CC0), 8 June 2024, 5 m from the line.",
+        route: "Official one-way walk of 4.8 km from The Freizeit Arena in Sölden, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Freizeit Arena in Sölden, up the Granbichlstraße to the car park below the barrier, then the wide prepared forest road to the Stallwiesalm, and back down the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.8 km, 550 m up and 9 m down, 2:00 h, Media, between 1,348 m and 1,873 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 9.6 km, 559 m up and down; about 3 h 55 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Winter hiking trail to Stallwiesalm 100 (not operated in winter)” (its tour page, with figures and line)",
+          "Gemeinde Sölden (with Obergurgl and Vent): no commune lead order on oesterreich.gv.at (“Leben in der Gemeinde Sölden”, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first 0.8 km, each way, is on the Granbichlstraße lane in Sölden: keep your dog on a short lead for cars","The board prepares the forest road in winter, but it can still be icy or slippery: check your dog’s paws for snow and ice, and stay on the forest road; the steeper shortcuts on path 699 are not maintained and are only for good snow","The Stallwiesalm is not run in winter: bring water and food for the whole walk","Cattle graze round the Stallwiesalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Village lane and a wide forest road",
+      shadeDescription: "Mostly shaded: the forest road climbs through pine and larch forest; the meadows of the Stallwiesalm are open and catch the afternoon sun.",
+      terrainDescription: "A steady winter walk on the quiet side of Sölden, away from the ski slopes: up a wide forest road, prepared in winter, through the pine forest to the Stallwiesalm, one of the most traditional alms in the Ötztal, on its sunny meadow above the valley.",
+      waterDescription: "The Stallwiesalm is not run in winter, and there is no fountain on the way. Bring water and a bowl.",
+      dogNotes: "Sölden, which Obergurgl belongs to, has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Freizeit Arena in Sölden: about 9.6 km there and back with 559 m of climb, about 3 h 55 by ORMA’s estimate. Ask Ötztal Tourismus about the path before you go (+43 57 200 200). The board lists it from November to April.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Winter hiking trail to Stallwiesalm 100 (not operated in winter)", url: "https://www.outdooractive.com/de/r/23693614" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.969538, lng: 11.01051, label: "The Freizeit Arena in Sölden" },
+      desc: "A winter walk from Sölden up the prepared forest road through the pine forest to the Stallwiesalm on the quiet, sunny side of the valley, and back the same way. 9.6 km there and back, about 3 h 55."
+    },
+    'oetztal-schoenwieshuette-obergurgl': {
+      // Hand audit: 8 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Schönwieshütte - Obergurgl”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (4 km, 373 m up and 14 m down, 1:35 h, T2, Media), with no return given: built there and back on the same path (owner rule of 12 November 2026): 7.9 km (3.97 km drawn each way), 387 m up and down (368 m up and 20 m down on the line by EU-DEM, 1,891–2,258 m), about 3 h 05 measured by ORMA (DIN 33466, EU-DEM 25 m). Built on the board’s own line: 3.97 km on 26 OSM ways, guide 100% / line 100%. Commune: Sölden (Obergurgl; no commune lead order on oesterreich.gv.at; Tyrol default). Protected areas: the hut end is in the Naturpark Ötztal (OSM); RIS has no Tyrolean protected-area dog rule. Roads: a 20 m crossing of the L15 at the south end of Obergurgl; 370 m of residential lanes (Ramolweg, Piccardweg, 9%); the rest is track (1.6 km) and path (2 km). OSM sac_scale: about 980 m mountain_hiking (T2) up the stone-pine forest and the west slope of the Hohe Mut; the board grades it T2: caution line. Top 2,270 m: summer walk (board June to September). The Schönwieshütte is run in summer. Photo: the Schönwieshütte, Commons, 31 July 2017, 8 m from the line at the turning point.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Obergurgl – Zirbenwald – Schönwieshütte (Ötztal)",
+      distance: 7.9,
+      elevation: 387,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from Obergurgl to the Schönwieshütte (4 km, 373 m up, 1:35 h), and gives no return. ORMA walks it there and back on the same path: 7.9 km with 387 m up and 387 m down (the published up and down added). The time, about 3 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Obergurgl, at the top of the Ötztal, where Ötztal Tourismus starts the walk; buses from Sölden and the Ötztal station stop in the village.",
+        "sequence": "Walk south through the village and, at its end, take the footpath to the stone-pine forest (Zirbenwald). It leads to a little promontory with a wayside cross and a bench facing the Nasenwand. Turn left and climb through the 400-year-old stone pines to a small rise. Then follow the west slope of the Hohe Mut on a good gravel path, gently or moderately uphill, into the Rotmoos valley, and cross the bridge to the Schönwieshütte. From the hut, the board suggests a quarter of an hour over the meadows to the Schönwieskopf for the view down the Rotmoos valley. Come back the same way.",
+        "switches": "South through Obergurgl; at the end of the village, the footpath to the stone-pine forest; the cross and bench facing the Nasenwand; left, up through the stone pines; along the west slope of the Hohe Mut; the bridge to the Schönwieshütte; back the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Schönwieshütte - Obergurgl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/6842731",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Schönwieshütte above Obergurgl, the turning point (Tiia Monto on Wikimedia Commons, CC BY-SA 3.0), 31 July 2017, 8 m from the line.",
+        route: "Official one-way walk of 4 km from The centre of Obergurgl, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 51 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Obergurgl south to the stone-pine forest, up through the Zirbenwald and along the west slope of the Hohe Mut into the Rotmoos valley, over the bridge to the Schönwieshütte, and back the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 373 m up and 14 m down, 1:35 h, T2, between 1,892 m and 2,270 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 7.9 km, 387 m up and down; about 3 h 05 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Schönwieshütte - Obergurgl” (its tour page, with figures and line)",
+          "Gemeinde Sölden (with Obergurgl and Vent): no commune lead order on oesterreich.gv.at (“Leben in der Gemeinde Sölden”, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1 km of the climb through the stone-pine forest and along the Hohe Mut is a mountain path (T2): sure-footedness needed, keep your dog close","The walk crosses the main road (L15) at the south end of Obergurgl: keep your dog on a short lead there","Cattle and sheep graze in the Rotmoos valley in summer: keep your dog on a short lead and give the herd room","The walk goes up to 2,270 m: the weather turns fast up here, so check the forecast"],
+      terrainType: "Village lanes, gravel path and a mountain path",
+      shadeDescription: "Partly shaded in the stone-pine forest above Obergurgl; open alpine slopes above it to the hut.",
+      terrainDescription: "A walk at the top of the Ötztal from Obergurgl, one of the highest villages in the Alps, through a stone-pine forest some 400 years old, past a wayside cross facing the Nasenwand, and along the slope of the Hohe Mut into the Rotmoos valley, with its stream and glacier views, to the Schönwieshütte.",
+      waterDescription: "The Zirben Alm and the Schönwieshütte serve food and drink in summer, and the stream in the Rotmoos valley is there for a drink. Bring water and a bowl.",
+      dogNotes: "Sölden, which Obergurgl belongs to, has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in the centre of Obergurgl: about 7.9 km there and back with 387 m of climb, about 3 h 05 by ORMA’s estimate. From the hut, a quarter of an hour over the meadows to the Schönwieskopf gives the view down the Rotmoos valley. The board lists it from June to September.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Schönwieshütte - Obergurgl", url: "https://www.outdooractive.com/de/r/6842731" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.870385, lng: 11.026846, label: "The centre of Obergurgl" },
+      desc: "A summer walk from Obergurgl through a 400-year-old stone-pine forest and along the slope of the Hohe Mut into the Rotmoos valley to the Schönwieshütte, and back the same way. 7.9 km there and back, about 3 h 05."
+    },
+    'oetztal-kleblealm-soelden': {
+      // Hand audit: 8 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Kleble Alm”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (5.1 km, 638 m up and 3 m down, 2:00 h, Media), with no return given (a summer taxi runs from Sölden to the alm): built there and back on the same path (owner rule of 12 November 2026): 10.2 km (5.31 km drawn each way), 641 m up and down (616 m on the line by EU-DEM, 1,349–1,974 m), about 4 h 35 measured by ORMA (DIN 33466, EU-DEM 25 m); under the North Tyrol caps (810 m, 15.5 km). Built on the board’s own line: 5.31 km on 16 OSM ways, guide 100% / line 98%. Commune: Sölden (no commune lead order on oesterreich.gv.at; Tyrol default). Protected areas: the forest road climbs into the Naturpark Ötztal and the Ruhegebiet Stubaier Alpen (OSM); RIS has no Tyrolean protected-area dog rule. Roads: no tertiary or bigger road; the Granbichlstraße residential lane 0.84 km (16%); service forest road 2.8 km and track 1.6 km. OSM sac_scale: none mapped (T1); the board grades it Media. Overlaps the Stallwiesalm walk for 55% (the shared Granbichl approach and forest road; under 70%). Top 2,015 m: summer walk (board June to September). Photo: the chapel at the Kleblealm, Commons, 6 August 2015, 19 m from the line at the turning point.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Sölden – Granbichl – Kleblealm (Ötztal)",
+      distance: 10.2,
+      elevation: 641,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from Sölden to the Kleblealm (5.1 km, 638 m up, 2:00 h), and gives no return. ORMA walks it there and back on the same path: 10.2 km with 641 m up and 641 m down (the published up and down added). The time, about 4 h 35, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Freizeit Arena in Sölden, where Ötztal Tourismus starts the walk.",
+        "sequence": "Walk up the asphalt lane to the hamlet of Granbichl, where the way becomes a wide forest road. Higher up, follow the old alpine path, which crosses the new road several times, through open forest into the Windachtal to the Kleblealm. Come back the same way.",
+        "switches": "Up the lane to Granbichl; the wide forest road; the old alpine path across the new road several times; through open forest to the Kleblealm; back the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Kleble Alm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/7200780",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel and the old alm house at the Kleblealm, the turning point (Doronenko on Wikimedia Commons, CC BY-SA 4.0), 6 August 2015, 19 m from the line.",
+        route: "Official one-way walk of 5.1 km from The Freizeit Arena in Sölden, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 10.6 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Freizeit Arena in Sölden up the lane to Granbichl, the forest road, then the old alpine path through open forest to the Kleblealm, and back the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.1 km, 638 m up and 3 m down, 2:00 h, Media, between 1,348 m and 2,015 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 10.2 km, 641 m up and down; about 4 h 35 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Kleble Alm” (its tour page, with figures and line)",
+          "Gemeinde Sölden (with Obergurgl and Vent): no commune lead order on oesterreich.gv.at (“Leben in der Gemeinde Sölden”, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first 0.8 km, each way, is on the Granbichlstraße lane in Sölden: keep your dog on a short lead for cars","The old alpine path crosses the forest road to the alm several times, and the alm’s summer taxi uses it: keep your dog close at every crossing","Cattle graze round the Kleblealm in summer: keep your dog on a short lead and give the herd room","A long, steady climb of about 640 m: take it slowly with your dog on warm days"],
+      terrainType: "Village lane, forest road and an old alpine path",
+      shadeDescription: "Mostly shaded: the forest road and the old path climb through pine and larch forest; the alm meadows are open.",
+      terrainDescription: "A steady climb from Sölden up the forest road and the old alpine path through open larch and pine forest into the Windachtal, to the Kleblealm on its meadow above the valley, a starting point for many longer walks.",
+      waterDescription: "The Kleblealm serves food and drink in summer. Bring water and a bowl for the climb.",
+      dogNotes: "Sölden, which Obergurgl belongs to, has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Freizeit Arena in Sölden: about 10.2 km there and back with 641 m of climb, about 4 h 35 by ORMA’s estimate. In summer a taxi runs from Sölden to the alm. The board lists it from June to September.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Kleble Alm", url: "https://www.outdooractive.com/de/r/7200780" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.96968, lng: 11.010964, label: "The Freizeit Arena in Sölden" },
+      desc: "A summer climb from Sölden up the forest road and the old alpine path through open forest to the Kleblealm in the Windachtal, and back the same way. 10.2 km there and back, about 4 h 35."
     }
   };
 

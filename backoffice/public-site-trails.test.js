@@ -648,8 +648,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Coldai under the Civetta from Pecol and the
     // Rifugio Fonda Savio in the Cadini di Misurina.
-    expect(catalogue).toHaveLength(857);
-    expect(currentSiteTrails(catalogue)).toHaveLength(855);
+    // Then 860 and 858 with three walks from Sölden and Obergurgl in the
+    // Ötztal (the winter forest road to the Stallwiesalm, the stone-pine
+    // forest to the Schönwieshütte, and the old alpine path to the
+    // Kleblealm).
+    expect(catalogue).toHaveLength(860);
+    expect(currentSiteTrails(catalogue)).toHaveLength(858);
   });
 
   test('requires the artwork the public trail page needs',()=>{

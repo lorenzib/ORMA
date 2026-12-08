@@ -6145,6 +6145,56 @@
         "highPoint": 2524
       }
     },
+    "oetztal-kleblealm-soelden": {
+      "highPoint": 1995,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Kleble Alm (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/7200780",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "highPoint": 2265,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Schönwieshütte - Obergurgl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/6842731",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-stallwiesalm-winter": {
+      "highPoint": 1913,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/23693614",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "orobie-baita-camplano-colle-zambla": {
       "highPoint": 1720,
       "recommended": {
