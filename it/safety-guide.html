@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261202-95">
+<link rel="stylesheet" href="../styles.css?v=20261207-2">
 <style>
 /* Guides first, as photo tiles across the page; the rules, 112 and the quiz
    follow them. White only for what you tap. */
@@ -26,7 +26,7 @@
 .sg-sos{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--paper-line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;}
 .sg-sos strong{color:var(--safety-stop);font:700 17px/1 'Bricolage Grotesque',sans-serif;}
 .sg-sos:hover{border-color:var(--safety-stop);}
-.sg-kicker{display:block;margin-bottom:8px;color:var(--accent);font:700 11px/1.2 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
+.sg-kicker{display:block;margin-bottom:8px;color:var(--accent);font:700 12px/1.2 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
 .sg-library{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:22px;}
 .sg-category{min-width:0;}
 .sg-category-head h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
@@ -50,7 +50,7 @@
 .sg-featured .sg-guide-card--featured .sg-guide-time{margin-top:14px;padding:0;}
 .sg-side{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin:44px 0 0;align-items:start;}
 .sg-rules{margin:0;padding:20px 24px 22px;border-radius:15px;background:#26402F;color:#F3F1EA;}
-.sg-rules__title{margin:0 0 10px;color:#C9DCCB;font:800 11px/1.2 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
+.sg-rules__title{margin:0 0 10px;color:#C9DCCB;font:800 12px/1.2 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
 .sg-rules ol{display:grid;gap:7px;margin:0;padding-left:22px;}
 .sg-rules li{color:#F3F1EA;font-size:16px;line-height:1.5;}
 .sg-rules li::marker{color:#C9DCCB;font-weight:700;}
@@ -124,12 +124,14 @@
 .sg-quiz-result[data-level="ready"]{border-color:var(--safety-safe);background:var(--safety-safe-soft);}
 .sg-quiz-result[data-level="caution"]{border-color:var(--safety-caution);background:var(--safety-caution-soft);}
 .sg-quiz-result[data-level="stop"]{border-color:var(--safety-stop);background:var(--safety-stop-soft);}
-.sg-quiz-result-label{margin:0 0 5px;color:var(--muted);font:700 9px/1.2 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;}
+.sg-quiz-result-label{margin:0 0 5px;color:var(--muted);font:700 12px/1.2 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;}
 .sg-quiz-result h3{margin:0;color:var(--ink);font-size:20px;line-height:1.2;}
 .sg-quiz-result-summary{margin:7px 0 0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations{margin:12px 0 0;padding:11px 0 0 18px;border-top:1px solid rgba(47,73,56,.13);color:var(--ink);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations li+li{margin-top:6px;}
 @media(max-width:620px){.sg-quiz{padding:20px;}.sg-quiz-actions{align-items:stretch;flex-direction:column;}.sg-quiz-validation{margin:0;}}
+/* Shared pass (7 Dec 2026): nothing under 12 px; quiz text at 14 px. */
+.sg-quiz-head p,.sg-question legend,.sg-answer,.sg-quiz-validation,.sg-quiz-result-summary,.sg-quiz-recommendations{font-size:14px;}
 </style>
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/safety-guide.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/safety-guide.html">

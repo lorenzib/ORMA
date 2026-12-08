@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal | ORMA</title>
+<meta name="description" content="Your dog on ORMA: what its walk matches use, its walks this week and its journal.">
+<meta name="theme-color" content="#2E4034">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261202-95">
+<style>
+  /* The dog's tab (dog-page.js). */
+  .dg-main{max-width:640px;margin:0 auto;padding:20px 16px 32px;}
+  .dg-hero{display:flex;gap:16px;align-items:center;}
+  .dg-avatar{flex:none;width:76px;height:76px;border-radius:50%;background:#F1E3B8 center/cover no-repeat;color:#2E4034;display:flex;align-items:center;justify-content:center;font:700 26px 'Bricolage Grotesque',sans-serif;}
+  .dg-who h1{margin:0;font:700 28px/1.1 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .dg-facts{margin:4px 0 0;font-size:13.5px;color:var(--ink-soft);}
+  .dg-links{display:flex;gap:14px;margin:6px 0 0;font-size:13.5px;}
+  .dg-links a{color:var(--accent);font-weight:600;text-decoration:none;}
+  .dg-chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;}
+  .dg-chip{padding:5px 11px;border-radius:999px;background:#fff;border:1px solid var(--paper-line);font:600 12.5px 'Inter',sans-serif;color:var(--ink);}
+  .dg-chip.warn{background:#FBEFD9;border-color:#F0D7A6;color:#7A4E0E;}
+  .dg-hint{margin:6px 0 0;font-size:12px;color:var(--ink-soft);}
+  .dg-keep{margin:18px 0 0;padding:16px;border:1px solid #CFE0D3;border-radius:16px;background:#fff;}
+  .dg-keep b{display:block;font:700 16px 'Inter',sans-serif;color:var(--ink);}
+  .dg-keep p{margin:6px 0 0;font-size:13.5px;color:var(--ink-soft);}
+  .dg-keep ul{margin:8px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--ink);}
+  .dg-keep li{position:relative;padding:3px 0 3px 22px;}
+  .dg-keep li::before{content:"";position:absolute;left:3px;top:8px;width:10px;height:5px;border-left:2px solid var(--safety-safe,#3B7A4F);border-bottom:2px solid var(--safety-safe,#3B7A4F);transform:rotate(-45deg);}
+  .dg-btn{display:block;width:100%;margin:12px 0 0;padding:12px 16px;border:0;border-radius:12px;background:var(--ink);color:#fff;font:700 14px 'Inter',sans-serif;text-align:center;text-decoration:none;cursor:pointer;box-sizing:border-box;}
+  .dg-quiet{display:block;width:100%;margin:6px 0 0;padding:8px;border:0;background:none;color:var(--ink-soft);font:600 13px 'Inter',sans-serif;cursor:pointer;}
+  .dg-week{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:12px 14px;border:1px solid var(--paper-line);border-radius:14px;background:#fff;}
+  .dg-week b{display:block;font:700 14px 'Inter',sans-serif;color:var(--ink);}
+  .dg-week span{font-size:13px;color:var(--ink-soft);}
+  .dg-days{display:flex;gap:4px;margin-left:auto;}
+  .dg-day{width:20px;height:20px;border-radius:50%;background:var(--bg,#F3F1EA);color:var(--ink-soft);font:700 9.5px/20px 'Inter',sans-serif;text-align:center;}
+  .dg-day.on{background:#3B7A4F;color:#fff;}
+  .dg-head{display:flex;align-items:baseline;justify-content:space-between;margin:22px 0 8px;}
+  .dg-head h2{margin:0;font:700 17px 'Inter',sans-serif;color:var(--ink);}
+  .dg-head a{font-size:13px;font-weight:600;color:var(--accent);text-decoration:none;}
+  .dg-walk{display:flex;gap:12px;align-items:center;padding:10px 12px;margin:0 0 8px;border:1px solid var(--paper-line);border-radius:14px;background:#fff;color:inherit;text-decoration:none;}
+  .dg-walk b{display:block;font:700 14px 'Inter',sans-serif;color:var(--ink);}
+  .dg-walk small{display:block;margin-top:2px;font-size:12.5px;color:var(--ink-soft);}
+  .dg-walk-icon{flex:none;width:44px;height:44px;border-radius:10px;background:#EEF3EE;color:#C4652F;display:flex;align-items:center;justify-content:center;font:700 22px 'Inter',sans-serif;}
+  .dg-walk--empty{border-style:dashed;}
+  .dg-walk--empty .dg-walk-icon{color:var(--ink-soft);}
+  .dg-adds{display:flex;gap:8px;}
+  .dg-adds a{flex:1;padding:9px;border:1px solid var(--paper-line);border-radius:10px;background:#fff;text-align:center;font:600 13px 'Inter',sans-serif;color:var(--ink);text-decoration:none;}
+  .dg-rows{border-top:1px solid var(--paper-line);}
+  .dg-row{display:flex;align-items:center;gap:12px;min-height:50px;border-bottom:1px solid var(--paper-line);color:var(--ink);text-decoration:none;font:500 14.5px 'Inter',sans-serif;}
+  .dg-row-icon{display:flex;color:var(--ink-soft);}
+  .dg-row-go{margin-left:auto;font-size:20px;color:var(--ink-soft);}
+</style>
+</head>
+<body data-dog-banner="off">
+
+<div class="topnav">
+  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
+  <div class="links">
+    <a href="browse-trails.html" data-i18n="saved.nav.browse">Trails</a>
+    <a href="collections.html" data-i18n="saved.nav.collections">Collections</a>
+    <a href="safety-guide.html" data-i18n="saved.nav.safety">Dog safety</a>
+    <a href="journal.html" data-i18n="saved.nav.journal">My walks</a>
+    <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
+  </div>
+</div>
+
+<main class="dg-main" id="dogPage" aria-live="polite"></main>
+
+<script src="mobile-nav.js?v=20261204-1"></script>
+<script src="i18n.js?v=20261205-3"></script>
+<script type="module" src="firebase-init.js?v=20261107-1"></script>
+<script src="auth-watchdog.js?v=20261119-1"></script>
+<script src="icon-system.js?v=20260815-4" defer></script>
+<script src="auth-ui.js?v=20261203-31" defer></script>
+<script src="dog-page.js?v=20261207-1"></script>
+</body>
+</html>

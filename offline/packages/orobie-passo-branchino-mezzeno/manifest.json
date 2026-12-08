@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "orobie-passo-branchino-mezzeno",
   "name": "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T13:06:12.794Z",
+  "version": "2026.12.07-beta.2",
+  "generatedAt": "2026-12-07T21:56:24.253Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 384966,
+  "packageBytes": 385013,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9453,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.1,
     "ascentM": 240,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "14c10d3064340e79065321574e060aa059962183bed55c2f434970dbe4e4bf95"
+      "bytes": 939,
+      "sha256": "1797ee3782e1db3243ea0d2b05d98329d39791d4cb4e4164e3fd4baaaaba7b09"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle) safety information",
       "url": "safety.json",
       "bytes": 2826,
-      "sha256": "51810bb89e7cb347cc29262348b0fd88fd26f097c0d103a7d62e2922788665f5"
+      "sha256": "c9a6c73f4da8133cda53bc04a82d277f47bfa958bbb7de28969a982c84f7234b"
     }
   ]
 }

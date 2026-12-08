@@ -22,21 +22,26 @@
   const dogParam = params.get('dog') || (deviceDogProfile() ? 'custom' : 'medium');
   let activeProfile = guestProfile(dogParam);
 
-  const ROWS = [
-    ['match',tx('Dog match')],
-    ['reasons',tx('Reasons & cautions')],
-    ['distance',tx('Distance')],
-    ['elevation',tx('Elevation')],
-    ['duration',tx('Expected time')],
-    ['terrain',tx('Terrain')],
-    ['exposure',tx('Exposure')],
-    ['shade',tx('Shade')],
-    ['heat',tx('Heat')],
-    ['water',tx('Water')],
-    ['hazards',tx('Surface hazards')],
-    ['restrictions',tx('Dog restrictions')],
-    ['verification',tx('Verification')],
-  ];
+  // The first row says who the verdicts are for, so the page needs no
+  // separate "Compared for" badge.
+  function rows(){
+    const named = activeProfile && activeProfile.name && !activeProfile.general;
+    return [
+      ['match', named ? tx('Match for {name}', { name:activeProfile.name }) : tx('Match for a medium dog')],
+      ['reasons',tx('Reasons & cautions')],
+      ['distance',tx('Distance')],
+      ['elevation',tx('Climb')],
+      ['duration',tx('Time')],
+      ['terrain',tx('Steepness')],
+      ['exposure',tx('Exposure')],
+      ['shade',tx('Shade')],
+      ['heat',tx('Heat')],
+      ['water',tx('Water')],
+      ['hazards',tx('Surface hazards')],
+      ['restrictions',tx('Dog rules')],
+      ['verification',tx('Verification')],
+    ];
+  }
 
   function esc(value){
     return String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
@@ -81,9 +86,9 @@
     window.history.replaceState(null, '', currentHref());
   }
 
-  function cellHtml(cell, label, trailName){
+  function cellHtml(cell, label, trailName, key){
     const accessible = `${trailName}, ${label}: ${cell.text}${cell.detail ? `. ${cell.detail}` : ''}`;
-    return `<div class="compare-cell compare-cell--${esc(cell.kind)}" role="group" aria-label="${esc(accessible)}">` +
+    return `<div class="compare-cell compare-cell--${esc(cell.kind)}${key === 'match' ? ' compare-cell--match' : ''}" role="group" aria-label="${esc(accessible)}">` +
       `<span>${esc(cell.text)}</span>` +
       (cell.detail ? `<small>${esc(cell.detail)}</small>` : '') +
       '</div>';
@@ -110,12 +115,8 @@
     const root = document.getElementById('compareRoot');
     const back = document.getElementById('compareBack');
     const notice = document.getElementById('compareNotice');
-    const context = document.getElementById('compareContext');
     const returnTarget = safeReturn(params.get('from'));
     back.href = returnTarget;
-    context.textContent = activeProfile && activeProfile.name && !activeProfile.general
-      ? tx('Compared for {name}', { name:activeProfile.name })
-      : tx('General comparison: no dog added');
 
     const selected = selectedIds
       .map(id => trails.find(trail => trail.id === id))
@@ -124,13 +125,13 @@
       notice.hidden = true;
       root.innerHTML = '<div class="compare-empty"><h2>' + tx('No trails selected') + '</h2>' +
         '<p>' + tx('Choose two or three trails from Browse to compare them here.') + '</p>' +
-        `<a href="${esc(returnTarget)}">${tx('Choose trails')}</a></div>`;
+        `<a class="btn btn--primary" href="${esc(returnTarget)}">${tx('Choose trails')}</a></div>`;
       return;
     }
 
     notice.hidden = selected.length >= 2;
     if(selected.length < 2){
-      notice.innerHTML = tx('Add one more trail for a useful comparison. <a href="{href}">Return to Browse</a>.', { href:esc(returnTarget) });
+      notice.textContent = tx('Add one more trail for a useful comparison.');
     }
 
     const subject = typeof effectiveOverrides === 'function'
@@ -152,15 +153,17 @@
     html += entries.map(entry =>
       `<div class="compare-cell compare-head"><div class="compare-area">${esc(entry.area)}</div>` +
       `<h2>${esc(entry.name)}</h2><div class="compare-actions">` +
-      `<a class="compare-open" href="trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(entry.id) : (entry.id)))}&from=${encodeURIComponent(compareReturn)}">${tx('Open trail →')}</a>` +
-      `<button type="button" class="compare-remove" data-remove-id="${esc(entry.id)}">${tx('Remove')}</button>` +
+      `<a class="btn btn--primary compare-open" href="trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(entry.id) : (entry.id)))}&from=${encodeURIComponent(compareReturn)}">${tx('Open')}</a>` +
+      `<button type="button" class="btn compare-remove" data-remove-id="${esc(entry.id)}">${tx('Remove')}</button>` +
       '</div></div>'
     ).join('');
-    ROWS.forEach(([key, label]) => {
+    rows().forEach(([key, label]) => {
       html += `<div class="compare-label">${esc(label)}</div>`;
-      html += entries.map(entry => cellHtml(entry.cells[key], label, entry.name)).join('');
+      html += entries.map(entry => cellHtml(entry.cells[key], label, entry.name, key)).join('');
     });
-    root.innerHTML = html + '</div></div>';
+    root.innerHTML = html + '</div></div>' +
+      (entries.length < stateApi.MAX_TRAILS
+        ? `<a class="btn compare-add" href="${esc(returnTarget)}">${tx('Add another trail')}</a>` : '');
     root.querySelectorAll('[data-remove-id]').forEach(button => {
       button.addEventListener('click', () => {
         const removed = entries.find(entry => entry.id === button.dataset.removeId);

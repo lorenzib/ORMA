@@ -47,6 +47,12 @@
             </intent-filter>
         </activity-alias>
 
+        <!-- Records a walk with the screen off (WalkTrackService.java). -->
+        <service
+            android:name=".WalkTrackService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -65,6 +71,13 @@
          web view; Capacitor asks for this when the page asks for location. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- A walk keeps recording with the screen off from a foreground service
+         with a notification. It starts on screen, when the walker taps
+         Start, so it needs no background location permission. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <uses-feature android:name="android.hardware.location.gps" android:required="false" />
 
