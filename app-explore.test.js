@@ -147,7 +147,7 @@ describe('Record is also where a route is planned', () => {
 describe('one button and icon set', () => {
   test('the main buttons share the forest primary, 12 px corners and 44 px height', () => {
     const css = read('styles.css');
-    expect(css).toContain('--btn-primary:#2E4034;');
+    expect(css).toContain('--btn-primary:#3D5445;');
     for(const rule of ['.hp-search-btn{', '.dw-btn-primary{', '.flow-btn{']){
       const body = css.slice(css.indexOf(rule), css.indexOf('}', css.indexOf(rule)));
       expect(body).toContain('background:var(--btn-primary)');

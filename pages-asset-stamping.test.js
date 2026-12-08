@@ -193,15 +193,15 @@ describe('asset cache keys are derived from the file', () => {
   // of pages pinned to whichever had gone stale.
   describe('pictures', () => {
     test('a hand-numbered key becomes the file\'s hash', () => {
-      const dir = site({ 'index.html':'<img src="logo.svg?v=5">', 'logo.svg':'<svg/>' });
+      const dir = site({ 'index.html':'<img src="logo.svg?v=6">', 'logo.svg':'<svg/>' });
       stampSite(dir);
       expect(read(dir,'index.html')).toContain(`logo.svg?v=${sha('<svg/>').slice(0,10)}`);
     });
 
     test('the same picture keyed differently on two pages ends up keyed once', () => {
       const dir = site({
-        'a.html':'<img src="logo.svg?v=5">',
-        'b.html':'<img src="logo.svg?v=3">',
+        'a.html':'<img src="logo.svg?v=6">',
+        'b.html':'<img src="logo.svg?v=4">',
         'logo.svg':'<svg/>',
       });
       stampSite(dir);

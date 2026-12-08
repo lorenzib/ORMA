@@ -648,11 +648,20 @@ describe('the existing-site verification boundary',()=>{
     // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Coldai under the Civetta from Pecol and the
     // Rifugio Fonda Savio in the Cadini di Misurina.
-    // Then 860 and 858 with three walks from the SAT path register: Passo
+    // Then 861 and 859 with four Livigno walks from Valtellina Outdoor: the
+    // Forcola lakes, the Rifugio Cassana and the Alpe Federia in Val
+    // Federia, and the Troi da li Tea above the village.
+    // Then 862 and 860 with a Piedmont walk on a CAI waymarked path: the
+    // old mule track from Sant’Ambrogio di Torino to the Sacra di San
+    // Michele.
+    // Then 864 and 862 with two valley walks in the Stelvio National Park
+    // from Valtellina Outdoor: the Val Zebrù to the Baite Campo and the Val
+    // di Rezzalo to the plain of San Bernardo.
+    // Then 867 and 865 with three walks from the SAT path register: Passo
     // Alplaner and Sella di Zoccolo in the Val di Bresimo, and the Rifugio
     // Paolina and the Hirzelweg from the Passo Costalunga.
-    expect(catalogue).toHaveLength(860);
-    expect(currentSiteTrails(catalogue)).toHaveLength(858);
+    expect(catalogue).toHaveLength(867);
+    expect(currentSiteTrails(catalogue)).toHaveLength(865);
   });
 
   test('requires the artwork the public trail page needs',()=>{
