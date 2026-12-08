@@ -363,8 +363,8 @@
     "pontedilegno-case-di-viso-scursai": {
       "dogRules": [
         "stelvio-zones-a-b"
-        ]
-      },
+      ]
+    },
     "tret-lago-di-tret-anello": {
       "dogRules": [
         "felixer-weiher-summer"
@@ -444,6 +444,15 @@
       "why": "No dated winter closure found for the toll road; the Sommereggerhütte at its end is open from mid-May to October, and the walk's own season (June to October, from its 2,100 m high point) sits inside it.",
       "url": "https://www.sommereggeralm.at/",
       "accessedAt": "2026-12-04"
+    },
+    {
+      "road": "Lienzer Dolomitenstraße (Tristach – Dolomitenhütte, toll road)",
+      "trails": [
+        "osttirol-karlsbader-huette-normalweg"
+      ],
+      "why": "Not shut for the season: the Dolomitenhütte at its end is open nearly all year (28 November 2025 – 1 November 2026), and the walk's own season (May to September, the board's best months) already sits inside any closure.",
+      "url": "https://www.osttirol.com/fileadmin/userdaten/pdf/a-z/H%C3%BCtten%C3%B6ffnungszeiten_Lienz_Winter.pdf",
+      "accessedAt": "2026-12-07"
     }
   ],
   "dogRules": {

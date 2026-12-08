@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-cima-di-grem-plassa-zambla",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 450,
+    "highestPointM": 1957,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.917341,
+    "lng": 9.79431,
+    "label": "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths.",
+    "About 7 km of the walk is mountain path (T2) across steep grassy slopes: narrow in places, keep your dog close and take it slowly.",
+    "There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cima di Grem from Plassa di Zambla": "Cima di Grem da Plassa di Zambla",
+    "Plassa above Zambla Alta (Oltre il Colle), at about 1,600 m near the Rifugio Cà d’Arera S.A.B.A., where path 237 starts": "Plassa sopra Zambla Alta (Oltre il Colle), a circa 1.600 m vicino al Rifugio Cà d’Arera S.A.B.A., dove parte il sentiero 237",
+    "Oltre il Colle asks for dogs on a lead of at most 3 m, or with a muzzle, on public ground, which includes its rural ways and paths.": "Oltre il Colle chiede i cani al guinzaglio di non più di 3 m, oppure con la museruola, sul suolo pubblico, che comprende strade rurali e sentieri.",
+    "About 7 km of the walk is mountain path (T2) across steep grassy slopes: narrow in places, keep your dog close and take it slowly.": "Circa 7 km del percorso sono sentiero di montagna (T2) su ripidi pendii erbosi: stretto a tratti, tieni il cane vicino e vai piano.",
+    "There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog.": "Non c’è ombra su questo versante esposto a sud: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}

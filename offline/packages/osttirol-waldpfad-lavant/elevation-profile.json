@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-waldpfad-lavant",
+  "distanceKm": 3.6,
+  "ascentM": 65,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 644
+    },
+    {
+      "km": 0.3,
+      "elev": 661
+    },
+    {
+      "km": 0.6,
+      "elev": 678
+    },
+    {
+      "km": 0.8,
+      "elev": 740
+    },
+    {
+      "km": 1.1,
+      "elev": 701
+    },
+    {
+      "km": 1.4,
+      "elev": 676
+    },
+    {
+      "km": 1.7,
+      "elev": 652
+    },
+    {
+      "km": 2,
+      "elev": 653
+    },
+    {
+      "km": 2.3,
+      "elev": 649
+    },
+    {
+      "km": 2.5,
+      "elev": 655
+    },
+    {
+      "km": 2.8,
+      "elev": 652
+    },
+    {
+      "km": 3.1,
+      "elev": 643
+    },
+    {
+      "km": 3.3,
+      "elev": 643
+    },
+    {
+      "km": 3.6,
+      "elev": 644
+    }
+  ]
+}

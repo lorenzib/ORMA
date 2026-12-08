@@ -20,7 +20,8 @@ describe('phone layouts', () => {
     expect(trails).toContain('#browseChipRow>.browse-chipmenu,#browseTools>.browse-saved-only{display:none;}');
     expect(trails).toContain('<div class="li-seg" id="brDistSeg"></div>');
     expect(trails).toContain('<div class="li-seg" id="brTerrainSeg"></div>');
-    expect(trails).toContain('id="browseSavedSheet"');
+    // No Saved only chip in the sheet: the Saved tab lists them (owner, 7 Dec).
+    expect(trails).not.toContain('id="browseSavedSheet"');
     // Wide screens keep the chips, so the sheet groups stay hidden there.
     expect(trails).toContain('#browseFiltersMenu .browse-filter-group--phone{display:none;}');
     const home = read('homepage-editorial.css');

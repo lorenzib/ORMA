@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "berg-drautal-17-kraeuter-rundweg",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 246,
+    "highestPointM": 748,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 46.749089,
+    "lng": 13.1458,
+    "label": "The village centre of Berg im Drautal, by the municipal office (Gemeindeamt), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The loop crosses the B100 main road (about 60 m) and follows a tertiary road for about 70 m: keep your dog on a short lead there.",
+    "Village lanes and farm roads make up about a third of the loop: keep your dog on a lead where cars pass.",
+    "The Berger Moos is a wet moor: keep your dog on the boardwalk and paths.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The 17-herbs round from Berg im Drautal": "L’anello delle 17 erbe da Berg im Drautal",
+    "The village centre of Berg im Drautal, by the municipal office (Gemeindeamt), the published start": "Il centro di Berg im Drautal, presso il municipio (Gemeindeamt), la partenza ufficiale",
+    "The loop crosses the B100 main road (about 60 m) and follows a tertiary road for about 70 m: keep your dog on a short lead there.": "L’anello attraversa la strada principale B100 (circa 60 m) e segue una strada secondaria per circa 70 m: lì tieni il cane al guinzaglio corto.",
+    "Village lanes and farm roads make up about a third of the loop: keep your dog on a lead where cars pass.": "Vie di paese e strade di campagna sono circa un terzo dell’anello: tieni il cane al guinzaglio dove passano le auto.",
+    "The Berger Moos is a wet moor: keep your dog on the boardwalk and paths.": "Il Berger Moos è una torbiera umida: tieni il cane sulla passerella e sui sentieri."
+  }
+}
