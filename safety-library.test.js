@@ -14,14 +14,19 @@ describe('Safety library', () => {
     expect(document.querySelectorAll('.sg-guide-card img')).toHaveLength(12);
     expect([...document.querySelectorAll('.sg-guide-card')].every(card => card.getAttribute('href'))).toBe(true);
     expect(document.querySelectorAll('.sg-category')).toHaveLength(3);
-    // One reading column, as on How scoring works: the three groups stack.
-    expect(html).toMatch(/\.sg-col\{max-width:760px;\}/);
+    // Owner's pick D (8 Dec 2026): each group is one row of four photo
+    // tiles across the laptop, two per row on smaller screens.
+    expect(html).toMatch(/\.sg-col\{max-width:1240px;\}/);
     expect(document.querySelector('.sg-col').closest('main')).not.toBeNull();
-    expect(html).toMatch(/\.sg-library\{[^}]*grid-template-columns:1fr/s);
+    expect(html).toMatch(/\.sg-guide-list\{[^}]*grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/s);
+    expect(html).toMatch(/@media\(max-width:1100px\)\{\s*\.sg-guide-list\{grid-template-columns:repeat\(2,minmax\(0,1fr\)\);\}/);
+    document.querySelectorAll('.sg-category').forEach(group => {
+      expect(group.querySelectorAll('.sg-guide-card')).toHaveLength(4);
+    });
   });
 
-  test('lists each guide as a white tappable row: a photo, a title and one line', () => {
-    // White only for what you tap: the guide rows and the quiz card.
+  test('lists each guide as a white tappable tile: a photo, a title and one line', () => {
+    // White only for what you tap: the guide tiles, the 112 button and the quiz.
     expect(html).toMatch(/\.sg-guide-title\{[^}]*font:700 17px\/1\.25/s);
     expect(html).toMatch(/\.sg-guide-card\{[^}]*border-radius:15px;[^}]*background:var\(--card\)/s);
     expect(html).not.toMatch(/\.sg-guide-card\{[^}]*box-shadow/s);
@@ -32,16 +37,17 @@ describe('Safety library', () => {
     expect(document.querySelectorAll('.sg-guide-arrow')).toHaveLength(0);
   });
 
-  test('opens on the same photo header as every safety guide', () => {
+  test('opens on a plain title, one short line and a tappable 112 button', () => {
     const hero = document.querySelector('.sg-hero');
     expect(hero.classList.contains('section-page-head')).toBe(true);
-    expect(hero.classList.contains('safety-photo-header')).toBe(true);
-    expect(document.body.classList.contains('safety-guide-article')).toBe(true);
-    expect(hero.querySelector('.safety-photo-header__image').getAttribute('src')).toBe('images/editorial/safety-library/altitude-with-your-dog-v1.jpg');
-    expect(hero.querySelector('.safety-topic').textContent).toBe('Safety library');
-    expect(html).toContain('<link rel="stylesheet" href="guides/safety-guide-system.css?v=20261106-1">');
-    // One short line, not a paragraph.
+    // No photo header: the owner turned it down for this page.
+    expect(hero.querySelector('img')).toBeNull();
+    expect(html).not.toContain('safety-guide-system.css');
     expect(document.querySelector('.sg-hero-copy').textContent).toBe('Short guides for safe mountain days with your dog.');
+    const sos = hero.querySelector('a.sg-sos');
+    expect(sos.getAttribute('href')).toBe('tel:112');
+    expect(sos.textContent.replace(/\s+/g, ' ').trim()).toBe('In an emergency, call 112');
+    expect(html).toMatch(/\.sg-sos\{[^}]*background:var\(--card\)/s);
     expect(html).toMatch(/\.sg-hero-copy\{[^}]*width:100%;[^}]*max-width:none/s);
     expect(html).not.toContain('ORMA mountain guidance');
     expect(html).not.toMatch(/\.sg-hero h1\{[^}]*font-size:/s);
@@ -56,23 +62,21 @@ describe('Safety library', () => {
     expect(html).toMatch(/\.sg-disclaimer\{[^}]*font-size:13px/s);
   });
 
-  test('opens with the five rules in the guides\' dark summary box, then 112', () => {
+  test('follows the guides with the five rules in a dark summary box, 112 and the quiz', () => {
     const overview = document.querySelector('.sg-side');
-    // The rules and the emergency number come before the guide cards.
-    // The quiz sits between them as a card in the page: a floating button
-    // covered the guide list on a laptop and the rules on a phone.
-    expect(overview.nextElementSibling.id).toBe('openReadinessQuiz');
-    expect(overview.nextElementSibling.nextElementSibling.classList.contains('sg-layout')).toBe(true);
+    // Guides first; the rules, the full 112 note and the quiz come after
+    // them (112 is also a button under the title).
+    expect(overview.previousElementSibling.classList.contains('sg-layout')).toBe(true);
+    expect(overview.querySelector('#openReadinessQuiz')).not.toBeNull();
     expect(document.querySelectorAll('.sg-rules li')).toHaveLength(5);
     expect(document.querySelector('#rulesHeading').textContent).toBe('Before every walk');
-    expect(document.querySelector('.sg-rules').classList.contains('guide-quick')).toBe(true);
-    expect(html).toMatch(/\.sg-rules\.guide-quick\{[^}]*background:#26402F/s);
+    expect(html).toMatch(/\.sg-rules\{[^}]*background:#26402F/s);
     expect(document.querySelector('.sg-rules li').textContent).toBe('Check conditions. Forecast, trail status and heat exposure.');
     expect(document.body.textContent).not.toMatch(/Every mountain day/i);
     expect(document.querySelector('.sg-emergency').textContent).toContain('European emergency');
     expect(document.querySelector('.sg-emergency').textContent).toContain('Veterinary ambulance');
     expect(document.querySelector('.sg-emergency a').getAttribute('href')).toBe('tel:112');
-    // 112 is the one coloured thing in the overview, and it comes first when stacked.
+    // 112 is the one coloured thing in the overview.
     expect(html).toMatch(/\.sg-emergency-call strong\{[^}]*color:var\(--safety-stop\)/s);
     expect(html).not.toContain('background:var(--emergency-bg)');
     expect(html).not.toMatch(/\.sg-rules\{[^}]*background:var\(--success\)/s);
@@ -128,7 +132,7 @@ describe('Safety library', () => {
     const pawImage = document.querySelector('a[href="guides/paw-protection.html"] img');
     expect(pawImage.classList.contains('sg-guide-image-paw')).toBe(true);
     expect(pawImage.getAttribute('alt')).toMatch(/dog.*off-lead.*forest trail/i);
-    expect(html).toMatch(/\.sg-guide-card img\{[^}]*border-radius:10px;[^}]*object-fit:cover/s);
+    expect(html).toMatch(/\.sg-guide-card img\{[^}]*aspect-ratio:4\/3;[^}]*object-fit:cover/s);
     expect(html).not.toMatch(/\.sg-guide-card img\{[^}]*filter:/s);
     expect(html).toContain('.sg-guide-card img.sg-guide-image-paw{object-position:center 72%;}');
     expect(document.body.textContent).toContain('Alpine plants and your dog');

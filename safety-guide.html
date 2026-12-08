@@ -17,29 +17,53 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261202-95">
 <style>
-/* One reading column, as on the guides and How scoring works: cream page,
-   white only for what you tap (the guide cards and the quiz). */
+/* Guides first, as photo tiles across the page; the rules, 112 and the quiz
+   follow them. White only for what you tap. */
 .safety-library-page .hp-prefooter{display:none!important;}
-.sg-col{max-width:760px;}
-.sg-wrap{padding-top:26px;padding-bottom:56px;}
-.safety-library-page.safety-guide-article .safety-photo-header.section-page-head{min-height:clamp(300px,28vw,380px);}
+.sg-col{max-width:1240px;}
+.sg-wrap{padding-top:8px;padding-bottom:56px;}
+.sg-hero{padding-top:32px;padding-bottom:6px;}
 .sg-hero-copy{width:100%;max-width:none;}
+.sg-sos{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--paper-line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;}
+.sg-sos strong{color:var(--safety-stop);font:700 17px/1 'Bricolage Grotesque',sans-serif;}
+.sg-sos:hover{border-color:var(--safety-stop);}
 .sg-kicker{display:block;margin-bottom:8px;color:var(--accent);font:700 11px/1.2 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
-.sg-side{display:block;margin:0;}
-.sg-rules.guide-quick{margin:0;padding:18px 22px 20px;border-radius:15px;background:#26402F;color:#F3F1EA;}
-.sg-rules .guide-quick__title{margin:0 0 10px;color:#C9DCCB;font:800 11px/1.2 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
+.sg-library{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:22px;}
+.sg-category{min-width:0;}
+.sg-category-head h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
+.sg-category-head p{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.4;}
+.sg-guide-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:14px;}
+.sg-guide-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);text-decoration:none;transition:border-color .16s ease;}
+.sg-guide-card:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(28,52,38,.12);}
+.sg-guide-card:hover .sg-guide-title{color:var(--accent);}
+.sg-guide-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:0;object-fit:cover;background:var(--bg);}
+.sg-guide-card img.sg-guide-image-cable-car{object-position:center 82%;}
+.sg-guide-card img.sg-guide-image-paw{object-position:center 72%;}
+.sg-guide-card-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 16px 15px;}
+.sg-guide-title{display:block;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);transition:color .16s ease;}
+.sg-guide-card p{margin:5px 0 0;color:var(--ink-soft);font-size:14.5px;line-height:1.45;}
+.sg-guide-time{display:block;margin-top:auto;padding-top:8px;color:var(--muted);font-size:13px;font-weight:600;}
+.sg-featured .sg-guide-card--featured{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);}
+.sg-featured .sg-guide-card--featured img{height:340px;aspect-ratio:auto;}
+.sg-featured .sg-guide-card--featured .sg-guide-card-copy{justify-content:center;padding:28px 32px;}
+.sg-featured .sg-guide-card--featured .sg-guide-title{font-size:30px;line-height:1.1;}
+.sg-featured .sg-guide-card--featured p{margin-top:10px;font-size:16px;}
+.sg-featured .sg-guide-card--featured .sg-guide-time{margin-top:14px;padding:0;}
+.sg-side{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin:44px 0 0;align-items:start;}
+.sg-rules{margin:0;padding:20px 24px 22px;border-radius:15px;background:#26402F;color:#F3F1EA;}
+.sg-rules__title{margin:0 0 10px;color:#C9DCCB;font:800 11px/1.2 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
 .sg-rules ol{display:grid;gap:7px;margin:0;padding-left:22px;}
 .sg-rules li{color:#F3F1EA;font-size:16px;line-height:1.5;}
 .sg-rules li::marker{color:#C9DCCB;font-weight:700;}
 .sg-rules b{color:#fff;}
-.sg-emergency{margin:18px 0 0;padding:0 0 18px;border-bottom:1px solid var(--paper-line);}
+.sg-side-more{display:grid;gap:18px;}
 .sg-emergency .sg-kicker{color:var(--safety-stop);}
 .sg-emergency-call{display:flex;align-items:center;gap:14px;text-decoration:none;}
 .sg-emergency-call strong{color:var(--safety-stop);font:700 36px/1 'Bricolage Grotesque',sans-serif;}
 .sg-emergency-call span{color:var(--ink);font-size:15px;line-height:1.45;}
 .sg-emergency p{margin:10px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.5;}
 .sg-emergency p b{color:var(--ink);}
-.sg-readiness-fab{display:flex;align-items:center;gap:14px;width:100%;margin:22px 0 0;padding:12px 18px 12px 12px;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .16s ease,box-shadow .16s ease;}
+.sg-readiness-fab{display:flex;align-items:center;gap:14px;width:100%;margin:0;padding:12px 18px 12px 12px;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .16s ease;}
 .sg-readiness-fab:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(28,52,38,.12);}
 .sg-readiness-fab:focus-visible{outline:3px solid var(--safety-info-soft);outline-offset:3px;}
 .sg-readiness-fab-icon{display:block;width:52px;height:52px;flex:none;overflow:hidden;border-radius:50%;}
@@ -48,23 +72,30 @@
 .sg-readiness-fab strong{color:var(--ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
 .sg-readiness-fab small{color:var(--ink-soft);font-size:14px;line-height:1.4;}
 .sg-readiness-fab-arrow{flex:none;color:var(--accent);font-size:20px;font-weight:700;}
-.sg-library{display:grid;grid-template-columns:1fr;gap:34px;margin-top:38px;}
-.sg-category{min-width:0;}
-.sg-category-head h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
-.sg-category-head p{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.4;}
-.sg-guide-list{display:grid;gap:10px;margin-top:14px;}
-.sg-guide-card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:10px 16px 10px 10px;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);text-decoration:none;transition:border-color .16s ease;}
-.sg-guide-card:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(28,52,38,.12);}
-.sg-guide-card:hover .sg-guide-title{color:var(--accent);}
-.sg-guide-card img{display:block;width:132px;height:92px;border-radius:10px;object-fit:cover;background:var(--bg);}
-.sg-guide-card img.sg-guide-image-cable-car{object-position:center 82%;}
-.sg-guide-card img.sg-guide-image-paw{object-position:center 72%;}
-.sg-guide-card-copy{min-width:0;}
-.sg-guide-title{display:block;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);transition:color .16s ease;}
-.sg-guide-card p{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.45;}
-.sg-guide-time{display:block;margin-top:6px;color:var(--muted);font-size:13px;font-weight:600;}
 
-.sg-disclaimer{margin:32px 0 0;color:var(--muted);font-size:13px;line-height:1.5;}
+.sg-disclaimer{margin:32px 0 0;max-width:760px;color:var(--muted);font-size:13px;line-height:1.5;}
+@media(max-width:1100px){
+  .sg-guide-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sg-col--E .sg-layout{grid-template-columns:minmax(0,1fr);}
+  .sg-col--E .sg-side{position:static;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-top:40px;}
+}
+@media(max-width:760px){
+  .sg-side,.sg-col--E .sg-side{grid-template-columns:minmax(0,1fr);}
+  .sg-featured .sg-guide-card--featured{display:flex;}
+  .sg-featured .sg-guide-card--featured img{height:auto;aspect-ratio:16/10;}
+  .sg-featured .sg-guide-card--featured .sg-guide-card-copy{padding:14px 16px 16px;}
+  .sg-featured .sg-guide-card--featured .sg-guide-title{font-size:22px;}
+}
+@media(max-width:620px){
+  .sg-hero{padding-top:24px;}
+  .sg-guide-list{gap:10px;}
+  .sg-guide-card-copy{padding:10px 12px 12px;}
+  .sg-guide-title{font-size:15.5px;}
+  .sg-guide-list .sg-guide-card p{display:none;}
+  .sg-rules{padding:16px 17px 18px;}
+  .sg-rules li{font-size:15px;}
+  .sg-emergency-call strong{font-size:32px;}
+}
 .sg-readiness-dialog{width:min(620px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:0;border:0;border-radius:var(--radius-modal);background:var(--card);color:var(--ink);box-shadow:var(--shadow-modal);}
 .sg-readiness-dialog::backdrop{background:rgba(23,42,28,.62);backdrop-filter:blur(3px);}
 .sg-quiz{padding:26px;}
@@ -91,27 +122,13 @@
 .sg-quiz-result-summary{margin:7px 0 0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations{margin:12px 0 0;padding:11px 0 0 18px;border-top:1px solid rgba(47,73,56,.13);color:var(--ink);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations li+li{margin-top:6px;}
-@media(max-width:620px){
-  .sg-wrap{padding-top:18px;}
-  .sg-rules.guide-quick{padding:16px 17px 18px;}
-  .sg-rules li{font-size:15px;}
-  .sg-emergency-call strong{font-size:32px;}
-  .sg-guide-card{grid-template-columns:96px minmax(0,1fr);gap:13px;padding:8px 12px 8px 8px;}
-  .sg-guide-card img{width:96px;height:80px;}
-  .sg-guide-card p{font-size:14px;}
-  .sg-guide-title{font-size:16px;}
-  
-  .sg-quiz{padding:20px;}
-  .sg-quiz-actions{align-items:stretch;flex-direction:column;}
-  .sg-quiz-validation{margin:0;}
-}
+@media(max-width:620px){.sg-quiz{padding:20px;}.sg-quiz-actions{align-items:stretch;flex-direction:column;}.sg-quiz-validation{margin:0;}}
 </style>
-<link rel="stylesheet" href="guides/safety-guide-system.css?v=20261106-1">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/safety-guide.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/safety-guide.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/safety-guide.html">
 </head>
-<body data-dog-banner="off" class="safety-library-page safety-guide-article">
+<body data-dog-banner="off" class="safety-library-page">
 
 <div class="topnav">
   <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
@@ -124,43 +141,16 @@
   </div>
 </div>
 
-<header class="sg-hero guide-hero safety-photo-header section-page-head content-canvas browse-canvas-head" style="--safety-photo-position:50% 45%;">
-  <img class="safety-photo-header__image" src="images/editorial/safety-library/altitude-with-your-dog-v1.jpg" alt="" width="1200" height="800" decoding="async" fetchpriority="high">
+<header class="sg-hero section-page-head content-canvas browse-canvas-head">
   <div class="section-page-head__copy">
-    <div class="safety-topic">Safety library</div>
     <h1>Dog safety</h1>
-    <p class="sg-hero-copy sub section-page-subtitle">Short guides for safe mountain days with your dog.</p>
+    <p class="sg-hero-copy section-page-subtitle">Short guides for safe mountain days with your dog.</p>
+    <a class="sg-sos" href="tel:112">In an emergency, call <strong>112</strong></a>
   </div>
 </header>
 
 <main class="sg-wrap section-page-wrap content-canvas browse-canvas-wrap" id="mainContent">
-  <div class="sg-col">
-  <!-- What to know before choosing a guide comes first, in the same dark
-       summary box every guide opens with; 112 sits right under it. -->
-  <aside class="sg-side" data-i18n-aria-label="a11y.safety.label.mountain-safety-overview" aria-label="Mountain-safety overview">
-    <section class="sg-rules guide-quick" aria-labelledby="rulesHeading">
-      <h2 class="guide-quick__title" id="rulesHeading">Before every walk</h2>
-      <ol>
-        <li><b>Check conditions.</b> Forecast, trail status and heat exposure.</li>
-        <li><b>Carry essentials.</b> Water, lead, muzzle and first aid.</li>
-        <li><b>Watch your dog.</b> Behaviour changes come before collapse.</li>
-        <li><b>Protect wildlife.</b> Use distance and keep control.</li>
-        <li><b>Leave a margin.</b> Turning back is part of good planning.</li>
-      </ol>
-    </section>
-    <section class="sg-emergency" aria-labelledby="emergencyHeading">
-      <span class="sg-kicker" id="emergencyHeading">In an emergency</span>
-      <a class="sg-emergency-call" href="tel:112"><strong>112</strong><span>European emergency: police, ambulance, fire or mountain rescue across the EU.</span></a>
-      <p><b>Veterinary ambulance:</b> varies by region. Nearest regional help and directions belong on each trail map.</p>
-    </section>
-  </aside>
-
-  <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
-    <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
-    <span class="sg-readiness-fab-copy"><strong>Paws ready?</strong><small>60-second trail quiz. Five quick checks before you set off.</small></span>
-    <span class="sg-readiness-fab-arrow" aria-hidden="true">→</span>
-  </button>
-
+  <div class="sg-col sg-col--D">
   <div class="sg-layout">
     <div class="sg-library" data-i18n-aria-label="a11y.safety.label.safety-guides" aria-label="Safety guides">
       <section class="sg-category" data-tone="info" aria-labelledby="beforeHeading">
@@ -194,7 +184,30 @@
       </section>
     </div>
   </div>
-
+  <aside class="sg-side" data-i18n-aria-label="a11y.safety.label.mountain-safety-overview" aria-label="Mountain-safety overview">
+    <section class="sg-rules" aria-labelledby="rulesHeading">
+      <h2 class="sg-rules__title" id="rulesHeading">Before every walk</h2>
+      <ol>
+        <li><b>Check conditions.</b> Forecast, trail status and heat exposure.</li>
+        <li><b>Carry essentials.</b> Water, lead, muzzle and first aid.</li>
+        <li><b>Watch your dog.</b> Behaviour changes come before collapse.</li>
+        <li><b>Protect wildlife.</b> Use distance and keep control.</li>
+        <li><b>Leave a margin.</b> Turning back is part of good planning.</li>
+      </ol>
+    </section>
+    <div class="sg-side-more">
+      <section class="sg-emergency" aria-labelledby="emergencyHeading">
+        <span class="sg-kicker" id="emergencyHeading">In an emergency</span>
+        <a class="sg-emergency-call" href="tel:112"><strong>112</strong><span>European emergency: police, ambulance, fire or mountain rescue across the EU.</span></a>
+        <p><b>Veterinary ambulance:</b> varies by region. Nearest regional help and directions belong on each trail map.</p>
+      </section>
+      <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
+        <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
+        <span class="sg-readiness-fab-copy"><strong>Paws ready?</strong><small>60-second trail quiz. Five quick checks before you set off.</small></span>
+        <span class="sg-readiness-fab-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </aside>
   <p class="sg-disclaimer">This library provides general information, not veterinary advice. If your dog shows signs of heat stress, injury or exhaustion, stop early and seek professional help when symptoms do not resolve promptly.</p>
   </div>
 </main>
