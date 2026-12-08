@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-val-zebru-baite-campo",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.44,
+    "ascentM": 394,
+    "highestPointM": 1993,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 46.464584,
+    "lng": 10.430482,
+    "label": "The car park at Niblogo (about 1,610 m), the hamlet above Madonna dei Monti where the road ends, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A long walk of 14.5 km: allow the whole day, and in autumn plan to be back with plenty of daylight, as the board advises.",
+    "Stretches of the road are rough, and slippery on wet leaves or on ice on cold autumn mornings: wear proper shoes.",
+    "In summer a shuttle and service vehicles drive the valley road: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Zebrù to the Baite Campo from Niblogo": "Val Zebrù fino alle Baite Campo da Niblogo",
+    "The car park at Niblogo (about 1,610 m), the hamlet above Madonna dei Monti where the road ends, the published start": "Il parcheggio di Niblogo (circa 1.610 m), la frazione sopra Madonna dei Monti dove finisce la strada, la partenza ufficiale",
+    "A long walk of 14.5 km: allow the whole day, and in autumn plan to be back with plenty of daylight, as the board advises.": "Una camminata lunga, 14,5 km: metti in conto l’intera giornata e in autunno prevedi il rientro con un buon margine di luce, come consiglia l’ente.",
+    "Stretches of the road are rough, and slippery on wet leaves or on ice on cold autumn mornings: wear proper shoes.": "Alcuni tratti della strada hanno il fondo sconnesso e sono scivolosi con le foglie bagnate o con il ghiaccio nelle mattine fredde d’autunno: porta scarpe adatte.",
+    "In summer a shuttle and service vehicles drive the valley road: keep your dog close.": "D’estate una navetta e mezzi di servizio percorrono la strada della valle: tieni il cane vicino."
+  }
+}
