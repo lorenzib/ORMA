@@ -153,6 +153,8 @@ describe('Saved is wired into the app only', () => {
   test('the website page is hidden under the Saved screen', () => {
     const shell = read('app-shell.css');
     expect(shell).toContain('html.orma-app body.app-saved-hub .wrap,');
-    expect(shell).toContain('html.orma-app body.app-saved-hub .dog-profile-banner,');
+    // The "Add your dog" banner stays for a guest (owner, 8 Dec 2026).
+    expect(shell).not.toContain('html.orma-app body.app-saved-hub .dog-profile-banner,');
+    expect(shell).not.toContain('body:has(#savedTrailsPane) .dog-profile-banner,');
   });
 });

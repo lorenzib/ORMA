@@ -32,7 +32,6 @@
   html.orma-app body:has(#returningCustomerHomepage) .site-footer,
   html.orma-app body:has(#returningCustomerHomepage) #liToolbar .li-search{display:none !important;}
 }
-html.app-plain body:has(#savedTrailsPane) .dog-profile-banner,
 html.app-plain body:has(#savedTrailsPane) .wrap,
 html.app-plain body:has(#savedTrailsPane) .ep-mfooter,
 html.app-plain body:has(#savedTrailsPane) .site-footer,
@@ -257,9 +256,9 @@ html.orma-app body.app-you-hub .site-footer{display:none !important;}
 
 /* The Saved tab: app-saved.js draws .app-saved at the top of saved.html
    opened plainly, and body.app-saved-hub hides the website page under it.
-   Good today first, then Not today with the reason, then your drawn routes. */
+   Good today first, then Not today with the reason, then your drawn routes.
+   The "Add your dog" banner stays above it for a guest (owner, 8 Dec 2026). */
 html.orma-app body.app-saved-hub{background:#F5F2E8;}
-html.orma-app body.app-saved-hub .dog-profile-banner,
 html.orma-app body.app-saved-hub .wrap,
 html.orma-app body.app-saved-hub .ep-mfooter,
 html.orma-app body.app-saved-hub .site-footer{display:none !important;}
