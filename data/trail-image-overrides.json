@@ -13643,6 +13643,23 @@
       }
     },
     {
+      "id": "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele",
+      "approvedReviewId": "commons-valsusa-sant-ambrogio-cai-502-sacra-di-san-michele-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sant-ambrogio-sacra-di-san-michele.jpg",
+        "heroImage": "images/trails/sant-ambrogio-sacra-di-san-michele.jpg",
+        "imageAlt": "A tall stone abbey with towers and arched windows rises above a steep slope of dense green woods, with leafy branches in the foreground under a pale sky",
+        "imageCredit": "The Sacra di San Michele above the woods, where the walk turns back (photo of the abbey, a named point on the line)",
+        "imageCreditText": "The Sacra di San Michele above the woods, where the walk turns back (photo of the abbey, a named point on the line) by Mongolo1984",
+        "imageCreator": "Mongolo1984",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sacra_di_San_Michele,_panorama_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsusa-venaus-sentiero-gufi-basso",
       "approvedReviewId": "commons-valsusa-venaus-sentiero-gufi-basso-on-route",
       "approvedAt": "2026-11-19T22:00:00.000Z",
@@ -13694,6 +13711,40 @@
       }
     },
     {
+      "id": "valtellina-alpe-federia",
+      "approvedReviewId": "commons-valtellina-alpe-federia-on-route",
+      "approvedAt": "2026-12-08T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-alpe-federia.jpg",
+        "heroImage": "images/trails/valtellina-alpe-federia.jpg",
+        "imageAlt": "A broad green valley under a blue sky, with a stream winding along its grassy floor, larch forest on the left slope and open pasture rising on the right",
+        "imageCredit": "The middle of Val Federia, looking up the valley",
+        "imageCreditText": "The middle of Val Federia, looking up the valley by FkMohr",
+        "imageCreator": "FkMohr",
+        "imageLicence": "CC BY-SA 3.0 DE",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Federiatal-S.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-lach-da-la-forcola",
+      "approvedReviewId": "commons-valtellina-lach-da-la-forcola-on-route",
+      "approvedAt": "2026-12-08T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-lach-da-la-forcola.jpg",
+        "heroImage": "images/trails/valtellina-lach-da-la-forcola.jpg",
+        "imageAlt": "A wide view down a bare high valley of brown-green grass and scree with a road winding along its floor, a dark pointed mountain in the middle and white clouds in a blue sky",
+        "imageCredit": "The Valle della Forcola from the path between the Forcola di Livigno and La Colma",
+        "imageCreditText": "The Valle della Forcola from the path between the Forcola di Livigno and La Colma by Capricorn4049",
+        "imageCreator": "Capricorn4049",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Valle_della_Forcola.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valtellina-passo-di-campagneda",
       "approvedReviewId": "mapillary-valtellina-passo-di-campagneda-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -13724,6 +13775,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=558122092473106",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-rifugio-cassana-val-federia",
+      "approvedReviewId": "commons-valtellina-rifugio-cassana-val-federia-on-route",
+      "approvedAt": "2026-12-08T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-rifugio-cassana-val-federia.jpg",
+        "heroImage": "images/trails/valtellina-rifugio-cassana-val-federia.jpg",
+        "imageAlt": "A pale gravel track winds in hairpins down green alpine pasture dotted with stones towards a stream on a wide valley floor, with dark conifer forest on the far slope",
+        "imageCredit": "The hairpins of the track to the Rifugio Cassana, looking down into Val Federia",
+        "imageCreditText": "The hairpins of the track to the Rifugio Cassana, looking down into Val Federia by qwesy qwesy",
+        "imageCreator": "qwesy qwesy",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pass_Chaschauna_-_panoramio_(7).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-troi-da-li-tea",
+      "approvedReviewId": "commons-valtellina-troi-da-li-tea-on-route",
+      "approvedAt": "2026-12-08T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-troi-da-li-tea.jpg",
+        "heroImage": "images/trails/valtellina-troi-da-li-tea.jpg",
+        "imageAlt": "A small stone hut with a wooden door stands beside a narrow path on a steep grassy slope with a wooden rail fence, above dark conifer forest, with rocky mountains and white clouds beyond",
+        "imageCredit": "A stone hut on the path along the west side of the Livigno valley",
+        "imageCreditText": "A stone hut on the path along the west side of the Livigno valley by ulmax",
+        "imageCreator": "ulmax",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

@@ -3697,6 +3697,31 @@
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
     },
+    "valtellina-lach-da-la-forcola": {
+      "name": "Forcola lakes from the Forcola di Livigno",
+      "slug": "forcola-lakes-forcola-di-livigno",
+      "gloss": "a high path from the car park at the Forcola di Livigno pass across the steep side of the Valle della Forcola towards La Colma, then up to the small lakes of the Forcola on the watershed with Switzerland, and back the same way"
+    },
+    "valtellina-rifugio-cassana-val-federia": {
+      "name": "Rifugio Cassana from Val Federia",
+      "slug": "rifugio-cassana-val-federia-livigno",
+      "gloss": "a long climb from the Ponte Calcheira car park at Livigno along the Federia stream to the Plan da l’Isoleta, then up the hairpins of track N172 across the Plan di Mort to the Rifugio Cassana at 2,601 m, just below the pass into the Engadine, and back the same way"
+    },
+    "valtellina-alpe-federia": {
+      "name": "Alpe Federia along the Federia stream",
+      "slug": "alpe-federia-val-federia-livigno",
+      "gloss": "an easy valley walk from the Ponte Calcheira car park at Livigno up the gravel track along the Federia stream, past the picnic green of Luleta, the Plan da l’Isoleta and the Baitel da li Cheseira Veglia to the dairy alp of Federia at 2,210 m, and back the same way"
+    },
+    "valtellina-troi-da-li-tea": {
+      "name": "Troi da li Tea, the path of the tee above Livigno",
+      "slug": "troi-da-li-tea-livigno",
+      "gloss": "a balcony path along the whole west side of the Livigno valley, from the Pont Lonch car park past the old shepherds’ summer houses, the tee, of Florin, Borch, Pel, Rin and Plan to the Ponte Calcheira at the mouth of Val Federia, and back the same way"
+    },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "name": "The old mule track from Sant’Ambrogio to the Sacra di San Michele",
+      "slug": "sacra-di-san-michele-sant-ambrogio-mulattiera",
+      "gloss": "CAI path 502, the cobbled mule track of the Via Crucis, from Sant’Ambrogio di Torino up through the oak and chestnut woods of Monte Pirchiriano and the hamlet of San Pietro to the Sacra di San Michele, and back the same way"
+    },
     "valtellina-val-zebru-baite-campo": {
       "name": "Val Zebrù to the Baite Campo from Niblogo",
       "slug": "val-zebru-baite-campo-niblogo",
