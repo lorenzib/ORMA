@@ -13040,6 +13040,18 @@
         }
       }
     },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "highPoint": 910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 910
+      }
+    },
     "valsusa-venaus-sentiero-gufi-basso": {
       "highPoint": 877,
       "recommended": {
