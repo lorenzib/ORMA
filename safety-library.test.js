@@ -10,8 +10,8 @@ describe('Safety library', () => {
 
   test('uses the approved guide-first structure with photo-led links', () => {
     expect(document.querySelector('h1').textContent).toBe('Dog safety');
-    expect(document.querySelectorAll('.sg-guide-card')).toHaveLength(12);
-    expect(document.querySelectorAll('.sg-guide-card img')).toHaveLength(12);
+    expect(document.querySelectorAll('.sg-category .sg-guide-card')).toHaveLength(12);
+    expect(document.querySelectorAll('.sg-category .sg-guide-card img')).toHaveLength(12);
     expect([...document.querySelectorAll('.sg-guide-card')].every(card => card.getAttribute('href'))).toBe(true);
     expect(document.querySelectorAll('.sg-category')).toHaveLength(3);
     // Owner's pick D (8 Dec 2026): each group is one row of four photo
@@ -112,7 +112,7 @@ describe('Safety library', () => {
   });
 
   test('uses the original photographic safety-library imagery with a coherent UI treatment', () => {
-    const guideImages = [...document.querySelectorAll('.sg-guide-card img')];
+    const guideImages = [...document.querySelectorAll('.sg-category .sg-guide-card img')];
     const sources = guideImages.map(image => image.getAttribute('src'));
     expect(sources).toEqual(expect.arrayContaining([
       'images/editorial/safety-library/altitude-with-your-dog-v1.jpg',
@@ -136,6 +136,31 @@ describe('Safety library', () => {
     expect(html).not.toMatch(/\.sg-guide-card img\{[^}]*filter:/s);
     expect(html).toContain('.sg-guide-card img.sg-guide-image-paw{object-position:center 72%;}');
     expect(document.body.textContent).toContain('Alpine plants and your dog');
+  });
+
+  test('puts this season\'s three guides in a band above the groups, picked from the month', () => {
+    const bands = [...document.querySelectorAll('.sg-season[data-months]')];
+    // Owner's pick S1 (8 Dec 2026): one band at a time, switched by the date.
+    expect(bands.map(band => band.dataset.months)).toEqual(['12,1,2,3', '4,5,6', '7,8', '9,10,11']);
+    const months = bands.flatMap(band => band.dataset.months.split(',').map(Number)).sort((a, b) => a - b);
+    expect(months).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+    bands.forEach(band => {
+      expect(band.hidden).toBe(true);
+      expect(band.querySelectorAll('.sg-guide-card')).toHaveLength(3);
+      band.querySelectorAll('.sg-guide-card img').forEach(img => expect(img.getAttribute('loading')).toBe('lazy'));
+      band.querySelectorAll('.sg-guide-card').forEach(card => {
+        expect(document.querySelector(`.sg-category a[href="${card.getAttribute('href')}"]`)).not.toBeNull();
+      });
+    });
+    expect(bands[0].querySelector('.sg-guide-card').getAttribute('href')).toBe('guides/winter-walks-with-your-dog.html');
+    expect(bands[2].querySelector('.sg-guide-card').getAttribute('href')).toBe('guides/heat-overheating.html');
+    expect(bands[0].nextElementSibling.nextElementSibling.nextElementSibling.nextElementSibling.tagName).toBe('SCRIPT');
+
+    const script = [...document.querySelectorAll('script')].find(item => item.textContent.includes('.sg-season[data-months]'));
+    const RealDate = Date;
+    global.Date = class extends RealDate { constructor(){ super(2026, 11, 8); } };
+    try { window.eval(script.textContent); } finally { global.Date = RealDate; }
+    expect(bands.map(band => band.hidden)).toEqual([false, true, true, true]);
   });
 
   test('shows a tailored recommendation as soon as all five answers are complete', () => {

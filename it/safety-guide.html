@@ -72,6 +72,10 @@
 .sg-readiness-fab small{color:var(--ink-soft);font-size:14px;line-height:1.4;}
 .sg-readiness-fab-arrow{flex:none;color:var(--accent);font-size:20px;font-weight:700;}
 
+.sg-season{padding:22px 24px 24px;border-radius:15px;background:#E3ECEF;}
+.sg-season h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
+.sg-season-line{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.4;}
+.sg-season .sg-guide-list{grid-template-columns:repeat(3,minmax(0,1fr));}
 .sg-disclaimer{margin:32px 0 0;max-width:760px;color:var(--muted);font-size:13px;line-height:1.5;}
 @media(max-width:1100px){
   .sg-guide-list{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -87,6 +91,10 @@
 }
 @media(max-width:620px){
   .sg-hero{padding-top:24px;}
+  .sg-season{padding:16px 14px;}
+  .sg-season .sg-guide-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sg-season .sg-guide-list>.sg-guide-card:first-child{grid-column:1/-1;}
+  .sg-season .sg-guide-list>.sg-guide-card:first-child p{display:block;}
   .sg-guide-list{gap:10px;}
   .sg-guide-card-copy{padding:10px 12px 12px;}
   .sg-guide-title{font-size:15.5px;}
@@ -152,6 +160,49 @@
   <div class="sg-col sg-col--D">
   <div class="sg-layout">
     <div class="sg-library" aria-label="Guide alla sicurezza">
+      <section class="sg-season" data-months="12,1,2,3" aria-labelledby="season-winter" hidden>
+        <span class="sg-kicker">Di stagione · inverno</span>
+        <h2 id="season-winter">Neve, freddo e giornate corte</h2>
+        <p class="sg-season-line">Da leggere prima di un’uscita d’inverno.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/winter-walks-with-your-dog.html"><img loading="lazy" src="../images/editorial/safety-library/winter-walks-snowy-dog-v1.jpg" alt="Uno spaniel nero e focato sdraiato nella neve alta, con la neve attaccata al pelo" width="1200" height="922" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Passeggiate invernali con il cane</span><p>Sentieri sgomberati, freddo, sale sulle zampe e giornate corte.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/paw-protection.html"><img loading="lazy" class="sg-guide-image-paw" src="../images/editorial/safety-library/paw-protection-forest-dog-v4.jpg" alt="Cane con pettorina, senza guinzaglio, fermo su uno stretto sentiero nel bosco" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Proteggere le zampe</span><p>Roccia calda, ghiaione e neve, e cosa fare se si taglia un cuscinetto.</p><span class="sg-guide-time">3 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/dogs-on-cable-cars.html"><img loading="lazy" class="sg-guide-image-cable-car" src="../images/editorial/safety-library/dogs-on-cable-cars-v6.jpg" alt="Cane con una pettorina blu che riposa dentro una funivia di montagna" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">In funivia con il tuo cane</span><p>Aiuta un cane nervoso ad affrontare la cabina e la museruola.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="4,5,6" aria-labelledby="season-spring" hidden>
+        <span class="sg-kicker">Di stagione · primavera</span>
+        <h2 id="season-spring">Animali giovani e greggi in alpeggio</h2>
+        <p class="sg-season-line">Da leggere prima di un’uscita in primavera.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/wildlife-on-the-trail.html"><img loading="lazy" src="../images/editorial/safety-library/wildlife-marmot-cortina-v1.jpg" alt="Una marmotta che spunta dall’erba in un prato vicino a Cortina d’Ampezzo" width="1280" height="853" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Animali selvatici sul sentiero</span><p>Marmotte, camosci e uccelli che nidificano: come evitare che il cane li insegua.</p><span class="sg-guide-time">3 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/livestock-guard-dogs.html"><img loading="lazy" src="../images/editorial/safety-library/livestock-guardian-dogs-v1.jpg" alt="Due cani da guardiania bianchi che sorvegliano un pascolo alpino" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Cani da guardiania</span><p>Stai alla larga dal gregge e sai cosa fare se un cane da guardiania si avvicina.</p><span class="sg-guide-time">3 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/alpine-plants-for-dogs.html"><img loading="lazy" src="../images/editorial/safety-library/flowers-plants-dogs.jpg" alt="Fiori alpini gialli che crescono accanto a un sentiero nel bosco" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Il tuo cane e le piante alpine</span><p>Quali piante tenere d’occhio e cosa fare se il cane ne mangia una.</p><span class="sg-guide-time">Strumento di ricerca</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="7,8" aria-labelledby="season-summer" hidden>
+        <span class="sg-kicker">Di stagione · estate</span>
+        <h2 id="season-summer">Caldo, acqua e quota</h2>
+        <p class="sg-season-line">Da leggere prima di un’uscita d’estate.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/heat-overheating.html"><img loading="lazy" src="../images/editorial/safety-library/heat-hydration-stream-dog-v1.jpg" alt="Un cane piccolo con una pettorina rossa che beve da un ruscello alpino poco profondo" width="1125" height="750" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Il caldo e il tuo cane</span><p>Riconosci presto il colpo di calore e sai come rinfrescare il cane.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/water-for-dogs-on-trail.html"><img loading="lazy" src="../images/editorial/safety-library/dog-hydration-lake-unbranded-v1.jpg" alt="Un cane con una pettorina rossa che ansima, sdraiato all’ombra accanto a un lago di montagna turchese" width="1086" height="724" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Acqua sul sentiero</span><p>Quanta portarne e dove fare rifornimento.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/altitude-with-your-dog.html"><img loading="lazy" src="../images/editorial/safety-library/altitude-with-your-dog-v1.jpg" alt="Un cane bianco e nero che corre verso l’obiettivo su un sentiero di montagna ombreggiato nel bosco" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Il cane in quota</span><p>Meno ossigeno, un primo giorno facile e quando tornare indietro.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="9,10,11" aria-labelledby="season-autumn" hidden>
+        <span class="sg-kicker">Di stagione · autunno</span>
+        <h2 id="season-autumn">Stagione di caccia e rifugi in chiusura</h2>
+        <p class="sg-season-line">Da leggere prima di un’uscita d’autunno.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/dog-rules-in-the-mountains.html"><img loading="lazy" src="../images/editorial/safety-library/dog-rules-val-san-nicolo-v1.jpg" alt="Un cane nella neve che guarda le baite della Val San Nicolò, in Val di Fassa" width="1280" height="960" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Regole per i cani in montagna</span><p>Guinzaglio, museruola, parchi e pascoli: cosa vale quasi ovunque.</p><span class="sg-guide-time">3 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/dogs-at-rifugi.html"><img loading="lazy" src="../images/editorial/safety-library/dogs-at-rifugi.jpg" alt="Un rifugio di montagna sotto un’alta cima rocciosa" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">In rifugio con il cane</span><p>Chiama prima. Terrazza, sala e pernottamento sono domande diverse.</p><span class="sg-guide-time">2 min di lettura</span></span></a>
+          <a class="sg-guide-card" href="guides/paw-protection.html"><img loading="lazy" class="sg-guide-image-paw" src="../images/editorial/safety-library/paw-protection-forest-dog-v4.jpg" alt="Cane con pettorina, senza guinzaglio, fermo su uno stretto sentiero nel bosco" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Proteggere le zampe</span><p>Roccia calda, ghiaione e neve, e cosa fare se si taglia un cuscinetto.</p><span class="sg-guide-time">3 min di lettura</span></span></a>
+        </div>
+      </section>
+      <!-- One band shows, picked from today's month; the others stay hidden
+           (their photos are lazy, so hidden ones never load). -->
+      <script>(function(){var m=new Date().getMonth()+1;document.querySelectorAll('.sg-season[data-months]').forEach(function(s){if(s.getAttribute('data-months').split(',').indexOf(String(m))>-1)s.hidden=false;});})();</script>
       <section class="sg-category" data-tone="info" aria-labelledby="beforeHeading">
         <div class="sg-category-head"><h2 id="beforeHeading">Prima di partire</h2><p>Pianifica in base al tuo cane e al percorso</p></div>
         <div class="sg-guide-list">
