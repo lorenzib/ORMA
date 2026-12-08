@@ -223,7 +223,36 @@
     };
   }
 
+  // Season tabs: open on the season of today's date; without script every season shows.
+  function initSeasons(today){
+    const tabs = Array.from(document.querySelectorAll('.apg-season-tab'));
+    if(!tabs.length) return;
+    const current = seasonOfMonth((today || new Date()).getMonth() + 1);
+    const select = (season, focus) => {
+      tabs.forEach(tab => {
+        const on = tab.dataset.season === season;
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if(panel) panel.hidden = !on;
+        if(on && focus) tab.focus();
+      });
+    };
+    tabs.forEach((tab, index) => {
+      if(tab.dataset.season === current){ const now = tab.querySelector('.apg-season-now'); if(now) now.hidden = false; }
+      tab.addEventListener('click', () => select(tab.dataset.season));
+      tab.addEventListener('keydown', event => {
+        const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+        if(!step) return;
+        event.preventDefault();
+        select(tabs[(index + step + tabs.length) % tabs.length].dataset.season, true);
+      });
+    });
+    select(current);
+  }
+
   function init(){
+    initSeasons();
     const root = document.getElementById('alpinePlantsGuide');
     if(!root) return;
     const controls = {
@@ -393,7 +422,7 @@
       });
   }
 
-  const api = { PRESENTATION, HABITATS, normalized, habitatFacets, matches, floweringMonths, seasonOfMonth, inFlower, stateFromUrl, plantCard, localizePlant };
+  const api = { PRESENTATION, HABITATS, normalized, habitatFacets, matches, floweringMonths, seasonOfMonth, inFlower, stateFromUrl, plantCard, localizePlant, initSeasons };
   global.DoloPawsAlpinePlants = api;
   if(typeof module !== 'undefined' && module.exports) module.exports = api;
   if(typeof document !== 'undefined'){

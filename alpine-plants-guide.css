@@ -110,3 +110,46 @@
 .apg-help-steps b{display:block;margin-bottom:2px}
 .apg-help-dont{margin:auto 0 0;padding:10px 12px;border-radius:10px;background:var(--safety-caution-soft);color:var(--safety-caution);font-size:12.5px;font-weight:600}
 @media(max-width:980px){.apg-top{grid-template-columns:1fr}.apg-top-photo{height:140px}}
+/* 8 Dec: season-aware top (owner picked mock F): season tabs, small plant cards, blue side summary */
+.apg-seasons{margin:0 0 26px}
+.apg-season-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.apg-season-tab{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--paper-line);border-radius:14px;background:#FFFFFF;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.apg-season-tab b{display:flex;align-items:center;gap:6px;font-size:17px;line-height:1.2}
+.apg-season-tab small{display:block;color:var(--ink-soft);font-size:13px}
+.apg-season-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#FFFFFF}
+.apg-season-tab[aria-selected="true"] small{color:#CFDCD2}
+.apg-season-tab:focus-visible{outline:3px solid rgba(62,122,145,.4);outline-offset:2px}
+.apg-season-icon,.apg-help-icon,.apg-seasons .guide-quick__icon{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA}
+.apg-season-icon svg,.apg-help-icon svg,.apg-seasons .guide-quick__icon svg{display:block;width:100%;height:100%}
+.apg-season-tab[aria-selected="true"] .apg-season-icon{background:#FFFFFF}
+.apg-season-now{padding:2px 7px;border-radius:999px;background:#F2E3B8;color:var(--ink);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.apg-season-panel{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:22px;align-items:start}
+.apg-season-panel+.apg-season-panel{margin-top:22px}
+.apg-season-panel[hidden]{display:none}
+body.safety-guide-article main .apg-seasons .apg-season-head{margin:0 0 14px!important;font-size:26px!important;line-height:1.2!important}
+.apg-season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.apg-season-card{position:relative;overflow:hidden;margin:0;border:1px solid var(--paper-line);border-radius:14px;background:#FFFFFF;box-shadow:0 1px 3px rgba(38,64,47,.06)}
+.apg-season-card img{display:block;width:100%;height:96px;object-fit:cover;background:var(--sage-dim)}
+.apg-season-card>div{padding:9px 12px 12px}
+body.safety-guide-article main .apg-seasons .apg-season-card h4{margin:5px 0 2px!important;font-size:15.5px!important;line-height:1.25!important}
+body.safety-guide-article main .apg-seasons .apg-season-card p{margin:0;color:var(--ink-soft)!important;font-size:13.5px!important;line-height:1.4!important}
+.apg-season-flag{position:absolute;top:8px;left:8px;padding:3px 8px;border-radius:999px;background:var(--ink);color:#FFFFFF;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.apg-season-tag{display:inline-block;padding:3px 8px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.apg-season-tag--dangerous{background:var(--safety-stop-soft);color:var(--safety-stop)}
+.apg-season-tag--caution{background:var(--safety-caution-soft);color:var(--safety-caution)}
+.apg-season-tag--safe{background:var(--safety-safe-soft);color:var(--safety-safe)}
+.safety-guide-article .apg-seasons .guide-quick.guide-quick--side{position:sticky;top:88px;margin:0;padding:22px 24px 24px;background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2}
+.apg-seasons .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.apg-seasons .guide-quick--side .guide-quick__icon{background:#FFFFFF}
+body.safety-guide-article main .apg-seasons .guide-quick--side .guide-quick__title{margin:0!important;color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important}
+body.safety-guide-article main .apg-seasons .guide-quick--side ul li{color:#1F3A4A!important}
+.apg-season-after{display:grid;gap:14px;width:calc(100% - 312px);margin-top:16px}
+.apg-seasons .apg-help{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;border:1px solid var(--paper-line);border-left:5px solid var(--safety-caution);border-radius:14px;background:#FFFFFF;scroll-margin-top:90px}
+.apg-help-kicker{display:block;color:var(--safety-caution);font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+body.safety-guide-article main .apg-seasons .apg-help h2{margin:2px 0 4px!important;font-size:18px!important;line-height:1.25!important}
+body.safety-guide-article main .apg-seasons .apg-help p{margin:0;font-size:15px!important;line-height:1.5!important}
+.apg-finder-link{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--paper-line);border-radius:14px;background:#FFFFFF;color:var(--ink-soft);font-size:14px;text-decoration:none}
+.apg-finder-link b{color:var(--ink)}
+.apg-finder-btn{margin-left:auto;padding:9px 14px;border-radius:10px;background:var(--ink);color:#FFFFFF;font-size:13px;font-weight:800;white-space:nowrap}
+@media(max-width:900px){.apg-season-panel{grid-template-columns:minmax(0,1fr)}.safety-guide-article .apg-seasons .guide-quick.guide-quick--side{position:static}.apg-season-after{width:auto}.apg-season-tabs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-18px;padding-right:18px}.apg-season-tab{flex:0 0 auto;scroll-snap-align:start}}
+@media(max-width:640px){.apg-season-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.apg-finder-link{flex-wrap:wrap}.apg-finder-btn{margin-left:0}}
