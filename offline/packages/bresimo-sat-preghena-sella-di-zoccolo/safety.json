@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-sat-preghena-sella-di-zoccolo",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 515,
+    "highestPointM": 2415,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 21
+  },
+  "trailhead": {
+    "lat": 46.424379,
+    "lng": 10.903945,
+    "label": "The car park at Malga Preghena di Sotto in the Val di Bresimo"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4179741,
+      "lng": 10.8934328,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.2 km of the path is mountain path (T2) on open pasture below the saddle: take it slowly with old dogs and with care on the way down.",
+    "Cows graze the pastures of the two Malga Preghena huts in summer: keep your dog on a short lead and walk calmly round the herd.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella di Zoccolo from Malga Preghena (Val di Bresimo)": "Sella di Zoccolo da Malga Preghena (Val di Bresimo)",
+    "The car park at Malga Preghena di Sotto in the Val di Bresimo": "Il parcheggio di Malga Preghena di Sotto in Val di Bresimo",
+    "About 1.2 km of the path is mountain path (T2) on open pasture below the saddle: take it slowly with old dogs and with care on the way down.": "Circa 1,2 km del percorso sono sentiero di montagna (T2) su pascolo aperto sotto la sella: vai piano con cani anziani e con attenzione in discesa.",
+    "Cows graze the pastures of the two Malga Preghena huts in summer: keep your dog on a short lead and walk calmly round the herd.": "D’estate le mucche pascolano intorno alle due malghe Preghena: tieni il cane al guinzaglio corto e passa con calma accanto alla mandria."
+  }
+}
