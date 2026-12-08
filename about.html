@@ -23,6 +23,9 @@
      real size, so they stay sharp. */
   .about-dict{max-width:34em;}
   .about-dict b{color:var(--ink);}
+  /* The story sits on a quiet paper sheet, like a letter, signed by hand. */
+  .about-story{background:#FBF8F0;border:1px solid #E6DFCC;border-radius:6px;box-shadow:0 10px 30px rgba(40,50,40,.08);padding:48px 56px 44px;margin-top:8px;}
+  .about-story::after{content:"";display:block;clear:both;}
   .about-story .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin:8px 0 10px;}
   .about-story p{font-size:17px;line-height:1.75;color:var(--ink);margin:0 0 18px;}
   .about-story p.lead::first-letter{float:left;font-family:'Bricolage Grotesque',sans-serif;font-size:56px;line-height:.9;margin:6px 10px 0 0;color:#22312A;}
@@ -37,6 +40,7 @@
   @media (max-width:700px){
     .about-photo--side{float:none;width:auto;max-width:540px;margin:24px 0 18px;}
     .about-page .guide-article{padding-left:18px;padding-right:18px;}
+    .about-story{padding:30px 22px 26px;}
     .about-story p{font-size:16px;}
     .about-story blockquote{font-size:21px;}
   }
