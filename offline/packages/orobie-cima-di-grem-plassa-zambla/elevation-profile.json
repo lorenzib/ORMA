@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-cima-di-grem-plassa-zambla",
+  "distanceKm": 11.2,
+  "ascentM": 450,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1593
+    },
+    {
+      "km": 0.9,
+      "elev": 1746
+    },
+    {
+      "km": 1.7,
+      "elev": 1820
+    },
+    {
+      "km": 2.5,
+      "elev": 1793
+    },
+    {
+      "km": 3.4,
+      "elev": 1826
+    },
+    {
+      "km": 4.3,
+      "elev": 1921
+    },
+    {
+      "km": 5.1,
+      "elev": 1957
+    },
+    {
+      "km": 6,
+      "elev": 1940
+    },
+    {
+      "km": 6.8,
+      "elev": 1927
+    },
+    {
+      "km": 7.7,
+      "elev": 1841
+    },
+    {
+      "km": 8.5,
+      "elev": 1798
+    },
+    {
+      "km": 9.4,
+      "elev": 1786
+    },
+    {
+      "km": 10.2,
+      "elev": 1748
+    },
+    {
+      "km": 11,
+      "elev": 1622
+    },
+    {
+      "km": 11.2,
+      "elev": 1593
+    }
+  ]
+}

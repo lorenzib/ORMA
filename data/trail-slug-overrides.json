@@ -3576,6 +3576,126 @@
       "name": "Passo Sella and Rifugio Valentini from Canazei",
       "slug": "passo-sella-rifugio-valentini-canazei",
       "gloss": "SAT path 655 from the church of San Floriano in Canazei, up the Val de Antermont past a waterfall over basalt columns and on the old cobbled track over the meadows of Pradel to the Rifugio Carlo Valentini at the Passo Sella, under the Sassolungo, and back the same way"
+    },
+    "fassa-sat-san-pellegrino-passo-valles": {
+      "name": "Passo Valles from Passo San Pellegrino",
+      "slug": "passo-valles-passo-san-pellegrino",
+      "gloss": "SAT path 658 from Passo San Pellegrino, east over the open pastures under Col Margherita and past Lago Cavia, to Passo Valles under the Pale di San Martino, and back the same way"
+    },
+    "campiglio-sat-vallesinella-tuckett": {
+      "name": "Rifugio Tuckett from Vallesinella",
+      "slug": "rifugio-tuckett-vallesinella",
+      "gloss": "SAT path 317 from the Vallesinella car park above Madonna di Campiglio, up through the woods past the Rifugio Casinei and over the open slopes to the Rifugio Tuckett e Sella under the Castelletto, in the Brenta Dolomites, and back the same way"
+    },
+    "campiglio-sat-vallesinella-groste": {
+      "name": "Rifugio Graffer (Grostè) from Vallesinella",
+      "slug": "rifugio-graffer-groste-vallesinella",
+      "gloss": "SAT path 382, the Sentiero della Corna Rossa, from the Vallesinella car park above Madonna di Campiglio, past the Malga Vallesinella di Sopra and up through the woods and pastures to the Rifugio Graffer at the Grostè, under the Brenta Dolomites, and back the same way"
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "name": "The Haritzersteig to the Bricciuskapelle above Heiligenblut",
+      "slug": "haritzersteig-bricciuskapelle-heiligenblut",
+      "gloss": "a walk from the village square of Heiligenblut up the old Glockner road and the Haritzersteig, past old mountain farms and under a rock wall onto the Briccius path, to a viewing platform over the village, the Sattelalm dairy and the little Bricciuskapelle with its healing spring, and back the same way"
+    },
+    "heiligenblut-jungfernsprung": {
+      "name": "Heiligenblut to the Jungfernsprung waterfall",
+      "slug": "heiligenblut-jungfernsprung-wasserfall",
+      "gloss": "an easy walk from the village square of Heiligenblut down the Hadergasse along the Möll, over the bridge by the Sonnblick inn and gently down the valley past Pockhorn to the Jungfernstüberl and the Jungfernsprung waterfall, and back the same way"
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "name": "The 17-herbs round from Berg im Drautal",
+      "slug": "17-kraeuter-rundweg-berg-im-drautal",
+      "gloss": "a loop from the village centre of Berg im Drautal along the panorama path past the Glocknerhof to Greifenburg, down the Gnoppnitzbach and through the bend of the Drau in the valley floor, past the church of St. Athanasius and the Berger Moos, over the Berger Wildbach and back to the village, with ten sensory stations on the way"
+    },
+    "orobie-laghi-ponteranica-piani-avaro": {
+      "name": "Laghi di Ponteranica from the Piani dell’Avaro",
+      "slug": "laghi-di-ponteranica-piani-dell-avaro",
+      "gloss": "CAI path 109 from the high pastures of the Piani dell’Avaro above Cusio, up a farm track and a mountain path to the Sentiero delle Orobie and along the slope to the hollow of the Ponteranica lakes at 2,115 m, and back the same way"
+    },
+    "orobie-passo-branchino-mezzeno": {
+      "name": "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)",
+      "slug": "passo-branchino-baite-di-mezzeno",
+      "gloss": "CAI path 219, the Sentiero delle Farfalle, from the Baite di Mezzeno above Roncobello, across the stream to the Casera di Mezzeno and up through meadows and woods below the rocks of the Corno Branchino to the pastures of the Passo Branchino at 1,821 m, and back the same way"
+    },
+    "orobie-rifugio-gherardi-regadur-pizzino": {
+      "name": "Rifugio Gherardi and the Bocchetta di Regadur from Pizzino (Val Taleggio)",
+      "slug": "rifugio-gherardi-bocchetta-regadur-pizzino",
+      "gloss": "CAI path 120 from Quindicina above Pizzino in the Val Taleggio, up through a wood and over pastures with a view of the Resegone to the plateau of the Rifugio Gherardi, and on across the slope among dwarf pines to the Bocchetta di Regadur at 1,850 m, and back the same way"
+    },
+    "orobie-cima-di-grem-plassa-zambla": {
+      "name": "Cima di Grem from Plassa di Zambla",
+      "slug": "cima-di-grem-plassa-di-zambla",
+      "gloss": "CAI path 237 from Plassa above Zambla Alta, up a farm track to the Baita Zuccone and across the sunny south side of the Pizzo Arera to the Baita Camplano and the Bocchetta di Grem, with a last short pull to the cross on the Cima di Grem at 2,049 m, and back the same way"
+    },
+    "fiemme-sat-bancoline-monte-cucal": {
+      "name": "Monte Cucal from Bancoline (Passo di Lavazè road)",
+      "slug": "monte-cucal-bancoline",
+      "gloss": "SAT path 503 from Bancoline on the Passo di Lavazè road, up through the spruce and larch woods past the Passo di Pramadiccio to the meadows and the old hut of Monte Cucal, a wooded summit above the Val di Fiemme, and back the same way"
+    },
+    "orobie-lago-moro-foppolo": {
+      "name": "Lago Moro from Foppolo",
+      "slug": "lago-moro-foppolo",
+      "gloss": "CAI path 204 from the top of Foppolo, up the Passo Dordona track and across the side of Monte Toro to the Montebello, then along the head of the Val Carisole to the Lago Moro at about 2,235 m, and back the same way"
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "name": "Monte Molinasco from San Pellegrino Terme",
+      "slug": "monte-molinasco-san-pellegrino-terme",
+      "gloss": "CAI path 506C from Pernazzaro at the north end of San Pellegrino Terme, up old mule tracks through the woods and the hamlets of Pradello, Alino and Ca’ Boffelli to the three crosses and the chapel on Monte Molinasco at 1,179 m, and back the same way"
+    },
+    "taleggio-avolasio-piani-artavaggio": {
+      "name": "Piani di Artavaggio from Avolasio (Val Taleggio)",
+      "slug": "piani-di-artavaggio-avolasio",
+      "gloss": "CAI path 151, now the forest road from the church of Avolasio above Vedeseta, up through the woods by Prato Giugno and the Passo della Sella and along the ridge between the Val Taleggio and the Valsassina to the wide pastures of the Piani di Artavaggio at 1,641 m, and back the same way"
+    },
+    "osttirol-waldpfad-lavant": {
+      "name": "Lavant forest trail to the Frauenbach waterfall",
+      "slug": "waldpfad-lavant",
+      "gloss": "from the Wacht part of Lavant on a gravel track and a narrower path to the viewing platform at the Frauenbach waterfall, and back through the forest along the Frauenbach"
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "name": "Baita Camplano from the Colle di Zambla",
+      "slug": "baita-camplano-colle-di-zambla",
+      "gloss": "CAI path 238 from the Colle di Zambla, past the Santella and the Cascine Sinelli, up to the pastures and the Baita di Monte di Zambla and through the woods along the side of the Cima di Grem above the Parina stream to the wide pastures of the Baita Camplano at 1,830 m, and back the same way"
+    },
+    "osttirol-karlsbader-huette-normalweg": {
+      "name": "Karlsbader Hütte from the Dolomitenhütte",
+      "slug": "dolomiten-karlsbaderhuette-ueber-normalweg",
+      "gloss": "from the Dolomitenhütte up the hut track to the Instein Alm and on by the waymarked path to the Karlsbader Hütte at the Laserzsee, in the heart of the Lienz Dolomites, and back the same way"
+    },
+    "cadore-zoppe-cai-471-rifugio-venezia": {
+      "name": "Rifugio Venezia under the Pelmo from Zoppè di Cadore",
+      "slug": "rifugio-venezia-pelmo-zoppe-di-cadore",
+      "gloss": "CAI path 471 from the hamlet of Sagui above Zoppè di Cadore, up a forest track and then a mountain path through larch woods and the meadows of Ciampe de Rutorto to the Passo di Rutorto and the Rifugio Venezia – Alba Maria De Luca under the south face of the Pelmo, and back the same way"
+    },
+    "val-corpassa-cai-555-rifugio-vazzoler": {
+      "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
+      "slug": "rifugio-vazzoler-capanna-trieste-val-corpassa",
+      "gloss": "CAI path 555 from the Rifugio Capanna Trieste in the Val Corpassa above Listolade, up the gravel track past waterfalls and springs through the woods under the Civetta to the Rifugio Mario Vazzoler and its alpine garden, and back the same way"
+    },
+    "imagna-la-passata-brumano": {
+      "name": "La Passata from Brumano",
+      "slug": "la-passata-brumano",
+      "gloss": "CAI path 576 from Brumano, at the head of the Valle Imagna, up through meadows and farmsteads and then through the woods below the Resegone to the Passo La Porta and the gap of La Passata at 1,244 m, and back the same way"
+    },
+    "imagna-roccoli-della-passata-strozza": {
+      "name": "Roccoli della Passata from Strozza",
+      "slug": "roccoli-della-passata-strozza",
+      "gloss": "CAI path 584 from Strozza, in the lower Valle Imagna, over the stone canal bridge of the Ponte del Chitò and up through chestnut and fir woods to the open shelf of the Roccoli della Passata below Monte Ubione, and back the same way"
+    },
+    "cavallina-santa-maria-del-misma-cenate-sopra": {
+      "name": "Santa Maria del Misma from Sant’Ambrogio",
+      "slug": "santa-maria-del-misma-sant-ambrogio",
+      "gloss": "CAI path 607 from the hamlet of Sant’Ambrogio in Cenate Sopra, up through hornbeam and oak woods past the drinking trough of Plasso to the lonely sanctuary of Santa Maria del Misma at 823 m, and back the same way"
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "name": "Rifugio Coldai under the Civetta from Pecol",
+      "slug": "rifugio-coldai-civetta-pecol",
+      "gloss": "CAI path 556 from Pecol in the upper Val di Zoldo, through the woods and pastures under the Civetta to the Casera di Pioda and then up a mountain path in bends to the Rifugio Adolfo Sonino al Coldai, with the Pelmo across the valley, and back the same way"
+    },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "name": "Rifugio Fonda Savio in the Cadini di Misurina",
+      "slug": "rifugio-fonda-savio-cadini-misurina",
+      "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
     }
   }
 }

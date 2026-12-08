@@ -480,16 +480,71 @@ async function fetchElevations(samples, options = {}) {
   return elevations;
 }
 
-function buildProfile(samples, elevations, totalKm) {
-  // Reduce to ~12 evenly spaced profile points for the chart.
-  const step = Math.max(1, Math.floor(samples.length / 12));
-  const profile = [];
-  for (let i = 0; i < samples.length; i += step) {
-    profile.push({ km: Math.round(samples[i].km * 10) / 10, elev: Math.round(elevations[i]) });
+/**
+ * The point of the line furthest from its start, as one more place to ask
+ * the ground height of.
+ *
+ * On a there-and-back walk this is the turnaround -- the lake, the hut, the
+ * summit -- and it is the one place the walk exists to reach. Eighty evenly
+ * spaced samples land wherever the spacing puts them, so on Lago Moro from
+ * Foppolo they straddled the lake 50 m either side and the walk's highest
+ * point read 2,219 m (and 2,183 m once the chart had thinned it) against the
+ * 2,231 m the ground has at the shore. Asking for this one point as well
+ * means the place a walk is named after is never stepped over.
+ */
+function turnaroundSample(pts, cumKm) {
+  if (!pts.length) return null;
+  let far = -1;
+  let at = 0;
+  for (let i = 1; i < pts.length; i += 1) {
+    const d = haversineMeters(pts[0][0], pts[0][1], pts[i][0], pts[i][1]);
+    if (d > far) { far = d; at = i; }
   }
+  return { lat: pts[at][0], lng: pts[at][1], km: cumKm[at] };
+}
+
+/**
+ * The evenly spaced samples, with the turnaround slotted in where it falls
+ * along the line, unless one of them is already that place.
+ */
+function withTurnaround(samples, turnaround) {
+  if (!turnaround) return samples.slice();
+  const key = elevationKey(turnaround);
+  if (samples.some((sample) => elevationKey(sample) === key)) return samples.slice();
+  const out = samples.slice();
+  let at = out.findIndex((sample) => sample.km > turnaround.km);
+  if (at === -1) at = out.length;
+  out.splice(at, 0, turnaround);
+  return out;
+}
+
+/**
+ * About a dozen points for the chart, and always the highest and lowest.
+ *
+ * The chart is thinned to every sixth sample, and the walk's "Highest point"
+ * is read from it -- on the page, in the app, in the offline package -- so a
+ * peak that fell between two kept samples simply vanished: Lago Moro's 2,219
+ * m sample became a 2,183 m walk. The highest and lowest samples are kept
+ * whatever the spacing, so the chart's top and bottom are the line's.
+ */
+function buildProfile(samples, elevations, totalKm) {
+  const step = Math.max(1, Math.floor(samples.length / 12));
+  const keep = new Set();
+  for (let i = 0; i < samples.length; i += step) keep.add(i);
   const last = samples.length - 1;
-  if (profile[profile.length - 1].km !== Math.round(samples[last].km * 10) / 10) {
-    profile.push({ km: Math.round(totalKm * 10) / 10, elev: Math.round(elevations[last]) });
+  let hi = 0;
+  let lo = 0;
+  elevations.forEach((value, i) => {
+    if (value > elevations[hi]) hi = i;
+    if (value < elevations[lo]) lo = i;
+  });
+  keep.add(hi);
+  keep.add(lo);
+  const km = (value) => Math.round(value * 10) / 10;
+  const profile = [...keep].sort((a, b) => a - b)
+    .map((i) => ({ km: km(samples[i].km), elev: Math.round(elevations[i]) }));
+  if (profile[profile.length - 1].km !== km(samples[last].km)) {
+    profile.push({ km: km(totalKm), elev: Math.round(elevations[last]) });
   }
   return profile;
 }
@@ -945,8 +1000,18 @@ async function main() {
         + `than it is long), ${connectors.length} hole${connectors.length === 1 ? '' : 's'} `
         + `in the line published`);
     }
-    const elevations = await fetchElevations(samples,
+    // The turnaround is asked for with the rest, so one cache and one request
+    // cover both; the climb and grade still read the evenly spaced samples
+    // alone, so this adds a height to the walk without changing its figures.
+    const turnaround = turnaroundSample(pts, cumKm);
+    const profileSamples = withTurnaround(samples, turnaround);
+    const asked = await fetchElevations(profileSamples,
       { cache: elevationCache, found: elevationUsed, offline: OFFLINE });
+    const turnaroundAt = profileSamples.length > samples.length
+      ? profileSamples.findIndex((sample) => sample === turnaround) : -1;
+    const elevations = asked && turnaroundAt !== -1
+      ? asked.filter((_, i) => i !== turnaroundAt) : asked;
+    const turnaroundElev = asked && turnaroundAt !== -1 ? asked[turnaroundAt] : null;
     if((n + 1) % 20 === 0) await bank();
 
     let elevationProfile = null;
@@ -969,7 +1034,19 @@ async function main() {
         }
         directionNote = dir.note;
       }
-      elevationProfile = buildProfile(samples, elevations, totalKm);
+      // After any reversal, so the turnaround is placed on the line as it
+      // is published; its height is the same whichever way it is walked.
+      let turnFinal = null;
+      if (turnaroundElev !== null) {
+        const at = pts.findIndex((p) => p[0] === turnaround.lat && p[1] === turnaround.lng);
+        if (at !== -1) turnFinal = { lat: pts[at][0], lng: pts[at][1], km: cumKm[at] };
+      }
+      const charted = withTurnaround(samples, turnFinal);
+      const chartedElevations = charted.length > samples.length
+        ? charted.map((sample) => (sample === turnFinal ? turnaroundElev
+          : elevations[samples.indexOf(sample)]))
+        : elevations;
+      elevationProfile = buildProfile(charted, chartedElevations, totalKm);
       const g = computeGainAndGrade(samples, elevations);
       gain = g.gain;
       rating = rateSafety(g.maxGrade);
@@ -1100,4 +1177,5 @@ if (require.main === module) {
 module.exports = { articleFor, chainLines, toPath, widestGapMeters, haversineMeters, boardEntry,
   lineMeters, recomputeCumKm, reverseConnectors,
   DROPPABLE_PIECE_M, DROPPABLE_SHARE_OF_WALK, LOOP_CLOSE_M,
+  buildProfile, turnaroundSample, withTurnaround, sampleAlong,
   elevationKey, loadElevationCache, saveElevationCache, cachePointsToSave, fetchElevations };
