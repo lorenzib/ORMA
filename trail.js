@@ -1979,7 +1979,10 @@ function renderTrail(t){
     const adapters = window.DoloPawsRecommendationAdaptersV1;
     const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
       ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
-    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
+    // One short word above "Steepness", so the strip's four figures stay on
+    // one line at one size on a phone (7 Dec: "Moderately steep" wrapped).
+    const steepness = Number.isFinite(steepRank)
+      ? [window.t('trail.fact.steep.gentle'), window.t('trail.fact.steep.moderate'), window.t('trail.fact.steep.steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
