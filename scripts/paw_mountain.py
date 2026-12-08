@@ -9,9 +9,9 @@ Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - one green shape sits behind pad and toes and ties them into a paw,
     dipping in a little between the toes.
 
-The paw is --paper-line from styles.css. The shape behind it is the icon's
-own green (#344A3B), so on the icon only its thin rim shows: an outline in
-the paw's colour.
+The paw is --paper-line from styles.css. The shape behind it is not filled:
+only its thin rim is drawn, an outline in the paw's colour, and the icon's
+green shows through inside it.
 
 Used by scripts/build-app-icons.py; mountain_paw() returns an RGBA image.
 """
@@ -19,7 +19,6 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 PAW_COLOUR = (222, 221, 208)   # #DEDDD0 --paper-line
-BACK_COLOUR = (52, 74, 59)     # #344A3B, the icon's green (build-app-icons.py GREEN)
 RIM_COLOUR = PAW_COLOUR         # the rim matches the pad and toes
 RIM_WIDTH = 0.02               # the rim around the green, over the paw's height
 TOE_SCALE = 0.78               # toes, against the cut-out's
@@ -178,8 +177,10 @@ def mountain_paw(path):
     rim = _crisp(grown.filter(ImageFilter.GaussianBlur(reach * 0.006)), size)
     rim = np.maximum(rim, back)
 
-    rgb = (np.array(RIM_COLOUR, np.float32) * (1 - back[..., None])
-           + np.array(BACK_COLOUR, np.float32) * (back - paw).clip(0, 1)[..., None]
+    # Only the rim and the paw are drawn: inside the rim the icon's own green
+    # shows through, so the square behind can be shaded.
+    rgb = (np.array(RIM_COLOUR, np.float32) * (1 - paw[..., None])
            + np.array(PAW_COLOUR, np.float32) * paw[..., None])
+    rim = np.clip(rim - back + paw, 0, 1)
     img = Image.fromarray(np.dstack([rgb, rim * 255]).clip(0, 255).astype(np.uint8), 'RGBA')
     return img.crop(img.getchannel('A').getbbox())

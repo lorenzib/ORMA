@@ -477,6 +477,9 @@ img,svg{max-width:100%;height:auto;}
   /* Owner, 6 Dec: bigger, and just the logo (no outline). The app shows
      this same header. */
 }
+/* Owner, 8 Dec: the logo sits a little raised, like an app icon. The light
+   along its top edge is drawn in logo.svg itself. */
+.brand img,.li-brand img,.tf-bar__brand img,.hp-footer-brand img{filter:drop-shadow(0 2px 3px rgba(16,26,20,.42));}
 /* Older cached pages may still carry the page name; the bar never shows it. */
 .topnav .topnav-page{display:none;}
 .topnav .links{display:flex;gap:2px;align-items:center;margin-left:auto;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#DCE1D4;}
