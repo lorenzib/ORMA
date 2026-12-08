@@ -22,6 +22,32 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=20261208-3">
 <style>
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table td,body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table th{background:transparent;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  .safety-guide-article .guide-quick.guide-quick--side{padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .water-card--signs .gp-table,body.safety-guide-article main .water-card--signs .gp-table td{background:transparent!important;}
+  body.safety-guide-article main .water-card--signs .gp-table td:first-child{font-weight:700;white-space:nowrap;}
   .gp-body{max-width:760px;margin:0 auto;padding:10px 20px 60px;}
   .gp-body h2{margin-top:34px;}
   .gp-src{font-size:.85rem;color:var(--ink-soft);}
@@ -95,57 +121,55 @@
 </header>
 
 <main class="gp-body water-guide-body content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>Walk on cleared winter paths. Keep off ski runs, sled runs and cross-country tracks.</li><li>Be off the trail by about 4 pm in December and January.</li><li>After salted streets, rinse and dry your dog’s paws. Clear snow from between the toes.</li></ul>
-  </section>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--stop water-card--wide water-card--signs" id="signs-of-cold" aria-labelledby="winterCard2Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Read your dog</span></div>
+        <h2 id="winterCard2Title">Signs of cold</h2>
+        <table class="gp-table"><tr><td><strong>Cold</strong></td><td>Shivering, lifting paws, slowing down, wanting to turn back.</td></tr><tr><td><strong>Too cold</strong></td><td>Drowsy, clumsy, pale gums. Shivering can stop.</td></tr></table>
+        <p>If you see the second row: get your dog dry and out of the wind, wrap them up and warm them slowly, and <strong>call a vet</strong>.</p>
+      </section>
 
-  <p class="water-guide-lead">Winter walks are shorter and slower. Paths are packed snow or ice, the sun goes early, and your dog gets cold faster when you stop.</p>
+      <section class="water-card water-card--caution water-card--wide" id="how-cold" aria-labelledby="winterCard0Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Before you go</span></div>
+        <h2 id="winterCard0Title">How cold is too cold?</h2>
+        <p>Most dogs are happy in the cold while they keep moving. The trouble starts on breaks, in the wind and with a wet coat.</p>
+        <table class="gp-table cold-ladder"><tr><th>Temperature</th><th>Dogs that feel the cold first</th><th>Most dogs</th></tr><tr><td><strong>Above 7°C</strong></td><td>Fine.</td><td>Fine.</td></tr><tr><td><strong>0 to 7°C</strong></td><td>Can get cold on breaks. Bring a coat.</td><td>Fine.</td></tr><tr><td><strong>−7 to 0°C</strong></td><td>Coat on, and a shorter walk.</td><td>Fine while moving. Keep breaks short.</td></tr><tr><td><strong>Below −7°C</strong></td><td>Short outings only.</td><td>Shorter walks, short breaks. Check paws for ice.</td></tr></table>
+        <p><strong>Wind, rain or a wet coat:</strong> go one step down the table.</p>
+        <p><strong>Dogs that feel the cold first:</strong> small dogs, short or thin coats, puppies, older dogs and dogs with joint pain or illness.</p>
+      </section>
 
-  <div class="water-guide-grid">
-    <section class="water-card water-card--caution water-card--wide" id="how-cold" aria-labelledby="winterCard0Title">
-      <span class="water-card__kicker">Before you go</span>
-      <h2 id="winterCard0Title">How cold is too cold?</h2>
-      <p>Most dogs are happy in the cold while they keep moving. The trouble starts on breaks, in the wind and with a wet coat. Read the forecast for the walk, then find your step.</p>
-      <table class="gp-table cold-ladder"><tr><th>Temperature</th><th>Dogs that feel the cold first</th><th>Most dogs</th></tr><tr><td><strong>Above 7°C</strong></td><td>Fine.</td><td>Fine.</td></tr><tr><td><strong>0 to 7°C</strong></td><td>Can get cold on breaks. Bring a coat.</td><td>Fine.</td></tr><tr><td><strong>−7 to 0°C</strong></td><td>Coat on, and a shorter walk.</td><td>Fine while moving. Keep breaks short.</td></tr><tr><td><strong>Below −7°C</strong></td><td>Short outings only.</td><td>Shorter walks, short breaks. Check paws for ice.</td></tr></table>
-      <p><strong>Wind, rain, wet snow or a wet coat:</strong> go one step down the table. A dog that swam in a stream or rolled in wet snow is a wet dog.</p>
-      <p><strong>Dogs that feel the cold first:</strong> small dogs, short or thin coats, puppies, older dogs and dogs with joint pain or illness. Thick double coats, like a Husky’s or a Bernese’s, cope with more.</p>
-    </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard1Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Plan ahead</span></div>
+        <h2 id="winterCard1Title">Where to walk</h2>
+        <p><strong>Cleared winter paths.</strong> Pick paths the tourist board clears or rolls. Our <a href="../collections.html?collection=winter-walks">Winter walks</a> collection lists ones we have checked.</p>
+        <p><strong>Not on ski runs.</strong> Italian law bans walking on them. Cross only at marked points, quickly, with your dog on a short lead.</p>
+        <p><strong>Not on cross-country tracks.</strong> Paw prints ruin them, and many winter paths run right beside them.</p>
+        <p><strong>Sled runs.</strong> Avoid them. On a shared path, keep to the edge with your dog on a short lead.</p>
+      </section>
 
-    <section class="water-card water-card--info" aria-labelledby="winterCard1Title">
-      <span class="water-card__kicker">Plan ahead</span>
-      <h2 id="winterCard1Title">Where to walk</h2>
-      <p><strong>Cleared winter paths.</strong> Tourist boards clear or roll some paths every winter. These are the walks to choose. Our <a href="../collections.html?collection=winter-walks">Winter walks with your dog</a> collection lists ones we have checked.</p>
-      <p><strong>Not on ski runs.</strong> Italian law does not allow walking on ski runs except in an emergency. Cross only at marked points, quickly, with your dog on a short lead.</p>
-      <p><strong>Not on cross-country tracks.</strong> Many winter paths run right next to them. The Seiser Alm board, for one, asks walkers and dogs to keep off. Paw prints ruin the tracks.</p>
-      <p><strong>Sled runs.</strong> Avoid them. If a path is shared with sledges, walk at the edge in single file with your dog on a short lead.</p>
-    </section>
+      <section class="water-card water-card--caution water-card--wide" aria-labelledby="winterCard3Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M12 12.5c-3 0-5 2.6-5 4.7 0 1.5 1.2 2.6 2.7 2.6 1 0 1.5-.5 2.3-.5s1.3.5 2.3.5c1.5 0 2.7-1.1 2.7-2.6 0-2.1-2-4.7-5-4.7ZM4.3 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0M7.9 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M13.1 6.3a1.5 2.1 0 1 0 3 0a1.5 2.1 0 1 0 -3 0M16.7 10.2a1.5 2 0 1 0 3 0a1.5 2 0 1 0 -3 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Paws</span></div>
+        <h2 id="winterCard3Title">Salt, ice and snowballs</h2>
+        <p><strong>Salt</strong> dries and cracks pads. Rinse and dry paws and belly after the walk, and don’t let your dog eat salty snow.</p>
+        <p><strong>Snowballs</strong> between the toes hurt. Trim that fur short and clear the snow as you go.</p>
+        <p><strong>Antifreeze</strong> in car parks tastes sweet and is very poisonous. If your dog licks some, go to a vet straight away.</p>
+      </section>
 
-    <section class="water-card water-card--caution" aria-labelledby="winterCard2Title">
-      <span class="water-card__kicker">Read your dog</span>
-      <h2 id="winterCard2Title">Cold</h2>
-      <p><strong>Who feels it first:</strong> small dogs, short or thin coats, puppies, older dogs and dogs with joint pain or illness. A dog coat helps, above all when you stop for a break.</p>
-      <details class="guide-more"><summary><strong>Signs, and what to do</strong><span>From shivering to hypothermia</span></summary><div class="guide-more__body"><table class="gp-table"><tr><th>Stage</th><th>What you see</th></tr><tr><td>Cold</td><td>Shivering, lifting paws, slowing down, whining, wanting to turn back.</td></tr><tr><td>Too cold</td><td>Drowsy or confused, clumsy, pale gums. Shivering can stop when a dog is very cold.</td></tr></table><p>Get your dog dry and out of the wind, wrap them in a coat or blanket and warm them slowly. Call a vet. Don’t wait and see.</p></div></details>
-    </section>
-
-    <section class="water-card water-card--caution" aria-labelledby="winterCard3Title">
-      <span class="water-card__kicker">Paws</span>
-      <h2 id="winterCard3Title">Salt, ice and snowballs</h2>
-      <p><strong>Salt</strong> on village streets and car parks dries and cracks pads. Rinse and dry paws, legs and belly after the walk, and don’t let your dog eat salty snow.</p>
-      <p><strong>Snowballs</strong> build up in the fur between the toes and hurt. Trim that fur short, and clear the snow gently as you go. Boots or paw balm help on salt and crusted ice.</p>
-      <p><strong>Antifreeze</strong> in car parks tastes sweet and is very poisonous. If your dog licks some, go to a vet straight away. More on paws in <a href="paw-protection.html">Paw protection</a>.</p>
-    </section>
-
-    <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard4Title">
-      <span class="water-card__kicker">On the day</span>
-      <h2 id="winterCard4Title">Short days, ice and lifts</h2>
-      <p><strong>Daylight is short.</strong> In mid-December the sun sets around 4:30 pm in Bolzano and Cortina, and earlier in deep valleys. Start by late morning and be back by about 4 pm. A light on the collar helps on the way to the car.</p>
-      <p><strong>Frozen lakes and streams.</strong> Keep your dog off the ice and on a lead near the shore. If your dog goes through the ice, don’t go after them: call 112.</p>
-      <p><strong>Water.</strong> Streams and fountains freeze, and snow is not a drink. Carry water in an insulated bottle.</p>
-      <p><strong>Rules still apply.</strong> In Italy dogs are on a lead of up to 1.5 m in public places, with a muzzle to hand. Local dog rules apply in winter too. In South Tyrol the hunting season runs to mid-December, and dogs must never roam free outside villages.</p>
-      <p><strong>Lifts.</strong> Most Dolomites lifts take dogs on a lead and in a muzzle, and some charge a small fee. Ask at the lift. See <a href="dogs-on-cable-cars.html">Cable cars with your dog</a>.</p>
-      <div class="gp-warn"><strong>Avalanches.</strong> Our winter walks stay on valley paths away from slopes. If you go higher, read the avalanche bulletin first: <a href="https://avalanche.report" target="_blank" rel="noopener">avalanche.report</a> for South Tyrol and Trentino, ARPAV for the Belluno Dolomites. Off cleared paths in avalanche terrain, the law asks you to carry a transceiver, shovel and probe.</div>
-    </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="winterCard4Title">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">On the day</span></div>
+        <h2 id="winterCard4Title">Short days and ice</h2>
+        <p><strong>Back by 4 pm.</strong> In mid-December the sun sets around 4:30 pm, earlier in deep valleys. A light on the collar helps on the way to the car.</p>
+        <p><strong>Frozen lakes.</strong> Keep your dog off the ice. If your dog goes through, don’t go after them: call 112.</p>
+        <p><strong>Water.</strong> Snow is not a drink. Carry water in an insulated bottle.</p>
+        <p><strong>Rules and lifts.</strong> Lead and muzzle rules apply in winter too, and in South Tyrol the hunting season runs to mid-December. See <a href="dog-rules-in-the-mountains.html">Dog rules</a> and <a href="dogs-on-cable-cars.html">Cable cars</a>.</p>
+        <div class="gp-warn"><strong>Avalanches.</strong> Our winter walks stay on valley paths. If you go higher, read the <a href="https://avalanche.report" target="_blank" rel="noopener">avalanche bulletin</a> first.</div>
+      </section>
+    </div>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
+      <ul><li>Walk on cleared winter paths. Keep off ski runs, sled runs and cross-country tracks.</li><li>Be off the trail by about 4 pm in December and January.</li><li>After salted streets, rinse and dry your dog’s paws. Clear snow from between the toes.</li></ul>
+    </aside>
   </div>
 
   <nav class="safety-continue" aria-label="Continue in the Safety Library">
