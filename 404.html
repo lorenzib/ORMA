@@ -15,13 +15,20 @@
 <link rel="stylesheet" href="/styles.css?v=20261202-95">
 <style>
   /* 404, NotFoundScreen.jsx: big serif figure, one route back */
-  .nf-wrap{max-width:520px;margin:0 auto;padding:110px 24px 140px;text-align:center;}
+  /* The faded paw in the corner, as in the footer and the empty states. */
+  .nf-stage{position:relative;overflow:hidden;}
+  .nf-stage::after{
+    content:"";position:absolute;right:-110px;bottom:-230px;width:540px;height:560px;
+    background:url('/images/brand/orma-paw-footer.png') center/contain no-repeat;
+    opacity:.12;filter:grayscale(55%);pointer-events:none;
+  }
+  .nf-wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:110px 24px 140px;text-align:center;}
   .nf-code{font:800 74px 'Bricolage Grotesque',sans-serif;color:#9FC4B0;line-height:1;}
   .nf-wrap h1{font-size:var(--text-title);line-height:1.12;margin-top:10px;}
   .nf-wrap p{font-size:14px;color:var(--ink-soft);line-height:1.6;margin:10px 0 26px;}
   .nf-home{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:11px;background:var(--ink);color:#fff;font:700 13.5px 'Inter',sans-serif;text-decoration:none;}
   .nf-home:hover{opacity:.94;color:#fff;}
-  @media(max-width:700px){.nf-wrap{padding:60px 20px 80px;}}
+  @media(max-width:700px){.nf-wrap{padding:60px 20px 80px;}.nf-stage::after{right:-90px;bottom:-150px;width:347px;height:360px;}}
 </style>
 </head>
 <body data-dog-banner="off">
@@ -39,11 +46,13 @@
   </div>
 </div>
 
+<div class="nf-stage">
 <div class="nf-wrap">
   <div class="nf-code" aria-hidden="true">404</div>
   <h1 data-i18n="page.404.thisTrailDoesntExist">This trail doesn't exist</h1>
   <p data-i18n="page.404.thePageYoureLookingFor">The page you're looking for may have been moved, renamed, or the link might just be wrong. Let's get you back on route.</p>
   <a class="nf-home" href="/" data-i18n="page.404.backToHomepage">Back to Homepage</a>
+</div>
 </div>
 
 <footer class="site-footer hp-footer">

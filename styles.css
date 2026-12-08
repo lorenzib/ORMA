@@ -1003,6 +1003,16 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
 /* ---------- EMPTY / ERROR STATES ---------- */
 .empty-state{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin-top:20px;padding:38px 24px;border:1px solid var(--paper-line);border-radius:18px;background:var(--card);color:var(--ink);}
 .empty-state[hidden]{display:none !important;}
+/* The paw, faded and much larger than the card, rising from its corner: the
+   same motif as the footer's (.hp-footer::after). */
+.empty-state{position:relative;overflow:hidden;}
+.empty-state::after{
+  content:"";position:absolute;right:-70px;bottom:-130px;width:309px;height:320px;
+  background:url('images/brand/orma-paw-footer.png') center/contain no-repeat;
+  opacity:.11;filter:grayscale(55%);pointer-events:none;
+}
+.empty-state>*{position:relative;z-index:1;}
+.empty-state--compact::after{display:none;}
 .empty-state__icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--sage-dim);color:var(--success);}
 .empty-state__title{margin:12px 0 5px;font:700 18px/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);}
 .empty-state__copy{max-width:46ch;margin:0;color:var(--ink-soft);font-size:13px;line-height:1.55;}
@@ -1016,6 +1026,7 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
 .trail-photos-list>.empty-state{grid-column:1/-1;}
 @media(max-width:520px){
   .empty-state{padding:30px 18px;}
+  .empty-state::after{right:-60px;bottom:-105px;width:232px;height:240px;}
   .empty-state__actions{width:100%;}
   .empty-state__action{width:100%;box-sizing:border-box;}
   .guide-page-nav{margin-bottom:20px;padding:14px 16px;overflow:hidden;}
