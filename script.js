@@ -3190,7 +3190,7 @@ function initLoggedInShell(){
     if(collapseBtn){
       collapseBtn.setAttribute('aria-expanded', String(!collapsed));
       collapseBtn.setAttribute('aria-label', collapsed ? tx('Expand ranked trails panel') : tx('Collapse ranked trails panel'));
-      collapseBtn.textContent = collapsed ? '☰ ' + tx('Show trails') : '⇥';
+      collapseBtn.textContent = collapsed ? tx('Show trails') : '⇥';
       collapseBtn.title = collapsed ? '' : tx('Hide the trail list');
     }
     if(trailMapInstance) requestAnimationFrame(() => trailMapInstance.resize());
@@ -4393,7 +4393,9 @@ function showMapCallout(t){
     const paint = () => {
       const on = !!currentFavorites[t.id];
       saveEl.classList.toggle('saved', on);
-      saveEl.textContent = on ? '♥ Saved' : '♡ Save';
+      const saveLabel = document.getElementById('mapCalloutSaveLabel') || saveEl;
+      const saveWord = key => { const v = window.t ? window.t(key) : ''; return v && v !== key ? v : (on ? 'Saved' : 'Save'); };
+      saveLabel.textContent = saveWord(on ? 'card.saved' : 'page.index.save');
       saveEl.setAttribute('aria-pressed', String(on));
     };
     paint();
@@ -4647,7 +4649,7 @@ if(window.DoloPawsAuth && window.DoloPawsAuth.authResolved){
 /*
 Add this to your legend:
 
-<span>💧 Drinking water (12,921 sources)</span>
+<span>Drinking water (12,921 sources)</span>
 
 Optional color legend:
 <span><span style="width:12px;height:12px;background:#4E90A8;display:inline-block;border-radius:50%;margin-right:4px;"></span>Fountain</span>
