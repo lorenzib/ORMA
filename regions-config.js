@@ -47,6 +47,8 @@
     ['Alleghe', 46.4066, 12.0209, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Agordo', 46.2820, 12.0330, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Zoppè di Cadore', 46.3865, 12.1707, 'Cadore – Zoppè di Cadore', 'dolomites', 'belluno'],
+    ['Pecol (Val di Zoldo)', 46.3933, 12.0974, 'Val di Zoldo', 'dolomites', 'belluno'],
+    ['Misurina', 46.5826, 12.2545, 'Cadore – Misurina', 'dolomites', 'belluno'],
     ['Capanna Trieste / Val Corpassa', 46.3441, 12.0316, 'Agordino – Val Corpassa', 'dolomites', 'belluno'],
     ['Belluno', 46.1420, 12.2167, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Pieve di Cadore', 46.4276, 12.3730, 'Belluno – Agordino', 'dolomites', 'belluno'],

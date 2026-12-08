@@ -95,6 +95,9 @@ function cacheProfileSummary(summary) {
 onAuthStateChanged(auth, (user) => {
   currentUser = user;
   authResolved = true;
+  // Trails a guest saved on this phone join the account before anything
+  // reads its favorites (getFavorites waits for this).
+  guestFavoritesAdoption = user ? adoptGuestFavorites(user) : Promise.resolve();
   // Remove a cached member immediately on a definitive logout before any
   // listeners decide whether to show protected UI. Signed-in refreshes can
   // continue asynchronously without blocking the restored session.
@@ -147,11 +150,63 @@ async function refreshProfileSummary(user) {
   } catch (e) { /* cache only, never break auth over it */ }
 }
 
-async function getFavorites() {
-  if (!currentUser) return {};
+// A guest's hearts are kept on the phone (guest-favorites.js, same key), so
+// the favorites calls answer for a guest from there. At sign-in they move
+// into the account and the phone's list is emptied; reads wait for that.
+const GUEST_FAVORITES_KEY = 'dolopaws-guest-favorites';
+const FAVORITES_LIMIT = 250; // firestore.rules
+let guestFavoritesAdoption = Promise.resolve();
+
+function readGuestFavorites() {
+  if (window.ORMAGuestFavorites) return window.ORMAGuestFavorites.read();
   try {
-    const snap = await getDoc(doc(db, "users", currentUser.uid));
-    return snap.exists() ? (snap.data().favorites || {}) : {};
+    const value = JSON.parse(localStorage.getItem(GUEST_FAVORITES_KEY) || '{}');
+    return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+  } catch (e) { return {}; }
+}
+
+function writeGuestFavorites(favoritesObj) {
+  if (window.ORMAGuestFavorites) return window.ORMAGuestFavorites.write(favoritesObj);
+  try {
+    const ids = Object.keys(favoritesObj || {}).filter(id => favoritesObj[id]);
+    if (ids.length) localStorage.setItem(GUEST_FAVORITES_KEY, JSON.stringify(Object.fromEntries(ids.map(id => [id, true]))));
+    else localStorage.removeItem(GUEST_FAVORITES_KEY);
+    return true;
+  } catch (e) { return false; }
+}
+
+// Throws when the account cannot be read: an unreadable account is not an
+// empty one, and merging into "empty" would overwrite its list.
+async function readAccountFavorites(uid) {
+  const snap = await getDoc(doc(db, "users", uid));
+  return snap.exists() ? (snap.data().favorites || {}) : {};
+}
+
+async function adoptGuestFavorites(user) {
+  const guest = readGuestFavorites();
+  const ids = Object.keys(guest).filter(id => guest[id]);
+  if (!user || !ids.length) return;
+  try {
+    const account = await readAccountFavorites(user.uid);
+    const merged = Object.assign({}, account);
+    ids.forEach(id => {
+      if (!merged[id] && Object.keys(merged).length < FAVORITES_LIMIT) merged[id] = true;
+    });
+    if (!currentUser || currentUser.uid !== user.uid) return;
+    await setDoc(doc(db, "users", user.uid), { favorites: merged }, { merge: true });
+    writeGuestFavorites({});
+  } catch (e) {
+    // Kept on the phone; the next sign-in tries again.
+    console.error("Failed to move this phone's saved trails into the account:", e);
+  }
+}
+
+async function getFavorites() {
+  if (!currentUser) return readGuestFavorites();
+  await guestFavoritesAdoption.catch(() => {});
+  if (!currentUser) return readGuestFavorites();
+  try {
+    return await readAccountFavorites(currentUser.uid);
   } catch (e) {
     console.error("Failed to load favorites:", e);
     return {};
@@ -159,7 +214,7 @@ async function getFavorites() {
 }
 
 async function setFavorites(favoritesObj) {
-  if (!currentUser) return false;
+  if (!currentUser) return writeGuestFavorites(favoritesObj);
   try {
     await setDoc(doc(db, "users", currentUser.uid), { favorites: favoritesObj }, { merge: true });
     return true;

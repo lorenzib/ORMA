@@ -4,7 +4,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 const { DEFAULT_FILES, loadProductionTrails } = require('./scripts/load-production-trails');
 const {
-  isVerified, staleReason, stalePackages, prunePackages, parseArguments, PILOT_IDS,
+  isVerified, verifiedTrails, staleReason, stalePackages, prunePackages, parseArguments, PILOT_IDS,
 } = require('./scripts/build-offline-packages');
 
 const root = __dirname;
@@ -124,6 +124,12 @@ describe('which packages a run builds and removes', () => {
     const pilots = trails.filter(trail => PILOT_IDS.includes(trail.id));
     const unverified = trails.filter(trail => !isVerified(trail)).slice(0, 5);
     expect(stalePackages([...pilots, ...unverified], dir)).toEqual([]);
+  });
+
+  test('a withdrawn trail keeps its seal but gets no package', () => {
+    const withdrawn = { ...sample, withdrawal:{ reason:'road-rule', at:'2026-12-04' } };
+    expect(isVerified(withdrawn)).toBe(true);
+    expect(verifiedTrails([sample, withdrawn])).toEqual([sample]);
   });
 
   test('a trail that lost the seal loses its package; the pilots and Verified ones stay', () => {
