@@ -7,6 +7,6 @@
     <mask id="soft-mark"><rect width="1080" height="1080" fill="url(#fade)"/></mask>
     <filter id="muted"><feColorMatrix type="saturate" values="0.45"/></filter>
   </defs>
-  <rect width="1080" height="1080" fill="#23332A"/>
+  <rect width="1080" height="1080" fill="#344A3B"/>
   <image href="../../logo.svg" x="430" y="430" width="720" height="720" opacity="0.18" filter="url(#muted)" mask="url(#soft-mark)"/>
 </svg>

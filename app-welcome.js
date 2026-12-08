@@ -75,7 +75,7 @@
   function first(){
     root.className = 'app-welcome';
     root.innerHTML = `<div class="app-welcome-photo" style="background-image:url('${PHOTO}')">` +
-        '<span class="app-welcome-brand"><img src="logo.svg?v=5" alt="">ORMA</span></div>' +
+        '<span class="app-welcome-brand"><img src="logo.svg?v=6" alt="">ORMA</span></div>' +
       '<form class="app-welcome-body" novalidate>' +
         `<h1 class="app-welcome-title" tabindex="-1">${esc(label('hp.df.title', 'Who\u2019s coming on the walk today?'))}</h1>` +
         `<p class="app-welcome-sub">${esc(label('hp.df.sub', 'Tell us your dog\u2019s name and we\u2019ll show you their best walks.'))}</p>` +

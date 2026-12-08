@@ -4,14 +4,14 @@
 /**
  * render-brand-logos.js, draw the ORMA logo files used for marketing.
  *
- * logo.svg is not vector artwork: it wraps a single 512px JPEG of the
- * topographic paw. This script lifts that picture out of logo.svg, so the
+ * logo.svg is not vector artwork: it wraps a single 1024px picture of the
+ * paw (scripts/build-app-icons.py). This script lifts that picture out of logo.svg, so the
  * marketing files follow any change to the site logo, and sets the wordmark
  * beside it in the site's own type (Bricolage Grotesque and Inter, from the
  * licensed TTFs already in the repo) and the topnav colours.
  *
- * The paw stays a 512px source however large it is drawn here. It looks right
- * on screens, slides and small print; a poster needs the paw redrawn as vector.
+ * The paw stays a 1024px source however large it is drawn here. It looks right
+ * on screens, slides and small print; for a poster use merch/orma-logo-4096.png.
  *
  * Usage: node scripts/render-brand-logos.js   (writes images/brand/*.png)
  */
@@ -36,15 +36,19 @@ const fontFace = (family, file) => `@font-face{font-family:'${family}';` +
   'font-weight:100 900}';
 const FONT_CSS = fontFace('Bricolage Grotesque', 'BricolageGrotesque.ttf') + fontFace('Inter', 'Inter.ttf');
 
-// Clipped tighter than logo.svg's own 6px inset: at marketing sizes the JPEG's
-// cream corner shows as a sliver against a dark background.
-const tile = px => `<svg width="${px}" height="${px}" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">` +
-  '<defs><clipPath id="t"><rect x="14" y="14" width="484" height="484" rx="92"/></clipPath></defs>' +
-  `<image href="${PAW}" width="512" height="512" clip-path="url(#t)"/></svg>`;
+// Clipped a little tighter than logo.svg's own 6px inset.
+// `raised` adds the soft shadow under the square that the site's header logo has.
+const tile = (px, raised) => `<svg width="${px}" height="${px}" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"` +
+  (raised ? ` style="overflow:visible;filter:drop-shadow(0 ${(px * 0.04).toFixed(1)}px ${(px * 0.06).toFixed(1)}px rgba(16,26,20,.42))"` : '') + '>' +
+  '<defs><clipPath id="t"><rect x="14" y="14" width="484" height="484" rx="92"/></clipPath>' +
+  '<linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".24"/>' +
+  '<stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>' +
+  `<image href="${PAW}" width="512" height="512" clip-path="url(#t)"/>` +
+  '<rect x="16" y="16" width="480" height="480" rx="90" fill="none" stroke="url(#e)" stroke-width="4"/></svg>';
 
 const lockup = (bg, name, tag, divider) => `
   <div style="display:inline-flex;align-items:center;gap:56px;padding:80px 96px;background:${bg}">
-    ${tile(220)}
+    ${tile(220, true)}
     <div style="display:flex;align-items:baseline;gap:36px">
       <span style="font:600 168px/1 'Bricolage Grotesque',sans-serif;color:${name};letter-spacing:-.01em">ORMA</span>
       <span style="font:600 50px/1.2 'Inter',sans-serif;color:${tag};letter-spacing:.015em"><span style="color:${divider}">|</span>&nbsp; Dog Trails &amp; Terrain Guide</span>
@@ -53,13 +57,13 @@ const lockup = (bg, name, tag, divider) => `
 
 const stacked = (bg, name, tag) => `
   <div style="display:inline-flex;flex-direction:column;align-items:center;gap:40px;padding:96px 120px;background:${bg}">
-    ${tile(360)}
+    ${tile(360, true)}
     <span style="font:600 190px/1 'Bricolage Grotesque',sans-serif;color:${name};letter-spacing:-.01em">ORMA</span>
     <span style="font:600 52px/1 'Inter',sans-serif;color:${tag};letter-spacing:.015em;margin-top:-8px">Dog Trails &amp; Terrain Guide</span>
   </div>`;
 
-// Topnav background, wordmark and tagline colours on dark; --ink and --ink-soft on cream.
-const DARK = ['#26352A', '#F2EEE2', '#DCE1D4', '#8FA08F'];
+// Topnav background (--forest, a shade lighter than the logo tile), wordmark and tagline colours on dark; --ink and --ink-soft on cream.
+const DARK = ['#3D5445', '#F2EEE2', '#DCE1D4', '#8FA08F'];
 const LIGHT = ['#F6F2E7', '#2E4034', '#59695D', '#A8B2A6'];
 
 const FILES = [

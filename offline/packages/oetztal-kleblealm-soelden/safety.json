@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-kleblealm-soelden",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 641,
+    "highestPointM": 1995,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.96968,
+    "lng": 11.010964,
+    "label": "The Freizeit Arena in Sölden"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first 0.8 km, each way, is on the Granbichlstraße lane in Sölden: keep your dog on a short lead for cars.",
+    "The old alpine path crosses the forest road to the alm several times, and the alm’s summer taxi uses it: keep your dog close at every crossing.",
+    "Cattle graze round the Kleblealm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Sölden up the old alpine path to the Kleblealm": "Da Sölden per il vecchio sentiero alpino alla Kleblealm",
+    "The Freizeit Arena in Sölden": "La Freizeit Arena di Sölden",
+    "The first 0.8 km, each way, is on the Granbichlstraße lane in Sölden: keep your dog on a short lead for cars.": "I primi 0,8 km, all’andata e al ritorno, sono sulla Granbichlstraße a Sölden: tieni il cane al guinzaglio corto per le auto.",
+    "The old alpine path crosses the forest road to the alm several times, and the alm’s summer taxi uses it: keep your dog close at every crossing.": "Il vecchio sentiero alpino attraversa più volte la strada forestale per la malga, usata d’estate dal taxi: a ogni attraversamento tieni il cane vicino.",
+    "Cattle graze round the Kleblealm in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano intorno alla Kleblealm: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

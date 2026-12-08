@@ -3696,6 +3696,71 @@
       "name": "Rifugio Fonda Savio in the Cadini di Misurina",
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
+    },
+    "valtellina-lach-da-la-forcola": {
+      "name": "Forcola lakes from the Forcola di Livigno",
+      "slug": "forcola-lakes-forcola-di-livigno",
+      "gloss": "a high path from the car park at the Forcola di Livigno pass across the steep side of the Valle della Forcola towards La Colma, then up to the small lakes of the Forcola on the watershed with Switzerland, and back the same way"
+    },
+    "valtellina-rifugio-cassana-val-federia": {
+      "name": "Rifugio Cassana from Val Federia",
+      "slug": "rifugio-cassana-val-federia-livigno",
+      "gloss": "a long climb from the Ponte Calcheira car park at Livigno along the Federia stream to the Plan da l’Isoleta, then up the hairpins of track N172 across the Plan di Mort to the Rifugio Cassana at 2,601 m, just below the pass into the Engadine, and back the same way"
+    },
+    "valtellina-alpe-federia": {
+      "name": "Alpe Federia along the Federia stream",
+      "slug": "alpe-federia-val-federia-livigno",
+      "gloss": "an easy valley walk from the Ponte Calcheira car park at Livigno up the gravel track along the Federia stream, past the picnic green of Luleta, the Plan da l’Isoleta and the Baitel da li Cheseira Veglia to the dairy alp of Federia at 2,210 m, and back the same way"
+    },
+    "valtellina-troi-da-li-tea": {
+      "name": "Troi da li Tea, the path of the tee above Livigno",
+      "slug": "troi-da-li-tea-livigno",
+      "gloss": "a balcony path along the whole west side of the Livigno valley, from the Pont Lonch car park past the old shepherds’ summer houses, the tee, of Florin, Borch, Pel, Rin and Plan to the Ponte Calcheira at the mouth of Val Federia, and back the same way"
+    },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "name": "The old mule track from Sant’Ambrogio to the Sacra di San Michele",
+      "slug": "sacra-di-san-michele-sant-ambrogio-mulattiera",
+      "gloss": "CAI path 502, the cobbled mule track of the Via Crucis, from Sant’Ambrogio di Torino up through the oak and chestnut woods of Monte Pirchiriano and the hamlet of San Pietro to the Sacra di San Michele, and back the same way"
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "name": "Val Zebrù to the Baite Campo from Niblogo",
+      "slug": "val-zebru-baite-campo-niblogo",
+      "gloss": "a long, easy valley walk in the Stelvio National Park, from the car park at Niblogo above Valfurva along the gravel road of the Val Zebrù, through larch woods and past deep side gullies to the huts of Campo at nearly 2,000 m, and back the same way"
+    },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "name": "Val di Rezzalo to the plain of San Bernardo",
+      "slug": "val-di-rezzalo-san-bernardo-fontanaccia",
+      "gloss": "a climb into a quiet pasture valley of the Stelvio National Park above Sondalo, from the car park at Fontanaccia above Fumero along the old military mule track beside the Rezzalasco stream, through larch woods and past the huts of Pontela and Le Gande to the wide plain of San Bernardo at 1,850 m, and back the same way"
+    },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "name": "Passo Alplaner from Malga Bordolona (Val di Bresimo)",
+      "slug": "passo-alplaner-malga-bordolona",
+      "gloss": "SAT path 136 from Malga Bordolona di Sotto at the head of the Val di Bresimo, up the open pastures past Malga Bordolona di Sopra to the Passo Alplaner on the ridge to the Val d’Ultimo, and back the same way"
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "name": "Sella di Zoccolo from Malga Preghena (Val di Bresimo)",
+      "slug": "sella-di-zoccolo-malga-preghena",
+      "gloss": "SAT path 118A from Malga Preghena di Sotto in the Val di Bresimo, past the small pond below the malga and up the forest track and the pasture path by Malga Preghena di Sopra to the Sella di Zoccolo on the ridge above the Val di Rabbi, and back the same way"
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "name": "Rifugio Paolina and the Hirzelweg from Passo Costalunga",
+      "slug": "rifugio-paolina-hirzelweg-passo-costalunga",
+      "gloss": "SAT path 552 from the Passo Costalunga (Karerpass) up the slopes below the Roda di Vaèl to the Rifugio Paolina, then along the Hirzelweg (Sentiero del Masarè) under the Rosengarten walls to the junction at 2,238 m, and back the same way"
+    },
+    "oetztal-stallwiesalm-winter": {
+      "name": "Up the winter forest road from Sölden to the Stallwiesalm",
+      "slug": "stallwiesalm-winter-walk-soelden",
+      "gloss": "from the Freizeit Arena in Sölden along the Granbichlstraße to the car park below the barrier, up the wide prepared forest road through the pine forest to the Stallwiesalm on the quiet, sunny side of Sölden, and back the same way"
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "name": "From Obergurgl through the stone-pine forest to the Schönwieshütte",
+      "slug": "schoenwieshuette-obergurgl",
+      "gloss": "from the centre of Obergurgl south to the stone-pine forest and the wayside cross and bench facing the Nasenwand, up through the 400-year-old stone pines, along the west slope of the Hohe Mut into the Rotmoos valley and over the bridge to the Schönwieshütte, and back the same way"
+    },
+    "oetztal-kleblealm-soelden": {
+      "name": "From Sölden up the old alpine path to the Kleblealm",
+      "slug": "kleblealm-soelden",
+      "gloss": "from the Freizeit Arena in Sölden on the lane to Granbichl, up the wide forest road and the old alpine path, crossing the new road several times, through open forest to the Kleblealm in the Windachtal, and back the same way"
     }
   }
 }
