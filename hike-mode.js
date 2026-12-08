@@ -134,7 +134,7 @@ function initHikeMode(map, trail, options){
   const startBtn = document.createElement('button');
   const hikeLabel = (key, fallback) => {
     const text = window.t ? window.t(key) : fallback;
-    return String(text || fallback).replace(/^\s*🐾\s*/, '');
+    return String(text || fallback);
   };
   const hikeButtonHtml = label => `<svg viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:currentColor;"><path d="M12 18.2c-2.4 0-4.2-1.5-4.2-3.6 0-1.4 1.1-2.5 2.5-2.5.7 0 1.2.3 1.7.7.5-.4 1-.7 1.7-.7 1.4 0 2.5 1.1 2.5 2.5 0 2.1-1.8 3.6-4.2 3.6Z"></path><circle cx="6.7" cy="10.4" r="1.7"></circle><circle cx="10.2" cy="8" r="1.7"></circle><circle cx="13.8" cy="8" r="1.7"></circle><circle cx="17.3" cy="10.4" r="1.7"></circle></svg>${label}`;
   startBtn.type = 'button';
@@ -173,7 +173,7 @@ function initHikeMode(map, trail, options){
   banner.id = 'mapHikeOffRoute';
   banner.setAttribute('role', 'group');
   banner.setAttribute('aria-label', tx('Off-route warning'));
-  banner.textContent = window.t ? window.t('hike.offRoute') : '⚠️ Off route';
+  banner.textContent = window.t ? window.t('hike.offRoute') : 'Off route';
   banner.style.cssText = 'position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:7;width:max-content;max-width:min(92%,520px);padding:9px 16px;border-radius:12px;background:#9C3A25;color:#fff;font-size:12.5px;font-weight:700;line-height:1.4;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35);display:none;';
   container.appendChild(banner);
 
@@ -1143,7 +1143,7 @@ function initHikeMode(map, trail, options){
     overlay.setAttribute('aria-labelledby', 'hkTitle');
     overlay.innerHTML = `
       <div class="hk-card">
-        <div class="hk-avatar"${dog.photo ? ` style="background-image:url(${dog.photo});"` : ''}>${dog.photo ? '' : esc(dogName.charAt(0).toUpperCase() || '🐾')}</div>
+        <div class="hk-avatar"${dog.photo ? ` style="background-image:url(${dog.photo});"` : ''}>${dog.photo ? '' : (esc(dogName.charAt(0).toUpperCase()) || (window.ORMAIcons ? window.ORMAIcons.print('dog') : ''))}</div>
         <h1 class="hk-title" id="hkTitle">${esc(window.t('hike.completedTitle', {name: dogName}))}</h1>
         <p class="hk-sub">${esc(trailDisplayName(trail))}</p>
         ${proof ? `<p class="hk-proof ${proof.proof ? 'is-proven' : ''}">${esc(proof.proof

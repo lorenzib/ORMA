@@ -2,7 +2,7 @@
  * trail-reports.js, community dog-safety flags on the trail detail page.
  *
  * Renders active flags as banners in a "Trail reports" section, places
- * km-tagged flags as ⚠️ markers on the route map, and provides the
+ * km-tagged flags as markers on the route map, and provides the
  * "Report something" modal (structured flag types, optional position
  * slider, short note).
  *
@@ -16,12 +16,12 @@
  */
 
 const FLAG_TYPES = {
-  'guard-dogs-livestock': { icon: '🐑', label: 'Livestock guard dogs on route', severe: true },
-  'dangerous-terrain':    { icon: '⚠️', label: 'Terrain dangerous for dogs',    severe: true },
-  'not-dog-friendly':     { icon: '🚫', label: 'Not dog-friendly',              severe: true },
-  'water-dry':            { icon: '💧', label: 'Water source dry',              severe: false },
-  'lift-refused-dog':     { icon: '🚡', label: 'Lift refused a dog',            severe: false },
-  'other':                { icon: '📝', label: 'Other',                          severe: false },
+  'guard-dogs-livestock': { label: 'Livestock guard dogs on route', severe: true },
+  'dangerous-terrain':    { label: 'Terrain dangerous for dogs',    severe: true },
+  'not-dog-friendly':     { label: 'Not dog-friendly',              severe: true },
+  'water-dry':            { label: 'Water source dry',              severe: false },
+  'lift-refused-dog':     { label: 'Lift refused a dog',            severe: false },
+  'other':                { label: 'Other',                          severe: false },
 };
 
 // Script-written wording goes through i18n.js; the English sentence is its own key.

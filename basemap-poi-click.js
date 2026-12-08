@@ -70,38 +70,38 @@ function num(value){
 // Built on each popup so the labels follow the page language.
 function poiLabels(){
   return {
-    restaurant: tx('🍽️ Restaurant'),
-    fast_food: tx('🍔 Fast food'),
-    cafe: tx('☕ Café'),
-    bar: tx('🍺 Bar'),
-    pub: tx('🍻 Pub'),
-    biergarten: tx('🍺 Beer garden'),
-    ice_cream: tx('🍦 Ice cream'),
-    bakery: tx('🥐 Bakery'),
-    alpine_hut: tx('🏔️ Mountain hut (rifugio)'),
-    wilderness_hut: tx('🛖 Bivouac'),
-    shelter: tx('⛺ Shelter'),
-    viewpoint: tx('👀 Viewpoint'),
-    attraction: tx('⭐ Attraction'),
-    hotel: tx('🏨 Hotel'),
-    guest_house: tx('🏡 Guest house'),
-    camp_site: tx('🏕️ Campsite'),
-    parking: tx('🅿️ Parking'),
-    bus_stop: tx('🚌 Bus stop'),
-    bus_station: tx('🚌 Bus station'),
-    station: tx('🚉 Station'),
-    drinking_water: tx('🚰 Drinking water'),
-    spring: tx('💧 Spring'),
-    peak: tx('⛰️ Peak'),
-    supermarket: tx('🛒 Supermarket'),
-    pharmacy: tx('💊 Pharmacy'),
-    hospital: tx('🏥 Hospital'),
-    bank: tx('🏦 Bank'),
-    museum: tx('🏛️ Museum'),
-    castle: tx('🏰 Castle'),
-    church: tx('⛪ Church'),
-    chapel: tx('⛪ Chapel'),
-    information: tx('ℹ️ Information'),
+    restaurant: tx('Restaurant'),
+    fast_food: tx('Fast food'),
+    cafe: tx('Café'),
+    bar: tx('Bar'),
+    pub: tx('Pub'),
+    biergarten: tx('Beer garden'),
+    ice_cream: tx('Ice cream'),
+    bakery: tx('Bakery'),
+    alpine_hut: tx('Mountain hut (rifugio)'),
+    wilderness_hut: tx('Bivouac'),
+    shelter: tx('Shelter'),
+    viewpoint: tx('Viewpoint'),
+    attraction: tx('Attraction'),
+    hotel: tx('Hotel'),
+    guest_house: tx('Guest house'),
+    camp_site: tx('Campsite'),
+    parking: tx('Parking'),
+    bus_stop: tx('Bus stop'),
+    bus_station: tx('Bus station'),
+    station: tx('Station'),
+    drinking_water: tx('Drinking water'),
+    spring: tx('Natural Spring'),
+    peak: tx('Peak'),
+    supermarket: tx('Supermarket'),
+    pharmacy: tx('Pharmacy'),
+    hospital: tx('Hospital'),
+    bank: tx('Bank'),
+    museum: tx('Museum'),
+    castle: tx('Castle'),
+    church: tx('Church'),
+    chapel: tx('Chapel'),
+    information: tx('Information'),
   };
 }
 
@@ -109,9 +109,9 @@ function poiLabel(props){
   const key = props.subclass || props.class || '';
   const labels = poiLabels();
   if (labels[key]) return labels[key];
-  if (!key) return tx('📍 Place');
+  if (!key) return tx('Place');
   const pretty = String(key).replace(/_/g, ' ');
-  return '📍 ' + pretty.charAt(0).toUpperCase() + pretty.slice(1);
+  return pretty.charAt(0).toUpperCase() + pretty.slice(1);
 }
 
 // OSM data can contain anything, never inject it into popups as raw HTML.
@@ -126,21 +126,21 @@ function escHtml(s){
 function buildDetailLines(tags){
   if (!tags) return '';
   let html = '';
-  if (tags.opening_hours) html += `<br>🕐 ${escHtml(tags.opening_hours)}`;
+  if (tags.opening_hours) html += `<br>${escHtml(tags.opening_hours)}`;
   const phone = tags.phone || tags['contact:phone'];
-  if (phone) html += `<br>📞 <a href="tel:${escHtml(String(phone).replace(/\s/g,''))}">${escHtml(phone)}</a>`;
+  if (phone) html += `<br><a href="tel:${escHtml(String(phone).replace(/\s/g,''))}">${escHtml(phone)}</a>`;
   const site = tags.website || tags['contact:website'] || tags.url;
   if (site && /^https?:\/\//.test(site))
-    html += `<br>🔗 <a href="${escHtml(site)}" target="_blank" rel="noopener">${tx('Website')}</a>`;
+    html += `<br><a href="${escHtml(site)}" target="_blank" rel="noopener">${tx('Website')}</a>`;
   if (tags.cuisine)
-    html += `<br>🍴 ${escHtml(String(tags.cuisine).split(';').join(', ').replace(/_/g,' '))}`;
-  if (tags.dog === 'yes') html += `<br>🐕 ${tx('Dogs welcome')}`;
-  else if (tags.dog === 'leashed') html += `<br>🦮 ${tx('Dogs on a lead')}`;
-  else if (tags.dog === 'no') html += `<br>🚫 ${tx('No dogs')}`;
+    html += `<br>${escHtml(String(tags.cuisine).split(';').join(', ').replace(/_/g,' '))}`;
+  if (tags.dog === 'yes') html += `<br>${tx('Dogs welcome')}`;
+  else if (tags.dog === 'leashed') html += `<br>${tx('Dogs on a lead')}`;
+  else if (tags.dog === 'no') html += `<br>${tx('No dogs')}`;
   // e.g. "it:Lago di Braies" → link to Italian Wikipedia article
   if (tags.wikipedia && /^[a-z]{2,3}:./.test(tags.wikipedia)){
     const [lang, ...title] = tags.wikipedia.split(':');
-    html += `<br>📖 <a href="https://${escHtml(lang)}.wikipedia.org/wiki/${encodeURIComponent(title.join(':'))}" target="_blank" rel="noopener">Wikipedia</a>`;
+    html += `<br><a href="https://${escHtml(lang)}.wikipedia.org/wiki/${encodeURIComponent(title.join(':'))}" target="_blank" rel="noopener">Wikipedia</a>`;
   }
   return html;
 }
@@ -173,7 +173,7 @@ function makeBasemapPoisClickable(map){
     const lng = coords[0], lat = coords[1];
 
     let baseHtml = `<b>${escHtml(name)}</b><br>${poiLabel(p)}`;
-    if (p.ele) baseHtml += `<br>⛰️ ${escHtml(num(p.ele))} m`;
+    if (p.ele) baseHtml += `<br>${escHtml(num(p.ele))} m`;
 
     // No per-POI source link: an osm.org object page is a mappers' database
     // view, not visitor information, and the map corner already carries the
