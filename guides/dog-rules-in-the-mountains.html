@@ -62,6 +62,31 @@
   .rules-list span{color:var(--ink-soft);font-size:.8rem;line-height:1.5;}
   .rules-list .rules-list__strict strong{color:var(--safety-stop);}
   @media(max-width:620px){.rules-list li{grid-template-columns:1fr;gap:4px;}}
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table td,body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table th{background:transparent;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  .safety-guide-article .guide-quick.guide-quick--side{padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  .rules-sign{grid-template-columns:minmax(0,260px) minmax(0,1fr)!important;margin-top:16px!important;padding:0!important;border:0!important;background:transparent!important;}
+  @media(max-width:620px){.rules-sign{grid-template-columns:1fr!important;}}
 </style>
 <link rel="stylesheet" href="safety-guide-system.css?v=20261207-1">
 <script type="application/ld+json">
@@ -122,100 +147,61 @@
   <div class="scan-meta"><strong>3 min guide</strong></div>
 </div>
 
-<main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>Carry a lead, a muzzle and bags. Buses, trains and cable cars usually want the lead and muzzle on.</li><li>In parks, reserves and pastures, keep your dog on the lead. Some national parks ban dogs from their core, even on a lead.</li><li>Rules change from place to place. The sign at the start of the walk wins.</li></ul>
-  </section>
+<main class="gp-body scan-shell water-guide-body content-canvas" id="mainContent">
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCarryTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3ZM8.5 10.5C10.5 14.5 14.5 12.5 16 16M17.5 18.2c2.3.2 3.3 2.4 1.9 3.4-1.2.8-2.6 0-2.4-1.2M15.400000000000002 17.3a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Almost everywhere</span></div>
+        <h2 id="rulesCarryTitle">Three things to carry</h2>
+        <p><strong>Lead.</strong> Short, and always with you. In Italy it may be no longer than 1.5 m.</p>
+        <p><strong>Muzzle.</strong> In your pack. Italy requires one, and buses, trains and cable cars often ask for it.</p>
+        <p><strong>Bags.</strong> Pick up in towns, and carry it out on the trail.</p>
+        <p><strong>Papers.</strong> A microchip, and to cross a border an EU pet passport with a valid rabies vaccine. Switzerland accepts it too.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesCarryTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Almost everywhere</span>
-      <h2 id="rulesCarryTitle">Three things to carry</h2>
-      <p>Each country and region adds its own rules, but these come up almost everywhere in the Alps. You are responsible for anything your dog does.</p>
-    </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Lead</span>
-        <h3>Short, and always with you</h3>
-        <p>Use it in towns, on busy paths and wherever a sign asks. In Italy it may be no longer than 1.5 m.</p>
-      </article>
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Muzzle</span>
-        <h3>In your pack</h3>
-        <p>Buses, trains and cable cars often ask for one. In Italy you must always carry one. Soft or basket muzzles both count.</p>
-      </article>
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Bags</span>
-        <h3>Pick it up</h3>
-        <p>In towns you must pick up after your dog. On the trail, carry it out too.</p>
-      </article>
-    </div>
-    <p class="guardian-note"><strong>Papers.</strong> Your dog needs a microchip. To cross a border it needs an EU pet passport with a valid rabies vaccine. Switzerland accepts it too.</p>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesStricterTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4h14v9H5Z" fill="#F1E3B8" transform="translate(1.8 1.8)"/><path d="M5 4h14v9H5ZM12 13v8M9 21h6M8 7.3h8M8 9.9h5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Where rules are stricter</span></div>
+        <h2 id="rulesStricterTitle">Put the lead on here</h2>
+        <p><strong>National park cores.</strong> Some ban dogs completely, even on a lead. Check the park map before you go.</p>
+        <p><strong>Nature parks and reserves.</strong> Most welcome dogs on a lead. A few reserves ban them: read the board at the entrance.</p>
+        <p><strong>Pastures.</strong> Short lead, keep your distance and go round the herd. If cows charge, let go. See <a href="livestock-guard-dogs.html">Livestock guard dogs</a>.</p>
+        <p><strong>April to July.</strong> Wild animals have their young, and some areas ask for a lead in woods and meadows. See <a href="wildlife-on-the-trail.html">Wildlife on the trail</a>.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesStricterTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Where rules are stricter</span>
-      <h2 id="rulesStricterTitle">Put the lead on here</h2>
-      <p>These places have stricter rules in most of the Alps.</p>
-    </div>
-    <ul class="rules-list">
-      <li class="rules-list__strict"><strong>National park cores</strong><span>Some ban dogs completely, even on a lead and on marked paths. Check the park map before you go.</span></li>
-      <li><strong>Nature parks and reserves</strong><span>Most welcome dogs on a lead. A few reserves ban them, so read the board at the entrance.</span></li>
-      <li><strong>Pastures with cattle or sheep</strong><span>Short lead, keep your distance and go round the herd. If cows charge, let go of the lead. See <a href="livestock-guard-dogs.html">Livestock guard dogs</a> for flocks with guard dogs.</span></li>
-      <li><strong>Spring and early summer</strong><span>Wild animals have their young. Some areas ask for a lead in woods and meadows from April to July. See <a href="wildlife-on-the-trail.html">Wildlife on the trail</a>.</span></li>
-    </ul>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCountryTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">By country</span></div>
+        <h2 id="rulesCountryTitle">What is different</h2>
+        <p><strong>Italy.</strong> Lead of 1.5 m at most in towns and public places, muzzle always in your pack. In South Tyrol a dog off the lead in town must wear a muzzle. No dogs in zone A of the Dolomiti Bellunesi National Park.</p>
+        <p><strong>Switzerland.</strong> Each canton and commune sets its own rules. The Swiss National Park bans dogs, even on a lead. Federal hunting reserves ask for a lead.</p>
+        <p><strong>France.</strong> No dogs in national park cores such as Vanoise and Écrins, even on a lead, or in some nature reserves. Some communes ban dogs on summer pastures.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesTransportTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Getting there</span>
-      <h2 id="rulesTransportTitle">Buses, trains and cable cars</h2>
-      <p>See <a href="dogs-on-cable-cars.html">Cable cars with your dog</a> for getting a nervous dog used to the muzzle.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>Small dogs</strong><span>In a bag or carrier, they usually travel free.</span></li>
-      <li><strong>Buses and trains</strong><span>Lead for the whole trip, often a muzzle, no dogs on seats. Bigger dogs usually need a ticket.</span></li>
-      <li><strong>Cable cars</strong><span>Expect a lead and a muzzle. Some charge for dogs.</span></li>
-    </ul>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesTransportTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 11h12v8.5H6Z" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M6 11h12v8.5H6ZM12 11V6.2M3 8.2L21 4.2M6 15h12M12 15v4.5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Getting there</span></div>
+        <h2 id="rulesTransportTitle">Buses, trains and cable cars</h2>
+        <p><strong>Small dogs</strong> in a bag or carrier usually travel free.</p>
+        <p><strong>Buses and trains:</strong> lead for the whole trip, often a muzzle, no dogs on seats. Bigger dogs usually need a ticket.</p>
+        <p><strong>Cable cars:</strong> expect a lead and a muzzle, and sometimes a charge. See <a href="dogs-on-cable-cars.html">Cable cars with your dog</a>.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesCheckTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Before you go</span>
-      <h2 id="rulesCheckTitle">How to check the local rule</h2>
-      <p>A commune or park can be stricter than this guide, and rules change.</p>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCheckTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Before you go</span></div>
+        <h2 id="rulesCheckTitle">Check the local rule</h2>
+        <p>A commune or park can be stricter than this guide. Read the walk page, where we note the rule when we find one, or ask the tourist office. At the start of the walk, the sign wins.</p>
+        <figure class="guardian-sign rules-sign">
+          <img src="../images/editorial/safety-library/dog-rules-bilingual-sign-v1.jpg" alt="A white sign showing a walker with a dog on a lead, asking in German and Italian for dogs to be kept on a lead." width="650" height="520" loading="lazy" decoding="async">
+          <figcaption>
+            <h3>What the sign says</h3>
+            <p>A sign in South Tyrol, in German and Italian: please keep your dog on a lead.</p>
+          </figcaption>
+        </figure>
+      </section>
     </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Read the walk page</strong><span>We note the park or commune rule when we find one.</span></div>
-      <div class="hs-action"><strong>Ask the tourist office</strong><span>It knows the local rules, including summer bans on some pastures.</span></div>
-      <div class="hs-action"><strong>Follow the sign</strong><span>If a sign at the start says lead or no dogs, follow it.</span></div>
-    </div>
-    <figure class="guardian-sign">
-      <img src="../images/editorial/safety-library/dog-rules-bilingual-sign-v1.jpg" alt="A white sign showing a walker with a dog on a lead, asking in German and Italian for dogs to be kept on a lead." width="650" height="520" loading="lazy" decoding="async">
-      <figcaption>
-        <h3>What the sign says</h3>
-        <p>A sign in South Tyrol, in German and Italian.</p>
-        <ol>
-          <li>Please keep your dog on a lead.</li>
-        </ol>
-      </figcaption>
-    </figure>
-  </section>
-
-  <section class="hs-section" aria-labelledby="rulesCountryTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">By country</span>
-      <h2 id="rulesCountryTitle">What is different</h2>
-      <p>The main rules in the countries ORMA covers.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>Italy</strong><span>A lead no longer than 1.5 m in towns and public places, and a muzzle always in your pack. In South Tyrol, a dog off the lead in town must wear a muzzle. No dogs in zone A of the Dolomiti Bellunesi National Park.</span></li>
-      <li><strong>Switzerland</strong><span>Each canton and commune sets its own rules. The Swiss National Park bans dogs, even on a lead. Federal hunting reserves ask for a lead.</span></li>
-      <li><strong>France</strong><span>No dogs in the core of national parks such as Vanoise and Écrins, even on a lead, and in some nature reserves. Some communes ban dogs on alpine pastures in summer.</span></li>
-    </ul>
-  </section>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
+      <ul><li>Carry a lead, a muzzle and bags. Buses, trains and cable cars usually want the lead and muzzle on.</li><li>In parks, reserves and pastures, keep your dog on the lead. Some national parks ban dogs from their core, even on a lead.</li><li>Rules change from place to place. The sign at the start of the walk wins.</li></ul>
+    </aside>
+  </div>
 
   <nav class="safety-continue" aria-label="Continue in the Safety Library">
     <a class="safety-continue__previous" href="breed-group-caveats.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Past guide</span><strong>Your dog’s breed and build</strong></a>
