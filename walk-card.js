@@ -230,7 +230,7 @@
     }
     ctx.strokeStyle = TERRA; ctx.lineWidth = 8;
     parts.forEach(function(part){ strokePath(ctx, part); });
-    dot(ctx, first, '#4A7856'); dot(ctx, last, TERRA); ctx.restore();
+    dot(ctx, first, '#66997A'); dot(ctx, last, TERRA); ctx.restore();
     return true;
   }
 

@@ -1490,7 +1490,7 @@ function toggleBarsCafes(map, show) {
       id:'trail-selected-route-line', type:'line', source:'trail-selected-route',
       layout:{ 'line-join':'round', 'line-cap':'round', visibility:'none' },
       paint:{
-        'line-color':['coalesce',['get','routeColor'],'#4A7856'],
+        'line-color':['coalesce',['get','routeColor'],'#66997A'],
         'line-width':['interpolate',['linear'],['zoom'],8,2,12,2.75,14,3.75,17,5], 'line-opacity':1,
       },
     }, corridorBeforeId);
@@ -1512,7 +1512,7 @@ function toggleBarsCafes(map, show) {
       },
       paint:{
         'text-color':'#ffffff',
-        'text-halo-color':['coalesce',['get','routeColor'],'#4A7856'],
+        'text-halo-color':['coalesce',['get','routeColor'],'#66997A'],
         'text-halo-width':2,
       },
     }, beforeIds.firstLabelLayerId);
@@ -1602,7 +1602,7 @@ function toggleBarsCafes(map, show) {
     if(map.getLayer('trail-selected-point')) map.setFilter('trail-selected-point', ['==', ['get', 'id'], id || '__none__']);
     const route = trail && Array.isArray(trail.path) && trail.path.length > 1 ? trail.path : [];
     const visible = route.length > 1;
-    const routeColor = settings.routeColor || '#4A7856';
+    const routeColor = settings.routeColor || '#66997A';
     const toLngLat = path => path.map(([lat, lng]) => [Number(lng), Number(lat)]);
     map.getSource('trail-selected-route').setData({
       type:'FeatureCollection',

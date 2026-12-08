@@ -37,7 +37,7 @@ function trailSafetyLabel(trail){
 function detailRouteColorForScore(score){
   return window.ORMAMapStyle
     ? window.ORMAMapStyle.matchColour(score)
-    : (score >= 85 ? '#4A7856' : score >= 65 ? '#C98A2E' : '#9C3A25');
+    : (score >= 85 ? '#66997A' : score >= 65 ? '#C98A2E' : '#9C3A25');
 }
 
 // A visitor with no dog yet is scored against the medium-dog profile the site
@@ -1979,7 +1979,10 @@ function renderTrail(t){
     const adapters = window.DoloPawsRecommendationAdaptersV1;
     const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
       ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
-    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
+    // One short word above "Steepness", so the strip's four figures stay on
+    // one line at one size on a phone (7 Dec: "Moderately steep" wrapped).
+    const steepness = Number.isFinite(steepRank)
+      ? [window.t('trail.fact.steep.gentle'), window.t('trail.fact.steep.moderate'), window.t('trail.fact.steep.steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
@@ -3111,10 +3114,23 @@ function renderTrail(t){
   }
   async function handleSaveAuth(user){
     if(!user || !window.DoloPawsAuth){
+      // A guest's heart saves on this phone at once (guest-favorites.js);
+      // Saved lists it and sign-up later moves it into the account.
+      const guestSaved = window.ORMAGuestFavorites;
+      if(!guestSaved){
+        saveBtn.onclick = () => {
+          if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        };
+        paintSaveBtn(false);
+        return;
+      }
+      paintSaveBtn(guestSaved.has(t.id));
       saveBtn.onclick = () => {
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('save');
+        const on = guestSaved.toggle(t.id);
+        if(on === null){ showSaveStatus(window.t('save.error')); return; }
+        paintSaveBtn(on);
+        showSaveStatus(on ? window.t('save.addedOnPhone') : window.t('save.removed'));
       };
-      paintSaveBtn(false);
       return;
     }
     const favorites = await window.DoloPawsAuth.getFavorites();

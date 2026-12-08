@@ -15,6 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261207-3">
 <style>
+.saved-on-phone{margin:10px 0 0;color:var(--ink-soft);font-size:13px;line-height:1.45;}
 .saved-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--paper-line);}
 .saved-tabs a{padding:9px 14px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--ink-soft);font:700 14px 'Inter',sans-serif;text-decoration:none;}
 .saved-tabs a:hover{color:var(--ink);}
@@ -48,6 +49,7 @@
 
   <div id="savedTrailsPane">
   <p id="savedSub" data-i18n="saved.subtitle" style="margin:8px 0 0;color:var(--ink-soft);font-size:14px;">The trails you have bookmarked, ranked for your dog.</p>
+  <p id="savedOnPhone" class="saved-on-phone" hidden></p>
 
   <div id="savedLoading" data-auth-loading role="status" data-i18n="saved.loading" style="margin-top:24px;padding:20px;border:1px solid var(--paper-line);border-radius:14px;background:var(--card);color:var(--ink-soft);font-size:13px;">Loading your saved trails…</div>
   <div id="savedUnavailable" role="status" style="margin-top:18px;padding:12px 14px;border:1px solid #E7D6B6;border-radius:12px;background:#FFF9ED;color:var(--ink-soft);font-size:12.5px;line-height:1.5;" hidden></div>
@@ -170,6 +172,7 @@
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js" defer></script>
+<script src="guest-favorites.js?v=20261207-1"></script>
 <script src="route-drafts.js?v=20261202-1"></script>
 <script src="gpx-export.js"></script>
 <script>
@@ -330,12 +333,14 @@ document.addEventListener('DOMContentLoaded', function(){
     }, 4200);
   }
 
-  function whyFits(recommendation){
+  // The reason names the dog ("The slopes suit {name}.").
+  function whyFits(recommendation, dogName){
     var reason = recommendation.positiveReasons[0]
       || recommendation.cautions[0]
       || recommendation.unknowns[0];
     if(reason && window.DoloPawsRecommendationDecision){
-      return window.DoloPawsRecommendationDecision.translatedMessage(reason, window.t);
+      var subject = dogName || translate('recommendation.subject.guest', 'your dog');
+      return window.DoloPawsRecommendationDecision.translatedMessage(reason, window.t, { name:subject });
     }
     return reason ? reason.message : translate('saved.card.review', 'Open the trail to review this recommendation.');
   }
@@ -363,7 +368,49 @@ document.addEventListener('DOMContentLoaded', function(){
     box.hidden = parts.length === 0;
   }
 
-  function render(favs, profile){
+  // The dog a guest described on this phone, unless it is still unnamed.
+  function guestDog(){
+    try {
+      var dog = JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile') || 'null');
+      if(!dog || typeof dog !== 'object') return null;
+      var named = dog.name && ['your dog', 'il tuo cane'].indexOf(String(dog.name).trim().toLowerCase()) === -1;
+      return named ? dog : Object.assign({}, dog, { name:null });
+    } catch(e){ return null; }
+  }
+
+  // Guest wording: the empty list invites a first ♡, and a line says where
+  // the list lives. An account's wording stays as the page has it.
+  function paintGuestWords(guest, name, count){
+    var note = document.getElementById('savedOnPhone');
+    if(note){
+      note.hidden = !guest || !count;
+      if(guest) note.textContent = name
+        ? translate('saved.onPhoneFor', 'Kept on this phone. Saving {name}’s profile keeps them on any phone.', { name:name })
+        : translate('saved.onPhone', 'Kept on this phone. A free account keeps them on any phone.');
+    }
+    var title = emptyEl.querySelector('.empty-state__title');
+    var copy = emptyEl.querySelector('.empty-state__copy');
+    var action = emptyEl.querySelector('.empty-state__action');
+    if(guest){
+      [title, copy, action].forEach(function(el){ if(el) el.removeAttribute('data-i18n'); });
+      if(title) title.textContent = name
+        ? translate('saved.guestEmpty.titleFor', 'Keep a shortlist for {name}', { name:name })
+        : translate('saved.guestEmpty.title', 'Keep a trail shortlist');
+      if(copy) copy.textContent = name
+        ? translate('saved.guestEmpty.copyFor', 'Tap ♡ on any trail and it’s here, ranked for {name}.', { name:name })
+        : translate('saved.guestEmpty.copy', 'Tap ♡ on any trail and it’s here, ranked for your dog.');
+      if(action) action.textContent = translate('saved.guestEmpty.action', 'Explore trails');
+    } else {
+      [[title, 'saved.empty.title'], [copy, 'saved.empty.copy'], [action, 'saved.empty.action']].forEach(function(pair){
+        if(pair[0] && !pair[0].hasAttribute('data-i18n')){
+          pair[0].setAttribute('data-i18n', pair[1]);
+          pair[0].textContent = window.t ? window.t(pair[1]) : pair[0].textContent;
+        }
+      });
+    }
+  }
+
+  function render(favs, profile, guest){
     var ov = profile && typeof effectiveOverrides === 'function'
       ? effectiveOverrides(profile, null)
       : { terrain:'1', distance:'10', heatSensitive:false };
@@ -396,6 +443,7 @@ document.addEventListener('DOMContentLoaded', function(){
     badge.textContent = saved.length;
     badge.hidden = false;
     emptyEl.hidden = saved.length > 0;
+    paintGuestWords(!!guest, name, saved.length);
     var missingCount = Object.keys(favs || {}).filter(function(id){
       return favs[id] && !trails.some(function(trail){ return trail.id === id; });
     }).length;
@@ -443,7 +491,7 @@ document.addEventListener('DOMContentLoaded', function(){
             provenanceBadge + riskBadge + heatBadge + seasonTags +
           '</div>' +
           '<a href="trail.html?id=' + encodeURIComponent(tr.id) + '&from=saved.html" class="name" style="margin-top:2px;display:block;text-decoration:none;color:inherit;">' + esc(trailDisplayName(tr)) + '</a>' +
-          '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(whyFits(tr.recommendation)) + '</span></div>' +
+          '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(whyFits(tr.recommendation, name)) + '</span></div>' +
           '<div class="tc-stats">' + esc(tr.area || '') + ' · ' + num(tr.distance) + ' km · ' + num(tr.elevation) + ' m' + (tr.hours ? ' · ' + esc(num(tr.hours)) + ' h' : '') + '</div>' +
           '<div class="tc-actions">' +
             '<a href="trail.html?id=' + encodeURIComponent(tr.id) + '&from=saved.html">' + esc(window.t('card.details')) + '</a>' +
@@ -465,9 +513,12 @@ document.addEventListener('DOMContentLoaded', function(){
         delete nextFavs[btn.dataset.remove];
         btn.disabled = true;
         btn.textContent = window.t('saved.card.removing');
-        window.DoloPawsAuth.setFavorites(nextFavs).then(function(saved){
+        var write = guest
+          ? Promise.resolve(!!(window.ORMAGuestFavorites && window.ORMAGuestFavorites.write(nextFavs)))
+          : window.DoloPawsAuth.setFavorites(nextFavs);
+        write.then(function(saved){
           if(!saved) throw new Error('save failed');
-          render(nextFavs, profile);
+          render(nextFavs, profile, guest);
           showStatus(window.t('save.removed'));
         }).catch(function(){
           btn.disabled = false;
@@ -482,13 +533,14 @@ document.addEventListener('DOMContentLoaded', function(){
     errorEl.hidden = true;
     unavailableEl.hidden = true;
     if(!window.DoloPawsAuth || !window.DoloPawsAuth.currentUser){
+      // A guest's trails are saved on this phone (guest-favorites.js) and
+      // ranked for the dog they described; the guest banner above is the
+      // one invitation to keep them in an account.
       loadingEl.hidden = true;
-      outEl.hidden = false;
-      titleEl.textContent = translate('saved.title', 'Saved');
-      subEl.textContent = translate('saved.subtitle', 'The trails you have bookmarked, ranked for your dog.');
-      listEl.innerHTML = '';
-      emptyEl.hidden = true;
-      badge.hidden = true;
+      outEl.hidden = true;
+      if(window.DoloPawsRegions && typeof trails !== 'undefined') window.DoloPawsRegions.assign(trails);
+      var guestFavs = window.ORMAGuestFavorites ? window.ORMAGuestFavorites.read() : {};
+      render(guestFavs, guestDog(), true);
       return;
     }
     outEl.hidden = true;

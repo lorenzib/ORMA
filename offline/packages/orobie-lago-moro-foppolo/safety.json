@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-lago-moro-foppolo",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 570,
+    "highestPointM": 2183,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.047254,
+    "lng": 9.756185,
+    "label": "The end of the paved road at the top of Foppolo (Via Cortivo, about 1,650 m), where the Passo Dordona track starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.8 km of the walk is graded T2 (mountain path), with a steep climb to the Montebello: take it slowly with old dogs or dogs not used to mountain paths.",
+    "There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog.",
+    "The walk crosses the Foppolo ski area: in winter the slopes are ski runs, so keep to the register’s April to October.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago Moro from Foppolo": "Lago Moro da Foppolo",
+    "The end of the paved road at the top of Foppolo (Via Cortivo, about 1,650 m), where the Passo Dordona track starts": "Il termine della strada asfaltata nella parte alta di Foppolo (Via Cortivo, circa 1.650 m), dove parte la sterrata del Passo Dordona",
+    "About 5.8 km of the walk is graded T2 (mountain path), with a steep climb to the Montebello: take it slowly with old dogs or dogs not used to mountain paths.": "Circa 5,8 km del percorso sono classificati T2 (sentiero di montagna), con una ripida salita al Montebello: vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "There is no shade at all on this south-facing slope: on warm days start early and carry plenty of water for your dog.": "Non c’è ombra su questo versante esposto a sud: nelle giornate calde parti presto e porta molta acqua per il cane.",
+    "The walk crosses the Foppolo ski area: in winter the slopes are ski runs, so keep to the register’s April to October.": "Il percorso attraversa il comprensorio sciistico di Foppolo: d’inverno i pendii sono piste da sci, quindi resta nel periodo aprile-ottobre indicato dal catasto."
+  }
+}
