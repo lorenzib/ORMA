@@ -30,7 +30,7 @@
     locationScript.src=beside('hazard-location.js?v=20260908-1');
     locationScript.defer=true;document.head.appendChild(locationScript);
     const hazardScript=document.createElement('script');
-    hazardScript.src=beside('trail-hazards.js?v=20261204-1');
+    hazardScript.src=beside('trail-hazards.js?v=20261207-1');
     hazardScript.defer=true;document.head.appendChild(hazardScript);
   }
   function installSkipLink(){
@@ -784,7 +784,7 @@
         ? copy('mobile.savedFor', 'Saved for {name}', { name:activeName.replace(/[&<>"]/g, '') })
         : copy('mobile.savedTrails', 'Saved trails');
       const savedItem = menuItem(
-        '<span class="nav-dogmenu-heart" aria-hidden="true">♥</span>' + savedLabel +
+        '<span class="nav-dogmenu-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 11.5 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 6.5-9 11.5Z"/></svg></span>' + savedLabel +
         (Number.isFinite(summary.saved) ? '<span class="nav-dogmenu-count">' + summary.saved + '</span>' : ''),
         'saved.html');
       // Built since 2026-09-01 and never appended: a one-line deletion in an

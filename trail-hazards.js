@@ -710,7 +710,7 @@
     const icon = document.createElement('span');
     icon.className = 'orma-hazard__advisory-icon';
     icon.setAttribute('aria-hidden', 'true');
-    icon.textContent = '⚠';
+    icon.textContent = '!';
     const lead = document.createElement('strong');
     lead.className = 'orma-hazard__title';
     lead.textContent = advisoryLead(hazards);

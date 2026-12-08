@@ -78,7 +78,7 @@ describe('HIKE lead-on advisories', () => {
 
     // Two keys, English and Italian.
     expect(keys).toBe(4);
-    expect(i18n).toContain("'hike.leadOnNow': '🦮 lead on now: {what}'");
-    expect(i18n).toContain("'hike.leadOnNow': '🦮 metti il guinzaglio: {what}'");
+    expect(i18n).toContain("'hike.leadOnNow': 'Lead on now: {what}'");
+    expect(i18n).toContain("'hike.leadOnNow': 'Metti il guinzaglio: {what}'");
   });
 });
