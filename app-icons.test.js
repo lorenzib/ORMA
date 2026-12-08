@@ -32,7 +32,7 @@ function cornerPixel(p) {
   return [...raw.subarray(1, 1 + channels)];
 }
 
-const GREEN = [56, 66, 57];
+const GREEN = [61, 84, 69];
 
 // Capacitor 8's template images, as they were before ORMA's.
 const CAPACITOR_IOS_ICON = 'a7b7b6229e6b73866ff6de90569182789e9ab743';
@@ -46,7 +46,7 @@ describe('app icons', () => {
 
   test('the Android icon and launch screen sit on the logo green', () => {
     expect(read('android/app/src/main/res/values/ic_launcher_background.xml'))
-      .toContain('<color name="ic_launcher_background">#384239</color>');
+      .toContain('<color name="ic_launcher_background">#3D5445</color>');
     expect(read('android/app/src/main/res/values/styles.xml'))
       .toContain('<item name="windowSplashScreenBackground">@color/ic_launcher_background</item>');
   });

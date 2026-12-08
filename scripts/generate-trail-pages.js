@@ -1197,7 +1197,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="alternate" hreflang="en" href="${englishUrl}">
 <link rel="alternate" hreflang="it" href="${italianUrl}">
 <link rel="alternate" hreflang="x-default" href="${englishUrl}">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <meta property="og:type" content="article">${it ? '\n<meta property="og:locale" content="it_IT">' : ''}
 <meta property="og:title" content="${escapeHtml(title)}">
 <meta property="og:description" content="${escapeHtml(desc)}">
@@ -1210,7 +1210,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261207-3">
+<link rel="stylesheet" href="${up}styles.css?v=20261208-2">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1227,7 +1227,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-view-btn{display:inline-block;font-size:13px;font-weight:700;padding:7px 14px;border:1px solid #9AA79C;color:#2E4034;cursor:pointer;}
   .sp-view-btn:first-of-type{border-radius:999px 0 0 999px;}
   .sp-view-btn + .sp-view-input + .sp-view-btn{border-left:none;border-radius:0 999px 999px 0;}
-  .sp-view-input:checked + .sp-view-btn{background:#2E4034;border-color:#2E4034;color:#fff;}
+  .sp-view-input:checked + .sp-view-btn{background:#3D5445;border-color:#2E4034;color:#fff;}
   .sp-view-input:focus-visible + .sp-view-btn{outline:2px solid #2C5C34;outline-offset:2px;}
   #spViewOneWay:not(:checked) ~ .sp-facts--one-way,#spViewOneWay:not(:checked) ~ .sp-view-note--one-way,
   #spViewBack:not(:checked) ~ .sp-facts--back,#spViewBack:not(:checked) ~ .sp-view-note--back{display:none;}
@@ -1280,7 +1280,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
-  .sp-cta{display:inline-block;margin:26px 0;padding:12px 22px;background:#2E4034;color:#fff;border-radius:10px;font-weight:600;text-decoration:none;}
+  .sp-cta{display:inline-block;margin:26px 0;padding:12px 22px;background:#3D5445;color:#fff;border-radius:10px;font-weight:600;text-decoration:none;}
   .sp-img{max-width:100%;width:480px;max-height:300px;object-fit:cover;border-radius:12px;margin:6px 0 14px;display:block;}
   .sp-route{max-width:100%;width:640px;display:block;margin:6px 0 14px;}
   .sp-elev{margin:14px 0;}
@@ -1301,7 +1301,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
 <body data-scoring-version="${recommendationContract.VERSION}">
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="${up}logo.svg?v=3" alt="${L('ORMA logo')}">ORMA</a>
+  <a class="brand" href="/"><img src="${up}logo.svg?v=4" alt="${L('ORMA logo')}">ORMA</a>
   <div class="links">
     <a href="${sitePageHref('browse-trails.html')}" class="active">${L('Trails')}</a>
     <a href="${sitePageHref('browse-trails.html')}#collections">${L('Collections')}</a>
@@ -1386,7 +1386,7 @@ ${reviewRecord}
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="${up}logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="${up}logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">${L('The personalised trail guide for dogs and their humans: what each walk asks of your dog, so you can choose well.')}</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">${L('Get the app')}</div>

@@ -5,7 +5,7 @@ const mobileNav = fs.readFileSync(path.join(__dirname, 'mobile-nav.js'), 'utf8')
 
 describe('shared navigation hardening', () => {
   test('loads the shared send-to-phone behavior on public pages', () => {
-    expect(mobileNav).toContain("new URL('device-handoff.js?v=20260901-1',navigationScript.src)");
+    expect(mobileNav).toContain("new URL('device-handoff.js?v=20261208-2',navigationScript.src)");
   });
 
   beforeEach(() => {

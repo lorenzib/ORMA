@@ -36,7 +36,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAW = os.path.join(ROOT, 'images/brand/merch/orma-paw-4096.png')
 MASTER = os.path.join(ROOT, 'images/brand/orma-icon-square-2048.png')
 PAW_OUT = os.path.join(ROOT, 'images/brand/orma-paw-mountain.png')
-GREEN = (56, 66, 57)          # the logo tile's green, #384239
+GREEN = (61, 84, 69)          # the logo tile's green, #3D5445
 IOS = os.path.join(ROOT, 'ios/App/App/Assets.xcassets')
 RES = os.path.join(ROOT, 'android/app/src/main/res')
 

@@ -2545,7 +2545,7 @@
       const style = win.document.createElement('style');
       style.textContent =
         '.guest-migration-prompt{position:fixed;right:18px;bottom:18px;z-index:120;width:min(430px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 18px;border:1px solid #d8d8cd;border-radius:15px;background:#fff;color:#2e4034;box-shadow:0 18px 48px rgba(23,40,29,.28);font-family:Inter,sans-serif}' +
-        '.guest-migration-prompt strong{font-size:14px}.guest-migration-prompt p{margin:4px 0 0;color:#68746a;font-size:12px;line-height:1.45}.guest-migration-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.guest-migration-actions button{min-height:39px;padding:8px 11px;border:1px solid #cfd2ca;border-radius:9px;background:#fff;color:#2e4034;font:800 11.5px Inter,sans-serif;cursor:pointer}.guest-migration-actions button[data-migrate]{background:#2e4034;color:#fff}@media(max-width:560px){.guest-migration-prompt{right:14px;bottom:76px;display:block}.guest-migration-actions{margin-top:12px;justify-content:flex-start}}';
+        '.guest-migration-prompt strong{font-size:14px}.guest-migration-prompt p{margin:4px 0 0;color:#68746a;font-size:12px;line-height:1.45}.guest-migration-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.guest-migration-actions button{min-height:39px;padding:8px 11px;border:1px solid #cfd2ca;border-radius:9px;background:#fff;color:#2e4034;font:800 11.5px Inter,sans-serif;cursor:pointer}.guest-migration-actions button[data-migrate]{background:#3D5445;color:#fff}@media(max-width:560px){.guest-migration-prompt{right:14px;bottom:76px;display:block}.guest-migration-actions{margin-top:12px;justify-content:flex-start}}';
       win.document.head.appendChild(style);
       win.document.body.appendChild(prompt);
       return prompt;
@@ -2763,7 +2763,7 @@
       '<div id="authModal" class="modal-overlay auth-modal-redesign" hidden role="dialog" aria-modal="true" aria-labelledby="authTitle">' +
         // The task-form frame: a slim bar, then one narrow card. No photo.
         '<div class="tf-bar auth-bar">' +
-          '<span class="tf-bar__brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></span>' +
+          '<span class="tf-bar__brand"><img src="logo.svg?v=6" alt=""><span>ORMA</span></span>' +
           '<span></span>' +
           '<button type="button" id="authClose" class="tf-bar__close" aria-label="' + tx('Close') + '"><span>' + tx('Close') + '</span>' +
             '<svg class="orma-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
@@ -13053,7 +13053,7 @@ function initHikeMode(map, trail, options){
   startBtn.type = 'button';
   startBtn.id = 'mapStartHikeBtn';
   startBtn.innerHTML = hikeButtonHtml(hikeLabel('hike.start', 'Record this walk'));
-  startBtn.style.cssText = 'position:absolute;top:10px;left:10px;z-index:6;padding:9px 18px;border-radius:14px;background:var(--ink);color:#fff;border:none;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);';
+  startBtn.style.cssText = 'position:absolute;top:10px;left:10px;z-index:6;padding:9px 18px;border-radius:14px;background:var(--forest,#3D5445);color:#fff;border:none;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);';
   container.appendChild(startBtn);
 
   const pauseBtn = document.createElement('button');
@@ -15513,7 +15513,7 @@ function initDetailPois(map, trail){
       .orma-pop__why{margin-left:auto;font-size:14px;color:#59695D;text-align:right}
       .orma-pop__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;border:1.5px solid #2E4034;background:#fff;color:#2E4034;font:600 15px/1.2 'Inter',sans-serif;cursor:pointer;white-space:nowrap}
       .orma-pop__btn .orma-icon{width:18px;height:18px}
-      .orma-pop__btn--primary{background:#2E4034;color:#fff}
+      .orma-pop__btn--primary{background:#3D5445;color:#fff}
       .orma-pop__btn--primary:hover{background:#243329}
       .orma-pop__btn--primary[disabled]{background:#B9C0B6;border-color:#B9C0B6;cursor:default}
       .orma-pop__btn--small{min-height:40px;padding:0 14px;font-size:14px}
@@ -15544,7 +15544,7 @@ function initDetailPois(map, trail){
       .orma-pop__seg{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid #DEDDD0;border-radius:10px;overflow:hidden;background:#fff}
       .orma-pop__seg button{min-height:44px;padding:0 6px;border:0;border-left:1.5px solid #DEDDD0;background:none;color:#2E4034;font:500 15px/1.15 'Inter',sans-serif;cursor:pointer}
       .orma-pop__seg button:first-child{border-left:0}
-      .orma-pop__seg button[aria-pressed="true"]{background:#2E4034;color:#fff;font-weight:600}
+      .orma-pop__seg button[aria-pressed="true"]{background:#3D5445;color:#fff;font-weight:600}
       .orma-pop__chips{display:flex;flex-wrap:wrap;gap:8px}
       .orma-pop__chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid #DEDDD0;border-radius:999px;background:#fff;color:#2E4034;font:500 14px/1.2 'Inter',sans-serif;cursor:pointer}
       .orma-pop__chip[hidden]{display:none}
@@ -20732,7 +20732,7 @@ function renderTrail(t){
             return `<div style="font:700 14px 'Bricolage Grotesque',sans-serif;color:#2E4034;">${escapeNearbyHtml(trailDisplayName(trail))}</div>` +
               `<div style="font:600 11.5px 'Inter',sans-serif;color:#6B7A6E;margin-top:3px;">${escapeNearbyHtml(facts)}</div>` +
               (match ? `<div style="font:700 12px 'Inter',sans-serif;color:${match.colour};margin-top:5px;"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${match.colour};margin-right:6px;"></span>${escapeNearbyHtml(nearbyMatchText(match))}</div>` : '') +
-              `<a href="${nearbyWalkHref(trail.id)}" style="display:inline-block;margin-top:9px;font:700 12.5px 'Inter',sans-serif;color:#fff;background:#2E4034;padding:8px 14px;border-radius:9px;text-decoration:none;">${tx('Open this trail')} →</a>`;
+              `<a href="${nearbyWalkHref(trail.id)}" style="display:inline-block;margin-top:9px;font:700 12.5px 'Inter',sans-serif;color:#fff;background:#3D5445;padding:8px 14px;border-radius:9px;text-decoration:none;">${tx('Open this trail')} →</a>`;
           };
           // Show one neighbour: its line, its card at its start, and (from the
           // list under the map) a view that holds both walks.

@@ -8,8 +8,9 @@ Drawn from the paw cut-out (images/brand/merch/orma-paw-4096.png):
   - one green shape sits behind pad and toes and ties them into a paw,
     dipping in a little between the toes.
 
-The paw is --paper-line from styles.css. The shape behind it is a lighter
-take on --success (#4A7856), which was too close to the icon's dark green.
+The paw is --paper-line from styles.css. The shape behind it is --success
+(#4A7856), with a thin rim in the paw's own colour that
+keeps it clear of the icon's green (#3D5445).
 
 Used by scripts/build-app-icons.py; mountain_paw() returns an RGBA image.
 """
@@ -17,7 +18,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 PAW_COLOUR = (222, 221, 208)   # #DEDDD0 --paper-line
-BACK_COLOUR = (102, 153, 122)  # #66997A, a lighter --success
+BACK_COLOUR = (74, 120, 86)    # #4A7856 --success
+RIM_COLOUR = PAW_COLOUR         # the rim matches the pad and toes
+RIM_WIDTH = 0.02               # the rim around the green, over the paw's height
 TOE_SCALE = 0.78               # toes, against the cut-out's
 PAD_SMOOTH = 0.009             # how far the pad's outline is smoothed, over the paw's height
 TOE_SMOOTH = 0.004
@@ -137,7 +140,14 @@ def mountain_paw(path):
     back = _crisp(wide.filter(ImageFilter.GaussianBlur(reach * 0.012)), size)
     back = np.maximum(back, paw)
 
-    rgb = (np.array(BACK_COLOUR, np.float32) * (1 - paw[..., None])
+    # The rim: the green shape grown by RIM_WIDTH, drawn behind it.
+    # (a blurred edge crosses 4% about 1.75 blur radii out, which keeps the rim evenly wide and round)
+    grown = _threshold(_threshold(_small(back), 0.5).filter(ImageFilter.GaussianBlur(RIM_WIDTH * reach / 1.75)), 0.04)
+    rim = _crisp(grown.filter(ImageFilter.GaussianBlur(reach * 0.006)), size)
+    rim = np.maximum(rim, back)
+
+    rgb = (np.array(RIM_COLOUR, np.float32) * (1 - back[..., None])
+           + np.array(BACK_COLOUR, np.float32) * (back - paw).clip(0, 1)[..., None]
            + np.array(PAW_COLOUR, np.float32) * paw[..., None])
-    img = Image.fromarray(np.dstack([rgb, back * 255]).clip(0, 255).astype(np.uint8), 'RGBA')
+    img = Image.fromarray(np.dstack([rgb, rim * 255]).clip(0, 255).astype(np.uint8), 'RGBA')
     return img.crop(img.getchannel('A').getbbox())
