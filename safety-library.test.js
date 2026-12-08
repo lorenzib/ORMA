@@ -14,24 +14,34 @@ describe('Safety library', () => {
     expect(document.querySelectorAll('.sg-guide-card img')).toHaveLength(12);
     expect([...document.querySelectorAll('.sg-guide-card')].every(card => card.getAttribute('href'))).toBe(true);
     expect(document.querySelectorAll('.sg-category')).toHaveLength(3);
-    expect(html).toMatch(/\.sg-library\{[^}]*grid-template-columns:repeat\(3/s);
+    // One reading column, as on How scoring works: the three groups stack.
+    expect(html).toMatch(/\.sg-col\{max-width:760px;\}/);
+    expect(document.querySelector('.sg-col').closest('main')).not.toBeNull();
+    expect(html).toMatch(/\.sg-library\{[^}]*grid-template-columns:1fr/s);
   });
 
-  test('lists the guides quietly: a photo, a title and one line, divided by hairlines', () => {
-    expect(html).toMatch(/\.sg-guide-title\{[^}]*font:700 17px\/1\.2/s);
-    expect(html).toMatch(/\.sg-guide-card\{[^}]*border-top:var\(--border\)/s);
+  test('lists each guide as a white tappable row: a photo, a title and one line', () => {
+    // White only for what you tap: the guide rows and the quiz card.
+    expect(html).toMatch(/\.sg-guide-title\{[^}]*font:700 17px\/1\.25/s);
+    expect(html).toMatch(/\.sg-guide-card\{[^}]*border-radius:15px;[^}]*background:var\(--card\)/s);
     expect(html).not.toMatch(/\.sg-guide-card\{[^}]*box-shadow/s);
+    expect(html).not.toContain('.sg-panel{');
+    expect(document.querySelector('.sg-panel')).toBeNull();
     // No small category label or arrow repeating what the title already says.
     expect(document.querySelectorAll('.sg-guide-card .cat')).toHaveLength(0);
     expect(document.querySelectorAll('.sg-guide-arrow')).toHaveLength(0);
-    expect(document.querySelector('.sg-library').classList.contains('sg-panel')).toBe(true);
   });
 
-  test('keeps the safety header aligned with the shared page-header scale', () => {
-    expect(document.querySelector('.sg-hero').classList.contains('section-page-head')).toBe(true);
-    expect(document.querySelector('.sg-hero-copy').textContent.length).toBeGreaterThan(300);
-    expect(document.querySelector('.sg-hero-copy').textContent).toContain('recognise early warning signs');
-    // A readable line length rather than a paragraph running edge to edge.
+  test('opens on the same photo header as every safety guide', () => {
+    const hero = document.querySelector('.sg-hero');
+    expect(hero.classList.contains('section-page-head')).toBe(true);
+    expect(hero.classList.contains('safety-photo-header')).toBe(true);
+    expect(document.body.classList.contains('safety-guide-article')).toBe(true);
+    expect(hero.querySelector('.safety-photo-header__image').getAttribute('src')).toBe('images/editorial/safety-library/altitude-with-your-dog-v1.jpg');
+    expect(hero.querySelector('.safety-topic').textContent).toBe('Safety library');
+    expect(html).toContain('<link rel="stylesheet" href="guides/safety-guide-system.css?v=20261106-1">');
+    // One short line, not a paragraph.
+    expect(document.querySelector('.sg-hero-copy').textContent).toBe('Short guides for safe mountain days with your dog.');
     expect(html).toMatch(/\.sg-hero-copy\{[^}]*width:100%;[^}]*max-width:none/s);
     expect(html).not.toContain('ORMA mountain guidance');
     expect(html).not.toMatch(/\.sg-hero h1\{[^}]*font-size:/s);
@@ -43,30 +53,30 @@ describe('Safety library', () => {
     expect(html).not.toContain('Your next walk');
     expect(html).toMatch(/\.safety-library-page \.hp-prefooter\{[^}]*display:none!important/s);
     expect(html).not.toMatch(/\.sg-disclaimer\{[^}]*border-top:/s);
-    expect(html).toMatch(/\.sg-disclaimer\{[^}]*font-size:12\.5px/s);
+    expect(html).toMatch(/\.sg-disclaimer\{[^}]*font-size:13px/s);
   });
 
-  test('keeps a compact five-rule overview and prominent emergency reference', () => {
+  test('opens with the five rules in the guides\' dark summary box, then 112', () => {
     const overview = document.querySelector('.sg-side');
     // The rules and the emergency number come before the guide cards.
-    // The quiz sits between them: a card in the page on a phone, where a
-    // floating button covered the rules.
+    // The quiz sits between them as a card in the page: a floating button
+    // covered the guide list on a laptop and the rules on a phone.
     expect(overview.nextElementSibling.id).toBe('openReadinessQuiz');
     expect(overview.nextElementSibling.nextElementSibling.classList.contains('sg-layout')).toBe(true);
     expect(document.querySelectorAll('.sg-rules li')).toHaveLength(5);
-    expect(document.querySelector('#rulesHeading').textContent).toMatch(/The five mountain rules/i);
+    expect(document.querySelector('#rulesHeading').textContent).toBe('Before every walk');
+    expect(document.querySelector('.sg-rules').classList.contains('guide-quick')).toBe(true);
+    expect(html).toMatch(/\.sg-rules\.guide-quick\{[^}]*background:#26402F/s);
+    expect(document.querySelector('.sg-rules li').textContent).toBe('Check conditions. Forecast, trail status and heat exposure.');
     expect(document.body.textContent).not.toMatch(/Every mountain day/i);
     expect(document.querySelector('.sg-emergency').textContent).toContain('European emergency');
     expect(document.querySelector('.sg-emergency').textContent).toContain('Veterinary ambulance');
     expect(document.querySelector('.sg-emergency a').getAttribute('href')).toBe('tel:112');
     // 112 is the one coloured thing in the overview, and it comes first when stacked.
     expect(html).toMatch(/\.sg-emergency-call strong\{[^}]*color:var\(--safety-stop\)/s);
-    expect(html).toMatch(/@media\(max-width:1100px\)[\s\S]*\.sg-emergency\{order:-1;/s);
     expect(html).not.toContain('background:var(--emergency-bg)');
     expect(html).not.toMatch(/\.sg-rules\{[^}]*background:var\(--success\)/s);
-    expect(document.querySelector('.sg-side').classList.contains('sg-panel')).toBe(true);
-    expect(html).toMatch(/\.sg-rules ol\{[^}]*grid-template-columns:repeat\(5/s);
-    expect(html).toMatch(/\.sg-rules small\{[^}]*font-size:13px;[^}]*line-height:1\.45/s);
+    expect(html).toMatch(/\.sg-rules li\{[^}]*font-size:16px;[^}]*line-height:1\.5/s);
   });
 
   test('uses the same content canvas as Collections', () => {
@@ -76,11 +86,10 @@ describe('Safety library', () => {
     expect(html).not.toContain('clamp(20px,3vw,36px)');
   });
 
-  test('offers the five-question readiness questionnaire from a floating action', () => {
+  test('offers the five-question readiness questionnaire from a card in the page', () => {
     const opener = document.querySelector('#openReadinessQuiz');
     expect(opener.classList.contains('sg-readiness-fab')).toBe(true);
     expect(opener.closest('main')).not.toBeNull();
-    expect(html).toMatch(/@media\(max-width:620px\)\{[\s\S]*\.sg-readiness-fab\{position:static;/);
     expect(opener.textContent).toMatch(/Paws ready\?/i);
     const icon = opener.querySelector('.sg-readiness-fab-icon img');
     expect(icon).not.toBeNull();
@@ -89,7 +98,8 @@ describe('Safety library', () => {
     expect(html).toMatch(/\.sg-readiness-fab\{[^}]*background:var\(--card\)/s);
     expect(html).toMatch(/\.sg-readiness-fab-icon\{[^}]*border-radius:50%/s);
     expect(html).toMatch(/\.sg-readiness-fab-icon img\{[^}]*width:100%;[^}]*height:100%;[^}]*border-radius:50%;[^}]*object-fit:cover/s);
-    expect(html).toMatch(/\.sg-readiness-fab\{[^}]*position:fixed;[^}]*right:max\(24px[^}]*bottom:max\(24px/s);
+    expect(html).not.toMatch(/\.sg-readiness-fab\{[^}]*position:fixed/s);
+    expect(html).toMatch(/\.sg-readiness-fab\{[^}]*width:100%;[^}]*border-radius:15px/s);
     expect(document.querySelectorAll('#readinessQuiz .sg-question')).toHaveLength(5);
     expect(document.querySelector('#readinessQuizResult').getAttribute('aria-live')).toBe('polite');
     expect(html).toContain("dialog.showModal()");
