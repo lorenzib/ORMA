@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T22:44:24.286Z",
+  "generatedAt": "2026-12-08T09:49:31.189Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
@@ -612,7 +612,7 @@
     },
     "lombardy": {
       "trailCount": 45,
-      "trails": "data/regions/lombardy-trails.js?v=c4216e1e32bb",
+      "trails": "data/regions/lombardy-trails.js?v=0b8042536440",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -648,14 +648,14 @@
         "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=b90c0bcc6de8",
         "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=a6b4b1bc5461",
         "limone-cascata-di-sopino": "data/trail-details/limone-cascata-di-sopino.js?v=07324042fa8d",
-        "orobie-laghi-ponteranica-piani-avaro": "data/trail-details/orobie-laghi-ponteranica-piani-avaro.js?v=1d21059fb49c",
-        "orobie-passo-branchino-mezzeno": "data/trail-details/orobie-passo-branchino-mezzeno.js?v=3a9fda9af9a8",
+        "orobie-laghi-ponteranica-piani-avaro": "data/trail-details/orobie-laghi-ponteranica-piani-avaro.js?v=21a31dd7262f",
+        "orobie-passo-branchino-mezzeno": "data/trail-details/orobie-passo-branchino-mezzeno.js?v=d1bf06961aec",
         "orobie-rifugio-gherardi-regadur-pizzino": "data/trail-details/orobie-rifugio-gherardi-regadur-pizzino.js?v=dd448fbce43a",
-        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=2f0b3bee9c51",
-        "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=cd339427d42c",
-        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=347095787ec3",
+        "orobie-cima-di-grem-plassa-zambla": "data/trail-details/orobie-cima-di-grem-plassa-zambla.js?v=021c73fefee4",
+        "orobie-lago-moro-foppolo": "data/trail-details/orobie-lago-moro-foppolo.js?v=bfe9ec466ac4",
+        "brembana-monte-molinasco-san-pellegrino": "data/trail-details/brembana-monte-molinasco-san-pellegrino.js?v=334815d29ad4",
         "taleggio-avolasio-piani-artavaggio": "data/trail-details/taleggio-avolasio-piani-artavaggio.js?v=d373e7eba38d",
-        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=8b6de1f93c39",
+        "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=5a6704bd3ba3",
         "imagna-la-passata-brumano": "data/trail-details/imagna-la-passata-brumano.js?v=6548c7feea93",
         "imagna-roccoli-della-passata-strozza": "data/trail-details/imagna-roccoli-della-passata-strozza.js?v=f3c00febe109",
         "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489"
