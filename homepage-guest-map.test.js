@@ -116,6 +116,17 @@ describe('guest homepage: ideas first', () => {
     expect(css).toMatch(/@media \(max-width:520px\)\{[^}]*\.hp-route-key\{/);
   });
 
+  // Owner, 7 Dec 2026: the preview recommends: the walk is a strong option
+  // for the visitor's own dog (the highest score wins), from the week's
+  // collection or, failing that, the best-ranked walk.
+  test('the route preview shows a strong walk for the dog', () => {
+    const pick = controller.slice(controller.indexOf('function routeWalk()'), controller.indexOf('function previewHtml(walks)'));
+    expect(pick).toContain("verdict.category === 'strong-option'");
+    expect(pick).toContain('(strong && !best.strong)');
+    expect(pick).toContain('mine > best.mine || (mine === best.mine && spread > best.spread)');
+    expect(pick).toContain('rankedList()');
+  });
+
   // Owner, 6 Dec 2026: the drawn background was "not accurate, just a
   // sketch". The route sits on the trail page's map (explore-map.js) with the
   // walk line in its fit colour; the marks are drawn in the map's own pixels;

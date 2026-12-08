@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-sat-vallesinella-tuckett",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 759,
+    "highestPointM": 2202,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.206098,
+    "lng": 10.852155,
+    "label": "The Vallesinella car park above Madonna di Campiglio, where SAT path 317 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A long, steady climb, about 760 m: only for fit dogs used to mountain days; take it slowly on the way down.",
+    "About 2.6 km of the path is mountain path (T2), and near the top a short step of about 30 m is steeper and rocky: lift or help a small dog if needed, and take care on the way down.",
+    "The upper slopes are open and stony: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Tuckett from Vallesinella": "Rifugio Tuckett da Vallesinella",
+    "The Vallesinella car park above Madonna di Campiglio, where SAT path 317 starts": "Il parcheggio di Vallesinella sopra Madonna di Campiglio, dove parte il sentiero SAT 317",
+    "A long, steady climb, about 760 m: only for fit dogs used to mountain days; take it slowly on the way down.": "Una salita lunga e costante, circa 760 m: solo per cani allenati alle giornate in montagna; scendi con calma.",
+    "About 2.6 km of the path is mountain path (T2), and near the top a short step of about 30 m is steeper and rocky: lift or help a small dog if needed, and take care on the way down.": "Circa 2,6 km del percorso sono sentiero di montagna (T2), e vicino alla cima un breve gradino di circa 30 m è più ripido e roccioso: aiuta o prendi in braccio un cane piccolo se serve, e fai attenzione in discesa.",
+    "The upper slopes are open and stony: on warm days start early and carry water for your dog.": "I pendii in alto sono aperti e sassosi: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

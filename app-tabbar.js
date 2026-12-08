@@ -1,5 +1,5 @@
-// The iPhone app's tab bar is now the website's own (mobile-nav.js: Trails,
-// Collections, Record, Saved, My walks; owner, 6 Dec: the app matches the
+// The iPhone app's tab bar is now the website's own (mobile-nav.js: Explore,
+// Saved, Record and the dog; owner, 7 Dec: four tabs; the app matches the
 // website). scripts/build-app.js still adds this script to every app page for
 // the one app-only behaviour left: the trail page's back arrow.
 (function(){

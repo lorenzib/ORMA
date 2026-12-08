@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-sat-vallesinella-groste",
+  "distanceKm": 10.3,
+  "ascentM": 748,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1518
+    },
+    {
+      "km": 0.8,
+      "elev": 1639
+    },
+    {
+      "km": 1.6,
+      "elev": 1688
+    },
+    {
+      "km": 2.3,
+      "elev": 1836
+    },
+    {
+      "km": 3.1,
+      "elev": 1950
+    },
+    {
+      "km": 3.9,
+      "elev": 2135
+    },
+    {
+      "km": 4.7,
+      "elev": 2201
+    },
+    {
+      "km": 5.5,
+      "elev": 2206
+    },
+    {
+      "km": 6.2,
+      "elev": 2130
+    },
+    {
+      "km": 7.1,
+      "elev": 2011
+    },
+    {
+      "km": 7.8,
+      "elev": 1898
+    },
+    {
+      "km": 8.6,
+      "elev": 1730
+    },
+    {
+      "km": 9.4,
+      "elev": 1641
+    },
+    {
+      "km": 10.2,
+      "elev": 1527
+    },
+    {
+      "km": 10.3,
+      "elev": 1518
+    }
+  ]
+}

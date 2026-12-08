@@ -1092,6 +1092,9 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   .topnav .links > .nav-bellwrap{display:none;}
   .topnav .links .account-btn{margin-left:0;min-height:42px;padding:0 14px;}
   .topnav .links .nav-userwrap{margin-left:0;}
+  /* With the tab bar, the dog and account live under Journal (owner,
+     7 Dec 2026): a member's header keeps no dog button; guests keep Log in. */
+  body.has-site-tabbar .topnav .links .nav-userwrap{display:none;}
   .nav-user{padding:0;background:none;}
   .nav-user:hover{background:none;}
   .topnav .nav-user-name,.topnav .nav-user-caret{display:none;}
@@ -1120,6 +1123,10 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   }
   .site-tab-text{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .site-tab[aria-current="page"]{color:#2E4034;font-weight:600;}
+  /* The current tab's icon sits on a soft pill, as in the system tab bars
+     people know (owner, 7 Dec 2026). */
+  .site-tab-icon{display:flex;align-items:center;justify-content:center;width:52px;height:28px;border-radius:999px;}
+  .site-tab[aria-current="page"] .site-tab-icon{background:#E3EEE6;}
   body.has-site-tabbar{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px));}
   body.has-site-tabbar .dw-toast,
   body.has-site-tabbar .orma-saved-note{bottom:calc(74px + env(safe-area-inset-bottom,0px));}

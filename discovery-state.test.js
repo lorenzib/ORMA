@@ -21,6 +21,7 @@ describe('canonical discovery state', () => {
       shade: true,
       minMatch: '75',
       season: 'all',
+      month: '',
       theme: 'chestnuts',
       page: 2,
     };
