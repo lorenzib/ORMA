@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-lach-da-la-forcola",
+  "distanceKm": 6.1,
+  "ascentM": 354,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2317
+    },
+    {
+      "km": 0.5,
+      "elev": 2418
+    },
+    {
+      "km": 0.9,
+      "elev": 2433
+    },
+    {
+      "km": 1.4,
+      "elev": 2494
+    },
+    {
+      "km": 1.9,
+      "elev": 2520
+    },
+    {
+      "km": 2.3,
+      "elev": 2514
+    },
+    {
+      "km": 2.7,
+      "elev": 2628
+    },
+    {
+      "km": 3,
+      "elev": 2660
+    },
+    {
+      "km": 3.2,
+      "elev": 2659
+    },
+    {
+      "km": 3.7,
+      "elev": 2554
+    },
+    {
+      "km": 4.1,
+      "elev": 2516
+    },
+    {
+      "km": 4.6,
+      "elev": 2490
+    },
+    {
+      "km": 5.1,
+      "elev": 2455
+    },
+    {
+      "km": 5.5,
+      "elev": 2453
+    },
+    {
+      "km": 6,
+      "elev": 2317
+    },
+    {
+      "km": 6.1,
+      "elev": 2317
+    }
+  ]
+}

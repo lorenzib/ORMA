@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-alpe-federia",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.85,
+    "ascentM": 362,
+    "highestPointM": 2219,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.554206,
+    "lng": 10.126685,
+    "label": "The P3 car park at the Ponte Calcheira (1,848 m), at the mouth of Val Federia in Livigno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze the valley and the alp in summer: keep your dog on a short lead and give the herds a wide berth.",
+    "Mountain bikes and farm vehicles use the track: keep your dog close.",
+    "Most of the valley is open, with little shade: on hot days start early and carry water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Federia along the Federia stream": "Alpe Federia lungo il torrente Federia",
+    "The P3 car park at the Ponte Calcheira (1,848 m), at the mouth of Val Federia in Livigno, the published start": "Il parcheggio P3 al Ponte Calcheira (1.848 m), all’imbocco della Val Federia a Livigno, la partenza ufficiale",
+    "Cattle graze the valley and the alp in summer: keep your dog on a short lead and give the herds a wide berth.": "D’estate le mucche pascolano in valle e all’alpeggio: tieni il cane al guinzaglio corto e passa largo dalle mandrie.",
+    "Mountain bikes and farm vehicles use the track: keep your dog close.": "Mountain bike e mezzi agricoli usano la sterrata: tieni il cane vicino.",
+    "Most of the valley is open, with little shade: on hot days start early and carry water.": "Gran parte della valle è aperta, con poca ombra: nelle giornate calde parti presto e porta acqua."
+  }
+}
