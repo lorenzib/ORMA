@@ -66,7 +66,7 @@ describe('JOURNAL-02 account walk journal contract', () => {
 
   test('the product tells users where their journal is kept', () => {
     expect(journal).toContain('Journal entries are saved to your ORMA account and kept on this device');
-    expect(journal).toContain('Private, saved to your account');
+    expect(journal).toContain('kept in one private place');
     expect(privacy).toContain('saved to your account so your walks follow you to another phone');
     expect(privacy).toContain('Completed hikes and journal entries:');
     expect(privacy).not.toContain('ORMA does not sync the journal to the server.');

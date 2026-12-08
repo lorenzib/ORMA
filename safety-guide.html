@@ -15,53 +15,95 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261207-3">
 <style>
-.sg-hero{padding-top:32px;padding-bottom:22px;}
+/* Guides first, as photo tiles across the page; the rules, 112 and the quiz
+   follow them. White only for what you tap. */
 .safety-library-page .hp-prefooter{display:none!important;}
-.sg-kicker{display:block;margin-bottom:10px;color:var(--accent);font:700 10.5px/1.2 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
-.sg-hero h1{max-width:760px;}
-.sg-hero-copy{width:100%;max-width:none;margin:14px 0 0;color:var(--ink-soft);font-size:15.5px;line-height:1.7;white-space:normal;text-wrap:pretty;}
-/* Floats bottom-right so the quiz is always one tap away; the footer keeps
-   room at the bottom so the button never hides the footer's last line. */
-.safety-library-page .site-footer{padding-bottom:96px;}
-.sg-readiness-fab{position:fixed;right:max(24px,env(safe-area-inset-right,0px));bottom:max(24px,calc(env(safe-area-inset-bottom,0px) + 16px));z-index:85;display:flex;align-items:center;gap:10px;border:var(--border);border-radius:999px;padding:6px 18px 6px 6px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;box-shadow:0 10px 28px rgba(28,52,38,.18);transition:border-color .16s ease,box-shadow .16s ease;}
-.sg-readiness-fab:hover{border-color:var(--accent);box-shadow:0 12px 32px rgba(28,52,38,.24);}
-.sg-readiness-fab:focus-visible{outline:3px solid var(--safety-info-soft);outline-offset:3px;}
-.sg-readiness-fab-icon{display:block;width:40px;height:40px;flex:none;overflow:hidden;border-radius:50%;}
-.sg-readiness-fab-icon img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;}
-.sg-readiness-fab-copy{display:flex;flex-direction:column;gap:1px;}
-.sg-readiness-fab small{color:var(--ink-soft);font-size:12px;line-height:1.2;}
-.sg-readiness-fab strong{color:var(--ink);font:700 15px/1.2 'Bricolage Grotesque',sans-serif;}
-.sg-panel{border:var(--border);border-radius:var(--radius-panel);background:var(--card);padding:26px 28px;}
-.sg-side{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;margin:0 0 22px;}
-.sg-rules h2,.sg-category-head h2{font-size:22px;line-height:1.15;}
-.sg-rules ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;list-style:none;margin:16px 0 0;padding:0;counter-reset:rule;}
-.sg-rules li{counter-increment:rule;}
-.sg-rules li::before{content:counter(rule);display:grid;place-items:center;width:24px;height:24px;margin-bottom:8px;border-radius:50%;background:var(--bg);color:var(--ink);font-size:12px;font-weight:700;}
-.sg-rules b{display:block;color:var(--ink);font-size:14px;line-height:1.3;}
-.sg-rules small{display:block;margin-top:4px;color:var(--ink-soft);font-size:13px;line-height:1.45;}
-.sg-emergency{padding-left:28px;border-left:var(--border);}
-.sg-emergency .sg-kicker{color:var(--safety-stop);}
-.sg-emergency-call{display:flex;align-items:baseline;gap:12px;margin-top:12px;text-decoration:none;}
-.sg-emergency-call strong{color:var(--safety-stop);font:700 40px/1 'Bricolage Grotesque',sans-serif;}
-.sg-emergency-call span{color:var(--ink);font-size:13.5px;line-height:1.4;}
-.sg-emergency p{margin:12px 0 0;padding-top:12px;border-top:var(--border);color:var(--ink-soft);font-size:13px;line-height:1.45;}
-.sg-emergency p b{color:var(--ink);}
-.sg-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;}
+.sg-col{max-width:1240px;}
+.sg-wrap{padding-top:8px;padding-bottom:56px;}
+.sg-hero{padding-top:32px;padding-bottom:6px;}
+.sg-hero-copy{width:100%;max-width:none;}
+.sg-sos{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--paper-line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;}
+.sg-sos strong{color:var(--safety-stop);font:700 17px/1 'Bricolage Grotesque',sans-serif;}
+.sg-sos:hover{border-color:var(--safety-stop);}
+.sg-kicker{display:block;margin-bottom:8px;color:var(--accent);font:700 12px/1.2 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
+.sg-library{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:22px;}
 .sg-category{min-width:0;}
-.sg-category-head p{margin:4px 0 0;color:var(--ink-soft);font-size:13.5px;line-height:1.4;}
-.sg-guide-list{display:flex;flex-direction:column;margin-top:10px;}
-.sg-guide-card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:var(--border);text-decoration:none;}
+.sg-category-head h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
+.sg-category-head p{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.4;}
+.sg-guide-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:14px;}
+.sg-guide-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);text-decoration:none;transition:border-color .16s ease;}
+.sg-guide-card:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(28,52,38,.12);}
 .sg-guide-card:hover .sg-guide-title{color:var(--accent);}
-.sg-guide-card img{display:block;width:96px;height:72px;border-radius:10px;object-fit:cover;background:var(--bg);}
+.sg-guide-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:0;object-fit:cover;background:var(--bg);}
 .sg-guide-card img.sg-guide-image-cable-car{object-position:center 82%;}
 .sg-guide-card img.sg-guide-image-paw{object-position:center 72%;}
-.sg-guide-card-copy{min-width:0;}
-.sg-guide-title{display:block;font:700 17px/1.2 'Bricolage Grotesque',sans-serif;color:var(--ink);transition:color .16s ease;}
-.sg-guide-card p{margin:4px 0 0;color:var(--ink-soft);font-size:13px;line-height:1.45;}
-.sg-guide-time{display:block;margin-top:6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;}
-.sg-disclaimer{margin:22px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5;}
+.sg-guide-card-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 16px 15px;}
+.sg-guide-title{display:block;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);transition:color .16s ease;}
+.sg-guide-card p{margin:5px 0 0;color:var(--ink-soft);font-size:14.5px;line-height:1.45;}
+.sg-guide-time{display:block;margin-top:auto;padding-top:8px;color:var(--muted);font-size:13px;font-weight:600;}
+.sg-featured .sg-guide-card--featured{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);}
+.sg-featured .sg-guide-card--featured img{height:340px;aspect-ratio:auto;}
+.sg-featured .sg-guide-card--featured .sg-guide-card-copy{justify-content:center;padding:28px 32px;}
+.sg-featured .sg-guide-card--featured .sg-guide-title{font-size:30px;line-height:1.1;}
+.sg-featured .sg-guide-card--featured p{margin-top:10px;font-size:16px;}
+.sg-featured .sg-guide-card--featured .sg-guide-time{margin-top:14px;padding:0;}
+.sg-side{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin:44px 0 0;align-items:start;}
+.sg-rules{margin:0;padding:20px 24px 22px;border-radius:15px;background:#26402F;color:#F3F1EA;}
+.sg-rules__title{margin:0 0 10px;color:#C9DCCB;font:800 12px/1.2 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
+.sg-rules ol{display:grid;gap:7px;margin:0;padding-left:22px;}
+.sg-rules li{color:#F3F1EA;font-size:16px;line-height:1.5;}
+.sg-rules li::marker{color:#C9DCCB;font-weight:700;}
+.sg-rules b{color:#fff;}
+.sg-side-more{display:grid;gap:18px;}
+.sg-emergency .sg-kicker{color:var(--safety-stop);}
+.sg-emergency-call{display:flex;align-items:center;gap:14px;text-decoration:none;}
+.sg-emergency-call strong{color:var(--safety-stop);font:700 36px/1 'Bricolage Grotesque',sans-serif;}
+.sg-emergency-call span{color:var(--ink);font-size:15px;line-height:1.45;}
+.sg-emergency p{margin:10px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.5;}
+.sg-emergency p b{color:var(--ink);}
+.sg-readiness-fab{display:flex;align-items:center;gap:14px;width:100%;margin:0;padding:12px 18px 12px 12px;border:1px solid var(--paper-line);border-radius:15px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .16s ease;}
+.sg-readiness-fab:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(28,52,38,.12);}
+.sg-readiness-fab:focus-visible{outline:3px solid var(--safety-info-soft);outline-offset:3px;}
+.sg-readiness-fab-icon{display:block;width:52px;height:52px;flex:none;overflow:hidden;border-radius:50%;}
+.sg-readiness-fab-icon img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;}
+.sg-readiness-fab-copy{display:flex;flex:1;flex-direction:column;gap:3px;min-width:0;}
+.sg-readiness-fab strong{color:var(--ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
+.sg-readiness-fab small{color:var(--ink-soft);font-size:14px;line-height:1.4;}
+.sg-readiness-fab-arrow{flex:none;color:var(--accent);font-size:20px;font-weight:700;}
+
+.sg-season{padding:22px 24px 24px;border-radius:15px;background:#E3ECEF;}
+.sg-season h2{margin:0;font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;}
+.sg-season-line{margin:4px 0 0;color:var(--ink-soft);font-size:15px;line-height:1.4;}
+.sg-season .sg-guide-list{grid-template-columns:repeat(3,minmax(0,1fr));}
+.sg-disclaimer{margin:32px 0 0;max-width:760px;color:var(--muted);font-size:13px;line-height:1.5;}
+@media(max-width:1100px){
+  .sg-guide-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sg-col--E .sg-layout{grid-template-columns:minmax(0,1fr);}
+  .sg-col--E .sg-side{position:static;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-top:40px;}
+}
+@media(max-width:760px){
+  .sg-side,.sg-col--E .sg-side{grid-template-columns:minmax(0,1fr);}
+  .sg-featured .sg-guide-card--featured{display:flex;}
+  .sg-featured .sg-guide-card--featured img{height:auto;aspect-ratio:16/10;}
+  .sg-featured .sg-guide-card--featured .sg-guide-card-copy{padding:14px 16px 16px;}
+  .sg-featured .sg-guide-card--featured .sg-guide-title{font-size:22px;}
+}
+@media(max-width:620px){
+  .sg-hero{padding-top:24px;}
+  .sg-season{padding:16px 14px;}
+  .sg-season .sg-guide-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sg-season .sg-guide-list>.sg-guide-card:first-child{grid-column:1/-1;}
+  .sg-season .sg-guide-list>.sg-guide-card:first-child p{display:block;}
+  .sg-guide-list{gap:10px;}
+  .sg-guide-card-copy{padding:10px 12px 12px;}
+  .sg-guide-title{font-size:15.5px;}
+  .sg-guide-list .sg-guide-card p{display:none;}
+  .sg-rules{padding:16px 17px 18px;}
+  .sg-rules li{font-size:15px;}
+  .sg-emergency-call strong{font-size:32px;}
+}
 .sg-readiness-dialog{width:min(620px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:0;border:0;border-radius:var(--radius-modal);background:var(--card);color:var(--ink);box-shadow:var(--shadow-modal);}
 .sg-readiness-dialog::backdrop{background:rgba(23,42,28,.62);backdrop-filter:blur(3px);}
 .sg-quiz{padding:26px;}
@@ -83,32 +125,14 @@
 .sg-quiz-result[data-level="ready"]{border-color:var(--safety-safe);background:var(--safety-safe-soft);}
 .sg-quiz-result[data-level="caution"]{border-color:var(--safety-caution);background:var(--safety-caution-soft);}
 .sg-quiz-result[data-level="stop"]{border-color:var(--safety-stop);background:var(--safety-stop-soft);}
-.sg-quiz-result-label{margin:0 0 5px;color:var(--muted);font:700 9px/1.2 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;}
+.sg-quiz-result-label{margin:0 0 5px;color:var(--muted);font:700 12px/1.2 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;}
 .sg-quiz-result h3{margin:0;color:var(--ink);font-size:20px;line-height:1.2;}
 .sg-quiz-result-summary{margin:7px 0 0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations{margin:12px 0 0;padding:11px 0 0 18px;border-top:1px solid rgba(47,73,56,.13);color:var(--ink);font-size:12.5px;line-height:1.5;}
 .sg-quiz-recommendations li+li{margin-top:6px;}
-@media(max-width:1100px){
-  .sg-side{grid-template-columns:1fr;gap:22px;}
-  .sg-emergency{order:-1;padding:0 0 20px;border-left:0;border-bottom:var(--border);}
-  .sg-library{grid-template-columns:1fr;gap:28px;}
-}
-@media(max-width:760px){
-  .sg-rules ol{grid-template-columns:1fr;gap:12px;}
-  .sg-rules li{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:12px;}
-  .sg-rules li::before{margin:0;}
-}
-@media(max-width:620px){
-  .sg-hero{padding:30px 18px 22px;}
-  .sg-readiness-fab{position:static;width:100%;min-height:64px;margin:0 0 16px;border-radius:16px;padding:10px 16px 10px 10px;box-shadow:none;}
-  .sg-wrap{padding-right:16px;padding-left:16px;}
-  .sg-panel{padding:20px 18px;}
-  .sg-guide-card{grid-template-columns:84px minmax(0,1fr);gap:13px;}
-  .sg-guide-card img{width:84px;height:64px;}
-  .sg-quiz{padding:20px;}
-  .sg-quiz-actions{align-items:stretch;flex-direction:column;}
-  .sg-quiz-validation{margin:0;}
-}
+@media(max-width:620px){.sg-quiz{padding:20px;}.sg-quiz-actions{align-items:stretch;flex-direction:column;}.sg-quiz-validation{margin:0;}}
+/* Shared pass (7 Dec 2026): nothing under 12 px; quiz text at 14 px. */
+.sg-quiz-head p,.sg-question legend,.sg-answer,.sg-quiz-validation,.sg-quiz-result-summary,.sg-quiz-recommendations{font-size:14px;}
 </style>
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/safety-guide.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/safety-guide.html">
@@ -130,45 +154,62 @@
 <header class="sg-hero section-page-head content-canvas browse-canvas-head">
   <div class="section-page-head__copy">
     <h1>Dog safety</h1>
-    <p class="sg-hero-copy section-page-subtitle">Mountain conditions can change quickly, and the same route can affect every dog differently. Use this library to plan for heat, altitude, water, terrain and shared spaces; recognise early warning signs; and know when to turn back or seek help. Each guide turns common mountain risks into practical decisions you can make before you leave and while you are on the trail.</p>
+    <p class="sg-hero-copy section-page-subtitle">Short guides for safe mountain days with your dog.</p>
+    <a class="sg-sos" href="tel:112">In an emergency, call <strong>112</strong></a>
   </div>
 </header>
 
-<main class="sg-wrap section-page-wrap content-canvas browse-canvas-wrap">
-  <!-- The rules and the emergency number come first: they are what to know
-       before choosing a guide, and 112 should not sit below the fold. -->
-  <aside class="sg-side sg-panel" data-i18n-aria-label="a11y.safety.label.mountain-safety-overview" aria-label="Mountain-safety overview">
-    <section class="sg-rules" aria-labelledby="rulesHeading">
-      <h2 id="rulesHeading">The five mountain rules</h2>
-      <ol>
-        <li><div><b>Check conditions</b><small>Forecast, trail status and heat exposure.</small></div></li>
-        <li><div><b>Carry essentials</b><small>Water, lead, muzzle and first aid.</small></div></li>
-        <li><div><b>Watch your dog</b><small>Behaviour changes come before collapse.</small></div></li>
-        <li><div><b>Protect wildlife</b><small>Use distance and keep control.</small></div></li>
-        <li><div><b>Leave a margin</b><small>Turning back is part of good planning.</small></div></li>
-      </ol>
-    </section>
-
-    <section class="sg-emergency" aria-labelledby="emergencyHeading">
-      <span class="sg-kicker" id="emergencyHeading">In an emergency</span>
-      <a class="sg-emergency-call" href="tel:112"><strong>112</strong><span>European emergency: police, ambulance, fire or mountain rescue across the EU.</span></a>
-      <p><b>Veterinary ambulance:</b> varies by region. Nearest regional help and directions belong on each trail map.</p>
-    </section>
-  </aside>
-
-  <!-- Floats in a corner on a wide screen; on a phone it is a card here, so it
-       never sits on top of the text. -->
-  <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
-    <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
-    <span class="sg-readiness-fab-copy"><small>60-second trail quiz</small><strong>Paws ready?</strong></span>
-  </button>
-
+<main class="sg-wrap section-page-wrap content-canvas browse-canvas-wrap" id="mainContent">
+  <div class="sg-col sg-col--D">
   <div class="sg-layout">
-    <div class="sg-library sg-panel" data-i18n-aria-label="a11y.safety.label.safety-guides" aria-label="Safety guides">
+    <div class="sg-library" data-i18n-aria-label="a11y.safety.label.safety-guides" aria-label="Safety guides">
+      <section class="sg-season" data-months="12,1,2,3" aria-labelledby="season-winter" hidden>
+        <span class="sg-kicker">This season · winter</span>
+        <h2 id="season-winter">Snow, cold and short days</h2>
+        <p class="sg-season-line">Read these before a winter walk.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/winter-walks-with-your-dog.html"><img loading="lazy" src="images/editorial/safety-library/winter-walks-border-collie-v2.jpg" data-i18n-alt="a11y.safety.img.a-black-and-tan" alt="A border collie sitting on a snowy hilltop, mountains behind" width="1200" height="801" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Winter walks with your dog</span><p>Cleared paths, cold, salt on paws and short days.</p><span class="sg-guide-time">2 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/paw-protection.html"><img loading="lazy" class="sg-guide-image-paw" src="images/editorial/safety-library/paw-protection-forest-dog-v4.jpg" data-i18n-alt="a11y.safety.img.harnessed-dog-standing-leash" alt="Harnessed dog standing off-lead on a narrow forest trail" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Paw protection</span><p>Hot rock, scree and snow, and what to do about a cut pad.</p><span class="sg-guide-time">3 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/dogs-on-cable-cars.html"><img loading="lazy" class="sg-guide-image-cable-car" src="images/editorial/safety-library/dogs-on-cable-cars-v6.jpg" data-i18n-alt="a11y.safety.img.dog-wearing-a-blue" alt="Dog wearing a blue harness resting inside a mountain cable car" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Cable cars with your dog</span><p>Help a nervous dog cope with the cabin and the muzzle.</p><span class="sg-guide-time">2 min read</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="4,5,6" aria-labelledby="season-spring" hidden>
+        <span class="sg-kicker">This season · spring</span>
+        <h2 id="season-spring">Young animals and herds going up</h2>
+        <p class="sg-season-line">Read these before a spring walk.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/wildlife-on-the-trail.html"><img loading="lazy" src="images/editorial/safety-library/wildlife-marmot-cortina-v1.jpg" data-i18n-alt="a11y.safety.img.an-alpine-marmot-looking" alt="An alpine marmot looking out of the grass in a meadow near Cortina d’Ampezzo" width="1280" height="853" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Wildlife on the trail</span><p>Marmots, chamois and nesting birds: keeping your dog from chasing.</p><span class="sg-guide-time">3 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/livestock-guard-dogs.html"><img loading="lazy" src="images/editorial/safety-library/livestock-guardian-dogs-v1.jpg" data-i18n-alt="a11y.safety.img.two-white-livestock-guardian" alt="Two white livestock guardian dogs patrolling an alpine pasture" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Livestock guardian dogs</span><p>Go wide round flocks, and what to do if a guardian dog comes over.</p><span class="sg-guide-time">3 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/alpine-plants-for-dogs.html"><img loading="lazy" src="images/editorial/safety-library/flowers-plants-dogs.jpg" data-i18n-alt="a11y.safety.img.yellow-alpine-flowers-growing" alt="Yellow alpine flowers growing beside a forest trail" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Alpine plants and your dog</span><p>Which plants to watch for, and what to do if your dog eats one.</p><span class="sg-guide-time">Look-up tool</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="7,8" aria-labelledby="season-summer" hidden>
+        <span class="sg-kicker">This season · summer</span>
+        <h2 id="season-summer">Heat, water and altitude</h2>
+        <p class="sg-season-line">Read these before a summer walk.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/heat-overheating.html"><img loading="lazy" src="images/editorial/safety-library/heat-hydration-stream-dog-v1.jpg" data-i18n-alt="a11y.safety.img.a-small-dog-in" alt="A small dog in a red harness drinking from a shallow alpine stream" width="1125" height="750" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Heat and your dog</span><p>Spot overheating early and know how to cool your dog.</p><span class="sg-guide-time">2 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/water-for-dogs-on-trail.html"><img loading="lazy" src="images/editorial/safety-library/dog-hydration-lake-unbranded-v1.jpg" data-i18n-alt="a11y.safety.img.a-panting-dog-in" alt="A panting dog in a red harness resting in the shade beside a turquoise mountain lake" width="1086" height="724" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Water on the trail</span><p>How much to carry and where to refill.</p><span class="sg-guide-time">2 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/altitude-with-your-dog.html"><img loading="lazy" src="images/editorial/safety-library/altitude-with-your-dog-v1.jpg" data-i18n-alt="a11y.safety.img.a-black-and-white" alt="A black-and-white dog running toward the camera on a shaded mountain forest trail" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Your dog at altitude</span><p>Less oxygen, an easy first day and when to turn back.</p><span class="sg-guide-time">2 min read</span></span></a>
+        </div>
+      </section>
+      <section class="sg-season" data-months="9,10,11" aria-labelledby="season-autumn" hidden>
+        <span class="sg-kicker">This season · autumn</span>
+        <h2 id="season-autumn">Hunting season and huts closing</h2>
+        <p class="sg-season-line">Read these before an autumn walk.</p>
+        <div class="sg-guide-list">
+          <a class="sg-guide-card" href="guides/dog-rules-in-the-mountains.html"><img loading="lazy" src="images/editorial/safety-library/dog-rules-val-san-nicolo-v1.jpg" data-i18n-alt="a11y.safety.img.a-dog-in-the" alt="A dog in the snow looking over the huts of Val San Nicolò in Val di Fassa" width="1280" height="960" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Dog rules in the mountains</span><p>Leads, muzzles, parks and pastures: what applies almost everywhere.</p><span class="sg-guide-time">3 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/dogs-at-rifugi.html"><img loading="lazy" src="images/editorial/safety-library/dogs-at-rifugi.jpg" data-i18n-alt="a11y.safety.img.a-mountain-rifugio-below" alt="A mountain rifugio below a high rocky peak" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Taking your dog to a rifugio</span><p>Ring ahead. Terrace, dining room and a bed are separate questions.</p><span class="sg-guide-time">2 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/paw-protection.html"><img loading="lazy" class="sg-guide-image-paw" src="images/editorial/safety-library/paw-protection-forest-dog-v4.jpg" data-i18n-alt="a11y.safety.img.harnessed-dog-standing-leash" alt="Harnessed dog standing off-lead on a narrow forest trail" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Paw protection</span><p>Hot rock, scree and snow, and what to do about a cut pad.</p><span class="sg-guide-time">3 min read</span></span></a>
+        </div>
+      </section>
+      <!-- One band shows, picked from today's month; the others stay hidden
+           (their photos are lazy, so hidden ones never load). -->
+      <script>(function(){var m=new Date().getMonth()+1;document.querySelectorAll('.sg-season[data-months]').forEach(function(s){if(s.getAttribute('data-months').split(',').indexOf(String(m))>-1)s.hidden=false;});})();</script>
       <section class="sg-category" data-tone="info" aria-labelledby="beforeHeading">
         <div class="sg-category-head"><h2 id="beforeHeading">Before you leave</h2><p>Plan around your dog and the route</p></div>
         <div class="sg-guide-list">
-          <a class="sg-guide-card" href="guides/breed-group-caveats.html"><img src="images/editorial/safety-library/breed-group-considerations-dogs-v3.jpg" data-i18n-alt="a11y.safety.img.a-long-haired-german" alt="A long-haired German Shepherd and a brindle shepherd-type dog resting together in the grass" width="1500" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Your dog&rsquo;s breed and build</span><p>Adjust the walk to your dog&rsquo;s body and health.</p><span class="sg-guide-time">6 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/breed-group-caveats.html"><img src="images/editorial/safety-library/breed-group-considerations-dogs-v3.jpg" data-i18n-alt="a11y.safety.img.a-long-haired-german" alt="A long-haired German Shepherd and a brindle shepherd-type dog resting together in the grass" width="1500" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Your dog’s breed and build</span><p>Adjust the walk to your dog’s body and health.</p><span class="sg-guide-time">6 min read</span></span></a>
           <a class="sg-guide-card" href="guides/altitude-with-your-dog.html"><img src="images/editorial/safety-library/altitude-with-your-dog-v1.jpg" data-i18n-alt="a11y.safety.img.a-black-and-white" alt="A black-and-white dog running toward the camera on a shaded mountain forest trail" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Your dog at altitude</span><p>Less oxygen, an easy first day and when to turn back.</p><span class="sg-guide-time">2 min read</span></span></a>
           <a class="sg-guide-card" href="guides/heat-overheating.html"><img src="images/editorial/safety-library/heat-hydration-stream-dog-v1.jpg" data-i18n-alt="a11y.safety.img.a-small-dog-in" alt="A small dog in a red harness drinking from a shallow alpine stream" width="1125" height="750" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Heat and your dog</span><p>Spot overheating early and know how to cool your dog.</p><span class="sg-guide-time">2 min read</span></span></a>
           <a class="sg-guide-card" href="guides/dog-rules-in-the-mountains.html"><img src="images/editorial/safety-library/dog-rules-val-san-nicolo-v1.jpg" data-i18n-alt="a11y.safety.img.a-dog-in-the" alt="A dog in the snow looking over the huts of Val San Nicolò in Val di Fassa" width="1280" height="960" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Dog rules in the mountains</span><p>Leads, muzzles, parks and pastures: what applies almost everywhere.</p><span class="sg-guide-time">3 min read</span></span></a>
@@ -180,7 +221,7 @@
         <div class="sg-guide-list">
           <a class="sg-guide-card" href="guides/water-for-dogs-on-trail.html"><img src="images/editorial/safety-library/dog-hydration-lake-unbranded-v1.jpg" data-i18n-alt="a11y.safety.img.a-panting-dog-in" alt="A panting dog in a red harness resting in the shade beside a turquoise mountain lake" width="1086" height="724" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Water on the trail</span><p>How much to carry and where to refill.</p><span class="sg-guide-time">2 min read</span></span></a>
           <a class="sg-guide-card" href="guides/paw-protection.html"><img class="sg-guide-image-paw" src="images/editorial/safety-library/paw-protection-forest-dog-v4.jpg" data-i18n-alt="a11y.safety.img.harnessed-dog-standing-leash" alt="Harnessed dog standing off-lead on a narrow forest trail" width="1086" height="1448" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Paw protection</span><p>Hot rock, scree and snow, and what to do about a cut pad.</p><span class="sg-guide-time">3 min read</span></span></a>
-          <a class="sg-guide-card" href="guides/winter-walks-with-your-dog.html"><img src="images/editorial/safety-library/winter-walks-snowy-dog-v1.jpg" data-i18n-alt="a11y.safety.img.a-black-and-tan" alt="A black and tan spaniel lying in deep snow, with snow clinging to its fur" width="1200" height="922" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Winter walks with your dog</span><p>Cleared paths, cold, salt on paws and short days.</p><span class="sg-guide-time">2 min read</span></span></a>
+          <a class="sg-guide-card" href="guides/winter-walks-with-your-dog.html"><img src="images/editorial/safety-library/winter-walks-border-collie-v2.jpg" data-i18n-alt="a11y.safety.img.a-black-and-tan" alt="A border collie sitting on a snowy hilltop, mountains behind" width="1200" height="801" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Winter walks with your dog</span><p>Cleared paths, cold, salt on paws and short days.</p><span class="sg-guide-time">2 min read</span></span></a>
           <a class="sg-guide-card" href="guides/alpine-plants-for-dogs.html"><img src="images/editorial/safety-library/flowers-plants-dogs.jpg" data-i18n-alt="a11y.safety.img.yellow-alpine-flowers-growing" alt="Yellow alpine flowers growing beside a forest trail" width="1200" height="800" decoding="async"><span class="sg-guide-card-copy"><span class="sg-guide-title">Alpine plants and your dog</span><p>Which plants to watch for, and what to do if your dog eats one.</p><span class="sg-guide-time">Look-up tool</span></span></a>
         </div>
       </section>
@@ -195,10 +236,33 @@
         </div>
       </section>
     </div>
-
   </div>
-
+  <aside class="sg-side" data-i18n-aria-label="a11y.safety.label.mountain-safety-overview" aria-label="Mountain-safety overview">
+    <section class="sg-rules" aria-labelledby="rulesHeading">
+      <h2 class="sg-rules__title" id="rulesHeading">Before every walk</h2>
+      <ol>
+        <li><b>Check conditions.</b> Forecast, trail status and heat exposure.</li>
+        <li><b>Carry essentials.</b> Water, lead, muzzle and first aid.</li>
+        <li><b>Watch your dog.</b> Behaviour changes come before collapse.</li>
+        <li><b>Protect wildlife.</b> Use distance and keep control.</li>
+        <li><b>Leave a margin.</b> Turning back is part of good planning.</li>
+      </ol>
+    </section>
+    <div class="sg-side-more">
+      <section class="sg-emergency" aria-labelledby="emergencyHeading">
+        <span class="sg-kicker" id="emergencyHeading">In an emergency</span>
+        <a class="sg-emergency-call" href="tel:112"><strong>112</strong><span>European emergency: police, ambulance, fire or mountain rescue across the EU.</span></a>
+        <p><b>Veterinary ambulance:</b> varies by region. Nearest regional help and directions belong on each trail map.</p>
+      </section>
+      <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
+        <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
+        <span class="sg-readiness-fab-copy"><strong>Paws ready?</strong><small>60-second trail quiz. Five quick checks before you set off.</small></span>
+        <span class="sg-readiness-fab-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </aside>
   <p class="sg-disclaimer">This library provides general information, not veterinary advice. If your dog shows signs of heat stress, injury or exhaustion, stop early and seek professional help when symptoms do not resolve promptly.</p>
+  </div>
 </main>
 
 <dialog class="sg-readiness-dialog" id="readinessQuiz" aria-labelledby="readinessQuizTitle">
@@ -285,7 +349,7 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261204-1"></script>
+<script src="mobile-nav.js?v=20261207-1"></script>
 <script src="i18n.js"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>

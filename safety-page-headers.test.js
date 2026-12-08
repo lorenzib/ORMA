@@ -12,7 +12,7 @@ const pages = [
   ['livestock-guard-dogs.html', 'livestock-guardian-dogs-v1.jpg'],
   ['dogs-at-rifugi.html', 'dogs-at-rifugi.jpg'],
   ['water-for-dogs-on-trail.html', 'dog-hydration-lake-unbranded-v1.jpg'],
-  ['winter-walks-with-your-dog.html', 'winter-walks-snowy-dog-v1.jpg'],
+  ['winter-walks-with-your-dog.html', 'winter-walks-border-collie-v2.jpg'],
   ['dog-rules-in-the-mountains.html', 'dog-rules-val-san-nicolo-v1.jpg'],
   ['wildlife-on-the-trail.html', 'wildlife-marmot-cortina-v1.jpg'],
 ];
@@ -57,7 +57,7 @@ describe('Safety Library article headers', () => {
     const links = document.querySelectorAll('a.safety-back-link[href="../safety-guide.html"]');
 
     expect(links).toHaveLength(1);
-    expect(links[0].textContent.replace(/\s+/g, ' ').trim()).toBe('← Back to Safety Library');
+    expect(links[0].textContent.replace(/\s+/g, ' ').trim()).toBe('← Dog safety');
   });
 
   test('the cable-car header keeps its original dog-centred focal point across breakpoints', () => {

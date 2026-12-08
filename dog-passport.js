@@ -294,6 +294,14 @@
   }
 
   // Five stars, one per level: the game's way of saying how far along.
+  // The same stars as ORMA star icons, for the page (the share card keeps text).
+  function starsHtml(level){
+    var icons = typeof window !== 'undefined' && window.ORMAIcons; var icon = icons ? icons.line('star').replace('<svg ', '<svg style="width:14px;height:14px" ') : '';
+    if(!icon) return stars(level);
+    var out = '';
+    for(var i = 0; i < level.of; i++) out += '<span class="orma-star' + (i < level.level ? ' is-on' : '') + '">' + icon + '</span>';
+    return out;
+  }
   function stars(level){
     var out = '';
     for(var i = 0; i < level.of; i++) out += i < level.level ? '★' : '☆';
@@ -315,7 +323,7 @@
         (fresh ? '<span class="jp-visa-new">' + esc(t('journal.passport.newVisa')) + '</span>' : '') +
         '<span class="jp-visa-name">' + esc(placeName(v.name)) + '</span>' +
         '<span class="jp-visa-date">' + esc(t('journal.passport.entered', { date: shortDate(v.firstDate, lang) })) + '</span>' +
-        '<span class="jp-visa-level"><span class="jp-stars" aria-hidden="true">' + stars(v.level) + '</span> ' +
+        '<span class="jp-visa-level"><span class="jp-stars" aria-hidden="true">' + starsHtml(v.level) + '</span> ' +
           esc(levelLabel(v, t)) + '</span>' +
       '</button>';
     }).join('');
@@ -352,7 +360,7 @@
     var shown = left.slice(0, SLOTS_SHOWN), rest = left.slice(SLOTS_SHOWN);
     return '<div class="jp-valley" id="jpValley">' +
       '<div class="jp-vrow"><strong>' + esc(placeName(v.name)) + '</strong><span class="jp-of">' +
-        '<span class="jp-stars" aria-hidden="true">' + stars(lv) + '</span> ' +
+        '<span class="jp-stars" aria-hidden="true">' + starsHtml(lv) + '</span> ' +
         esc(t('journal.passport.levelOf', { n: fmt(lv.level), of: fmt(lv.of), level: levelLabel(v, t) })) + '</span></div>' +
       '<span class="jp-bar' + (lv.next ? '' : ' is-top') + '"><i style="width:' + pct + '%"></i></span>' +
       '<p class="jp-goal">' + esc(goal) + '</p>' +
@@ -394,11 +402,11 @@
     var shareValley = top.kind === 'badge' ? '' : top.valley;
     return '<div class="jp-moment jp-moment-' + top.kind + '" id="jpMoment" tabindex="-1" role="status">' +
       '<button type="button" class="jp-moment-close" aria-label="' + esc(t('journal.close')) + '">&times;</button>' +
-      '<span class="jp-moment-burst" aria-hidden="true">' + (top.kind === 'badge' ? '🏅' : '🐾') + '</span>' +
+      '<span class="jp-moment-burst" aria-hidden="true">' + (typeof window !== 'undefined' && window.ORMAIcons ? window.ORMAIcons.print(top.kind === 'badge' ? 'dog-happy' : 'paws') : '') + '</span>' +
       '<span class="jp-moment-kicker">' + esc(t('journal.passport.moment.' + top.kind)) + '</span>' +
       '<strong class="jp-moment-title">' + esc(momentTitle(top, t, fmt)) + '</strong>' +
       // A level up already names the level in its title: just the stars.
-      (top.level ? '<span class="jp-moment-level"><span class="jp-stars" aria-hidden="true">' + stars(top.level) + '</span>' +
+      (top.level ? '<span class="jp-moment-level"><span class="jp-stars" aria-hidden="true">' + starsHtml(top.level) + '</span>' +
         (top.kind === 'level' ? '' : ' ' + esc(t('journal.passport.level.' + top.level.id))) + '</span>' : '') +
       (rest.length ? '<span class="jp-moment-also">' + esc(t('journal.passport.moment.also', { list: rest.join(' · ') })) + '</span>' : '') +
       (options.canShare

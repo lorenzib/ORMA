@@ -341,3 +341,23 @@
   .safety-guide-article .guide-quick li{font-size:.9rem;}
 }
 .safety-guide-article :is(.alt-shell,.cg-shell,.paw2-shell,.gp-body:not(.scan-shell):not(.water-guide-body))>.guide-quick:first-child{margin-top:18px;}
+
+/* --- Shared pass (7 Dec 2026): every article reads at the same sizes ---
+   32 px title, 22 px section headings, 17 px card headings, 16 px text and
+   12 px labels. Section labels are green (blue is for links). Information
+   cards sit on the cream page; white stays for what can be tapped. */
+body.safety-guide-article .safety-photo-header.section-page-head h1{font-size:var(--text-title)!important;}
+body.safety-guide-article .safety-photo-header :is(.section-page-subtitle,.sub,.alt-subtitle){font-size:var(--text-body)!important;line-height:1.5!important;}
+body.safety-guide-article .safety-back-link{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:#fff!important;top:clamp(10px,2vw,24px);}
+body.safety-guide-article main :is(p,li,dd,td,figcaption){font-size:var(--text-body)!important;line-height:1.55!important;}
+body.safety-guide-article main :is(.hs-action,.cg-step,.rules-list,.guide-more,.paw-check-item,.scan-donts,.tr-card,.water-card) :is(span,strong){font-size:var(--text-body)!important;line-height:1.5!important;}
+body.safety-guide-article main h2{font-size:var(--text-section)!important;line-height:1.2!important;letter-spacing:0!important;}
+body.safety-guide-article main :is(h3,.hs-action strong,.rules-list strong,.guide-more>summary strong){font-size:var(--text-card)!important;line-height:1.3!important;}
+body.safety-guide-article main :is(.hs-kicker,.water-card__kicker,.paw2-kicker,.scan-kicker,.cg-kicker,.alt-kicker,.scan-card-label,.hs-observation-label,.guide-quick__title){font-size:var(--text-label)!important;letter-spacing:.08em!important;}
+body.safety-guide-article main :is(.hs-kicker,.water-card__kicker,.paw2-kicker,.scan-kicker,.cg-kicker,.alt-kicker){color:var(--safety-safe)!important;}
+body.safety-guide-article main :is(.hs-action,.guardian-sign li)::before{font-size:12px!important;}
+body.safety-guide-article main :is(.cg-decision,.cg-prepare,.cg-step,.hs-observation,.hs-action,.guardian-sign,.rules-list,.gp-section,.water-card,.paw-boots,.paw-turnback,.tr-card){background:transparent!important;box-shadow:none!important;}
+@media (max-width:760px){
+  body.safety-guide-article main :is(p,li,dd,td,figcaption){font-size:15px!important;}
+  body.safety-guide-article .safety-photo-header :is(.section-page-subtitle,.sub,.alt-subtitle){font-size:15px!important;}
+}

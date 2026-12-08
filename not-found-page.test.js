@@ -15,6 +15,6 @@ describe('404 page', () => {
   });
 
   test('sends people home with a root link', () => {
-    expect(html).toMatch(/href="\/"[^>]*>Back to Homepage/);
+    expect(html).toMatch(/href="\/"[^>]*>Home</);
   });
 });

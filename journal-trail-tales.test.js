@@ -16,8 +16,8 @@ describe('Trail Tales journal experience', () => {
     // Each walk: its photo, or its route, or a prompt to add a photo.
     expect(journal).toContain("var route = hasPhoto ? '' : routeThumb(activeSegments(e));");
     expect(journal).toContain("translate('journal.after.addPhotos', 'Add photos', {})");
-    expect(journal).toContain('data-jn-tale=');
-    expect(journal).toContain('data-jn-share=');
+    expect(journal).toContain("act('data-jn-tale'");
+    expect(journal).toContain("act('data-jn-share'");
     expect(journal).toContain('trail && Array.isArray(trail.path) && trail.path.length > 1');
   });
 

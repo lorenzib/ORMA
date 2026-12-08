@@ -160,7 +160,7 @@
       const fit = fitFor(trail);
       if(style && style.MATCH_COLOURS && style.MATCH_COLOURS[fit]) return style.MATCH_COLOURS[fit];
       const score = presentationFor(trail).score;
-      return style ? style.matchColour(score) : '#4A7856';
+      return style ? style.matchColour(score) : '#66997A';
     }
 
     function fitToTrails(){

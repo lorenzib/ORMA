@@ -37,7 +37,7 @@ function trailSafetyLabel(trail){
 function detailRouteColorForScore(score){
   return window.ORMAMapStyle
     ? window.ORMAMapStyle.matchColour(score)
-    : (score >= 85 ? '#4A7856' : score >= 65 ? '#C98A2E' : '#9C3A25');
+    : (score >= 85 ? '#66997A' : score >= 65 ? '#C98A2E' : '#9C3A25');
 }
 
 // A visitor with no dog yet is scored against the medium-dog profile the site
@@ -1253,7 +1253,7 @@ function renderAllLifts(map, options){
       const note = publicLiftNote(p.note);
       new maplibregl.Popup({ offset: 10 })
         .setLngLat(e.lngLat)
-        .setHTML(`<b>🚡 ${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
+        .setHTML(`<b>${escapeLiftPopupText(p.name)}</b>${note ? '<br>' + note : ''}`)
         .addTo(map);
     });
   });
@@ -1266,7 +1266,7 @@ function renderAllLifts(map, options){
 // start, so a loop's km 0 can land mid-slope, far from any access.
 // Before rendering, look up real amenity=parking spots around the route
 // (Overpass, cached locally for 30 days) and rotate the loop so km 0
-// sits at the path point nearest a parking area. Everything downstream, // 🚩 flag, directions, arrows, weather anchor, hike mode, follows the
+// sits at the path point nearest a parking area. Everything downstream, // flag, directions, arrows, weather anchor, hike mode, follows the
 // rotated order automatically. Falls back silently to the imported order
 // when no parking is close enough or the lookup fails or times out.
 // ============================================================
@@ -1979,7 +1979,10 @@ function renderTrail(t){
     const adapters = window.DoloPawsRecommendationAdaptersV1;
     const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
       ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
-    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
+    // One short word above "Steepness", so the strip's four figures stay on
+    // one line at one size on a phone (7 Dec: "Moderately steep" wrapped).
+    const steepness = Number.isFinite(steepRank)
+      ? [window.t('trail.fact.steep.gentle'), window.t('trail.fact.steep.moderate'), window.t('trail.fact.steep.steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],

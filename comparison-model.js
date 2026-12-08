@@ -27,14 +27,9 @@
     const verdict = shared && shared.VERDICTS[category];
     return (verdict && verdict.label) || '';
   }
-  // Read when a row is built, so the words follow the reader's language.
-  function terrainWords(){
-    return {
-      0:tx('Gentle or paved'),
-      1:tx('Mixed natural terrain'),
-      2:tx('Rocky or technical'),
-      3:tx('Highly technical'),
-    };
+  // Steepness, in the three words the trail page uses (never "terrain").
+  function steepnessWords(){
+    return [tx('Gentle'), tx('Moderately steep'), tx('Steep')];
   }
   function accessWords(){
     return {
@@ -61,7 +56,7 @@
 
   function confidenceWords(level){
     const shared = root && root.OrmaMatchVerdict;
-    return shared && typeof shared.confidenceLabel === 'function' ? shared.confidenceLabel(level) : '';
+    return shared && typeof shared.confidenceLabel === 'function' ? shared.confidenceLabel(level, root && root.t) : '';
   }
 
   function tierLabel(tier){
@@ -72,8 +67,9 @@
   function cell(text, kind, detail){
     return { text, kind:kind || 'known', detail:detail || null };
   }
-  function unknown(label){
-    return cell(tx('Not listed, {what}', { what:label }), 'unknown');
+  function unknown(){
+    // The row label already says what is missing.
+    return cell(tx('Not listed'), 'unknown');
   }
   function categoryVerified(parts, category){
     return parts.verification && parts.verification.categories
@@ -135,7 +131,7 @@
       : 0;
     const hazards = Array.isArray(suitability.surfaceHazards) ? suitability.surfaceHazards : null;
     const access = suitability.dogAccess && suitability.dogAccess.status;
-    const TERRAIN = terrainWords();
+    const STEEPNESS = steepnessWords();
     const ACCESS = accessWords();
     const ascent = formatNumber(metrics.ascentM, '');
 
@@ -150,11 +146,10 @@
           // distance, climb, terrain, water and shade -- not by three points of
           // a score whose evidence does not carry that precision.
           ? cell(categoryLabel(recommendation.category), recommendation.category === 'not-recommended' ? 'caution' : 'known',
-            // "high confidence" was a third phrasing of this one field, on a
-            // page whose whole job is putting two trails in the same words.
-            [confidenceWords(recommendation.confidence), tx('scoring {version}', { version:recommendation.scoringVersion })]
-              .filter(Boolean).join(' · '))
-          : unknown(tx('dog match')),
+            // How sure the verdict is, in the shared words. The scoring
+            // version was a note for us, not for the reader.
+            confidenceWords(recommendation.confidence) || null)
+          : unknown(),
         reasons: concerns.length || fine.length
           ? cell(concerns.length ? concerns.join(' ') : sentence(fine),
             concerns.length ? 'caution' : 'known',
@@ -163,26 +158,24 @@
                 ? tx('{n} unknown item also affects confidence', { n:unknownCount })
                 : tx('{n} unknown items also affect confidence', { n:unknownCount }))
               : null)
-          : unknown(tx('recommendation reasons')),
+          : unknown(),
         distance: formatNumber(metrics.distanceKm, ' km')
-          ? cell(num(formatNumber(metrics.distanceKm, ' km'))) : unknown(tx('distance')),
+          ? cell(num(formatNumber(metrics.distanceKm, ' km'))) : unknown(),
         elevation: ascent
-          ? cell(tx('{m} m ascent', { m:ascent })) : unknown(tx('elevation')),
+          ? cell(`${num(ascent)} m`) : unknown(),
         duration: formatDuration(trail.hours)
-          ? cell(num(formatDuration(trail.hours))) : unknown(tx('duration')),
+          ? cell(num(formatDuration(trail.hours))) : unknown(),
         terrain: terrainKnown
-          ? cell(TERRAIN[suitability.terrainRank] || tx('Terrain level {n}', { n:suitability.terrainRank }),
-            categoryVerified(parts, 'surfaceHazards') ? 'known' : 'mapped',
-            categoryVerified(parts, 'surfaceHazards') ? tx('Surface checked by ORMA') : tx('Terrain from map data; surface not checked yet'))
-          : unknown(tx('terrain')),
+          ? cell(STEEPNESS[Math.max(0, Math.min(2, suitability.terrainRank))])
+          : unknown(),
         exposure: categoryVerified(parts, 'exposure')
           ? cell(suitability.exposure ? tx('Exposed sections recorded') : tx('No exposed sections found in our review'),
             suitability.exposure ? 'caution' : 'known')
-          : unknown(tx('exposure')),
+          : unknown(),
         shade: categoryVerified(parts, 'heat') && Number.isFinite(suitability.shadePercent)
           ? cell(tx('{n}% reviewed shade', { n:Math.round(suitability.shadePercent) }),
             suitability.shadePercent < 20 ? 'caution' : 'known')
-          : unknown(tx('shade')),
+          : unknown(),
         heat: categoryVerified(parts, 'heat') && ['low','moderate','high'].includes(suitability.heatRisk)
           ? cell({
             low:tx('Usually stays cool'),
@@ -190,7 +183,7 @@
             high:tx('Gets hot'),
           }[suitability.heatRisk],
             suitability.heatRisk === 'high' ? 'caution' : 'known')
-          : unknown(tx('heat')),
+          : unknown(),
         water: categoryVerified(parts, 'water')
           ? cell(reviewedWater
             ? (reviewedWater === 1
@@ -198,14 +191,14 @@
               : tx('{n} reviewed water points', { n:reviewedWater }))
             : tx('No usable water point confirmed, carry a full supply'),
           reviewedWater ? 'known' : 'caution')
-          : unknown(tx('water')),
+          : unknown(),
         hazards: categoryVerified(parts, 'surfaceHazards')
           ? cell(hazards && hazards.length ? hazards.join(' · ') : tx('No surface hazards found in our review'),
             hazards && hazards.length ? 'caution' : 'known')
-          : unknown(tx('surface hazards')),
+          : unknown(),
         restrictions: categoryVerified(parts, 'access') && ACCESS[access]
           ? cell(ACCESS[access], ['prohibited','seasonal-restrictions'].includes(access) ? 'caution' : 'known')
-          : unknown(tx('dog-access rules')),
+          : unknown(),
         verification: cell(tierLabel(tier), ['imported','mapped'].includes(tier) ? 'mapped' : 'known'),
       },
     };

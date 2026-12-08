@@ -662,7 +662,7 @@
   // two of them encoded the trail's intrinsic risk while looking exactly like
   // a match tier. A guest on a trail page got one meaning, a signed-in owner
   // another, from the same coloured line.
-  const MATCH_COLOURS = Object.freeze({ good: '#4A7856', fair: '#C98A2E', poor: '#9C3A25' });
+  const MATCH_COLOURS = Object.freeze({ good: '#66997A', fair: '#C98A2E', poor: '#9C3A25' });
   // These are the scoring engine's own boundaries, and they have to stay its
   // own: a trail scoring 62 was called "Possible with cautions" in words and
   // coloured red on the map, and colour is what a reader takes in first.

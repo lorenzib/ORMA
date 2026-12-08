@@ -22,6 +22,7 @@ const SOURCES = [
   'trust/evidence-v1.js',
   'scoring/recommendation-v1.js',
   'scoring/recommendation-adapters-v1.js',
+  'trail-level.js',
   'scoring.js',
   // What a match is called. trail-blueprint.js reads it, so it has to be in
   // the bundle before it.

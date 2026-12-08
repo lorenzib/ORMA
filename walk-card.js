@@ -198,7 +198,7 @@
     if(entry.trail && entry.trail !== 'Recorded walk') bits.push(entry.trail);
     var verdict = taleSentence(entry, dogName);
     var tagLine = (tags || []).filter(Boolean).map(function(tag){ return '@' + String(tag).replace(/^@/, '').replace(/\s+/g, ''); }).join(' ');
-    return bits.join(' · ') + '. ' + (verdict ? verdict + ' ' : '') + (tagLine ? tagLine + ' ' : '') + tx('Made with ORMA 🐾 app-orma.com') + (profileUrl ? ' · ' + tx('Follow our trails: {url}', { url: profileUrl }) : '');
+    return bits.join(' · ') + '. ' + (verdict ? verdict + ' ' : '') + (tagLine ? tagLine + ' ' : '') + tx('Made with ORMA · app-orma.com') + (profileUrl ? ' · ' + tx('Follow our trails: {url}', { url: profileUrl }) : '');
   }
 
   function roundRect(ctx, x, y, w, h, r){
@@ -230,7 +230,7 @@
     }
     ctx.strokeStyle = TERRA; ctx.lineWidth = 8;
     parts.forEach(function(part){ strokePath(ctx, part); });
-    dot(ctx, first, '#4A7856'); dot(ctx, last, TERRA); ctx.restore();
+    dot(ctx, first, '#66997A'); dot(ctx, last, TERRA); ctx.restore();
     return true;
   }
 
@@ -267,8 +267,20 @@
     ctx.restore();
     if(visual === 'map' && !validSegments(options.route).some(function(part){ return part.length > 1; })){
       ctx.fillStyle = SOFT; ctx.font = '600 42px Inter, sans-serif'; ctx.textAlign = 'center';
-      ctx.fillText(tx('A good walk leaves a mark 🐾'), x + w / 2, y + h / 2); ctx.textAlign = 'left';
+      ctx.fillText(tx('A good walk leaves a mark'), x + w / 2, y + h / 2); ctx.textAlign = 'left';
     }
+  }
+
+  // The ORMA paws, drawn in white where a dog has no photo.
+  function drawPaws(ctx, cx, cy, scale){
+    var icons = typeof window !== 'undefined' && window.ORMAIcons;
+    var found = icons && /<path d="([^"]+)" stroke=/.exec(icons.print('paws'));
+    if(!found || typeof Path2D !== 'function') return;
+    ctx.save();
+    ctx.translate(cx - 12 * scale, cy - 12 * scale); ctx.scale(scale, scale);
+    ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.7; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.stroke(new Path2D(found[1]));
+    ctx.restore();
   }
 
   function drawDogVoice(ctx, dogImage, dogName, voice, x, y, maxWidth){
@@ -276,7 +288,7 @@
     ctx.save();
     ctx.beginPath(); ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2); ctx.clip();
     if(dogImage) drawCoverPhoto(ctx, dogImage, x, y, size, size);
-    else { ctx.fillStyle = INK; ctx.fillRect(x, y, size, size); ctx.fillStyle = '#fff'; ctx.font = '54px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🐾', x + size / 2, y + 78); }
+    else { ctx.fillStyle = INK; ctx.fillRect(x, y, size, size); drawPaws(ctx, x + size / 2, y + size / 2, 3); }
     ctx.restore();
     ctx.lineWidth = 7; ctx.strokeStyle = CREAM; ctx.beginPath(); ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2); ctx.stroke();
     roundRect(ctx, bubbleX, y + 5, bubbleW, bubbleH, 28); ctx.fillStyle = '#fff'; ctx.fill();
