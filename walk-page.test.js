@@ -207,6 +207,36 @@ describe('walk recorder authentication restoration', () => {
       expect(document.getElementById('wrGps').textContent).toContain('Recording stopped');
     });
 
+    // 7 December 2026: the app records natively with the screen locked
+    // (ORMAWalkTrack, app-device.js) and hands the page every position, with
+    // its own time, once the phone is back in hand. No gap, no lost stretch.
+    test('in the app, a walk recorded with the screen locked arrives whole', () => {
+      let deliver = null;
+      const batch = [];
+      const stop = jest.fn(() => Promise.resolve());
+      window.ORMAWalkTrack = {
+        start:jest.fn(onPositions => { deliver = onPositions; return Promise.resolve(); }),
+        stop,
+      };
+      try {
+        const entry = recordWith(() => {
+          // 20 minutes in a pocket, one fix every 2 s, handed over at once.
+          for(let i = 1; i <= 600; i++){
+            batch.push({ coords:{ latitude:46.5 + i * 0.00002, longitude:11.6, accuracy:8 }, timestamp:T0 + i * 2000 });
+          }
+          jest.setSystemTime(new Date(T0 + 600 * 2000));
+          deliver(batch);
+        });
+        expect(window.ORMAWalkTrack.start).toHaveBeenCalledTimes(1);
+        expect(entry.gaps).toBe(0);
+        expect(entry.segments.length).toBe(1);
+        expect(Number(entry.dist)).toBeGreaterThan(1.2);
+        expect(stop).toHaveBeenCalled();
+      } finally {
+        delete window.ORMAWalkTrack;
+      }
+    });
+
     test('a saved walk is stamped and uniquely named so the account can take it', () => {
       const entry = recordWith(send => {
         for(let i = 1; i <= 30; i++) send(46.5 + i * 0.0001, 11.6, T0 + i * 2000);
