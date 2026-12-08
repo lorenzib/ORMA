@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T13:42:59.169Z",
+  "generatedAt": "2026-12-08T18:28:13.135Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
-      "trails": "data/regions/dolomites-trails.js?v=7b7f65f92360",
+      "trails": "data/regions/dolomites-trails.js?v=ee1b10376d69",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -52,7 +52,7 @@
         "osm-9492594": "data/trail-details/osm-9492594.js?v=c5b70b57c412",
         "osm-9493733": "data/trail-details/osm-9493733.js?v=0a1451515105",
         "osm-9511973": "data/trail-details/osm-9511973.js?v=ceb8a64b8399",
-        "osm-9511999": "data/trail-details/osm-9511999.js?v=f7a4a7374f98",
+        "osm-9511999": "data/trail-details/osm-9511999.js?v=4eec72d54206",
         "osm-9651462": "data/trail-details/osm-9651462.js?v=3506d69b2255",
         "osm-9675994": "data/trail-details/osm-9675994.js?v=36ecc8add28b",
         "osm-11764094": "data/trail-details/osm-11764094.js?v=ae52e1ed4be7",
@@ -611,8 +611,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 49,
-      "trails": "data/regions/lombardy-trails.js?v=d85c7c701b8d",
+      "trailCount": 45,
+      "trails": "data/regions/lombardy-trails.js?v=0b8042536440",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -658,11 +658,7 @@
         "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=5a6704bd3ba3",
         "imagna-la-passata-brumano": "data/trail-details/imagna-la-passata-brumano.js?v=6548c7feea93",
         "imagna-roccoli-della-passata-strozza": "data/trail-details/imagna-roccoli-della-passata-strozza.js?v=f3c00febe109",
-        "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489",
-        "valtellina-lach-da-la-forcola": "data/trail-details/valtellina-lach-da-la-forcola.js?v=939b0fb08aff",
-        "valtellina-rifugio-cassana-val-federia": "data/trail-details/valtellina-rifugio-cassana-val-federia.js?v=f39c99c1bf28",
-        "valtellina-alpe-federia": "data/trail-details/valtellina-alpe-federia.js?v=6a72532fe417",
-        "valtellina-troi-da-li-tea": "data/trail-details/valtellina-troi-da-li-tea.js?v=3a33da3c9a65"
+        "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -912,7 +908,7 @@
     },
     "switzerland": {
       "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=a0b9a78d689b",
+      "trails": "data/regions/switzerland-trails.js?v=7aeb7e5bcfb2",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=f1c0157382d1",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=e63e4ac4e25b",
@@ -1608,10 +1604,6 @@
     "imagna-la-passata-brumano": "lombardy",
     "imagna-roccoli-della-passata-strozza": "lombardy",
     "cavallina-santa-maria-del-misma-cenate-sopra": "lombardy",
-    "valtellina-lach-da-la-forcola": "lombardy",
-    "valtellina-rifugio-cassana-val-federia": "lombardy",
-    "valtellina-alpe-federia": "lombardy",
-    "valtellina-troi-da-li-tea": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2704,10 +2696,6 @@
     "cavallina-santa-maria-del-misma-cenate-sopra": "santa-maria-del-misma-sant-ambrogio",
     "pecol-cai-556-rifugio-coldai": "rifugio-coldai-civetta-pecol",
     "misurina-cai-115-rifugio-fonda-savio": "rifugio-fonda-savio-cadini-misurina",
-    "valtellina-lach-da-la-forcola": "forcola-lakes-forcola-di-livigno",
-    "valtellina-rifugio-cassana-val-federia": "rifugio-cassana-val-federia-livigno",
-    "valtellina-alpe-federia": "alpe-federia-val-federia-livigno",
-    "valtellina-troi-da-li-tea": "troi-da-li-tea-livigno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3567,10 +3555,6 @@
     "santa-maria-del-misma-sant-ambrogio": "cavallina-santa-maria-del-misma-cenate-sopra",
     "rifugio-coldai-civetta-pecol": "pecol-cai-556-rifugio-coldai",
     "rifugio-fonda-savio-cadini-misurina": "misurina-cai-115-rifugio-fonda-savio",
-    "forcola-lakes-forcola-di-livigno": "valtellina-lach-da-la-forcola",
-    "rifugio-cassana-val-federia-livigno": "valtellina-rifugio-cassana-val-federia",
-    "alpe-federia-val-federia-livigno": "valtellina-alpe-federia",
-    "troi-da-li-tea-livigno": "valtellina-troi-da-li-tea",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

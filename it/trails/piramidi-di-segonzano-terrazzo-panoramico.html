@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261207-2">
+<link rel="stylesheet" href="../../styles.css?v=20261207-3">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -173,7 +173,7 @@
     <span class="dp-badge sp-tag sp-tag--best"><span>Adatto tutto l’anno</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="001100000000" hidden><span>Stagione della processionaria</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="001111000000" hidden><span>Stagione delle zecche</span></span>
-    
+    <span class="dp-badge sp-tag sp-tag--sun sp-tag--sun-shady" data-season-out="110000000011" hidden><span>Poco sole d’inverno</span></span>
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>
     <span class="dp-badge dp-badge--caution"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Rischio più alto</span></span>
     <span class="dp-badge dp-badge--verified"><span data-dp-icon="verified" data-dp-icon-size="13" aria-hidden="true"></span><span>Verificato da ORMA</span></span>
@@ -230,7 +230,7 @@
     <p class="sp-season-range" data-snow-months="1,2,12">Di solito senza neve tutto l’anno. Dopo un’ondata di freddo, la neve può restare per qualche giorno tra dicembre e febbraio.</p>
     
     
-    
+    <p>Sole d’inverno: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Fonte: AWS Terrain Tiles" rel="noopener">Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa un’ora.</a></p>
     <h3 class="sp-season-dog">Per il tuo cane</h3>
     <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" title="Fonte: Provincia di Trento, Servizio foreste, consultata il 9 novembre 2026." rel="noopener">Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani.</a> Tieni il cane lontano dai pini e dai bruchi.</p>
     <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" title="Fonte: Provincia di Trento e Fondazione Edmund Mach, consultata il 9 novembre 2026." rel="noopener">Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno.</a> Controlla il cane dopo la camminata.</p>
@@ -388,6 +388,6 @@
 <script src="../../icon-system.js?v=20260717" defer></script>
 <script src="../../daylight.js?v=20261126-1" defer></script>
 <script src="../../i18n.js"></script>
-<script src="../../mobile-nav.js?v=20261204-1"></script>
+<script src="../../mobile-nav.js?v=20261207-1"></script>
 </body>
 </html>

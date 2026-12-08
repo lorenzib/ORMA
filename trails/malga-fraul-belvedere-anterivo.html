@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261207-2">
+<link rel="stylesheet" href="../styles.css?v=20261207-3">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -171,7 +171,7 @@
     <span class="dp-badge sp-tag sp-tag--out" data-season-out="110000000001" hidden><span>Out of season · back in March</span></span>
     <span class="dp-badge sp-tag sp-tag--best" data-season-out="001111111110" hidden><span>In season · March to November</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="000001111000" hidden><span>Cows on the pastures</span></span>
-    
+    <span class="dp-badge sp-tag sp-tag--sun sp-tag--sun-sunny" data-season-out="110000000011" hidden><span>Sunny in winter</span></span>
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>
     <span class="dp-badge dp-badge--caution"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Higher risk</span></span>
     <span class="dp-badge dp-badge--verified"><span data-dp-icon="verified" data-dp-icon-size="13" aria-hidden="true"></span><span>Verified by ORMA</span></span>
@@ -228,7 +228,7 @@
     <p class="sp-season-range" data-snow-months="1,2,12">Snow is possible here from December to February.</p>
     
     
-    
+    <p>Winter sun: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Source: AWS Terrain Tiles" rel="noopener">On the shortest day the sun reaches this walk for about 7 hours.</a></p>
     <h3 class="sp-season-dog">For your dog</h3>
     <p><a class="q-src" href="https://www.suedtirol.info/de/das-ist-suedtirol/menschen/tradition/almwirtschaft-und-transhumanz" title="Source: South Tyrol tourist board, read on 9 November 2026." rel="noopener">June to September: cows may be out on the pastures.</a> Keep your dog close and give the herds a wide berth.</p>
   </section>
@@ -383,6 +383,6 @@
 
 <script src="../icon-system.js?v=20260717" defer></script>
 <script src="../daylight.js?v=20261126-1" defer></script>
-<script src="../mobile-nav.js?v=20261204-1"></script>
+<script src="../mobile-nav.js?v=20261207-1"></script>
 </body>
 </html>
