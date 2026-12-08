@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- Italian for the walk recording notification (English: values/strings.xml). -->
+    <string name="walk_track_channel">Registrazione camminata</string>
+    <string name="walk_track_title">Stai registrando la camminata</string>
+    <string name="walk_track_text">ORMA continua a registrare anche a schermo spento. Apri ORMA per mettere in pausa o concludere.</string>
+</resources>

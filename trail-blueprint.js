@@ -1131,7 +1131,12 @@
     const CLOUD = '<svg width="18" height="16" viewBox="0 0 24 24" fill="#B7C6C9"><path d="M7 18h10a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6.5 9 4 4 0 0 0 7 18z"></path></svg>';
     const iconFor = (code) => code <= 2 ? SUN : CLOUD;
     // Paw-safety badge from the day's high (same thresholds as the score's heat rules).
-    const dayBadge = (hi) => hi >= 22 ? { t: 'Heat', label: tx('Heat'), bg: '#F5E4C6', fg: '#8A5A16' } : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
+    // Cold counts too: a day that never climbs above 0°C means ice and snow that
+    // ball up between the toes, and -10°C or colder can crack pads.
+    const dayBadge = (hi) => hi >= 22 ? { t: 'Heat', label: tx('Heat'), bg: '#F5E4C6', fg: '#8A5A16' }
+      : hi <= -10 ? { t: 'Freezing', label: tx('Freezing'), bg: '#F3D9D2', fg: '#9C3A25' }
+      : hi <= 0 ? { t: 'Cold', label: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
+      : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
 
     fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m&forecast_days=6&timezone=auto`)
       .then(r => r.json())
@@ -1151,8 +1156,11 @@
           const cur = Math.round(d.current.temperature_2m);
           const tempEl = $('tdCondTemp');
           if (tempEl) tempEl.textContent = cur + '°C';
+          // Hot ground at the top, frozen ground at the bottom: Good only in between.
           const paw = cur >= 28 ? { t: tx('Caution'), bg: '#F3D9D2', fg: '#9C3A25' }
             : cur >= 22 ? { t: tx('Warm'), bg: '#F5E4C6', fg: '#8A5A16' }
+            : cur <= -10 ? { t: tx('Freezing'), bg: '#F3D9D2', fg: '#9C3A25' }
+            : cur <= 0 ? { t: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
             : { t: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
           const pawEl = $('tdCondPaw');
           if (pawEl) { pawEl.textContent = paw.t; pawEl.style.background = paw.bg; pawEl.style.color = paw.fg; }
@@ -1235,12 +1243,14 @@
         // ---- 6-day forecast card ----
         if (fcDays) {
           let heatDay = null;
+          let coldDay = null;
           fcDays.innerHTML = d.daily.time.map((iso, i) => {
             const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'short' });
             const hi = Math.round(d.daily.temperature_2m_max[i]);
             const lo = Math.round(d.daily.temperature_2m_min[i]);
             const b = dayBadge(hi);
             if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
+            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
             return `<div class="td2-fcday${i ? ' brd' : ''}">`
               + `<span class="d${i ? '' : ' now'}">${label}</span>`
               + `<span class="ic">${iconFor(d.daily.weathercode[i])}</span>`
@@ -1251,6 +1261,11 @@
           const noteEl = $('tdForecastNote');
           if (noteEl && heatDay) {
             noteEl.innerHTML = tx('{day} is warm. Walk early and carry extra water.', { day: `<b style="color:#8A5A16">${heatDay}</b>` });
+            noteEl.hidden = false;
+          } else if (noteEl && coldDay) {
+            const coldGuide = (isItalian() ? '/it/guides/' : '/guides/') + 'winter-walks-with-your-dog.html#how-cold';
+            noteEl.innerHTML = tx('{day} stays below freezing. Check for ice between the toes and dry the paws after.', { day: `<b style="color:#8A5A16">${coldDay}</b>` })
+              + ` <a href="${coldGuide}" style="color:inherit;font-weight:600;">${tx('Is it too cold for your dog?')} →</a>`;
             noteEl.hidden = false;
           }
         }

@@ -13,6 +13,7 @@ const SOURCES = [
   'offline-contributions.js',
   'icon-system.js',
   'guest-context.js',
+  'guest-favorites.js',
   'auth-ui.js',
   'gpx-export.js',
   'offline-packages.js',

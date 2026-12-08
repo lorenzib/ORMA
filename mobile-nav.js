@@ -578,9 +578,12 @@
         f === 'compare.html' ||
         f === 'trail.html'
       ) return 'trails';
-      if(f === 'saved.html' || f === 'downloads.html') return 'saved';
-      if(f === 'journal.html') return 'journal';
-      if(f === 'collections.html') return 'collections';
+      if(f === 'saved.html') return 'saved';
+      // The dog's tab holds the journal, offline trails and settings
+      // (owner, 7 Dec 2026: four tabs).
+      if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';
+      // Collections are part of Explore now; the top bar still marks them.
+      if(f === 'collections.html' || f === 'collection.html') return tabbarMode ? 'trails' : 'collections';
       if(f === 'safety-guide.html') return 'safety';
       if(f === 'settings.html') return 'settings';
       if(f === 'about.html') return 'about';
@@ -992,30 +995,42 @@
     // iPhone app uses the same bar (owner, 6 Dec: the app matches the
     // website); there Trails opens the app's map and list, and recording a
     // walk keeps the whole screen for its own controls.
+    let tabbarMode = false;
     function installTabbar(){
       if(document.querySelector('.site-tabbar')) return;
+      tabbarMode = true;
       const inApp = document.documentElement.classList.contains('orma-app');
       const file = pageFile.toLowerCase();
       if(inApp && file === 'walk.html') return;
       const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
         : inApp && file === 'index.html' ? 'trails' : activeKey();
+      tabbarMode = false;
       const bar = document.createElement('nav');
       bar.className = 'site-tabbar';
       bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
       bar.setAttribute('data-i18n-aria-label', 'topbar.tabs.label');
+      // Four plain tabs, as in the outdoor apps people already use (owner,
+      // 7 Dec 2026): Explore (collections inside), Saved, Record (a walk
+      // is also drawn from there) and Journal: the dog, its walks and,
+      // later, the community.
       [
-        ['trails', 'browse-trails.html', 'trails', 'saved.nav.browse', 'Trails'],
-        ['collections', 'collections.html', 'book', 'saved.nav.collections', 'Collections'],
-        ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
+        ['trails', 'browse-trails.html', 'trails', 'topbar.tab.explore', 'Explore'],
         ['saved', 'saved.html', 'heart', 'saved.nav.saved', 'Saved'],
-        ['journal', 'journal.html', 'walks', 'topbar.tab.journal', 'My walks'],
+        ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
+        ['dog', 'dog.html', 'book', 'topbar.tab.journalTab', 'Journal'],
       ].forEach(([key, href, iconName, i18nKey, fallback]) => {
         const link = document.createElement('a');
         link.className = 'site-tab site-tab--' + key;
         link.href = prefix + (inApp && key === 'trails' ? 'index.html' : href);
         if(key === current) link.setAttribute('aria-current', 'page');
-        link.innerHTML = topbarIcon(iconName, 22) + '<span class="site-tab-text" data-i18n="' + i18nKey + '"></span>';
-        link.querySelector('.site-tab-text').textContent = copy(i18nKey, fallback);
+        const icon = document.createElement('span');
+        icon.className = 'site-tab-icon';
+        icon.innerHTML = topbarIcon(iconName, 22);
+        const text = document.createElement('span');
+        text.className = 'site-tab-text';
+        text.setAttribute('data-i18n', i18nKey);
+        text.textContent = copy(i18nKey, fallback);
+        link.append(icon, text);
         bar.appendChild(link);
       });
       document.body.appendChild(bar);
@@ -1024,7 +1039,7 @@
       if(inApp) document.body.classList.add('app-tabs');
       window.addEventListener('dolopaws-i18n-ready', () => {
         bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
-        bar.querySelectorAll('.site-tab-text').forEach(text => {
+        bar.querySelectorAll('.site-tab-text[data-i18n]').forEach(text => {
           const fallback = text.textContent;
           text.textContent = copy(text.getAttribute('data-i18n'), fallback);
         });
