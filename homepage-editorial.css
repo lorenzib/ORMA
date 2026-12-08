@@ -938,6 +938,6 @@ html.orma-app #liMoveSearch{display:none !important;}
   .hp-route-key li{display:inline-flex;align-items:center;gap:6px;}
   .hp-route-key i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#27352B;color:#fff;font:700 11px/1 'Inter',sans-serif;font-style:normal;}
   .hp-route-key--cost i{background:#9C3A25;}
-  .hp-route-key--ok i{background:#4A7856;}
+  .hp-route-key--ok i{background:var(--brand-green,#66997A);}
 }
 

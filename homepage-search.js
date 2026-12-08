@@ -896,7 +896,7 @@
     var xy = onMap ? onMap.xy : function (p) { return [ox + (p[1] - minLng) * k * scale, oy + (maxLat - p[0]) * scale]; };
     var d = route.path.map(function (p, i) { var q = xy(p); return (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join('');
     var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
-    var colour = { ok: c.good || '#4A7856', cost: c.poor || '#9C3A25', '': '#27352B' };
+    var colour = { ok: c.good || '#66997A', cost: c.poor || '#9C3A25', '': '#27352B' };
     // Two places can share a spot (the start is often where the water is):
     // a label that would cover an earlier one moves up or down with a short
     // line back to its point, circles that would sit on each other spread

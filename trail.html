@@ -466,7 +466,7 @@ body{background:#EFECE2;}
 /* Why-this-fits → clean signal tiles */
 .td2 .match-signals{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
 .td2 .match-signal{gap:9px;}
-.td2 .match-signal .mark{color:#4A7856;font-size:12px;}
+.td2 .match-signal .mark{color:var(--brand-green,#66997A);font-size:12px;}
 .td2 .match-signal b{font:800 13px 'Inter',sans-serif;color:#2E4034;}
 .td2 .match-signal small{font-size:12.5px;color:#6B7A6E;line-height:1.5;}
 
@@ -705,7 +705,7 @@ body{background:#EFECE2;}
 /* Self-standing section: clear air between the dark hero above and the
    map card below, on every viewport. */
 .recommendation-decision{margin:28px 0;padding:22px;border:1px solid #D8D8CD;border-left:5px solid #7A8A7D;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(30,45,34,.07);}
-.recommendation-decision--strong{border-left-color:#4A7856;}
+.recommendation-decision--strong{border-left-color:var(--brand-green,#66997A);}
 .recommendation-decision--caution{border-left-color:#BA7517;}
 .recommendation-decision--stop{border-left-color:#9C3A25;}
 .recommendation-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;}
@@ -972,7 +972,7 @@ body{background:#EFECE2;}
 .td2-plan-stack{position:static;height:auto;max-height:none;min-height:0;overflow:visible;}
 .td2-fit-shell{height:auto;min-height:0;overflow:visible;}
 .td2-fit-shell .recommendation-decision{margin:0;padding:22px;border:0;border-left:5px solid #7A8A7D;border-radius:0;background:none;box-shadow:none;}
-.td2-fit-shell .recommendation-decision--strong{border-left-color:#4A7856;}
+.td2-fit-shell .recommendation-decision--strong{border-left-color:var(--brand-green,#66997A);}
 .td2-fit-shell .recommendation-decision--caution{border-left-color:#BA7517;}
 .td2-fit-shell .recommendation-decision--stop{border-left-color:#9C3A25;}
 .td2-fit-shell .recommendation-head{display:block;}
@@ -989,7 +989,7 @@ body{background:#EFECE2;}
    the first paint, because their pins usually start outside the first view. */
 .td2 .map-nearby-btn{position:absolute;top:12px;left:96px;z-index:6;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:none;border-radius:9px;font:700 11.5px 'Inter',sans-serif;color:#2E4034;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(23,42,28,.16);cursor:pointer;white-space:nowrap;}
 .td2 .map-nearby-btn[hidden]{display:none;}
-.td2 .map-nearby-btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#4A7856;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(46,64,52,.25);}
+.td2 .map-nearby-btn::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--brand-green,#66997A);box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(46,64,52,.25);}
 .td2 .map-nearby-btn[aria-pressed="true"]{background:#2E4034;color:#fff;}
 .td2 .map-nearby-btn[aria-pressed="true"]::before{display:none;}
 .td2 .trail-map-box.map-fs .map-nearby-btn{top:max(12px,env(safe-area-inset-top));}
@@ -1508,7 +1508,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .recommendation-kicker{color:var(--tp-soft);font:500 14px/1.3 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 .td2-fit-shell .recommendation-head h2{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:12px 0 4px;font-size:16px;}
   .td2 .recommendation-verdict{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:#E6E8E2;color:#33403A;font:700 16px/1 'Inter',sans-serif;}
-  .td2 .recommendation-decision--strong .recommendation-verdict{background:#DCEBDD;color:#2C5C34;}
+  .td2 .recommendation-decision--strong .recommendation-verdict{background:var(--brand-green,#66997A);color:var(--brand-green-ink,#14231A);}
   .td2 .recommendation-decision--caution .recommendation-verdict{background:#F5E4C6;color:#8A5A16;}
   .td2 .recommendation-decision--stop .recommendation-verdict{background:#F3D9D2;color:#9C3A25;}
   .td2 .recommendation-score{font:700 32px/1 'Bricolage Grotesque',sans-serif;}

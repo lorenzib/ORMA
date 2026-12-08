@@ -160,7 +160,7 @@ describe('shared map quality profile', () => {
     // match tier, so a guest and a signed-in owner read the same coloured line
     // as answering different questions.
     const style = read('map-style.js');
-    expect(style).toContain("MATCH_COLOURS = Object.freeze({ good: '#4A7856', fair: '#C98A2E', poor: '#9C3A25' })");
+    expect(style).toContain("MATCH_COLOURS = Object.freeze({ good: '#66997A', fair: '#C98A2E', poor: '#9C3A25' })");
     expect(style).toContain('function matchColour(score)');
     expect(style).toContain('function matchColourExpression(property)');
     // An unknown fit must not read as a good or bad one.

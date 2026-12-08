@@ -37,7 +37,7 @@ function trailSafetyLabel(trail){
 function detailRouteColorForScore(score){
   return window.ORMAMapStyle
     ? window.ORMAMapStyle.matchColour(score)
-    : (score >= 85 ? '#4A7856' : score >= 65 ? '#C98A2E' : '#9C3A25');
+    : (score >= 85 ? '#66997A' : score >= 65 ? '#C98A2E' : '#9C3A25');
 }
 
 // A visitor with no dog yet is scored against the medium-dog profile the site

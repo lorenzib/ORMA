@@ -16,7 +16,12 @@
   --accent:#3E7A91;        /* deep glacier — text links, borders, buttons with white text */
   --accent-hover:#33667A;
   --accent-light:#6FA8BE;   /* glacier lake — map markers, light fills */
-  --success:#4A7856;
+  --success:#4A7856;        /* dark green: green text, and fills that carry white text */
+  /* The logo's green (scripts/paw_mountain.py BACK_COLOUR). For fills, dots,
+     map lines and markers. White or --ink text on it is only about 3.3:1, so
+     text on it uses --brand-green-ink (5.0:1) and green text stays --success. */
+  --brand-green:#66997A;
+  --brand-green-ink:#14231A;
   --success-dim:#E4EADF;
   --sage-dim:#E4EADF;
   /* Shared Safety Library states. Keep these semantic tokens centralised so
@@ -1029,8 +1034,8 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   padding:9px 22px;border-radius:var(--radius-pill);font-size:13px;font-weight:700;color:var(--ink-soft);
 }
 .fav-btn:hover{border-color:var(--accent);color:var(--accent);}
-.fav-btn.saved{background:var(--success);border-color:var(--success);color:#fff;}
-.fav-btn.saved:hover{background:#3D6647;border-color:#3D6647;color:#fff;}
+.fav-btn.saved{background:var(--brand-green);border-color:var(--brand-green);color:var(--brand-green-ink);}
+.fav-btn.saved:hover{background:#74A587;border-color:#74A587;color:var(--brand-green-ink);}
 
 .danger-btn{
   background:#E24B4A;color:#fff;border:none;padding:10px 20px;border-radius:10px;
@@ -2022,7 +2027,7 @@ body.map-fs-open{overflow:hidden;}
 /* ---- Personal trail match and compact planning flow ------------- */
 .personal-match{margin-top:14px;padding:20px 22px;background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
 .personal-match__top{display:flex;align-items:center;gap:16px;}
-.match-dog-avatar{width:68px;height:68px;flex:none;border-radius:50%;background:var(--sage-dim);border:2px solid var(--success);display:grid;place-items:center;overflow:hidden;}
+.match-dog-avatar{width:68px;height:68px;flex:none;border-radius:50%;background:var(--sage-dim);border:2px solid var(--brand-green);display:grid;place-items:center;overflow:hidden;}
 .match-dog-avatar img{width:100%;height:100%;object-fit:cover;}
 .match-dog-avatar svg{width:42px;height:42px;fill:#6B7A6E;}
 .personal-match__copy{min-width:0;flex:1;}
@@ -2473,7 +2478,7 @@ body.map-fs-open{overflow:hidden;}
 .tcard--tall:hover{box-shadow:none;transform:none;border-color:var(--ink);}
 .tcard--tall .tcard__photo{aspect-ratio:16/10;}
 .tcard--tall .tcard__body{gap:8px;padding:14px 16px 12px;}
-.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--safety-safe-soft);color:var(--safety-safe);font:700 13px/1.2 'Inter',sans-serif;}
+.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--brand-green);color:var(--brand-green-ink);font:700 13px/1.2 'Inter',sans-serif;}
 .tcard--tall .tcard__verdict::before{content:none;}
 .tcard--tall .tcard__verdict svg{width:14px;height:14px;flex:none;}
 .tcard--tall .tcard__verdict--good{background:var(--safety-caution-soft);color:var(--safety-caution);}
@@ -3885,7 +3890,7 @@ html.early-member .topnav{display:none;}
 .li-rank-map-key i{display:grid;place-items:center;width:16px;height:16px;border-radius:50%;color:#fff;font:800 8px/1 'Inter',sans-serif;font-style:normal;}
 .li-rank-map-key .is-ranked{background:#34483B;}
 .li-rank-map-key .is-strong,.li-rank-map-key .is-caution,.li-rank-map-key .is-stop{width:8px;height:8px;margin:0 4px;}
-.li-rank-map-key .is-strong{background:#4A7856;}
+.li-rank-map-key .is-strong{background:var(--brand-green);}
 .li-rank-map-key .is-caution{background:#A96F1D;}
 .li-rank-map-key .is-stop{background:#9C3A25;}
 .li-rank-map-key .is-other{width:8px;height:8px;margin:0 4px;background:#9AA19C;opacity:.55;}
