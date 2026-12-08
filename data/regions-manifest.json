@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:02:02.068Z",
+  "generatedAt": "2026-12-08T22:11:22.987Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
@@ -612,7 +612,7 @@
     },
     "lombardy": {
       "trailCount": 51,
-      "trails": "data/regions/lombardy-trails.js?v=137afdf3d749",
+      "trails": "data/regions/lombardy-trails.js?v=3b7a1c2264d4",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -663,8 +663,8 @@
         "valtellina-rifugio-cassana-val-federia": "data/trail-details/valtellina-rifugio-cassana-val-federia.js?v=f39c99c1bf28",
         "valtellina-alpe-federia": "data/trail-details/valtellina-alpe-federia.js?v=6a72532fe417",
         "valtellina-troi-da-li-tea": "data/trail-details/valtellina-troi-da-li-tea.js?v=3a33da3c9a65",
-        "valtellina-val-zebru-baite-campo": "data/trail-details/valtellina-val-zebru-baite-campo.js?v=5559a604fe9b",
-        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=e4ec451930c8"
+        "valtellina-val-zebru-baite-campo": "data/trail-details/valtellina-val-zebru-baite-campo.js?v=401ddafb5978",
+        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=c48f25a35d8c"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
