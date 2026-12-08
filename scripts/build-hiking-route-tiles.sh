@@ -26,8 +26,10 @@ for region in $regions; do
   if [ ! -s "$pbf" ]; then
     # --retry alone skips "failed to connect", which is how Geofabrik's
     # blips arrive: the 23 Nov build died on one at the first byte (#1599).
-    # --retry-all-errors covers it, and the delay gives the mirror a minute.
-    curl -fsSL --retry 6 --retry-all-errors --retry-delay 20 --connect-timeout 30 \
+    # --retry-all-errors covers it. The 7 Dec build met a four-minute outage
+    # that outlasted two minutes of retries (#1931), so keep trying for up to
+    # 30 minutes, a minute apart, before the build gives up.
+    curl -fsSL --retry 30 --retry-all-errors --retry-delay 60 --retry-max-time 1800 --connect-timeout 30 \
       -A "ORMA hiking route tiles (github.com/lorenzib/ORMA)" \
       -o "$pbf" "https://download.geofabrik.de/$extract-latest.osm.pbf"
   fi

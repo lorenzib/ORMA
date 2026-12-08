@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pecol-cai-556-rifugio-coldai",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 735,
+    "highestPointM": 2190,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.393265,
+    "lng": 12.097448,
+    "label": "Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3932221,
+      "lng": 12.0974769,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3929847,
+      "lng": 12.0985571,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4072236,
+      "lng": 12.0753747,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4071031,
+      "lng": 12.0734107,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3997273,
+      "lng": 12.0687792,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2 km below the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing.",
+    "The climb is long and steady, about 740 m: take it slowly on warm days, the upper slopes are open, and give your dog water at the Casera di Pioda.",
+    "The hut is open and high (about 2,135 m): the weather can turn fast, so bring a layer for you and water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-07",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Coldai under the Civetta from Pecol": "Rifugio Coldai sotto la Civetta da Pecol",
+    "Pecol in the upper Val di Zoldo, by the church of San Carlo Borromeo, where CAI path 556 starts": "Pecol in alta Val di Zoldo, vicino alla chiesa di San Carlo Borromeo, dove parte il sentiero CAI 556",
+    "About 2 km below the hut of the path is mountain path (T2), steep, stony and rooty in places: sure feet needed, and watch your dog’s footing.": "Circa 2 km sotto il rifugio del sentiero è sentiero di montagna (T2), ripido, sassoso e con radici in alcuni punti: serve passo sicuro, e fai attenzione a dove mette le zampe il cane.",
+    "The climb is long and steady, about 740 m: take it slowly on warm days, the upper slopes are open, and give your dog water at the Casera di Pioda.": "La salita è lunga e costante, circa 740 m: vai piano nelle giornate calde, i pendii alti sono scoperti, e dai acqua al cane alla Casera di Pioda.",
+    "The hut is open and high (about 2,135 m): the weather can turn fast, so bring a layer for you and water for your dog.": "Il rifugio è aperto e in quota (circa 2.135 m): il tempo può cambiare in fretta, quindi porta uno strato in più per te e acqua per il cane."
+  }
+}

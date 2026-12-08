@@ -13,13 +13,16 @@ describe('the apps may use location while open', () => {
     expect(read('hike-mode.js')).toContain('navigator.geolocation');
   });
 
-  test('iOS gives the walker a reason, for use while the app is open only', () => {
+  test('iOS gives the walker a reason, for use while the app is in use only', () => {
     const plist = read('ios/App/App/Info.plist');
     const reason = plist.match(/<key>NSLocationWhenInUseUsageDescription<\/key>\s*<string>([^<]+)<\/string>/);
     expect(reason).not.toBeNull();
     expect(reason[1]).toMatch(/record a walk/);
     expect(plist).not.toContain('NSLocationAlwaysAndWhenInUseUsageDescription');
-    expect(plist).not.toMatch(/<string>location<\/string>/);
+    // A walk started on screen may carry on with the screen locked
+    // (OrmaDevicePlugin.swift), so the reason says so.
+    expect(reason[1]).toMatch(/screen locked/);
+    expect(plist).toMatch(/<string>location<\/string>/);
   });
 
   test('Android declares fine and coarse location, and not background location', () => {

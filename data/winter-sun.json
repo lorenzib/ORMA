@@ -1676,6 +1676,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "misurina-cai-115-rifugio-fonda-savio": {
+      "hours": 3.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "monferrato-alfiano-natta-colli-pietrosi": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -2593,6 +2598,11 @@
     },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pecol-cai-556-rifugio-coldai": {
+      "hours": 5.4,
       "noSunShare": 0,
       "points": 20
     },
