@@ -782,6 +782,8 @@
     'valsusa-villar-focchiardo-pian-dell-orso': "Pian dell’Orso from Alpe Fumavecchia",
     'valtellina-passo-di-campagneda': "Campo Moro to the Passo di Campagneda",
     'valtellina-rifugi-porro-e-ventina': "Chiareggio to the Porro and Ventina huts",
+    'valtellina-val-di-rezzalo-san-bernardo': "Val di Rezzalo to the plain of San Bernardo",
+    'valtellina-val-zebru-baite-campo': "Val Zebrù to the Baite Campo from Niblogo",
     'veneto-anello-del-muccion': "Mucciòn Loop above Valdagno",
     'veneto-archeovia-campetto-cima-marana': "Archeovia Campetto to Cima Marana",
     'veneto-sentiero-dei-roccoli': "Roccoli Path from the Mucciòn",

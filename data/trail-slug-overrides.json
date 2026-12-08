@@ -3696,6 +3696,16 @@
       "name": "Rifugio Fonda Savio in the Cadini di Misurina",
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "name": "Val Zebrù to the Baite Campo from Niblogo",
+      "slug": "val-zebru-baite-campo-niblogo",
+      "gloss": "a long, easy valley walk in the Stelvio National Park, from the car park at Niblogo above Valfurva along the gravel road of the Val Zebrù, through larch woods and past deep side gullies to the huts of Campo at nearly 2,000 m, and back the same way"
+    },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "name": "Val di Rezzalo to the plain of San Bernardo",
+      "slug": "val-di-rezzalo-san-bernardo-fontanaccia",
+      "gloss": "a climb into a quiet pasture valley of the Stelvio National Park above Sondalo, from the car park at Fontanaccia above Fumero along the old military mule track beside the Rezzalasco stream, through larch woods and past the huts of Pontela and Le Gande to the wide plain of San Bernardo at 1,850 m, and back the same way"
     }
   }
 }

@@ -13728,6 +13728,40 @@
       }
     },
     {
+      "id": "valtellina-val-di-rezzalo-san-bernardo",
+      "approvedReviewId": "commons-valtellina-val-di-rezzalo-san-bernardo-on-route",
+      "approvedAt": "2026-12-08T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-val-di-rezzalo-san-bernardo.jpg",
+        "heroImage": "images/trails/valtellina-val-di-rezzalo-san-bernardo.jpg",
+        "imageAlt": "A cobbled mule track edged by a low dry-stone wall curves towards a group of stone huts on a grassy slope, with a wide flat green valley, larch woods and bare mountains under a deep blue sky",
+        "imageCredit": "Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo",
+        "imageCreditText": "Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo by Dispe",
+        "imageCreator": "Dispe",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Rezzalo_-_2019_-_Baite.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-val-zebru-baite-campo",
+      "approvedReviewId": "commons-valtellina-val-zebru-baite-campo-on-route",
+      "approvedAt": "2026-12-08T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-val-zebru-baite-campo.jpg",
+        "heroImage": "images/trails/valtellina-val-zebru-baite-campo.jpg",
+        "imageAlt": "A grassy clearing with weathered tree stumps in front of green conifer woods, a stony gully between them and a long wall of pale grey rock under a blue sky with white clouds",
+        "imageCredit": "Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road",
+        "imageCreditText": "Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road by Vanderlei Bissiato",
+        "imageCreator": "Vanderlei Bissiato",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:23030_Valfurva,_Province_of_Sondrio,_Italy_-_panoramio_(6).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "veneto-anello-del-muccion",
       "approvedReviewId": "mapillary-veneto-anello-del-muccion-on-route",
       "approvedAt": "2026-11-19T23:00:00.000Z",

@@ -225,6 +225,8 @@
     ['Teglio', 46.1717, 10.0640, 'Valtellina', 'lombardy', 'sondrio'],
     ['Tirano', 46.2160, 10.1690, 'Valtellina', 'lombardy', 'sondrio'],
     ['Aprica', 46.1540, 10.1500, 'Valtellina', 'lombardy', 'sondrio'],
+    ['Sondalo', 46.3303, 10.3267, 'Bormio – Livigno', 'lombardy', 'sondrio'],
+    ['Valfurva', 46.4630, 10.4110, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Chiesa in Valmalenco', 46.2667, 9.8500, 'Valmalenco', 'lombardy', 'sondrio'],
     ['Bormio', 46.4669, 10.3705, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Valdidentro', 46.4980, 10.2600, 'Bormio – Livigno', 'lombardy', 'sondrio'],

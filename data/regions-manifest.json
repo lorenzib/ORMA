@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T12:27:45.411Z",
+  "generatedAt": "2026-12-08T18:50:30.202Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
-      "trails": "data/regions/dolomites-trails.js?v=ee1b10376d69",
+      "trails": "data/regions/dolomites-trails.js?v=874fd94b7ece",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -611,8 +611,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 45,
-      "trails": "data/regions/lombardy-trails.js?v=0b8042536440",
+      "trailCount": 47,
+      "trails": "data/regions/lombardy-trails.js?v=09380479b7eb",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -658,7 +658,9 @@
         "orobie-baita-camplano-colle-zambla": "data/trail-details/orobie-baita-camplano-colle-zambla.js?v=5a6704bd3ba3",
         "imagna-la-passata-brumano": "data/trail-details/imagna-la-passata-brumano.js?v=6548c7feea93",
         "imagna-roccoli-della-passata-strozza": "data/trail-details/imagna-roccoli-della-passata-strozza.js?v=f3c00febe109",
-        "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489"
+        "cavallina-santa-maria-del-misma-cenate-sopra": "data/trail-details/cavallina-santa-maria-del-misma-cenate-sopra.js?v=b25179170489",
+        "valtellina-val-zebru-baite-campo": "data/trail-details/valtellina-val-zebru-baite-campo.js?v=c4bc0001986e",
+        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=03d69cafcc0e"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1604,6 +1606,8 @@
     "imagna-la-passata-brumano": "lombardy",
     "imagna-roccoli-della-passata-strozza": "lombardy",
     "cavallina-santa-maria-del-misma-cenate-sopra": "lombardy",
+    "valtellina-val-zebru-baite-campo": "lombardy",
+    "valtellina-val-di-rezzalo-san-bernardo": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2696,6 +2700,8 @@
     "cavallina-santa-maria-del-misma-cenate-sopra": "santa-maria-del-misma-sant-ambrogio",
     "pecol-cai-556-rifugio-coldai": "rifugio-coldai-civetta-pecol",
     "misurina-cai-115-rifugio-fonda-savio": "rifugio-fonda-savio-cadini-misurina",
+    "valtellina-val-zebru-baite-campo": "val-zebru-baite-campo-niblogo",
+    "valtellina-val-di-rezzalo-san-bernardo": "val-di-rezzalo-san-bernardo-fontanaccia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3555,6 +3561,8 @@
     "santa-maria-del-misma-sant-ambrogio": "cavallina-santa-maria-del-misma-cenate-sopra",
     "rifugio-coldai-civetta-pecol": "pecol-cai-556-rifugio-coldai",
     "rifugio-fonda-savio-cadini-misurina": "misurina-cai-115-rifugio-fonda-savio",
+    "val-zebru-baite-campo-niblogo": "valtellina-val-zebru-baite-campo",
+    "val-di-rezzalo-san-bernardo-fontanaccia": "valtellina-val-di-rezzalo-san-bernardo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

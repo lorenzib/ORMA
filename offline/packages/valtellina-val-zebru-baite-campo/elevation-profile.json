@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-val-zebru-baite-campo",
+  "distanceKm": 14.4,
+  "ascentM": 394,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1622
+    },
+    {
+      "km": 0.2,
+      "elev": 1604
+    },
+    {
+      "km": 1.1,
+      "elev": 1636
+    },
+    {
+      "km": 2.2,
+      "elev": 1728
+    },
+    {
+      "km": 3.3,
+      "elev": 1792
+    },
+    {
+      "km": 4.4,
+      "elev": 1894
+    },
+    {
+      "km": 5.5,
+      "elev": 1925
+    },
+    {
+      "km": 6.6,
+      "elev": 1955
+    },
+    {
+      "km": 7.2,
+      "elev": 1993
+    },
+    {
+      "km": 7.5,
+      "elev": 1965
+    },
+    {
+      "km": 8.6,
+      "elev": 1935
+    },
+    {
+      "km": 9.7,
+      "elev": 1880
+    },
+    {
+      "km": 10.8,
+      "elev": 1817
+    },
+    {
+      "km": 11.9,
+      "elev": 1705
+    },
+    {
+      "km": 13,
+      "elev": 1649
+    },
+    {
+      "km": 14.1,
+      "elev": 1649
+    },
+    {
+      "km": 14.4,
+      "elev": 1622
+    }
+  ]
+}

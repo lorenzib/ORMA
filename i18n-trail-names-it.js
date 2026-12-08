@@ -721,6 +721,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "valsusa-mompantero-sentier8": "Il Sentier8 a Mompantero",
   "valsusa-villar-dora-gir-dla-seja": "Il Gir d’la Seja intorno alla collina della Seja",
   "valsusa-villar-focchiardo-pian-dell-orso": "Il Pian dell’Orso dall’Alpe Fumavecchia",
+  "valtellina-val-di-rezzalo-san-bernardo": "Val di Rezzalo fino alla piana di San Bernardo",
+  "valtellina-val-zebru-baite-campo": "Val Zebrù fino alle Baite Campo da Niblogo",
   "veneto-anello-del-muccion": "Anello del Mucciòn sopra Valdagno",
   "veneto-archeovia-campetto-cima-marana": "Archeovia dal Campetto a Cima Marana, andata e ritorno",
   "veneto-sentiero-dei-roccoli": "Sentiero dei Roccoli dal Mucciòn",

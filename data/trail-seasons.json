@@ -13193,6 +13193,36 @@
         }
       }
     },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "highPoint": 1921,
+      "recommended": {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/809249743",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "highPoint": 1993,
+      "recommended": {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/809249860",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {
       "highPoint": 1526,
       "snow": {

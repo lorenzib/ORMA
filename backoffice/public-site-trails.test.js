@@ -648,8 +648,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Coldai under the Civetta from Pecol and the
     // Rifugio Fonda Savio in the Cadini di Misurina.
-    expect(catalogue).toHaveLength(857);
-    expect(currentSiteTrails(catalogue)).toHaveLength(855);
+    // Then 859 and 857 with two valley walks in the Stelvio National Park
+    // from Valtellina Outdoor: the Val Zebrù to the Baite Campo and the Val
+    // di Rezzalo to the plain of San Bernardo.
+    expect(catalogue).toHaveLength(859);
+    expect(currentSiteTrails(catalogue)).toHaveLength(857);
   });
 
   test('requires the artwork the public trail page needs',()=>{

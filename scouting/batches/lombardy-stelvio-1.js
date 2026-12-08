@@ -1,0 +1,231 @@
+// Stelvio batch 1, screened 8 December 2026: the second batch from the re-screen of the Valtellina Outdoor pool
+// on Outdooractive (upper valley: Livigno, Valdidentro, Bormio, Valfurva, Sondalo; Livigno batch 1 was the first).
+// These are the first two walks inside the Lombardy sector of the Stelvio National Park that could be read
+// against the park's zoning map (Piano del Parco adopted 2020, Tav. G.2 and G.3): both follow a valley floor in
+// zone C, where the park's Natura 2000 measures (D.g.r. X/5928/2016) do not keep dogs out and ask for a lead.
+// The board publishes both as autumn walks (recommended September to November). Walks in zones A and B follow
+// with the park's seasonal dog window. Funnel, zone readings and holds: shared notes screen-bormio/.
+// The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
+'use strict';
+
+const OA = id => `https://www.outdooractive.com/it/r/${id}`;
+const IMG = 'lombardy-stelvio-1/img/';
+
+const VALTELLINA = {
+  name: 'Valtellina Outdoor',
+  publisher: 'Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by Bormio Marketing)',
+  operator: 'Valtellina Outdoor',
+  authority: 'Valtellina Outdoor',
+  portal: 'Valtellina Outdoor on Outdooractive',
+  tag: 'tourist board',
+  pageLabel: w => `Valtellina Outdoor, “${w.pageName}” (its Outdooractive tour, by Bormio Marketing)`,
+  guideLabel: w => `Valtellina Outdoor, ${w.pageName} (Outdooractive, directions to follow)`,
+  linkLabel: w => `Outdooractive, ${w.pageName} (Valtellina Outdoor)`,
+};
+
+const DOG_QUOTE = '“Nel Sito è vietato introdurre cani nelle zone A e B (definite nel Piano del Parco)”, except, among others, “cani nell’ambito delle aree di fondovalle e, nel periodo dal 15 luglio al 15 settembre, sui sentieri segnalati; i cani devono comunque essere tenuti al guinzaglio”';
+const STELVIO_LINK = { label: 'Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio', url: 'https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf' };
+const AREAS = 'Regione Lombardia map services (Rete Natura 2000 and Aree protette layers, 9 points along the line, checked 8 Dec 2026)';
+const AREAS_LINK = { label: 'Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services', url: 'https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente' };
+const SEASON_NOTE = 'The board publishes this page as an autumn walk and recommends September to November; ORMA keeps the board’s months.';
+
+const walks = [
+  {
+    id: 'valtellina-val-zebru-baite-campo',
+    oa: 809249860,
+    source: VALTELLINA,
+    name: 'Val Zebrù to the Baite Campo from Niblogo',
+    slug: 'val-zebru-baite-campo-niblogo',
+    gloss: 'a long, easy valley walk in the Stelvio National Park, from the car park at Niblogo above Valfurva along the gravel road of the Val Zebrù, through larch woods and past deep side gullies to the huts of Campo at nearly 2,000 m, and back the same way',
+    pageName: 'Foliage autunnale: Val Zebrù',
+    loop: true,
+    shape: 'out-and-back',
+    quote: 'Distanza 14,5 km · Durata 5:05 h · Salita 394 m · Discesa 394 m · Punto più alto 1.993 m · Punto più basso 1.603 m · Media · Andata e ritorno · Periodo consigliato: set–nov · “Il percorso si sviluppa lungo la tranquilla strada sterrata di fondovalle, perfetta per godersi i panorami e la calma della natura incontaminata.”',
+    area: 'Niblogo (Madonna dei Monti) – Ponte di Peceneccia – Val Zebrù – Baite Campo (Valfurva)',
+    km1: 14.5,
+    distance: 14.44,
+    elevation: 394,
+    hours: '5.08',
+    comment: 'Commune: Valfurva (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and its middle part in the ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale (Regione Lombardia map services, 5 of 9 points). On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.2, the line drawn on the rendered sheet) the valley road runs in zone C the whole way, along the north edge of the Tresero – Dosso del Vallon reserve’s zones and not inside them. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: the board counts 361 m of asphalt at Niblogo (2.5%); the rest is the gravel valley road (OSM track); no bigger road. A summer shuttle drives the road to the Baita del Pastore (board). OSM sac_scale: untagged. Board grade Media. The board’s line goes to the Baite Campo and back and its 14.5 km, 394 m and 5:05 h are for the round trip; the drawn line measures 14.44 km. The board says the road goes on to the Baita del Pastore for those who wish: an onward option, not part of the walk. The page is the board’s autumn edition and recommends September to November; the months are the board’s. Photo: larch woods and the limestone walls on the north side of the valley, Commons, geotag 7 m from the line, uploaded August 2015.',
+    routeText: 'Official walk of 14.5 km from the car park at Niblogo up the Val Zebrù to the Baite Campo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (394 m up and down, 5:05 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.',
+    startLabel: 'The car park at Niblogo (about 1,610 m), the hamlet above Madonna dei Monti where the road ends, the published start',
+    guidance: {
+      mode: 'numbered',
+      start: 'Start at the large car park at Niblogo, the hamlet above Madonna dei Monti in Valfurva where the road ends, the start the board publishes.',
+      sequence: 'Go on along the road, which is now gravel, towards the valley. At the Peceneccia bridge keep left: this is the way into the Val Zebrù proper, beside the stream for a short stretch. Follow the gravel road through the thick woods, then past the deep side gullies and over green terraces dotted with huts. The walk ends at the Baite Campo, between 1,950 and 2,000 m, a good place for a rest. Come back the same way to Niblogo.',
+      switches: 'Gravel road from the car park at Niblogo towards the valley; left at the Peceneccia bridge into the Val Zebrù; the valley road through woods, gullies and terraces to the Baite Campo; back the same way.',
+    },
+    routeNumbers: 'The gravel valley road of the Val Zebrù from Niblogo, keeping left at the Peceneccia bridge, to the Baite Campo, as Valtellina Outdoor describes it, and back the same way.',
+    shapeNote: 'There and back the same way: Valtellina Outdoor publishes the walk from Niblogo to the Baite Campo and back, 14.5 km with 394 m up and down, 5:05 h, for the round trip.',
+    elevationText: 'Official round trip: 14.5 km, 394 m up and down, 5:05 h, between 1,603 m and 1,993 m (Valtellina Outdoor, Outdooractive 809249860).',
+    photo: {
+      platform: 'commons',
+      file: '23030 Valfurva, Province of Sondrio, Italy - panoramio (6).jpg',
+      local: 'valtellina-val-zebru-baite-campo.jpg',
+      src: IMG + 'stelvio-val-zebru-woods.jpg',
+      creator: 'Vanderlei Bissiato',
+      licence: 'CC BY-SA 3.0',
+      licenceUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+      date: '11 August 2015',
+      distance: 7,
+      credit: 'Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road',
+      alt: 'A grassy clearing with weathered tree stumps in front of green conifer woods, a stony gully between them and a long wall of pale grey rock under a blue sky with white clouds',
+    },
+    shade: 38,
+    heat: 'moderate',
+    hazards: [
+      'A long walk of 14.5 km: allow the whole day, and in autumn plan to be back with plenty of daylight, as the board advises',
+      'Stretches of the road are rough, and slippery on wet leaves or on ice on cold autumn mornings: wear proper shoes',
+      'In summer a shuttle and service vehicles drive the valley road: keep your dog close',
+      'Deer and other wild animals live here undisturbed: keep your dog on the lead and on the road',
+      'There are no services along the way: carry food, and water for the stretches between the two water points',
+    ],
+    terrainType: 'A gravel valley road with a short asphalt stretch at the start',
+    shadeDesc: 'About four tenths in the larch woods of the lower valley; the upper terraces are open.',
+    terrainDesc: 'One of the wildest valleys of the Stelvio National Park, with steep, rocky sides under summits that often pass 3,400 m: a gravel road climbs gently from 1,600 m through thick woods, past deep gullies and over green terraces with old huts to the Baite Campo at nearly 2,000 m. The board says hoofed animals are easy to meet on the pastures and that the bearded vulture, brought back to the valley, nests here.',
+    waterDesc: 'Two drinking-water points are mapped on the line (OSM): one about 1.4 km from the start and one at the Baite Campo. The stream runs near the road for part of the way.',
+    dogNotes: 'The walk is in the Stelvio National Park, on the valley floor (zone C on the park’s zoning map). The park’s Natura 2000 rules keep dogs out of zones A and B, which this road does not enter, and ask for dogs to be on a lead here too.',
+    tips: 'Start at the car park at Niblogo: 14.5 km there and back with 394 m of climb, about 5 h 05 as the board gives. The board recommends September to November, when the larches turn gold.',
+    desc: 'Up the Val Zebrù in the Stelvio National Park from Niblogo on the gravel valley road, through larch woods to the Baite Campo at nearly 2,000 m, and back the same way: 14.5 km, 394 m of climb, about 5 h 05.',
+    sources: [
+      `Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, sections 4.7 (ZSC IT2040013 Val Zebrù – Gran Zebrù – Monte Confinale) and 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): ${DOG_QUOTE}`,
+      'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.2 zoning map (Bormio – Valdisotto – Valfurva), with the line drawn on the rendered sheet: the Val Zebrù road from Niblogo to the Baite Campo runs in zone C',
+      `${AREAS}: the whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044, and 5 of 9 points are in the ZSC IT2040013; no other nature reserve boundary on the line`,
+      SEASON_NOTE,
+    ],
+    links: [
+      STELVIO_LINK,
+      { label: 'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.2: zoning map Bormio – Valdisotto – Valfurva', url: 'https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.2_Carta-della-Zonizzazione_25000_Bormio-Valdisotto-Valfurva.pdf' },
+      AREAS_LINK,
+    ],
+    season: { months: [9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive, recommended months)', url: OA(809249860), accessedAt: '2026-12-08' } },
+    line: { km: 14.5, ascent: 394, time: '5:05' },
+    itName: 'Val Zebrù fino alle Baite Campo da Niblogo',
+    it: {
+      gloss: 'una lunga e facile camminata di fondovalle nel Parco Nazionale dello Stelvio, dal parcheggio di Niblogo sopra Valfurva lungo la sterrata della Val Zebrù, tra boschi di larici e profondi valloni fino alle Baite Campo a quasi 2.000 m, e ritorno per la stessa via',
+      desc: 'Su per la Val Zebrù nel Parco Nazionale dello Stelvio da Niblogo, sulla sterrata di fondovalle tra i boschi di larici fino alle Baite Campo a quasi 2.000 m, e ritorno per la stessa via: 14,5 km, 394 m di dislivello, circa 5 h 05.',
+      tips: 'Parti dal parcheggio di Niblogo: 14,5 km andata e ritorno con 394 m di dislivello, circa 5 h 05 come indica l’ente. L’ente la consiglia da settembre a novembre, quando i larici si tingono d’oro.',
+      terrainType: 'Una sterrata di fondovalle con un breve tratto asfaltato all’inizio',
+      shadeDesc: 'Circa quattro decimi nei boschi di larici della bassa valle; i terrazzi alti sono aperti.',
+      terrainDesc: 'Una delle valli più selvagge del Parco Nazionale dello Stelvio, con versanti ripidi e rocciosi sotto cime che superano spesso i 3.400 m: una sterrata sale dolcemente dai 1.600 m tra fitti boschi, profondi valloni e terrazzi verdi con vecchie baite fino alle Baite Campo, a quasi 2.000 m. Secondo l’ente è facile incontrare ungulati nei pascoli, e qui nidifica il gipeto, reintrodotto nella valle.',
+      waterDesc: 'Sul percorso sono segnati due punti d’acqua potabile (OSM): uno a circa 1,4 km dalla partenza e uno alle Baite Campo. Il torrente scorre vicino alla strada per una parte del percorso.',
+      dogNotes: 'Il percorso è nel Parco Nazionale dello Stelvio, sul fondovalle (zona C nella carta della zonizzazione del parco). Le misure Natura 2000 del parco vietano i cani nelle zone A e B, dove questa strada non entra, e chiedono il guinzaglio anche qui.',
+      startLabel: 'Il parcheggio di Niblogo (circa 1.610 m), la frazione sopra Madonna dei Monti dove finisce la strada, la partenza ufficiale',
+      alt: 'Una radura erbosa con vecchi ceppi davanti a boschi verdi di conifere, un vallone sassoso nel mezzo e una lunga parete di roccia grigio chiaro sotto un cielo azzurro con nuvole bianche',
+      credit: 'Boschi di larici e le pareti rocciose del versante nord della Val Zebrù, dalla strada di fondovalle',
+      start: 'Parti dall’ampio parcheggio di Niblogo, la frazione sopra Madonna dei Monti in Valfurva dove finisce la strada, la partenza indicata dall’ente.',
+      sequence: 'Prosegui lungo la strada, ora sterrata, verso la valle. Al ponte di Peceneccia tieni la sinistra: è l’ingresso nella Val Zebrù vera e propria, per un breve tratto accanto al torrente. Segui la sterrata tra i fitti boschi, poi lungo i profondi valloni e sui terrazzi verdi punteggiati di baite. La camminata termina alle Baite Campo, tra i 1.950 e i 2.000 m, un buon posto per una sosta. Torna per la stessa via fino a Niblogo.',
+      switches: 'Sterrata dal parcheggio di Niblogo verso la valle; a sinistra al ponte di Peceneccia per entrare in Val Zebrù; la strada di fondovalle tra boschi, valloni e terrazzi fino alle Baite Campo; ritorno per la stessa via.',
+      hazards: [
+        'Una camminata lunga, 14,5 km: metti in conto l’intera giornata e in autunno prevedi il rientro con un buon margine di luce, come consiglia l’ente',
+        'Alcuni tratti della strada hanno il fondo sconnesso e sono scivolosi con le foglie bagnate o con il ghiaccio nelle mattine fredde d’autunno: porta scarpe adatte',
+        'D’estate una navetta e mezzi di servizio percorrono la strada della valle: tieni il cane vicino',
+        'Cervi e altri animali selvatici vivono qui indisturbati: tieni il cane al guinzaglio e sulla strada',
+        'Lungo il percorso non ci sono servizi: porta da mangiare, e acqua per i tratti tra i due punti d’acqua',
+      ],
+    },
+  },
+  {
+    id: 'valtellina-val-di-rezzalo-san-bernardo',
+    oa: 809249743,
+    source: VALTELLINA,
+    name: 'Val di Rezzalo to the plain of San Bernardo',
+    slug: 'val-di-rezzalo-san-bernardo-fontanaccia',
+    gloss: 'a climb into a quiet pasture valley of the Stelvio National Park above Sondalo, from the car park at Fontanaccia above Fumero along the old military mule track beside the Rezzalasco stream, through larch woods and past the huts of Pontela and Le Gande to the wide plain of San Bernardo at 1,850 m, and back the same way',
+    pageName: 'Foliage Autunnale: Val di Rezzalo',
+    loop: true,
+    shape: 'out-and-back',
+    quote: 'Distanza 6,1 km · Durata 2:15 h · Salita 375 m · Discesa 375 m · Punto più alto 1.885 m · Punto più basso 1.510 m · Media · Andata e ritorno · Periodo consigliato: set–nov · “La valle progressivamente si apre e lascia spazio alla sua ampia conca centrale, dove a quota 1.850 metri si trova il pianoro di San Bernardo, dominato dall’omonima chiesetta alpina”',
+    area: 'Fontanaccia (Fumero) – Pontela – Le Gande – piana di San Bernardo (Sondalo)',
+    km1: 6.1,
+    distance: 6.09,
+    elevation: 375,
+    hours: '2.25',
+    comment: 'Commune: Sondalo (no dog rule of its own found online, search of 8 Dec 2026). The whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044 (Regione Lombardia map services, 9 of 9 points); no ZSC on the line. On the park’s zoning map (Piano del Parco adopted 2020, Tav. G.3, read by eye on the rendered sheet) the valley floor of the Val di Rezzalo from Fumero to the plain of San Bernardo is a corridor of zone C between slopes in zone B; the mule track stays on the valley floor. D.g.r. X/5928/2016 keeps dogs out of zones A and B only, and lets them into the valley-floor areas on a lead: lead line, no seasonal window. Roads: none; the board counts 3.2 km of gravel road and 420 m of path (the rest unclassified), and about 60 m of lane at the start. OSM sac_scale: untagged. Board grade Media. The board’s line goes to the plain of San Bernardo and back and its 6.1 km, 375 m and 2:15 h are for the round trip; the drawn line measures 6.09 km. The board says one may turn off to the Rifugio La Baita or go on to Merlo: side and onward options, not part of the walk. Parking at Fontanaccia is paid from 1 March to 31 October (board). The page is the board’s autumn edition and recommends September to November; the months are the board’s. Photo: stone huts beside the cobbled mule track where the valley opens onto the plain, Commons, August 2019, no geotag: it matches the Baite Cascis, which OSM maps 9 m from the line about 150 m before its end.',
+    routeText: 'Official walk of 6.1 km from the car park at Fontanaccia up the Val di Rezzalo to the plain of San Bernardo and back the same way, as Valtellina Outdoor publishes it on Outdooractive (375 m up and down, 2:15 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.',
+    startLabel: 'The pay car park at Fontanaccia (1,510 m), at the end of the asphalt road above Fumero, the published start',
+    guidance: {
+      mode: 'numbered',
+      start: 'Start at the car park at Fontanaccia, at the end of the asphalt road above Fumero (pay parking, at the meter at the start of the hamlet), the start the board publishes.',
+      sequence: 'Take the old mule track of the First World War, which runs beside the Rezzalasco stream and into the conifer woods. Climbing, you pass the huts of Pontela and, farther on, Le Gande. The valley opens little by little into its wide central basin: follow the mule track to the plain of San Bernardo, at about 1,850 m, with its little alpine church and picnic tables. Come back the same way to Fontanaccia.',
+      switches: 'The old mule track from Fontanaccia beside the Rezzalasco stream; up through the woods past Pontela and Le Gande; on to the plain of San Bernardo and its little church; back the same way.',
+    },
+    routeNumbers: 'The old military mule track of the Val di Rezzalo from Fontanaccia, beside the Rezzalasco stream, to the plain of San Bernardo, as Valtellina Outdoor describes it, and back the same way.',
+    shapeNote: 'There and back the same way: Valtellina Outdoor publishes the walk from Fontanaccia to the plain of San Bernardo and back, 6.1 km with 375 m up and down, 2:15 h, for the round trip.',
+    elevationText: 'Official round trip: 6.1 km, 375 m up and down, 2:15 h, between 1,510 m and 1,885 m (Valtellina Outdoor, Outdooractive 809249743).',
+    photo: {
+      platform: 'commons',
+      file: 'Val di Rezzalo - 2019 - Baite.jpg',
+      local: 'valtellina-val-di-rezzalo-san-bernardo.jpg',
+      src: IMG + 'stelvio-val-di-rezzalo-baite.jpg',
+      creator: 'Dispe',
+      licence: 'CC BY-SA 4.0',
+      licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      date: '4 August 2019',
+      distance: 9,
+      credit: 'Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo',
+      alt: 'A cobbled mule track edged by a low dry-stone wall curves towards a group of stone huts on a grassy slope, with a wide flat green valley, larch woods and bare mountains under a deep blue sky',
+    },
+    shade: 46,
+    heat: 'low',
+    hazards: [
+      'The mule track is rough in places and has some steep climbs; it is slippery after rain or with ice on cold autumn mornings, as the board warns',
+      'Cattle graze the valley in summer: keep your dog on a short lead, give the herds a wide berth and close any gate behind you',
+      'The huts along the track are lived in and worked in summer: keep your dog close and respect huts and pastures, as the board asks',
+      'In autumn the temperature drops quickly in the afternoon: plan to be back with plenty of daylight',
+    ],
+    terrainType: 'An old cobbled and gravel mule track',
+    shadeDesc: 'Nearly half in the conifer woods of the lower valley; the upper basin is open pasture.',
+    terrainDesc: 'A side valley of the upper Valtellina inside the Stelvio National Park that the board calls still an authentic valley of summer pastures: an old military mule track climbs from 1,510 m beside the Rezzalasco stream through conifer woods, golden with larches in autumn, past stone huts to the wide green plain of San Bernardo at 1,850 m, with its little alpine church.',
+    waterDesc: 'One drinking-water point is mapped on the line (OSM), about 2.3 km from the start, and the Rezzalasco stream runs beside the track.',
+    dogNotes: 'The walk is in the Stelvio National Park, on the valley floor (zone C on the park’s zoning map). The park’s Natura 2000 rules keep dogs out of zones A and B, on the slopes either side, so stay on the track, and ask for dogs to be on a lead here too.',
+    tips: 'Start at the pay car park at Fontanaccia, above Fumero: 6.1 km there and back with 375 m of climb, about 2 h 15 as the board gives. The board recommends September to November, when the larches turn gold.',
+    desc: 'Into the Val di Rezzalo in the Stelvio National Park from Fontanaccia above Sondalo, up the old mule track beside the stream to the plain of San Bernardo and its little church, and back the same way: 6.1 km, 375 m of climb, about 2 h 15.',
+    sources: [
+      `Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): ${DOG_QUOTE}`,
+      'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020, Tav. G.3 zoning map (Valdisotto – Valfurva – Sondalo – Valcamonica), read by eye on the rendered sheet: the valley floor of the Val di Rezzalo from Fumero to the Malga San Bernardo is a corridor of zone C, with zone B on the slopes either side',
+      `${AREAS}: the whole line is in the Parco Nazionale dello Stelvio and the ZPS IT2040044; no ZSC and no other nature reserve on the line`,
+      SEASON_NOTE,
+    ],
+    links: [
+      STELVIO_LINK,
+      { label: 'Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. G.3: zoning map Sondalo – Valcamonica', url: 'https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.G.3_Carta-della-Zonizzazione_25000_Sondalo-Valcamonica.pdf' },
+      AREAS_LINK,
+    ],
+    season: { months: [9, 10, 11], source: { label: 'Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive, recommended months)', url: OA(809249743), accessedAt: '2026-12-08' } },
+    line: { km: 6.1, ascent: 375, time: '2:15' },
+    itName: 'Val di Rezzalo fino alla piana di San Bernardo',
+    it: {
+      gloss: 'una salita in una tranquilla valle d’alpeggio del Parco Nazionale dello Stelvio sopra Sondalo, dal parcheggio di Fontanaccia sopra Fumero lungo l’antica mulattiera militare accanto al torrente Rezzalasco, tra boschi di larici e oltre le baite di Pontela e Le Gande fino all’ampia piana di San Bernardo a 1.850 m, e ritorno per la stessa via',
+      desc: 'Nella Val di Rezzalo, nel Parco Nazionale dello Stelvio, da Fontanaccia sopra Sondalo: su per l’antica mulattiera accanto al torrente fino alla piana di San Bernardo e alla sua chiesetta, e ritorno per la stessa via: 6,1 km, 375 m di dislivello, circa 2 h 15.',
+      tips: 'Parti dal parcheggio a pagamento di Fontanaccia, sopra Fumero: 6,1 km andata e ritorno con 375 m di dislivello, circa 2 h 15 come indica l’ente. L’ente la consiglia da settembre a novembre, quando i larici si tingono d’oro.',
+      terrainType: 'Un’antica mulattiera acciottolata e sterrata',
+      shadeDesc: 'Quasi metà nei boschi di conifere della bassa valle; la conca alta è pascolo aperto.',
+      terrainDesc: 'Una valle laterale dell’Alta Valtellina dentro il Parco Nazionale dello Stelvio, che l’ente descrive come una valle d’alpeggio ancora autentica: un’antica mulattiera militare sale dai 1.510 m accanto al torrente Rezzalasco tra boschi di conifere, dorati di larici in autunno, oltre baite di pietra fino all’ampia piana verde di San Bernardo a 1.850 m, con la sua chiesetta alpina.',
+      waterDesc: 'Sul percorso è segnato un punto d’acqua potabile (OSM), a circa 2,3 km dalla partenza, e il torrente Rezzalasco scorre accanto alla mulattiera.',
+      dogNotes: 'Il percorso è nel Parco Nazionale dello Stelvio, sul fondovalle (zona C nella carta della zonizzazione del parco). Le misure Natura 2000 del parco vietano i cani nelle zone A e B, sui versanti ai due lati, quindi resta sulla mulattiera, e chiedono il guinzaglio anche qui.',
+      startLabel: 'Il parcheggio a pagamento di Fontanaccia (1.510 m), alla fine della strada asfaltata sopra Fumero, la partenza ufficiale',
+      alt: 'Una mulattiera acciottolata bordata da un basso muretto a secco curva verso un gruppo di baite di pietra su un pendio erboso, con un’ampia valle verde e pianeggiante, boschi di larici e montagne spoglie sotto un cielo blu intenso',
+      credit: 'Baite di pietra accanto alla mulattiera dove la Val di Rezzalo si apre sulla piana di San Bernardo',
+      start: 'Parti dal parcheggio di Fontanaccia, alla fine della strada asfaltata sopra Fumero (sosta a pagamento, al parcometro all’inizio della frazione), la partenza indicata dall’ente.',
+      sequence: 'Imbocca l’antica mulattiera della Prima Guerra Mondiale, che fiancheggia il torrente Rezzalasco e si addentra nel bosco di conifere. Salendo incontri le baite di Pontela e, più avanti, la località Le Gande. La valle si apre a poco a poco nella sua ampia conca centrale: segui la mulattiera fino alla piana di San Bernardo, a circa 1.850 m, con la chiesetta alpina e i tavoli da picnic. Torna per la stessa via fino a Fontanaccia.',
+      switches: 'L’antica mulattiera da Fontanaccia accanto al torrente Rezzalasco; su nel bosco oltre Pontela e Le Gande; avanti fino alla piana di San Bernardo e alla sua chiesetta; ritorno per la stessa via.',
+      hazards: [
+        'La mulattiera ha tratti sconnessi e alcune salite ripide; è scivolosa dopo la pioggia o con il ghiaccio nelle mattine fredde d’autunno, come avverte l’ente',
+        'D’estate le mucche pascolano nella valle: tieni il cane al guinzaglio corto, passa largo dalle mandrie e richiudi i cancelli',
+        'Le baite lungo la mulattiera d’estate sono abitate e lavorate: tieni il cane vicino e rispetta baite e pascoli, come chiede l’ente',
+        'In autunno la temperatura scende in fretta nel pomeriggio: prevedi il rientro con un buon margine di luce',
+      ],
+    },
+  },
+];
+
+for (const walk of walks) walk.page = OA(walk.oa);
+
+module.exports = {
+  batch: 'Stelvio batch 1 (Valtellina Outdoor)',
+  at: '2026-12-08T16:00:00.000Z',
+  source: { ...VALTELLINA, header: () => 'Stelvio batch 1, walks from Valtellina Outdoor on Outdooractive' },
+  countNote: 'with two valley walks in the Stelvio National Park from Valtellina Outdoor: the Val Zebrù to the Baite Campo and the Val di Rezzalo to the plain of San Bernardo.',
+  walks,
+};
