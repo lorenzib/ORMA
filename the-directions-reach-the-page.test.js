@@ -259,8 +259,11 @@ describe('the published pages carry what the record established',()=>{
       const file=path.join(ROOT,'trails',`${slugs[trail.id]}.html`);
       if(!fs.existsSync(file))continue;
       const html=fs.readFileSync(file,'utf8');
-      const shows=html.includes('How to follow this route')||html.includes('Your walk, step by step');
-      if(hasDirections(trail)!==shows)missing.push(`${trail.id}: record ${
+      // The step card may also carry only a written start (data/trail-about.json),
+      // so it counts as directions only one way: a walk with directions shows them.
+      const stepCard=html.includes('Your walk, step by step');
+      const shows=html.includes('How to follow this route')||stepCard;
+      if(hasDirections(trail)?!shows:html.includes('How to follow this route'))missing.push(`${trail.id}: record ${
         hasDirections(trail)?'has':'has no'} directions, page ${shows?'shows':'does not show'} them`);
     }
     expect(missing).toEqual([]);

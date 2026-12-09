@@ -1,20 +1,938 @@
 {
   "note": "The trail page's About card and step-by-step route card (owner's choice, 9 Dec 2026, mock-up option B). Per walk: summary, rows [{icon, care, title, text}], start {place, lines [{label, text}]}, signs {kind board|waymark|landmark, text}, steps. See scripts/trail-about.js. Every sentence also needs its Italian in data/trail-text-it (scripts/trail-text-it.js).",
   "trails": {
+    "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
+      "summary": "A climb from Lake Neves above Lappach, across the dam and up path 26 to the Ponte di Ghiaccio hut (Edelrauthütte) on the pass, with the Zillertal Alps all around. Back the same way.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "1.5 m at most, with a muzzle carried: national rule."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cows grazing",
+          "text": "Round Lake Neves and in the valley in summer: lead on."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Rocky path",
+          "text": "Stony in the upper part below the hut."
+        },
+        {
+          "icon": "peaks",
+          "care": true,
+          "title": "High ground",
+          "text": "Open up to about 2,540 m: turn back if storms build."
+        },
+        {
+          "icon": "water",
+          "title": "Drinking water",
+          "text": "At km 0.5 and at the hut."
+        },
+        {
+          "icon": "heat",
+          "title": "Almost no shade",
+          "text": "Bring sun protection for you both."
+        }
+      ]
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "summary": "A short loop from the centre of Alpbach along the Mühlbach and up to the Thierberg farms and chapel, then back over the meadows, with stations on the village’s history and nature. The board recommends it all year.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Lead or muzzle",
+          "text": "In the village; a short lead on grazed pasture."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Main road",
+          "text": "Short lead for the L46 crossing in the village."
+        },
+        {
+          "icon": "rough-ground",
+          "title": "Slippery when wet",
+          "text": "The board warns the paths are slippery after rain."
+        },
+        {
+          "icon": "shade",
+          "title": "Little shade",
+          "text": "About a third of the walk."
+        }
+      ],
+      "signs": {
+        "kind": "board",
+        "text": "Heimatweg"
+      }
+    },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "summary": "A loop from the walled village of Colmars-les-Alpes through the Porte de Savoie, up to the old Canal de l’Adroit and along it to a viewpoint with two orientation tables, then back down to the village.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "In the village and beside the road on the way back."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Keep close",
+          "text": "About 300 m beside the D908, and one crossing."
+        },
+        {
+          "icon": "steepness",
+          "title": "Steep meadow",
+          "text": "Straight up a meadow, then a series of wooden steps."
+        },
+        {
+          "icon": "shade",
+          "title": "Mostly shaded",
+          "text": "Along the canal; about 63% of the loop."
+        }
+      ],
+      "start": {
+        "place": "Colmars-les-Alpes tourist office",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "In the walled village, on the D908"
+          }
+        ]
+      }
+    },
+    "altogarda-nasce-formaggio-tombea": {
+      "summary": "A short, gentle walk high in the Valvestino, from the old thatched barns and museum of Cima Rest along a track through pastures and beech woods towards Malga Alvezza, where Tombea cheese is made. In summer you can buy it at the malghe.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "1.5 m at most, with a muzzle carried; Natura 2000 site."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cows grazing",
+          "text": "Around the malghe in summer: give the herds room."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Small road",
+          "text": "The first stretch at Cima Rest has some cars."
+        },
+        {
+          "icon": "heat",
+          "title": "Almost no shade",
+          "text": "On a hot day go early and bring water."
+        }
+      ],
+      "start": {
+        "place": "Cima Rest museum car park",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "Museo Etnografico della Valvestino, above Magasa"
+          },
+          {
+            "label": "Parking",
+            "text": "Free"
+          },
+          {
+            "label": "Note",
+            "text": "Signed turn off the road just before Magasa"
+          }
+        ]
+      }
+    },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "summary": "A high loop from Chandolin in the Val d’Anniviers, on the Sierre–Zinal path to the little Lac Noir, over to the Illsee and the Pas de l’Illsee, and back by the Illhorn hut. A summer walk, best once the snow has gone.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "In Chandolin, and near livestock on the alps."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cattle and sheep",
+          "text": "On the alps in summer; let go if cattle threaten."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Narrow path",
+          "text": "About 4.8 km of T2, and a few metres of T3 by the Lac Noir."
+        },
+        {
+          "icon": "drops",
+          "care": true,
+          "title": "Reservoir banks",
+          "text": "Keep your dog off the Illsee’s steep banks."
+        },
+        {
+          "icon": "heat",
+          "title": "No shade",
+          "text": "High and open: carry water, turn back early if a storm comes."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Illhorn hut",
+          "text": "A place for a break near the end."
+        }
+      ]
+    },
+    "aosta-blanchard-lago-blu": {
+      "summary": "Path 7 from the hamlet of Blanchard above Saint-Jacques, up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa, and back the same way. Listed for June to September.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "In Blanchard and near the cows on Plan de Verraz."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cows grazing",
+          "text": "Summer meadows of Plan de Verraz: short lead, away from calves."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Stony path",
+          "text": "About 2 km of T2 above Beau Bois, steep in places: go slowly with older dogs."
+        },
+        {
+          "icon": "heat",
+          "title": "Sunny top",
+          "text": "Open from Plan de Verraz to the lake: start early on warm days."
+        },
+        {
+          "icon": "water",
+          "title": "Drinking fountains",
+          "text": "At the start in Blanchard and on the way up by the Torrent de Verraz."
+        }
+      ],
+      "start": {
+        "place": "Blanchard",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "Above Saint-Jacques, at the head of the Val d’Ayas"
+          },
+          {
+            "label": "Parking",
+            "text": "By the houses in the hamlet"
+          }
+        ]
+      }
+    },
+    "aosta-ru-courtaud": {
+      "summary": "A gentle walk at about 1,900–2,000 m along the Rû Courtaud, a medieval irrigation channel above Antagnod and Champoluc, on a wide path through larch woods and pastures. Back the same way.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "1.5 m at most, with a muzzle carried: national rule."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Keep close",
+          "text": "Out of the open channel, and on the short stretch of road open to vehicles."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Livestock",
+          "text": "The pastures may be grazed in summer."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About 40% of the walk."
+        }
+      ]
+    },
+    "aschau-baernsee-naturerlebnisweg": {
+      "summary": "A short, level walk on the Bärnsee nature trail to the reedy shore of a moor lake near Aschau im Chiemgau, with a boardwalk through the reeds. A winter walk too: the board prepares the path when there is snow.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "The whole walk."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Protected shore",
+          "text": "Stay on the marked path; keep your dog out of the lake and the reeds."
+        },
+        {
+          "icon": "snow",
+          "title": "Winter walk",
+          "text": "Listed November to April; expect ice after a frost."
+        },
+        {
+          "icon": "rough-ground",
+          "title": "Muddy stretch",
+          "text": "A short stretch over the meadow can be muddy."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About half the walk."
+        }
+      ],
+      "start": {
+        "place": "Höhenberg car park",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "By the moor bathing place below the Café Pauli, north of Aschau im Chiemgau"
+          }
+        ]
+      },
+      "signs": {
+        "kind": "board",
+        "text": "Bärnsee nature trail boards"
+      }
+    },
+    "corio-sentiero-del-redio": {
+      "summary": "A loop from Piano Audi through beech woods and old summer pastures with stone huts, past the Colle Matteo viewpoint and the ruins of Alpe Grifun, with wide views over the upper Val Malone. Best from spring to autumn.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "1.5 m at most in public places, with a muzzle carried: national rule."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Stones and steps",
+          "text": "Stony past the old huts; about 130 m of steps near the end."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Hamlet lanes",
+          "text": "Short stretches at Piano Audi: short lead."
+        },
+        {
+          "icon": "water",
+          "title": "Fountain",
+          "text": "By the chapel at the start."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "Over half the walk."
+        }
+      ],
+      "start": {
+        "place": "Cappella della Consolata",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "Piano Audi, Corio"
+          }
+        ]
+      },
+      "signs": {
+        "kind": "board",
+        "text": "Sentiero del Redìo"
+      }
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "summary": "A woodland loop from Nova Levante up to the Jocher farm inn, with a wide view of the Catinaccio and the Latemar, then down through meadows and woods on the Valle path. From spring to late autumn.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Short lead",
+          "text": "1.5 m at most, with a muzzle carried: Nova Levante rule."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Off the meadows",
+          "text": "No dogs on farmed meadows or in playgrounds, including the one at the start."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Village streets",
+          "text": "The first 750 m: short lead for cars."
+        },
+        {
+          "icon": "steepness",
+          "title": "Steady climb",
+          "text": "400 m up in about 3 km: go steadily with older dogs."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cattle",
+          "text": "May graze near the farms in summer: keep close, away from calves."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Jocher farm inn",
+          "text": "The halfway stop."
+        }
+      ],
+      "start": {
+        "place": "Laurin I gondola car park",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "Nova Levante (Welschnofen), on the SS241 from Bolzano"
+          },
+          {
+            "label": "Bus",
+            "text": "Buses from Bolzano stop in the village"
+          }
+        ]
+      }
+    },
+    "engadin-around-lake-st-moritz": {
+      "summary": "A flat walk all the way round Lake St. Moritz on the shore path, with short wooden bridges over the inlets.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "The whole way round."
+        },
+        {
+          "icon": "water",
+          "title": "No water",
+          "text": "None mapped on the shore path: bring some."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Cafés",
+          "text": "In St. Moritz Bad and by the station."
+        }
+      ],
+      "start": {
+        "place": "St. Moritz station",
+        "lines": [
+          {
+            "label": "Train",
+            "text": "The shore path starts right beside the station."
+          }
+        ]
+      },
+      "signs": {
+        "kind": "landmark",
+        "text": "Keep the lake on your right"
+      }
+    },
+    "fvg-anello-casera-vas-monte-buoi": {
+      "summary": "A long forest loop from Frassenetto in the upper Val Degano to the summer pastures of Casera Vas and Casera Monte dei Buoi, among larch, fir and big limestone boulders.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "1.5 m at most, with a muzzle carried: national rule."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Heifers",
+          "text": "At Casera Vas in summer: short lead, and close the fence gaps."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Forestry roads",
+          "text": "Long stretches shared with forestry vehicles."
+        },
+        {
+          "icon": "snow",
+          "care": true,
+          "title": "Summer only",
+          "text": "Avalanches run near Casera Monte dei Buoi in winter."
+        },
+        {
+          "icon": "shade",
+          "title": "Shady",
+          "text": "About 87% of the loop."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Casera Vas",
+          "text": "Can be used as a shelter."
+        }
+      ]
+    },
+    "fvg-mirabila-sentiero-botanico-bila-pec": {
+      "summary": "A short botanical loop from the Rifugio Gilberti, at the top of the Canin cable car, up among boulders and alpine flowers to the Bila Pec saddle, with panels on the flora along the way.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "Always, in the Prealpi Giulie park; 1.5 m at most, with a muzzle carried."
+        },
+        {
+          "icon": "cable-car",
+          "title": "Cable car",
+          "text": "Lead and muzzle, one dog per cabin; €3 ticket for medium and large dogs."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Sharp limestone",
+          "text": "Boulders and karst: check your dog’s paws."
+        },
+        {
+          "icon": "peaks",
+          "care": true,
+          "title": "High and open",
+          "text": "Storms build fast; snow can lie into early summer."
+        },
+        {
+          "icon": "heat",
+          "title": "No shade",
+          "text": "Bring water for your dog."
+        }
+      ],
+      "start": {
+        "place": "Rifugio Gilberti",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "At the top of the Canin cable car from Sella Nevea"
+          },
+          {
+            "label": "Note",
+            "text": "Also reached on foot by CAI path 635"
+          }
+        ]
+      }
+    },
+    "hausham-huberspitz-gindelalm": {
+      "summary": "A loop from Hausham up over the Huberspitz to the Gindelalm pastures, and back past the Hennererhof above the Schliersee. An optional detour to the Gindelalmschneid adds a view. Listed from April to October.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "The whole walk."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Village lanes",
+          "text": "About a third of the walk: short lead for cars."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cattle grazing",
+          "text": "Alm pastures in summer: short lead; if cows threaten, let go and move away."
+        },
+        {
+          "icon": "steepness",
+          "title": "Steep path",
+          "text": "Short but steep up to the Café Huberalm."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "Over half the walk."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Inns",
+          "text": "Café Huberalm, the Huberspitz inn and the Hennererhof."
+        }
+      ]
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "summary": "From the church of Châtillon-sur-Cluses down through woods and apple orchards to the edge of Cluses, with views of the Bargy, the Môle and the Arve valley, then back up the same way. Best in spring and autumn.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "On the lane, and at the end by the main road in Cluses."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Busy road",
+          "text": "The walk turns back at the Avenue de Châtillon: short lead before the end."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Quiet lane",
+          "text": "About 1.3 km on the Route de la Côte: keep close for the odd car."
+        },
+        {
+          "icon": "steepness",
+          "title": "Climb back",
+          "text": "The way back is the climb."
+        },
+        {
+          "icon": "heat",
+          "title": "Hot days",
+          "text": "Some shade only: go early in summer."
+        }
+      ],
+      "signs": {
+        "kind": "board",
+        "text": "Wooden signpost to Cluses"
+      }
+    },
+    "hautes-alpes-lac-du-crachet": {
+      "summary": "Up the Crachet torrent from the hamlet of La Chalp above Crévoux, out of the larches into high pasture, to a small, shallow lake in a cirque at about 2,250 m. Go in July: the lake often dries out by August in hot summers.",
+      "rows": [
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Guard dogs",
+          "text": "Sheep with patous in summer: keep close and go round the flock."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Stony path",
+          "text": "Steep, stony T2 path, about 3 km each way: watch its footing."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Torrent",
+          "text": "Keep your dog out of the current."
+        },
+        {
+          "icon": "water",
+          "title": "No water",
+          "text": "Bring all your dog needs."
+        },
+        {
+          "icon": "heat",
+          "title": "Little shade",
+          "text": "Above the larches: start early on hot days."
+        }
+      ],
+      "signs": {
+        "kind": "board",
+        "text": "Lac du Crachet"
+      }
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "summary": "A loop from Schwanden above Lake Thun, up through the Cheerwald to the Blueme and its 16 m lookout tower over the Bernese Alps, and back across the pastures. The forest road makes an easier return.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "On pastures with grazing cows, sheep or goats: Bern law."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cows grazing",
+          "text": "Tschingelallmi and the pastures round Schwanden in summer."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Barbecue places",
+          "text": "Busy at weekends: keep close by the fires and the tower."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About 63% of the loop."
+        }
+      ],
+      "signs": {
+        "kind": "board",
+        "text": "Blueme"
+      }
+    },
+    "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
+      "summary": "A loop from the Segrino lake up to the Monte Scioscia viewpoint over the Segrino and Pusiano lakes, down to Canzo and back through the woods by Proserpio.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Short lead",
+          "text": "1.5 m at most and a muzzle carried, in all five communes."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Protected lake",
+          "text": "Segrino Natura 2000 site: stay on the paths, out of the reed beds."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Tricky descent",
+          "text": "Steep passages towards Canzo: skip it after heavy rain."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Roads",
+          "text": "Village roads in Canzo and Proserpio, and a provincial road crossing."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "Over half the walk."
+        }
+      ]
+    },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "summary": "A loop in the Beigua park above Arenzano on waymarked paths, over Passo Gua to the Lago della Tina, a deep pool below a waterfall, then back through the woods past the Cianelli hut. Low enough for winter too.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "Everywhere in the Beigua park, all year."
+        },
+        {
+          "icon": "drops",
+          "care": true,
+          "title": "Deep pools",
+          "text": "At the lake: keep your dog out of the water and off the slabs."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Rocky path",
+          "text": "About 6 km of T2 with rock slabs; slippery after heavy rain."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Road",
+          "text": "First and last 100 m on Via Pecorara: keep close."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About 60% of the walk."
+        }
+      ]
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "summary": "A long walk from the Beigua village of Piampaludo across the high plateau and along the Alta Via dei Monti Liguri ridge to the top of Monte Rama, and back the same way. Go on a clear day for the view to the sea.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "Everywhere in the Beigua park, all year."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Lanes and road",
+          "text": "About 2 km each way on lanes open to cars, and one road crossing."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Stony path",
+          "text": "About 7 km of T2 in all: watch your dog’s paws."
+        },
+        {
+          "icon": "peaks",
+          "care": true,
+          "title": "Open ridge",
+          "text": "Turn back in thunderstorms, strong wind or mist."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About half the walk."
+        }
+      ]
+    },
+    "malcesine-faigo-san-michele": {
+      "summary": "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, then down the Sentiero della Salute and the Val di Goa. Good all year.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "The whole walk; no dogs in play areas."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Stay on paths",
+          "text": "The upper loop is in the Monte Baldo Natura 2000 site."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Roads",
+          "text": "About 240 m on the Via Gardesana, and Via Panoramica crossings."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Grazing animals",
+          "text": "Possible at Faigo and the Prai: keep close, give them room."
+        },
+        {
+          "icon": "steepness",
+          "title": "Steep climbs",
+          "text": "Concrete and cobbles above Malcesine, then a short T2 path."
+        },
+        {
+          "icon": "heat",
+          "title": "Hot olive groves",
+          "text": "In summer, start early."
+        }
+      ],
+      "start": {
+        "place": "Malcesine tourist office",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "On Via Gardesana, in the centre"
+          },
+          {
+            "label": "Parking",
+            "text": "Campogrande, Piazza Statuto, Paina or Ex Colonie Milano"
+          },
+          {
+            "label": "Note",
+            "text": "Piazza Statuto is closed on Saturday mornings for the market"
+          }
+        ]
+      }
+    },
+    "meran-facile-escursione-da-verano-ad-avelengo": {
+      "summary": "An easy forest-road walk on the Tschögglberg plateau, from Vöran past the Bruggen pond to Hafling through larch woods. One way: bus 225 links Hafling and Meran.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Short lead",
+          "text": "1.5 m at most, with a muzzle carried, the whole way."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Off the fields",
+          "text": "Farmed meadows beside the road are closed to dogs in Vöran."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Shared road",
+          "text": "Farm and forestry vehicles, and the Hafling road at the end."
+        },
+        {
+          "icon": "water",
+          "title": "Water",
+          "text": "Near the Bruggen pond."
+        },
+        {
+          "icon": "shade",
+          "title": "Shady",
+          "text": "Almost all the way."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Inns",
+          "text": "Leadner Alm and the Waldbichl inn, near the Bruggen pond."
+        }
+      ]
+    },
+    "osm-15321049": {
+      "summary": "The Squirrels’ Path, from Séez down to the Isère and round its left bank: over the Pont des Chèvres, along the river to the Pont de Longefoy, past the Repaire des Écureuils and the Plan de la Tine, then back up to the village.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "Séez municipal order on animals."
+        },
+        {
+          "icon": "rough-ground",
+          "care": true,
+          "title": "Scree",
+          "text": "Cross it carefully on the Plan de la Tine track; watch for snakes."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "High river",
+          "text": "The anglers’ path floods: if the Isère is high, keep to the forest track."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Roads and bikes",
+          "text": "A street with no pavement, a road crossing and 380 m of cycle path."
+        },
+        {
+          "icon": "water",
+          "title": "No water",
+          "text": "None on the loop: fill up at the fountains in Séez."
+        },
+        {
+          "icon": "shade",
+          "title": "Shady",
+          "text": "About two thirds of the walk."
+        }
+      ],
+      "start": {
+        "place": "Séez tourist office",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "Centre of the village, on the Val d’Isère road"
+          },
+          {
+            "label": "Parking",
+            "text": "Parking des Pénitents, also a start"
+          }
+        ]
+      }
+    },
     "osm-16322228": {
       "summary": "An easy hour round a former peat bog at the foot of the Bauges: woods and marsh, with panels on the birds. Flat and short, good for older dogs and puppies.",
       "rows": [
-        { "icon": "lead", "title": "On a lead", "text": "Challes-les-Eaux rule on roads and in its parks." },
-        { "icon": "dog", "care": true, "title": "Keep close", "text": "One crossing of the D1006 (70 km/h) and 900 m shared with a cycle path." },
-        { "icon": "water", "title": "No water", "text": "Bring some on warm days." },
-        { "icon": "shade", "title": "Some shade", "text": "About 40% of the loop." },
-        { "icon": "paws", "title": "Dog parks", "text": "Two fenced dog parks by the lake at the start." }
+        {
+          "icon": "lead",
+          "title": "On a lead",
+          "text": "Challes-les-Eaux rule on roads and in its parks."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Keep close",
+          "text": "One crossing of the D1006 (70 km/h) and 900 m shared with a cycle path."
+        },
+        {
+          "icon": "water",
+          "title": "No water",
+          "text": "Bring some on warm days."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "About 40% of the loop."
+        },
+        {
+          "icon": "paws",
+          "title": "Dog parks",
+          "text": "Two fenced dog parks by the lake at the start."
+        }
       ],
       "start": {
         "place": "Plan d’eau car park",
         "lines": [
-          { "label": "Where", "text": "Avenue de Chambéry, Challes-les-Eaux, by the leisure lake" },
-          { "label": "Bus", "text": "Lines 2 and 3, stop Plan d’Eau" }
+          {
+            "label": "Where",
+            "text": "Avenue de Chambéry, Challes-les-Eaux, by the leisure lake"
+          },
+          {
+            "label": "Bus",
+            "text": "Lines 2 and 3, stop Plan d’Eau"
+          }
         ]
       },
       "steps": [
@@ -23,39 +941,214 @@
         "The loop brings you back to the same car park."
       ]
     },
+    "osm-6529356": {
+      "summary": "A long loop near Brunico on the Anton Schwingshackl Weg, from the OpenStreetMap hiking network.",
+      "rows": [
+        {
+          "icon": "steepness",
+          "title": "Long climb",
+          "text": "Over 1,000 m of ascent on the loop."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Welschellner Alm",
+          "text": "A mountain hut on the route map."
+        }
+      ],
+      "start": {
+        "place": "Onach - Onies bus stop",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "A short walk from the stop to the route"
+          }
+        ]
+      }
+    },
+    "osttirol-waldpfad-lavant": {
+      "summary": "A short forest round from Wacht in Lavant to the viewing platform at the Frauenbach waterfall under the Hochstadel, and back along the stream past the carved wooden animals of the nature trail.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Lead and muzzle",
+          "text": "Lead the whole walk, with a muzzle carried."
+        },
+        {
+          "icon": "dog-rules",
+          "care": true,
+          "title": "Check opening",
+          "text": "Military training area: ask the Osttirol tourist office before you go."
+        },
+        {
+          "icon": "drops",
+          "care": true,
+          "title": "Waterfall path",
+          "text": "Narrower, with a few steps; can be icy in winter: keep close."
+        },
+        {
+          "icon": "shade",
+          "title": "Shady",
+          "text": "About 85% of the walk."
+        }
+      ]
+    },
     "santa-maddalena": {
       "summary": "An easy village loop past old farms up to the church of St. Magdalena, and back across the meadows below the Odle peaks.",
       "rows": [
-        { "icon": "lead", "title": "Short lead", "text": "1.5 m at most, the whole way. Not on the meadows or in the churchyard." },
-        { "icon": "heat", "title": "Little shade", "text": "Much of it on tarmac: skip hot afternoons." }
+        {
+          "icon": "lead",
+          "title": "Short lead",
+          "text": "1.5 m at most, the whole way. Not on the meadows or in the churchyard."
+        },
+        {
+          "icon": "heat",
+          "title": "Little shade",
+          "text": "Much of it on tarmac: skip hot afternoons."
+        }
       ],
       "start": {
         "place": "Bergerplatz",
         "lines": [
-          { "label": "Where", "text": "The main square of St. Magdalena, Villnöss" }
+          {
+            "label": "Where",
+            "text": "The main square of St. Magdalena, Villnöss"
+          }
         ]
       },
-      "signs": { "kind": "board", "text": "Rundweg St. Magdalena" },
+      "signs": {
+        "kind": "board",
+        "text": "Rundweg St. Magdalena"
+      },
       "steps": [
         "From Bergerplatz, follow the “Rundweg St. Magdalena” signs past the Fallerhof and Kaserotthof farms up to the church.",
         "From the church, take the road to the Bühlerhof.",
         "Turn left onto the Sunnseitenweg and walk back across the meadows to Bergerplatz."
       ]
     },
-    "engadin-around-lake-st-moritz": {
-      "summary": "A flat walk all the way round Lake St. Moritz on the shore path, with short wooden bridges over the inlets.",
+    "trecime-bagni-di-san-candido": {
+      "summary": "A short forest walk from Innichen up to the ruins of the old spa at Wildbad Innichen, on the edge of the Drei Zinnen nature park. Back the same way.",
       "rows": [
-        { "icon": "lead", "title": "On a lead", "text": "The whole way round." },
-        { "icon": "water", "title": "No water", "text": "None mapped on the shore path: bring some." },
-        { "icon": "rifugio", "title": "Cafés", "text": "In St. Moritz Bad and by the station." }
+        {
+          "icon": "lead",
+          "title": "Short lead",
+          "text": "1.5 m at most, with a muzzle carried; always on a lead in the nature park."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Off the meadows",
+          "text": "Farmed meadows are closed to dogs in the growing season."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Bikes and traffic",
+          "text": "A cycle path first, then a forest road with forestry traffic."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Fenced ruins",
+          "text": "Keep out of the fenced spa area."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "Over half the walk."
+        }
+      ],
+      "signs": {
+        "kind": "board",
+        "text": "Wildbad Innichen"
+      }
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "summary": "A climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra to the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way.",
+      "rows": [
+        {
+          "icon": "lead",
+          "title": "Lead and muzzle",
+          "text": "Park rule: lead of 1.5 m at most, muzzle carried."
+        },
+        {
+          "icon": "dog-rules",
+          "title": "Listed trail",
+          "text": "Dogs may use only the park’s listed trails; this is one."
+        },
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Cattle and sheep",
+          "text": "Summer pastures: short lead past them."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Stream ford",
+          "text": "Past the Piano del Praiet, no footbridge: high after rain or snowmelt."
+        },
+        {
+          "icon": "heat",
+          "title": "Almost no shade",
+          "text": "Start early on summer days, with plenty of water."
+        }
       ],
       "start": {
-        "place": "St. Moritz station",
+        "place": "San Giacomo di Entracque",
         "lines": [
-          { "label": "Train", "text": "The shore path starts right beside the station." }
+          {
+            "label": "Where",
+            "text": "Just past the park’s hikers’ refuge, where the road turns to dirt"
+          },
+          {
+            "label": "Parking",
+            "text": "Paid in summer"
+          }
         ]
       },
-      "signs": { "kind": "landmark", "text": "Keep the lake on your right" }
+      "signs": {
+        "kind": "landmark",
+        "text": "Stay on the dirt road up the Vallone della Barra"
+      }
+    },
+    "veneto-sentiero-dei-roccoli": {
+      "summary": "A short, easy loop from the little Mucciòn church along the ridge between the Agno and Leogra valleys, past the sites of old bird-catching roccoli, with views to the Pasubio. Try it at dawn or sunset for the view over the plain.",
+      "rows": [
+        {
+          "icon": "livestock",
+          "care": true,
+          "title": "Grazing animals",
+          "text": "Ridge meadows: keep your dog close."
+        },
+        {
+          "icon": "dog",
+          "care": true,
+          "title": "Parked cars",
+          "text": "Short lead on the lane by the church at the start."
+        },
+        {
+          "icon": "shade",
+          "title": "Some shade",
+          "text": "Over half the walk."
+        },
+        {
+          "icon": "rifugio",
+          "title": "Trattoria",
+          "text": "Trattoria Chiesetta del Muccion, by the start."
+        }
+      ],
+      "start": {
+        "place": "Chiesetta del Mucciòn",
+        "lines": [
+          {
+            "label": "Where",
+            "text": "The little church on the pass above Monte Magrè"
+          }
+        ]
+      },
+      "signs": {
+        "kind": "board",
+        "text": "Anello ecoturistico Piccole Dolomiti"
+      }
     }
   }
 }

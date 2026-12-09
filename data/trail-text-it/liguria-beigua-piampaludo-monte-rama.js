@@ -13,5 +13,16 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Piampaludo, a village of Sassello on the Beigua plateau, the start the park publishes.": "Parti da Piampaludo, borgo di Sassello sull’altopiano del Beigua, la partenza indicata dal parco.",
   "Follow the park’s yellow cross waymarks (path 633) along the village lanes past the Buschiazzi houses and the sports ground, cross the Urbe–Piampaludo road and keep on the quiet lane, then take the path past Moja del Gattun across the plateau. Join the Alta Via dei Monti Liguri at Prato Ferretto and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama. Come back the same way.": "Segui i segnavia del parco a croce gialla (sentiero 633) lungo le stradine del paese oltre le case Buschiazzi e il campo sportivo, attraversa la strada Urbe–Piampaludo e prosegui sulla stradina tranquilla, poi prendi il sentiero oltre Moja del Gattun attraverso l’altopiano. Raggiungi l’Alta Via dei Monti Liguri a Prato Ferretto e segui il sentiero di crinale oltre Cima Fontanaccia fino alla vetta del Monte Rama. Torna per la stessa via.",
   "Village lanes from Piampaludo past Buschiazzi; across the Urbe–Piampaludo road and along the quiet lane; path 633 past Moja del Gattun across the plateau; the Alta Via at Prato Ferretto; ridge path past Cima Fontanaccia to Monte Rama; back the same way.": "Stradine di paese da Piampaludo oltre Buschiazzi; attraversamento della strada Urbe–Piampaludo e stradina tranquilla; sentiero 633 oltre Moja del Gattun attraverso l’altopiano; l’Alta Via a Prato Ferretto; sentiero di crinale oltre Cima Fontanaccia fino al Monte Rama; ritorno per la stessa via.",
+  "A long walk from the Beigua village of Piampaludo across the high plateau and along the Alta Via dei Monti Liguri ridge to the top of Monte Rama, and back the same way. Go on a clear day for the view to the sea.": "Una lunga camminata da Piampaludo, paese del Beigua, attraverso l’altopiano e lungo il crinale dell’Alta Via dei Monti Liguri fino alla cima del Monte Rama; si torna per la stessa via. Scegli una giornata limpida per la vista sul mare.",
+  "On a lead": "Al guinzaglio",
+  "Lanes and road": "Stradine e strada",
+  "Stony path": "Sentiero sassoso",
+  "Open ridge": "Crinale scoperto",
+  "Some shade": "Un po’ d’ombra",
+  "Everywhere in the Beigua park, all year.": "Ovunque nel parco del Beigua, tutto l’anno.",
+  "About 2 km each way on lanes open to cars, and one road crossing.": "Circa 2 km per senso su stradine aperte alle auto e un attraversamento.",
+  "About 7 km of T2 in all: watch your dog’s paws.": "Circa 7 km di T2 in tutto: attento alle zampe del cane.",
+  "Turn back in thunderstorms, strong wind or mist.": "Torna indietro con temporali, vento forte o nebbia.",
+  "About half the walk.": "Circa metà della passeggiata.",
   "A river of grey stones across the ridge meadows near Monte Rama, on the walk": "Un fiume di pietre grigie tra i prati del crinale vicino al Monte Rama, lungo il percorso"
 });
