@@ -1116,7 +1116,13 @@ body{background:#EFECE2;}
 .tp-sign{display:inline-block;font-weight:800;font-size:14px;}
 .tp-sign--board{padding:6px 26px 6px 12px;border-radius:3px 0 0 3px;background:#F6CF6B;color:#2A2A1C;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}
 .tp-sign--waymark,.tp-sign--landmark{padding:6px 12px;border-radius:10px;background:#EAF3F6;color:#2E4034;}
-.tp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;font-size:15px;}
+.tp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;}
+.tp-signs-gap p{margin:0;flex:1 1 240px;}
+.tp-signs-ask{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1.5px solid #B9C0B6;border-radius:10px;background:#fff;color:#2E4034;font:700 14px/1.2 'Inter',sans-serif;cursor:pointer;}
+.tp-signs-ask .orma-icon,.tp-fix .orma-icon{width:18px;height:18px;flex:none;}
+.tp-signs-ask:focus-visible,.tp-fix button:focus-visible{outline:3px solid #F6CF6B;outline-offset:2px;}
+.tp-fix{display:flex;align-items:center;gap:8px;margin:16px 0 0;padding-top:12px;border-top:1px solid #ECEAE0;color:#56665A;font-size:14px;}
+.tp-fix button{padding:6px 2px;border:0;background:none;color:#2E4034;font:700 14px/1.2 'Inter',sans-serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;cursor:pointer;}
 @media (max-width:600px){.tp-start{flex-direction:column;gap:10px;}}
 .td2-when p{margin:6px 0;font-size:14px;line-height:1.5;color:#2E4034;}
 .td2-when .sp-src{font-size:12.5px;color:#657369;}
