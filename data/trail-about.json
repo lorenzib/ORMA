@@ -1,0 +1,61 @@
+{
+  "note": "The trail page's About card and step-by-step route card (owner's choice, 9 Dec 2026, mock-up option B). Per walk: summary, rows [{icon, care, title, text}], start {place, lines [{label, text}]}, signs {kind board|waymark|landmark, text}, steps. See scripts/trail-about.js. Every sentence also needs its Italian in data/trail-text-it (scripts/trail-text-it.js).",
+  "trails": {
+    "osm-16322228": {
+      "summary": "An easy hour round a former peat bog at the foot of the Bauges: woods and marsh, with panels on the birds. Flat and short, good for older dogs and puppies.",
+      "rows": [
+        { "icon": "lead", "title": "On a lead", "text": "Challes-les-Eaux rule on roads and in its parks." },
+        { "icon": "dog", "care": true, "title": "Keep close", "text": "One crossing of the D1006 (70 km/h) and 900 m shared with a cycle path." },
+        { "icon": "water", "title": "No water", "text": "Bring some on warm days." },
+        { "icon": "shade", "title": "Some shade", "text": "About 40% of the loop." },
+        { "icon": "paws", "title": "Dog parks", "text": "Two fenced dog parks by the lake at the start." }
+      ],
+      "start": {
+        "place": "Plan d’eau car park",
+        "lines": [
+          { "label": "Where", "text": "Avenue de Chambéry, Challes-les-Eaux, by the leisure lake" },
+          { "label": "Bus", "text": "Lines 2 and 3, stop Plan d’Eau" }
+        ]
+      },
+      "steps": [
+        "From the car park, follow the line on the map: it is one loop with no turn-offs to other routes.",
+        "You cross the D1006 once: shorten the lead and cross together.",
+        "The loop brings you back to the same car park."
+      ]
+    },
+    "santa-maddalena": {
+      "summary": "An easy village loop past old farms up to the church of St. Magdalena, and back across the meadows below the Odle peaks.",
+      "rows": [
+        { "icon": "lead", "title": "Short lead", "text": "1.5 m at most, the whole way. Not on the meadows or in the churchyard." },
+        { "icon": "heat", "title": "Little shade", "text": "Much of it on tarmac: skip hot afternoons." }
+      ],
+      "start": {
+        "place": "Bergerplatz",
+        "lines": [
+          { "label": "Where", "text": "The main square of St. Magdalena, Villnöss" }
+        ]
+      },
+      "signs": { "kind": "board", "text": "Rundweg St. Magdalena" },
+      "steps": [
+        "From Bergerplatz, follow the “Rundweg St. Magdalena” signs past the Fallerhof and Kaserotthof farms up to the church.",
+        "From the church, take the road to the Bühlerhof.",
+        "Turn left onto the Sunnseitenweg and walk back across the meadows to Bergerplatz."
+      ]
+    },
+    "engadin-around-lake-st-moritz": {
+      "summary": "A flat walk all the way round Lake St. Moritz on the shore path, with short wooden bridges over the inlets.",
+      "rows": [
+        { "icon": "lead", "title": "On a lead", "text": "The whole way round." },
+        { "icon": "water", "title": "No water", "text": "None mapped on the shore path: bring some." },
+        { "icon": "rifugio", "title": "Cafés", "text": "In St. Moritz Bad and by the station." }
+      ],
+      "start": {
+        "place": "St. Moritz station",
+        "lines": [
+          { "label": "Train", "text": "The shore path starts right beside the station." }
+        ]
+      },
+      "signs": { "kind": "landmark", "text": "Keep the lake on your right" }
+    }
+  }
+}

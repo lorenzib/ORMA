@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:15:06.047Z",
+  "generatedAt": "2026-12-09T23:00:38.257Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
-      "trails": "data/regions/dolomites-trails.js?v=237055a9a741",
+      "trails": "data/regions/dolomites-trails.js?v=23c4f14e1b0d",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
-        "santa-maddalena": "data/trail-details/santa-maddalena.js?v=7b0b5a07444a",
+        "santa-maddalena": "data/trail-details/santa-maddalena.js?v=fb97bbcd767e",
         "tre-cime": "data/trail-details/tre-cime.js?v=7c24b0951cf6",
         "cadini": "data/trail-details/cadini.js?v=da5d27b3b0e2",
         "prato-piazza": "data/trail-details/prato-piazza.js?v=e2f35cfc1046",
@@ -497,7 +497,7 @@
     },
     "savoy": {
       "trailCount": 69,
-      "trails": "data/regions/savoy-trails.js?v=88e9c54fa6f2",
+      "trails": "data/regions/savoy-trails.js?v=a4a85cb66b6e",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -509,7 +509,7 @@
         "osm-18055492": "data/trail-details/osm-18055492.js?v=a0a304f049db",
         "osm-14864704": "data/trail-details/osm-14864704.js?v=c150b252b183",
         "osm-14095296": "data/trail-details/osm-14095296.js?v=53cbd2464f10",
-        "osm-16322228": "data/trail-details/osm-16322228.js?v=c38b51c3798e",
+        "osm-16322228": "data/trail-details/osm-16322228.js?v=a04691bf4e31",
         "osm-16363583": "data/trail-details/osm-16363583.js?v=f3c07576d766",
         "osm-16395076": "data/trail-details/osm-16395076.js?v=0a163b6c69ae",
         "osm-19153189": "data/trail-details/osm-19153189.js?v=15f94271f2fa",
@@ -919,9 +919,9 @@
     },
     "switzerland": {
       "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=a0b9a78d689b",
+      "trails": "data/regions/switzerland-trails.js?v=7dee59ee6203",
       "details": {
-        "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=f1c0157382d1",
+        "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=bda69be54c26",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=e63e4ac4e25b",
         "engadin-diavolezza-sass-queder": "data/trail-details/engadin-diavolezza-sass-queder.js?v=4e0d6c1f5786",
         "engadin-morteratsch-glacier-route": "data/trail-details/engadin-morteratsch-glacier-route.js?v=d72eca9f08a5",
