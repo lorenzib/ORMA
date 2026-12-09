@@ -140,7 +140,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(compare).toContain("const dogParam = params.get('dog') || (deviceDogProfile() ? 'custom' : 'medium');");
     expect(compare).toContain("if(dog === 'custom') return deviceDogProfile() || profiles.medium;");
     expect(compare).toContain('dog:dogParam,');
-    expect(read('compare.html')).toContain('compare-page.js?v=20261207-1');
+    expect(read('compare.html')).toContain('compare-page.js?v=20261208-1');
   });
 
   test('the collections map colours for the device dog when nobody is signed in', () => {
