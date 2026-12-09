@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:25:57.421Z",
+  "generatedAt": "2026-12-09T23:11:37.659Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
-      "trails": "data/regions/dolomites-trails.js?v=23c4f14e1b0d",
+      "trails": "data/regions/dolomites-trails.js?v=f1396ba72bc7",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -35,7 +35,7 @@
         "osm-6404633": "data/trail-details/osm-6404633.js?v=5722a32a6c09",
         "osm-6404634": "data/trail-details/osm-6404634.js?v=51b4a1d2f69a",
         "osm-6410700": "data/trail-details/osm-6410700.js?v=9c62ccaef263",
-        "osm-6529356": "data/trail-details/osm-6529356.js?v=e978c176ece3",
+        "osm-6529356": "data/trail-details/osm-6529356.js?v=42b76dc8b24f",
         "osm-6823031": "data/trail-details/osm-6823031.js?v=99a8f5600e86",
         "osm-7045225": "data/trail-details/osm-7045225.js?v=fe5b14942036",
         "osm-7388748": "data/trail-details/osm-7388748.js?v=86bd02ae7371",
@@ -206,7 +206,7 @@
         "trecime-dobbiaco-lago-di-dobbiaco": "data/trail-details/trecime-dobbiaco-lago-di-dobbiaco.js?v=83e0a9685ab8",
         "trecime-sentiero-gustav-mahler": "data/trail-details/trecime-sentiero-gustav-mahler.js?v=ca7ce6880371",
         "trecime-san-candido-costa-dei-nosellari-dobbiaco": "data/trail-details/trecime-san-candido-costa-dei-nosellari-dobbiaco.js?v=32b9a9a94438",
-        "trecime-bagni-di-san-candido": "data/trail-details/trecime-bagni-di-san-candido.js?v=9a99c1fb5136",
+        "trecime-bagni-di-san-candido": "data/trail-details/trecime-bagni-di-san-candido.js?v=eeb07b5d578b",
         "trecime-circolare-maistatt": "data/trail-details/trecime-circolare-maistatt.js?v=a4691e7c2b9b",
         "trecime-villabassa-mooskirche": "data/trail-details/trecime-villabassa-mooskirche.js?v=9c740c0be450",
         "trecime-lago-di-braies-malga-foresta": "data/trail-details/trecime-lago-di-braies-malga-foresta.js?v=2e55928f0690",
@@ -314,10 +314,10 @@
         "brixen-escursione-al-rifugio-bressanone": "data/trail-details/brixen-escursione-al-rifugio-bressanone.js?v=c8c9059b71df",
         "ahrntal-sentiero-panoramico-cadipietra": "data/trail-details/ahrntal-sentiero-panoramico-cadipietra.js?v=7656ff7713bb",
         "ahrntal-sentiero-del-conte-cadipietra": "data/trail-details/ahrntal-sentiero-del-conte-cadipietra.js?v=6ec51578962b",
-        "ahrntal-escursione-rifugio-ponte-di-ghiaccio": "data/trail-details/ahrntal-escursione-rifugio-ponte-di-ghiaccio.js?v=97dd591e1750",
+        "ahrntal-escursione-rifugio-ponte-di-ghiaccio": "data/trail-details/ahrntal-escursione-rifugio-ponte-di-ghiaccio.js?v=40696f64d912",
         "meran-sentiero-della-roggia-brandis-a-lana": "data/trail-details/meran-sentiero-della-roggia-brandis-a-lana.js?v=384749942d8e",
         "meran-da-oberkirn-a-verdins-passando-per-prenn-e-talle-di-sotto": "data/trail-details/meran-da-oberkirn-a-verdins-passando-per-prenn-e-talle-di-sotto.js?v=b2e7c5a0e6f5",
-        "meran-facile-escursione-da-verano-ad-avelengo": "data/trail-details/meran-facile-escursione-da-verano-ad-avelengo.js?v=31b7156b954e",
+        "meran-facile-escursione-da-verano-ad-avelengo": "data/trail-details/meran-facile-escursione-da-verano-ad-avelengo.js?v=a2c7e5e247e8",
         "meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg": "data/trail-details/meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg.js?v=a730808d1440",
         "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole": "data/trail-details/meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole.js?v=962b507f97ab",
         "meran-escursione-sentiero-del-sole-a-stulles": "data/trail-details/meran-escursione-sentiero-del-sole-a-stulles.js?v=94f06e20cf0b",
@@ -455,7 +455,7 @@
         "winter-carezza-baita-haeusler-sam": "data/trail-details/winter-carezza-baita-haeusler-sam.js?v=a0f6bf6a9295",
         "eggental-lago-di-carezza-baita-haeusler-sam": "data/trail-details/eggental-lago-di-carezza-baita-haeusler-sam.js?v=2e21e98044dd",
         "eggental-lago-di-carezza-anello-lungo": "data/trail-details/eggental-lago-di-carezza-anello-lungo.js?v=daa41cc21c8e",
-        "eggental-nova-levante-anello-maso-jocher": "data/trail-details/eggental-nova-levante-anello-maso-jocher.js?v=7c444777900d",
+        "eggental-nova-levante-anello-maso-jocher": "data/trail-details/eggental-nova-levante-anello-maso-jocher.js?v=8484bb4c82f1",
         "eggental-frommer-alm-piazza-walther": "data/trail-details/eggental-frommer-alm-piazza-walther.js?v=6bdaaf19b84d",
         "peio-fontanino-malga-palu": "data/trail-details/peio-fontanino-malga-palu.js?v=c4323c21c0e6",
         "paganella-giro-lago-di-andalo": "data/trail-details/paganella-giro-lago-di-andalo.js?v=8c651a34385f",
@@ -497,7 +497,7 @@
     },
     "savoy": {
       "trailCount": 69,
-      "trails": "data/regions/savoy-trails.js?v=a4a85cb66b6e",
+      "trails": "data/regions/savoy-trails.js?v=64aa93d1ca6c",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -535,7 +535,7 @@
         "osm-14381584": "data/trail-details/osm-14381584.js?v=53dc0718eea0",
         "osm-14381788": "data/trail-details/osm-14381788.js?v=014cf82d8ab2",
         "osm-14381930": "data/trail-details/osm-14381930.js?v=3a6be0641330",
-        "osm-15321049": "data/trail-details/osm-15321049.js?v=cfbee8b30c22",
+        "osm-15321049": "data/trail-details/osm-15321049.js?v=5fcb4e708874",
         "osm-15321786": "data/trail-details/osm-15321786.js?v=14954a0fa433",
         "osm-15535697": "data/trail-details/osm-15535697.js?v=228e8b504e71",
         "osm-16180587": "data/trail-details/osm-16180587.js?v=a0fe65ce132d",
@@ -567,7 +567,7 @@
         "haute-savoie-lac-d-armancette": "data/trail-details/haute-savoie-lac-d-armancette.js?v=48bc67267a6a",
         "haute-savoie-plateau-des-pres-par-la-balme": "data/trail-details/haute-savoie-plateau-des-pres-par-la-balme.js?v=8462c9acf20c",
         "haute-savoie-sentier-de-lornaz-verchaix": "data/trail-details/haute-savoie-sentier-de-lornaz-verchaix.js?v=d547c195c86c",
-        "haut-giffre-chatillon-sur-cluses-to-cluses": "data/trail-details/haut-giffre-chatillon-sur-cluses-to-cluses.js?v=1d8d7b519db5"
+        "haut-giffre-chatillon-sur-cluses-to-cluses": "data/trail-details/haut-giffre-chatillon-sur-cluses-to-cluses.js?v=8dbb6c0c6289"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -576,7 +576,7 @@
     },
     "frenchalps": {
       "trailCount": 27,
-      "trails": "data/regions/frenchalps-trails.js?v=501dcb4f1dec",
+      "trails": "data/regions/frenchalps-trails.js?v=88d13c282f22",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=56deaa28c0d4",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=0020f4265d05",
@@ -587,7 +587,7 @@
         "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=3a66b714cc3b",
         "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=73f9eb95683c",
         "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=ab05aa9b9dd8",
-        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=63b465692b46",
+        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=09ee615f9254",
         "hautes-alpes-balcons-de-rambaud": "data/trail-details/hautes-alpes-balcons-de-rambaud.js?v=b82c7bbd0f54",
         "hautes-alpes-tour-du-bois": "data/trail-details/hautes-alpes-tour-du-bois.js?v=8ee33eeac4c4",
         "hautes-alpes-hameaux-de-vallouise": "data/trail-details/hautes-alpes-hameaux-de-vallouise.js?v=ba74dd0b21d1",
@@ -603,7 +603,7 @@
         "alpes-de-haute-provence-sentier-de-la-rochaille": "data/trail-details/alpes-de-haute-provence-sentier-de-la-rochaille.js?v=0f3eac2df9bb",
         "alpes-de-haute-provence-les-metairies": "data/trail-details/alpes-de-haute-provence-les-metairies.js?v=8f7a293f9090",
         "alpes-de-haute-provence-les-vistes-fouillouse": "data/trail-details/alpes-de-haute-provence-les-vistes-fouillouse.js?v=357835be32e7",
-        "alpes-de-haute-provence-canal-de-l-adroit-colmars": "data/trail-details/alpes-de-haute-provence-canal-de-l-adroit-colmars.js?v=afa84d986417",
+        "alpes-de-haute-provence-canal-de-l-adroit-colmars": "data/trail-details/alpes-de-haute-provence-canal-de-l-adroit-colmars.js?v=19bfd02e9f6b",
         "alpes-maritimes-col-d-anelle": "data/trail-details/alpes-maritimes-col-d-anelle.js?v=bc61a5f16e27"
       },
       "water": "data/regions/frenchalps-water.geojson",
@@ -613,7 +613,7 @@
     },
     "lombardy": {
       "trailCount": 51,
-      "trails": "data/regions/lombardy-trails.js?v=3b7a1c2264d4",
+      "trails": "data/regions/lombardy-trails.js?v=712b99261416",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=2c8620b8ab01",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=c20049c44540",
@@ -621,7 +621,7 @@
         "lario-eupilio-tra-segrino-e-cornizzolo": "data/trail-details/lario-eupilio-tra-segrino-e-cornizzolo.js?v=793c8148a7df",
         "lario-il-sentiero-del-viandante": "data/trail-details/lario-il-sentiero-del-viandante.js?v=b815d13a379a",
         "lario-caslino-sullacqua": "data/trail-details/lario-caslino-sullacqua.js?v=abe408ef5228",
-        "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": "data/trail-details/lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza.js?v=8993f6964055",
+        "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": "data/trail-details/lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza.js?v=39070f5f0bd9",
         "bormio-da-arnoga-al-rifugio-federico": "data/trail-details/bormio-da-arnoga-al-rifugio-federico.js?v=4eeba0858123",
         "valtellina-rifugi-porro-e-ventina": "data/trail-details/valtellina-rifugi-porro-e-ventina.js?v=0206a70d7930",
         "valtellina-passo-di-campagneda": "data/trail-details/valtellina-passo-di-campagneda.js?v=766bc41114c9",
@@ -634,7 +634,7 @@
         "iseo-colmi": "data/trail-details/iseo-colmi.js?v=a8019c98ebdc",
         "altogarda-santuario-montecastello": "data/trail-details/altogarda-santuario-montecastello.js?v=1ad0e40159f4",
         "altogarda-valle-cartiere": "data/trail-details/altogarda-valle-cartiere.js?v=c8a26a5d003d",
-        "altogarda-nasce-formaggio-tombea": "data/trail-details/altogarda-nasce-formaggio-tombea.js?v=62ecfc29b28f",
+        "altogarda-nasce-formaggio-tombea": "data/trail-details/altogarda-nasce-formaggio-tombea.js?v=04ed254958aa",
         "iseo-riva-di-solto": "data/trail-details/iseo-riva-di-solto.js?v=ea60a01c723f",
         "iseo-piramidi-zone": "data/trail-details/iseo-piramidi-zone.js?v=3596bdfc5e22",
         "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=a0d065183987",
@@ -674,7 +674,7 @@
     },
     "friuli": {
       "trailCount": 19,
-      "trails": "data/regions/friuli-trails.js?v=573a921a11c2",
+      "trails": "data/regions/friuli-trails.js?v=2ba82ec49c3e",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=96d4412ddceb",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=5b86b64b75c5",
@@ -690,9 +690,9 @@
         "fvg-salita-casera-canin": "data/trail-details/fvg-salita-casera-canin.js?v=5e1558307622",
         "fvg-anello-malga-confin-ungarina": "data/trail-details/fvg-anello-malga-confin-ungarina.js?v=652d97e1d688",
         "fvg-monte-talm-da-piani-di-vas": "data/trail-details/fvg-monte-talm-da-piani-di-vas.js?v=7cbc2b7c7135",
-        "fvg-anello-casera-vas-monte-buoi": "data/trail-details/fvg-anello-casera-vas-monte-buoi.js?v=b1aa99c72686",
+        "fvg-anello-casera-vas-monte-buoi": "data/trail-details/fvg-anello-casera-vas-monte-buoi.js?v=9ff861f44091",
         "fvg-monte-rest-da-passo-rest": "data/trail-details/fvg-monte-rest-da-passo-rest.js?v=807e62ca3250",
-        "fvg-mirabila-sentiero-botanico-bila-pec": "data/trail-details/fvg-mirabila-sentiero-botanico-bila-pec.js?v=8f2b7b2be7c7",
+        "fvg-mirabila-sentiero-botanico-bila-pec": "data/trail-details/fvg-mirabila-sentiero-botanico-bila-pec.js?v=922b23247467",
         "fvg-sappada-rifugio-siera-longrone": "data/trail-details/fvg-sappada-rifugio-siera-longrone.js?v=3dae1713b4cb",
         "gemona-piana-silans-scluses": "data/trail-details/gemona-piana-silans-scluses.js?v=0884291f43f0"
       },
@@ -703,16 +703,16 @@
     },
     "aosta": {
       "trailCount": 8,
-      "trails": "data/regions/aosta-trails.js?v=5883e7188df5",
+      "trails": "data/regions/aosta-trails.js?v=d316f2e0364e",
       "details": {
-        "aosta-ru-courtaud": "data/trail-details/aosta-ru-courtaud.js?v=102d0e572cac",
+        "aosta-ru-courtaud": "data/trail-details/aosta-ru-courtaud.js?v=df77ef32dcb6",
         "aosta-champoluc-cascata-mascognaz": "data/trail-details/aosta-champoluc-cascata-mascognaz.js?v=18305e2b5ca2",
         "aosta-periasc-antagnod": "data/trail-details/aosta-periasc-antagnod.js?v=ebed6a3a9bd2",
         "aosta-sentiero-della-regina": "data/trail-details/aosta-sentiero-della-regina.js?v=b1c83817fdbf",
         "aosta-strada-lombarda": "data/trail-details/aosta-strada-lombarda.js?v=f321db99dc6f",
         "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": "data/trail-details/aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande.js?v=6be13f3d3c71",
         "aosta-place-moulin-prarayer": "data/trail-details/aosta-place-moulin-prarayer.js?v=6f2e2e4e2588",
-        "aosta-blanchard-lago-blu": "data/trail-details/aosta-blanchard-lago-blu.js?v=59d4f43bec9a"
+        "aosta-blanchard-lago-blu": "data/trail-details/aosta-blanchard-lago-blu.js?v=0a590ae72d87"
       },
       "water": "data/regions/aosta-water.geojson",
       "hutsBars": "data/regions/aosta-huts-bars.geojson",
@@ -721,7 +721,7 @@
     },
     "piedmont": {
       "trailCount": 53,
-      "trails": "data/regions/piedmont-trails.js?v=a2cefce99138",
+      "trails": "data/regions/piedmont-trails.js?v=21ca4e0f96ec",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=8810cfb8133f",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0afdfd7249c0",
@@ -744,7 +744,7 @@
         "valsusa-giaglione-forte-santa-chiara": "data/trail-details/valsusa-giaglione-forte-santa-chiara.js?v=6e7ca3991013",
         "settimo-vittone-pergole-castagneti": "data/trail-details/settimo-vittone-pergole-castagneti.js?v=b2fbfada3f0d",
         "valchiusella-cima-bossola": "data/trail-details/valchiusella-cima-bossola.js?v=92694979e449",
-        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=8d9044dd2af0",
+        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=1854710bcc41",
         "lugnacco-antica-val-di-chy": "data/trail-details/lugnacco-antica-val-di-chy.js?v=3554c7f1eb7c",
         "valchiusella-alice-laghi": "data/trail-details/valchiusella-alice-laghi.js?v=a055a7623be6",
         "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d416d65dcc23",
@@ -759,7 +759,7 @@
         "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=7bc8803f0fdc",
         "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=59c6165ec5e5",
         "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=1f9819c9d3d9",
-        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=9f1ef4f40b27",
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=7b2a848c412d",
         "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=24dbefaf4741",
         "piedmont-san-mauro-superga": "data/trail-details/piedmont-san-mauro-superga.js?v=fff4b2097346",
         "piedmont-tino-aime-gravere-losa": "data/trail-details/piedmont-tino-aime-gravere-losa.js?v=665736025b61",
@@ -784,15 +784,15 @@
     },
     "veneto": {
       "trailCount": 7,
-      "trails": "data/regions/veneto-trails.js?v=ae2ac5f6da35",
+      "trails": "data/regions/veneto-trails.js?v=0eb69e700af6",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=7287be2129bd",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=4a4c84e53650",
         "veneto-sentiero-forte-enna": "data/trail-details/veneto-sentiero-forte-enna.js?v=7829baa3e4b5",
-        "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=07543d6298c5",
+        "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=1c53cf4a0880",
         "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=a02f0f879f32",
         "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=c515eb7dd26e",
-        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=8e0db17d5f53"
+        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=2d7a0d81527e"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -801,14 +801,14 @@
     },
     "liguria": {
       "trailCount": 17,
-      "trails": "data/regions/liguria-trails.js?v=d93b3f251127",
+      "trails": "data/regions/liguria-trails.js?v=eab93a7d1e8b",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=5d5f01a32bf7",
-        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=fe8c6f55ae88",
+        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=18dfd5365e2c",
         "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=7686414ca623",
         "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=bf7cb8c41a4b",
         "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=9f80d9576a17",
-        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=a8882a6843cf",
+        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=daffabb6d2a9",
         "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=3558944e14fd",
         "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=87ec7b0a28cf",
         "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=b666e4f69ec5",
@@ -827,8 +827,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 65,
-      "trails": "data/regions/tyrol-trails.js?v=db79ae0513f3",
+      "trailCount": 62,
+      "trails": "data/regions/tyrol-trails.js?v=056124ba214e",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -865,7 +865,7 @@
         "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=a1494e8b6f7c",
         "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=bde0ce2bb418",
         "antholz-vogelgrand-passo-stalle": "data/trail-details/antholz-vogelgrand-passo-stalle.js?v=d823306e6338",
-        "alpbachtal-alpbacher-heimatweg": "data/trail-details/alpbachtal-alpbacher-heimatweg.js?v=9d85b7697d95",
+        "alpbachtal-alpbacher-heimatweg": "data/trail-details/alpbachtal-alpbacher-heimatweg.js?v=d1629b975993",
         "alpbachtal-kultour-burgenweg": "data/trail-details/alpbachtal-kultour-burgenweg.js?v=abe20c0b681f",
         "nassfeld-ruine-khuenburg": "data/trail-details/nassfeld-ruine-khuenburg.js?v=bf662c1cc849",
         "seefeld-wanderung-entlang-dem-achweg": "data/trail-details/seefeld-wanderung-entlang-dem-achweg.js?v=247634190767",
@@ -887,7 +887,7 @@
         "heiligenblut-haritzersteig-bricciuskapelle": "data/trail-details/heiligenblut-haritzersteig-bricciuskapelle.js?v=d20cc9e13c54",
         "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe8b90d2470",
         "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=75a1db915745",
-        "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=c02eea5e3c56",
+        "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=ed2d86b2a570",
         "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9",
         "oetztal-stallwiesalm-winter": "data/trail-details/oetztal-stallwiesalm-winter.js?v=f10565499bb4",
         "oetztal-schoenwieshuette-obergurgl": "data/trail-details/oetztal-schoenwieshuette-obergurgl.js?v=19ebb9524538",
@@ -903,15 +903,15 @@
     },
     "bavaria": {
       "trailCount": 9,
-      "trails": "data/regions/bavaria-trails.js?v=7b0ab046fe73",
+      "trails": "data/regions/bavaria-trails.js?v=ee4a16d7a298",
       "details": {
         "winter-kreuth-schwarzentenn": "data/trail-details/winter-kreuth-schwarzentenn.js?v=d24e9505a74f",
         "spitzingsee-barrierefreier-wanderweg": "data/trail-details/spitzingsee-barrierefreier-wanderweg.js?v=2dfb3fe4c5ee",
-        "hausham-huberspitz-gindelalm": "data/trail-details/hausham-huberspitz-gindelalm.js?v=9d0d58db4956",
+        "hausham-huberspitz-gindelalm": "data/trail-details/hausham-huberspitz-gindelalm.js?v=136605e10710",
         "bayrischzell-bayrischzeller-hoehenweg": "data/trail-details/bayrischzell-bayrischzeller-hoehenweg.js?v=3b398a4aa5ce",
         "tegernsee-baumgartenschneid": "data/trail-details/tegernsee-baumgartenschneid.js?v=6e724a24bd05",
         "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=3ffb9e8435d6",
-        "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=f36fb5232a0b",
+        "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=8b0bc69834ad",
         "aschau-bankerlweg": "data/trail-details/aschau-bankerlweg.js?v=5e8549411f2e",
         "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=9f40ae0956b7"
       },
@@ -922,7 +922,7 @@
     },
     "switzerland": {
       "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=7dee59ee6203",
+      "trails": "data/regions/switzerland-trails.js?v=3eb553d1b1c1",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=bda69be54c26",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=e63e4ac4e25b",
@@ -980,12 +980,12 @@
         "dents-du-midi-champoussin-frachette": "data/trail-details/dents-du-midi-champoussin-frachette.js?v=46e12cc5fddd",
         "viamala-lueschersee-glaspass": "data/trail-details/viamala-lueschersee-glaspass.js?v=b337fa066621",
         "sierre-miege-bisse-neuf-venthone": "data/trail-details/sierre-miege-bisse-neuf-venthone.js?v=a34ec80f3371",
-        "interlaken-schwanden-blueme-loop": "data/trail-details/interlaken-schwanden-blueme-loop.js?v=03627b75b510",
+        "interlaken-schwanden-blueme-loop": "data/trail-details/interlaken-schwanden-blueme-loop.js?v=76097921b2f3",
         "interlaken-axalp-woodcarvers-trail": "data/trail-details/interlaken-axalp-woodcarvers-trail.js?v=2aa119f98063",
         "heidiland-wangs-pfarrer-kuenzle": "data/trail-details/heidiland-wangs-pfarrer-kuenzle.js?v=50618cf0c71b",
         "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=0de145f626e0",
         "anniviers-st-luc-chandolin-sentier-historique": "data/trail-details/anniviers-st-luc-chandolin-sentier-historique.js?v=ae0f9c1fb1a5",
-        "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=c26420076c54",
+        "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=4227a32f0154",
         "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=0b9ab7846dd4"
       },
       "water": "data/regions/switzerland-water.geojson",

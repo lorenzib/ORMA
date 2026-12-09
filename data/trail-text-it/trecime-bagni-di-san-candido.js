@@ -17,6 +17,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From the Haunold lift valley station in Innichen, take the cycle path towards Sexten.": "Dalla stazione a valle dell'impianto Haunold a Innichen prendi la pista ciclabile verso Sexten.",
   "Turn right where it is signed “Wildbad Innichen” (Bagni di San Candido) and follow the way through woods and meadows to the old spa.": "Gira a destra dove è segnalato “Wildbad Innichen” (Bagni di San Candido) e segui il percorso tra boschi e prati fino al vecchio stabilimento termale.",
   "The board’s optional extension along the forest road to the Haunold hut is not part of this walk.": "L'estensione facoltativa proposta dalla scheda ufficiale lungo la strada forestale fino alla baita Haunold non fa parte di questa passeggiata.",
+  "A short forest walk from Innichen up to the ruins of the old spa at Wildbad Innichen, on the edge of the Drei Zinnen nature park. Back the same way.": "Una breve passeggiata nel bosco da San Candido fino ai ruderi dei vecchi bagni di Wildbad Innichen, al margine del parco naturale Tre Cime. Si torna per la stessa via.",
+  "Short lead": "Guinzaglio corto",
+  "Off the meadows": "Fuori dai prati",
+  "Bikes and traffic": "Bici e mezzi",
+  "Fenced ruins": "Ruderi recintati",
+  "Some shade": "Un po’ d’ombra",
+  "1.5 m at most, with a muzzle carried; always on a lead in the nature park.": "Al massimo 1,5 m, con la museruola al seguito; sempre al guinzaglio nel parco naturale.",
+  "Farmed meadows are closed to dogs in the growing season.": "Nella stagione di crescita i prati coltivati sono vietati ai cani.",
+  "A cycle path first, then a forest road with forestry traffic.": "Prima una pista ciclabile, poi una strada forestale con mezzi forestali.",
+  "Keep out of the fenced spa area.": "Resta fuori dall’area recintata dei bagni.",
+  "Over half the walk.": "Più di metà della passeggiata.",
+  "Wildbad Innichen": "Wildbad Innichen",
   "Drinking fountain": "Fontanella",
   "The old spa at Wildbad Innichen in July": "Le vecchie terme di Wildbad Innichen a luglio"
 });

@@ -14,6 +14,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Lake Neves (Neves-Stausee) above Lappach, which you can reach by car, the board’s start.": "Parti dal lago di Neves (Neves-Stausee) sopra Lappach, raggiungibile in auto, la partenza indicata dalla scheda ufficiale.",
   "Cross the dam and follow path 26 along the lake and up the valley. The path climbs steadily to the Ponte di Ghiaccio hut (Edelrauthütte) on the pass at about 2,540 m, around two and a half hours from the lake.": "Attraversa la diga e segui il sentiero 26 lungo il lago e su per la valle. Il sentiero sale con costanza fino al rifugio Ponte di Ghiaccio (Edelrauthütte) sul passo, a circa 2.540 m, a circa due ore e mezza dal lago.",
   "None: after the dam stay on path 26 all the way to the hut.": "Nessuno: dopo la diga resta sul sentiero 26 fino al rifugio.",
+  "A climb from Lake Neves above Lappach, across the dam and up path 26 to the Ponte di Ghiaccio hut (Edelrauthütte) on the pass, with the Zillertal Alps all around. Back the same way.": "Una salita dal lago di Neves sopra Lappago: si attraversa la diga e si sale sul sentiero 26 fino al rifugio Ponte di Ghiaccio (Edelrauthütte) sul passo, circondati dalle Alpi della Zillertal. Si torna per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Cows grazing": "Mucche al pascolo",
+  "Rocky path": "Sentiero roccioso",
+  "High ground": "In quota",
   "Drinking water": "Acqua potabile",
+  "Almost no shade": "Quasi niente ombra",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "Round Lake Neves and in the valley in summer: lead on.": "Intorno al lago di Neves e nella valle in estate: guinzaglio.",
+  "Stony in the upper part below the hut.": "Sassoso nella parte alta, sotto il rifugio.",
+  "Open up to about 2,540 m: turn back if storms build.": "Scoperto fino a circa 2.540 m: torna indietro se si preparano temporali.",
+  "At km 0.5 and at the hut.": "Al km 0,5 e al rifugio.",
+  "Bring sun protection for you both.": "Porta protezione dal sole per tutti e due.",
   "The path above Lake Neves": "Il sentiero sopra il Lago di Neves"
 });

@@ -20,5 +20,16 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi": "Il sentiero 122 (C2 rosso) per I Ruggi e oltre il Ponte dei Ruggi",
   "The track past Cianella and the Cianelli hut to Passo Gua": "La strada sterrata oltre Cianella e il rifugio Cianelli fino al Passo Gua",
   "Path 119 back down to Agueta": "Il sentiero 119 in discesa fino ad Agueta",
+  "A loop in the Beigua park above Arenzano on waymarked paths, over Passo Gua to the Lago della Tina, a deep pool below a waterfall, then back through the woods past the Cianelli hut. Low enough for winter too.": "Un anello nel parco del Beigua sopra Arenzano su sentieri segnati, oltre il Passo Gua fino al Lago della Tina, una pozza profonda sotto una cascata, poi ritorno nel bosco passando dal rifugio Cianelli. Abbastanza basso da andare bene anche d’inverno.",
+  "On a lead": "Al guinzaglio",
+  "Deep pools": "Pozze profonde",
+  "Rocky path": "Sentiero roccioso",
+  "Road": "Strada",
+  "Some shade": "Un po’ d’ombra",
+  "Everywhere in the Beigua park, all year.": "Ovunque nel parco del Beigua, tutto l’anno.",
+  "At the lake: keep your dog out of the water and off the slabs.": "Al lago: tieni il cane fuori dall’acqua e lontano dalle placche.",
+  "About 6 km of T2 with rock slabs; slippery after heavy rain.": "Circa 6 km di T2 con placche di roccia; scivoloso dopo forti piogge.",
+  "First and last 100 m on Via Pecorara: keep close.": "Primi e ultimi 100 m su Via Pecorara: tienilo vicino.",
+  "About 60% of the walk.": "Circa il 60% della passeggiata.",
   "The waterfall and pool of the Lago della Tina, in January": "La cascata e la pozza del Lago della Tina, a gennaio"
 });
