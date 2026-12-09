@@ -5575,58 +5575,6 @@
         "onTheWalk": true
       }
     },
-    "osm-12121548": {
-      "checkedAt": "2026-11-09T04:32:49.936Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "La Tour-en-Maurienne",
-            "osmArea": 3608927926
-          },
-          {
-            "name": "Montvernier",
-            "osmArea": 3600129360
-          }
-        ],
-        "samples": 14,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 11.44
-      },
-      "photo": {
-        "status": "located",
-        "geotag": {
-          "lat": 45.342388,
-          "lng": 6.345053
-        },
-        "from": "wikimedia-commons",
-        "metresFromLine": 11,
-        "onTheWalk": true
-      }
-    },
     "osm-12121798": {
       "checkedAt": "2026-11-09T04:32:49.936Z",
       "communes": {
@@ -7354,52 +7302,6 @@
       "line": {
         "status": "no-published-distance",
         "lineKm": 4.72
-      },
-      "photo": {
-        "status": "no-location",
-        "from": "wikimedia-commons"
-      }
-    },
-    "osm-14058492": {
-      "checkedAt": "2026-11-09T04:32:49.936Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Vahrn - Varna",
-            "names": {
-              "it": "Varna",
-              "de": "Vahrn"
-            },
-            "osmArea": 3600047307
-          }
-        ],
-        "samples": 5,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 2.35
       },
       "photo": {
         "status": "no-location",

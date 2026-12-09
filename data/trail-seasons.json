@@ -6837,20 +6837,6 @@
         "highPoint": 1269
       }
     },
-    "osm-12121548": {
-      "highPoint": 1788,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1788
-      }
-    },
     "osm-12121798": {
       "highPoint": 781,
       "snow": {
@@ -7306,18 +7292,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 938
-      }
-    },
-    "osm-14058492": {
-      "highPoint": 689,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 689
       }
     },
     "osm-14058632": {

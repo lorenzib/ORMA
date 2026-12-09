@@ -58,18 +58,6 @@
       ]
     },
     {
-      "id": "osm-12121548",
-      "name": "B02 - Le tour de l'Armélaz",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-12121798",
       "name": "EN02 - Le terroir de Serpolière",
       "needs": [

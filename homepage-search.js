@@ -694,7 +694,7 @@
   // the page is used. An idea with none of these falls back to its
   // best-matching walk's photograph.
   var IDEA_COVERS = {
-    'below-snow': ['osm-14058492', 'osm-15791408', 'osm-11774783', 'osm-12150790'],
+    'below-snow': ['osm-15791408', 'osm-11774783', 'osm-12150790'],
     lakes: ['paganella-giro-del-lago-di-molveno', 'cembra-lago-santo', 'osm-12363235', 'lago-carezza', 'osm-19974724'],
     u5: ['osm-2179746', 'osm-11774783', 'osm-12150790', 'osm-3202880'],
     soft: ['paganella-andalo-tana-ermellino', 'osm-12150790', 'osm-11774783', 'cembra-lago-lases-buse-giaz'],
