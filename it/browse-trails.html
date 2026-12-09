@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261208-3">
+<link rel="stylesheet" href="/styles.css?v=20261208-4">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -269,9 +269,6 @@
   #trailCountHeading{margin:0;}
   .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
   .browse-dogline .orma-icon{width:26px;height:26px;}
-  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
-  .browse-dogline a:hover{text-decoration:underline;}
-  .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
   /* The bar, its divider, the map and the list keep the same left and
      right edges as the title row (5 Dec: they used to bleed into the
@@ -417,11 +414,12 @@
   </div>
 </div>
 
-<!-- Title row: the page name and, on the same line, whose dog the scores
-     are for. Guests get the way to add theirs; members never see that link. -->
+<!-- Title row: the page name and, for a member, whose dog the scores are
+     for. A guest gets the site's "Add your dog" banner under the top bar
+     instead (owner, 8 Dec 2026), so this line stays hidden for them. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Sentieri</h1>
-  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" hidden><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -1580,15 +1578,10 @@
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
   window.addEventListener('DOMContentLoaded', () => {
-    // Guest bar mirrors the homepage: members never see it.
-    const guestBar = document.getElementById('browseGuestBar');
-    function syncGuestBar(){
-      let authed = false;
-      try { authed = !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){}
-      if(guestBar) guestBar.hidden = authed;
+    // Signed in or not, as the top bar knows it: the dog line is for members.
+    function signedIn(){
+      try { return !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){ return false; }
     }
-    syncGuestBar();
-    window.addEventListener('dolopaws-auth-changed', syncGuestBar);
 
     const list = document.getElementById('simpleTrailsList');
     if(!list || typeof trails === 'undefined') return;
@@ -2376,20 +2369,13 @@
     function syncFiltersChip(){
       renderChipMenus();
       const dogLine = document.getElementById('browseDogLineText');
-      const addDog = document.getElementById('browseAddDog');
-      const named = guestDog();
       const dogLineRow = document.getElementById('browseDogLine');
-      // A guest who named their dog gets the site's "Save {name}'s profile"
-      // banner instead of a size line (owner, 7 Dec 2026): the heading
-      // already says whose walks these are.
-      if(dogLineRow) dogLineRow.hidden = !!named;
-      if(named){
-        if(dogLine) dogLine.textContent = '';
-      } else {
-        if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
-        // Back to this view, filters and all, once the dog is added.
-        if(addDog){ addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget()); addDog.textContent = bt('hp.guest.addDog', 'Add your dog'); }
-      }
+      // A guest gets the site's banner under the top bar: "Add your dog", or
+      // "Save {name}'s profile" once they have named one (owner, 7 and 8 Dec
+      // 2026). The line beside the title is the member's.
+      const member = signedIn();
+      if(dogLineRow) dogLineRow.hidden = !member;
+      if(dogLine) dogLine.textContent = member ? bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() }) : '';
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -3001,6 +2987,8 @@
     }
     window.addEventListener('dolopaws-auth-ready', loadSavedTrails, { once:true });
     window.addEventListener('dolopaws-auth-changed', loadSavedTrails);
+    // The member's dog line follows the account as the top bar learns of it.
+    window.addEventListener('dolopaws-profile-summary-changed', syncFiltersChip);
     renderPage('replace');
     // Arriving with a search in the address ("See all for alassio", a shared
     // link): fetch the towns and the Italian names now rather than on a key.
