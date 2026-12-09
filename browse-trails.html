@@ -1547,7 +1547,7 @@
 <script src="scoring-conditions.js?v=1"></script>
 <script src="route-return.js?v=20261201-10"></script>
 <script src="scoring.js?v=20260815-4"></script>
-<script type="module" src="firebase-init.js?v=20261107-1"></script>
+<script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
@@ -1988,9 +1988,8 @@
     function activeDogProfile(){
       const profiles = {
         medium: { name:'Medium dog', fitness:'moderate', conditions:[], weightBand:'15-20' },
-        rufus: { name:'Rufus', fitness:'moderate', conditions:['heat'], weightBand:'30-40' },
-        bella: { name:'Bella', fitness:'low', conditions:[], weightBand:'5-10' },
-        milo: { name:'Milo', fitness:'high', conditions:[], weightBand:'15-20' },
+        small: { name:'Small dog', fitness:'moderate', conditions:[], weightBand:'5-10' },
+        large: { name:'Large dog', fitness:'moderate', conditions:[], weightBand:'30-40' },
       };
       let dogProfile = profiles[dogValue] || profiles.medium;
       if(dogValue === 'custom') dogProfile = deviceDogProfile() || dogProfile;
@@ -2005,6 +2004,8 @@
     function scoredSubjectName(){
       const dog = dogValue === 'custom' ? deviceDogProfile() : null;
       if(dog && dog.name) return dog.name;
+      if(dogValue === 'small') return bt('hp.preset.small.subject', 'a small dog');
+      if(dogValue === 'large') return bt('hp.preset.large.subject', 'a large dog');
       return window.t ? window.t('recommendation.subject.guest') : 'a medium dog';
     }
 
