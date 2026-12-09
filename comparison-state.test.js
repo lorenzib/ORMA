@@ -31,12 +31,12 @@ describe('comparison selection state', () => {
 
   test('comparison URL preserves dog and validated Browse return context', () => {
     const href = comparison.compareHref(['lago-carezza','lago-braies'], {
-      dog:'rufus',
+      dog:'large',
       from:'browse-trails.html?region=dolomites&water=1',
     });
     const url = new URL(href, 'https://www.app-orma.com/');
     expect(url.searchParams.get('ids')).toBe('lago-carezza,lago-braies');
-    expect(url.searchParams.get('dog')).toBe('rufus');
+    expect(url.searchParams.get('dog')).toBe('large');
     expect(url.searchParams.get('from')).toBe('browse-trails.html?region=dolomites&water=1');
   });
 });
