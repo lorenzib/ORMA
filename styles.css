@@ -2521,7 +2521,8 @@ body.map-fs-open{overflow:hidden;}
 .tcard--tall:hover{box-shadow:none;transform:none;border-color:var(--ink);}
 .tcard--tall .tcard__photo{aspect-ratio:16/10;}
 .tcard--tall .tcard__body{gap:8px;padding:14px 16px 12px;}
-.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--brand-green);color:var(--brand-green-ink);font:700 13px/1.2 'Inter',sans-serif;}
+/* Strong option sits on the light green, as its two siblings sit on their light tints (owner, 8 Dec 2026: the mid green was too dark to read on). */
+.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--safety-safe-soft);color:var(--safety-safe);font:700 13px/1.2 'Inter',sans-serif;}
 .tcard--tall .tcard__verdict::before{content:none;}
 .tcard--tall .tcard__verdict svg{width:14px;height:14px;flex:none;}
 .tcard--tall .tcard__verdict--good{background:var(--safety-caution-soft);color:var(--safety-caution);}
