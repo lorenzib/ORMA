@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261208-3">
+<link rel="stylesheet" href="../styles.css?v=20261208-4">
 <link rel="stylesheet" href="guide-scan-cards.css?v=20260825-1">
 <style>
   /* Same reading pattern as the heat guide: three "what are you seeing?"
@@ -30,7 +30,7 @@
   .hs-section{margin:24px 0;}
   .hs-section-head{margin-bottom:14px;}
   .hs-section-head h2{margin:0;font-size:clamp(25px,2.6vw,34px);line-height:1.08;letter-spacing:-.025em;}
-  .hs-section-head p{max-width:720px;margin:8px 0 0;color:var(--ink-soft);font-size:.8rem;line-height:1.48;}
+  .hs-section-head p{margin:8px 0 0;color:var(--ink-soft);font-size:.8rem;line-height:1.48;}
   .hs-observations,.hs-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
   .hs-observation{padding:18px 19px;border:1px solid var(--paper-line);border-radius:13px;background:var(--card);}
   .hs-observation-label{display:block;margin-bottom:8px;color:var(--safety-safe);font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;}
@@ -54,6 +54,46 @@
   .guardian-note strong{color:var(--ink);}
   .hs-section .scan-alert{margin-top:14px;}
   @media(max-width:620px){.hs-observations,.hs-actions,.guardian-sign{grid-template-columns:1fr;}.hs-section-head p{margin-top:6px;}}
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  .gp-table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 0;}
+  .gp-table td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--paper-line);vertical-align:top;}
+  .gp-table tr:last-child td{border-bottom:0;}
+  .lv-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0;list-style:none;counter-reset:lv;}
+  .lv-steps li{position:relative;padding:12px 12px 12px 44px;border-radius:12px;background:#F7F5EF;counter-increment:lv;}
+  .lv-steps li::before{content:counter(lv);position:absolute;left:12px;top:12px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;font-weight:800;}
+  .lv-steps b{display:block;margin-bottom:2px;}
+  .lv-fight{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--paper-line);}
+  .lv-flock{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:20px;align-items:start;}
+  .lv-list{margin:0;padding-left:18px;}
+  .lv-list li{margin:0 0 8px;}
+  .lv-sign{display:block!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;}
+  .lv-sign img{border-radius:10px;}
+  .lv-sign figcaption{margin-top:6px;color:var(--ink-soft);font-size:13px;line-height:1.4;}
+  @media(max-width:700px){.lv-steps{grid-template-columns:1fr;}.lv-flock{grid-template-columns:1fr;}.lv-sign{max-width:220px;}}
 </style>
 <link rel="stylesheet" href="safety-guide-system.css?v=20261208-2">
 <script type="application/ld+json">
@@ -105,79 +145,34 @@
   <div class="scan-meta"><strong>3 min guide</strong></div>
 </div>
 
-<main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>At the first sign of a flock (bells, a cattle grid, animals or a sign), put your dog on a short lead.</li><li>Go wide around the flock, never through it, or turn back.</li><li>If a guardian dog comes over, stop, stay calm and don’t stare. Then back away slowly.</li></ul>
-  </section>
+<main class="gp-body scan-shell water-guide-body content-canvas" id="mainContent">
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--wide" aria-labelledby="guardianSeeTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.5 7h7l3 11H5.5Z" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M8.5 7h7l3 11H5.5ZM9.5 7V4.5h5V7M10.6 20a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">First</span></div>
+        <h2 id="guardianSeeTitle">See a flock? Lead on, go wide</h2>
+        <div class="lv-flock"><ul class="lv-list"><li><strong>Bells, a cattle grid or a sign:</strong> short lead now.</li><li><strong>Go wide</strong> around the animals, never through them. Can’t? Turn back.</li><li><strong>A big white dog among the sheep</strong> is a guardian dog (often a Maremmano-Abruzzese). It may be lying hidden.</li></ul>
+        <figure class="guardian-sign lv-sign"><img src="../images/editorial/safety-library/livestock-guardian-dog-sign-v1.jpg" alt="A green sign at a mountain pasture headed “Amis promeneurs !”, showing a white guardian dog beside a flock of sheep, with text in French and English." width="650" height="520" loading="lazy" decoding="async"><figcaption>A sign like this means guardian dogs work here.</figcaption></figure></div>
+      </section>
 
-  <section class="hs-section" aria-labelledby="guardianSeeTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">On the trail</span>
-      <h2 id="guardianSeeTitle">What you might see</h2>
-      <p>Italian and Swiss guidance says not to bring a pet dog where guardian dogs work. Before you go, check local signs, pasture maps and recent trail reports.</p>
-    </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Signs of a flock</span>
-        <h3>Bells, a cattle grid or a sign</h3>
-        <p>Put your dog on a short lead and go wide around the animals, never through them. On a bike, get off and push. Swiss signs ask you to keep your distance.</p>
-      </article>
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Guardian dog in sight</span>
-        <h3>A large white dog among the sheep</h3>
-        <p>Often a Maremmano-Abruzzese or Pyrenean mountain dog. It can lie hidden in the flock and is more alert at dusk and when the flock moves. Don’t pick your dog up. If dogs are banned or you can’t go wide, turn back.</p>
-      </article>
-      <article class="hs-observation hs-observation--emergency">
-        <span class="hs-observation-label">It comes over</span>
-        <h3>Barking, running at you or blocking the path</h3>
-        <p>It wants you away from its flock. Follow the three steps below.</p>
-      </article>
-    </div>
-    <figure class="guardian-sign">
-      <img src="../images/editorial/safety-library/livestock-guardian-dog-sign-v1.jpg" alt="A green sign at a mountain pasture headed “Amis promeneurs !”, showing a white guardian dog beside a flock of sheep, with text in French and English." width="650" height="520" loading="lazy" decoding="async">
-      <figcaption>
-        <h3>What the sign says</h3>
-        <p>A guardian-dog sign at a pasture in the French Alps.</p>
-        <ol>
-          <li>Keep away from the animals. Where dogs are allowed, keep yours on a lead.</li>
-          <li>Farmers here use guardian dogs to protect flocks from wolves, dogs and lynx.</li>
-          <li>The dogs need to check who you are. If they come over, stay calm and keep going round the flock, or stop.</li>
-        </ol>
-      </figcaption>
-    </figure>
-    <p class="guardian-note"><strong>Cattle are different.</strong> Keep well away, especially from cows with calves. Keep your dog on the lead, but let go if cattle chase you, so you can each get away.</p>
-  </section>
+      <section class="water-card water-card--wide water-card--signs" aria-labelledby="guardianDecisionTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3ZM16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="#2E4034"/></svg></span><span class="water-card__kicker">If it comes over</span></div>
+        <h2 id="guardianDecisionTitle">Stop, then back away</h2>
+        <ol class="lv-steps"><li><b>Stop</b>Stand still. Don’t run or shout.</li><li><b>Don’t stare</b>Eyes down, poles down, your dog close.</li><li><b>Back away</b>Slowly, until it stops barking.</li></ol>
+        <p class="lv-fight"><strong>If it attacks your dog, let go of the lead.</strong> French national guidance says to let go of the lead. Never pick your dog up.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="guardianDecisionTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">If it comes over</span>
-      <h2 id="guardianDecisionTitle">Stop, then back away</h2>
-      <p>It wants to check you’re not a threat, so give it time and don’t try to get past. Never run, shout, throw stones or wave sticks. Don’t pet or feed it.</p>
+      <section class="water-card water-card--wide" aria-labelledby="guardianAlsoTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Also</span></div>
+        <h2 id="guardianAlsoTitle">Good to know</h2>
+        <table class="gp-table"><tr><td><strong>Cows</strong></td><td>Keep away from cows with calves. If cattle chase you, let go of the lead.</td></tr><tr><td><strong>After a bite</strong></td><td>Doctor or vet, even for a small wound. Tell the farm and the local police (in Switzerland, the cantonal vet office).</td></tr></table>
+      </section>
     </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Stop and stay calm</strong><span>Stand still or move very slowly. It won’t obey your commands, so don’t give any.</span></div>
-      <div class="hs-action"><strong>Don’t stare</strong><span>Face it, but don’t look it in the eye. Poles down, and your dog close on a short lead. Don’t pick your dog up.</span></div>
-      <div class="hs-action"><strong>Back away slowly</strong><span>Step back without turning round until it stops barking. Then go wide or turn back.</span></div>
-    </div>
-    <div class="scan-alert">
-      <strong>If a fight starts, let go of the lead</strong>
-      <p>Keep the lead on while you can keep your distance. If the guardian dog actually attacks your dog, French national guidance says to let go of the lead. Never pick your dog up. Move away calmly and turn back.</p>
-    </div>
-  </section>
-
-  <section class="hs-section" aria-labelledby="guardianAfterTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Afterwards</span>
-      <h2 id="guardianAfterTitle">After an incident</h2>
-      <p>Once you’re well away:</p>
-    </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>See a doctor</strong><span>If a person is bitten, give first aid and see a doctor.</span></div>
-      <div class="hs-action"><strong>See a vet</strong><span>If your dog is bitten, see a vet, even for a small wound.</span></div>
-      <div class="hs-action"><strong>Report it</strong><span>Tell the shepherd or farm and the local police or commune where and when it happened. In Switzerland, the cantonal veterinary office investigates.</span></div>
-    </div>
-  </section>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
+      <ul><li>At the first sign of a flock, put your dog on a short lead.</li><li>Go wide around the flock, never through it, or turn back.</li><li>If a guardian dog comes over: stop, don’t stare, back away slowly.</li></ul>
+    </aside>
+  </div>
 
   <nav class="safety-continue" aria-label="Continue in the Safety Library">
     <a class="safety-continue__previous" href="alpine-plants-for-dogs.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Past guide</span><strong>Alpine plants and your dog</strong></a>

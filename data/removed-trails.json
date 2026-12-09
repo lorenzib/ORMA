@@ -164,6 +164,26 @@
       "reason": "roads",
       "note": "1.17 km of the walk is on the SP583 lakeside provincial road. Owner's decision, 3 December 2026.",
       "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-12121548",
+      "osmRelation": 12121548,
+      "name": "Le tour de l'Armélaz",
+      "slug": "le-tour-de-l-armelaz",
+      "area": "Saint-Jean-de-Maurienne",
+      "reason": "not-a-dog-walk",
+      "note": "The official Tour de l'Armélaz (Cœur de Maurienne) is rated difficult with exposed passages; the OSM line is 25% longer than the official route, climbs 823 m (over the 810 m cap) and walks 400 m of the Route du Col du Chaussy. Owner's decision, 9 December 2026.",
+      "removedAt": "2026-12-09"
+    },
+    {
+      "id": "osm-14058492",
+      "osmRelation": 14058492,
+      "name": "Herrnsteig",
+      "slug": "herrnsteig",
+      "area": "Bressanone / Brixen",
+      "reason": "roads",
+      "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
+      "removedAt": "2026-12-09"
     }
   ]
 }

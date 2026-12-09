@@ -245,18 +245,6 @@
       ]
     },
     {
-      "id": "osm-14058492",
-      "name": "Herrnsteig",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-14058632",
       "name": "Nössingbühel",
       "needs": [

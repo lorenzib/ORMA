@@ -59,7 +59,7 @@
   }, { once:true });
 </script>
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261208-3">
+<link rel="stylesheet" href="styles.css?v=20261208-4">
 <link rel="stylesheet" href="trail-mobile.css?v=20261201-1">
 <link rel="stylesheet" href="trail-layout.css?v=20261207-1">
 <link rel="stylesheet" href="pre-hike-readiness.css?v=20261208-2">
@@ -82,8 +82,8 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 #trailName{margin:0;font:500 42px/1.03 'Bricolage Grotesque',sans-serif;color:#1b1f19;}
 /* What the name means, for a reader who does not speak the language the walk is
    signed in. Quieter than the title on purpose: the name is what is on the post. */
-.trail-name-gloss{margin:6px 0 0;font:400 16px/1.45 'Inter',sans-serif;color:#5c6055;max-width:60ch;}
-.trail-hero-verdict{margin:12px 0 0;font-size:15px;color:#5c6055;max-width:60ch;line-height:1.55;font-family:'Inter',sans-serif;}
+.trail-name-gloss{margin:6px 0 0;font:400 16px/1.45 'Inter',sans-serif;color:#5c6055;}
+.trail-hero-verdict{margin:12px 0 0;font-size:15px;color:#5c6055;line-height:1.55;font-family:'Inter',sans-serif;}
 .th-facts{display:flex;flex-wrap:wrap;gap:20px 30px;margin-top:22px;}
 .th-facts .f b{display:block;font:500 19px 'Bricolage Grotesque',sans-serif;color:#1b1f19;}
 .th-facts .f span{display:block;font:400 11px 'Inter',sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a8d80;margin-top:3px;}
@@ -791,7 +791,7 @@ body{background:#EFECE2;}
 .recommendation-points .recommendation-how{margin-top:8px;}
 .recommendation-points summary{cursor:pointer;width:max-content;max-width:100%;color:#3E7A91;font:700 12px 'Inter',sans-serif;}
 .recommendation-points summary:hover{text-decoration:underline;}
-.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;max-width:260px;}
+.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;}
 .recommendation-points li{display:flex;justify-content:space-between;gap:12px;color:#3E4A40;font:500 12.5px/1.5 'Inter',sans-serif;}
 .recommendation-points-rest small{display:block;color:#6B7A6E;font-size:11.5px;font-weight:500;}
 .recommendation-points-value{font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
@@ -899,7 +899,7 @@ body{background:#EFECE2;}
 .td2-hero-veil{z-index:-1;background:linear-gradient(90deg,rgba(24,39,29,.94) 0%,rgba(24,39,29,.78) 48%,rgba(24,39,29,.56) 100%);}
 .td2-hero-in{width:calc(100% - (2 * var(--trail-detail-gutter)));max-width:calc(var(--trail-detail-wrap) - (2 * var(--trail-detail-gutter)));box-sizing:border-box;padding:26px 0 30px;}
 .td2-hero-copy{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(340px,.85fr);grid-template-areas:"tags weather" "title weather" "facts weather" "actions weather";column-gap:20px;row-gap:13px;align-items:start;margin-top:30px;max-width:100%;}
-.td2-hero #trailName{grid-area:title;max-width:760px;margin:0;font-size:clamp(36px,4.4vw,54px);line-height:1;letter-spacing:-.035em;}
+.td2-hero #trailName{grid-area:title;max-width:none;margin:0;font-size:clamp(36px,4.4vw,54px);line-height:1;letter-spacing:-.035em;}
 .td2-hero .td2-tags{grid-area:tags;margin:0;}
 /* What the name means sits right under the name, in the hero's light ink.
    The page's base rule is dark grey for a light page, which nearly vanished
@@ -1440,7 +1440,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .td2-back{font:500 14px/1.4 'Inter',sans-serif;color:#3E7A91;}
   .td2 .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:10px;max-width:none;}
   .td2 .td2-title-row{order:1;}
-  .td2 .td2-hero #trailName{max-width:none;color:var(--tp-ink);font:700 32px/1.12 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-wrap:balance;}
+  .td2 .td2-hero #trailName{max-width:none;color:var(--tp-ink);font:700 32px/1.12 'Bricolage Grotesque',sans-serif;letter-spacing:0;}
   .td2 .td2-hero .trail-name-gloss{order:2;margin:4px 0 0;color:var(--tp-soft);font-size:16px;}
   .td2 .td2-hero .td2-tags{order:3;margin:12px 0 0;gap:8px;}
   .td2 .td2-hero #heroVerdict,.td2 .td2-hero #tdRiskLine,.td2 .td2-warnings-pointer{display:none;}
@@ -2171,7 +2171,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
       var firebase = document.createElement('script');
       firebase.type = 'module';
       firebase.async = true;
-      firebase.src = 'firebase-init.js?v=20261107-1';
+      firebase.src = 'firebase-init.js?v=20261209-1';
       document.head.appendChild(firebase);
     }
     function scheduleTrailFirebase(){

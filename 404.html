@@ -12,17 +12,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261208-3">
+<link rel="stylesheet" href="/styles.css?v=20261208-4">
 <style>
   /* 404, NotFoundScreen.jsx: big serif figure, one route back */
-  .nf-wrap{max-width:520px;margin:0 auto;padding:110px 24px 140px;text-align:center;}
+  /* The faded paw in the corner, as in the footer. */
+  .nf-stage{position:relative;overflow:hidden;}
+  .nf-stage::after{
+    content:"";position:absolute;right:-110px;bottom:-230px;width:540px;height:560px;
+    background:#3D5445;
+    -webkit-mask:url('/images/orma-paw-mark.png') center/contain no-repeat;mask:url('/images/orma-paw-mark.png') center/contain no-repeat;
+    opacity:.08;pointer-events:none;
+  }
+  .nf-wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:110px 24px 140px;text-align:center;}
   .nf-code{font:800 74px 'Bricolage Grotesque',sans-serif;color:#9FC4B0;line-height:1;}
   .nf-wrap h1{font-size:var(--text-title);line-height:1.12;margin-top:10px;}
   .nf-wrap p{font-size:16px;color:var(--ink-soft);line-height:1.5;margin:10px 0 26px;}
   .nf-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
   .nf-home{background:#fff;border-color:var(--paper-line);color:var(--ink);}
   .nf-home:hover{border-color:var(--ink);}
-  @media(max-width:700px){.nf-wrap{padding:60px 20px 80px;}}
+  @media(max-width:700px){.nf-wrap{padding:60px 20px 80px;}.nf-stage::after{right:-90px;bottom:-150px;width:347px;height:360px;}}
 </style>
 </head>
 <body data-dog-banner="off">
@@ -40,11 +48,13 @@
   </div>
 </div>
 
+<div class="nf-stage">
 <div class="nf-wrap">
   <div class="nf-code" aria-hidden="true">404</div>
   <h1 data-i18n="page.404.thisTrailDoesntExist">We can’t find that page</h1>
   <p data-i18n="page.404.thePageYoureLookingFor">It may have been moved or renamed, or the link may be wrong.</p>
   <div class="nf-actions"><a class="btn btn--primary" href="/browse-trails.html" data-i18n="page.404.searchTrails">Search trails</a><a class="btn nf-home" href="/" data-i18n="page.404.backToHomepage">Home</a></div>
+</div>
 </div>
 
 <footer class="site-footer hp-footer">

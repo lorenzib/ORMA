@@ -1147,30 +1147,6 @@
       }
     },
     {
-      "trailId": "osm-12121548",
-      "name": "B02 - Le tour de l'Armélaz",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/12121548",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 189,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "osm-12118490",
       "name": "B05 - Le Balcon des Plagnes",
       "origin": "imported",
@@ -2031,30 +2007,6 @@
         "reviewedAt": null,
         "sourceCount": 0,
         "pathPointCount": 592,
-        "reviewedCategories": []
-      }
-    },
-    {
-      "trailId": "osm-14058492",
-      "name": "Herrnsteig",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/14058492",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 35,
         "reviewedCategories": []
       }
     },
