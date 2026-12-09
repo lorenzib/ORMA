@@ -76,7 +76,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).not.toContain("'hp.mission.title'");
     expect(controller).toContain("t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom)");
     expect(read('index.html')).toContain('<span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>');
-    expect(read('browse-trails.html')).toContain('data-i18n="hp.guest.addDog">Add your dog</a>');
+    // Trails asks through the site's shared banner since 8 Dec 2026 (mobile-nav.js).
+    expect(read('mobile-nav.js')).toContain("copy('hp.guest.addDog', 'Add your dog')");
     expect(dictionary).toContain("'browse.scoredFor': 'Punteggi per {name}'");
   });
 

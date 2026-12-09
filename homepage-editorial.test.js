@@ -66,10 +66,13 @@ describe('guest homepage editorial structure', () => {
     const browse = read('browse-trails.html');
 
     // 3 Dec redesign: the wide guest band became one line beside the title.
+    // 8 Dec (owner): a guest gets the site's "Add your dog" banner on Trails
+    // too, so the line is the member's and no longer switches that banner off.
     expect(browse).not.toContain('hp-guestbar--compact');
-    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending>');
+    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" hidden>');
+    expect(browse).not.toContain('data-inline-dog-profile');
+    expect(browse).not.toContain('id="browseAddDog"');
     expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
-    expect(browse).toContain('href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a>');
     expect(browse).not.toContain('hp-guestbar--homepage');
   });
 
