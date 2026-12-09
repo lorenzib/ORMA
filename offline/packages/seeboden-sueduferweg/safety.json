@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "seeboden-sueduferweg",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.7,
     "ascentM": 91,
-    "highestPointM": 635,
+    "highestPointM": 647,
     "expectedDuration": "2 h 10 min",
     "difficulty": "Moderate",
     "shadePercent": 74
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "palu-del-fersina-rifugio-sette-selle",
   "name": "Rifugio Sette Selle from Palù del Fersina",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:53:33.296Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:49.031Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 723304,
+  "packageBytes": 723349,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12006,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.5,
     "ascentM": 619,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Sette Selle from Palù del Fersina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 181180,
-      "sha256": "455e12449a0c942be04ab2d56a577c84599897dc14b4e25dd7f0a668b422b3c5"
+      "sha256": "aa110d84fca294b30f091450d285094ce5a4b5a72028ceeddf4e394e2bcf8808"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Sette Selle from Palù del Fersina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "1643a4f6be48cfcd22b04860e162c63f30932b1c05036f72baaeb96f6e1a75ed"
+      "bytes": 945,
+      "sha256": "0e560faa0d1b3d51bcac86423dc546858821d8a56115e776c23f58ee8bbfbc47"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Sette Selle from Palù del Fersina safety information",
       "url": "safety.json",
       "bytes": 3081,
-      "sha256": "e8ec905a2f43ae13a8267e068c3574c4799b64f886381091f6176b0dbbdde7f7"
+      "sha256": "c0e7620c19801e7c123673cb4da8268e24cfff8d9fe8450f5cbb9070d7688f3e"
     }
   ]
 }

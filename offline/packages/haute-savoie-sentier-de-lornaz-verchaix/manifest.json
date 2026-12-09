@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-sentier-de-lornaz-verchaix",
   "name": "Sentier de Lornaz loop from Verchaix",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T15:55:00.264Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:08.374Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 459737,
+  "packageBytes": 462103,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.08965,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1638,
-    "edgeCount": 1635,
+    "nodeCount": 1654,
+    "edgeCount": 1651,
     "trailNodeCount": 152,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2,
     "ascentM": 117,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentier de Lornaz loop from Verchaix OSM offline map",
       "url": "map.svg",
-      "bytes": 244228,
-      "sha256": "ac09422b257e34828f0935c8747da7387f08a4b60090d6235e5f83d96f5672c0"
+      "bytes": 245778,
+      "sha256": "f55c968793d638993ae033d468fcf0dadda24dc72bcb692d3bd456e647f3ca24"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sentier de Lornaz loop from Verchaix routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 81351,
-      "sha256": "05f896d102f0ced8d01bb00d2d089a8e70929eafe35d70a7d38077c75618a5cb"
+      "bytes": 82119,
+      "sha256": "230b6c59f3b9f1f8dc6c7596f3c9d998e9334735ec104bf53215aff85721621a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentier de Lornaz loop from Verchaix stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "85e8a0fe5de8b8ebfbcd19a7fa75f2e1a0ce9d3753e62891e3f676ac8154561a"
+      "bytes": 886,
+      "sha256": "33ef7bfc4cfa92523f3b4de48b98dee6414ee8e14e286f3da843e55774b08cbf"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentier de Lornaz loop from Verchaix safety information",
       "url": "safety.json",
       "bytes": 2098,
-      "sha256": "05026512b4196ff539bdfa95d4f03ed66745d1dd3bbc04b0ffebd605bdf16dcf"
+      "sha256": "52fbf6f3e7d3b6807aec6b3b1eae1c76e8718c4fa17a67ef9530b62664492b07"
     }
   ]
 }

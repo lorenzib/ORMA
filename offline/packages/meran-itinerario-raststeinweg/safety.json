@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "meran-itinerario-raststeinweg",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.5,
     "ascentM": 311,
-    "highestPointM": 896,
+    "highestPointM": 917,
     "expectedDuration": "2 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 33
@@ -80,7 +80,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

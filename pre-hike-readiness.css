@@ -23,7 +23,7 @@
 .pre-hike-footer{position:sticky;bottom:-28px;display:flex;justify-content:flex-end;gap:9px;margin:22px -30px -28px;padding:16px 30px 22px;border-top:1px solid #dddcd2;background:rgba(247,245,238,.96);backdrop-filter:blur(8px)}
 .pre-hike-footer button{min-height:44px;padding:10px 17px;border-radius:11px;font:800 12px Inter,sans-serif;cursor:pointer}
 .pre-hike-secondary{border:1px solid #cfd3cc;background:#fff;color:#2e4034}
-.pre-hike-primary{border:0;background:#2e4034;color:#fff}
+.pre-hike-primary{border:0;background:#3D5445;color:#fff}
 .pre-hike-primary:disabled{background:#aeb5af;cursor:not-allowed}
 @media(max-width:600px){
   .pre-hike-sheet{top:auto;bottom:0;width:100%;height:min(88%,760px);padding:28px 18px 20px;border-radius:22px 22px 0 0}

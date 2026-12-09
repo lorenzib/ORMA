@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-zumeles-val-padeon",
-  "generatedAt": "2026-11-09T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 9.5,
     "ascentM": 499,
-    "highestPointM": 2039,
+    "highestPointM": 2068,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 72
@@ -59,7 +59,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-09",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

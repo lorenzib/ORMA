@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-sappada-rifugio-calvi",
   "name": "Rifugio Calvi",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.928Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:15.731Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 270801,
+  "packageBytes": 271041,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61649,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 333,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Calvi OSM offline map",
       "url": "map.svg",
-      "bytes": 70541,
-      "sha256": "7918ce339f776422733e102c3c04682ddfb76a60c7b42623bcd277e392e3de86"
+      "bytes": 70734,
+      "sha256": "42796599418c4689244b1a2e3ecb462cdfff200f540a9d382c08986e0ce038bb"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rifugio Calvi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 52275,
-      "sha256": "715bef82be8eeaa7ff9f0e658c09edfdbcc7d781a4addbaae8eb0fd7ef1fa749"
+      "sha256": "d3c2ee22953fc84c59795a8f2d4838f664a23d072250df1d02b0735accf26e5b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Calvi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "9d17b409edd1bcaf6a6086f459a35fbe0214e107102aa862e789f5dc774d636c"
+      "bytes": 932,
+      "sha256": "5de5decc1d9d92560281aa5fcfc81383f6323000686d42a5d4146d71e808a8bf"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Calvi safety information",
       "url": "safety.json",
       "bytes": 2000,
-      "sha256": "8722fb4014a1218490ac14bea0356c41ca8bc1620b1b4bd0b43fd75e5c41f40d"
+      "sha256": "401cfdbc3841c5323a27c0a673f4cdb2633b5c39fd7d5a28473a6b99056f4ef2"
     }
   ]
 }

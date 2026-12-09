@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pfyn-finges-huegelweg",
   "name": "Hills of the Bois de Finges",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T22:05:22.938Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:41.477Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 420258,
+  "packageBytes": 420400,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28909,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 3.6,
     "ascentM": 106,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Hills of the Bois de Finges routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 30255,
-      "sha256": "7a22807cccf4cb4478728e8b9d5362e048be9e9fec214cda726d3aad3faefa08"
+      "sha256": "0d0be3d69948f0935c55a6124e9a58ffa79ddca9cc4d62058fbf5cb4ca271cf5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Hills of the Bois de Finges stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 822,
-      "sha256": "d27197cf3fb41ed8ef946e1d9289335f6da1d3709dcd6fff89fb7b6100ee3975"
+      "bytes": 964,
+      "sha256": "ef2b879c46be506c65198c27e6ac13a1bd22ee4e362db7684bd375426ac80ebd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Hills of the Bois de Finges safety information",
       "url": "safety.json",
       "bytes": 1707,
-      "sha256": "693eacfd892f062a82618d7846d3dadae7199297546731c57c69ef36fc820648"
+      "sha256": "6493d703dd280625c703036ea981488cf451877e3662845aae7b26f43aecac30"
     }
   ]
 }

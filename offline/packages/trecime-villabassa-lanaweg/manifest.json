@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-villabassa-lanaweg",
   "name": "Niederdorf – Lanaweg loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.743Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:06.935Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1179030,
+  "packageBytes": 1179270,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73349,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 232,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Niederdorf – Lanaweg loop OSM offline map",
       "url": "map.svg",
-      "bytes": 734350,
-      "sha256": "7f815f3f13678a2b0acbfc501ca2f6cc3678de573462f70316d19a81ef246282"
+      "bytes": 734543,
+      "sha256": "b5ca2169fc4debdf2e12cff58077ea30338ce6c58e111e3ba7ac250e3db1010e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Niederdorf – Lanaweg loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 291934,
-      "sha256": "ce94bb88fdf9fc11065645d4614ac2e83fc0865853869a9a05cf61a27a707d74"
+      "sha256": "1dca51d09f3859716c15ed28e0a58a55211d02f295cce5a9f77dbb99775deab4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Niederdorf – Lanaweg loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "2d845e29d9f996bca5749b971e15a43fdcc4785a17cc5aa49a7e512679a9d929"
+      "bytes": 937,
+      "sha256": "8b3793302a3f8ff47e7ebb37a49cc854da8c005e159f640e96c26cc35a3ed241"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Niederdorf – Lanaweg loop safety information",
       "url": "safety.json",
       "bytes": 4182,
-      "sha256": "79ef02926aabb4cef34ea0d2c2f2399856b5b81aa30f4b050e631259f3dc0682"
+      "sha256": "bf29f4967bb9e55c68169b83bc486a2f2d24646797fd90bb85f4b109b9260753"
     }
   ]
 }

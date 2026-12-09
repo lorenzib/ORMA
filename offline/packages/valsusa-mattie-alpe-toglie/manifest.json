@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-mattie-alpe-toglie",
   "name": "Alpe Toglie, Mattie",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.919Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:55.392Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433965,
+  "packageBytes": 434139,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08725,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.6,
     "ascentM": 773,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Alpe Toglie, Mattie OSM offline map",
       "url": "map.svg",
-      "bytes": 152995,
-      "sha256": "42b428441f8736eee4401b6ddf1c54245316e4ea7a3723ee8400e7e8aeb0c334"
+      "bytes": 153120,
+      "sha256": "7f7cb5db38082e434f52928f845c20d4c78909768d78f0844de9c4279a508446"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Alpe Toglie, Mattie routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 112561,
-      "sha256": "3ddd5f18dfe75d748be1d42b2a85f0bca027ebe3d8a39e978762f6d21613340b"
+      "sha256": "fbace0cd619d51b17be5ceae10d6e319d94af721313746e6e6f7b853d544fc0b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alpe Toglie, Mattie stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "0b207ab7a68a62310072ed0aeeeddcc28bcc4a5629f4ef21c992951943ab8129"
+      "bytes": 934,
+      "sha256": "72a815e57947ebce78fd4c0015aa14cf4a591c1f82cde82b8bed7d361dd72526"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alpe Toglie, Mattie safety information",
       "url": "safety.json",
       "bytes": 2282,
-      "sha256": "16b30dd5a00220548d5a3a50058fdbcf5546d89388e4f8005594f7b3b1b54b7e"
+      "sha256": "a9997e4c262f2c3ad464208e432e0de3387642848a9e5b545f5ff980223ea392"
     }
   ]
 }

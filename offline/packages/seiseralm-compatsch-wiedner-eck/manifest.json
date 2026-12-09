@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-compatsch-wiedner-eck",
   "name": "Compatsch – Wiedner Eck loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.616Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:42.415Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 691814,
+  "packageBytes": 692103,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.52769,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.9,
     "ascentM": 138,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Compatsch – Wiedner Eck loop OSM offline map",
       "url": "map.svg",
-      "bytes": 388168,
-      "sha256": "0f7715a59044845b2df9326e9809f7fc7e7f3320a2c849c95fd37869c144895f"
+      "bytes": 388361,
+      "sha256": "9fb77197aefe19349d1be983c06c2b678d0b33e3aef9fb7bddbb63cb67838f65"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Compatsch – Wiedner Eck loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 136515,
-      "sha256": "53e2e674c728ce6db67c894ebff040480916c4e434de6fae7fa19c0ac686f105"
+      "sha256": "e8deb4f8a8d48594ec6cdfbf967bfed4c14227372109014e67caba0800efc28d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Compatsch – Wiedner Eck loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "bdca37c878579a75c23d952567d2cdbdf9a46f8c86e8e3c212745f757c403b5f"
+      "bytes": 993,
+      "sha256": "f4451371f26aed348aa93ce5335355236e07395e781c82a6d3bd7cfc5dcbde20"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Compatsch – Wiedner Eck loop safety information",
       "url": "safety.json",
       "bytes": 2902,
-      "sha256": "e65016751b9cb6d8f4b3cc974b3ab79c331dd0b9ddac8839a4ee2b3602ade393"
+      "sha256": "9b122d5e26426e8161f1ceadaf7c6f54464ddf1fc7ba4e3eea3315e77781ab01"
     }
   ]
 }

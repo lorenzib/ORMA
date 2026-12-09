@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-transacqua",
   "name": "Transacqua",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.571Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:36.942Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 813696,
+  "packageBytes": 813935,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16912,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.2,
     "ascentM": 37,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Transacqua OSM offline map",
       "url": "map.svg",
-      "bytes": 559504,
-      "sha256": "18b2527d1ca16ca22c8e9a805ab5bf27fa5b74c01d97ae33fe5e0f42c6491c3b"
+      "bytes": 559697,
+      "sha256": "e0cf57fd3e9f4fdaa80539cc46bc3060d10cf43a7ec6baabc83a868bd7fbaa82"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Transacqua routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 121541,
-      "sha256": "92c43e2040a0047c88af2d0febd66f7fbbf0bbbdc3d784668f75af33ff0bf94c"
+      "sha256": "d1f4f640954ca30032b10ceed031a1be98c76fd2f43cb43f7bb6ee357a274868"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Transacqua stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 819,
-      "sha256": "6cbfec524041e859c6540bd77abe7265348978edc696fe1b9a2920ef4e4a3765"
+      "bytes": 865,
+      "sha256": "13012b7c84dc5c3d2f3ed60a929cf5b3768088bb9f1d58201cb4c2dcf8823e63"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Transacqua safety information",
       "url": "safety.json",
       "bytes": 2281,
-      "sha256": "0fac5d72c856ad9190da82bacfab42562a9ac265a06148d0fcc1132edaa969d0"
+      "sha256": "6814ecb1fc7e3d356fa7599b90ad7407d576df8fd8cfb94287e4673446569fc1"
     }
   ]
 }

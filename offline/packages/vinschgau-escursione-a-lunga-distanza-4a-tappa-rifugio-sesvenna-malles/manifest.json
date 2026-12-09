@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles",
   "name": "Rifugio Sesvenna to Mals",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.965Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:26.886Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1415565,
+  "packageBytes": 1417908,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68719,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 11706,
-    "edgeCount": 11829,
+    "nodeCount": 11733,
+    "edgeCount": 11858,
     "trailNodeCount": 1067,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Sesvenna to Mals OSM offline map",
       "url": "map.svg",
-      "bytes": 642598,
-      "sha256": "0a797d6b92de948d1b92a253f427904196f37cd99bf46810bdc0c68d2102c6bc"
+      "bytes": 643538,
+      "sha256": "33c2b2c76d17b69bb7fb1cf9286e8fb751568551914e538535dbb1cfa465c55c"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Rifugio Sesvenna to Mals routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 581451,
-      "sha256": "086cfb2495e654294f0b6d63289e87808ef2912d4921baad88ab6a431314a4bc"
+      "bytes": 582854,
+      "sha256": "88b8264f5e2298acda14e2529446ae6b5e285501bfa1f9cb11932083bdd36233"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Rifugio Sesvenna to Mals stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 936,
-      "sha256": "6a879a510d32470bf0207f28a7c4963063f2da1240df82397d6b8a17d19c67f6"
+      "sha256": "b0a9d64bcab29b927e354fb59f9c408fcf131b1b84dbaf27139acbedbf6595fa"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Sesvenna to Mals safety information",
       "url": "safety.json",
       "bytes": 4193,
-      "sha256": "04413ef46f0763e83d0fe5b3a7e34bfabecfdb6f298ffb19fbee2385d1113501"
+      "sha256": "ee57f1a9cfa8a5296030d7f357a2bfcc4891a94994140a2f440bf1ce66adfa58"
     }
   ]
 }

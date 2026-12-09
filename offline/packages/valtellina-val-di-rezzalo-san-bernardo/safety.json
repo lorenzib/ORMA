@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-val-di-rezzalo-san-bernardo",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.09,
+    "ascentM": 375,
+    "highestPointM": 1921,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.34505,
+    "lng": 10.392217,
+    "label": "The pay car park at Fontanaccia (1,510 m), at the end of the asphalt road above Fumero, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The mule track is rough in places and has some steep climbs; it is slippery after rain or with ice on cold autumn mornings, as the board warns.",
+    "Cattle graze the valley in summer: keep your dog on a short lead, give the herds a wide berth and close any gate behind you.",
+    "The huts along the track are lived in and worked in summer: keep your dog close and respect huts and pastures, as the board asks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val di Rezzalo to the plain of San Bernardo": "Val di Rezzalo fino alla piana di San Bernardo",
+    "The pay car park at Fontanaccia (1,510 m), at the end of the asphalt road above Fumero, the published start": "Il parcheggio a pagamento di Fontanaccia (1.510 m), alla fine della strada asfaltata sopra Fumero, la partenza ufficiale",
+    "The mule track is rough in places and has some steep climbs; it is slippery after rain or with ice on cold autumn mornings, as the board warns.": "La mulattiera ha tratti sconnessi e alcune salite ripide; è scivolosa dopo la pioggia o con il ghiaccio nelle mattine fredde d’autunno, come avverte l’ente.",
+    "Cattle graze the valley in summer: keep your dog on a short lead, give the herds a wide berth and close any gate behind you.": "D’estate le mucche pascolano nella valle: tieni il cane al guinzaglio corto, passa largo dalle mandrie e richiudi i cancelli.",
+    "The huts along the track are lived in and worked in summer: keep your dog close and respect huts and pastures, as the board asks.": "Le baite lungo la mulattiera d’estate sono abitate e lavorate: tieni il cane vicino e rispetta baite e pascoli, come chiede l’ente."
+  }
+}

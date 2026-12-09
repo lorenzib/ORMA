@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg",
   "name": "Bloseggweg loop from Schenna",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.074Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:31.539Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1085522,
+  "packageBytes": 1085737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67315,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.6,
     "ascentM": 200,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bloseggweg loop from Schenna OSM offline map",
       "url": "map.svg",
-      "bytes": 606993,
-      "sha256": "1b35675157c23c5f7c53b6eff2c8e1a55b7f8646be228ec32625eb8c0aa7f04b"
+      "bytes": 607064,
+      "sha256": "41814eea4d09077422efaccc7ad03d936cf082c718932b81aa60ed273fa1a77a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Bloseggweg loop from Schenna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 319978,
-      "sha256": "9476f754603bc36c0cbea6a21978126ff42a8821120f3bafbbdfc890dd0341ef"
+      "sha256": "0cf01660cdd255200f84f5ceedd48fe10e1213eac32a7fef3592786b1f29c90a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bloseggweg loop from Schenna stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 857,
-      "sha256": "0190060d72a31c3de8dfa0f620c23464f5ca554976276866ec715da3b926aa1c"
+      "bytes": 1001,
+      "sha256": "35f820472a005453a7a9195dd4d95075088cb49f02de82c52ebba92a33fb121a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bloseggweg loop from Schenna safety information",
       "url": "safety.json",
       "bytes": 4831,
-      "sha256": "9e7fe23c54fd8011080c5491a0fcbca68be30fb56ea3b701874ad8fbe7cc236d"
+      "sha256": "68023a90b6583084ff3ef6dec0142c657b79ea2cc3dc395616967f22deb97805"
     }
   ]
 }

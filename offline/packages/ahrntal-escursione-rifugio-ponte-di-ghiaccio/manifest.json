@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ahrntal-escursione-rifugio-ponte-di-ghiaccio",
   "name": "Lake Neves to the Ponte di Ghiaccio hut",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.519Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:30.322Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 326756,
+  "packageBytes": 326998,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.93924,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 678,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lake Neves to the Ponte di Ghiaccio hut OSM offline map",
       "url": "map.svg",
-      "bytes": 116442,
-      "sha256": "994c3699cb3362f0a024134646be954bf328e403f5d6b9a081aa99964e2941e8"
+      "bytes": 116635,
+      "sha256": "17915378d8c8a26c97a7012eae7d63e66656c47b2a505c0a9c4252bd592a6048"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lake Neves to the Ponte di Ghiaccio hut routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61025,
-      "sha256": "d07dc7ca6d7b99d5c036a2eb04cc6a84f04ebb877db54cdf4e7e8d7f942c9e96"
+      "sha256": "26b17aa68355d9958fe29a9e9a84dbe4f1548f1accf7bf21561b7bf039e82f84"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lake Neves to the Ponte di Ghiaccio hut stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 908,
-      "sha256": "5136d5637503e58e4a72d9d2d30d0f6e6263c0d55eccfb5a891aa196b81d4039"
+      "bytes": 957,
+      "sha256": "3a6f718b6f48e0137f37bb0e598e506e9eeb780b825d5d6deaf089141bc673e7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lake Neves to the Ponte di Ghiaccio hut safety information",
       "url": "safety.json",
       "bytes": 2427,
-      "sha256": "353a55c1c2e697b9b4c7583064d9ef26e566cc235c701131efa6784f5cbc6e40"
+      "sha256": "6ca4db80c8c0f8c7683e064f5f016d51cdd642ba853b6bced738ed64fbde86d7"
     }
   ]
 }

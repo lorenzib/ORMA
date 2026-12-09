@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "ledro-land-art-pur",
-  "generatedAt": "2026-11-30T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.6,
     "ascentM": 67,
-    "highestPointM": 763,
+    "highestPointM": 777,
     "expectedDuration": "1 h",
     "difficulty": "Easy",
     "shadePercent": 23
@@ -57,7 +57,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-30",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ledro-trek-low-pieve-mezzolago",
   "name": "The Ledro Trek Low from Pieve to Mezzolago",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:39:55.576Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:34.164Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1630505,
+  "packageBytes": 1630597,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87778,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.7,
     "ascentM": 226,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Ledro Trek Low from Pieve to Mezzolago routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 255024,
-      "sha256": "059fa41a383e8c645c3cef2a088ff3b29266a167759b703dcbfc2be87cd84ae3"
+      "sha256": "d70bb2e6dda9963abc1f369cffd90e255c74f81bf9663efc9ee48b2582488ce5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Ledro Trek Low from Pieve to Mezzolago stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 833,
-      "sha256": "42b5cdb9a4584c0af63ac745a404716c5101a228a361299f95bbd7de32ca94cf"
+      "bytes": 925,
+      "sha256": "93f390814b9c04732cac413b9946fb3812c3c2b1bd1103b4037a3b2d77ca06ba"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Ledro Trek Low from Pieve to Mezzolago safety information",
       "url": "safety.json",
       "bytes": 6617,
-      "sha256": "ab4d95667d746c37a81453f69afe37576436eeaf4e875d974dbafb1c274930e6"
+      "sha256": "9086dffd128d9f975338d5efef223378088683c66288e02d3d94ffb51d1c4667"
     }
   ]
 }

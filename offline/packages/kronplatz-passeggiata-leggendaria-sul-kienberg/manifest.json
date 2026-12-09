@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-passeggiata-leggendaria-sul-kienberg",
   "name": "The Kienberg legends loop",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.989Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:48:23.582Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1859461,
+  "packageBytes": 1859754,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.76779,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.8,
     "ascentM": 417,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The Kienberg legends loop OSM offline map",
       "url": "map.svg",
-      "bytes": 1259698,
-      "sha256": "4189e48caed5b91dac9d9684d8dcfe7f8ab8f6dd2c94165018296069e0827afd"
+      "bytes": 1259891,
+      "sha256": "2b60b656b05c100150d253a9f9cbb8fc54e82fbbb74afc18e3d224917a3645bb"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "The Kienberg legends loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 434850,
-      "sha256": "bb700807373a52bc24e4822ce2fdb12bb27847a29ade681c777d35ae894c8b8b"
+      "sha256": "b0d0d11736172d3ffd1e6d44cd840d7aac826520ae46578b1aee53dbcbc44630"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Kienberg legends loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "c722805ecb5db0c6dc93cc6a275302d22ca40596140e6ab0fc0227a37800e512"
+      "bytes": 1001,
+      "sha256": "00f547a627f0f9e181d619e25654f41b1813046d39e2c45461edbe0dc236d066"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Kienberg legends loop safety information",
       "url": "safety.json",
       "bytes": 3560,
-      "sha256": "d2203d4f1ee425437fed7f48fc6748825b58c75f0115363ac792aa6becbce1a5"
+      "sha256": "ae87d5f250cf4ef637750c4aeefa0585287fa65fdf2c35cb5ffb64651825e191"
     }
   ]
 }

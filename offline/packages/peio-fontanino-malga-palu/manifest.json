@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "peio-fontanino-malga-palu",
   "name": "Malga Palù from the Fontanino di Celentino",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:47:04.593Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:18.410Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 350781,
+  "packageBytes": 350924,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32576,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6.6,
     "ascentM": 198,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Malga Palù from the Fontanino di Celentino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 46069,
-      "sha256": "66785e109419bff91524b930e1a7b9051bb331d1dd434b28e230c1bc49a06de6"
+      "sha256": "a42fb9ebd1cc4f98d19e6bd9fa0126cfa4bc1fbadc1abf17bfb2b20b882a11b9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Malga Palù from the Fontanino di Celentino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "93032ed335838b7e143f0c6d7c44388c977b5206464694df6cf76c66134e753a"
+      "bytes": 977,
+      "sha256": "71c2b26135248efe35cd1e4008f3dcc1d82fa815c6a890c15d06bd5ec0b45efc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Malga Palù from the Fontanino di Celentino safety information",
       "url": "safety.json",
       "bytes": 2181,
-      "sha256": "0c6e4b4f56903699be5863191d99924d659100162e5acf465d60160c9b43e556"
+      "sha256": "d6bb7b1d9eddd0c9c3bbdbd21de715470d46c91c5fb275c8d45986d8765c8cd1"
     }
   ]
 }

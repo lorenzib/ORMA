@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7388748",
   "name": "Anello dei Colli",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.362Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:47:19.487Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 519309,
+  "packageBytes": 519600,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.50138,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.3,
     "ascentM": 100,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello dei Colli OSM offline map",
       "url": "map.svg",
-      "bytes": 276896,
-      "sha256": "8a06f02af24abc290246d6d78480172db8376ef3b8f67c8ad552daa2ee2f607b"
+      "bytes": 277089,
+      "sha256": "42238a85e0fe8bfa33ac2165834eb96d8e6471b3369420b287c0325fb21b86bd"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Anello dei Colli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 875,
-      "sha256": "067e54f2878f102393e39d6915487b307b91cf41432e4ffb777df80cb34b75a4"
+      "bytes": 973,
+      "sha256": "ed450fe19951281d3f5454768ea90df20ad1893db018397eb2a4489bcbcdbbf5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello dei Colli safety information",
       "url": "safety.json",
       "bytes": 1969,
-      "sha256": "bb1d512726d85a199c1946398fc8fb7905c770f1b384dff5d276a4735a5271c4"
+      "sha256": "1320e23e258c9a9424515ef14e1ef1c82a7babd9b88e9e1d0c74a9b76e6f1688"
     }
   ]
 }

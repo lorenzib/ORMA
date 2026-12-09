@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-al-seeurasas",
   "name": "Ortisei – Sëurasas",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.812Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:07.660Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 756896,
+  "packageBytes": 757089,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56614,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ortisei – Sëurasas OSM offline map",
       "url": "map.svg",
-      "bytes": 363575,
-      "sha256": "848d7b4940fae495c83b5b812c0dec433d5e483f5dc7a970e0f0cd930b78e1b7"
+      "bytes": 363768,
+      "sha256": "a577cd9bb2dd6ae117c0795082786d6f892e8f5e13953da056485474c86b12c0"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Ortisei – Sëurasas routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 246070,
-      "sha256": "830ab702d6ecff00c348a38d0b3fa62d0028551587f582f5a6c7bc4a85a2e7b5"
+      "sha256": "a47a8e0d04a0cb5ae8a369e6de9e232d70defb0fd666d2d5b82928dab9f8d880"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Ortisei – Sëurasas stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 847,
-      "sha256": "779a5e239eb78ed164b252b4be00fd388d119bc78f3319d944e1c73f4a21dd60"
+      "sha256": "d1e8d678dc80c42eda12966e3f5824abfaddb401dd6247d0b7e18e97367674cb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ortisei – Sëurasas safety information",
       "url": "safety.json",
       "bytes": 3537,
-      "sha256": "b7ee0ee0edb0af36442fb1f7ab35042399723fc9ecab6d8308fd23ea9568c918"
+      "sha256": "4990b784b20c21aee7b65bba5cfadb52be780590e871c13e74d0ab7474d573f5"
     }
   ]
 }

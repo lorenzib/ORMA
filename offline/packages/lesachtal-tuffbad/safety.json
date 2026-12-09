@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "lesachtal-tuffbad",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3,
     "ascentM": 133,
-    "highestPointM": 1409,
+    "highestPointM": 1438,
     "expectedDuration": "55 min",
     "difficulty": "Moderate",
     "shadePercent": 0.5
@@ -44,7 +44,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-arenzano-aguetta-lago-tina",
   "name": "Agueta and the Lago della Tina",
-  "version": "2026.11.28-beta.1",
-  "generatedAt": "2026-11-28T23:25:07.858Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:00.366Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1064323,
+  "packageBytes": 1064293,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.40783,
@@ -29,13 +29,13 @@
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 7969,
-    "edgeCount": 7991,
+    "edgeCount": 7990,
     "trailNodeCount": 1045,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10,
     "ascentM": 339,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Agueta and the Lago della Tina OSM offline map",
       "url": "map.svg",
-      "bytes": 495021,
-      "sha256": "dc75be5857a1692df18ba422c09da42c89ba9dd91453e78d95e68ea1c7948232"
+      "bytes": 494967,
+      "sha256": "0a382f2665707da1423e0ba228332b3d8c539d23b0f9ccdbe910c760bc56d4ee"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Agueta and the Lago della Tina routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 373496,
-      "sha256": "2657bd046b9dcbccee4d8d8496d362fa6493b4a15eddf3e27d8b5ca71476352b"
+      "bytes": 373474,
+      "sha256": "6e5d879dccb215dd3d8f215c9a564f08b12351107ae2d6f960582b17e64ec2f9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Agueta and the Lago della Tina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "f97e510d6f2d49bae149b754637b12dcbc8f7f4cd2f96ac145cd45b9f2596974"
+      "bytes": 927,
+      "sha256": "8d47db2b3f58c48e4c4f8db7ce271afa2338750da344c1ac9d95d8036bbc1ea7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Agueta and the Lago della Tina safety information",
       "url": "safety.json",
       "bytes": 2539,
-      "sha256": "b5d71bc61314ef79d8b16ec59155f1d678b1b05e839b3a12a75fd2db09b4dfbb"
+      "sha256": "9cc147b86dde3aefbdc4f16349f54e758ad313362b2af428d3d3b355d35eeb40"
     }
   ]
 }

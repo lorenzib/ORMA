@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-16218739",
   "name": "Circuit du Ragairon",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.277Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:33.901Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 585066,
+  "packageBytes": 585822,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.55579,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Circuit du Ragairon OSM offline map",
       "url": "map.svg",
-      "bytes": 302762,
-      "sha256": "ee928dbe0416aa0671130fda4017d8687ccda71f810f931a270f2fab999351e6"
+      "bytes": 303520,
+      "sha256": "12a68e6bee2f243d713d83ae222880a9d213cc2eafa52b8358fefc4d50135d77"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Circuit du Ragairon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 143253,
-      "sha256": "0e5112205aa81a673123dc1f8adc2fe2a483cac008bbcdbee90996a75484094b"
+      "sha256": "cf296a2c8013165674f4fa2352a1ee1572722a40d3f23d4e4c1f79c75722159d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Circuit du Ragairon stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 873,
-      "sha256": "ea8847db0fb757b878958fc02950316b446d31711a1fd2d51d4b353bed0461d3"
+      "bytes": 871,
+      "sha256": "79227c9e994b0779e9470bce3558c0f47439e7113556ef883556d1ac7698bbc4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Circuit du Ragairon safety information",
       "url": "safety.json",
       "bytes": 1866,
-      "sha256": "94ad87eda38130a6fc3aed38c321a2bb9f4d3a8e91e4081ad8d99327ed6ff157"
+      "sha256": "ddc7684b68feea3d7fced1a16cfd04597fa0e94924bbe56853ca8330aba967ef"
     }
   ]
 }

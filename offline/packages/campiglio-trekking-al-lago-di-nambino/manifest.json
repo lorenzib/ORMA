@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-trekking-al-lago-di-nambino",
   "name": "Lago di Nambino",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.650Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:13.278Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 226105,
+  "packageBytes": 226347,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.23402,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.9,
     "ascentM": 154,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago di Nambino OSM offline map",
       "url": "map.svg",
-      "bytes": 57429,
-      "sha256": "073074256a162cc4200e4d5dbbf09df4dbdb2811ad78fffb4d399e8b22cd6ed4"
+      "bytes": 57622,
+      "sha256": "3dd3131c138977c6409a0d87f3966cb6fd83fe95d75a9051629ebc4d678ca465"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago di Nambino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 34311,
-      "sha256": "9a74bbdb4705af2cc46f883be089e8ceaf6833b555d0b3642c49b4e0c4023530"
+      "sha256": "296e4eca581b4235760dd98465fa5e1d3ff271b95397185c9c2e3d947b3eab50"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Nambino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 852,
-      "sha256": "9adcacb1df8d87dd21c81226661254bfa0a91d616dc0537271d8aee810a32d23"
+      "bytes": 901,
+      "sha256": "6e301c48d746bd37f5690f446f3bf2b4a5cceb3ccd98eabc254171395fa63f1e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Nambino safety information",
       "url": "safety.json",
       "bytes": 1621,
-      "sha256": "d325ef1c7f4fca52bf6934b08e3c70d4d2a57111862ae2c9da4d9bb9637db812"
+      "sha256": "32880372627da290864e465129c3188791b8c12d26478c35a17d79f5508af8ea"
     }
   ]
 }

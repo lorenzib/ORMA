@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "limone-cascata-di-sopino",
   "name": "The Sopino waterfall from the lakefront of Limone sul Garda",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T15:23:03.962Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:23.827Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1038602,
+  "packageBytes": 1038746,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80952,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 3.2,
     "ascentM": 99,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Sopino waterfall from the lakefront of Limone sul Garda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 123712,
-      "sha256": "5b3711a43e6e2291a9631d9bfde9a27ac4e74a22abbe9cf16f1f2c59200f2840"
+      "sha256": "fe9b238e0720d5fd804631f10ac97c78a07b6228f34de2190518a8a96d76a75d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Sopino waterfall from the lakefront of Limone sul Garda stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 818,
-      "sha256": "0e04b880afec523672e27ec581f5bc0b33df5f1246f428f85616cafb00465a2b"
+      "bytes": 962,
+      "sha256": "d8087e5df7b65d0be0ce2f11a738d3517a6645f39bc535265a1e421a11d95552"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Sopino waterfall from the lakefront of Limone sul Garda safety information",
       "url": "safety.json",
       "bytes": 2840,
-      "sha256": "c4f59613d024fb61cbabe5ab6af0a608fe970c6f3719a986e42cc6974dfb78c8"
+      "sha256": "812a45fedd66bcdd40c345a613854ff8390990305c582bc979b23718abac3b8c"
     }
   ]
 }

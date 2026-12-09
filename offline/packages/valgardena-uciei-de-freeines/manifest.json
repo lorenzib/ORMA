@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-uciei-de-freeines",
   "name": "Uciei de Frëines",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.867Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:08.550Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 552452,
+  "packageBytes": 552741,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56118,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.1,
     "ascentM": 3,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Uciei de Frëines OSM offline map",
       "url": "map.svg",
-      "bytes": 247762,
-      "sha256": "734977f30a5abd344ec6d99e4500692f5a7454b9ac59199fd70130ca8f2df5d4"
+      "bytes": 247955,
+      "sha256": "9ade7be65ce9198322291cab20cf35fc9a818e3c62cf2eaaa5e1f717c890f34e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Uciei de Frëines routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 153450,
-      "sha256": "df02f06df83693b07e019e3039138041c5e395f52ad2fff17f6c12a30fece6cb"
+      "sha256": "c2d7d446c4240e1942077335a24fd4569631627867767dc02d5ff32e71de7f9e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Uciei de Frëines stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 843,
-      "sha256": "c9d3b09979e11317860aff8f4799a9881d9a42479e419c3ca0b8dc88d2d085a0"
+      "bytes": 939,
+      "sha256": "ec07b35e4f25ca7a2c5f480272e96a48a1171b7a3dce1024fc3e3723d48e732d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Uciei de Frëines safety information",
       "url": "safety.json",
       "bytes": 1931,
-      "sha256": "2dc9cce1811ac1abf2a88746e4125a9eab5e3e5f1d6babb5e610637b3fbb6679"
+      "sha256": "fbdd2ae177efaed45292728f14dcb26848f8fc8cd8228fef9e6791d23e491ff9"
     }
   ]
 }

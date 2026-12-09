@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "bern-gasterntal-selden-gandboedeli",
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.2,
     "ascentM": 185,
-    "highestPointM": 1749,
+    "highestPointM": 1777,
     "expectedDuration": "1 h 50 min",
     "difficulty": "Moderate",
     "shadePercent": 23
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-01",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

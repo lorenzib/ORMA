@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-foresto-sentiero-ginepri",
   "name": "Juniper Trail, Foresto",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.908Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:52.012Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 457247,
+  "packageBytes": 457251,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.13681,
@@ -217,15 +217,15 @@
       "label": "Juniper Trail, Foresto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 98814,
-      "sha256": "b7d454536c95fb314c43d2d03f2f69e51372655a3bcab87592a1af38595a84d5"
+      "sha256": "e2fcb4c01ec6e391abf1bcb3ee2a140ebd3b1901839507624b72f38d13d9d72f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Juniper Trail, Foresto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 875,
-      "sha256": "239b3a3ba1430a8e6e1a62ee73b9718d26e5e5cdc096eba8f06919772cc8403c"
+      "bytes": 879,
+      "sha256": "cf215d0df5701b0fbf6427076081fee02f57d179a13a55b17be3a5ee4bf421a8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Juniper Trail, Foresto safety information",
       "url": "safety.json",
       "bytes": 2226,
-      "sha256": "c6041d9e6c452cb04b5056906978ea106cdee8cddbf90ce1523c22b8d54d9c45"
+      "sha256": "22e6e6bb68ed3d152227814d8eacfd9f78ff7d0a07a46d352fe9ce244029defd"
     }
   ]
 }

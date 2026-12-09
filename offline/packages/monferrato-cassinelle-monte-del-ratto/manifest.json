@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "monferrato-cassinelle-monte-del-ratto",
   "name": "Cassinelle to Monte del Ratto",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:36:59.356Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:37.484Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 702304,
+  "packageBytes": 702399,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.57225,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11,
     "ascentM": 456,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Cassinelle to Monte del Ratto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 180793,
-      "sha256": "2f5ec2e898d5cc5e3a6bf1e73f4db665670ec50b038564544ee687700aaac662"
+      "sha256": "f19e6e5f3dbbad8e7ba852ca3b3e8c2c8ecca06d45fc3704d8579adc718dcd85"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cassinelle to Monte del Ratto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "dc0d64a77f598b29b8e7c69b9f08443e94c436b1532207385423d96a9409e41f"
+      "bytes": 979,
+      "sha256": "b4bc1a1beacc0d9c4e40ecea5d9459c40cc009b16f4a7f1d41b509707582076d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cassinelle to Monte del Ratto safety information",
       "url": "safety.json",
       "bytes": 2312,
-      "sha256": "71813e5d17deacc6ca1932f768ef4cea05901c52e5d300d4e4dda10c0a434117"
+      "sha256": "ac3a6ce53c757f23a79e32d240c122b9891e272abf9dadc5f6f940b0449d0571"
     }
   ]
 }

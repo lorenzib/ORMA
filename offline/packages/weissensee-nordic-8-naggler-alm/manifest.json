@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-nordic-8-naggler-alm",
   "name": "Climb to the Naggler Alm, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.016Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:18.481Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 477972,
+  "packageBytes": 478212,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69543,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.1,
     "ascentM": 385,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Climb to the Naggler Alm, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 242808,
-      "sha256": "7ec86a8cb7270998e29fabe5635782a7980246d0e78f515b6dff7a4f685d918c"
+      "bytes": 243001,
+      "sha256": "e17d5f0a35448a67b1caa1b03e08d7b92bbe9373e239222cd4b97e4c062d9123"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Climb to the Naggler Alm, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99630,
-      "sha256": "fe8bc97803acd1dc8bf2d9fa801ecba94c4bc5b9ca4855f653ff4940a2764a14"
+      "sha256": "0db305c141095cdb3c43bff7309a36460b601700dabc1ca9cf6cbca90b39a69f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Climb to the Naggler Alm, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "c0b58299f8291a90badbd010b860cae65e9ff748481c16b9905012320688b335"
+      "bytes": 891,
+      "sha256": "89e865834b8e34f845bf47935ccecb33167ddb9616d0aa3cb3b66cc7f4c0b1c7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Climb to the Naggler Alm, Weissensee safety information",
       "url": "safety.json",
       "bytes": 2524,
-      "sha256": "9d6d9b756a86330c4d33cd2d7779ad110e58091359986f7f269c7e29673d379b"
+      "sha256": "a48eafd3c6719f81935625a8b651cbae14dd02f0f725e85100c20edf08b289cc"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-da-canazei-a-penia",
   "name": "Da Canazei a Penìa",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.850Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:34.392Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 589859,
+  "packageBytes": 590150,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45455,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.8,
     "ascentM": 58,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Da Canazei a Penìa OSM offline map",
       "url": "map.svg",
-      "bytes": 288451,
-      "sha256": "31df7269bf7dcf7beda33a960a8892e4bcd2431a288059fe127974560d07716b"
+      "bytes": 288644,
+      "sha256": "5830a2e83b56e46e3db0485601ce802c8a7e9e0f91db1b58c217a6a9cb57384e"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Da Canazei a Penìa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "716e63ec8b5aca92a5e349bdf43944b91ac6b6fc3fe550d5521ad1701998a21b"
+      "bytes": 936,
+      "sha256": "3e7abe66a10594fc7fbf2f9b7bd2082a85d46e87ea0f8fcde71fde2944189625"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Da Canazei a Penìa safety information",
       "url": "safety.json",
       "bytes": 2371,
-      "sha256": "664038570ced031685007f94f272534fac4b0919f4a7e6612d4e6473589ca78c"
+      "sha256": "3fa382b713d647f3a95feab5e917a154ffc711da5f4c561b6fd037febed6b780"
     }
   ]
 }

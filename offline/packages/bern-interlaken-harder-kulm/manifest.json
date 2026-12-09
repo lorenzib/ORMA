@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-interlaken-harder-kulm",
   "name": "Harder Kulm from Interlaken Ost",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:44:50.479Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:16.774Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 998977,
+  "packageBytes": 999074,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68589,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.6,
     "ascentM": 801,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Harder Kulm from Interlaken Ost routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 314244,
-      "sha256": "8813f19e87981e10170ff2470a87f245e8218ea05698734ef26f2873c070e15e"
+      "sha256": "e92d403d115ca46b2ab0cf176ea0a4601740a379b22299bbca86e62547cc709c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Harder Kulm from Interlaken Ost stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 882,
-      "sha256": "9a9331e4bef0323e8d933ca795cf9633139afe457465b3c043604f6c3cee4743"
+      "bytes": 979,
+      "sha256": "3145d961de8e6f1f95ae1232905cadaa2996642befc967c4136d8a5c3e5a0679"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Harder Kulm from Interlaken Ost safety information",
       "url": "safety.json",
       "bytes": 2603,
-      "sha256": "e3b69c06fcc91d5515f6f763bd76136ac6b0bb1c38a7834aff55b78bffd68dbe"
+      "sha256": "a61b3e07845d52026b71c55754b53c589ba6acc26c1c20ddbc7ff1f45a68c8d9"
     }
   ]
 }

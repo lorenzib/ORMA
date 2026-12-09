@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fassa-molin-de-pezol",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.7,
     "ascentM": 38,
-    "highestPointM": 1328,
+    "highestPointM": 1329,
     "expectedDuration": "1 h",
     "difficulty": "Easy",
     "shadePercent": 0
@@ -60,7 +60,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

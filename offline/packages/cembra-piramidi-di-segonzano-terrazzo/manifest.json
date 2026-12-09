@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-piramidi-di-segonzano-terrazzo",
   "name": "Up to the viewing terrace over the Piramidi di Segonzano",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T14:12:30.917Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:46.000Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 193954,
+  "packageBytes": 194002,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17656,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 1.6,
     "ascentM": 163,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Up to the viewing terrace over the Piramidi di Segonzano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 26535,
-      "sha256": "33171e65261bc3faf28ca29f85df2a54a2416852d2b4d7d8a76264727ad9b961"
+      "sha256": "29bab63bc89da03e63475e9eb7376125f0700b2574e755a96bc89b35ddef2ba5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Up to the viewing terrace over the Piramidi di Segonzano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "9eaac9245f3fad8130d8a71033902d80104ab3b061642dfdba0984a7afbaa001"
+      "bytes": 886,
+      "sha256": "69731377af5f17f2923f28e945a1a653e6bb36d1475931555667444e3a202fd0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Up to the viewing terrace over the Piramidi di Segonzano safety information",
       "url": "safety.json",
       "bytes": 2126,
-      "sha256": "07d0169cfa0b13708b7cbd1fe36cc74972cdbf81ae8f23938583e11fd45f5ec5"
+      "sha256": "f4beb63dd8c082bceb9d6990d053e438f8f0a37b7ade6bf272fb744511445739"
     }
   ]
 }

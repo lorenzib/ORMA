@@ -225,11 +225,14 @@
     ['Teglio', 46.1717, 10.0640, 'Valtellina', 'lombardy', 'sondrio'],
     ['Tirano', 46.2160, 10.1690, 'Valtellina', 'lombardy', 'sondrio'],
     ['Aprica', 46.1540, 10.1500, 'Valtellina', 'lombardy', 'sondrio'],
+    ['Sondalo', 46.3303, 10.3267, 'Bormio – Livigno', 'lombardy', 'sondrio'],
+    ['Valfurva', 46.4630, 10.4110, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Chiesa in Valmalenco', 46.2667, 9.8500, 'Valmalenco', 'lombardy', 'sondrio'],
     ['Bormio', 46.4669, 10.3705, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Valdidentro', 46.4980, 10.2600, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Santa Caterina Valfurva', 46.4120, 10.4950, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Livigno', 46.5386, 10.1357, 'Bormio – Livigno', 'lombardy', 'sondrio'],
+    ['Forcola di Livigno', 46.4418, 10.0554, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Chiavenna', 46.3195, 9.4010, 'Valchiavenna', 'lombardy', 'sondrio'],
     ['Madesimo', 46.4400, 9.3570, 'Valchiavenna', 'lombardy', 'sondrio'],
     ['Villa di Chiavenna', 46.3310, 9.4800, 'Valchiavenna', 'lombardy', 'sondrio'],
@@ -362,6 +365,10 @@
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
+    // Ötztal (queue row 14, owner "Yes, queue Ötztal", 8 Dec 2026): village
+    // centres from the OSM place nodes.
+    ['Sölden', 46.9686, 11.0076, 'Ötztal – Sölden', 'tyrol', 'imst'],
+    ['Obergurgl', 46.8705, 11.0272, 'Ötztal – Obergurgl', 'tyrol', 'imst'],
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
@@ -567,6 +574,7 @@
     ['Sauze d\'Oulx', 45.0270, 6.8590, 'Val di Susa', 'piedmont', 'torino'],
     ['Cesana / Claviere', 44.9540, 6.7520, 'Val di Susa', 'piedmont', 'torino'],
     ['Susa', 45.1370, 7.0500, 'Val di Susa', 'piedmont', 'torino'],
+    ['Sant\'Ambrogio di Torino / Sacra di San Michele', 45.0975, 7.3600, 'Val di Susa', 'piedmont', 'torino'],
     ['San Mauro Torinese / Superga', 45.1021, 7.7648, 'Turin hills', 'piedmont', 'torino'],
     ['Pragelato', 45.0145, 6.9415, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Fenestrelle', 45.0360, 7.0500, 'Val Chisone – Pellice', 'piedmont', 'torino'],

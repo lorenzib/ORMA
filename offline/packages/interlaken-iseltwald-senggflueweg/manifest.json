@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-iseltwald-senggflueweg",
   "name": "Senggflueweg from Iseltwald",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T18:10:45.882Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:37.141Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 580180,
+  "packageBytes": 580278,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69859,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 170,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Senggflueweg from Iseltwald routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102172,
-      "sha256": "7548b7b845ea372f12c7b0519b184d063511906f759f075f2b2b04e92ed0af64"
+      "sha256": "e75d96a7a046e189d70809bac4b9962c5c14aae714fe84e1d4711a27da7f09e8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Senggflueweg from Iseltwald stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "e0f8c71c683234df3c9a23f3a00650cf54a7ed24e8610f572e2d0d7b40541b80"
+      "bytes": 932,
+      "sha256": "d1d56225583353d8cf103229f2282930ddb62a2b901dca3aacc315931edda3e4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Senggflueweg from Iseltwald safety information",
       "url": "safety.json",
       "bytes": 2041,
-      "sha256": "46b1ae42063e6abdc89af0be6f66e90b7332581c604975cf6a169b7fa92bae47"
+      "sha256": "8f5b49850085e77ff7d10c4a9157350ca6b9262976bbfc9ab57e7d88e167cf22"
     }
   ]
 }

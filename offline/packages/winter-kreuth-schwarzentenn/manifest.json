@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-kreuth-schwarzentenn",
   "name": "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T19:45:05.755Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:28.025Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 713449,
+  "packageBytes": 713496,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.6188,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.8,
     "ascentM": 210,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101869,
-      "sha256": "3403a0262c2061a616e29cf8d1ec7c4d4a6277fe1d15b6eb25e2ef800ab5f83f"
+      "sha256": "055c4033625e4f5ca00402d6b304bb670897e0951827c03a5f44333cbd1f8c20"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "fef67d734873d457b4de8fdad33cd5c50ddc5726b28937d7b117fa3b77c37990"
+      "bytes": 927,
+      "sha256": "bb6f5fcd92766c384b1325b9a6bdd1a263aaa12b543efc7a63cc0da92ca7e8a9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm safety information",
       "url": "safety.json",
       "bytes": 2683,
-      "sha256": "c3bde627b0208159036c21da563fb4089ced9d4df74f13160dcd85d88c208606"
+      "sha256": "99314e4b1a596294630b1d0de5f198339da2f04c73e3b6b558b04723749b90d6"
     }
   ]
 }

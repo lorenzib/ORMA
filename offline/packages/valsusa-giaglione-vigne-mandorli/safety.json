@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsusa-giaglione-vigne-mandorli",
-  "generatedAt": "2026-11-19T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.8,
     "ascentM": 241,
-    "highestPointM": 821,
+    "highestPointM": 838,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 31
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-19",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

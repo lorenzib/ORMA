@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11775760",
   "name": "Carl-Toldt-Weg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.128Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:21.032Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436308,
+  "packageBytes": 436830,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73545,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1523,
-    "edgeCount": 1539,
+    "nodeCount": 1524,
+    "edgeCount": 1540,
     "trailNodeCount": 265,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3,
     "ascentM": 172,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Carl-Toldt-Weg OSM offline map",
       "url": "map.svg",
-      "bytes": 231196,
-      "sha256": "928dc6337896a9424d4d744aa406fbd502742c0f52f7fb72711580bba11a6cdd"
+      "bytes": 231620,
+      "sha256": "d082a94811ecb807b2a48cb22dbb652dacf58ce1680c4c478ebaa3a3f1b9fe40"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Carl-Toldt-Weg routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 75720,
-      "sha256": "c6fbcd8db5462c3337b1b16c4c02bec4e9929c04edfcda2619c1bf39994684e7"
+      "bytes": 75770,
+      "sha256": "738cd06f2b760f6ef8791be08ff72c922f56d3e47b956aeb7636091443d2f26e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Carl-Toldt-Weg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 857,
-      "sha256": "30d277f1e33911d37739400c33e5f668ca47622846bddac6989e5352e5a537ac"
+      "bytes": 905,
+      "sha256": "3e4c1be48b1d5572fc9561a1a04428660502f91c8c3f1d9d264e818a1bfbd5ae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Carl-Toldt-Weg safety information",
       "url": "safety.json",
       "bytes": 2233,
-      "sha256": "ef145d83eb218ea46403e7ddbd362486a74384e999d63556423a812361228d1a"
+      "sha256": "8aeb4402d109cdef2b9d0a4081b995208834672ed0228f666fdc79d0cdcc22a1"
     }
   ]
 }

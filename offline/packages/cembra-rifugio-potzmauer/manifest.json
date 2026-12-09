@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-rifugio-potzmauer",
   "name": "Al Rifugio Potzmauer",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.685Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:44.979Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 265182,
+  "packageBytes": 265473,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21962,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.6,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Al Rifugio Potzmauer OSM offline map",
       "url": "map.svg",
-      "bytes": 55418,
-      "sha256": "886020f43aa1ad3f7bdfd28f6dc9a637809db72083457833b148b851a0c16d85"
+      "bytes": 55611,
+      "sha256": "43044705d99f20338a46461faf1fa7f100bd50364cfe2795d15544fbef6e9862"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Al Rifugio Potzmauer routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 69741,
-      "sha256": "19844712875060945ab644b3bd36605cce81746c268fd01dd20c1efbc89ac927"
+      "sha256": "af13412200425f97c4cb47845acc525613b04d22d38a83c5bb86272a045a13eb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Al Rifugio Potzmauer stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 841,
-      "sha256": "8a50e9e09c864c836f7f34fc9f77c76a3eae4e9b1a76fc347b361cd0160b6dab"
+      "bytes": 939,
+      "sha256": "368efca0992df3f40ba97f39a75c2f072984354c582a6a451c59a57bc9fda0ec"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Al Rifugio Potzmauer safety information",
       "url": "safety.json",
       "bytes": 1944,
-      "sha256": "4c597c43f484dbfb03a8cb3bb54cc9f51a59ee588fe99f4a5dda7aa9ab9f7356"
+      "sha256": "cd98396b2e6ed62e47d03eb1cbf62dad183b1e7090d1f806aba5767ef07b8b97"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-da-san-cassiano-al-pralongia-fino-a-corvara",
   "name": "San Cassiano – Pralongiá – Corvara",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.559Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:49.529Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 716294,
+  "packageBytes": 716536,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.52904,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.7,
     "ascentM": 128,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Cassiano – Pralongiá – Corvara OSM offline map",
       "url": "map.svg",
-      "bytes": 324714,
-      "sha256": "b0ed794688c6627b7ee5dc959ac957a0725141d01b2b575dd1cd544923770c9e"
+      "bytes": 324907,
+      "sha256": "dc78239d35dcc766683e0f2290331029bc45d8a1fdee5567f204849f0772ab56"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Cassiano – Pralongiá – Corvara routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 229265,
-      "sha256": "f99141876c28e63134b1ad8541d6c6078194ed2b0088059bf7b06479ec90adb1"
+      "sha256": "8c7e293e15d620a8018ee8b6f74533dd41bdb7bab94ef3b0a473bd8e42c9e368"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Cassiano – Pralongiá – Corvara stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 913,
-      "sha256": "b2e307db5bb5f95107a3431e626d8717c6d2195e5ed27804568ba96a04769e17"
+      "bytes": 962,
+      "sha256": "385acce5249487987813ba6a6d442fa34deb0860d80eb0e5c11586ae0e769d8e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Cassiano – Pralongiá – Corvara safety information",
       "url": "safety.json",
       "bytes": 2789,
-      "sha256": "5fdeb5ae6381dd862e51896f86691d079d93963166aacf31a775f25c4b40c802"
+      "sha256": "0e9f8819e9b996f5ca5917e803d7177fbac7a114e94563e4b50c51dc73bcd918"
     }
   ]
 }

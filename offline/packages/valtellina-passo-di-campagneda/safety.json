@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valtellina-passo-di-campagneda",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 5.27,
     "ascentM": 615,
-    "highestPointM": 2595,
+    "highestPointM": 2605,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 3
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

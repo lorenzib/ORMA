@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-nordic-7-franz-josephs-hoehe",
   "name": "Franz-Josephs-Höhe loop, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.013Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:17.860Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 847258,
+  "packageBytes": 847528,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70309,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.9,
     "ascentM": 162,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Franz-Josephs-Höhe loop, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 525404,
-      "sha256": "5356e5928d3c7d3c0200007a2be54e616c8bce570167f541c621238971db0b70"
+      "bytes": 525581,
+      "sha256": "594ebf284a26009f52831574a8ebe81e28c86f30042322369aa91c12a96430d2"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Franz-Josephs-Höhe loop, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 169259,
-      "sha256": "ce47e06c9704ec8564945006b7ab55179ca4046f155163f317d2ae0aae7e5b69"
+      "sha256": "4b56c471d91c47ffe436bc12f7ddd960f619dbac1a7086fe25be098850a2685a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Franz-Josephs-Höhe loop, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "3ed977d6387e72e889a964cb53cd72ec93acc851d11c2f39e66fb054503a2519"
+      "bytes": 986,
+      "sha256": "8cbc96efe5639b3a07fa7836cc7ab948fced5e78d41ab641933cf3b9c696bc9d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Franz-Josephs-Höhe loop, Weissensee safety information",
       "url": "safety.json",
       "bytes": 1973,
-      "sha256": "3173b8b9827a04cb7873805425f63622698204fe80315416f4f4deedb4569229"
+      "sha256": "ae86bfc0356abeb4246b6a4ce4ffa01f0b3705ba5f360c6fd3c96fbc4bfdcd5c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-boucle-du-couzon",
   "name": "Couzon loop from Saint-Pierre-de-Chartreuse",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.959Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:40.925Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 645835,
+  "packageBytes": 646125,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.33621,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7,
     "ascentM": 310,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Couzon loop from Saint-Pierre-de-Chartreuse OSM offline map",
       "url": "map.svg",
-      "bytes": 299108,
-      "sha256": "592fca43a0a70032b4dcf671c96c09cb6a86975183baa45ef6521009d2d830b7"
+      "bytes": 299301,
+      "sha256": "e340903b676db3f00326af28a64cbaa5a6054d447e2502afcbf8e916a31bd6a1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Couzon loop from Saint-Pierre-de-Chartreuse routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 189064,
-      "sha256": "a289782157070ae410e15c17b3faa2ea429e31953a280b7ac1fda94634827491"
+      "sha256": "40fd6bae3c4d53dccf2833b659c6164da78481404953bcb0d78f1a3462f8d893"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Couzon loop from Saint-Pierre-de-Chartreuse stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "c038172e5820e0e5f41e6e136933a1f2841969b072ac62a72fbc94dd9d673da3"
+      "bytes": 973,
+      "sha256": "af1480521bf8b96043365363ebef37354d19a91484c7e2e139230eb88551f7bc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Couzon loop from Saint-Pierre-de-Chartreuse safety information",
       "url": "safety.json",
       "bytes": 2395,
-      "sha256": "d128aa5e40aa44db3ae2bc85376b71df78fc01b7409d73b252ff4adf084beffc"
+      "sha256": "219ec552042e3f096650dcc269b7360420c42abeb23994a1339597d17e2ca2e0"
     }
   ]
 }

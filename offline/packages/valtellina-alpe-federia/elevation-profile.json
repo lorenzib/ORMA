@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-alpe-federia",
+  "distanceKm": 11.9,
+  "ascentM": 362,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1873
+    },
+    {
+      "km": 0.2,
+      "elev": 1871
+    },
+    {
+      "km": 0.9,
+      "elev": 1940
+    },
+    {
+      "km": 1.8,
+      "elev": 1984
+    },
+    {
+      "km": 2.8,
+      "elev": 2051
+    },
+    {
+      "km": 3.6,
+      "elev": 2087
+    },
+    {
+      "km": 4.5,
+      "elev": 2159
+    },
+    {
+      "km": 5.4,
+      "elev": 2184
+    },
+    {
+      "km": 5.9,
+      "elev": 2219
+    },
+    {
+      "km": 6.2,
+      "elev": 2202
+    },
+    {
+      "km": 7.1,
+      "elev": 2169
+    },
+    {
+      "km": 8,
+      "elev": 2115
+    },
+    {
+      "km": 8.9,
+      "elev": 2047
+    },
+    {
+      "km": 9.8,
+      "elev": 2002
+    },
+    {
+      "km": 10.7,
+      "elev": 1945
+    },
+    {
+      "km": 11.6,
+      "elev": 1875
+    },
+    {
+      "km": 11.9,
+      "elev": 1873
+    }
+  ]
+}

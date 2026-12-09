@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-6401355",
   "name": "Panoramarundweg Concordia 360°",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.345Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:31.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264551,
+  "packageBytes": 264793,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73267,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 14,
     "distanceKm": 2.2,
     "ascentM": 75,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Panoramarundweg Concordia 360° OSM offline map",
       "url": "map.svg",
-      "bytes": 77101,
-      "sha256": "ba15b0a4e567b94e77fa995524893fc8cc67212e548324ed9868747d5dfcdd8c"
+      "bytes": 77294,
+      "sha256": "77130785a8bb5fb49f1a1b4d4acec8a56cb070a2778ac1b65425a88f9a02a27a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Panoramarundweg Concordia 360° routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60558,
-      "sha256": "0a472473735834be7ebc783328a538791b28ccdfcea9c68bc7868cda7f61e1ab"
+      "sha256": "cc6d21b2bbd15fa6e01854f507e723560e2e46fac390e149d890afe42d2a7a00"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Panoramarundweg Concordia 360° stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 774,
-      "sha256": "ae059bef8df2a55c17a8cff3481c633224f7845ebc471971d04fc5b6d408a1a0"
+      "bytes": 823,
+      "sha256": "b756e4e0b82347c97be56045e0300f5b7745cae53d3501265e0d7aa9193a892e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Panoramarundweg Concordia 360° safety information",
       "url": "safety.json",
       "bytes": 1973,
-      "sha256": "31bb6117e434bb56bb9627d8dbd3620f82882c1e68f2ac664b5e83a9a5e59b64"
+      "sha256": "933084197d8277f7b823bc8be7187b865a600800fcae42b29e22e3ff0511e5a1"
     }
   ]
 }

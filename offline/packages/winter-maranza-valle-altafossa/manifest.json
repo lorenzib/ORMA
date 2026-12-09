@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-maranza-valle-altafossa",
   "name": "The Altfass valley to the Wieserhütte in winter",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T16:49:39.480Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:23.619Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1104892,
+  "packageBytes": 1104990,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.821,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 308,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Altfass valley to the Wieserhütte in winter routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 353195,
-      "sha256": "51637ffc8a15160a6bcc58b4bfc8250463f4e4772dde02943960a7b57b863635"
+      "sha256": "b4cc4f36deb09b2f8da59211088f198f2335f3357247724b348dea36164f3390"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Altfass valley to the Wieserhütte in winter stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "347077744d0e254ca2a76852cf87bb643c434c21517aeb0dc4e8f801c487da29"
+      "bytes": 995,
+      "sha256": "b0ed3e81621c0434338077ffde86eddc79e7edfb658ef21ae033016e9b2a1013"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Altfass valley to the Wieserhütte in winter safety information",
       "url": "safety.json",
       "bytes": 2895,
-      "sha256": "b7d5f445ab03dadc150659841828cf5c64c1fa9744c3a39a7b8fa802a19b0eab"
+      "sha256": "24b29d59e100771b87094ad4375a6404e6b221360c506b343789c6020ef9f8b2"
     }
   ]
 }

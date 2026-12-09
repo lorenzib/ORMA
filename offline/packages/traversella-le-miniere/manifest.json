@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "traversella-le-miniere",
   "name": "The Mines of Traversella",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T10:19:45.903Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:01.094Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 597368,
+  "packageBytes": 597418,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.49993,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.3,
     "ascentM": 415,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Mines of Traversella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 111573,
-      "sha256": "e564460418ee02ed3ce91bd22ad50b28c289378e837e2edc9b68eac3c4fbb337"
+      "sha256": "5a053ae1905ab00bbe7b7817a8dd4c10b9f1830f2c91b0588ee7b092e399928d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Mines of Traversella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "0b912869bb68a68203dc119ffc0d06708b717a48df129c86d16b86ad2c3819e9"
+      "bytes": 926,
+      "sha256": "2af282b2cd440b34a944161722721a0ff8f879a6197519a199952fdf61629552"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Mines of Traversella safety information",
       "url": "safety.json",
       "bytes": 2641,
-      "sha256": "d2259f55d59ef90fde785086592ae4c4cbc1e334ccfb34066d767f70ba9a02aa"
+      "sha256": "94c87c95b0f6b50f34b4bd07118fc440731e32e858ecfffd503218ddf61a67b0"
     }
   ]
 }

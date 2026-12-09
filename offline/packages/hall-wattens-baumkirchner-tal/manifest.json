@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hall-wattens-baumkirchner-tal",
   "name": "Through the Baumkirchner Tal",
-  "version": "2026.12.03-beta.3",
-  "generatedAt": "2026-12-03T18:14:06.816Z",
+  "version": "2026.12.09-beta.4",
+  "generatedAt": "2026-12-09T04:50:39.714Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 846399,
+  "packageBytes": 846555,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.29124,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Through the Baumkirchner Tal OSM offline map",
       "url": "map.svg",
-      "bytes": 404805,
-      "sha256": "ed71b28acbe7d49d20ac2b1dc0e3d32819f2f1022a71f9ef70de6f95eef07de2"
+      "bytes": 404959,
+      "sha256": "da4a1fea5536fd15840e903244aa3870a4d4a4ed92ab5ee68189091bfb7d7f24"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Through the Baumkirchner Tal routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 292173,
-      "sha256": "02ac1d19bf58a79b47d14e9a16d95d60c3ea6891c1b0ab6e0b005094edd40f1a"
+      "sha256": "44aa1244caec7c81ca4c47e7ee678b8ae2682866bfaf3576dd50101cbf4d8947"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Through the Baumkirchner Tal stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "4efbdf81e0b215e5d9e52e75e3d534d1fbcaaec718c82b7c434d88dc743963d0"
+      "bytes": 878,
+      "sha256": "3ace94708a8e65eb72081ae37e0dd4d5f93e93e50027040592d4e64aa2039979"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Through the Baumkirchner Tal safety information",
       "url": "safety.json",
       "bytes": 1975,
-      "sha256": "cc51143fbc73382a9b20cceef300c10f6dc27b9135351d89b5a5dc0d88287329"
+      "sha256": "e01805dac213289d393803f2c9f4034f2aae5fd4522c0b60ba67837a7a1ea39e"
     }
   ]
 }

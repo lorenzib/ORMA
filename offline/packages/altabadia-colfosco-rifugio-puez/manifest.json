@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-colfosco-rifugio-puez",
   "name": "Colfosco to the Rifugio Puez",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.534Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:42.942Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 696853,
+  "packageBytes": 697091,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55079,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.3,
     "ascentM": 836,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Colfosco to the Rifugio Puez OSM offline map",
       "url": "map.svg",
-      "bytes": 256273,
-      "sha256": "9332e58028b36f56e9eee44a36b9f487789926f37c7d9cc0ac6923122be44d53"
+      "bytes": 256466,
+      "sha256": "7da90b3b7380a1df62f65b2355e5559debee3983b18ea571c779d461f806b18e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Colfosco to the Rifugio Puez routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219642,
-      "sha256": "edb613d2d9990978cdb4a33e27c35c4bc47f3734008211f7fb4ffae6384d28ef"
+      "sha256": "8ffe497d30161a8b99c888aa4345f0f9e78b1674db2a61066b50e4c62d611920"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Colfosco to the Rifugio Puez stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "0cdb033d5149465c6cad2740cd02f0b3abac034d7f695f0b48be0dbf198dfd21"
+      "bytes": 947,
+      "sha256": "63b7914f7eb104c41026136ea1ed3d76fb03cc4a150729a5c88c24ebba1d0f69"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Colfosco to the Rifugio Puez safety information",
       "url": "safety.json",
       "bytes": 2589,
-      "sha256": "04152daa7a751bddf0b1559e47550c59de5ca2041ec9175448a9f4f94ccf1850"
+      "sha256": "67701f0115350d0bc466c7c3a6fdfccfdb3126d1d3be29f9a7ee6f5002706cc0"
     }
   ]
 }

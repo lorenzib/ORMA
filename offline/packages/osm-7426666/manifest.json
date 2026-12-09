@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7426666",
   "name": "Maiser Waalweg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.388Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:29.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 4132135,
+  "packageBytes": 4142657,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.66096,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 31589,
-    "edgeCount": 31982,
+    "nodeCount": 31642,
+    "edgeCount": 32032,
     "trailNodeCount": 798,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.7,
     "ascentM": 46,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Maiser Waalweg OSM offline map",
       "url": "map.svg",
-      "bytes": 2364833,
-      "sha256": "8b4e2af1a05375eb6f5813eba98b8ea780fc0cc5575b620232588db966281b5c"
+      "bytes": 2372697,
+      "sha256": "e97d1b4631e0e4c765c4102a4147ced032de9e8b51ee56dfa809cbcf2827020d"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Maiser Waalweg routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 1630824,
-      "sha256": "d831e4475484aacc73c9761054a978792474e978938d7ee40955b4bdb98dab54"
+      "bytes": 1633434,
+      "sha256": "d234e7445f9d30e0d3ce4e3203cd6331893a802eb0920a385de9ea1c52d98ba3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Maiser Waalweg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 855,
-      "sha256": "05b81479fb7116feec0252198dbdd2a0a023103f01a6414b221688bfdc817d5f"
+      "bytes": 903,
+      "sha256": "bf5c3dbea885bcc425efa0c40dd94d2d183d605f31bd006bd2ea75a988534889"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Maiser Waalweg safety information",
       "url": "safety.json",
       "bytes": 2406,
-      "sha256": "7a668eb7c19fb97ace29c31a78db7c42b818d66445576ebc3b9e9fc15475381e"
+      "sha256": "cae7e70e477bf5ef2aa8c1967bbe101a6ee0b20f01d551780dde3ff75e1c21f4"
     }
   ]
 }

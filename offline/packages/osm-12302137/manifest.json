@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12302137",
   "name": "Dorfrundweg Mittertal",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.214Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:30.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 421809,
+  "packageBytes": 422100,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.84673,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 15,
     "distanceKm": 4.7,
     "ascentM": 150,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Dorfrundweg Mittertal OSM offline map",
       "url": "map.svg",
-      "bytes": 215153,
-      "sha256": "7eb5400e168c3afcdf36c9ba00bc861970572f391bc595759b944761939e477b"
+      "bytes": 215346,
+      "sha256": "b6cb8ec627356834a2bbaf06ddc9d1489ff5c6d7966e238eafb524f545b7975a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Dorfrundweg Mittertal routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76903,
-      "sha256": "226d495ee4107ca8a75b0154e3d5b56452cddcdcc6ba8635e809ff4f275bdd4a"
+      "sha256": "d1b36f6f387209f862676a475aaf900e58111ec24f1ac27b2c220a59aaa122a2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Dorfrundweg Mittertal stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 778,
-      "sha256": "fccddaabc0f3f0ac3e040941d67f9b2db03fdf5811846c8b502edfd64a893d78"
+      "bytes": 876,
+      "sha256": "fe9a9c16b5823ef70e084b2ce03da5bd537e12b4c7675beb8dc7aa70f28ab4f2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Dorfrundweg Mittertal safety information",
       "url": "safety.json",
       "bytes": 2329,
-      "sha256": "de70045c4c03774793c2c04fcec673021e65e0f7a72aff8a48f7404cad4ca65e"
+      "sha256": "ad6d340ddc2cdf4b961173aa4b5b234d12bf33b26127dc16bf4060927641a21c"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trento-cadine-sorasas",
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7,
     "ascentM": 337,
-    "highestPointM": 791,
+    "highestPointM": 804,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 40
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-01",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-sils-chaste-peninsula-sils",
   "name": "Chastè peninsula loop from Sils",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.826Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 506053,
+  "packageBytes": 507677,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42205,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.3,
     "ascentM": 49,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chastè peninsula loop from Sils OSM offline map",
       "url": "map.svg",
-      "bytes": 228321,
-      "sha256": "57c77ce6ad4be58e25bb6ea08dafa493afd5e94db6e766c21ad13802177bf772"
+      "bytes": 229894,
+      "sha256": "c969411d6afe65cdf361e3ba69a361b068458650f98f36869af6a40ca38e6bf8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Chastè peninsula loop from Sils routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122744,
-      "sha256": "01f713d9f0646f8c6aeeff5c673c0205594626defa8136819a6fa7c7b369dac9"
+      "sha256": "a04778b37fc30454eb3c18e51bd7ae00f308f0df1abbbf58842ca911dea23d8e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chastè peninsula loop from Sils stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "0feb1a28a25a23983f0bb4f3e8cfe7728ce824ff9f9bb79e6b140027869ca391"
+      "bytes": 893,
+      "sha256": "d76daa69b72df20f4768db434239b75bf4316c43ffec9b25d3e8ab6fb8f69212"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chastè peninsula loop from Sils safety information",
       "url": "safety.json",
       "bytes": 2096,
-      "sha256": "6c018efad0ee7c38fbcc781635eea181bc7de789f07911bfdbcc93aa1db48b28"
+      "sha256": "ead6e645ecc3a4606c0112a7f320bb65f49b283443d05e385dbed5a0366b18c7"
     }
   ]
 }

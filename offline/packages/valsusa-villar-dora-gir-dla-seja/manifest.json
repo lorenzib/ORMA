@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-villar-dora-gir-dla-seja",
   "name": "The Gir d’la Seja round the Seja hill",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:50:10.842Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:04.232Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 405968,
+  "packageBytes": 406198,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.10878,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1748,
-    "edgeCount": 1769,
+    "nodeCount": 1749,
+    "edgeCount": 1770,
     "trailNodeCount": 284,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.2,
     "ascentM": 198,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The Gir d’la Seja round the Seja hill OSM offline map",
       "url": "map.svg",
-      "bytes": 177633,
-      "sha256": "c4f5cb91d52c34060f04004cd4ce4e701ba240125d2746e1c38f3891666e2e93"
+      "bytes": 177766,
+      "sha256": "784710319892ebb7b3327767c271d0414fa11562440c00f769a0e1b70ce33f0e"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "The Gir d’la Seja round the Seja hill routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 85531,
-      "sha256": "241e8d6bfe47f416e4203bb81ca26f4564cf2356536088ada92ef830f38ee79a"
+      "bytes": 85576,
+      "sha256": "3c6931fac76f11c69a6904eae12d75340497a80dddcbc4b6894f057e1e1f91f7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Gir d’la Seja round the Seja hill stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 829,
-      "sha256": "bfccf11ce1a6bb0ca270d678d9407cba46d8f12c9f1af52a3cfb554a8c923e3a"
+      "bytes": 881,
+      "sha256": "2dfaa834d963c114aa9202e20c1f704404c690b66ad8284889b8b1ed70e918f3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Gir d’la Seja round the Seja hill safety information",
       "url": "safety.json",
       "bytes": 1950,
-      "sha256": "e85492435a7a81ca7163f771776f646e22457951e259aedf2e8a09d4261b6967"
+      "sha256": "f7e7a3abb05dd3f1379e1007519d797c731b724b1fcae5d85d430f509843c59a"
     }
   ]
 }

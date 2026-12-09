@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-spazierweg-nikolauskirche",
   "name": "St. Nikolaus church walk, Matrei",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.450Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:14.194Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1069339,
+  "packageBytes": 1069629,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.98309,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 140,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "St. Nikolaus church walk, Matrei OSM offline map",
       "url": "map.svg",
-      "bytes": 717424,
-      "sha256": "735464857cd9fcdd221dbe3f7c1a1935e54a97d59060d1de167780d587cc4978"
+      "bytes": 717617,
+      "sha256": "96bc1de7103bb21528449d92921ef2ff177fa0ce4544b4677f606abbaa21ddda"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "St. Nikolaus church walk, Matrei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 206765,
-      "sha256": "5c5caff0ebd7cd2339302637e108c39bf8b4b0ea213169bbda0f892dbacfa43c"
+      "sha256": "b06a8fe6c18ec5328269b9e498fc4bbf0f4f1c2b0130de46cb6d5bb04d68d0c2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "St. Nikolaus church walk, Matrei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "ca72cce7e1af6a760d1b7951f97734791117bc011cc0d4269bc94ffdd38db326"
+      "bytes": 985,
+      "sha256": "7e3991e889fe2f41783f031d8f59c4c644263f19ead234dad0f2e9e39aa0cdcb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "St. Nikolaus church walk, Matrei safety information",
       "url": "safety.json",
       "bytes": 2539,
-      "sha256": "fe8a43790e224679bc9d32cfc89eec076871ffd894b3268cefb81c78e3cb8ab5"
+      "sha256": "ade3bd6acb4f1507e8ce22e32646a7cabfbbe59dffd3d58957ed23e6c6bdd2fd"
     }
   ]
 }

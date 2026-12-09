@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-sentiero-botanico",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 11.8,
     "ascentM": 300,
-    "highestPointM": 1308,
+    "highestPointM": 1355,
     "expectedDuration": "4 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 90
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12173984",
   "name": "Große Schlossrunde",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.197Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:23.274Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 806850,
+  "packageBytes": 806948,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.75214,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.5,
     "ascentM": 130,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Große Schlossrunde stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "3f4b0d4e68913f696dce8820fc47214a9f8c90b6e8a231b3ef422f3a698fa2dc"
+      "bytes": 925,
+      "sha256": "7ca21120a58b0adfcd4c27e934e84f7c35fbc3b826389c1aaf52df0ad40c3c7b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Große Schlossrunde safety information",
       "url": "safety.json",
       "bytes": 2580,
-      "sha256": "9208d79542781b999eba13b1cc1887a16b98c6ac6576a8b71103090e0c0e93dd"
+      "sha256": "8eb9cf98fd64751f7953cf27416dc6731cf5c9e80ac599c2d8c02b32e82bd9a8"
     }
   ]
 }

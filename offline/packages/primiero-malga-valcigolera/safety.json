@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "primiero-malga-valcigolera",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.1,
     "ascentM": 431,
-    "highestPointM": 1879,
+    "highestPointM": 1912,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
     "shadePercent": 64
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

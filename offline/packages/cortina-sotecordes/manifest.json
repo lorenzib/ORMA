@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-sotecordes",
   "name": "Escursione di Sotecordes",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.710Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:39.629Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356704,
+  "packageBytes": 356944,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.524,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.6,
     "ascentM": 489,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Escursione di Sotecordes OSM offline map",
       "url": "map.svg",
-      "bytes": 103603,
-      "sha256": "52674fc0e579252ceb4496b3912d8b19991e3eecd9618beb5ae52110e7e4ae47"
+      "bytes": 103796,
+      "sha256": "f618ad82a731ca0b6bb92c036e8039c0a508843ca9dd0a86131b5eb937f73ad9"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Escursione di Sotecordes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97416,
-      "sha256": "a7141555e4623ef8fc33f2c80e22280c28e85a5e00e65397860a20500965b002"
+      "sha256": "4d8c92cad92bf6ccf883bdd879c56c237efcacd359d55d499e20a8f6d4bc3620"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Escursione di Sotecordes stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 882,
-      "sha256": "38a73b94daeeac37022cd010c4e3020aa67b638875d6a9e44c8a8a48f8e89b96"
+      "bytes": 929,
+      "sha256": "838c5a50e6182f2e0036f3fa88d79de93895fa73a41e69ed3722e0d48c98378a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Escursione di Sotecordes safety information",
       "url": "safety.json",
       "bytes": 2329,
-      "sha256": "d48a684a1910a819cc317d61162714dc1f5ecbab60e16988a666af4dffdee0f3"
+      "sha256": "9910041b320da59d10906ee951326e5635e51016f7355e94eea94e6b5c297c0a"
     }
   ]
 }

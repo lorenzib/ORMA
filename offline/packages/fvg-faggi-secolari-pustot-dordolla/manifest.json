@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-faggi-secolari-pustot-dordolla",
   "name": "I faggi secolari di Pustot a Dordolla",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.919Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:04.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 430676,
+  "packageBytes": 430917,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.4587,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.3,
     "ascentM": 395,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "I faggi secolari di Pustot a Dordolla OSM offline map",
       "url": "map.svg",
-      "bytes": 198872,
-      "sha256": "e87a7c7fd24375d22943859f7fcca4102d6fc4a6939a33d59d83df4acb1cff11"
+      "bytes": 199065,
+      "sha256": "d508318c4dfc4bbbc91745e0d440f3e59f615de336a15f56b4296801fbb7d4f1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "I faggi secolari di Pustot a Dordolla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75155,
-      "sha256": "f7898edb0e860df78adcd3712a37b28ebe0c0ab9a65d7f949e405ab0d45951de"
+      "sha256": "3eda29e95df9c7676be8a99e3c80e4ddf2b72d92526e094d7296662fc611209a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "I faggi secolari di Pustot a Dordolla stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "4b3de888948b05d92f0ffb554505c21e74b4235ba74492ea90ea387025f2c547"
+      "bytes": 929,
+      "sha256": "ec757c2b6e371090d1841b1f2ef0d82d78643a9a63fe9aa77861347d85dd56ca"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "I faggi secolari di Pustot a Dordolla safety information",
       "url": "safety.json",
       "bytes": 1832,
-      "sha256": "c16e36de32e06d1b4eb198af00f98369825704b738c02233c129a70aaa064e65"
+      "sha256": "d34be0fef96d3d6400f4132ad5f31ac938f86944f6e3912adc7bb8321fa4bbd1"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-passo-nigra-malga-hagner",
   "name": "Passo Nigra to the Malga Hagner Alm",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.752Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:41.392Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 644525,
+  "packageBytes": 644816,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.4428,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.7,
     "ascentM": 231,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Nigra to the Malga Hagner Alm OSM offline map",
       "url": "map.svg",
-      "bytes": 343244,
-      "sha256": "a2f4c066b1cd170b845061cb589868a6002f793f0d4ff40b2ab5a4118e84eb25"
+      "bytes": 343437,
+      "sha256": "1b0e12791f293fb1745cd9a028bee71a9fd55c387e3ab21e297675969f99603f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Nigra to the Malga Hagner Alm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142405,
-      "sha256": "d446b0fe1374194c05f8bc4cc5f11cca63125f3b8ca61e12aa7c9dcd2fe113a0"
+      "sha256": "04360b649193079d07544eecd83c7c2ec5080752cfaf1b4261ae11809ef2eeb9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Nigra to the Malga Hagner Alm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "70935827ad77fa64c49348ac558387b3071917def3d77560429202b4d93e3665"
+      "bytes": 999,
+      "sha256": "81a73a90aa3b120f454d24bc24a87e02f5f0de4a45440e56acfc0922fc9d02f9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Nigra to the Malga Hagner Alm safety information",
       "url": "safety.json",
       "bytes": 2038,
-      "sha256": "050aafc41a95a35fa122f9c16ad0343c48f6228a60c79e0bb8bb76380151c85b"
+      "sha256": "ec0878010acb193376abda0866658f5c56cad6de00f8e0127c993af38290fe16"
     }
   ]
 }

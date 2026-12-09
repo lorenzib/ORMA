@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sesto-san-candido",
   "name": "Sexten – Innichen and back",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.737Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:01.424Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1460881,
+  "packageBytes": 1460369,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68459,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 11197,
-    "edgeCount": 11375,
+    "nodeCount": 11179,
+    "edgeCount": 11360,
     "trailNodeCount": 398,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 19.2,
     "ascentM": 462,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sexten – Innichen and back OSM offline map",
       "url": "map.svg",
-      "bytes": 720229,
-      "sha256": "a93faf6c8d75edc651d9808263caa594f8fa7e04edb6269b7d3b25ce8bef5864"
+      "bytes": 720458,
+      "sha256": "25d3b2b8f59939d1484375085a214b28e90fd3ca9a5d606d5d7195ac13cb5668"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sexten – Innichen and back routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 559508,
-      "sha256": "c0f99d7377c6f50fdf4cb9586ad5e86de5efbda61e65cc52303f1ef77ac58d66"
+      "bytes": 558668,
+      "sha256": "07a01f8264192f1284dde00e25ff3c6fdf5d42bdbd9d11b5236fe42c9f05728e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sexten – Innichen and back stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "52fb81bf737d2ab08af4cdde8b69f7bdf1fb6731faa61ad7d5c08f51852e9482"
+      "bytes": 995,
+      "sha256": "229ac95ecfbaec5b0b06173874579232671492856645352f32185e92c5daf5c0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sexten – Innichen and back safety information",
       "url": "safety.json",
       "bytes": 4249,
-      "sha256": "d3b6b6a2d6cdeec95574d8c28e0c06fe0146130a6c3d5594c583c5f5086a5ac6"
+      "sha256": "0fb080f548956b680dab8982268a222c6e7bd3f8e7d5cef54d29fde1ff6a3313"
     }
   ]
 }

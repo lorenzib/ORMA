@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-santuario-dei-pellegrini",
   "name": "Al santuario di Santa Giuliana",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.877Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:35.191Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 438537,
+  "packageBytes": 438779,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41478,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.7,
     "ascentM": 132,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Al santuario di Santa Giuliana OSM offline map",
       "url": "map.svg",
-      "bytes": 209240,
-      "sha256": "9e932a7d5ca09210b1eda4ab92706990731c28edc271fdb724808166243ddc6c"
+      "bytes": 209433,
+      "sha256": "baafe65fad83cec124ce4389adbd8efeda5d8c89f29d739aea5fd701404ea694"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Al santuario di Santa Giuliana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90475,
-      "sha256": "d164906de0380debb4bb77fef1222f57e59c962a39b45f7608b64b81313a9f06"
+      "sha256": "935fe58f4dfadcaba64372390e112d45fc7e9bb074540b891a4a9d1060b9c67a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Al santuario di Santa Giuliana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 845,
-      "sha256": "33965b6b56a173dc1cf8af7bcbd257d1f6fefc79b4e8fabf60107311b3172324"
+      "bytes": 894,
+      "sha256": "20fc98c597ab7b3d833ffd552d5cba6468051867aef665a25e1e475542ef0d92"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Al santuario di Santa Giuliana safety information",
       "url": "safety.json",
       "bytes": 2225,
-      "sha256": "cdb1334f9ff8998b3b4786ce590ec4df5f93aa4bd9767306f649ac4775b55d4c"
+      "sha256": "80044a79968edb52cab2b7259611c58d11dc1edc118dfe6fe8bf9c0931aaf67c"
     }
   ]
 }

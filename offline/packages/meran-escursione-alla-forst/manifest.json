@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-escursione-alla-forst",
   "name": "Forst and the Marlinger Waalweg from Algund",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.076Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:32.859Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 922922,
+  "packageBytes": 923211,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.66925,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.1,
     "ascentM": 295,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Forst and the Marlinger Waalweg from Algund OSM offline map",
       "url": "map.svg",
-      "bytes": 541132,
-      "sha256": "0cde0f07ca138f136d7a4c03d76db35a95c7d6f3f17535f5b2757f476678a1d3"
+      "bytes": 541325,
+      "sha256": "4f17ee197630c898fe3d31f73db96515a91be4ff677406e0e27071c718327566"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Forst and the Marlinger Waalweg from Algund routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219451,
-      "sha256": "a1b8d02c79985d3ae41f65a942c4ada031b86d6d08830d2a2a4e31578c7b126d"
+      "sha256": "f50f20d22e345aa8c6ff505b84483398491e5e18c1c0d3fab65ef2eb4760924f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Forst and the Marlinger Waalweg from Algund stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "5591c33f052e93715167c219ec9a66f28bf940f8cf2998a1ead7407d98981f63"
+      "bytes": 972,
+      "sha256": "dbf45cee27c22e01628c738e949a5b541096f318a051dba14099262989c60f98"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forst and the Marlinger Waalweg from Algund safety information",
       "url": "safety.json",
       "bytes": 2937,
-      "sha256": "ec766d219273e9cfd08bc921ba0c63d63845d63dd1eba10906d8e3310890ea2b"
+      "sha256": "ee2cb0799cf3f3b19e7f146e4c750e11becaf33075d4f8db45b42fecc7dac350"
     }
   ]
 }

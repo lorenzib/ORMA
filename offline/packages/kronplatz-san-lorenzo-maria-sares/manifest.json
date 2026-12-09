@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-san-lorenzo-maria-sares",
   "name": "San Lorenzo to Maria Sares",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.000Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:22.284Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1759935,
+  "packageBytes": 1760174,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.75981,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.9,
     "ascentM": 170,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Lorenzo to Maria Sares OSM offline map",
       "url": "map.svg",
-      "bytes": 1255367,
-      "sha256": "49370276db71f30cddf4d685a05ab1513160f564a758e4d37c4675f30134fff9"
+      "bytes": 1255560,
+      "sha256": "6373605efcf59fb731e09fdc14ab27a2d3661bb0894450d944da32fc783e8d6a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Lorenzo to Maria Sares routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 358757,
-      "sha256": "471de5722bc7d367d1716aab4a230e316061427ca3a54e95e7bbbc2220efdbc3"
+      "sha256": "46d87f78c177a83c67fdb72508a72cde41a7d1980cb759252b13b0cdebae64d6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Lorenzo to Maria Sares stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 882,
-      "sha256": "0ed03b56e2d06e3640578c265ab2306a6978cf0da530ef6c835d117c1c0c5db3"
+      "bytes": 928,
+      "sha256": "3fb90009d59c2550815e6fe679a3c794b3066085a8eb65e4a2fc9920068f7d72"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Lorenzo to Maria Sares safety information",
       "url": "safety.json",
       "bytes": 3213,
-      "sha256": "5142013e56e79c8371b81d6f4fbcf93c6f9acc6032e65faeba4e0ec4065056c4"
+      "sha256": "c89963300c76fbeaeb56c9ca03dad0b5960e39eee65a1aaf4fe039e6c9440613"
     }
   ]
 }

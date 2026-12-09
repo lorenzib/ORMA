@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-masone-forte-geremia",
   "name": "Cascata del Serpente and Forte Geremia loop from Masone",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:41:46.985Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:20.729Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 952825,
+  "packageBytes": 952873,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.47631,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.2,
     "ascentM": 398,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Cascata del Serpente and Forte Geremia loop from Masone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 253892,
-      "sha256": "2be55cd3fbb8fbe1ed1beb1ef9ca210aef190e41b76ccc73958bb4698b1a58b2"
+      "sha256": "16ea8478afa47fafb15a2177d3cd775856881943638d81297525e8723374d069"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cascata del Serpente and Forte Geremia loop from Masone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "c13da739a144282aca517b17dde3bc0b67db39d64f666bcba5d0a29ec2556f5e"
+      "bytes": 928,
+      "sha256": "124aeadd69d58e0ac7a1dc6ae9dca68b39127b7257511b0a4b87b9483a494140"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cascata del Serpente and Forte Geremia loop from Masone safety information",
       "url": "safety.json",
       "bytes": 2762,
-      "sha256": "2ed9302faf466827d1e935b90b01dbfe0a1d058c3a802a83cde868062c1f708b"
+      "sha256": "73831e709db00fcad74a26ecd4d1c3b045338f6e0035961d6d792e26943ac5ca"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-troi-da-li-tea",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.81,
+    "ascentM": 339,
+    "highestPointM": 2075,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 46.503123,
+    "lng": 10.117957,
+    "label": "The P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1 km each way is on asphalt lanes among the houses, and the path crosses the Via Palipert once: keep your dog close.",
+    "The path runs along hay meadows: from 25 April until the first cut dogs may not walk or run on them, so keep to the path.",
+    "Mountain bikes use parts of the way: keep your dog on the lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Troi da li Tea, the path of the tee above Livigno": "Troi da li Tea, il sentiero delle tee sopra Livigno",
+    "The P14 car park at Pont Lonch (1,875 m), at the south end of Livigno, the published start": "Il parcheggio P14 a Pont Lonch (1.875 m), all’estremità sud di Livigno, la partenza ufficiale",
+    "About 1 km each way is on asphalt lanes among the houses, and the path crosses the Via Palipert once: keep your dog close.": "Circa 1 km per tratta è su stradine asfaltate tra le case, e il sentiero attraversa una volta la Via Palipert: tieni il cane vicino.",
+    "The path runs along hay meadows: from 25 April until the first cut dogs may not walk or run on them, so keep to the path.": "Il sentiero costeggia i prati da fieno: dal 25 aprile fino al primo sfalcio i cani non possono camminarvi o correrci, quindi resta sul sentiero.",
+    "Mountain bikes use parts of the way: keep your dog on the lead.": "Le mountain bike usano alcuni tratti: tieni il cane al guinzaglio."
+  }
+}
