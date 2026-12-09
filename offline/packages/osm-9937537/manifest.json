@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-9937537",
   "name": "Le Mont Jovet",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.439Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:32.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 480276,
+  "packageBytes": 480454,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.48919,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 11,
     "ascentM": 870,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Le Mont Jovet OSM offline map",
       "url": "map.svg",
-      "bytes": 160340,
-      "sha256": "ec93f90af26767ae3dc03aea28737aa4af9121059d2c3fa8e6313b85220dd57d"
+      "bytes": 160422,
+      "sha256": "6b39fa43230e501d290a6da4d04cbf83daa70fd80bd67b8ee086d96c5928e176"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Le Mont Jovet routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 181869,
-      "sha256": "81f74e742151b42ca8c8af54fdec045c91575f158079281e351954f529dcc040"
+      "sha256": "d9fcb1f655f9475f331bbe8445518e99e910335809cb72476ac9b9011d5683dc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Le Mont Jovet stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "7c9ce34b7ddf8fc851f484faee3661a78abc2131aad39340bcadf943a38a28f8"
+      "bytes": 923,
+      "sha256": "02fc00c2d6cf8dec6dfc746a58c1400c7a5762154f906eedc03cb94b35e4e2f9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Le Mont Jovet safety information",
       "url": "safety.json",
       "bytes": 1796,
-      "sha256": "3c3b31a899e433d5e36c6f208f3eea16fb9950851b41fa1cac81f2815daefe8a"
+      "sha256": "14c0369fc38ce84d9069c457821f35a6bdf4a77d35b2f1ed00a9f8f8298ccdd7"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
   "name": "Into the Gaistal to the Gaistalalm and the Tillfussalm",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T11:40:23.278Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:20.529Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 602646,
+  "packageBytes": 602691,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.35515,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.7,
     "ascentM": 230,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Into the Gaistal to the Gaistalalm and the Tillfussalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 164651,
-      "sha256": "f1fa69fe50f5d6e2ae3d6e9fa61f5594404e619a63a0dbc53c5bb6e47a7ee443"
+      "sha256": "26c7a3e2b5d4f91411cb1d4504d0a23a840ed9f5ca2ffc041a6f382f7f6ccc17"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Into the Gaistal to the Gaistalalm and the Tillfussalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 914,
-      "sha256": "133e1d8d396dad9e3b64d020e4c3b6b3162f96e785dbab5d3ec4bd6fdc9a0caa"
+      "bytes": 959,
+      "sha256": "91430cea5d7d169742c2a6807fee285d9f3cd727ed9de11fa46b231b6be95a04"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Into the Gaistal to the Gaistalalm and the Tillfussalm safety information",
       "url": "safety.json",
       "bytes": 2611,
-      "sha256": "d70f08f7b911d3d3487a6aa6125a4cbe9aac6a4e51ea8551c088418b31d97ffe"
+      "sha256": "b00cec8a116f1968a174d3fe2513a3471e881bb4b23baa10e1de59a24d6ac96b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardia-reggetto-piani-di-artavaggio",
   "name": "Reggetto to the Piani di Artavaggio",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.062Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:49.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1276429,
+  "packageBytes": 1275674,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89412,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 7817,
-    "edgeCount": 7886,
+    "nodeCount": 7866,
+    "edgeCount": 7936,
     "trailNodeCount": 538,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.6,
     "ascentM": 700,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Reggetto to the Piani di Artavaggio OSM offline map",
       "url": "map.svg",
-      "bytes": 718627,
-      "sha256": "f7753783afadd1e2d829a9a0aa2a9fa1e596e180884a3ec50417407aeb84f13b"
+      "bytes": 715535,
+      "sha256": "b352bf832f38a823030b345d983b13f2c52e566bb2c1f955a644852745b18b28"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Reggetto to the Piani di Artavaggio routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 368060,
-      "sha256": "06234c1b2c574f0528fcfc509d317d89b6ef9a5f2f85cdb7e74d8d0cf62979ed"
+      "bytes": 370350,
+      "sha256": "bd83abaa288cba623857b7fc5eb0e730bd49c758d116a6320ac334670f28ccfc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Reggetto to the Piani di Artavaggio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "a3b27c0e99127a2fd358aa59cb07c39915b649d292e347b1cc21948942a37056"
+      "bytes": 949,
+      "sha256": "9a5161586033ec7847326827cadd22566e820ed7d3bd66f41431cc0dc0fd6761"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Reggetto to the Piani di Artavaggio safety information",
       "url": "safety.json",
       "bytes": 2430,
-      "sha256": "ffc8826e62f3da2d50e27428de380be3e7d48295ab64014631a633d8a114a1cc"
+      "sha256": "2b6b95fdbe70a3c7449074471cb14d2891756f00701dfa4cbaac8a9654b0f4c1"
     }
   ]
 }

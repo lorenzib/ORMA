@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-sesto-chiesa-gasthof-panorama",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6,
     "ascentM": 248,
-    "highestPointM": 1564,
+    "highestPointM": 1570,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 20
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

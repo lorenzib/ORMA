@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-borgo-stavoli-moggio",
   "name": "Il borgo isolato di Stavoli di Moggio",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.918Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:03.953Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380280,
+  "packageBytes": 380575,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.39635,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.6,
     "ascentM": 379,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il borgo isolato di Stavoli di Moggio OSM offline map",
       "url": "map.svg",
-      "bytes": 145220,
-      "sha256": "8e15c12a9e97fa53e1269d9944ff4532de129db555bbe230a00a3962f63b79e4"
+      "bytes": 145413,
+      "sha256": "2d432e6e2f920b7fec2d12f0f67c95171eba2f286b05b8ccdcc52e0681283231"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il borgo isolato di Stavoli di Moggio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 78162,
-      "sha256": "d395004a79aefc91ef5775e41bc481ebaae128846a4f6afb164b37713239f3cc"
+      "sha256": "a5042eacd795cf0499939719e34d34a7fe2c9d800ec01a9fc7aeeb4a1e4298b6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il borgo isolato di Stavoli di Moggio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 863,
-      "sha256": "97cc37f79b22d076415799b70025d194af3e0984a5c0c97b52cfed6bfa106867"
+      "bytes": 965,
+      "sha256": "2fbf8f843392b59445787dbd47f9e3c4880ad554be33e93cc074ab7f5d8dd40b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il borgo isolato di Stavoli di Moggio safety information",
       "url": "safety.json",
       "bytes": 2137,
-      "sha256": "c751aa4418e0e6ae7cd884e64e0ded4b8ae8537adb4bfd2aec37a36aff4f491d"
+      "sha256": "5ef22519988bd577480e24451c400a767bc98dcd439a67282031e010dc9f6476"
     }
   ]
 }

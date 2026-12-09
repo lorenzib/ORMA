@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-sentiero-botanico",
   "name": "Sentiero botanico naturalistico",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.912Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:41.837Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 835580,
+  "packageBytes": 835868,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.22777,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.8,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero botanico naturalistico OSM offline map",
       "url": "map.svg",
-      "bytes": 451356,
-      "sha256": "785e517464be9087a4a2eff9db0b1735fcc6c92e8d9dca3aac6cf21a2811a240"
+      "bytes": 451549,
+      "sha256": "d3073e3c3dcd77bc49f8ab1961a3eaecd48a75fd88e01633f06acc7183926cb9"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sentiero botanico naturalistico routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 228083,
-      "sha256": "a02eacd0ed63c054f2da0f82d8256f69bbe4ca21e20e203548ec329c7e6b4d87"
+      "sha256": "a192fe58aaf48cade5b67bdd4fdb8c6043fecde54e25aec84e6273170b0fd124"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero botanico naturalistico stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "a97950eb88215837b78743419066f2facd2f16e35d68c0227b99991b6bc20675"
+      "bytes": 986,
+      "sha256": "4e8f26459b9bb0fd27bf746adc7773d6ab30e07628c951e56c02aef3ab358574"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero botanico naturalistico safety information",
       "url": "safety.json",
       "bytes": 2289,
-      "sha256": "6843c7245495486a5a29b7fb077bf534e41334914b30b44f76a30ad43e56e32e"
+      "sha256": "0beab0e20b93d40a6066e9b3c96059f4e75ccac2f8440f8d418ae1b56531b425"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-monte-rest-da-passo-rest",
   "name": "Dal Passo Rest al Monte Rest",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.925Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:16.574Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 364606,
+  "packageBytes": 364848,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.34353,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.8,
     "ascentM": 737,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Dal Passo Rest al Monte Rest OSM offline map",
       "url": "map.svg",
-      "bytes": 174283,
-      "sha256": "59b1fd0fa5f65ec637194571ef62b42b49b84096bc713d21cd4e67e2041b7efb"
+      "bytes": 174476,
+      "sha256": "4224eb4c56db04b52abd557a023ebe06f6707b3a17223b254bfda3de81afb974"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Dal Passo Rest al Monte Rest routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 29137,
-      "sha256": "28f66dab898d3d487cc423a9f13dfd91e19b80c8a2c1ba5054a5209d71284c2c"
+      "sha256": "2641c18161432b75a60179ad780e87709ffde6cec37f9c98015c9fd612403e38"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Dal Passo Rest al Monte Rest stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "6c0f46f662cd6031e8748557234313b4394c1fe53881ffea3daeaf9de307bd1c"
+      "bytes": 941,
+      "sha256": "53dad0150f18e8dd1584208dd75dc057ec3e263887fbad00c53ccd85468fff04"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Dal Passo Rest al Monte Rest safety information",
       "url": "safety.json",
       "bytes": 1910,
-      "sha256": "9dda9d0e0d0d0b696da399c42e7410e3dec57d2ece72a5ee763b5ec0067cdb41"
+      "sha256": "6c9428256fe1f6dd811fb7c156394553190558929641adbd0d757a310470d5ce"
     }
   ]
 }

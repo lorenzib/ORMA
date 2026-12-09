@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-venaus-sentiero-gufi-basso",
   "name": "Lower Owl Trail, Venaus",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.928Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:51.854Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 671645,
+  "packageBytes": 671785,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14685,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6,
     "ascentM": 294,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lower Owl Trail, Venaus routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 165843,
-      "sha256": "915a64f406913d02f76e8a154328c31ad4348aad53dab51f5091d296cf41864c"
+      "sha256": "e9a4e9cb1ecbedfaf0604d374162520c9ea0642b94cdc2c7696aa71f26252a93"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lower Owl Trail, Venaus stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 833,
-      "sha256": "9028acc5766076f14e952584b3499d58a2a03d16e0603a1fe65a90eabb08b86b"
+      "bytes": 973,
+      "sha256": "897e4e0c6fdc0e373f6d31dc514e097f68642a471d15c6eb8ea6c1383c010033"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lower Owl Trail, Venaus safety information",
       "url": "safety.json",
       "bytes": 1993,
-      "sha256": "8dd763574fb44eb43e22b9f87af1c9c5d3126ab135cd57ba9204e00f8579abff"
+      "sha256": "eef32219dbecf35e594c669eff06bf70b054aecf7a6c5704e8f2d878196bdf93"
     }
   ]
 }

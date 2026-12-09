@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-pradi-da-le-fior",
   "name": "I Pradi da le Fior",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.907Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:40.885Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 390337,
+  "packageBytes": 390628,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1973,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.1,
     "ascentM": 103,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "I Pradi da le Fior OSM offline map",
       "url": "map.svg",
-      "bytes": 213381,
-      "sha256": "7595bfc467e012ddfb6ec4832f4c8a1e19e1107dec0404827dec0834538eba97"
+      "bytes": 213574,
+      "sha256": "c042ab71ca8052db9e15fc379cadcea3141179e9588d18b9ac29f94cc0997368"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "I Pradi da le Fior routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 41203,
-      "sha256": "cb3b9feb5c5691ae457d4d2fe1518ce714eff91850cd995a4e3699c21e143c6a"
+      "sha256": "b4c9f94acbf8c56cf8789a84d5d08270ae06f2fba963f2bf9ad11af263b48e59"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "I Pradi da le Fior stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "90bf57a464244b6a1bff6524a85e272301817073b82cbce641d3f160a2256da7"
+      "bytes": 985,
+      "sha256": "6216b9b58baf7d5b35c1a1538b36edc1ccbc975e2bb465ec5ed1251c254c8e42"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "I Pradi da le Fior safety information",
       "url": "safety.json",
       "bytes": 1986,
-      "sha256": "b0d9a60e9c7dcb80e470578f2dc5052fd79cd0ffeab2950496cd3772cce87adb"
+      "sha256": "19a6763ba208f6930fad1095d626c101fc8f674ed99af4f26153a9a51a0565f5"
     }
   ]
 }

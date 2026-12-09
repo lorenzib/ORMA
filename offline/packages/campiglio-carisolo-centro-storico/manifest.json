@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-carisolo-centro-storico",
   "name": "Carisolo old village",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.637Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:11.225Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 631966,
+  "packageBytes": 630972,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16429,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1632,
-    "edgeCount": 1646,
-    "trailNodeCount": 217,
+    "nodeCount": 1614,
+    "edgeCount": 1628,
+    "trailNodeCount": 216,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.7,
     "ascentM": 88,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Carisolo old village OSM offline map",
       "url": "map.svg",
-      "bytes": 410103,
-      "sha256": "048fb419e468a7a7aa71b404afe350f7e14d714597e0a3676358b35af079fdf5"
+      "bytes": 409919,
+      "sha256": "d33de3c0684ccc282f34041bd5da226acb2ae47281c3983c8b0f1648a514e93b"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Carisolo old village routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 83082,
-      "sha256": "f2c92764ec8052e3e4d721643352e5c8f1c6d02e69db08f09b3972c39f80d50f"
+      "bytes": 82178,
+      "sha256": "97d91c13ef8505755277f592dfc4775dd5a3675463589ff93aab6c0056bcb7cc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Carisolo old village stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "9b42d9a6a126cdaa01c01d55cbbcd651945db5dae1d968a401c56d5d1b1c9e3c"
+      "bytes": 975,
+      "sha256": "4277279092e8de9623f07b527aed77694d3d85d6c9b55c18414530b0836216b4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Carisolo old village safety information",
       "url": "safety.json",
       "bytes": 2820,
-      "sha256": "48f1a6a144b352287e71648650fe5295eae02b4f19a51af91492055f0707058f"
+      "sha256": "ace58ad47e8c9692fe92794901310d11bedf97f20800c6f3b12dbb315ad71d89"
     }
   ]
 }

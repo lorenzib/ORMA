@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "malga-bissina-val-di-fumo",
   "name": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T17:07:26.213Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:35.583Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 348183,
+  "packageBytes": 348230,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04809,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.1,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 54817,
-      "sha256": "51cd2e3bd64d35890f6279ce6944c2b77cbbc4c0c93adb677b45a3c9e6f086a6"
+      "sha256": "06edcfdb4288d05ca3314fe7cf5b64f4e32f9da3854a69121353053d8b58411f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "f21cd0a486c8fd455b1616f29c14ba6c148d6519ea55c9736781999a649314bc"
+      "bytes": 937,
+      "sha256": "ff43b57acc312d1031b6454f6f16a345a78e1c94535dcefdf4372cf8c73fea16"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo safety information",
       "url": "safety.json",
       "bytes": 2459,
-      "sha256": "d2f899251607e9902f2c871adb30567680716b55041f2563c515120cd99f7540"
+      "sha256": "4574c9fe7b77e28ea3a26d0d9c01e80d8a239e5cff19ea4d4e91d338e30425e3"
     }
   ]
 }

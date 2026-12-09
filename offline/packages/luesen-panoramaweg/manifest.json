@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "luesen-panoramaweg",
   "name": "Panoramaweg, Lüsen",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.064Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:48.828Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 984563,
+  "packageBytes": 985013,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73278,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2493,
-    "edgeCount": 2542,
+    "nodeCount": 2495,
+    "edgeCount": 2544,
     "trailNodeCount": 331,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.6,
     "ascentM": 214,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Panoramaweg, Lüsen OSM offline map",
       "url": "map.svg",
-      "bytes": 711779,
-      "sha256": "84d236354adc053aee2485fe2055afca356c6baa9040c0a062fcccba5768864d"
+      "bytes": 712020,
+      "sha256": "54a42af34c04878a24e3fd009519b4bb3294b9787592722a38408c75662aa6d8"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Panoramaweg, Lüsen routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 128090,
-      "sha256": "502ce6284d4c7d05b522b515da18f63c51e4e5c7b4b842f2c86dd36b1a4af98d"
+      "bytes": 128201,
+      "sha256": "e6ab23c89d87feb671a9b8fa8363d5c6c2179a8bd27bd6423e9b2f2fa292b94f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Panoramaweg, Lüsen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "01c15b966736b5cb5bc20da63700bc03040d39ae3221dd92274d82b838fccf7f"
+      "bytes": 977,
+      "sha256": "609ac71f311ec976b7d8e3be2af53ff01621701de7ab6530d3c2e890f9d03f5e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Panoramaweg, Lüsen safety information",
       "url": "safety.json",
       "bytes": 2716,
-      "sha256": "7fc434c14eed1d6e6466c5bfe46e862988411b4c0177a8c7df30d39c82dedaa2"
+      "sha256": "696fa80081e3c6ce4c1ef38adc4415355230403319ac9e2edb9b5c4aa00cee04"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-ponte-su-funi",
   "name": "Ponte su Funi Rio San Piero da Mezzano",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.543Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:42.239Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 993267,
+  "packageBytes": 992044,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14805,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4617,
-    "edgeCount": 4709,
+    "nodeCount": 4603,
+    "edgeCount": 4695,
     "trailNodeCount": 531,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.1,
     "ascentM": 240,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ponte su Funi Rio San Piero da Mezzano OSM offline map",
       "url": "map.svg",
-      "bytes": 601099,
-      "sha256": "ed6c0689c527505d51379223ea36ba46832d94a809353c5b3516bce4724ef1b2"
+      "bytes": 600514,
+      "sha256": "47abc80c2d41061ac714b4a09c98de403e01b49c0e2938a4b82f64f485af4482"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Ponte su Funi Rio San Piero da Mezzano routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 236356,
-      "sha256": "d22dd8f0d3d07f876cee7b03dc392957efae3c68df22f37db3f6b3fb72dfae8e"
+      "bytes": 235624,
+      "sha256": "cc6e2e03f64c40a2ad540776ed3ff3f6890d3a5a69798bcc49207ad1bb07a6a6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ponte su Funi Rio San Piero da Mezzano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "f1994a055bdd40213975f8866fd396157f1bd85e736e317deb4e898220799c0d"
+      "bytes": 919,
+      "sha256": "60fd1a279a78195fd3c2bf9ecf2a75f8d5340a31e34515c3c202926798d1c894"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ponte su Funi Rio San Piero da Mezzano safety information",
       "url": "safety.json",
       "bytes": 2836,
-      "sha256": "80b448a4112c0c420a41ee957525d04aed0f6e5872bdc7d7dd6006eddb2c0159"
+      "sha256": "c65ad80c03180264a842f31b9938ed29701c091a8c0df1306c1541bad604a60e"
     }
   ]
 }

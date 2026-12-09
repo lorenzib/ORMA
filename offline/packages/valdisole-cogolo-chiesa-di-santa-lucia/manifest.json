@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-cogolo-chiesa-di-santa-lucia",
   "name": "Cogolo to the Santa Lucia church",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.775Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:44.635Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 494253,
+  "packageBytes": 494544,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32544,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 274,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cogolo to the Santa Lucia church OSM offline map",
       "url": "map.svg",
-      "bytes": 261879,
-      "sha256": "f850fe81f34466a1e6c6a75a0ff1443858b5695a5e5698757af0747276a769ef"
+      "bytes": 262072,
+      "sha256": "57fc6394dcd35961763bb4ed6d2e13e20e66875b2c4b5fc546f1c352d72a0ffe"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cogolo to the Santa Lucia church routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 95042,
-      "sha256": "8e76300eb4734b81fb97b99b2d9ce11e12c875343e4b7d15a35c6719b95db2d6"
+      "sha256": "0345b950955e15f98e715eccb45871cde7cc91ff90adfa80a250c2af16a13f9f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cogolo to the Santa Lucia church stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 853,
-      "sha256": "b57aeeee95ef4410a96418f7e131926b35a6fa88757c131293493576a90ae4b3"
+      "bytes": 951,
+      "sha256": "d9214b166d4daaaac71481db59ac75dd81c3a0f505011e7606845b3a0f491080"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cogolo to the Santa Lucia church safety information",
       "url": "safety.json",
       "bytes": 2409,
-      "sha256": "688a8c036bdbfbee8c4ca77b6089c1567946fb29a5cee780b9dd94e97d05564c"
+      "sha256": "6b75310d80b24f22cbebbe58802842f276c4e25148dde544cd0fcc70e9956618"
     }
   ]
 }

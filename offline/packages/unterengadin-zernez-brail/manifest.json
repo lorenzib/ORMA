@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "unterengadin-zernez-brail",
   "name": "Zernez to Brail",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.765Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:40.698Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 948701,
+  "packageBytes": 950952,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65241,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.5,
     "ascentM": 257,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Zernez to Brail OSM offline map",
       "url": "map.svg",
-      "bytes": 505778,
-      "sha256": "abc6c0c8fe653ef073b720fceae4cd00fa8c20d9fc48f6f437543a64029fef6d"
+      "bytes": 507931,
+      "sha256": "ea199e504bbfdbb1fd2a4e45c32b0e1df110431f3d09e4e55cd2b3e58f8e1af4"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Zernez to Brail routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 282214,
-      "sha256": "6e90bc358ec73e87497be948c0dd1cb15e3bfd7b13f23db09d4a4e2a938f8027"
+      "sha256": "12f5625a0f602ca7d6a06c82341af87ae983ceb5c098a2fb2cd33c9fd170f038"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Zernez to Brail stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "325209d0d2202dc7e5a044540d87df860b58cdb90785eb1a6fb3cc4cab1eda0e"
+      "bytes": 987,
+      "sha256": "a32236fcd7f4d7eeabafa38389be987287f228c5cb4068ae92c813c1ef38d867"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Zernez to Brail safety information",
       "url": "safety.json",
       "bytes": 1932,
-      "sha256": "86c078e75a24e7a88aafa028d1c8c3f0aff3ea7712e6a3b9daefbd8bc0586082"
+      "sha256": "3b46939df17ba3e1b580f8ef9f4c0bc75e225e53a32230da9d7041d81dcd502a"
     }
   ]
 }

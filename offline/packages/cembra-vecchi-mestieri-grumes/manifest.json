@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-vecchi-mestieri-grumes",
   "name": "Il Sentiero dei vecchi mestieri – da Grumes",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.691Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:47.355Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 889929,
+  "packageBytes": 890221,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.215,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.1,
     "ascentM": 400,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il Sentiero dei vecchi mestieri – da Grumes OSM offline map",
       "url": "map.svg",
-      "bytes": 633171,
-      "sha256": "dbde36bb855a360d66e260de00a4d24de240e3c16910e04b8c7b87d454e8d2f5"
+      "bytes": 633364,
+      "sha256": "e71c9701044addef2b0aa9526f7bdd15299a8bf34287808ddfc6edaf10acd761"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il Sentiero dei vecchi mestieri – da Grumes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 115569,
-      "sha256": "423f9e6fb06df7a9c1113623cb12a31e1c082868d6ad6ca26639f46be2d584b8"
+      "sha256": "74d015337e98d6cd43eaf58694e58980724619bfc79bd858ea8f0ef96f1ec69d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il Sentiero dei vecchi mestieri – da Grumes stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "84f5360fa128ca0ac5120218043e9f3f9c715467d6d5cc32dd77831596e67fda"
+      "bytes": 979,
+      "sha256": "35f434e5aa893752c42d82e43f51b5fd517c45e10cf8b087b9a8107cb86ed472"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il Sentiero dei vecchi mestieri – da Grumes safety information",
       "url": "safety.json",
       "bytes": 2235,
-      "sha256": "be5691958fd1fd79d1109f53042129999f3af888fbb30930cf878154320c5aa5"
+      "sha256": "272cb9d5a5d2e8d2991b1139ddc6031ba583c428f1670a2cb53534e6b11a8df7"
     }
   ]
 }

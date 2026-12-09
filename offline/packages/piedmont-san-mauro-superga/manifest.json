@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-san-mauro-superga",
   "name": "San Mauro Torinese to the Basilica di Superga",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T20:24:59.147Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:22.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 906951,
+  "packageBytes": 906999,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.07665,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 7.6,
     "ascentM": 476,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "San Mauro Torinese to the Basilica di Superga routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 218382,
-      "sha256": "59a97ec989490145545e0cc8d91576c0db87fee111be76688bec7fd31d06d48b"
+      "sha256": "b49dd878a680ab68276073f8686a0bde81fe9016cece33ee26d7bd69ee321a15"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Mauro Torinese to the Basilica di Superga stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "0781feda3ac77f3b4bca359676180a75437da24a5f7c22f483b99763b73f5878"
+      "bytes": 875,
+      "sha256": "a0db0625386072bbeacbae7cab6c62bd32a268cbf43458327c1a58fe57ab1366"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Mauro Torinese to the Basilica di Superga safety information",
       "url": "safety.json",
       "bytes": 2938,
-      "sha256": "61f0e88f7b39d8ec6df03409dda6c9fad5e1e805b22b67a34e2875c34004b884"
+      "sha256": "9715cde31994364ed75b7514a9b6b1f33f85e9046e1d70f8a45a7e21bfdb6c26"
     }
   ]
 }

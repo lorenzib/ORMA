@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-bivacco-malga-baselga",
   "name": "Bivacco Malga Baselga",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.773Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.183Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 321142,
+  "packageBytes": 321435,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27046,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 7.3,
     "ascentM": 740,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bivacco Malga Baselga OSM offline map",
       "url": "map.svg",
-      "bytes": 119361,
-      "sha256": "bbfba002444fd8ea97aaf3dc1f270879f4cc3f75bc546da54d7b79412f3033aa"
+      "bytes": 119554,
+      "sha256": "b214bd97b0c5556fb34f72ce1d4c4de36039ac5a46e63c60513f62658b938a10"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Bivacco Malga Baselga routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49431,
-      "sha256": "52fe4a0e36b2762871fb50bb1bab4aaa9be2d3f6d8ef3dfbdf7c1f31a8b99ca5"
+      "sha256": "02bc206e30873fbb10303f532d2a2e5c30e451b8c8fc21e73ddd7e6e9c26a7ef"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bivacco Malga Baselga stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 846,
-      "sha256": "6999985b4a0a88a706780fb32e5715ec05ce5b7489cb7b0380570c4cc55b1142"
+      "bytes": 946,
+      "sha256": "976fac1f8c811164a2873b39854d00640e477d2cf4c6dd2c5434fcd040542b1b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bivacco Malga Baselga safety information",
       "url": "safety.json",
       "bytes": 1933,
-      "sha256": "f21c5d270ac4a3e7679d5aea9051454f6cf719cfe8b10d1b40ab6f3fe8466cbf"
+      "sha256": "1e1348ff288ca64cf9b855479299df08ade0f5dc7afae492c94ab59a905c421b"
     }
   ]
 }

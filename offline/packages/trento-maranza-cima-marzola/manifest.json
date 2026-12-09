@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trento-maranza-cima-marzola",
   "name": "Cima Marzola from the Rifugio Maranza",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T11:35:31.374Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:39.683Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356059,
+  "packageBytes": 356108,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01962,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.4,
     "ascentM": 666,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Cima Marzola from the Rifugio Maranza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97492,
-      "sha256": "f716dec0c301dc91fb6ff7f53dca16839dda40c5920ac2b3cbd4a05c799b3782"
+      "sha256": "0e3756d634ef419f0b5080f35081e09c66a88f766c4e4b1fc621038830f22659"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cima Marzola from the Rifugio Maranza stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "d7bd9e826647f1f5952083922d3777c89c11403e8f68ddff38fd31f0a82a9c89"
+      "bytes": 940,
+      "sha256": "59edc41bc9722584c56cc6595d81fb2a93575ef20b602eb8e81008c247fcac73"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima Marzola from the Rifugio Maranza safety information",
       "url": "safety.json",
       "bytes": 2249,
-      "sha256": "15ac2863d895325f2a0a34ce35853825aa628619d4c1b20af4ec308a49d7dd05"
+      "sha256": "a734860e0672977f6c5c0506205fbe59b23ff000604dd7de6cca6b00027c78b4"
     }
   ]
 }

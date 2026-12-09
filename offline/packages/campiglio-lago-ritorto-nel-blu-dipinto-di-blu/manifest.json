@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
   "name": "Lago Ritorto",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.644Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:10.978Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408828,
+  "packageBytes": 409072,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20918,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5.4,
     "ascentM": 339,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago Ritorto OSM offline map",
       "url": "map.svg",
-      "bytes": 195811,
-      "sha256": "9cc5921abe8d9ae7907eac8fce72f4286976566cd685e2555a5fe99f641f8dab"
+      "bytes": 196004,
+      "sha256": "5d1fcd7d4c270a146c723fc59d30832298f42dd103e35997b98a88d9fc269550"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago Ritorto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68670,
-      "sha256": "63528150396d386a9ee525bc3fac08bacac1984752b9cc9a17cbf632073896e8"
+      "sha256": "d25037e39a092a233fc3742b813c82063e84d9c2deb1631361646f3bfa5b87ca"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago Ritorto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 860,
-      "sha256": "970f1e245b15e833b23ef4c7ecef7f1cea0f4bdf7fe69aaa9be4962074c208be"
+      "bytes": 911,
+      "sha256": "83ebd62a33890fd645c32c20755d872e695668b115462f082547bf6795d575d1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago Ritorto safety information",
       "url": "safety.json",
       "bytes": 1849,
-      "sha256": "86f75a68a11e7c2c63eb00ac07f20a5bc471dab35b42d392b2a9b6832640f14d"
+      "sha256": "0877de3ab043bcffb36133a9be0ebfc7cfe39a79ca924604d9d8c997add1058d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "villach-hundsmarhof",
   "name": "From Heiligengeist to the Hundsmarhof",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T15:29:24.883Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:22.550Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 514041,
+  "packageBytes": 514141,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.60031,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.3,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Heiligengeist to the Hundsmarhof routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 82531,
-      "sha256": "9c074d945ef1869c4a1ffdb8b75a9cf59c83d7645379d77cdbc7fd90958c5032"
+      "sha256": "896aea5d694c9ed2e374a50361dfb87042d347225ba71dc6d00e97041d4c9650"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Heiligengeist to the Hundsmarhof stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 823,
-      "sha256": "6feb4f050c9fc847b3abc1fd5e35691542c22848d9daa7d361749c55618cc274"
+      "bytes": 923,
+      "sha256": "320eecaa7fec54d937d06214121be2aaf372afe56a7b2366c03edb2b9f3b41de"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Heiligengeist to the Hundsmarhof safety information",
       "url": "safety.json",
       "bytes": 2105,
-      "sha256": "045bb7ef00cebd9f1f3e37a210f939650f0a03c59cf942a5e66fbe2ea79436d7"
+      "sha256": "4d2741fee01f454948955798a69f21560fcb6e337aad9e78626fd916de5de3c3"
     }
   ]
 }

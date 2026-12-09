@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-giro-delle-baite-lago-di-braies",
   "name": "Pragser Wildsee huts circuit",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.685Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:07.104Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 458428,
+  "packageBytes": 458672,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68601,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.5,
     "ascentM": 590,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pragser Wildsee huts circuit OSM offline map",
       "url": "map.svg",
-      "bytes": 253354,
-      "sha256": "866bcfdc52d628497d8cbc67bca984c907db00bb74b176cee1e9aae69b609015"
+      "bytes": 253547,
+      "sha256": "38adfc857b5b965e88ce087fb8a38e3067dab392bc10f88bc8e75706d76e4b1b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pragser Wildsee huts circuit routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53235,
-      "sha256": "86f4165393df19604e978d890d133dd74a0a0d80ee14cfd8fbeb6086fb60ca7a"
+      "sha256": "b093a9f48ed924add9649b0a7ba869ab003f944af1e348bf8086d9b9b903f9c9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pragser Wildsee huts circuit stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "a8ae3c9a49edc950385325e8a10c50f28da0b9f2280cc309f1eb8654a8e80fac"
+      "bytes": 954,
+      "sha256": "f6a2aecc991e353784acbffda955aae564bd03da693f63cfd24e74e191f750ab"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pragser Wildsee huts circuit safety information",
       "url": "safety.json",
       "bytes": 2152,
-      "sha256": "59c210a52d86162b86845dea2f84bcc8138fcccf19903512581f82894f18b556"
+      "sha256": "85ad87e7e2ca49820cc57b42afc3fff335f6f7d86109a4bbf63767b3a8c46f27"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cembra-pascoli-malga-vernera",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.6,
     "ascentM": 185,
-    "highestPointM": 1859,
+    "highestPointM": 1855,
     "expectedDuration": "1 h",
     "difficulty": "Moderate",
     "shadePercent": 42
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

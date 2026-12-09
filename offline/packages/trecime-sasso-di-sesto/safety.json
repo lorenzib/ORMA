@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-sasso-di-sesto",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 16.6,
     "ascentM": 1071,
-    "highestPointM": 2442,
+    "highestPointM": 2504,
     "expectedDuration": "6 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 25
@@ -66,7 +66,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

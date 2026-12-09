@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11832013",
   "name": "Seerundweg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.152Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:22.388Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 265764,
+  "packageBytes": 265957,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.7355,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Seerundweg OSM offline map",
       "url": "map.svg",
-      "bytes": 102455,
-      "sha256": "ae3fa3a4f595446ea022d300c8ae57f25349dbc701af766b54163eb4a2339b2a"
+      "bytes": 102648,
+      "sha256": "6f9300d19c10af6e167c86318f6e243edc1b413110999ccf14cc1c8517a555bc"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Seerundweg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36477,
-      "sha256": "2c988dfb68e44b19503ac4a4220cdddd213e6ed8659e86811b6c5d8cb0f6b03a"
+      "sha256": "10a11711ba1dbb9bd27613c56bb046f6b4d61091907844d9df90253e8e2e5efd"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Seerundweg stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 973,
-      "sha256": "3043eefffc9d6210ef182699c7e1c53371e4aed4eddc3e48ff1bf81aec28a3b4"
+      "sha256": "39065785f1a32c749c2453db955113b487b29a2c0ee6701d24905dc32edea5ba"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Seerundweg safety information",
       "url": "safety.json",
       "bytes": 1937,
-      "sha256": "fdf96ac103774ec64e5abb620324103653b992134888835f81f4f0e0ae76996b"
+      "sha256": "b7c1f88087f51332582e17aaee455f4a078f4b85c30e22dfea32f73472c1319f"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-dal-passo-del-giovo-al-rifugio-sommafiume",
   "name": "Passo del Giovo to the Rifugio Sommafiume",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.035Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 390859,
+  "packageBytes": 391195,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13638,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.1,
     "ascentM": 168,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo del Giovo to the Rifugio Sommafiume OSM offline map",
       "url": "map.svg",
-      "bytes": 200733,
-      "sha256": "6f78dbd3194544c2bc298b9608600c3f39e0abe14f7bebae275a15ba8c934665"
+      "bytes": 200926,
+      "sha256": "263446f497b6d11ba13d818589a3d2951094b6adde80e24cad2b3f14cb766e6b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo del Giovo to the Rifugio Sommafiume routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 52929,
-      "sha256": "549de0d814b285badb988c24d95dbb6864a2dbbf5f3e8822bc5703329a9f1866"
+      "sha256": "4c08f59312129964d2b02c1e55e5858f2e6e2baf532413ab3563441d500af1b4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo del Giovo to the Rifugio Sommafiume stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 864,
-      "sha256": "049da27e01ce37400561de129fefedfa13984ef18587af6e358c0413015af10c"
+      "bytes": 1007,
+      "sha256": "bdb4583701dd4986574bfbd53557d883d351cd9a887ef7f6c84a0f0aa998e6ae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo del Giovo to the Rifugio Sommafiume safety information",
       "url": "safety.json",
       "bytes": 2359,
-      "sha256": "1c38f134a49adaa495f1a98a28e2adb5ab92cfc9074957f5d57bbcaec420da9d"
+      "sha256": "ba37d8ad8e9bdce95ad1ebaa38d9a32bea0ca23503d68ae51e748fd2fe971fb7"
     }
   ]
 }

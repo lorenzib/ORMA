@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "wipptal-zum-obernbergersee",
   "name": "To the Obernberger See",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T22:36:52.263Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:24.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 428458,
+  "packageBytes": 428509,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.98378,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.7,
     "ascentM": 219,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "To the Obernberger See routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108103,
-      "sha256": "3ae1508ed27249b87b7f21fe72d61371725bd05c2686bb47b301fc8a50387155"
+      "sha256": "4632cf55ce1df7d7630dea811eb0198b83968166add4a72def816b47729c3082"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "To the Obernberger See stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "5e59a96894d9015516acc8061ff878946d5b7fc321130c3333195a190419cf6c"
+      "bytes": 941,
+      "sha256": "4f45fd53c638a58f54438785953ec3dca01c683b1d6f7d773380ca9ef2c46ab0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "To the Obernberger See safety information",
       "url": "safety.json",
       "bytes": 2069,
-      "sha256": "e31329063b4816b189a10f9fe05d6cff32b380645df8ae9911845c9a782f7f94"
+      "sha256": "e00b12a95378b48d02930ff3c46cc76980606a05c6974e7b682e9568511eff05"
     }
   ]
 }

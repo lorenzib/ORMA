@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "surselva-brigels-naul",
   "name": "Naul walk from Brigels",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:43:43.344Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:30.533Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 326058,
+  "packageBytes": 326107,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.76378,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.2,
     "ascentM": 71,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Naul walk from Brigels routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49466,
-      "sha256": "3eb0ab4566ce55a2925a63fcfbfa3a88f60df7319850c1379d0f6065cb539dfc"
+      "sha256": "93adba91f7b9906fecd8886d2f7211da08e5b874794b77ec2621255c24df469b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Naul walk from Brigels stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 835,
-      "sha256": "f074f539cb867553a2c8bfe4972f4d9d2e59c481657521ece3114b8eb8cc9f9f"
+      "bytes": 884,
+      "sha256": "caeea992e00431a10db8efc6c2140b02e072334170d027c80e5f91d6d390acbb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Naul walk from Brigels safety information",
       "url": "safety.json",
       "bytes": 1849,
-      "sha256": "d51d2b1c4ff33b48b173912a86836973c014478e7005ffc07eab14965625a447"
+      "sha256": "1b588a8d14c2f118305fe7a609d0813e3b04afd1cd7a70263bb7e6ce3c813e6f"
     }
   ]
 }

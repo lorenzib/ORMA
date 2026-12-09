@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "antholz-vogelgrand-passo-stalle",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.4,
     "ascentM": 225,
-    "highestPointM": 2257,
+    "highestPointM": 2266,
     "expectedDuration": "1 h 40 min",
     "difficulty": "Moderate",
     "shadePercent": 0
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "paganella-giro-del-lago-di-molveno",
-  "generatedAt": "2026-11-05T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 10.1,
     "ascentM": 232,
-    "highestPointM": 960,
+    "highestPointM": 968,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Moderate",
     "shadePercent": 64
@@ -94,7 +94,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-05",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-escursione-da-umes-alla-malga-hofer-e-a-malga-tuff",
   "name": "Umes, Hofer Alpl and Malga Tuff loop",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.622Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:48:24.927Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 690932,
+  "packageBytes": 691439,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.49924,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 8.2,
     "ascentM": 476,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Umes, Hofer Alpl and Malga Tuff loop OSM offline map",
       "url": "map.svg",
-      "bytes": 410217,
-      "sha256": "89572fd34da21f17a2fd0f8b3b6508d4bce8c5fd36ddb44ddf15d593bfe8a345"
+      "bytes": 410581,
+      "sha256": "45f516fb6e833192edc61cde05564a88229447277093634f05d936f2ef2755bd"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Umes, Hofer Alpl and Malga Tuff loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 123584,
-      "sha256": "af35a25e69948340e1d7c176888f834616f8be2d66feb956d3fa60230809fa30"
+      "sha256": "f11149fbad2ff2fe7308f01aa1be0304e132dbb015dd7147aebe74300976df0f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Umes, Hofer Alpl and Malga Tuff loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 870,
-      "sha256": "eaadb816dea94ead7836c68c0faab0aa46f8891293050aaa40d80fcb60d759b0"
+      "bytes": 1013,
+      "sha256": "427bdbf98d897bcf649f2d41964929c82328a66985c407bc81b12e67f0050cb7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Umes, Hofer Alpl and Malga Tuff loop safety information",
       "url": "safety.json",
       "bytes": 2839,
-      "sha256": "1d7a75d125c80b782a418be5317b6adc8dea47ff203c37c4355d924c05489467"
+      "sha256": "6de3971b7537c2d81d856b62c9e05478e10b7c4fb676b0cd7fe86afcbaf802ee"
     }
   ]
 }

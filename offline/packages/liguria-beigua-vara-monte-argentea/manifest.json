@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beigua-vara-monte-argentea",
   "name": "Vara Inferiore to Monte Argentea",
-  "version": "2026.11.28-beta.1",
-  "generatedAt": "2026-11-28T19:28:11.919Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:56.927Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 783793,
+  "packageBytes": 783838,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.43601,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.1,
     "ascentM": 414,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Vara Inferiore to Monte Argentea stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "e4585f72436fb160df7d03b1909a5c4ff8a55df10d695a03676c1140a5f80041"
+      "bytes": 934,
+      "sha256": "dacea74504c4899f4f6bab35513aba501d8805b2897fddd86ba201ddfcfaf960"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Vara Inferiore to Monte Argentea safety information",
       "url": "safety.json",
       "bytes": 2609,
-      "sha256": "301deca154b6df056e9c89ec3cd9b9b0b8b43e1da52b84e9eae8f5668646bd34"
+      "sha256": "19b307451034c31aec4b031201984595a9ce2e9cefe57c4d57d3f4939d8df4ef"
     }
   ]
 }

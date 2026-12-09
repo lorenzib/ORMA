@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "winter-voels-voelser-weiher",
-  "generatedAt": "2026-11-07T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.1,
     "ascentM": 247,
-    "highestPointM": 1070,
+    "highestPointM": 1076,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 45
@@ -129,7 +129,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-07",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

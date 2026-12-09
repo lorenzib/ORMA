@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-itineraire-poussette-de-belavoine",
   "name": "Bel’Avoine road, Le Cernix to Paravy",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.600Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:31.886Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 605288,
+  "packageBytes": 605794,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77985,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.6,
     "ascentM": 40,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bel’Avoine road, Le Cernix to Paravy OSM offline map",
       "url": "map.svg",
-      "bytes": 331474,
-      "sha256": "e97a7a48d367b1e4449fe2a514a10e151a25e748b647133359b67e20acd671c6"
+      "bytes": 331931,
+      "sha256": "99f1d8a204d8b17755e37fa833e34b4ffa9be7f1a26d1ec3e70d9b02515964fe"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Bel’Avoine road, Le Cernix to Paravy routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 138315,
-      "sha256": "e1f956d61a1b32ff9bcb62a1e817d06476ab3649717ad23ece6ba6ebdcccd055"
+      "sha256": "d4a1c9fcaa54d40ef8833059b7946d8e7c2eb6d044444966d8ea43b20ade2695"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bel’Avoine road, Le Cernix to Paravy stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 856,
-      "sha256": "e7ca084440f0f3d9b66dea2ad8c397845666b7296e9375a1a14bf208ce04d932"
+      "bytes": 905,
+      "sha256": "d7c0d7bb8dc40b2b3d94aa7ce0fec3123769ce3ba79e4d4e7120b0377a532d32"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bel’Avoine road, Le Cernix to Paravy safety information",
       "url": "safety.json",
       "bytes": 2146,
-      "sha256": "48ad9daab6cba2fc0e941d096ecad34f0b9823299398e9e554c31c9d548d09a6"
+      "sha256": "236b431ac19996366df655f35746fa85091eae8b9888caa0896ebee8998fdb1a"
     }
   ]
 }

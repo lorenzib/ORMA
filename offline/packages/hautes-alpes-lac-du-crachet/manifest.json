@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-lac-du-crachet",
   "name": "Lac du Crachet from Crévoux",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T16:10:38.934Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:59.188Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 517267,
+  "packageBytes": 517365,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.53422,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 7.1,
     "ascentM": 584,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Lac du Crachet from Crévoux stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "bdd9bf964aa36e0da634ced543107655da05862ec4169a9f225f0d191e5d8326"
+      "bytes": 940,
+      "sha256": "66793f595ca77326dcb620dd5e19f193a8184f715782774a89ce969f0b798028"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac du Crachet from Crévoux safety information",
       "url": "safety.json",
       "bytes": 2497,
-      "sha256": "6e32e56928742f066bd243c968a6a00171c7ca90f04a5432009d8eba1d094a84"
+      "sha256": "4c1405ef3b19baba3ec9ce49668b91474c4731fa27f159a38816992d0c5ccc77"
     }
   ]
 }

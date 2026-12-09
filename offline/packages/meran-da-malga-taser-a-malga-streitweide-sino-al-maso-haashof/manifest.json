@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
   "name": "Taser Höhenweg to the Haashof, Schenna",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.067Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:35.055Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 631836,
+  "packageBytes": 632074,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70147,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.4,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Taser Höhenweg to the Haashof, Schenna OSM offline map",
       "url": "map.svg",
-      "bytes": 294133,
-      "sha256": "26b56d601443340b797ec86e650a7ea294c169f9b370cad0e05c476043dae95a"
+      "bytes": 294326,
+      "sha256": "5fc6b0a97101d651b87f1da3196c74ac0cd89e1d2380d027e914542220738c30"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Taser Höhenweg to the Haashof, Schenna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 176185,
-      "sha256": "cbd6bafd6082502bfd68bb416b021cd9ed03f9e03eb7529b4a0bc0aec7cc2a8f"
+      "sha256": "950734e8f6991ec6fb01ebddfb3e240a09857076c83f7beadc31451d122d6603"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Taser Höhenweg to the Haashof, Schenna stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 927,
-      "sha256": "ed7087dea05a62dcabe81061ebca1079da9e57361d28987b4e9c98aee184a4f1"
+      "bytes": 972,
+      "sha256": "3fa61a9d8e223e977263bac193f7d5b2672af69e3e009a7ed2450624529449ec"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Taser Höhenweg to the Haashof, Schenna safety information",
       "url": "safety.json",
       "bytes": 2757,
-      "sha256": "62450a2b5808cf1174ae57f60bff79a3749d987f3e7e5468b4ea3af856e2cb6a"
+      "sha256": "285cf294510df851af4afc5bc1fc10ba9c1c0f0508fb73cf79b6368189506469"
     }
   ]
 }

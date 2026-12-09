@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "meran-passeggiata-alpestre-ai-piedi-del-monte-hirzer",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.7,
     "ascentM": 350,
-    "highestPointM": 2107,
+    "highestPointM": 2122,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 25
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "zoldo-rifugio-bosconero",
   "name": "Pontesei to the Rifugio Bosconero",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.040Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:44.819Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375263,
+  "packageBytes": 375553,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33286,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 642,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pontesei to the Rifugio Bosconero OSM offline map",
       "url": "map.svg",
-      "bytes": 110429,
-      "sha256": "509c321b9c397112d34960882003947683009b3e6f3883f0535e69c53d7fae8c"
+      "bytes": 110622,
+      "sha256": "506fb63f3eb5f4457486d7e6f2b83d3c078ba58aa6bf7c98556893158f119ed3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pontesei to the Rifugio Bosconero routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92567,
-      "sha256": "fd97f09a7f953c1a126959922ca1af67ffdeed71631c205e41aaaadafb0cb344"
+      "sha256": "e4f887b1bffb8c30c11149f2a572a90cc94dbf5a1dfd8daa4f835655952b7524"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pontesei to the Rifugio Bosconero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 835,
-      "sha256": "ec7724550406d5ba6dd79001a860c9ac23964e946500e9ff26af11c6ac810200"
+      "bytes": 932,
+      "sha256": "15f3328f8460ef4b35ff6eaa465c4faf6330f4b3dc55ee51b4122e60d11ec659"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pontesei to the Rifugio Bosconero safety information",
       "url": "safety.json",
       "bytes": 2336,
-      "sha256": "e482b3c162f84ed939ba93508615442c7599ce832e9eb8dd4f327d5a0b5970e3"
+      "sha256": "b9628be1c06e31ad88c6e5387d27f3086d4410017b8bbbd284d086d01d35d4f2"
     }
   ]
 }

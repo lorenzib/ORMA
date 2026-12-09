@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-schwanden-blueme-loop",
   "name": "Blueme tower loop from Schwanden",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T17:05:57.990Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:47.774Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 647879,
+  "packageBytes": 647975,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73486,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 8.2,
     "ascentM": 318,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Blueme tower loop from Schwanden routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 152176,
-      "sha256": "5f3fd3ab505e1bc04c5059fc86ee68187bee30fcd6440545c89aa84d93533771"
+      "sha256": "443009b50752fc7c87a0dbac7bea02604b4ed1bbec2d487a38c5a42d56471aab"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Blueme tower loop from Schwanden stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 847,
-      "sha256": "2e07464cfa0427476dabc7d439d6a15a4493f8c04e3ef711ca94bd6402e8170a"
+      "bytes": 943,
+      "sha256": "7289c63ffd32888aa8a01c78fa115d6217cca4500e7dfecbfc12558f976c375d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Blueme tower loop from Schwanden safety information",
       "url": "safety.json",
       "bytes": 2169,
-      "sha256": "8b5aaba457fc23a56142bcff6d564932b5eedf8f453afb6d6b72a6f0acd0563d"
+      "sha256": "a4f4c35751062e4dfaa293a9ce81c5ebc5b47e65327b8232439905c9fb242941"
     }
   ]
 }

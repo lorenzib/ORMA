@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "lario-alla-ricerca-di-un-panorama-unico",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.9,
     "ascentM": 679,
-    "highestPointM": 1049,
+    "highestPointM": 1070,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 92
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],
