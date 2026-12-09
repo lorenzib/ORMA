@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "berg-drautal-17-kraeuter-rundweg",
   "name": "The 17-herbs round from Berg im Drautal",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T12:05:08.395Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T05:04:52.501Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 849807,
+  "packageBytes": 849859,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73446,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.7,
     "ascentM": 246,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The 17-herbs round from Berg im Drautal routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 185466,
-      "sha256": "db3d58f385889214d1704a7d113ec052f2f5569ef839e258451fc74bb355539f"
+      "sha256": "37ac77cb77b4d07151a8044df4e1be83a5370af5aab4daaf958b230073b2b641"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The 17-herbs round from Berg im Drautal stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 877,
-      "sha256": "ccd8db5a60ef4a8f14441ab2e922c5e2aa143c0faabaa630c616995f891df2e4"
+      "bytes": 929,
+      "sha256": "67aca8a96543bb3ffbfe97675f84cfccb90a987120f344a61f352da1bb9d675f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The 17-herbs round from Berg im Drautal safety information",
       "url": "safety.json",
       "bytes": 2494,
-      "sha256": "55adb028767e6c37a1cf2b535e3de11df383e8bac65d00bf7b31872d42a54246"
+      "sha256": "1e840faca04f0c5cd45ef5fda2004c6bcdc4705b4e59b82e08479314a0ecadce"
     }
   ]
 }

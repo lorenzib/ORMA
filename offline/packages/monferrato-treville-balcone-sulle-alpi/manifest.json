@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "monferrato-treville-balcone-sulle-alpi",
   "name": "Treville loop, a balcony on the Alps",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:35:28.981Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:37.210Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 350505,
+  "packageBytes": 350599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08323,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.2,
     "ascentM": 210,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Treville loop, a balcony on the Alps routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 103666,
-      "sha256": "763fee2c906c14ce074f42d25af2819a2b0e52d94780e4c6650ab92dcc9e80f4"
+      "sha256": "d630ab0b2b30b02f2d7e617dcc6445d177ac151f08c86e48f97a6cc91cce6ba1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Treville loop, a balcony on the Alps stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "7812ed217fd26ec608a290217286b81ef1f8c18eb2251bfca3f7e2a6b5ecc7f4"
+      "bytes": 981,
+      "sha256": "928a62f84606f3a5ef98a3c395534ea274fe3e58571c94f356fc7153ae54f638"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Treville loop, a balcony on the Alps safety information",
       "url": "safety.json",
       "bytes": 2635,
-      "sha256": "78a3c139acad3f1234d914eb38fa11930dd6035d94ca290f90cf325400c37290"
+      "sha256": "147188911dff4aee713c26bbe8ba7fc6d762d2e5fc766371806c53f36a9c9a03"
     }
   ]
 }

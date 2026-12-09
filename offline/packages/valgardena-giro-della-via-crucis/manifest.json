@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-giro-della-via-crucis",
   "name": "Via Crucis, Santa Cristina",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.835Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:50.426Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 575618,
+  "packageBytes": 575862,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55496,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.3,
     "ascentM": 138,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Via Crucis, Santa Cristina OSM offline map",
       "url": "map.svg",
-      "bytes": 291683,
-      "sha256": "23bf8882e0ec28e1a59dd49458bbe789cdd18e17643a2a1824d1f5110b86126d"
+      "bytes": 291876,
+      "sha256": "c7f4b6e0c741bb2979931b7566994137457bedf1432e3fc9a90adf214959bb0f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Via Crucis, Santa Cristina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142035,
-      "sha256": "c0e0a9243a5d8e0c100ccba634416bcc87faf2e13030dd56e2d56c5fdd48d60b"
+      "sha256": "a592ce1c238a570a9e1ace6218b81693890e4f3ba2c0ec84081b873497afa8ff"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Via Crucis, Santa Cristina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "fd5654bfed95f67e78f84a97bbbd83361810edbb9039cd95ecfe13ef92336d55"
+      "bytes": 943,
+      "sha256": "cf634655af011318453406c918cc3ddc382c00dfa2d3f475e9d3c0ff7236bba8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Via Crucis, Santa Cristina safety information",
       "url": "safety.json",
       "bytes": 2468,
-      "sha256": "12289d90b8a90870ac8d798780e5aa09398fb9447c4d7908bbd7338f25d12c94"
+      "sha256": "5b8207fee3174aa53c8359824202c3cf15dcebc7e212be199fad52375f784156"
     }
   ]
 }

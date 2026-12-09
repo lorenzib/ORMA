@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "heiligenblut-jungfernsprung",
   "name": "Heiligenblut to the Jungfernsprung waterfall",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T12:02:37.399Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T05:02:36.845Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 622579,
+  "packageBytes": 622675,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.00751,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 196,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Heiligenblut to the Jungfernsprung waterfall routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 133854,
-      "sha256": "bac1867c06852fff94a4f3bea6fed7e4325ffd0fe0bfd7914e53da992f01d631"
+      "sha256": "d02fc4e75a7d26108ef9c1e6f218b9d6a6a6433403d8955fd2b0614d6007813a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Heiligenblut to the Jungfernsprung waterfall stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "f77cd11c7c759ef1d13c09dd25d7af8115692ab6bbe86eea64ae73e37294a050"
+      "bytes": 992,
+      "sha256": "402c67d08b459ef6ab7e3d0b98e449cf0abcd5677ddffd7a4679715cf1189d7a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Heiligenblut to the Jungfernsprung waterfall safety information",
       "url": "safety.json",
       "bytes": 2139,
-      "sha256": "4e634d3e4eb25ddd39af7c9c5a310917d32fd794c30e3552efa6e0f01c21712e"
+      "sha256": "3f6104f3af707e3c054403a89905945af5187b1bcad1e36169ecf11e5b38a1f3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-sentiero-della-roggia-a-gais-sentieri-degli-elementi",
   "name": "The Gais channel path loop",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.002Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:21.432Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 654036,
+  "packageBytes": 654277,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.82282,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 140,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The Gais channel path loop OSM offline map",
       "url": "map.svg",
-      "bytes": 416594,
-      "sha256": "d6d0880c12683406c67823cc71093b200c03901721ed397b6fc8c66c555aa6f4"
+      "bytes": 416787,
+      "sha256": "7e80af0383c66fcfaef4462994bc8240afa3bba80e66c898c67c3afd72bcf118"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "The Gais channel path loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 98072,
-      "sha256": "ebba9591032e9f265597a69b61804680bc23d406e52e49914b113f9d578826fd"
+      "sha256": "c670ef080257b3ef134629165047d260a51ca086e797a6354aad42aa284d701f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Gais channel path loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 911,
-      "sha256": "4f3bfe2770a18538d572340d6ddb31ae4d138d3cf47c92788015ca21bf7411c9"
+      "bytes": 959,
+      "sha256": "17fcf952db91f5ba0001bef217cc04c1fd558f802c9a95ed77514e18a30b4cc3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Gais channel path loop safety information",
       "url": "safety.json",
       "bytes": 2798,
-      "sha256": "6f53a991862af727bcbb4000201b6860d9be2bc04bc537200ee8b07d06188b89"
+      "sha256": "03b082bdeecb0a816668151f98036b41ed7632b11fa11459541d745c804c523f"
     }
   ]
 }

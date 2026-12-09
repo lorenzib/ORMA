@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-laghi-di-colbricon-da-malga-ces",
   "name": "Colbricon lakes from Malga Ces",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:47:08.555Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:19.488Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488919,
+  "packageBytes": 488968,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26688,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 260,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Colbricon lakes from Malga Ces routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32244,
-      "sha256": "119da05065cd491be31b0eefd1e33872db41e9c1421b1ecf8116bf0096880499"
+      "sha256": "4183ecd8c9115cb989764abdb585ca4826447b3117be227ecabdd299a547acf1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Colbricon lakes from Malga Ces stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 851,
-      "sha256": "ca22b625558f9a51e7daf5a6d0b6db242e5224d653381c4abd24149a175042a9"
+      "bytes": 900,
+      "sha256": "a8d4ac105c708290be54c414488e1ea1aba598b1c9be126d06f0433f8705500f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Colbricon lakes from Malga Ces safety information",
       "url": "safety.json",
       "bytes": 2593,
-      "sha256": "a08e62f26caea16ea5070b0d12c1acecb0560ecba14b87ddb4eae2d0c7b1890a"
+      "sha256": "64e8b2fc32e1c2f904f19257c7fb9c0205cb571a58fc52c67594c33e1ccda429"
     }
   ]
 }

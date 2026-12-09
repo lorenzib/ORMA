@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "sassom-monte-corno-battisti",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.3,
     "ascentM": 434,
-    "highestPointM": 1744,
+    "highestPointM": 1777,
     "expectedDuration": "2 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 50
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

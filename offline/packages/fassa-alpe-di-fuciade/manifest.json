@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-alpe-di-fuciade",
   "name": "Alpe di Fuciade",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.831Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:36.335Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 440077,
+  "packageBytes": 440413,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37487,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6.9,
     "ascentM": 94,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Alpe di Fuciade OSM offline map",
       "url": "map.svg",
-      "bytes": 219175,
-      "sha256": "1ee080fd422334de907fafa6cd7168e72dbba93df04d5bf48446563929a25023"
+      "bytes": 219368,
+      "sha256": "278411516495d6f690185fdc21cfe8325c96c69015bd55ece13226c4bd227fa8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Alpe di Fuciade routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68489,
-      "sha256": "bd4765d9d2f0d7a9ccbd5b9f2cf09f4ca2aa9eae7820825a74ef87ff351d081a"
+      "sha256": "b83cb89c8ec22d1d68f3412b0c748b1003416c842102a904ddde9ef69fc8a5be"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alpe di Fuciade stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 837,
-      "sha256": "0f8ac87166ad3418424bbda61b06c7262f09369a76444c8c9b2f59f65900d269"
+      "bytes": 980,
+      "sha256": "89370e0eb2dab54a85c930531af4b0a0553bef9542c5a92af8e38adb196a7818"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alpe di Fuciade safety information",
       "url": "safety.json",
       "bytes": 2314,
-      "sha256": "bbed67e8bb167da75fab00d15c57c8fefdaf28501fcb271c3db4b553a49c97ca"
+      "sha256": "0a482958e3c851b813f6537edab0d256a8cd8713d07c0ba9e266aba9afadc44e"
     }
   ]
 }

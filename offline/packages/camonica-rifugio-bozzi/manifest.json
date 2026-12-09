@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "camonica-rifugio-bozzi",
   "name": "Rifugio Bozzi from Case di Viso",
-  "version": "2026.11.23-beta.1",
-  "generatedAt": "2026-11-23T15:13:32.040Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:00.462Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 363252,
+  "packageBytes": 363301,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29324,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.7,
     "ascentM": 606,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Bozzi from Case di Viso routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74796,
-      "sha256": "e43baf93c871264d63b26fece895cb4e8127a4dd5f927527e343cdb4012bddd1"
+      "sha256": "ca23100b7a15c165e7313667566330a20efb7be4d9238e2c7ead6060c597656c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Bozzi from Case di Viso stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "0a51598b843611d1cdb57e17062443b4a0e1ec91121669c5f83154b529e6fd32"
+      "bytes": 938,
+      "sha256": "3f909cc4d8ff32d5dd01c183531df61060733d0d063609d6fa28c4a075b359b3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Bozzi from Case di Viso safety information",
       "url": "safety.json",
       "bytes": 2598,
-      "sha256": "bb6d9b43eae899bcf8229fcd8431c8adfbcb1345790397a479f066b70ca83eef"
+      "sha256": "fa461173646d1db54584f9ea07b993416f96828af91725db05be919b52b0ef93"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-iseltwald-muoschbachweg",
   "name": "Muoschbachweg from Iseltwald",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T18:10:06.338Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:36.814Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 580082,
+  "packageBytes": 580128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69913,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5,
     "ascentM": 312,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Muoschbachweg from Iseltwald routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 96091,
-      "sha256": "cf76e31d8aa4ea9d1fdf19530524799fbf12f2dcdb8f0fa6b9abcf2deec8521a"
+      "sha256": "b56db931179532f1f32b7765a1208ab086a16010a75964f9f7bcef7b133782aa"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Muoschbachweg from Iseltwald stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 833,
-      "sha256": "afccad086194bbbe1d40099c2f2bf79919c6912e491699b2bcde74bba8b22348"
+      "bytes": 879,
+      "sha256": "b636a83c8583028de959181c2402b9d934dd33148d0c29b964f5231eb4933e12"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Muoschbachweg from Iseltwald safety information",
       "url": "safety.json",
       "bytes": 2093,
-      "sha256": "aa2e2de382071db80733ad746d9b6eec893aeb6d4fd81544aa817b8f1644e161"
+      "sha256": "76e7d7c0bd02fa9f6b45aa8da6cd3ce73a7ea17e0d5f882b759e9b92d6f8a506"
     }
   ]
 }

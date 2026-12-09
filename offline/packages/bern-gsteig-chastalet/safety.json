@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "bern-gsteig-chastalet",
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.6,
     "ascentM": 440,
-    "highestPointM": 1491,
+    "highestPointM": 1511,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 30
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-01",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-siror",
   "name": "Siror",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.561Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:37.788Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 994608,
+  "packageBytes": 994897,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17444,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.9,
     "ascentM": 69,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Siror OSM offline map",
       "url": "map.svg",
-      "bytes": 690509,
-      "sha256": "05c5866d3f844e291c4e777cbf6ec363981c6fc0e30eca96ad59891b3b1c5513"
+      "bytes": 690702,
+      "sha256": "0b7bf6e21cc1758480cba359198ae5ea0ede8c116df178799997db07dfd5dcf9"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Siror routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 167151,
-      "sha256": "5aceca032a32cea33d92515baed3abeec5eeaa97f3cb12173a34e34b83bbb19d"
+      "sha256": "ce089e7d3436d446c34fe393c4b39c553b74e498d1138e3695418e9dee898918"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Siror stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 814,
-      "sha256": "e31a90334f0f0a936058a88f1d1125ffaa4d3590dd83229a2e1ccf0aa891a837"
+      "bytes": 910,
+      "sha256": "4c8abcc4ed10201b28886eb9f55b9fef668caa88d6f8d12a0bcd4ac187ca9ae9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Siror safety information",
       "url": "safety.json",
       "bytes": 2328,
-      "sha256": "ac7b3e6be24e0e0c47f49c506a5cf2dccbfe493a237d82c6846285bfe9331666"
+      "sha256": "5a37fd10b387d48a31e7982bb75eaf5092246f6081549de35fa8971c15140ece"
     }
   ]
 }

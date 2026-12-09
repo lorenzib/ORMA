@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "mezzolombardo-val-del-ri",
   "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T12:24:45.265Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:26.933Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 761952,
+  "packageBytes": 762002,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18349,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.4,
     "ascentM": 715,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 184648,
-      "sha256": "d5d5b323c883fc65ed5b55a4ea1ac8504fc181c197663e9222b58e03defe5b1f"
+      "sha256": "b82a853bf0223eede44029cb10f2314c707120a3e6ad838cc29843b3c85df17c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 873,
-      "sha256": "7b82afde1be47cb5ef01b2852b0111be9dff406a4c2033e5cddb491b0ae74c6e"
+      "bytes": 923,
+      "sha256": "f5570bec578c1a60782839a2fbd7d1760eea01ea3033bddb2dc7321bbdc38562"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella safety information",
       "url": "safety.json",
       "bytes": 3052,
-      "sha256": "ad17833b36ec7b045cc5610319f192243a4daa0645758d1c4307ba7d6fefd1bc"
+      "sha256": "c8b3e3e3a6294b0eab4e87d1c24f7f063a04faa620e366f4a4b9dab75b519b86"
     }
   ]
 }

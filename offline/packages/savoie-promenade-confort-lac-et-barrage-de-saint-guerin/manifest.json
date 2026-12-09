@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-promenade-confort-lac-et-barrage-de-saint-guerin",
   "name": "Lac de Saint-Guérin shore path",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.605Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:31.611Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 314958,
+  "packageBytes": 315298,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63705,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.4,
     "ascentM": 50,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lac de Saint-Guérin shore path OSM offline map",
       "url": "map.svg",
-      "bytes": 91167,
-      "sha256": "b43d780514bc1fc2be8250a8f86291c9b1b3ab0bb90fe1498787a82d5619bc06"
+      "bytes": 91360,
+      "sha256": "3ff4c0d56aefd3883484eac3fafd2a42742815be425f0bab335707a24a301b79"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Lac de Saint-Guérin shore path stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 863,
-      "sha256": "b9ac689d1cf4837cfb415504db64719ff2f64be3ec9ec23c94e82dea1cb059ab"
+      "bytes": 1010,
+      "sha256": "adee4cc9eff9a6b703fdfcf949153bb786b9662454c053939efa79a9c59d0c1c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac de Saint-Guérin shore path safety information",
       "url": "safety.json",
       "bytes": 2468,
-      "sha256": "87d20069650f45d79e12cfb934ae6beaecc3762384f72c1c167d427a180ff6cb"
+      "sha256": "9e6eaa435c600badea3230f9855aff6ba5a82ca3532ea6e271cd843463eafc75"
     }
   ]
 }

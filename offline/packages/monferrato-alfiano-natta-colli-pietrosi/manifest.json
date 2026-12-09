@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "monferrato-alfiano-natta-colli-pietrosi",
   "name": "I Colli Pietrosi loop from Alfiano Natta",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:37:44.256Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:37.591Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 407638,
+  "packageBytes": 407740,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.04493,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.5,
     "ascentM": 178,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "I Colli Pietrosi loop from Alfiano Natta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101649,
-      "sha256": "563b74d6a5bc76f0d6ccc2dd90f6a131590a85bf67780afb1eb40fc9d0435e30"
+      "sha256": "e9e47520696fb8a55af8dc77587a733a9ece94438d788261e0d25bce44553c14"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "I Colli Pietrosi loop from Alfiano Natta stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "11f5bde4e887654266f0bccb0bda810339dd3902de5a28ea534d8c8602aed4b4"
+      "bytes": 932,
+      "sha256": "7a6e222a8fb5d831dca374222e8d04928fb5600548bbe9638731600faa6868fe"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "I Colli Pietrosi loop from Alfiano Natta safety information",
       "url": "safety.json",
       "bytes": 2311,
-      "sha256": "0756af93d1f595a0c9f4317e8e189163cfd20aa2326bd20133ef22a8b36eed47"
+      "sha256": "456b00941f886aad1ee5a316cf524a19d67654c18434c326f0116fa5b299e85b"
     }
   ]
 }

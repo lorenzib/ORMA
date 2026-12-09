@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valdisole-passo-tonale-forte-mero-forte-zaccarana",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.1,
     "ascentM": 250,
-    "highestPointM": 2053,
+    "highestPointM": 2099,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 38
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

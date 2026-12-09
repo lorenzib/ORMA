@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "rendena-giro-del-belvedere-giustino",
   "name": "Giro del Belvedere",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.586Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:02.657Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 484220,
+  "packageBytes": 484461,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14496,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 1.8,
     "ascentM": 53,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro del Belvedere OSM offline map",
       "url": "map.svg",
-      "bytes": 284551,
-      "sha256": "8f0d15982e95d59b574633a3abbab49c5b370386a0e680dd5e32a7f4a36ca352"
+      "bytes": 284744,
+      "sha256": "1069574802ce20d431b0faae05fb7281a5bf053b16ef10575d209e59c7b90a67"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Giro del Belvedere routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 69419,
-      "sha256": "f10ff078cfe4e92cae7b973aa3e5fd29ba7a93230e4e007f8ea268ccf365ae5a"
+      "sha256": "ae7c432157e405574edb2f7b66e22e7ac76f353e7048632d26f63d27d135370c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro del Belvedere stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 835,
-      "sha256": "37b0099ea5e6d6e8d741130de4c8e15ea85d3d0689703b9fa22198fdb185aeb7"
+      "bytes": 883,
+      "sha256": "15fdf8de8be3b99c08f294646479a56c317d433523ced07367fbedb9c58c182f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro del Belvedere safety information",
       "url": "safety.json",
       "bytes": 2090,
-      "sha256": "4d9813473a7ef58ae10f8cbee9b6e872de995e7ca2daf210c978882f833100ca"
+      "sha256": "5a0a454ea2273b90afacde8cd9e2c0b4a03d3d12a499173eb9df2489cb0bcea5"
     }
   ]
 }

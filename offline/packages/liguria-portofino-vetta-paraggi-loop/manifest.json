@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-portofino-vetta-paraggi-loop",
   "name": "Portofino Vetta, Paraggi and Portofino loop",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:40:02.639Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:20.168Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1827009,
+  "packageBytes": 1827052,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.29988,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 13.9,
     "ascentM": 620,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Portofino Vetta, Paraggi and Portofino loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 735917,
-      "sha256": "1bb66f662d139dfae75cac9e795d49d0dda43d0c359570990fa15227a45b1bc8"
+      "sha256": "822d88fbfae239c438402bf6bc846e4ad4f2a3f0176273bb55480abdad71ddfb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Portofino Vetta, Paraggi and Portofino loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "7048ddfd358cdabf1da986e3047c4589174c436395320c8cfc0913e3231be795"
+      "bytes": 934,
+      "sha256": "aba410c6912ef576cf3a163dec866f8c811f55e9f22dde7945bdf09b100de43e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Portofino Vetta, Paraggi and Portofino loop safety information",
       "url": "safety.json",
       "bytes": 2935,
-      "sha256": "f1e96bc5fbee028fc80361c59a94857bad46b59ea757c414c7738fb8a63c510f"
+      "sha256": "59c247a01da04c72164d10926abe73d1bf7ad5bbb3dabf47843dbc92e2de0aa6"
     }
   ]
 }

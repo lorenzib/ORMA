@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "erterle-malga-masi-fravort",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.8,
     "ascentM": 580,
-    "highestPointM": 1981,
+    "highestPointM": 2017,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
     "shadePercent": 50
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

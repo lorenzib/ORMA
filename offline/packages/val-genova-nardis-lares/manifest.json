@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "val-genova-nardis-lares",
   "name": "Val Genova: from the Cascata Nardis to the Lares waterfalls",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:08:44.153Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:31.623Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 500055,
+  "packageBytes": 500106,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15304,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.2,
     "ascentM": 330,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Val Genova: from the Cascata Nardis to the Lares waterfalls routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 73066,
-      "sha256": "122b0528829b9c8df08efe08a49034a9b2d4bfa396e84ce3ed7213425a3ca92e"
+      "sha256": "904c3e785e1da1edf10df0b28877508817d21bd2629e512627982819f55b7d3a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val Genova: from the Cascata Nardis to the Lares waterfalls stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "63bd17dfac2aa95ff5152f7f3ec6984f5515962c941769c2357571243435c2fb"
+      "bytes": 932,
+      "sha256": "db0e656ddc43d2a3e9ea1edb051270db46a689bf3c93f90b76a171c4421f9df5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val Genova: from the Cascata Nardis to the Lares waterfalls safety information",
       "url": "safety.json",
       "bytes": 2425,
-      "sha256": "99dd372bbfcd982cbcf644be2ddf1ee073c26a383add3233e5a3f375cdcb07e2"
+      "sha256": "3d3a6cf657fcbde6947fb78d2e75f75aa9f77073e2423a220538f47b62c4cc65"
     }
   ]
 }

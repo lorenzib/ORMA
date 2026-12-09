@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-mirabila-sentiero-botanico-bila-pec",
   "name": "MIRABILA - Sentiero botanico del Bila Pec",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.892Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:16.663Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 322567,
+  "packageBytes": 322616,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.36768,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 1.9,
     "ascentM": 206,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "MIRABILA - Sentiero botanico del Bila Pec stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 854,
-      "sha256": "974de20c37debab93bb18a82b8f39b48fccbce37067c413f768a39d26b69f337"
+      "bytes": 903,
+      "sha256": "a2affa96cac4a5ee7eeba729c2015dba6341c7b816c0b0e260ce3f88dc31e43b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "MIRABILA - Sentiero botanico del Bila Pec safety information",
       "url": "safety.json",
       "bytes": 2370,
-      "sha256": "db91f4c1aedeb3367d7c0f933d224a5bb019200c7047f8a4b6b9557c417d1c5a"
+      "sha256": "4ae5b1e147c00bdf201bfa972ea612e84945714d6c2c3da6587ddb62ca33d682"
     }
   ]
 }

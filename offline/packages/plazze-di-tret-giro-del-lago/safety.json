@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "plazze-di-tret-giro-del-lago",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.7,
     "ascentM": 400,
-    "highestPointM": 1623,
+    "highestPointM": 1627,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 65
@@ -34,7 +34,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

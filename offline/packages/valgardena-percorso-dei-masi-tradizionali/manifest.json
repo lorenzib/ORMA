@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-percorso-dei-masi-tradizionali",
   "name": "Santa Cristina farms path",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.846Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:56.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 816497,
+  "packageBytes": 816739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.5555,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.2,
     "ascentM": 450,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santa Cristina farms path OSM offline map",
       "url": "map.svg",
-      "bytes": 418078,
-      "sha256": "e0239974831a4b3393b6a0b46523a6d914239a1b157adbb736387c19b195f81f"
+      "bytes": 418271,
+      "sha256": "bb25ca92a2bb856f94b309983f047ccfabba59df85fabeb75fc4cb6d6ab4c863"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Santa Cristina farms path routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 236637,
-      "sha256": "ed0c681c9eb01540b393645fc6ed0630278c25c79872c85b6d306a0433126620"
+      "sha256": "eadc12cb8c4010c147069113c99946cfbe07f5606befc01ef2661bf7a615e8f0"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Cristina farms path stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 905,
-      "sha256": "b40a785f66ca8ae2154c2715065a6e8e224a50baaddfd06909e8c89c1aead07e"
+      "bytes": 954,
+      "sha256": "1f3bd742cde02dd9003ac6ace464a8f9f838cc09ff33a6be1a39f8c73843de1e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Cristina farms path safety information",
       "url": "safety.json",
       "bytes": 3359,
-      "sha256": "320c5e792ba693d263f3327a25a7ddbd4a2ccf5c46fa8ca876e88211fa62caa7"
+      "sha256": "d91cbf65e8451a2ffc7dec2e64241561af4214ae122ebf874bd7852c10b10f97"
     }
   ]
 }

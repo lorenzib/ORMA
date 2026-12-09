@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-sentiero-tematico-tru-dles-liondes",
   "name": "Tru dles Liondes",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:40.312Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:20.374Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375580,
+  "packageBytes": 375629,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68479,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.9,
     "ascentM": 60,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Tru dles Liondes stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 907,
-      "sha256": "97c65f490f7ccf5dd8fcccfa8d99f8575d0a2c0aef66363bffd4dd464b9bf668"
+      "bytes": 956,
+      "sha256": "ccac6ed76a12457bacea4f74f25406fa42fe90a2a997e51e75e830d920c90098"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tru dles Liondes safety information",
       "url": "safety.json",
       "bytes": 2278,
-      "sha256": "718835467a7babe0db2740ca5a41ffda2c20700d19682b1d0beed0111202b129"
+      "sha256": "bc6898f24c7ff1a71711c3a7df1be364689aa8ef89caf780fe4014f0f666bd72"
     }
   ]
 }

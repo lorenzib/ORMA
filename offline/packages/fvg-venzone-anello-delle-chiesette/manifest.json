@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-venzone-anello-delle-chiesette",
   "name": "Sentiero Natura - Anello delle chiesette di Venzone",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.306Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:09.486Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 496580,
+  "packageBytes": 496626,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32372,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.5,
     "ascentM": 99,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Sentiero Natura - Anello delle chiesette di Venzone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "3a717344c0bee3208fa1cb3c4d3e0599d3cd2ca1dc27aac2c8fd38a4ee4e3901"
+      "bytes": 880,
+      "sha256": "30fde0f6db4250cdd24eeebe4dc44b275af7bb55c567982a51cf9b0ca242c12d"
     },
     {
       "role": "safety",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-tino-aime-losa-meana",
   "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T20:26:38.627Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:22.832Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 783650,
+  "packageBytes": 783747,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.10932,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 636,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 232463,
-      "sha256": "67da9d12685fdc88a6e262d436b32b2dbb76edea59f62294423202d4df1dd98b"
+      "sha256": "56d368dec7ad22a34c68f9a0131acae6f4fd6c5a53d3b6d1d22fb149b01e9dc6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "e3d8ebdc51b4426d217a1823967121712236fc451d6495a3b26d05e28a4dafda"
+      "bytes": 982,
+      "sha256": "40f2eaa27f0c5a2984220da7c44bf93304b6bdf765934bebbeee3d52439c65ed"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3) safety information",
       "url": "safety.json",
       "bytes": 2970,
-      "sha256": "170e4b5d042cd68398d398c9751d4bca2d052454c847be3e3cfab59f52bd7b5b"
+      "sha256": "dbab651acc687b0dfb09e312a64101cab64a705c9671715cca41d4f235e4a64d"
     }
   ]
 }

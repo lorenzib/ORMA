@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ponte-conseria-passo-cinque-croci",
   "name": "Passo Cinque Croci from Ponte Conseria",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:53:30.695Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:48.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 959599,
+  "packageBytes": 959650,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15801,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 8.8,
     "ascentM": 545,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Passo Cinque Croci from Ponte Conseria routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108367,
-      "sha256": "842612c557f2ce832478fd3d38cc9e7895d3dadd34168d6cb7a53c11dcfa20bb"
+      "sha256": "ad2bbbec527a484b0f21b381b8c660e7a4209bc49225131ac41a64f6ce0340f3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Cinque Croci from Ponte Conseria stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "03556ff2980c591c1c6c2b16eeb1b03b6efd90bfcbfacbffb1b73db36a6e3330"
+      "bytes": 895,
+      "sha256": "faedbbc0ce6226d4d9df0d51c19e9304b1b6a740f0268bca024e3e6d04962683"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Cinque Croci from Ponte Conseria safety information",
       "url": "safety.json",
       "bytes": 1956,
-      "sha256": "55e6aa6bb2b43a2e9680b2bd071cc65332af7b75e7dbdfdae3ed7bc92b20cb02"
+      "sha256": "e34a4f36e5a314531df74c9efec2b94b554d384b1789292f8baea1cfb4c38ac8"
     }
   ]
 }

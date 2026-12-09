@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-monte-talm-da-piani-di-vas",
   "name": "Monte Talm dai Piani di Vas",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:34.563Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:16.221Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 494630,
+  "packageBytes": 494728,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.53354,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.6,
     "ascentM": 744,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Monte Talm dai Piani di Vas stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "237b1fb40618ede135a2d0ff48ee444fab34781cd2f827918d97b3821d313854"
+      "bytes": 995,
+      "sha256": "c12954dd907557de662bc3457565344a938191b850616ef7b18461e922353811"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Talm dai Piani di Vas safety information",
       "url": "safety.json",
       "bytes": 2201,
-      "sha256": "e58437467e857f9997f91e766d43ad42dd930e6483f9c5be1ae083ed7beac9dc"
+      "sha256": "735a43b2283e44849994bfa8babfcd3a1ae97c3caff24d323aee536716653c98"
     }
   ]
 }

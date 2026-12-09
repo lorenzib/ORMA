@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-cimabanche-prato-piazza",
   "name": "Cimabanche – Plätzwiese",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.673Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:10.837Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 393032,
+  "packageBytes": 393274,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61987,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.5,
     "ascentM": 494,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cimabanche – Plätzwiese OSM offline map",
       "url": "map.svg",
-      "bytes": 147818,
-      "sha256": "e3887eff98d43f08149d237b8336b974e5b8bf65dff6020c59fbbca62c52dda5"
+      "bytes": 148011,
+      "sha256": "4d5abc1583abce10ce8a6c0cff7a8501f797d7a870430a021663d55a3e97a821"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cimabanche – Plätzwiese routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106939,
-      "sha256": "9afafa4ff95903f4883b3ded08aac25482798fe778eaf8b6496921eed3adf5e9"
+      "sha256": "26ddf45f5d63bdcd35601e073dbd3bee33a4c71ff9e32d212df9e23110a4642f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cimabanche – Plätzwiese stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "ab66cd9353795635b42cf10e63a5b392d07f19df6c3e8588304e058dc9863e66"
+      "bytes": 897,
+      "sha256": "7ee895b91ac28f28100f3ca7400fbe439e7d8651e73f8cbe265233df35f4e5d3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cimabanche – Plätzwiese safety information",
       "url": "safety.json",
       "bytes": 1878,
-      "sha256": "980f9646fe8eaf62bc672d5754dbcf6650946a3d225afb827e9d2792ab5eeffa"
+      "sha256": "46bc6298a461c68e2067415ce1d9f584da9d7c71c4ca1146b96a30c538198210"
     }
   ]
 }

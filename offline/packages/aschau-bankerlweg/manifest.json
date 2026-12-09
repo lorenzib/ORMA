@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aschau-bankerlweg",
   "name": "The Bankerlweg bench path above Aschau im Chiemgau",
-  "version": "2026.12.06-beta.1",
-  "generatedAt": "2026-12-06T18:53:40.783Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:29.483Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 528374,
+  "packageBytes": 528422,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.76324,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.5,
     "ascentM": 80,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Bankerlweg bench path above Aschau im Chiemgau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101526,
-      "sha256": "fbf1834815265df18c34f0bcb3177315bc98f73426536383113aa027aa5bae12"
+      "sha256": "239a02a2818d74b35bd11cab7a3192ef4416b8caec6c8d8541cf96e149f8f2e1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Bankerlweg bench path above Aschau im Chiemgau stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 867,
-      "sha256": "7b03809256bd001bdaf08570097a41ee731a914900c3eecfe3535381db1e94b7"
+      "bytes": 915,
+      "sha256": "bcdbf2255abe90e60a61d61bb3617200c470b4b6375c26bc7b800b303d558442"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Bankerlweg bench path above Aschau im Chiemgau safety information",
       "url": "safety.json",
       "bytes": 2358,
-      "sha256": "0bbc8315b30fc7e9e07941a7643278fae33cb9cac0da5ef0014d01406b67c1a1"
+      "sha256": "86aa032ade39862424f8b03cfe38e736a56003867c49d30e4e2315e314665ea3"
     }
   ]
 }

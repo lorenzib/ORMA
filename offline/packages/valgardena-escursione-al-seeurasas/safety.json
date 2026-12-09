@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-al-seeurasas",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 5.2,
     "ascentM": 900,
-    "highestPointM": 2093,
+    "highestPointM": 2133,
     "expectedDuration": "2 h 55 min",
     "difficulty": "Hard",
     "shadePercent": 91
@@ -108,7 +108,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

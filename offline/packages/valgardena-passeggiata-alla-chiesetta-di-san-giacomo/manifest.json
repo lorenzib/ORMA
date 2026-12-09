@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-passeggiata-alla-chiesetta-di-san-giacomo",
   "name": "San Giacomo from Ortisei",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.838Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:50.949Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 645894,
+  "packageBytes": 646232,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56838,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.7,
     "ascentM": 330,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Giacomo from Ortisei OSM offline map",
       "url": "map.svg",
-      "bytes": 321806,
-      "sha256": "d6fbb32bfd385c69c913a2bb5d071a08c25d78506b2662685c4b1b5f80e157f8"
+      "bytes": 321999,
+      "sha256": "04414a3b456ba903ffb6409dad53c39927c1ba13bcfd9aefe6eaef593b56b5f8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Giacomo from Ortisei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 180004,
-      "sha256": "6ce4c5044c349132aff1df440e96b13c6fa39e223621a7dba8682c0ffc31bbf6"
+      "sha256": "be030443be1a8f1a4de97df0f86c4234e9cec07d72c0bcc749351cf40286b700"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Giacomo from Ortisei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 869,
-      "sha256": "d9289be47db8775deb6e33dc58c2559efa1fc9a2accbf70fe3b43d7015f9f592"
+      "bytes": 1014,
+      "sha256": "6db1bd884fa5a20818fb7e55d0a32d885eba421e86dc94008084805cd9c6923d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Giacomo from Ortisei safety information",
       "url": "safety.json",
       "bytes": 2298,
-      "sha256": "132c0646b815975d3792f6e4bc393a0b55576767cb65c698634afdb8167bdd06"
+      "sha256": "10ab1120de6597665524385287b23b1139221c93fdd4dfe8036fa063ff96e990"
     }
   ]
 }

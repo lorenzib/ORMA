@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sasso-di-sesto",
   "name": "Fischleintal – Sextner Stein",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.720Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:10.122Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418356,
+  "packageBytes": 418598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.63339,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 15.1,
     "ascentM": 1071,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fischleintal – Sextner Stein OSM offline map",
       "url": "map.svg",
-      "bytes": 138807,
-      "sha256": "d90d860ebf12f71937bbea4c16c5603bbb22116c46cccfbbb47d6b23a9eef552"
+      "bytes": 139000,
+      "sha256": "342fc05eb6d365c24ebf35c7bb7ad09841dd58f6923fec0e61d058e855520606"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fischleintal – Sextner Stein routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92485,
-      "sha256": "38712f3b6bf56eab31172db8d652219dfc3cbc60de59d29db0b700e106231f13"
+      "sha256": "87bc982dfdde4cfea175d652bff1e84b266076a0d34d853847959b459f6d7889"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fischleintal – Sextner Stein stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "6db07e66bb277d5a0c8fc8f92b9706e7eec01b915f62a8d2358975b111679d8e"
+      "bytes": 943,
+      "sha256": "5c17c70a9244793d5ab995ad7d455bf9c659573359a1bc10d51ed5470d7787c5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fischleintal – Sextner Stein safety information",
       "url": "safety.json",
       "bytes": 2718,
-      "sha256": "60ac1d630050f325dd2b34fd20e8bc91f206bba19eebbdd61b124b98c8312970"
+      "sha256": "e4d68583f483fbefe872d36f161b1c7d881d23078f785440b4b070be09217da9"
     }
   ]
 }

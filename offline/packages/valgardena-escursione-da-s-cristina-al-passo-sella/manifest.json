@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-da-s-cristina-al-passo-sella",
   "name": "Santa Cristina – Passo Sella",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.819Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:08.370Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1417962,
+  "packageBytes": 1418229,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.50629,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.5,
     "ascentM": 800,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santa Cristina – Passo Sella OSM offline map",
       "url": "map.svg",
-      "bytes": 701109,
-      "sha256": "2ba1654ebf7d84904949ffeddb6219e394dc533f84fa1bd3b21d1094f724c633"
+      "bytes": 701278,
+      "sha256": "db99338486df556923c2dfaa08c7965a86078e7733c0f6ab152a9e4deab94e6c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Santa Cristina – Passo Sella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 545913,
-      "sha256": "9668ef9a53ea43e5f42fd56062cdc047b8ac5aa661022d47264ddff3d9980d0a"
+      "sha256": "9e3c20b6e159c4deb3223083db679ca011d0f2d07929630fa84c19c356de1f1c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Cristina – Passo Sella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 914,
-      "sha256": "4077d63025c736bd2de4830772b99f8a20c14525e37fc2e256345b9f80713b70"
+      "bytes": 1012,
+      "sha256": "b8b4f79c5440d8702b990c38d9b59b6fd4116ec7cf66bdc09d00abea84ee55b2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Cristina – Passo Sella safety information",
       "url": "safety.json",
       "bytes": 2398,
-      "sha256": "0b70d4b8fb8d8aed0eea7391229464418f499172a1e1b2a68447a561d21ca443"
+      "sha256": "51bcd4ba87519a90acd6a175b73837a5bfdd7d31a499c050b82cc6df9c200c6a"
     }
   ]
 }

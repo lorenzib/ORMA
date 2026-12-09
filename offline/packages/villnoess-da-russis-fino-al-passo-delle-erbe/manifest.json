@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "villnoess-da-russis-fino-al-passo-delle-erbe",
   "name": "Ponte Russis to Passo delle Erbe",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.945Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:26.083Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1129605,
+  "packageBytes": 1129735,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64896,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4737,
-    "edgeCount": 4729,
+    "nodeCount": 4736,
+    "edgeCount": 4728,
     "trailNodeCount": 727,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8,
     "ascentM": 554,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ponte Russis to Passo delle Erbe OSM offline map",
       "url": "map.svg",
-      "bytes": 729090,
-      "sha256": "0abc2cf33c81635f6bea15ca4b945374047f06344ac9e8114d7b7e47e5bdb536"
+      "bytes": 729218,
+      "sha256": "c12f1a90be4f746193427d3d9a04601ac01e05cf76f8fee151af3c9ec3ee45b2"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Ponte Russis to Passo delle Erbe routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 227400,
-      "sha256": "8335c2d44694953a46f170bb7708e71a06e64dbe0d6f9f45da77dcc3c5e9ab90"
+      "bytes": 227353,
+      "sha256": "427fc2f01e80417158fd75819510e59405c981ae821e2360b1be4ffbb24f39fe"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ponte Russis to Passo delle Erbe stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "eda3c9edde7644281903c44b144ab7ff145fcd7751f3f2671aea5a5202a612b4"
+      "bytes": 953,
+      "sha256": "d274d22bc7d6c5cd1c3879bff11b5226b321852e7154dd6f1eee7a9e5be926b7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ponte Russis to Passo delle Erbe safety information",
       "url": "safety.json",
       "bytes": 2618,
-      "sha256": "5f2b953bae5e2d369616cdbf849bbd37ce8f498eaaa2024e4eaa07d96ffdceae"
+      "sha256": "0282987109bc5fbc4a1c1f5443f88ff48338d75bfe7113657f576779baa62797"
     }
   ]
 }

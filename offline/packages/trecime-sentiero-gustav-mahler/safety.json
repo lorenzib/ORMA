@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-sentiero-gustav-mahler",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.7,
     "ascentM": 72,
-    "highestPointM": 1236,
+    "highestPointM": 1241,
     "expectedDuration": "2 h",
     "difficulty": "Easy",
     "shadePercent": 45
@@ -58,7 +58,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

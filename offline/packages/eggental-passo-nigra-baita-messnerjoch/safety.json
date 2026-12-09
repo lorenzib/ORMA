@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "eggental-passo-nigra-baita-messnerjoch",
-  "generatedAt": "2026-11-04T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.9,
     "ascentM": 242,
-    "highestPointM": 1892,
+    "highestPointM": 1915,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Moderate",
     "shadePercent": 72
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-04",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

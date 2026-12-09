@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "primiero-tonadico",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 4,
     "ascentM": 57,
-    "highestPointM": 764,
+    "highestPointM": 773,
     "expectedDuration": "1 h",
     "difficulty": "Easy",
     "shadePercent": 0
@@ -67,7 +67,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

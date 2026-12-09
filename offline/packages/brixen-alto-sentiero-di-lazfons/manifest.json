@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brixen-alto-sentiero-di-lazfons",
   "name": "Latzfons high trail",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.623Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:29.043Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 932209,
+  "packageBytes": 932495,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67981,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.5,
     "ascentM": 558,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Latzfons high trail OSM offline map",
       "url": "map.svg",
-      "bytes": 460990,
-      "sha256": "69defc8f727a4c390b6b5a6dc65c829978e539f5afa90b6b6f94321b78f9d2e0"
+      "bytes": 461225,
+      "sha256": "2f85ed7ca63a981ee82bb751bea66ff36e80c8715a9a19762df50f1fba574a82"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Latzfons high trail routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 280732,
-      "sha256": "a7e36c8fd44952752d150ff4b82c4363e8b35543272622bb315a10158adf5782"
+      "sha256": "c7adf79a4923fe44edcb46a983a820b2162f82fe33f3db29096c58daf1f0fc4f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Latzfons high trail stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "c3026f85f5fb5cc5470f6e3a7aa08fc8d650005f33728cf6b69b14aaf42ca903"
+      "bytes": 947,
+      "sha256": "d745df1fa41019b1a036d94e9f4aea0bbefe0a93fe2979312ceb152c72745fd1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Latzfons high trail safety information",
       "url": "safety.json",
       "bytes": 2582,
-      "sha256": "6a5cad9c59feea220e90ac02685715df0c76eedf015a16c273d82a73e0f7adae"
+      "sha256": "88669372451b3f5919a9892428f04fbffe542dfc54ad54c144403a2b80581890"
     }
   ]
 }

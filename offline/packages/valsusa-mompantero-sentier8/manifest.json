@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-mompantero-sentier8",
   "name": "Sentier8, Mompantero",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.921Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:55.568Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523794,
+  "packageBytes": 526103,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14458,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3019,
-    "edgeCount": 3015,
-    "trailNodeCount": 702,
+    "nodeCount": 3056,
+    "edgeCount": 3053,
+    "trailNodeCount": 697,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.9,
     "ascentM": 439,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentier8, Mompantero OSM offline map",
       "url": "map.svg",
-      "bytes": 214390,
-      "sha256": "d8fc59cd182014a80d82e35a6ec313b52b69986b131206f89e62927a0e216fd3"
+      "bytes": 214919,
+      "sha256": "36f5300871cf6d2b0a409547238e7577371b01e7d3a69a6eab2b6a3b80adb14f"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sentier8, Mompantero routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 143183,
-      "sha256": "a7baabf9867ec95ed03713b9603d64c5fd0fe62e079e2448233b338632133edc"
+      "bytes": 144865,
+      "sha256": "02844a7f79257422d5c6980cd84890f2165c592d8511abdbd9d584f7a52bcff8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentier8, Mompantero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 828,
-      "sha256": "29b83c53dcee8054fbe01851b4b0e15b4a0b500cecb60f7f630fc36e768b61bb"
+      "bytes": 926,
+      "sha256": "f53945851b8e316ebb8404bb3efd8022545fd914975373193e140b2c4e10f41f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentier8, Mompantero safety information",
       "url": "safety.json",
       "bytes": 2391,
-      "sha256": "bc4161ebcc7490088f0bf48257847f451bfb42faf11babdfb07aba79f6e0820a"
+      "sha256": "9a509b8aa886998cc90c6280eaa8c98292a570b56d9b891ce042798760ca4863"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "kiens-st-sigmund-issinger-weiher",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.2,
     "ascentM": 311,
-    "highestPointM": 911,
+    "highestPointM": 928,
     "expectedDuration": "3 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 70
@@ -86,7 +86,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

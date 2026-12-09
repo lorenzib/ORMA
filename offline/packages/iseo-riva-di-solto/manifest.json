@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "iseo-riva-di-solto",
   "name": "Riva di Solto panoramic loop",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.957Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:54.597Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 851890,
+  "packageBytes": 611624,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76763,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.8,
     "ascentM": 290,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Riva di Solto panoramic loop OSM offline map",
       "url": "map.svg",
-      "bytes": 585187,
-      "sha256": "64aeb5645954558d8207ca507c4a84782ba0b5313e01b1a5f76762a6d205d5a8"
+      "bytes": 344873,
+      "sha256": "c9972246283d3a1f8822ee3c83e003bd98daeac6a8b73c3b93f4031af191b306"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Riva di Solto panoramic loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 119092,
-      "sha256": "9717be05b8a2ebcdca470d1975218eca265a1d9d5f15b98b294e69314d176c3b"
+      "sha256": "7d35fef4361164f4687b897ac6effa050171858fda1dd0565dddc15264ad637c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Riva di Solto panoramic loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 869,
-      "sha256": "4628626bcc6ae99875e777a4203dd23b0ae53aaef0989197970df32746a0455c"
+      "bytes": 917,
+      "sha256": "ac5ca5489e0c49a5d3fda74df4e5f150f99d753a48b8ce0e36fe7716512909c4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Riva di Solto panoramic loop safety information",
       "url": "safety.json",
       "bytes": 3200,
-      "sha256": "1a6de2324f8d51ed191231593337eddb011e5a8d2c7e5f500b62889c7e71485c"
+      "sha256": "6e44c716e61ba8ad8eb09676eb63aad5d9fa8fa6bf634db9cde02ba041d3d3e4"
     }
   ]
 }

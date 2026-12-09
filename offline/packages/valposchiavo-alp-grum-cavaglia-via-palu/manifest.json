@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valposchiavo-alp-grum-cavaglia-via-palu",
   "name": "Alp Grüm to Cavaglia via Lagh da Palü",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.875Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 320262,
+  "packageBytes": 320551,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.36061,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.2,
     "ascentM": 1,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Alp Grüm to Cavaglia via Lagh da Palü OSM offline map",
       "url": "map.svg",
-      "bytes": 116247,
-      "sha256": "fff259d35b74cc0cca7a1ba259535eb86cfe7ee2bc3052acb991a1196dceb855"
+      "bytes": 116440,
+      "sha256": "f2a5fb7530c29b1d274018836989db51efb7d6ec61c02362696feaa738bf93bb"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Alp Grüm to Cavaglia via Lagh da Palü routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 63467,
-      "sha256": "3f6b34b496f80c0a758b5cfe6fc6f79e4253020cb9c0309ad2c4ff5797f89dca"
+      "sha256": "2710fd8593ff5eca63b9b954e4c439e4e7c2a2b53ae3fa0ec557b5c58ccd8d71"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alp Grüm to Cavaglia via Lagh da Palü stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "3c78f3954a0a2844369ece868fe74714a4e40f8c98d35f7291f8da35dd07378d"
+      "bytes": 997,
+      "sha256": "db6361aed509b98b065eaf224bba4c2cf943ee1d051ac51601348de840379bf4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alp Grüm to Cavaglia via Lagh da Palü safety information",
       "url": "safety.json",
       "bytes": 2171,
-      "sha256": "022e572a1d6e9491c3c36451f001a22628349497a3def872310b5caae0d63fa7"
+      "sha256": "57d31f691578dfdf8095aa1356e868e37ff49b958dd9daf6895107b88098c02e"
     }
   ]
 }

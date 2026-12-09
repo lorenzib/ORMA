@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "surselva-valendas-alix",
   "name": "Alix puzzle trail at Valendas",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:47:56.299Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:31.201Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325948,
@@ -217,7 +217,7 @@
       "label": "Alix puzzle trail at Valendas routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36654,
-      "sha256": "197dbaec1bdfee1823b1e19def8c7b332a6a4eea61a8485ba0f1f2e1c7e396ff"
+      "sha256": "423ce2bdfeba8beaf030f14d02721c97215b2d7bb9f1037bc0a44fa39d5d3760"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Alix puzzle trail at Valendas stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 774,
-      "sha256": "7ca8354d9157d80dbdc22ced21571695d7c675b7cab3db66d442b3672d3843cb"
+      "sha256": "62e023431a7e9e30d2702bd322eb6b5be1280ec7ec4fc7f7d3b530985b9ccb3c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alix puzzle trail at Valendas safety information",
       "url": "safety.json",
       "bytes": 1990,
-      "sha256": "9510999e006406162750e6c2e2ff83498e23b36b2e84b9b8ffc32d72653de262"
+      "sha256": "ff0ab93f37f77c1ca95337be41516ce7a068ba3da0f226b4dbfdd706c550b1ab"
     }
   ]
 }

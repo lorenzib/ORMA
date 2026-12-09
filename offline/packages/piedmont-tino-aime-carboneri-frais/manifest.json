@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-tino-aime-carboneri-frais",
   "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:26:38.522Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:29.889Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402049,
+  "packageBytes": 402098,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.09868,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 273,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99782,
-      "sha256": "ca8ce41263e894c661f7449280f882bd423c84341a9c13d81f45f40ac48deabc"
+      "sha256": "5ce08ca400a6ea93b29a4de901b00204f8657d670e8194c8dd9141d12a9c1b7f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "8040c60632025a54c6d4f56d6c5b266b40a8e86725653389f51ec6f2d62e5c13"
+      "bytes": 947,
+      "sha256": "a5b01d7ac3a3a725ee2fc0788dad4058104eca8a3bb6796403fcf0277c715661"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B) safety information",
       "url": "safety.json",
       "bytes": 2808,
-      "sha256": "524f11e6a417e6b8634c064cb54cb3a849f9c5f0db2fcbe8450b9ec18c8666bf"
+      "sha256": "7750bbcd089046b3f1816c9acdef4f538741b42a4f6ef715c44dc68cadfd083e"
     }
   ]
 }

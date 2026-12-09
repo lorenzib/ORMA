@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsesia-campello-monti-colle-dell-usciolo",
   "name": "Campello Monti to the Colle dell’Usciolo",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.888Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:36.711Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 353739,
+  "packageBytes": 353948,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93212,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Campello Monti to the Colle dell’Usciolo OSM offline map",
       "url": "map.svg",
-      "bytes": 133429,
-      "sha256": "25ee9cb4599dc69363c1f9cff710c5baff2e1c5453b706fda0feaaed1676539f"
+      "bytes": 133638,
+      "sha256": "dd726f8b89790654dcbb0f95d147223f84f4f689e6d3bb710e4dc6c3595e8141"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Campello Monti to the Colle dell’Usciolo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 69194,
-      "sha256": "4780192f2a8d1263921f3edb61b06fa2b5d6e0d8069b4d3c1d76a19bc9d113d6"
+      "sha256": "e38e4c20e622c83f668d831bd69f06e05f14a38bfaf32c4140fd7f58c9f666a0"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Campello Monti to the Colle dell’Usciolo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 853,
-      "sha256": "06d5bc2b967233e6b0bcdcc8166e18f9501e986eb6ee794907284ced23407ca9"
+      "sha256": "7af1fbb7be520ab16752572a0450f08c7613b73c62c4e3e1ed21768e78369a87"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Campello Monti to the Colle dell’Usciolo safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "73da1ff3aa79d6752a08522f0c8c7fe338d0a317ea4ca8b74435e4d68ee3b69e"
+      "sha256": "9a8a13a1c8cd74695172bfccd0b49e0c9ec24396224e59243afc34cc2fcb0140"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-forts-dauphin-trois-tetes",
   "name": "Fort Dauphin and Fort des Trois Têtes from La Vachette",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T10:58:10.563Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:02.986Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 740646,
+  "packageBytes": 740695,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.89133,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.5,
     "ascentM": 191,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Fort Dauphin and Fort des Trois Têtes from La Vachette routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 280629,
-      "sha256": "f474a1134845bd0b65ca46cdff3fb460386b08dd72293983d3ac575e523acba2"
+      "sha256": "bb230ac4b9109dda4125e91362d31ecead21803fea27d98d556c28ac43f8e89f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fort Dauphin and Fort des Trois Têtes from La Vachette stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "6cb1d482049baad158e0ca673ea7899b48247809bf0af336bc607386bc64a0c0"
+      "bytes": 951,
+      "sha256": "33f41d1e989e45e5bfddcf5a4d52b14a9aeb47a4ce3458bd4aa4309b887620ec"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fort Dauphin and Fort des Trois Têtes from La Vachette safety information",
       "url": "safety.json",
       "bytes": 2296,
-      "sha256": "ad93c1c36c6dc024962256f8fb743a908cb9ff32157156c999f5116a3a059d12"
+      "sha256": "eafcd5be788a2b3a0b1539652dcc80a0fc7991122f2b6a92fd83e94dd0d925f1"
     }
   ]
 }

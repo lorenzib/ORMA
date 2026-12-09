@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-tour-alla-volta-del-lech-sant",
   "name": "Lech Sant",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.860Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:49.677Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 479815,
+  "packageBytes": 480106,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56285,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.7,
     "ascentM": 349,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lech Sant OSM offline map",
       "url": "map.svg",
-      "bytes": 196642,
-      "sha256": "20307586bbb6ccbb6b18d3425fd673f9cbe69026a8d62c123527a872fb5fba9c"
+      "bytes": 196835,
+      "sha256": "7c7b6ea7f2f7e05e9e3bab109d8362b2dc8309740f840923cf4b591fae1adc6d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lech Sant routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 125321,
-      "sha256": "4ce0499199404220bb218cb3c87be1282ac19d446353410e74a4a93e9b196f80"
+      "sha256": "8247e599b00aa74ce5c0296e5e40d42ba9256b1cb9d3ed43e1ee77b59a9e2511"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lech Sant stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "7bcc6aab0f7437dc19afe8e2e0589da5cbf21ec9cca7a470cc01727a443e4af6"
+      "bytes": 1002,
+      "sha256": "1c90420d9c0ef12bf25ddcbe94288548288878a3e586c293b7dfa1fb970d44c8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lech Sant safety information",
       "url": "safety.json",
       "bytes": 1826,
-      "sha256": "ca7544b8d644390f8098cb2ffeeef5d93b819278271c13cb4ba393326668f699"
+      "sha256": "f8ef1c0deb3de5a91daebb7efd1922b2680f404b91d06fa549852e84267a7c2b"
     }
   ]
 }

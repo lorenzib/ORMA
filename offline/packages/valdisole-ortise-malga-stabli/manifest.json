@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-ortise-malga-stabli",
   "name": "Ortisè – Malga Stabli",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.789Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:03.054Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 297391,
+  "packageBytes": 297684,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32233,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.1,
     "ascentM": 342,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ortisè – Malga Stabli OSM offline map",
       "url": "map.svg",
-      "bytes": 124334,
-      "sha256": "d6b27e7dbae01e432717f27d2a34f6c150b23ec7baf982b89ebc831f70dcc233"
+      "bytes": 124527,
+      "sha256": "954ed2cec46c335b7195b159cfa2673230c2fdb6bbec7b6193a2afa4217c14bc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Ortisè – Malga Stabli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32158,
-      "sha256": "83d3d6f9320ff0ad8571d228c5721fe7b6f6503387b38b1fab10d3000f7d6813"
+      "sha256": "734d68678e8ba29249bd2d6d410a6fec4b91e1b7ef763ef937fc6a7238be3343"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ortisè – Malga Stabli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "57f28acef356150e36ccff47d62c8cc8dbce7cf82092ce2c1886e7163f542f36"
+      "bytes": 993,
+      "sha256": "ca5dad75cfffdf2a23fc578519e46a5212bb30e31bf2fecb3522b37fe64bce5c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ortisè – Malga Stabli safety information",
       "url": "safety.json",
       "bytes": 2086,
-      "sha256": "ba18bb20714e07f3176ae162e597275d7c3276d9c334df4d834b6fb9b6c08e44"
+      "sha256": "26b56870de86e983c812703574133fecd24312ef0f31cb0ae11b2afb50c472ae"
     }
   ]
 }

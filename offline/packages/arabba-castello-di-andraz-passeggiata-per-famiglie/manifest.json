@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "arabba-castello-di-andraz-passeggiata-per-famiglie",
   "name": "Castello di Andraz",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.607Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:46.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 199224,
+  "packageBytes": 199466,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.50135,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.1,
     "ascentM": 78,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Castello di Andraz OSM offline map",
       "url": "map.svg",
-      "bytes": 35986,
-      "sha256": "2c5853a6dd25da3e7e18acc1a5e81e6bb11914b67780886f874d538ff2492a42"
+      "bytes": 36179,
+      "sha256": "455407ac99e42402c9eff452d7911280f512356f1d50dfe66b1ee164d9218b8f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Castello di Andraz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 30454,
-      "sha256": "2093d75196e6a6b399dda308c170140a45330e027fc650b5bfc9f058b3a7814d"
+      "sha256": "e1c3a41b25f702f85ad25a0417d1eada999e5dbdcc2e66d3b877a70fba760098"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Castello di Andraz stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 911,
-      "sha256": "5707d91576e6a8bcd1343778c0590cbdfd8983c72bb049bada8327eefaa4eb61"
+      "bytes": 960,
+      "sha256": "97867410243123b5c16620a5b9da56bc63dae61a43a489bbcaff9b77b44a6159"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Castello di Andraz safety information",
       "url": "safety.json",
       "bytes": 2483,
-      "sha256": "93e2fbf15934effabaebb2a7e01e6eda02c3d66e5b9d60a50b95b8daff5118f3"
+      "sha256": "5840c5b61fd254f95a31ef8fb50fffbb4442ff1b2646f420c0c4ee3c160eb83d"
     }
   ]
 }

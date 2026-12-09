@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-passo-tonale-forte-mero",
   "name": "Passo Tonale – Forte Mero",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.791Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:02.977Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374600,
+  "packageBytes": 374842,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26216,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 31,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Tonale – Forte Mero OSM offline map",
       "url": "map.svg",
-      "bytes": 140685,
-      "sha256": "b581e871437f3830beee11d68bfc5b0b919d2b4dac0ea469395f52452b16cd87"
+      "bytes": 140878,
+      "sha256": "a32bff948f666ab579aeb3413223a1b3754b7ed010ccb89bda8c5cc5d7e65ddb"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Tonale – Forte Mero routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97111,
-      "sha256": "6481f78b8cd81ef572bd34ca6dea459722080fd53f54f609e1e821615c476fea"
+      "sha256": "0bc30c018ad678f97ae2a034e7635abdaf7a990861188e25a735c8683a6288e1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Tonale – Forte Mero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "24984cbdf8f698f2666aaf140e26d35780250d3e62b0e0c722befeef0479441f"
+      "bytes": 945,
+      "sha256": "08fd25916e1bc694a1fe3b0d37ed9143ff6d9232fd05467cac638785721d691c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Tonale – Forte Mero safety information",
       "url": "safety.json",
       "bytes": 1727,
-      "sha256": "4d16e0f01f1887b1f8b243de4c252d44d0070a0d39833af4ec1eacee353820b2"
+      "sha256": "8531df10f635b59623bb3649c08722144a4c73be3b28531b176cd382b8ca0fc9"
     }
   ]
 }

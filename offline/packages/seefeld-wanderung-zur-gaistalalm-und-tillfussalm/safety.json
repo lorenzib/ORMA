@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.8,
     "ascentM": 230,
-    "highestPointM": 1433,
+    "highestPointM": 1435,
     "expectedDuration": "3 h",
     "difficulty": "Moderate",
     "shadePercent": 86
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],
