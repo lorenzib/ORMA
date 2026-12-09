@@ -938,6 +938,7 @@
      route" cards, which a reader had to match up with each other. ----- */
   (function walkSteps() {
     const card = $('td2ParkingCard'), list = $('td2ParkingGrid'), maps = $('td2MapsLink');
+    const lineIcon = name => (window.ORMAIcons && typeof window.ORMAIcons.line === 'function' ? window.ORMAIcons.line(name) : '');
     if (!card || !list) return;
     const sp = t.startPoint || {};
     const lat = typeof sp.lat === 'number' ? sp.lat : t.lat;
@@ -1033,7 +1034,10 @@
     } else if (t.signs && t.signs.text) {
       look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${esc(t.signs.kind)}">${esc(trailWords(t.signs.text))}</span></div>`;
     } else if (!SIGN_WORDS.test(stepText)) {
-      look = `<p class="tp-signs-gap">${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+      // The gap asks to be filled (owner's option B, 9 Dec): a walker who has
+      // seen the signs can send a photo of them.
+      look = `<div class="tp-signs-gap"><p>${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`
+        + `<button type="button" class="tp-signs-ask" data-fix-topic="signs">${lineIcon('camera')}${esc(tx('Seen them? Send a photo'))}</button></div>`;
     }
 
     // Step one: where to begin. The walk's own place when written for this
@@ -1098,6 +1102,24 @@
     if (status && slot) slot.appendChild(status);
     if (maps) maps.hidden = !hasStartPoint;
     if (hasStartPoint) wireTrailheadDirections(maps, status);
+    // "Something not right? Tell us": a private correction to this card or
+    // the walk's page (trail-corrections.js), checked before anything changes.
+    let fix = card.querySelector('.tp-fix');
+    if (!fix) {
+      fix = document.createElement('p');
+      fix.className = 'tp-fix';
+      list.insertAdjacentElement('afterend', fix);
+    }
+    fix.innerHTML = `${lineIcon('edit')}<span>${esc(tx('Something not right?'))} <button type="button" data-fix-topic="">${esc(tx('Tell us'))}</button></span>`;
+    if (!card.dataset.fixWired) {
+      card.dataset.fixWired = '1';
+      card.addEventListener('click', event => {
+        const button = event.target.closest('[data-fix-topic]');
+        if (!button || !window.OrmaTrailCorrections) return;
+        const topic = button.dataset.fixTopic;
+        window.OrmaTrailCorrections.open({ trail:t, topic, photoFirst:topic === 'signs', returnFocus:button });
+      });
+    }
     card.hidden = false;
   })();
 

@@ -1503,6 +1503,38 @@ async function reportTrailHazard(trail, category, description, observedOn, locat
   }
 }
 
+// A walker's correction to the page itself -- the start, the signs, the
+// directions or the dog rules (owner's option B, 9 Dec 2026). Private: only
+// the author and moderators can read it, and nothing on the page changes until
+// a moderator has checked it and the walk's data is updated.
+const TRAIL_CORRECTION_TOPICS = ["start", "signs", "route", "rules", "other"];
+async function reportTrailCorrection(trail, topic, description) {
+  const eligibility = await getContributionEligibility();
+  if (!eligibility.ok) return eligibility;
+  if (!trail || !trail.id || !TRAIL_CORRECTION_TOPICS.includes(topic)) {
+    return { ok: false, message: tx('Choose what isn’t right.') };
+  }
+  const text = String(description || "").trim();
+  if (text.length < 10) {
+    return { ok: false, message: tx('Describe what you saw in a sentence or two.') };
+  }
+  try {
+    await addDoc(collection(db, "trailCorrections"), {
+      trailId: String(trail.id).slice(0, 120),
+      trailName: String(trail.name || trail.id).slice(0, 160),
+      topic,
+      text: text.slice(0, 600),
+      uid: currentUser.uid,
+      status: "pending",
+      createdAt: serverTimestamp(),
+    });
+    return { ok: true, message: tx('Thank you. We check every note before changing the page.') };
+  } catch (error) {
+    console.error("reportTrailCorrection failed:", error);
+    return contributionWriteError(error, tx('Could not send your note, please try again.'));
+  }
+}
+
 // only after an operator moves the record to the visible state.
 async function submitPlaceDogFriendliness(place, policy, evidence, note) {
   const eligibility = await getContributionEligibility();
@@ -1769,6 +1801,7 @@ window.DoloPawsCommunity = {
   addFlag, getActiveFlags, respondToHazard, deleteFlag,
   submitPlaceDogFriendliness, getVerifiedPlaceDogFriendliness,
   reportTrailHazard, TRAIL_HAZARD_CATEGORIES,
+  reportTrailCorrection, TRAIL_CORRECTION_TOPICS,
   getActiveFlagsForTrails, getSiteNotices,
   getNotifSeen, setNotifSeen,
   setReview, getReviews, deleteMyReview,

@@ -178,9 +178,10 @@ describe('SEC-01 Firestore configuration contract', () => {
   });
 
   test('client contribution states match the create rules', () => {
-    expect(client.match(/status: "pending"/g)).toHaveLength(5);
+    // The sixth: a page correction (trailCorrections, 9 Dec 2026).
+    expect(client.match(/status: "pending"/g)).toHaveLength(6);
     expect(client).toContain('status: "open"');
-    expect(rules.match(/request\.resource\.data\.status == 'pending'/g)).toHaveLength(6);
+    expect(rules.match(/request\.resource\.data\.status == 'pending'/g)).toHaveLength(7);
     expect(rules).toContain("request.resource.data.status == 'open'");
   });
 
