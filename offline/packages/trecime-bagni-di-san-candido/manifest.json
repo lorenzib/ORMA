@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-bagni-di-san-candido",
   "name": "Wildbad Innichen",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.663Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:52.179Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 555391,
+  "packageBytes": 555633,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71342,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 145,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Wildbad Innichen OSM offline map",
       "url": "map.svg",
-      "bytes": 310181,
-      "sha256": "36a2bd2960d733f01f31c4da72ca3b6e656f56e8f3dc210f030f2d2ff646c3b8"
+      "bytes": 310374,
+      "sha256": "36d9d5665d2ae1cf022480f69df2518459deb353a44c96cb4c284414a3a25944"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Wildbad Innichen routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108034,
-      "sha256": "608284c8991ef7cebe9d48737b3502f8d7994c25028de9595997c3b8c06f98e7"
+      "sha256": "62d9fcf302505858d8ad77b97f337cb9fbb72e3566c717f852dab22772578b3e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Wildbad Innichen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "a7565124d99effa9221f4dda3978d4e0219c2465ebef7fce5792810551d821ff"
+      "bytes": 888,
+      "sha256": "285007c09132a1c2d2e3a86c2c8c019636e06df4b1c38e526c442eb163352368"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Wildbad Innichen safety information",
       "url": "safety.json",
       "bytes": 3178,
-      "sha256": "c06fc338acee08ab5fc5ac4fbda273351800134bf9e24cdf4115ebc9161ba5e7"
+      "sha256": "97deaa5036f20a5b89ef87d6c7172febee21b89e369d38fe29c7db21850c6f81"
     }
   ]
 }

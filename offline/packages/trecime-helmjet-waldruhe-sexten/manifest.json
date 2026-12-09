@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-helmjet-waldruhe-sexten",
   "name": "Helm – Waldruhe – Sexten",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.690Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:09.985Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 506333,
+  "packageBytes": 506575,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69791,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.4,
     "ascentM": 7,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Helm – Waldruhe – Sexten OSM offline map",
       "url": "map.svg",
-      "bytes": 237626,
-      "sha256": "45a5baeeb2d9c4143b35853fd128b228dafe28c18a17f05b26358a9f1f9c22ac"
+      "bytes": 237819,
+      "sha256": "3be33a6296001e594efbb16c84a611fdf1b8320bcba909c0c34df0ba86a8043a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Helm – Waldruhe – Sexten routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 123001,
-      "sha256": "78ba079aaacd69907835cd58259c13db2b0d73aec5cdd50f569a1632c77a24cb"
+      "sha256": "78f611341bd74de0a0818d5566ad1eb60535438be280f5eb1c0eb5c293779e08"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Helm – Waldruhe – Sexten stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 895,
-      "sha256": "f58a4f981c52fde45849d547070cf744d2022673ca46d6a23b7202d4b570b836"
+      "bytes": 944,
+      "sha256": "18a19e506aefcf0d490e643747321d3e8b6c32bc1ca5fdc1f841b71e34b60d2a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Helm – Waldruhe – Sexten safety information",
       "url": "safety.json",
       "bytes": 2696,
-      "sha256": "d7d0c5f8566d2f1eec5cde1cb1db09d066bbdfa212b9980f26b3d2b9d686a006"
+      "sha256": "adda3e0e7338237751ad92d227c2a59bcf2aeef07c2ad3386ccc23e09d2a47aa"
     }
   ]
 }

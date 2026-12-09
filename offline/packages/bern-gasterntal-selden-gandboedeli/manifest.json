@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-gasterntal-selden-gandboedeli",
   "name": "Gasterntal loop from Selden to Gantbödeli",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:58:37.488Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:19.049Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 220675,
+  "packageBytes": 220773,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43966,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.2,
     "ascentM": 185,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Gasterntal loop from Selden to Gantbödeli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27148,
-      "sha256": "7585b63ac965737b1187f993985496cb847101d84812f9d765bfdc369919842f"
+      "sha256": "b1d4013bd622fedb54b82420463a1716bd2acf0b3665b04b4f6c2239cacada5c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Gasterntal loop from Selden to Gantbödeli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "75b8661e182a48286fd3d37e3ba066fb1c0a9f3a274801d2f17311d0139ce304"
+      "bytes": 994,
+      "sha256": "dde402e62d99b06d796bb01dbef1a8ebfce6243b65a9bd7eb593bd45e25953b2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Gasterntal loop from Selden to Gantbödeli safety information",
       "url": "safety.json",
       "bytes": 2693,
-      "sha256": "c11d15813b9dced18dc6fe42960a28a78c3c2a7bc5ea0f3854e1862ea9e37432"
+      "sha256": "44fe5aaca0aba731a1c60cbeb7ea8695f6a6487e33550404f9f890e8f40ca40c"
     }
   ]
 }

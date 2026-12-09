@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-giro-dei-masi-sul-monte-sole",
   "name": "Sonnenberg farms loop from Unterstell, Naturns",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.086Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:32.461Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 341057,
+  "packageBytes": 337620,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65486,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1122,
-    "edgeCount": 1141,
-    "trailNodeCount": 291,
+    "nodeCount": 1072,
+    "edgeCount": 1091,
+    "trailNodeCount": 278,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 284,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sonnenberg farms loop from Unterstell, Naturns OSM offline map",
       "url": "map.svg",
-      "bytes": 142642,
-      "sha256": "c823ac815ab72a1da59a0a7125361ba6009328006d3e95050e892e76b40288e8"
+      "bytes": 141552,
+      "sha256": "ea5a4eb9653385de96ba88bca2bb0058f4d1a6973dc6638b58201523fa47006e"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sonnenberg farms loop from Unterstell, Naturns routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 55237,
-      "sha256": "e3a73759ac7e8a8f0ee9bfa8f0142a89fc55e26bd50940618af149bc81ce093f"
+      "bytes": 52841,
+      "sha256": "f3e241222e22f84d137f752f8c832029d983479ce1503ede4f0ed8f50336da00"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sonnenberg farms loop from Unterstell, Naturns stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "f3b6de418daa4bad9d3902178077a1dd4be05ebdb7abe3ac02f5082b233e2eed"
+      "bytes": 943,
+      "sha256": "5d1ba1d96ca5440532e33a51e6172f76ded26a498158e0a2b4a15099334a6d1c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sonnenberg farms loop from Unterstell, Naturns safety information",
       "url": "safety.json",
       "bytes": 2515,
-      "sha256": "0d931795d9d49c4295dd42aa5b9c1e57f2e4097286408180ac24933d9c6788fb"
+      "sha256": "e1437a6e4dcae2c795dc4097ddd39ae3876f7a97ab99b2f985bb8f495aa3e9de"
     }
   ]
 }

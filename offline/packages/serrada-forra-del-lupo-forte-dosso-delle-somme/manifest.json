@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "serrada-forra-del-lupo-forte-dosso-delle-somme",
   "name": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T13:13:33.054Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:24.451Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 784501,
+  "packageBytes": 784599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87405,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.6,
     "ascentM": 437,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 131683,
-      "sha256": "8d9d6e462e6e7dcf2b5b48e83f5f015536d8068d3e8227d61666d7230c192e28"
+      "sha256": "59c05adc6ba10142bcac3c5d790abf82286998240e859e297c79718a4b357f9b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 910,
-      "sha256": "99177938357d3a5e8bdd64839d4a71b66f25d02a0e84bcd0bb486b076c2d7269"
+      "bytes": 1008,
+      "sha256": "eb3f72159725bcd4a343270e0d4d97fa82f2026b1130ab30e41afeb73a68378a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme safety information",
       "url": "safety.json",
       "bytes": 3143,
-      "sha256": "88521628ea43751f1ab800f82dcbb8bf392e28ea05ba448626beaffd3a3e143a"
+      "sha256": "b6bc3ec3c726dde5df706dc1b3f385f2b151a379fbccb1b86569c60e79800b74"
     }
   ]
 }

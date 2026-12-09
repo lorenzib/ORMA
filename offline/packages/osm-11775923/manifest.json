@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11775923",
   "name": "Törggeleweg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.131Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:30.606Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 708020,
+  "packageBytes": 708309,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.72641,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 215,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Törggeleweg OSM offline map",
       "url": "map.svg",
-      "bytes": 399954,
-      "sha256": "d592ca1d88f0a718e9ef96ecaf0322b36df77add6e23fdc74b8b78fbfdbdda20"
+      "bytes": 400147,
+      "sha256": "4e562a1aaf872383fd3df35dccf90bf1c5bdd1f09f9f13d16bb5239fbf6c5383"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Törggeleweg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 175374,
-      "sha256": "1e5645606eb6c2d8929a3622a466acd305435178d3192a16058e54777603c2c9"
+      "sha256": "2cd07ca58dd51e5c92466ce6c7734a644516afc45c583b31106bebbcc3a59865"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Törggeleweg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 811,
-      "sha256": "fe44d0345d3c38c1e5a8ea27dad504d4a348912e080322797dfc280ec0855916"
+      "bytes": 907,
+      "sha256": "dd0e5ecc3b1cc79bfa35afb7fa800a66c7a4e8c820d40c4724ec275ab6b15257"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Törggeleweg safety information",
       "url": "safety.json",
       "bytes": 2806,
-      "sha256": "94d1c7713247a3c656d834a192bc3fb3deca6daf9735ece6e253a79603c9b77c"
+      "sha256": "41bb2cdb079344fc8af8228415e73ef881209e146e995064fdbea985e99a5efd"
     }
   ]
 }

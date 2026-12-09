@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-19541366",
   "name": "Lac Blanc",
-  "version": "2026.11.21-beta.9",
-  "generatedAt": "2026-11-21T22:46:49.298Z",
+  "version": "2026.12.09-beta.10",
+  "generatedAt": "2026-12-09T04:47:33.991Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 354480,
+  "packageBytes": 354578,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2866,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.4,
     "ascentM": 510,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Lac Blanc stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "9b444adabf97eaba36fa5ae1df8b1ff341936add0d4352afa8de7317b63a103a"
+      "bytes": 972,
+      "sha256": "42719235d32b2b33911d220b1f0ac5c71bf56d811cfb5e5033f18ef1165bd519"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac Blanc safety information",
       "url": "safety.json",
       "bytes": 1623,
-      "sha256": "1fa9d03178247ac49c1a7057878528c832875f1ce6d095a32a97e4f784fefcf6"
+      "sha256": "9eaf4ff90f97298f6cd7065cd7149bfe40f3c2d6129229edcd655e8b3c3564d3"
     }
   ]
 }

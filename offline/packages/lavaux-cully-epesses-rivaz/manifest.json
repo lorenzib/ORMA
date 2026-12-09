@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lavaux-cully-epesses-rivaz",
   "name": "Lavaux vineyards from Cully to Rivaz",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T21:08:49.543Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:41.302Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1395866,
+  "packageBytes": 1395914,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.46886,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.3,
     "ascentM": 175,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lavaux vineyards from Cully to Rivaz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 417417,
-      "sha256": "428b64d7d2bfcdb10b87ad32d909fbcc06dfd056a613d6bc23b56ab9aa5d0ab5"
+      "sha256": "68b7e550695304fa2a66a23586ba73efd6defd1d8fe14bfce2d7330e745b7bbb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lavaux vineyards from Cully to Rivaz stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "8a76a7a2d061b46eb462a110f5c62e06b60f2209e287153bd1e0aa1dc13e02ed"
+      "bytes": 927,
+      "sha256": "719f7e3b448bd94330d93e20c7200614b87e50fa7986e89eae4b6eed02efe0e1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lavaux vineyards from Cully to Rivaz safety information",
       "url": "safety.json",
       "bytes": 2499,
-      "sha256": "0ae166bdbbe812f56d9e026e250ce7711cc457b172c8a5db6d902c2f53df6836"
+      "sha256": "bce87cfafcc0484619135f71322006e46662e499fc0d425bc09c2bf054c3420c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-lago-di-braies-malga-rossalm",
   "name": "Pragser Wildsee – Rossalm",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.700Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:57.885Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 539074,
+  "packageBytes": 539365,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65635,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.7,
     "ascentM": 846,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pragser Wildsee – Rossalm OSM offline map",
       "url": "map.svg",
-      "bytes": 311994,
-      "sha256": "bbf7b3d2d6455203f994d43471600ec012810c83f34e9f6c178ad7c5b525c823"
+      "bytes": 312187,
+      "sha256": "c531a2ce5c0ba1b4571d7887208f781692d03bc313ea456a881b68cd13945172"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pragser Wildsee – Rossalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75015,
-      "sha256": "ed5a0d77c67452a8a893b9be064beea7b33ae6dc721b8f9270980da99d6f8e76"
+      "sha256": "bf63a1d536da91ac42dccb8ad163c1d1ed7ce31a88e20cc02a2c5b3c8546e6f3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pragser Wildsee – Rossalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "ef5b1b445fa6d066d8c8a7de774b03ce843a80e6a0eb418d2949c1a1bb418585"
+      "bytes": 994,
+      "sha256": "3963c3c69cb326569047a364db099f95d1f6c781f4fa909d0fc4b82057b01f7a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pragser Wildsee – Rossalm safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "f7f021d67dbc3d13afbf287e16a083d62c85ce2490d9aa6c1b88d9ce10037276"
+      "sha256": "4a1c16dafccbd3506fe42d64876be708b0ee3282fe370604c31d1170e9b9b1cc"
     }
   ]
 }

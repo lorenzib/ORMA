@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-valdaora-di-sopra-goste",
   "name": "Valdaora di Sopra to the Alte Goste",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.010Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:21.167Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 490679,
+  "packageBytes": 490919,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.75296,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.5,
     "ascentM": 106,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Valdaora di Sopra to the Alte Goste OSM offline map",
       "url": "map.svg",
-      "bytes": 293170,
-      "sha256": "731f64679abcb5e92a720a8ddda71ccab53921d07923f29dbbf9fc5a8d760609"
+      "bytes": 293363,
+      "sha256": "25acbb1fb8af08cca30fec30bd68bb6b4bd14b4af7153067e21887a246dc2c30"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Valdaora di Sopra to the Alte Goste routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59494,
-      "sha256": "daf9515a1b60f9c77112ad36dd7df4e2443e4db66622c1df8159e94d7ad7ba59"
+      "sha256": "f49c4db3768956cda1b8fadf47273723a65a74dea5814d2509fc6f2d7046f23c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Valdaora di Sopra to the Alte Goste stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "6b168f479c85ef1642f2f5cc98f8270bf961fe8d6043e4f2981d78a8a2161b0e"
+      "bytes": 895,
+      "sha256": "9a3ec22c3a9e516f4cc373d45ff0d37c83538167d15f9016a97fa7a18ded9447"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Valdaora di Sopra to the Alte Goste safety information",
       "url": "safety.json",
       "bytes": 2965,
-      "sha256": "10a36c12e9f3972ebc692293ea4509f6c4412e2697713b461599a981d4f5a901"
+      "sha256": "4b0ce5d0b305e40b5f400ad6f1995d367124080bd8e41c8a6fd89e700ce3ef24"
     }
   ]
 }

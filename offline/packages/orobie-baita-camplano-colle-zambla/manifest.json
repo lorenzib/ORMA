@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "orobie-baita-camplano-colle-zambla",
   "name": "Baita Camplano from the Colle di Zambla",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T17:51:19.621Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T05:08:46.378Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 859628,
+  "packageBytes": 859677,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88351,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.6,
     "ascentM": 600,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Baita Camplano from the Colle di Zambla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 263880,
-      "sha256": "7d72e45a37b2813835e2da5c8b74fe3c2d08b252440f11f693514d273b70f9b5"
+      "sha256": "ab0b4cd05f8d269530ee7dd7da9ac5ef77c6b997534cb9edeee9c03c1371e06e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Baita Camplano from the Colle di Zambla stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "91c12babac36effed055f9840ee111a6594e81c99e99f718fe5aab843f59aa58"
+      "bytes": 952,
+      "sha256": "810fa9b0f08326c59e63c7085f423d691b56ac398a55a015e9a5e112746c7062"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Baita Camplano from the Colle di Zambla safety information",
       "url": "safety.json",
       "bytes": 2971,
-      "sha256": "c774ab77e025edbb7a0a29ee3c229bc7cb990169575c753ac893e76cb79a6e74"
+      "sha256": "a5e0733ae0f9cf457528a5cbb449864dbe54cf1a535c59bac056491ef43bc470"
     }
   ]
 }

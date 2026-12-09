@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-segreti-di-una-volta",
   "name": "I segreti di una volta",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.881Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:36.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 982381,
+  "packageBytes": 982672,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41618,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.9,
     "ascentM": 176,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "I segreti di una volta OSM offline map",
       "url": "map.svg",
-      "bytes": 573978,
-      "sha256": "d43deca4a77decf445a3050232848124821cb6347f295539c7111bded7d73dfb"
+      "bytes": 574171,
+      "sha256": "6489392cd356357ba15477e0fb33828fcd450f58914baed71e7ccefa63bd8595"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "I segreti di una volta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 256131,
-      "sha256": "e81f2d51f562ea55f67dbb783250bae9a6384d3e09b1e67efa941292e5d6ac1f"
+      "sha256": "ce2e1b336c148543dfc04949bd05e2a16969aceff8e7dd8b32aa9a2e106f996f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "I segreti di una volta stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "6c45f737ee48b0557b3c83d3f4f3de6c0952ed16e427802692093130c6f97a46"
+      "bytes": 988,
+      "sha256": "3850779bfbfd33712038b40505ca6bceee1063badfdcae8ff92218c5d60faff5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "I segreti di una volta safety information",
       "url": "safety.json",
       "bytes": 2483,
-      "sha256": "bfd345c1b074f8907b6b6850be7f238f4a5f17841d71dd763874c15711b7afd1"
+      "sha256": "cfff9a3a8c44fd64c3ab14d57beee4528166e64747d57f6e6655d6163de366d2"
     }
   ]
 }

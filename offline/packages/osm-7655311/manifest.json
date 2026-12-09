@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7655311",
   "name": "Sonnenberger Panoramaweg - Sentiero",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.408Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:27.054Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1738008,
+  "packageBytes": 1738516,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64858,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 11285,
-    "edgeCount": 11388,
+    "nodeCount": 11286,
+    "edgeCount": 11389,
     "trailNodeCount": 572,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.4,
     "ascentM": 186,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sonnenberger Panoramaweg - Sentiero OSM offline map",
       "url": "map.svg",
-      "bytes": 1032351,
-      "sha256": "b4d7815696f99f4a9465422eccb5e2ade159d1f13bcda8c24c33511232b2111a"
+      "bytes": 1032757,
+      "sha256": "9325c82a6eb9035e1fc27a2e5be0a545eb07121d07d17ee29de9f82f162f8f84"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sonnenberger Panoramaweg - Sentiero routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 570262,
-      "sha256": "0543ddbe2d9dc5a679dad56ae95fc04a359ee5efee89b765f3d6b8ea1204fa54"
+      "bytes": 570316,
+      "sha256": "860f4f2bceffd36fd77284a1d47ae847fe6085feca437e3c78e579734248f7ba"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sonnenberger Panoramaweg - Sentiero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 860,
-      "sha256": "c38ae619a4ca77d2ba2e7d0cf8bdd008cbecc108c778a039f2240890795630ea"
+      "bytes": 908,
+      "sha256": "97d33de2309ba22433d07670dd8229dce87a646cf200a8bcc7c275391720aefa"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sonnenberger Panoramaweg - Sentiero safety information",
       "url": "safety.json",
       "bytes": 2525,
-      "sha256": "d28549abd75124b7c856c5a728bfe7b7a2cf6035ebe592007ee10b9f63c7ec74"
+      "sha256": "a6cb392a1692fa4da5f9b5e61ef5192c8eea86969f8a24d919b0c77b1f59a03b"
     }
   ]
 }

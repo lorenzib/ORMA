@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "albiano-lago-di-santa-colomba",
   "name": "Up to the Lago di Santa Colomba from Albiano",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T12:50:33.509Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:27.267Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 561992,
+  "packageBytes": 562136,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11917,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6.9,
     "ascentM": 261,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Up to the Lago di Santa Colomba from Albiano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 140937,
-      "sha256": "87f1b7b3de85730beb0112563993d1bf54aae0ff1b14652303d069a3a1fb6171"
+      "sha256": "69f376ddeaf85863acfb9240df99ec89dde3e769de40d47bc5e755de37c93bc8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Up to the Lago di Santa Colomba from Albiano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 832,
-      "sha256": "8ad1a02b93f2de0039b8fca8e12ea93d42ce3e8f822e3cd1d8be52e84302290b"
+      "bytes": 976,
+      "sha256": "4eae1326f8d8503d3bdc4325ef7cabbd31890f5e953492f1d2dae95db544285a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Up to the Lago di Santa Colomba from Albiano safety information",
       "url": "safety.json",
       "bytes": 1751,
-      "sha256": "c11ff9ff33e2f7d4253d48936067c99b3a113abe8b625f226ee1ee323c288a38"
+      "sha256": "df7b409d3cd827855a8f1221aad23e345202e0d7edc231fcc3df6697d6856515"
     }
   ]
 }

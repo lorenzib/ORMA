@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hausham-huberspitz-gindelalm",
   "name": "From Hausham over the Huberspitz to the Gindelalm",
-  "version": "2026.12.06-beta.2",
-  "generatedAt": "2026-12-06T15:00:14.435Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:28.403Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 696103,
+  "packageBytes": 696198,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.71639,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.9,
     "ascentM": 503,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Hausham over the Huberspitz to the Gindelalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 195294,
-      "sha256": "b4c2d02cfdb4fa0b46e07d66f132278d067b3ea216e81cac04c394b0ff6b9ee9"
+      "sha256": "8149544e38e6f524220240591907f0049c96146b5b4be3fed660c2ccd2c45257"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Hausham over the Huberspitz to the Gindelalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "acd501854a86f9764c0063775ff4216d3f636935dd422924f45e4d66970794b2"
+      "bytes": 983,
+      "sha256": "2094d016c6bf671572777887f7b57b40aaaf63755901fedb737f4618fa80a689"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Hausham over the Huberspitz to the Gindelalm safety information",
       "url": "safety.json",
       "bytes": 2340,
-      "sha256": "266a925815c0a53acf2ac9d450746c70c61822dabedb375a0c13ad092b180be9"
+      "sha256": "de88f9a449f5432586977aeda46f2dfe4f0eb6eef0b3eafa4ab4575f8d725f90"
     }
   ]
 }

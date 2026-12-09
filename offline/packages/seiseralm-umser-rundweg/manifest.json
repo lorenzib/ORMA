@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-umser-rundweg",
   "name": "Umser Rundweg, Ums",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.633Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:47.633Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 597226,
+  "packageBytes": 597707,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.49974,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.8,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Umser Rundweg, Ums OSM offline map",
       "url": "map.svg",
-      "bytes": 387833,
-      "sha256": "37bbd969b4f14dbd371fcd32919bc322a2459cd103d4fd6f715cd418cb62a620"
+      "bytes": 388217,
+      "sha256": "c6964c5b37688628cd01433bae3b3451a87f295e508e4553e4fc75256f517f7a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Umser Rundweg, Ums routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 69163,
-      "sha256": "60416efefd17c9c716f2b1286e425cd5ccc8e9d608bd1f4d43f52114532c47e1"
+      "sha256": "70e3ce39b997469223fae52ebcb74843bc76a98ffb2244ac2db8ab8475d99689"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Umser Rundweg, Ums stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "c6043f266d7d75d879ca28fdb6f6c996a7552451f84f940c9db08825970a02b2"
+      "bytes": 924,
+      "sha256": "874da585985fa59d3997bb1cbb4f4be8a345ab4f50c812bd4fd9bc6372b4cd1b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Umser Rundweg, Ums safety information",
       "url": "safety.json",
       "bytes": 2642,
-      "sha256": "4f2202fed87184fa6b2bea920b157d11bf02d5f605ac5cba6346adf30b302e67"
+      "sha256": "e0beaea1baf3bca71cba55adcc5c17ae73ad9accfc3f2152c8b40537f771851a"
     }
   ]
 }

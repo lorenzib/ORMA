@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-asso-funghi-di-terra",
   "name": "Asso to the earth pyramids of Rezzago",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.028Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:50.081Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 995550,
+  "packageBytes": 1012898,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85245,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3156,
-    "edgeCount": 3201,
+    "nodeCount": 3193,
+    "edgeCount": 3239,
     "trailNodeCount": 657,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.5,
     "ascentM": 687,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Asso to the earth pyramids of Rezzago OSM offline map",
       "url": "map.svg",
-      "bytes": 667560,
-      "sha256": "20bcfe9ca63718212079a5f7c8ee606762c21b6812facda58d4d7896083eeda3"
+      "bytes": 683053,
+      "sha256": "6f236d4a572514951041b738c90b25c7d1a17584f64925b0c4b31e5c308a27d0"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Asso to the earth pyramids of Rezzago routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 155926,
-      "sha256": "39ca4959c02fe58c5a458be95294f665c420c47cb70469d657e8fa33bbee9017"
+      "bytes": 157687,
+      "sha256": "1147bcd6562c6b41e1c776d3e836aa7cd5476c4447e29e62bf969e073c27f9fc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Asso to the earth pyramids of Rezzago stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 877,
-      "sha256": "ac4ec592c90f6c50e9c6b526f8374cf44345ffbc911bb01ce0fee2881764b442"
+      "bytes": 971,
+      "sha256": "4606d113021aded917efcff0ae1efbf8767387b43646fe4d897223d75aaa1bde"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Asso to the earth pyramids of Rezzago safety information",
       "url": "safety.json",
       "bytes": 2240,
-      "sha256": "2465490a90fba293b8ba87b2e20145160f2b922e66c2f84b385ac224b0c027d9"
+      "sha256": "e584c8b768b8a6c2e78979ca3cc635fe29e97e86eeabf0980316e8dbf064254d"
     }
   ]
 }

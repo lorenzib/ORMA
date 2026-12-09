@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-lago-di-braies-malga-foresta",
   "name": "Lago di Braies – Grünwaldalm",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.697Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:53.174Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 371213,
+  "packageBytes": 371455,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68602,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.2,
     "ascentM": 118,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago di Braies – Grünwaldalm OSM offline map",
       "url": "map.svg",
-      "bytes": 205841,
-      "sha256": "27fa035b989d16692b82e184af6befc176804b76080151ab0a3982731b5f3039"
+      "bytes": 206034,
+      "sha256": "b4fe643af6960a054519984a971e8fd989bdaf52df13feef6c6667a88517c84a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago di Braies – Grünwaldalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31579,
-      "sha256": "6eecf8d9d61b696fbae6bde4e6600b1519d87b3a936d0c1fcb8e7f5eb7ac8d87"
+      "sha256": "0f9c4cc427d79c1e6dba2f03302d6dd9c0c3344a44c86519450e20857946bf6e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Braies – Grünwaldalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "995aafca4663ba7d4dc0aa94e34fe5a2d5d49443b50a88d1579cc23814034f1c"
+      "bytes": 947,
+      "sha256": "e41934e4c28c67cce9737dca237ebafa9a0cef0333ea80ca74b7beb9f44928e7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Braies – Grünwaldalm safety information",
       "url": "safety.json",
       "bytes": 1874,
-      "sha256": "e1395404e64c6eccbfbebf627a07913b07b0db7da2085c57b4436aa51791f1d0"
+      "sha256": "d69c506350c97a1748c337a313740b25a7fa53c22cb338fd9d05a372e46bfc41"
     }
   ]
 }

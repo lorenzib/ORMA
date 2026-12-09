@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valfloriana-ischiazza",
   "name": "Ischiazza ghost village from Pradel",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T10:45:57.442Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:45.590Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523023,
+  "packageBytes": 523069,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25788,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.2,
     "ascentM": 189,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Ischiazza ghost village from Pradel routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 20257,
-      "sha256": "901fba15e6378aa5f2f5641c3b625a642be20d8c29af2cfd47fff396eed6c97b"
+      "sha256": "a524951d4e2809648b787ba22689f19b8781c5741d5922011a16b587da74390f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ischiazza ghost village from Pradel stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 822,
-      "sha256": "84134629909682512f2d10cdad903c43baa4af99f9d1105bef01623c898c58b1"
+      "bytes": 868,
+      "sha256": "dc0e2b9b498b981d1013194a765c8ae294a454afa5abe58f1fe97d36cc2853e8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ischiazza ghost village from Pradel safety information",
       "url": "safety.json",
       "bytes": 2579,
-      "sha256": "88104883a2ad796e2b5cd34a5457c420e17f2f789eee72578fc2871aeb6181b7"
+      "sha256": "edacf99495d6131500b8c2aabec62a9767f0616d1e4ca7546d98426d257e32b2"
     }
   ]
 }

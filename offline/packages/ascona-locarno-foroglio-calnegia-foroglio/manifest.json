@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ascona-locarno-foroglio-calnegia-foroglio",
   "name": "Val Calnègia from Foroglio and back",
-  "version": "2026.11.28-beta.1",
-  "generatedAt": "2026-11-28T21:03:51.364Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:58.386Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 404800,
+  "packageBytes": 404849,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.35189,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.3,
     "ascentM": 466,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Val Calnègia from Foroglio and back routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 37781,
-      "sha256": "fb674414a8c90e5d5804760681da10785fbf5767e490a62b8d5976368154ad78"
+      "sha256": "b03f2b40065f13f08963ef5bf3df35db8be2fb6c18260112e3a6fa7fb01f5f19"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val Calnègia from Foroglio and back stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "8bf7c27e07770a545bc7898bab4dbe86165c675db0d5c4cf32bd5b3326055604"
+      "bytes": 945,
+      "sha256": "04b867ec50851db24d76435a0a729f6b827d351fac765b053e08bddd48c08572"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val Calnègia from Foroglio and back safety information",
       "url": "safety.json",
       "bytes": 3094,
-      "sha256": "1ea4e5d229ccfdbd2b959ffd8a4c8ea6bf836174fd953cd07f12663388d9acef"
+      "sha256": "68f9a802ce98da91b062d135abfb69c3cb2f14035dc75f460bfbc35a6ad5ddce"
     }
   ]
 }

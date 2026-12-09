@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande",
   "name": "Alpenzù Piccolo and Alpenzù Grande",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.605Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:00.682Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 428875,
+  "packageBytes": 429117,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79559,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 311,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Alpenzù Piccolo and Alpenzù Grande OSM offline map",
       "url": "map.svg",
-      "bytes": 168344,
-      "sha256": "06dd1f5bf8f72a0a376e5cca5293e68efbd2eaef20dd5f78687d0383ea15de8b"
+      "bytes": 168537,
+      "sha256": "34b67a6d58ac93cfcaf248c8434fbed34a39919ac64a50c66c5a7aa058448d57"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Alpenzù Piccolo and Alpenzù Grande routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 116808,
-      "sha256": "6c1901c07a1359f7c2aea1b87931a0e3403373cbb9bfab0c3c0191dc1ed08324"
+      "sha256": "60e1db1c5ce0f28b2bf264eca3dcd00edd5336bb86bee6bfb834027bb8525517"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alpenzù Piccolo and Alpenzù Grande stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 863,
-      "sha256": "6b88ec814f6f65b8248e2d5404aaa96c0a04a488f2d13d318e7f0ace163b6a53"
+      "bytes": 912,
+      "sha256": "110f1784d97286bbde4086eb5355cf236cd6265fe88111a9da8b51000e366eb7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alpenzù Piccolo and Alpenzù Grande safety information",
       "url": "safety.json",
       "bytes": 2236,
-      "sha256": "5df705678ce4dd52ed21fb59132b02decf8534ddae7d3a1931c838e6b57ae255"
+      "sha256": "f0eeee4cad781051b8b3d36f77dbbc8a649092173610f68d8c0150fc53c6f585"
     }
   ]
 }

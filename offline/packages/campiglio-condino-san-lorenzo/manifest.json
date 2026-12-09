@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-condino-san-lorenzo",
   "name": "San Lorenzo above Condino, by the paths of the Great War",
-  "version": "2026.12.07-beta.2",
-  "generatedAt": "2026-12-07T10:10:14.218Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:53:27.349Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1108938,
+  "packageBytes": 1109032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87016,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.1,
     "ascentM": 223,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "San Lorenzo above Condino, by the paths of the Great War routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 95937,
-      "sha256": "9400b61b9afee7d05819b20c66b63350d0ba6046af0dd9a7e26171cee5c49fbd"
+      "sha256": "10d8a1dfaa4a4add9066a3966ae99f4d5a7badd27a15b6ff07f042059680e66c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Lorenzo above Condino, by the paths of the Great War stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 878,
-      "sha256": "2b983be2595304e7c6e482183fe1d2b4689e0b67222eca134f22962f8f6571d9"
+      "bytes": 972,
+      "sha256": "55e78eb8046b49b037bae95b942b9f43743eb599ce2ee902cea34fea92412b6d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Lorenzo above Condino, by the paths of the Great War safety information",
       "url": "safety.json",
       "bytes": 3144,
-      "sha256": "5e9295cf58d92331340908c48cf8cc518459d08ffb06f32a31e96fbbd9434228"
+      "sha256": "d5feb9913b459da545cafce3dd965b9b38e9fee59b81e6dff035d26fa5e29799"
     }
   ]
 }

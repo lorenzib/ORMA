@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 12,
     "ascentM": 734,
-    "highestPointM": 657,
+    "highestPointM": 673,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
     "shadePercent": 56
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

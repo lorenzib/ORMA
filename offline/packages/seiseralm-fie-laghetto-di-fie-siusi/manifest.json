@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-fie-laghetto-di-fie-siusi",
   "name": "Fiè to Siusi by the Laghetto di Fiè",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.627Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:38.686Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1211350,
+  "packageBytes": 1211809,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51373,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 299,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fiè to Siusi by the Laghetto di Fiè OSM offline map",
       "url": "map.svg",
-      "bytes": 768696,
-      "sha256": "8a485b7fb53c652c51ccb87f5c6bb7ad33d8fa75092678af720a4f6639bcfe20"
+      "bytes": 769106,
+      "sha256": "e60e8ae5f1d55ec858da60abda3faffc1108e0b9aacc3b83ed864b432da30bad"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fiè to Siusi by the Laghetto di Fiè routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 291412,
-      "sha256": "55df7fd21f4689e0113a7c56f34cf9a71e9487f80f0f9afdfaa74b00d7b39bcc"
+      "sha256": "83a71ddcbf30a83166bb484114c4911326e375ad86bd194ff3309fc0fdc042be"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fiè to Siusi by the Laghetto di Fiè stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "711a71e457a93356257811bb40ca0d04ffa2f88d748df08e84990a4603b716e6"
+      "bytes": 938,
+      "sha256": "31f1d21062f8e5528f97d440547e392e4233119ac75cf9d915045044422a4bc7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fiè to Siusi by the Laghetto di Fiè safety information",
       "url": "safety.json",
       "bytes": 4338,
-      "sha256": "abf46cddb24951708f229f60872211878783e1d3fda70bb7d0b361cd2ca2b18b"
+      "sha256": "2ace0f6dc5b5574806ad36ab2c175cabe12c657ccb88c5979fe68c3699e760e9"
     }
   ]
 }

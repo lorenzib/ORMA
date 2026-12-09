@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beactive-sestri-punta-manara",
   "name": "Sestri Levante to Punta Manara",
-  "version": "2026.12.02-beta.2",
-  "generatedAt": "2026-12-02T13:41:01.745Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:28.301Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 529209,
+  "packageBytes": 529350,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.25102,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.4,
     "ascentM": 257,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Sestri Levante to Punta Manara routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 117736,
-      "sha256": "672cd34ad1fd9e337ba4d0e1b8d2a10338783817081c50d06fce1b24228673cf"
+      "sha256": "c7b053992cac0984190ad0f941bd0092208c6e6ae6227f6abce6287f097ccec1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sestri Levante to Punta Manara stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "c8c812e0bce02c0628b078685a6a956aff2a3350af0e1703f6fc9255bb3b8be4"
+      "bytes": 966,
+      "sha256": "168db0c6b8bfd75805133c6d6bdc3f80d1269acb8c47f40927fe1e0b52893b5d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sestri Levante to Punta Manara safety information",
       "url": "safety.json",
       "bytes": 2507,
-      "sha256": "6b2fd142a7d36e8bc3cf96412709b8245279b618c9b5cf803d7869e0d9a5138c"
+      "sha256": "be527f79c523ee8341349c8318a32a534abb6345b4a83f7c5d8422bf7c181a38"
     }
   ]
 }

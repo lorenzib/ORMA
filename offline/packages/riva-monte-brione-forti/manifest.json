@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "riva-monte-brione-forti",
   "name": "The forts of Monte Brione above Riva del Garda",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:37:27.819Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:33.308Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1659452,
+  "packageBytes": 1659500,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87311,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.1,
     "ascentM": 375,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The forts of Monte Brione above Riva del Garda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 360098,
-      "sha256": "74b51a89f53c99de3dbc6761c74437f6ec551261d37858af937c069f51979da0"
+      "sha256": "137ed0ff584a4d574c6e0a8aea663bbb8478ead197d80f1787eb29bd6921bf58"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The forts of Monte Brione above Riva del Garda stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 866,
-      "sha256": "30bb663e8bbf40c890ebe3f55cb47bf7a4a37f86f53f99dd9ca97009e7cc5741"
+      "bytes": 914,
+      "sha256": "55c527fef56a81501251c4e7707b179b7ff63d7e92ac0ff47290c1356d479ac6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The forts of Monte Brione above Riva del Garda safety information",
       "url": "safety.json",
       "bytes": 3783,
-      "sha256": "296a4f4f5eed380bbee8f34a90232e881fd78292849c7f9ed50397dd8c06b71e"
+      "sha256": "d709f595b2e1936509497b203b6375687002ae1117ba126f314ee8ef1eb7328d"
     }
   ]
 }

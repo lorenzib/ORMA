@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altogarda-valle-cartiere",
   "name": "Valle delle Cartiere, the paper-mill valley",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.586Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:53.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 861747,
+  "packageBytes": 861938,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63899,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.1,
     "ascentM": 67,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Valle delle Cartiere, the paper-mill valley OSM offline map",
       "url": "map.svg",
-      "bytes": 559031,
-      "sha256": "bd413c9e5addf80453c6ec6f532e4e25d2ec494397465fa87a7335bf11a557fa"
+      "bytes": 559174,
+      "sha256": "1b2bb357aff4993e7e0bade41fe5297dcc2693c6631e778f000e15bfe5179321"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Valle delle Cartiere, the paper-mill valley routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 163550,
-      "sha256": "5d46c614180413aedc29aa0578f1e1b9a769b36268516e4c04c091e266f5bb6f"
+      "sha256": "1b671e1cf6f101a159486f097fe254ec7b4fda16dbd2d93130f795217c77c32a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Valle delle Cartiere, the paper-mill valley stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 822,
-      "sha256": "bad8a3569eebf55b92941cdf86e1461d89ef86b3d0d7214455cf2606a40018ad"
+      "bytes": 870,
+      "sha256": "68e3c69e9a3487bd23798c790fe7a03815d0be1e1625b38cea284693d862c69d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Valle delle Cartiere, the paper-mill valley safety information",
       "url": "safety.json",
       "bytes": 2584,
-      "sha256": "954d7999267faadebf8501efb1b2ea629e2dd5233a45b251ec4f620de6a0a989"
+      "sha256": "33bd17c275c34baf8c129f5eb3ab9b3a408b24d12045ad1e47d5132f0fa1efe5"
     }
   ]
 }

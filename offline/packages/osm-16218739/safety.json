@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "osm-16218739",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.7,
     "ascentM": 731,
-    "highestPointM": 1560,
+    "highestPointM": 1571,
     "expectedDuration": "4 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 70
@@ -44,7 +44,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

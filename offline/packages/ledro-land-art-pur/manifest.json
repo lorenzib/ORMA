@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ledro-land-art-pur",
   "name": "Ledro Land Art in the Pur pine wood",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:44:38.053Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:14.640Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 470041,
+  "packageBytes": 470137,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85428,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 2.5,
     "ascentM": 67,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Ledro Land Art in the Pur pine wood routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 24125,
-      "sha256": "438fc6f6fbd40d42c758603cd72640ad349e44057542fad823c138ad046958d8"
+      "sha256": "1074e531fa03954342d868e6e97c3f6152de5c6f8168877777226bcf09097177"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ledro Land Art in the Pur pine wood stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 818,
-      "sha256": "8a6b2e9a0e8246289e5568a0a9baef7911bc93c0299741fb7b6cc2c94600f891"
+      "bytes": 914,
+      "sha256": "1f8454e253230efdbf3a059b2bd86617a3f0399ec4a7e22f3f45f0199eb63fb4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ledro Land Art in the Pur pine wood safety information",
       "url": "safety.json",
       "bytes": 2228,
-      "sha256": "2a5a8f258d8fd9e6ad19b9a2df9edb7bc5838242a80af951aee8a94fccb17291"
+      "sha256": "3ee8cd8de6906a203d9cca6665a054dc0b66ab67754e5bb6660d3f2cdd5ab92d"
     }
   ]
 }

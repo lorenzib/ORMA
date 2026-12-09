@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-tour-du-bois",
   "name": "Tour du Bois from La Bâtie-Vieille",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T11:23:07.152Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:01.611Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 540659,
+  "packageBytes": 540658,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.53178,
@@ -217,15 +217,15 @@
       "label": "Tour du Bois from La Bâtie-Vieille routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 158997,
-      "sha256": "8f418c066b57a7eef9c58e08321ff38a1f4ccb921ca5f0246f387f47a4d09c13"
+      "sha256": "19d5b01c7737504e3f2a670a59b79ec9b183a187a351aed5ca9a405ad7677521"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Tour du Bois from La Bâtie-Vieille stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 882,
-      "sha256": "dde09c05a034db70e57d52cafd29a16ae952375c383b0d00e538a3585509d7b0"
+      "bytes": 881,
+      "sha256": "69d63ba805f69a449973a80f6f00fa4a1e3799a76ad3a6fef4d778a17a3be8ea"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tour du Bois from La Bâtie-Vieille safety information",
       "url": "safety.json",
       "bytes": 2933,
-      "sha256": "9809a0026adcc97779426c795074f550b12cf5127eaa1f53e84c659f998bbcd9"
+      "sha256": "5a0a6cca234b24297cad5390f82a64a907e796595afda785272bb1dd065dc4b6"
     }
   ]
 }

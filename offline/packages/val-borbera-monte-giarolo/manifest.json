@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "val-borbera-monte-giarolo",
   "name": "Monte Giarolo loop from Volpara",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:40:54.611Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:20.350Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 522095,
+  "packageBytes": 522194,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.71022,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.5,
     "ascentM": 704,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Monte Giarolo loop from Volpara routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142037,
-      "sha256": "1942f093153fe0892bb32962bf40cbfb31808e0ae7ce1cb1ff3b5987f8cd969b"
+      "sha256": "443006c2afbf7b0b72a9fa05ab9ac7f0368fd96712343dbad579e2b30505fb22"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Giarolo loop from Volpara stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "cc603ce14a0d864bd44383bab4df44e9c494d1e75519e5e7e3b9d62fde455e84"
+      "bytes": 986,
+      "sha256": "99086c98b8ba5e967741a817c669e0420eb0940ba62da9816dccc99d9d7eba8b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Giarolo loop from Volpara safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "79993bf4c9a5b0aca143f0e9a33145fb6a120aba2ff3188c8cffd8ae8a11a4d5"
+      "sha256": "bbe83f19724a67f99010cac280e0020ec28cf338a41025ed54365b263419ff2b"
     }
   ]
 }

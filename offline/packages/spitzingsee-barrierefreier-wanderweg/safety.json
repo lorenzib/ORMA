@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "spitzingsee-barrierefreier-wanderweg",
-  "generatedAt": "2026-12-05T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.8,
     "ascentM": 18,
-    "highestPointM": 1128,
+    "highestPointM": 1144,
     "expectedDuration": "50 min",
     "difficulty": "Easy",
     "shadePercent": 45
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-05",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-al-resciesa",
   "name": "Resciesa summit loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.808Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:50.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 400452,
+  "packageBytes": 400745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.59272,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.9,
     "ascentM": 197,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Resciesa summit loop OSM offline map",
       "url": "map.svg",
-      "bytes": 221510,
-      "sha256": "e014cd8253e3ca935995bbe5ea44e7952004d69998bc4292e7b40c1013151f24"
+      "bytes": 221703,
+      "sha256": "cd649f7755cafd12f39aee8f1f2bc1f14229871bff19a0136f1bae14f9e83003"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Resciesa summit loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35114,
-      "sha256": "1a014f96de25d4229e64c85b53731d3d241757c74dff5790fb610d786a1741a5"
+      "sha256": "cdb14716941fd054679daeb9a2843dd3e86a9d6b71cd03e395991b9cbc726b08"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Resciesa summit loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "d431cf6c6fcc0dee10a66a611e8f368ea55dd5d414bf6b29b87889b17272e69e"
+      "bytes": 948,
+      "sha256": "13476e11ccfd316845e1dd27d626ab9efb1ca4ed7a999faf1e46b96bf2524b2a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Resciesa summit loop safety information",
       "url": "safety.json",
       "bytes": 2081,
-      "sha256": "bf9e32ecb2a7ec06a5011fcd000a3d434b726457df3d2518ded85af92c6f34bf"
+      "sha256": "91bd524c60783c098c0f2cb839e548b3316d32760c7973296bcef2403c0167f7"
     }
   ]
 }

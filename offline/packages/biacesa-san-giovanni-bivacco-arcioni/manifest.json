@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "biacesa-san-giovanni-bivacco-arcioni",
   "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:43:08.342Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:34.771Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1236969,
+  "packageBytes": 1237065,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86204,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.6,
     "ascentM": 553,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "San Giovanni and the Bivacco Arcioni above Biacesa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 104679,
-      "sha256": "85636ee0b8b85cd82f5682d86a7df020971e9739d56de8c2ba04b5ee3776b178"
+      "sha256": "a987955a4cb2e35fdac0b16dcd3f2191721604b32ea1f439e46b3cc0cae214bd"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Giovanni and the Bivacco Arcioni above Biacesa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "e9764d43a611f1474e518b9e90b56d6301acf63543280a4b5a39ce67004fdf6c"
+      "bytes": 935,
+      "sha256": "c017485fb8c77d88340d30d55e78ae942a2e65c78d2e3a22b8009fb92e899e8f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Giovanni and the Bivacco Arcioni above Biacesa safety information",
       "url": "safety.json",
       "bytes": 4084,
-      "sha256": "f60a808a56dceeb3bcfa1fb348fe152641931f5ab3d65e85731fd4a7ee89e02a"
+      "sha256": "b3f8e3ea454a05a6865dffa4ee9c72e537f82f0562c6141fa2e696eb36eefb52"
     }
   ]
 }

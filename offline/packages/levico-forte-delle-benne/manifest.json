@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "levico-forte-delle-benne",
   "name": "Forte delle Benne above Levico Terme",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T17:06:21.078Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:15.337Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 787182,
+  "packageBytes": 787278,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01026,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 161,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Forte delle Benne above Levico Terme routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81925,
-      "sha256": "f0f998835d7bb93841488d9b70ace4e1cb1890fd75798afadd7c5876cbfe2bf8"
+      "sha256": "1a0625e90672a6a47a9b6526dbfd71536a9539ec47ebf6db1c2ad9bf24f4ac62"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Forte delle Benne above Levico Terme stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "fae5b03e9911bce547650fea7de44ae1f698e7dbe024179e62854a677a59fb8b"
+      "bytes": 921,
+      "sha256": "1ae4ec357a7f34306117c24e6786c9e261938c7d7dbc375cac3bf0bbe13773db"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forte delle Benne above Levico Terme safety information",
       "url": "safety.json",
       "bytes": 2882,
-      "sha256": "27cc7d4dcf8b7f34945cd314801983569be1f3b2893a6cf34a4976a7c5fdca43"
+      "sha256": "c9a474607c4acbddb30ca73965fa2556f7a8d1122212b3e4e016bf2bae786513"
     }
   ]
 }

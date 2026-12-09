@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "sassom-monte-corno-battisti",
   "name": "Monte Corno Battisti from the Sassom car park",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:53:34.391Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:49.237Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 544528,
+  "packageBytes": 544575,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80832,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 434,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Monte Corno Battisti from the Sassom car park routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99753,
-      "sha256": "3b06a93af099c1113d4a5bd427268a61517ff4bdd4a6604968c4dc194cf07bb9"
+      "sha256": "6f59f88b56f2ff4e9edd38d6cc6ef51c577631c1f3ab2a541ebc301e5f6fa046"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Corno Battisti from the Sassom car park stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "e0ae71d27465835ebad214e2e51a2adb3d40725c067d210af50aeddb8e721202"
+      "bytes": 940,
+      "sha256": "2c5ca1f69071297bd23c70838b952b24400a4e266fafdb1209f33e8c5456d0a4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Corno Battisti from the Sassom car park safety information",
       "url": "safety.json",
       "bytes": 2728,
-      "sha256": "205d529a37ca154d0b32a1f296c38ae72228af93c94269171a4595458ca1d3c8"
+      "sha256": "c3d496b2f5f5676d464afa015f686482f8dbc68310d600cca518bbe8040106ae"
     }
   ]
 }

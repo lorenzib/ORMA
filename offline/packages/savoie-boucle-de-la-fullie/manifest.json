@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-boucle-de-la-fullie",
   "name": "Boucle de la Fullie from Praz-Gelaz",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T13:02:03.194Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:04.556Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 500682,
+  "packageBytes": 500810,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.62265,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7,
     "ascentM": 511,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Boucle de la Fullie from Praz-Gelaz OSM offline map",
       "url": "map.svg",
-      "bytes": 279895,
-      "sha256": "bcf26d74f079a66b80e085543bcf317e0598e68aecb2e4fad22fed06ea944bdb"
+      "bytes": 279925,
+      "sha256": "4bb048dd55d49eeb4851478dbaab31aa6abe8f990421fa2d2a4248ee4e21c016"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Boucle de la Fullie from Praz-Gelaz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66731,
-      "sha256": "72cb2b8194a5d74f059b98de6c45b2b4393317ba2d1152f4b2f6deb924e99fd6"
+      "sha256": "82cea8964b3c57cc16f7ff140c5b640f2e2c91c1c2e7bfcf7ba2009893d05aaf"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Boucle de la Fullie from Praz-Gelaz stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "5fdc0b69d0a17443eb53a1f4dd9737547dbe2b82aeca9cfe9c50cf188a7208d8"
+      "bytes": 986,
+      "sha256": "18954cc6333f306fe357b916000156a18503d04a288414295b85f256b518c7ed"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Boucle de la Fullie from Praz-Gelaz safety information",
       "url": "safety.json",
       "bytes": 3117,
-      "sha256": "7d3014c46d5494cc2627145aff29bbc10064d9c242e1fb71a89d119e34086b8f"
+      "sha256": "c183e9d1067138018a9dd8607abd1c1f874feba81985ee3465fe45f94c2dbee7"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "veneto-archeovia-campetto-cima-marana",
   "name": "Archeovia Campetto to Cima Marana",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.936Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:54.184Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 362011,
+  "packageBytes": 362109,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65408,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 143,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Archeovia Campetto to Cima Marana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 852,
-      "sha256": "cf6ba2b6f28d6252289963d2c40361742254b15e3bd1d0beecdba4bcb0820da2"
+      "bytes": 950,
+      "sha256": "71e290804c74cae464ac6e7b4aa9be0221052c2a531caba5aeb317bdb55bc0bd"
     },
     {
       "role": "safety",

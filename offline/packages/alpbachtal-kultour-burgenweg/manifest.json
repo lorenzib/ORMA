@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alpbachtal-kultour-burgenweg",
   "name": "The KulTour castles loop from Rattenberg",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:47:03.069Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:18.180Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1422456,
+  "packageBytes": 1429875,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.41583,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 250,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The KulTour castles loop from Rattenberg OSM offline map",
       "url": "map.svg",
-      "bytes": 867778,
-      "sha256": "b54ebab02d446ab7bc30ed6f0cc11d8b89e96c993583ab0509f4799b65be7e97"
+      "bytes": 875098,
+      "sha256": "e384efa80026b7a0f2433d15ad2c4700ff1b8177b4dbfc6f33a98cb4cc662a61"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "The KulTour castles loop from Rattenberg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 391392,
-      "sha256": "3bcbf5cfc6449172f49c487f20feebfeca131cbca252321b9b0ec162232ec061"
+      "sha256": "8d4030d9bea3fefbf1af6174f8d5c2106c3310d118842cc89745f9b43abf8083"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The KulTour castles loop from Rattenberg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 878,
-      "sha256": "163d9ff917754b368e2ad8fd67e4cfad1de2263e9001f9a0e7d2c1f661f43ca3"
+      "bytes": 977,
+      "sha256": "1b559433cc0d25e781160888bd02212edd8d19e5e636a3062905a2644a22fb01"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The KulTour castles loop from Rattenberg safety information",
       "url": "safety.json",
       "bytes": 2991,
-      "sha256": "14d796b7d6ca199efdaba9365f6a2541e9f5a37cc774a97377dfe6d26a469252"
+      "sha256": "95113a94cbe148532032dd5fe6e1b2d40bece88a8c66d06ebd263e58db756e65"
     }
   ]
 }

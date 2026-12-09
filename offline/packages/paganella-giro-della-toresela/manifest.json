@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "paganella-giro-della-toresela",
   "name": "Giro della Toresela",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.468Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:04.684Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 693109,
+  "packageBytes": 693300,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20409,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro della Toresela OSM offline map",
       "url": "map.svg",
-      "bytes": 474437,
-      "sha256": "eb03718a7844537044a0b041f1aa186534bfb9d28a4bf66f62ea12db6238e400"
+      "bytes": 474630,
+      "sha256": "d19fabb9bbccbf3b1e3f46982720c815511346a816f274a05715763c0a7079a5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Giro della Toresela routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86011,
-      "sha256": "5ecbb8966d2ef351ab1ca865e8eb0a1bc5cefb401a2472902209d89fe6094350"
+      "sha256": "be76ca56289ea42af21174548d24774d13f7ca09f423fb26714351dfd5077454"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro della Toresela stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 783,
-      "sha256": "f138157ebb9b3b7bba6ff0a08893d778133da471fb5ebd0d81c4abddfa786d7e"
+      "bytes": 781,
+      "sha256": "42613d32c53c503e26bc7c162d0e8a3d99ddaa0a08b199dc29fc52c7a2c87bc2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro della Toresela safety information",
       "url": "safety.json",
       "bytes": 2441,
-      "sha256": "6533bbbac550c38b1c387d4fcefe23c874f6b737f9b46b3ab7b629c0756f4f6f"
+      "sha256": "cc63e3d7bf9e8445a380b8fc390e653af36651007a6a90df8d0ac7f302dc5d38"
     }
   ]
 }

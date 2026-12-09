@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees",
   "name": "Croix du Berger from the Lac des Fées",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.592Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:33.328Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 285924,
+  "packageBytes": 286166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61351,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.9,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Croix du Berger from the Lac des Fées OSM offline map",
       "url": "map.svg",
-      "bytes": 73268,
-      "sha256": "f048e61476e526474397fa6bf6a60f5c01b90f438979549a05bf1c4944f7d730"
+      "bytes": 73461,
+      "sha256": "221a3948d23266351114c7946160276123c0a3ac90b0876e407ba056b22c0d1c"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Croix du Berger from the Lac des Fées stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 919,
-      "sha256": "56194074ddcb73ed9d0ee491018a7999dc1d0b3310748303f0c58efb011cdb1e"
+      "bytes": 968,
+      "sha256": "e8bed940860ea55b0f56917f48fd62345977727829116b7468f6f58bba7f9c1a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Croix du Berger from the Lac des Fées safety information",
       "url": "safety.json",
       "bytes": 2625,
-      "sha256": "76c01f5db7e93a052aab536c284054d3f8fe17d49c39f6a7db1bc8da7a9280c8"
+      "sha256": "2a22908ec552068c0b0fc7355e1ffbc6a7b9bb6eb239752926a75b6bf88021cb"
     }
   ]
 }

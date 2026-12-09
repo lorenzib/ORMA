@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-3202880",
   "name": "Rundweg Montiggler Seen",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.320Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:18.968Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 368616,
+  "packageBytes": 370979,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41611,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2083,
-    "edgeCount": 2139,
+    "nodeCount": 2117,
+    "edgeCount": 2173,
     "trailNodeCount": 229,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.6,
     "ascentM": 110,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rundweg Montiggler Seen OSM offline map",
       "url": "map.svg",
-      "bytes": 138007,
-      "sha256": "51c66532d5379cd7a9e666aec182a966e705853bc4cc646fc82972d71d19a2f7"
+      "bytes": 138642,
+      "sha256": "508928829c2c6ac1fc8e913189df24724805f3f5ca0eed69bcea0067a84b732e"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Rundweg Montiggler Seen routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 100884,
-      "sha256": "b8307def11899eb15d57104bd85091c7506fd75719b4bb6134f269e3190c5a36"
+      "bytes": 102516,
+      "sha256": "937ee278cfa75f995ec2a3e7f81ae4138a08ec31d57cb24c87e86fda07d15e12"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rundweg Montiggler Seen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 814,
-      "sha256": "492a175713acc67580ef25f30d5dabf4f537c41ba469e41d02865cc6f1d72198"
+      "bytes": 910,
+      "sha256": "4ba0e7fc41657c9f19f69519f300a8776d764c6d16d39b74be49ae7ad49234e2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rundweg Montiggler Seen safety information",
       "url": "safety.json",
       "bytes": 1996,
-      "sha256": "5d124eedcbd8488aace0c1eec0d0f5716a3bf8f42fca352f68c16911aca595c1"
+      "sha256": "3e85e27a927d2903c06298d33674739df64e390bdb06b424a367e573a9a654da"
     }
   ]
 }

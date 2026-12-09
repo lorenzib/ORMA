@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-nella-vallunga",
   "name": "Vallunga",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.824Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.786Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 300823,
+  "packageBytes": 301065,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56032,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.5,
     "ascentM": 201,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Vallunga OSM offline map",
       "url": "map.svg",
-      "bytes": 95714,
-      "sha256": "4a673721186edce7f4e0417285b9a4a3d5fb71ab2a57f5b4c477e9d381054406"
+      "bytes": 95907,
+      "sha256": "67123980e289c3f2e1492a53920604c9a6f1069f6e175038139ec131b87f81c3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Vallunga routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 52748,
-      "sha256": "42e251e083cff3472041f88e9bd5d1253f4a92311baade23080bea2d4fac7bd8"
+      "sha256": "54cce7f9e677d331fc8d9a4fd8cebf4b98b9a521cb3182fa09ba095a30aebecc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Vallunga stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "6df000eb31e1dedc7ebb6dc84e67fea75bd242e9a72042915a651468fb3f1ac1"
+      "bytes": 949,
+      "sha256": "38a4e0fc972b577c7efe8dcd6503dacb09cd2a86c50631a35cdebedde45f5e14"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Vallunga safety information",
       "url": "safety.json",
       "bytes": 3034,
-      "sha256": "550687020f7c7e19ccbfe526a0d9d02eba47bfd60aaa3c010defec36cb86dd11"
+      "sha256": "82d80593c149c083a9ae1252d56a43931b836d3912cdde103301f88988e579ec"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "erterle-malga-masi-fravort",
   "name": "Malga Masi and the Fravort ridge from the Rifugio Erterle",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:56:25.687Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:38.909Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 562743,
+  "packageBytes": 562843,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04842,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.6,
     "ascentM": 580,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Malga Masi and the Fravort ridge from the Rifugio Erterle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89185,
-      "sha256": "cbae03de23210bc985059c58e8827feaf1d3587ff3a0155bf6d0fdadc01e4a79"
+      "sha256": "1619a92122a0541e4044efa7d810c5b36765c8166f327b55d81fbfbad149ca44"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Malga Masi and the Fravort ridge from the Rifugio Erterle stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "338c495e9e8ca9b837af16fa5e592b89287f32e5746613a7fcec59e29d595b64"
+      "bytes": 980,
+      "sha256": "9ad336b06b0dd95ee94597b5cef44f30bd42617152c690fce0fa88e488c75d69"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Malga Masi and the Fravort ridge from the Rifugio Erterle safety information",
       "url": "safety.json",
       "bytes": 2271,
-      "sha256": "297b80659a18cb8394af62acb3e2f61bb61eadca9b0c85f9407c5b8f9ab87434"
+      "sha256": "f09a30ac7cb091f961d11c32c575042c447e1781562cac28e4881aa52b0c12c3"
     }
   ]
 }

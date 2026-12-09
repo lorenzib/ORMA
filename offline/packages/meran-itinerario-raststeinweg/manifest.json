@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-itinerario-raststeinweg",
   "name": "Raststeinweg loop, Schenna",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.091Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:34.824Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 965676,
+  "packageBytes": 965917,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6713,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.6,
     "ascentM": 311,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Raststeinweg loop, Schenna OSM offline map",
       "url": "map.svg",
-      "bytes": 520450,
-      "sha256": "92a5e68db2829d881a7355da61371869f84203823fed6e37cbdd81f93858231c"
+      "bytes": 520643,
+      "sha256": "081b47f24edb225c1461cb43bab42afea95503acdb4fc384e46d51d7588a6a0c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Raststeinweg loop, Schenna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 286997,
-      "sha256": "4de2547e9d212a1e8289777ea622b91518cd3f093eb7d39aa5f5077fb147e0e5"
+      "sha256": "729675a1ad7081e469edf27fb3257a908d53a455d1cbb0367783f58c443e7ac9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Raststeinweg loop, Schenna stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 868,
-      "sha256": "bee9af32c934d882901d7fb56fc8720d54d50132c66e4ba5ae7efe0e7e72acc5"
+      "bytes": 916,
+      "sha256": "092acf083bf3281452818bd68498cce25acb1ee4d8675b855ae69e4ad345b56d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Raststeinweg loop, Schenna safety information",
       "url": "safety.json",
       "bytes": 3427,
-      "sha256": "cc275a689fbdf8c7d8b26da67d690daf373934b86349853bcde547c0e5193e5f"
+      "sha256": "6af40a8a9eb40f635fb87726a1b8c1d71371277b97bdc9270d48df39503f8d01"
     }
   ]
 }

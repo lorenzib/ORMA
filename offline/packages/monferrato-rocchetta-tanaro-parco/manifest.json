@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "monferrato-rocchetta-tanaro-parco",
   "name": "Rocchetta Tanaro natural park loop",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T15:08:26.301Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:35.266Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 258705,
+  "packageBytes": 258703,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.85258,
@@ -217,15 +217,15 @@
       "label": "Rocchetta Tanaro natural park loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 34323,
-      "sha256": "21357b369715a66445501f575b90a7eee8e143932e62cdd25990c612a7495180"
+      "sha256": "ee1ace75c036090030f115ea42e44f4416e72fe4c67ffd29ffeeeaba64776dc7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rocchetta Tanaro natural park loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "0a195c8104cb320284b785f578699a9319a8fcc5b002215fed561f6f0ac571c5"
+      "bytes": 882,
+      "sha256": "17acfcb4a4962c8ac6b4b70914318141c79fd65586a16eeec33903340db4d48f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rocchetta Tanaro natural park loop safety information",
       "url": "safety.json",
       "bytes": 2591,
-      "sha256": "71b85647e21e972a751e3ec9b02db8126c1d3aa4bcfd852624bab3f0a030a43d"
+      "sha256": "ee8a786f65614d8c5e4676fc208d90b0c6df4c95c5289e3e4688ec8c7984a620"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "campiglio-trekking-al-rifugio-segantini",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.9,
     "ascentM": 397,
-    "highestPointM": 2371,
+    "highestPointM": 2375,
     "expectedDuration": "2 h",
     "difficulty": "Hard",
     "shadePercent": 0
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-corvatsch-murtel-fuorcla-surlej",
   "name": "Fuorcla Surlej from Murtèl",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.804Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.836Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 201997,
+  "packageBytes": 202241,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42483,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.4,
     "ascentM": 141,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fuorcla Surlej from Murtèl OSM offline map",
       "url": "map.svg",
-      "bytes": 31354,
-      "sha256": "6ad60360bd90e909cbcb2c514ccf55272465def39fb256e1b493dd5c1eed329a"
+      "bytes": 31547,
+      "sha256": "3caa84d0cd0316b6ffef215d921702b73ef5bd88c2623a84e98dd2ac46d96544"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fuorcla Surlej from Murtèl routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 25899,
-      "sha256": "ce5e7e0cb1ecfc7bfc1fca527990c90180a1308d41302c4d18a9f5440bcdcc64"
+      "sha256": "7c5dd8d33363ac41325e4da91b3bd39ef8f6d05c2832bd7b4b359dfa6d336106"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fuorcla Surlej from Murtèl stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "0a9efaa9d4c81cdf9018ced1994e42d0b58dad534c99bc1b7beca3b1004c7466"
+      "bytes": 948,
+      "sha256": "95ed9d78087105f5d508e7f8da519bfbc2f912b3f1e1d004bcded0e4439d0371"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fuorcla Surlej from Murtèl safety information",
       "url": "safety.json",
       "bytes": 2199,
-      "sha256": "bf4100edd44b922a70199bee1b2d04198ef8759328f3c4138babfe0c967ea3ef"
+      "sha256": "72785b29de44d58421eba3f90fcb11fa6999a30fd17a257e6d8dfb987d41aa60"
     }
   ]
 }

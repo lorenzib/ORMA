@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-da-s-cristina-al-passo-sella",
-  "generatedAt": "2026-11-05T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 8.4,
     "ascentM": 800,
-    "highestPointM": 2178,
+    "highestPointM": 2192,
     "expectedDuration": "3 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 23
@@ -66,7 +66,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-05",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

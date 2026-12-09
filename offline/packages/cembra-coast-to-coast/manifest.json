@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-coast-to-coast",
   "name": "Val di Cembra coast to coast",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T01:44:30.872Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:45.070Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1306084,
+  "packageBytes": 1306185,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16059,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13.1,
     "ascentM": 750,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Val di Cembra coast to coast routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 387090,
-      "sha256": "dbafa19f23cabb47ac19aee80bf19043c63d0502f5f9f524b402f335927a06a8"
+      "sha256": "a42de757e413dcd82378762f1ac6166c7565b8b7934067c3a57c31dc52808f0c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val di Cembra coast to coast stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 860,
-      "sha256": "96b6133b8596bb0edb9b823020a9fdac575be8f63a0ae8e7c4ee961ee8d41f36"
+      "bytes": 961,
+      "sha256": "435dc447947f749decbce79ee4e44c35f25ba6c8174385f7d048fddf0abf7ae8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val di Cembra coast to coast safety information",
       "url": "safety.json",
       "bytes": 3062,
-      "sha256": "17befd2faf191b0b24624e294a093430e03ce6d44e5cfc9d4dbe0552c14fa408"
+      "sha256": "0e70dc0631bf295b989e71fb2ab137f2d0a96a1dd057f8c360b4840b6a216c23"
     }
   ]
 }

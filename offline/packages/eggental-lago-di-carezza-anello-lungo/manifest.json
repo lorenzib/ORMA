@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-lago-di-carezza-anello-lungo",
   "name": "The long loop at the Lago di Carezza",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:46:59.693Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:51:42.277Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 490277,
+  "packageBytes": 490279,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.39631,
@@ -217,15 +217,15 @@
       "label": "The long loop at the Lago di Carezza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99720,
-      "sha256": "32f4bda74193183473086d99fd81b4a03eb00a1cb938a9c17e773b559919ad11"
+      "sha256": "fd4d0e8ae14eff92ab8cd0fd8bffa76ae87901194c854c9b4a41f13ef181d77e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The long loop at the Lago di Carezza stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "71f1553344013e5b3294b6ad19b33f2f394bc12e9ccfd0eec8dd1773779cd283"
+      "bytes": 896,
+      "sha256": "5aee87306d6bd4a86ac36278a1b18b612b16314837f57e30c89cdbd2e0aa01dd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The long loop at the Lago di Carezza safety information",
       "url": "safety.json",
       "bytes": 2666,
-      "sha256": "f412ed0538a61defbd3441cc79cf91ba7679b3e673c5331d019f26529c103844"
+      "sha256": "8d7080f1d827ebea5db7b9c5231d446ec60b935b29be5e7444ebf0b50bff8a0f"
     }
   ]
 }

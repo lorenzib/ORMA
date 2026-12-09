@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-giro-masi-grumes",
   "name": "Il Giro dei Masi di Grumes",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.665Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:45.488Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 682559,
+  "packageBytes": 682801,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21122,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 6.8,
     "ascentM": 250,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il Giro dei Masi di Grumes OSM offline map",
       "url": "map.svg",
-      "bytes": 425454,
-      "sha256": "4b8ecd93ab5f918288d5e578ab7ddb7f60ca65b746cbaf10d2485b3c203b78f2"
+      "bytes": 425647,
+      "sha256": "08f2f07e1020ffc3b48e6adedd218b20eacd856bfaac3527cf573b5ac6c4217a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il Giro dei Masi di Grumes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 114001,
-      "sha256": "fc5269340329f8cf62a6b78e7ed58c66c57f62b83bddea28480a94140d14cc16"
+      "sha256": "c2d4439d5c257ba370cf92037615b8480302fa80dfa98e111178c2462b7ead23"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il Giro dei Masi di Grumes stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 832,
-      "sha256": "8a168cd6525c01bb9fbec0892ad048233dfca3fad3a486c4d056ff2abd19634d"
+      "bytes": 881,
+      "sha256": "61e2f704b258be956a403b9a243cae8229c7bdfd9bf76a346df996ec7cfcb37a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il Giro dei Masi di Grumes safety information",
       "url": "safety.json",
       "bytes": 2589,
-      "sha256": "8a832f712491b8c737742703e3d6185b4019e7587f7bb3e0f9fb8cd862bc7d22"
+      "sha256": "068a5de3b39bf022e29ad9d8b4cdc4ae6aa9043ec9fb04f6483720f6db81d551"
     }
   ]
 }

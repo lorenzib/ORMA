@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brembana-monte-molinasco-san-pellegrino",
   "name": "Monte Molinasco from San Pellegrino Terme",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T13:48:07.528Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T05:06:55.140Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1126058,
+  "packageBytes": 988324,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8406,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9,
     "ascentM": 800,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monte Molinasco from San Pellegrino Terme OSM offline map",
       "url": "map.svg",
-      "bytes": 750915,
-      "sha256": "8e060d1a02cad9c1997f3e2880630800bf913c3b182c05263056b6eb830ac343"
+      "bytes": 613134,
+      "sha256": "93527924e99ba15d649a108955f05e2b3ecd38b69d76bf2eacef8681d5f453cc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Monte Molinasco from San Pellegrino Terme routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 190454,
-      "sha256": "57b18ae3d644f438b59aacde201f8b7b7e2a1136c4f2d81aa1300b165aee5359"
+      "sha256": "e867cc769aac0a161bbe244062bb9721e84efb98d7039c565cf83e7fa837fed7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Molinasco from San Pellegrino Terme stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "4976f1cff1f1570f25f8b237e63370285d3a8f61879961bea030020b5675b3aa"
+      "bytes": 937,
+      "sha256": "ed27d82296d12d7496fc86044b9ec7f83515b6f80bd9ce0b7653567294407180"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Molinasco from San Pellegrino Terme safety information",
       "url": "safety.json",
       "bytes": 2815,
-      "sha256": "dd7572aa8e64a45ef1bd8693c9b19b6c16c0eb3f5cffa931a7813a388a0208bf"
+      "sha256": "fe607f69fc2097fa06f92079c0836476a2c2923f4f69b2c481bedade5871aede"
     }
   ]
 }

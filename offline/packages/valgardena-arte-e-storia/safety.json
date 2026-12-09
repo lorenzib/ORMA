@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valgardena-arte-e-storia",
-  "generatedAt": "2026-11-06T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 2.1,
     "ascentM": 76,
-    "highestPointM": 1743,
+    "highestPointM": 1814,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 70
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-06",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

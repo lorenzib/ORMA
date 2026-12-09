@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tegernsee-baumgartenschneid",
   "name": "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T19:45:09.061Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:28.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 628368,
+  "packageBytes": 628417,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.69615,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.2,
     "ascentM": 653,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 182321,
-      "sha256": "a3b8c5c1bfe89c77e5999d2fc4ab125216d86cfc4c5a1576b03f674160b06dcb"
+      "sha256": "2844fccfe6f58561206fb2bde4ab07a3318e7b25104229293991676d64759118"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "e81aa4cf98e025fbb70e240fba713bf0fe985dfb2facf749f9f056718877f9d2"
+      "bytes": 936,
+      "sha256": "933b4266d806e7e525de96f4fd9245aa2953338cca1b49b2b928481147a34809"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein safety information",
       "url": "safety.json",
       "bytes": 2736,
-      "sha256": "70830308f869e857d3ca1f63a25d5e4a26dc420e524bc22abc38c4c6b0bfa894"
+      "sha256": "7c0639c502c744221c52cd0266eb223227ce6fc40edc4d5123dfbcc5b0b0739a"
     }
   ]
 }

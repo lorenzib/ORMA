@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "meran-giro-delle-malghe-monte-tramontana",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 11,
     "ascentM": 541,
-    "highestPointM": 1859,
+    "highestPointM": 1902,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
     "shadePercent": 92
@@ -59,7 +59,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

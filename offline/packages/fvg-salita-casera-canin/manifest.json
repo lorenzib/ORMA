@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-salita-casera-canin",
   "name": "Salita a Casera Canin: balcone panoramico sulla val Resia",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:34.387Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:15.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 487875,
+  "packageBytes": 487924,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32578,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.5,
     "ascentM": 401,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Salita a Casera Canin: balcone panoramico sulla val Resia stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "52a483f2551d0c09245ba11fe02141fa1d78b117bb501f6ca42cec77f98f0339"
+      "bytes": 936,
+      "sha256": "b7cb004bf370efcbfd97507e1915846425a1bdcd523c395c37c14593a80fcf35"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Salita a Casera Canin: balcone panoramico sulla val Resia safety information",
       "url": "safety.json",
       "bytes": 2084,
-      "sha256": "e24025e098e2dfb1384de60bb378c4924975e112d66733b21a236dd5d6222235"
+      "sha256": "ddfcb0c140358fc8238bc57084729f577b0ef445aaa99a8d97e1b5dd1cce0d33"
     }
   ]
 }

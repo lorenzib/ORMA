@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl",
   "name": "Mühlbach to Spinges",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.627Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:29.438Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 946209,
+  "packageBytes": 947065,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.78478,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3830,
-    "edgeCount": 3867,
+    "nodeCount": 3835,
+    "edgeCount": 3871,
     "trailNodeCount": 366,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 596,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Mühlbach to Spinges OSM offline map",
       "url": "map.svg",
-      "bytes": 602976,
-      "sha256": "a4eea399425643bb62c87709a329e9713616937b3f7c61e899f997f60a189e27"
+      "bytes": 603557,
+      "sha256": "765b78b31e37c6794ea6030792b5b2d1bc278cb3b136c08fc7639a656a085f14"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Mühlbach to Spinges routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 195224,
-      "sha256": "6de6ec4270fde5798e205a2da6cc951b5556fe61ea4f97f8e41f0ca2cf18f537"
+      "bytes": 195451,
+      "sha256": "8b26b3c20076163ce5ce33db67248ee2525f30d72c7aa11fe2f9aa22a09d923b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Mühlbach to Spinges stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 870,
-      "sha256": "91436e6638ccea385d37e21ba13a7353d3ee69fbcfe8b2bfb5120ffcf96d4959"
+      "bytes": 918,
+      "sha256": "2f2e597fc2663e2d131ed5bfa7bfd7d019d5cd0006107dff04c784a9fc736c12"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Mühlbach to Spinges safety information",
       "url": "safety.json",
       "bytes": 2967,
-      "sha256": "677cdf583cf7781af72f4372d2b4836b5a618ed1b26168bc11402b914563a7f8"
+      "sha256": "7f9c8574a67471125e46b6f85713fe3f13bd44a1879be4697abe831066bec9c3"
     }
   ]
 }

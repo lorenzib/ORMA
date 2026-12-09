@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardia-bergamo-colle-maresana",
   "name": "Bergamo to the Colle della Maresana",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.057Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:50.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 466233,
+  "packageBytes": 466474,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71766,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.7,
     "ascentM": 210,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bergamo to the Colle della Maresana OSM offline map",
       "url": "map.svg",
-      "bytes": 215895,
-      "sha256": "0893e21124fcc04d869ec33c31ef615bd691d115a7f95f3c4ed97c04a0543a4f"
+      "bytes": 216088,
+      "sha256": "e83baad2ade4f94c732cac40b01132a2422d1e5cf507d667b392b59cf3091931"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Bergamo to the Colle della Maresana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 110840,
-      "sha256": "b75ece232cb4e1c99137e0204f91381e4f69981dd59c6195159d9bf2a0683f06"
+      "sha256": "c80597f00d3c5d86168b67e5f98c0db25ad8ddad1c9a4bb08eb302124e0ac8dc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bergamo to the Colle della Maresana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "2f6841cb97bd696121ce974bf3c79fbb32bbb3df7346b6e3134642d439e438e3"
+      "bytes": 927,
+      "sha256": "5e3a8d525839b03f784d30195e82e9d4d9c1fdd5bf02fa957fcaf63b5477a9a9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bergamo to the Colle della Maresana safety information",
       "url": "safety.json",
       "bytes": 2264,
-      "sha256": "9cffac386966f18d6bf21f1e2a5cc62d39f49104ee1f3a9f4fa6ac30782cdb55"
+      "sha256": "619c8447cb29ccca631a82aff58c4a8257f3d45222660035101fa7ab75c96135"
     }
   ]
 }

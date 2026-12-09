@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-lago-dei-caprioli-malga-alta-di-fazzon",
   "name": "Lago dei Caprioli – Malga Alta di Fazzon",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.779Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.102Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 196256,
+  "packageBytes": 196498,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28809,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.8,
     "ascentM": 237,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago dei Caprioli – Malga Alta di Fazzon OSM offline map",
       "url": "map.svg",
-      "bytes": 30655,
-      "sha256": "7d709c667973e2c0f222dccc0013506205bd4b8a6172d498de608a4dac9d6627"
+      "bytes": 30848,
+      "sha256": "699250b77f5d864d55ca4a60e5fbb7367af4d278da1ea6837a38c73452d9fc4b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago dei Caprioli – Malga Alta di Fazzon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27452,
-      "sha256": "c37b7ea1a767271789f60f2fb200e50c0479fc3076e8012b4bf434cd93d0e453"
+      "sha256": "3037820bf2a19b37a3144d759700308b27c18354f1b5a1924c0d7e6f530818d9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago dei Caprioli – Malga Alta di Fazzon stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 865,
-      "sha256": "48eb8b3ff50b75807123636bb0015278de01f6b757d9845bdb90cb376db2d912"
+      "bytes": 914,
+      "sha256": "36386351f96c1da2d4d6654db0d56e69fe03c9731b2d09132dfc7604c37d1627"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago dei Caprioli – Malga Alta di Fazzon safety information",
       "url": "safety.json",
       "bytes": 2317,
-      "sha256": "7960256bdba89d0b38ae6b0c70a744f4519b75f6295935fc4c6332140007e3db"
+      "sha256": "77fb4a42cbc258f603811cb4e75f819cc111970380f0d3ef8d469be7a13b5c9a"
     }
   ]
 }

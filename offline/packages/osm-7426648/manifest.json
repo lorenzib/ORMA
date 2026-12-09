@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7426648",
   "name": "Algunder Waalweg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.376Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:27.742Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1524647,
+  "packageBytes": 1525047,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67544,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 9817,
-    "edgeCount": 9904,
+    "nodeCount": 9819,
+    "edgeCount": 9905,
     "trailNodeCount": 305,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 14,
     "distanceKm": 4.3,
     "ascentM": 29,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Algunder Waalweg OSM offline map",
       "url": "map.svg",
-      "bytes": 902674,
-      "sha256": "e62a24c3822972854051453d2c456f7465cf12d727f5d0bccbc0ddd89cb2479f"
+      "bytes": 902958,
+      "sha256": "84863e91cd3e11682e489afba1ac85a9a2d827953b455b1e5cbe90c9132e6458"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Algunder Waalweg routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 491985,
-      "sha256": "9c5f9e7d90e813e3e324d48930655749a67201211b4ca13a1a84805625945787"
+      "bytes": 492053,
+      "sha256": "be105791cb6d612cf5caf8dc088260868fe81ffba5306060009ea3249bb2361a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Algunder Waalweg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 763,
-      "sha256": "5a56500a8de53cf98c83a8b131f8941467455fe572fdf258928860294f41a027"
+      "bytes": 811,
+      "sha256": "9e869e8dddd9f25fe5860614c7a8f519eefb8a1a344aab7db41bde91f72ff583"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Algunder Waalweg safety information",
       "url": "safety.json",
       "bytes": 2584,
-      "sha256": "39c9a4b5ff6c2d3a29f3f1060aed09eff99dd9911d9138fbf0f461eda70a2886"
+      "sha256": "8d110807e2656d65185b43c245f3f2e3db215ecdd8b4fd068af2d371752399ea"
     }
   ]
 }

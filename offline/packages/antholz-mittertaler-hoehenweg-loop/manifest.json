@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "antholz-mittertaler-hoehenweg-loop",
   "name": "The Antholz Mittertal high walk loop",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:46:55.946Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:51:41.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 440819,
+  "packageBytes": 440868,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.85735,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.7,
     "ascentM": 567,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Antholz Mittertal high walk loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74100,
-      "sha256": "623d144e133e9bbd879d8dcfb3eebd9d41dad6d931561f0b504a244669beee72"
+      "sha256": "cc8e526e7bfbd280d8a5198961cfec45c0d462b875b4b4b65a580428f5ea8c7e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Antholz Mittertal high walk loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "ce22d191126b1128f71204e3342d17842e4076f4f164a14bb830859b2929d03c"
+      "bytes": 945,
+      "sha256": "9c9dac352ba790b7809097e66de79ec02e1cc20c71dc7c12e92decf260801e98"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Antholz Mittertal high walk loop safety information",
       "url": "safety.json",
       "bytes": 3454,
-      "sha256": "62e54ca85f36979b2386f8bf2fa5466c2211a043a79c89246b7af7de646b4106"
+      "sha256": "41641f62516e34a81f04e79bab1630dccbd27a451733ab4973c45c88f4bcea13"
     }
   ]
 }

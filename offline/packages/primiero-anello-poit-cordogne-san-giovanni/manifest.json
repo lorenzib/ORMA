@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-anello-poit-cordogne-san-giovanni",
   "name": "Anello Poit - Cordognè - San Giovanni",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.486Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:39.059Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 514109,
+  "packageBytes": 514398,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13297,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.2,
     "ascentM": 181,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello Poit - Cordognè - San Giovanni OSM offline map",
       "url": "map.svg",
-      "bytes": 278244,
-      "sha256": "f89de5bbf55e43d58643a23a608b26aeeae6491e121787d32033d8a9c1cabacc"
+      "bytes": 278437,
+      "sha256": "3acb8988f9634b0d6ed86d86c9f9986e47db64c74d8795bdef55c24743305629"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Anello Poit - Cordognè - San Giovanni routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 88427,
-      "sha256": "1bc86679100c248352c4a909cebe6159f4951428d541180f5152e60110f86624"
+      "sha256": "1fca0057344cb978b0a745edd468432a01ffae933142ec721f2c45cf1d5d9b1d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Anello Poit - Cordognè - San Giovanni stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 906,
-      "sha256": "1eabe9a4629b4bc6153ba339fb07f753f62fd75a394efa9332338c094f4a3038"
+      "bytes": 1002,
+      "sha256": "72978f2111a28bf6f3924ea3b5255a665647dcddbedff68c49769573e62c8464"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello Poit - Cordognè - San Giovanni safety information",
       "url": "safety.json",
       "bytes": 2011,
-      "sha256": "84a33afc1a50174b9129e947e407f8c550eb728e762535e7550a45d29e8ba789"
+      "sha256": "6b90cd29f8c0222a997baa06d3a8aaa5b6ffe414d1be218bd426ca827caa0df2"
     }
   ]
 }

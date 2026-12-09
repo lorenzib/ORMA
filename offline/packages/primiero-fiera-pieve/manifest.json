@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-fiera-pieve",
   "name": "Fiera-Pieve",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.488Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:36.608Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 720743,
+  "packageBytes": 720984,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16873,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.6,
     "ascentM": 22,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fiera-Pieve OSM offline map",
       "url": "map.svg",
-      "bytes": 469490,
-      "sha256": "fb1e2190809100d17dcf0d55e5c6697f1266989a7692ba222e67eebe4793b2ce"
+      "bytes": 469683,
+      "sha256": "7e758b5119ddb84bd8fdb1af7923d26512df504231335a6673365e9fc3112d72"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fiera-Pieve routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 116868,
-      "sha256": "c0838bb2913421dfe5d3d2cadeb16e76f32aa81efc32d8c50eb98821f8e82804"
+      "sha256": "9b9c396ff409a8648af2e3e1e35d5159d2f19096784d71140d9e2d40b51c6b05"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fiera-Pieve stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 818,
-      "sha256": "ca7295128045e2b7f919e89e808987a68a211b23b9ad646ee5fa22d7b79af408"
+      "bytes": 866,
+      "sha256": "eb28cd1d7f5da84af667602de580b7aa987b1349c69c87c223e0f7144cb836c8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fiera-Pieve safety information",
       "url": "safety.json",
       "bytes": 2594,
-      "sha256": "a6d15680ca7164d5fffa68a08ef2052a995a50244865e2b769fc5191f2387779"
+      "sha256": "b5053d9bbbbf7992e3413bb7fc32c1aca7e27a285cfce357b5034abcbcac0bc0"
     }
   ]
 }
