@@ -10,9 +10,9 @@
     "regions-config.js"
   ],
   "totals": {
-    "sourceRecords": 870,
-    "canonicalRecords": 870,
-    "published": 861,
+    "sourceRecords": 868,
+    "canonicalRecords": 868,
+    "published": 859,
     "draft": 9,
     "errors": 0
   },
@@ -23,8 +23,8 @@
       "draft": 2
     },
     "osm": {
-      "total": 149,
-      "published": 142,
+      "total": 147,
+      "published": 140,
       "draft": 7
     }
   },

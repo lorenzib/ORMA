@@ -21,7 +21,7 @@ const json = file => JSON.parse(read(file));
 describe('walks removed from ORMA stay removed', () => {
   test('the list names the walks the owner removed', () => {
     expect(REMOVED_TRAILS.map(trail => trail.name).sort())
-      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Geotrail Bula / Pufels / Bulla', 'Giro del Zimon', 'Kofelrunde', 'Pognana Lario sculpture walk', 'Rundweg Rotwand', 'Rundweg Schmieden', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Rundweg Ölberg', 'Sentier du Four', 'Sentier pédestre des Graniteurs', 'Sentiero Alpago Natura', 'Timpfler Rundweg', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
+      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Geotrail Bula / Pufels / Bulla', 'Giro del Zimon', 'Herrnsteig', 'Kofelrunde', 'Le tour de l\'Armélaz', 'Pognana Lario sculpture walk', 'Rundweg Rotwand', 'Rundweg Schmieden', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Rundweg Ölberg', 'Sentier du Four', 'Sentier pédestre des Graniteurs', 'Sentiero Alpago Natura', 'Timpfler Rundweg', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
   });
 
   const catalogue = loadProductionTrails(ROOT);

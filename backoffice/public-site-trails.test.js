@@ -664,8 +664,10 @@ describe('the existing-site verification boundary',()=>{
     // Ötztal (the winter forest road to the Stallwiesalm, the stone-pine
     // forest to the Schönwieshütte, and the old alpine path to the
     // Kleblealm).
-    expect(catalogue).toHaveLength(870);
-    expect(currentSiteTrails(catalogue)).toHaveLength(868);
+    // Then 868 and 866 with Herrnsteig and the Tour de l'Armélaz removed
+    // (owner, 9 December 2026: half on lanes; exposed and over the climb cap).
+    expect(catalogue).toHaveLength(868);
+    expect(currentSiteTrails(catalogue)).toHaveLength(866);
   });
 
   test('requires the artwork the public trail page needs',()=>{
