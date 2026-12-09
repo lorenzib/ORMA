@@ -2762,6 +2762,9 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   .hp-footer-links a{white-space:normal;}
   .hp-footer-base{align-items:flex-start;}
   .hp-footer::after{width:350px;height:365px;right:-80px;bottom:-95px;opacity:.14;}
+  /* Owner, 9 Dec: on a phone the header's logo is on screen with the footer's,
+     so the footer keeps the name alone. Laptops keep the logo here. */
+  .hp-footer-brand img{display:none;}
 }
 
 /* ============ SPLIT-IMAGE AUTH MODAL ============ */
