@@ -163,6 +163,15 @@ function entryFor(trail, flow, publication, jobOwed, slug, paidResearch, decisio
       entry.next = 'Paused: paid research is off';
       entry.detail = blockers.length ? `Verify by hand. Open: ${list(blockers.slice(0, 2))}` : 'Verify by hand to move it on';
     }
+    // The site already shows it Verified (a locked dossier sealed it before
+    // the pipeline's later research pass). Research on it answers nothing, and
+    // filing it under Research read as if it still needed verifying: on 9 Dec
+    // Lago di Braies and Tre Cime sat there while the site showed the seal.
+    if(badge === 'verified'){
+      entry.stage = 'passed';
+      entry.next = 'Verified';
+      entry.detail = 'Verified on the site; the pipeline was still researching it, which changes nothing';
+    }
   }else if(state === 'ready-for-editorial'){
     const published = String(publication?.status || '') === 'published';
     if(published || badge !== 'imported'){
@@ -247,7 +256,13 @@ function entryFor(trail, flow, publication, jobOwed, slug, paidResearch, decisio
   }
   // The owner has looked at this flag and settled it (data/board-decisions.json).
   // Only the flag the decision names is cleared, so a new problem still shows.
-  if(decision && entry.flag && decision.settles === entry.flag){
+  // A walk checked by hand and held (no photo taken on the walk, a road
+  // stretch, no official source...) has no flag to settle: it sat under
+  // Research saying "Verify by hand to move it on" when it had been. A
+  // `held` decision says why, until a fix reopens it (delete the entry).
+  const held = decision && decision.settles === 'held' && !entry.flag
+    && (entry.stage === 'research' || entry.stage === 'route');
+  if(held || (decision && entry.flag && decision.settles === entry.flag)){
     entry.flag = null;
     entry.stage = 'stopped';
     entry.stopKind = 'decided';
