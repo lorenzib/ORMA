@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-mortisa-e-le-grotte-di-volpera",
   "name": "Mortisa e le Grotte di Volpera",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.707Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:39.530Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 812274,
+  "packageBytes": 812516,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51536,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6,
     "ascentM": 221,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Mortisa e le Grotte di Volpera OSM offline map",
       "url": "map.svg",
-      "bytes": 481855,
-      "sha256": "42fe99c4ca3baa4de3175d898bdb710b869fee1b7199d20273f18b1caa9e8bfc"
+      "bytes": 482048,
+      "sha256": "d46e0ef9de8e97147342b5a30eac27fbec52dbcea232f53ef0c30b1d65feb00e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Mortisa e le Grotte di Volpera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 181083,
-      "sha256": "56b36e5fd1b33b4ee649af860e234309f70791b3d9c8a1c345f7251cf517805b"
+      "sha256": "b4267e5cef0fb5e15f3489c89983af08ef3d32a1926bec1c4304ff17f1d3509f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Mortisa e le Grotte di Volpera stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "8fc727e0f86faa6eeecbf92048582f711a27f9714f3e349da3fe46e8b144260a"
+      "bytes": 947,
+      "sha256": "af8cf14edafcbbe5463c648246345785001645235bb01468726cc0ee9a07f3d7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Mortisa e le Grotte di Volpera safety information",
       "url": "safety.json",
       "bytes": 2082,
-      "sha256": "697dcbd381ec7e95072237bf4919e9912b011b5d140288975feb91265d000ed8"
+      "sha256": "b8532e2ec9f11de92d3bc1c822e20b18e76d348edc6a60f6de1ded1c2c078014"
     }
   ]
 }

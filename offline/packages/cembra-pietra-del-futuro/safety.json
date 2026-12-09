@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cembra-pietra-del-futuro",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 2.7,
     "ascentM": 61,
-    "highestPointM": 674,
+    "highestPointM": 678,
     "expectedDuration": "1 h",
     "difficulty": "Easy",
     "shadePercent": 53
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

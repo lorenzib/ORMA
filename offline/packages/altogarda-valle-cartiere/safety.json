@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "altogarda-valle-cartiere",
-  "generatedAt": "2026-11-19T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.2,
     "ascentM": 67,
-    "highestPointM": 182,
+    "highestPointM": 183,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Moderate",
     "shadePercent": 87
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-19",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

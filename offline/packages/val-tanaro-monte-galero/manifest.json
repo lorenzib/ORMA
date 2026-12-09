@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "val-tanaro-monte-galero",
   "name": "Monte Galero loop from the Bocchino delle Meraviglie",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T19:04:58.816Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:09.951Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 329234,
+  "packageBytes": 329381,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.14984,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6.8,
     "ascentM": 618,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Monte Galero loop from the Bocchino delle Meraviglie routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 48983,
-      "sha256": "e8d2f1e6bbd72579228a1cc44c6e96fc66e9f2f482f7651cedbd4baa18eecf68"
+      "sha256": "010c23c89897229ac333d3d69457f30a5895ba5e11b63e52485da0bc31c3e6a4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Galero loop from the Bocchino delle Meraviglie stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "4ee5e25298566384a50747f9c534e9a9bceddc3064a98729b1ebd3e6fad51ae4"
+      "bytes": 987,
+      "sha256": "53c8fd38722ddd1890ea6221304bf7c82bf6206b5404edbea1e831c4a9b8114f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Galero loop from the Bocchino delle Meraviglie safety information",
       "url": "safety.json",
       "bytes": 3238,
-      "sha256": "bc0a9a6ad2ac776ce135739463feec312e1e6c5ebd4c27376e44b0a3d7bf0eb1"
+      "sha256": "4abf294e0b3d88a592eb9bcca88a08edcacab237c7a0b2c2745488b4a25063ae"
     }
   ]
 }

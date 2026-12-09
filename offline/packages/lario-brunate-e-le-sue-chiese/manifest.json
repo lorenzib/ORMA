@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-brunate-e-le-sue-chiese",
   "name": "Brunate churches loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.031Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:58.562Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 796813,
+  "packageBytes": 797148,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81346,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Brunate churches loop OSM offline map",
       "url": "map.svg",
-      "bytes": 538149,
-      "sha256": "de3d252a38b630ad3026379ae3be4e116ae9660b01b009c385dc0fb619ae3509"
+      "bytes": 538342,
+      "sha256": "dd25f78b1245beeae43a11ed67e6d4859beef57bcf228140ce8d1da83c880e0b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Brunate churches loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 112047,
-      "sha256": "12513fd393acec1cc764e413d798f5f35cf6f02a730bc9d93bed61709427becc"
+      "sha256": "71e3001ae6c83c18e2eab5bbd8ec10e45b344cc2023ca3a80f7cd5ebd09cd2b1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Brunate churches loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 828,
-      "sha256": "c99efc87b0cbee71d37dbc4097b4e58b1eb300ac1d731b0885c6806625b275d7"
+      "bytes": 970,
+      "sha256": "3898e16c879353d00cbd041b217dfa5cc6e79c08c65a277b95b64e10279f18bb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Brunate churches loop safety information",
       "url": "safety.json",
       "bytes": 2520,
-      "sha256": "360df29e64a830192c1ca32c7b1a4f53c68017931d1175cbf9ab508079642120"
+      "sha256": "f85e4106f9d975ca06ce67be92feb27f90c87dd25af7eebb949ea5f9cd57debf"
     }
   ]
 }

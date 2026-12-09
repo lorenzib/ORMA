@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-pascoli-malga-vernera",
   "name": "Sui Pascoli di Malga Vernera",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.679Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:47.487Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 215449,
+  "packageBytes": 217240,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20463,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 867,
-    "edgeCount": 873,
-    "trailNodeCount": 179,
+    "nodeCount": 891,
+    "edgeCount": 901,
+    "trailNodeCount": 180,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sui Pascoli di Malga Vernera OSM offline map",
       "url": "map.svg",
-      "bytes": 37750,
-      "sha256": "013151669d8ad30af937b301f8b2c9ab9c598a27ba68a06c25f40248d9b8cad8"
+      "bytes": 38359,
+      "sha256": "23d64bbe758bb13cca3f3e44c0eadb54d650c2d273eba3af81a488716bab1230"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Sui Pascoli di Malga Vernera routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 40729,
-      "sha256": "fefd2dfcc25491fa9e5879c55d6174c755a2473e33f5515d4b4274787b334505"
+      "bytes": 41911,
+      "sha256": "906669f836192ae1e719268302d0e12d751bf606253575a59c768206b7d8d766"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Sui Pascoli di Malga Vernera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 843,
-      "sha256": "95fde11e57b69ebe3cec4283b52cd9308eee230bcbba7f6713e1dd41fc9485f0"
+      "sha256": "8be44ebbc9dbf40f48cb80976e152b28fd0b45b8966175ccafeec73a1fd026b0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sui Pascoli di Malga Vernera safety information",
       "url": "safety.json",
       "bytes": 2207,
-      "sha256": "df2b2298dc79b30046626ed93f1418343448f64a661b17445b911f5ed0afca1a"
+      "sha256": "95eb4ae7563367fd2a772b11e48d1f5c12e6f6019c6a98e4a6980df226acd963"
     }
   ]
 }

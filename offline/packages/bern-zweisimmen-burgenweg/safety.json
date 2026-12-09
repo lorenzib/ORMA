@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "bern-zweisimmen-burgenweg",
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.3,
     "ascentM": 200,
-    "highestPointM": 996,
+    "highestPointM": 1004,
     "expectedDuration": "2 h 45 min",
     "difficulty": "Moderate",
     "shadePercent": 26
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-01",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

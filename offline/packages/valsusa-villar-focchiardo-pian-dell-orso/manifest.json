@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-villar-focchiardo-pian-dell-orso",
   "name": "Pian dell’Orso from Alpe Fumavecchia",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:48:43.100Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:03.901Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 229048,
+  "packageBytes": 229097,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.07553,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.8,
     "ascentM": 434,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Pian dell’Orso from Alpe Fumavecchia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36725,
-      "sha256": "f0ba0dfe410534c47cc21b09bc923e738fd7183211068fee201aeff80cf669ba"
+      "sha256": "8ce95c683bbe6ab786b1fc36d750af2ff9bc097a9d47cb9840574726c862767f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pian dell’Orso from Alpe Fumavecchia stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "ea773eeb47c1a49d1ebc9e06ccc368a8f04dee8c722e95784387d542228ebad4"
+      "bytes": 953,
+      "sha256": "e86dab3a6c6219b94a52c93ffdf91cc1738ad29cf76c1d8ed744c059a13fa8db"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pian dell’Orso from Alpe Fumavecchia safety information",
       "url": "safety.json",
       "bytes": 2013,
-      "sha256": "95ab1c96ea232aebe216fae6b5d1aa599b0c03a3eb21473bd210c3db0956e4b3"
+      "sha256": "b5e8e4be9aab5bdfa23ed72b80241f057be37138d7ef1e0319bca301f4999101"
     }
   ]
 }

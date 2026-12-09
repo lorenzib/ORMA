@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza",
   "name": "Monte Scioscia viewpoint loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.050Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:06.392Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1188618,
+  "packageBytes": 1188919,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81972,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 12,
     "ascentM": 734,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monte Scioscia viewpoint loop OSM offline map",
       "url": "map.svg",
-      "bytes": 762858,
-      "sha256": "e0f4f2071c76aa19e1f3d837e31aa83220656ad81972b0e1d2612de023be4091"
+      "bytes": 763068,
+      "sha256": "c9a1cd5635b0f1182104511eda60a07087438633b9fc455b0d8fbc522c7a745a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Monte Scioscia viewpoint loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 257926,
-      "sha256": "47287e6dcafef3f67d98aa8e3e596492e2c51bf20cf65132658d044f89dfc9e6"
+      "sha256": "1a13ec2d338b67f6124e9beec076045200d2761c838af33f0a636149167acce7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Scioscia viewpoint loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "83bd8d6ab4e017618661e264501f0425b65b2ba3e3dc85410680cc8df94618ec"
+      "bytes": 995,
+      "sha256": "4131fee8e4e6c8100bc9d03d5f0088e946b87ed19f3daa5dce33c0e9d73cead4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Scioscia viewpoint loop safety information",
       "url": "safety.json",
       "bytes": 2472,
-      "sha256": "4c2561a57c77a53b0b001f0f835d1e10c17ec7967ef80736dc703634207693f2"
+      "sha256": "cafd3ed7fc7c65c4e0c62dcced9ba3b75630742c76645e7d6a05b22342883115"
     }
   ]
 }

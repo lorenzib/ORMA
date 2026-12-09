@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "primiero-san-martino-di-castrozza-val-di-roda-prati-col",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.9,
     "ascentM": 154,
-    "highestPointM": 1628,
+    "highestPointM": 1643,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Easy",
     "shadePercent": 46
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-seceda-da-cristauta-pic",
   "name": "Cristauta – Seceda over Monte Pic",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.855Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:08.922Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 701784,
+  "packageBytes": 702026,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56285,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 861,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cristauta – Seceda over Monte Pic OSM offline map",
       "url": "map.svg",
-      "bytes": 294254,
-      "sha256": "77658a594c2bac979dcc52b47f7cbbbacec978a41216ae83b49b4e1b05cf79b5"
+      "bytes": 294447,
+      "sha256": "bf1d5bcc43aba1acc7d20b31cbb83353be64b782093d1cae4bf2799bf12a1ae7"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cristauta – Seceda over Monte Pic routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 256585,
-      "sha256": "cd83ec1d3713d4671143d337180f07c8288395e7b9217a9d8548975d96cd9543"
+      "sha256": "6b797a3e45b80b276d78fa0fb241c0c7f5d0dc85bbb5b745a5454931d853ab56"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cristauta – Seceda over Monte Pic stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "69590f5a6c79c6c14ca4aaa2f10869a1f0d91c025d3e48ec8d5f0ea508712071"
+      "bytes": 947,
+      "sha256": "6e7819efaf241f8f5ba422db09d2fb00047bc4044d7eb38d85a710a5d3967572"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cristauta – Seceda over Monte Pic safety information",
       "url": "safety.json",
       "bytes": 2228,
-      "sha256": "7723cd3cf8a5bda56d06ff0754cf773c54214af3c5b618c1838a10cabe877881"
+      "sha256": "f408359b8fde0414fb0ddb06e4db4609ff380b245e49fdaccafae752f585f10e"
     }
   ]
 }

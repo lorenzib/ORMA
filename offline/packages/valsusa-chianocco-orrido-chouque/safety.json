@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsusa-chianocco-orrido-chouque",
-  "generatedAt": "2026-11-19T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.5,
     "ascentM": 559,
-    "highestPointM": 1098,
+    "highestPointM": 1103,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 57
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-19",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

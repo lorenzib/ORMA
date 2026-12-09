@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-troi-da-la-tambres",
   "name": "Troi da la Tambres, Ortisei",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.862Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:48.931Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 393555,
+  "packageBytes": 393797,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.57566,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 108,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Troi da la Tambres, Ortisei OSM offline map",
       "url": "map.svg",
-      "bytes": 166711,
-      "sha256": "0db2bb261a963f42464c9ad0eec90e80d4a02ac38058baee048b529d06d91354"
+      "bytes": 166904,
+      "sha256": "3ab7a6bd3c2bbdb7656bc77faa79ee6ff768549612f745c2d9224fd172e2658e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Troi da la Tambres, Ortisei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91093,
-      "sha256": "e4d83174d995c5f389ff573249ee0b4878d60289bb1800c4f667c2ef4ebeec7e"
+      "sha256": "23a61dabc6bc80bd213c34ebdea99273357ac2d7c61ce2b218a0d89e9ed92d0f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Troi da la Tambres, Ortisei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "32a038ac916208e80959a59ad99399d10375d9dd55d66bb4d298243805b732bb"
+      "bytes": 889,
+      "sha256": "1e95401bc30129136eeebe35b2d0e6535c43dc9e3ed82582ac4afaa2576465c7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Troi da la Tambres, Ortisei safety information",
       "url": "safety.json",
       "bytes": 2544,
-      "sha256": "c4d81352e6ebde3c3c2786446ca8186b49ebd0d94b3e631c2525d19804c07e16"
+      "sha256": "6ef926f4a2096c2c32174cd3593f94b33436d58cc64dc7196747be086a6e03b4"
     }
   ]
 }

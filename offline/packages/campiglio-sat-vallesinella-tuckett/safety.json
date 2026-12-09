@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "campiglio-sat-vallesinella-tuckett",
-  "generatedAt": "2026-12-07T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.6,
     "ascentM": 759,
-    "highestPointM": 2202,
+    "highestPointM": 2250,
     "expectedDuration": "5 h 5 min",
     "difficulty": "Hard",
     "shadePercent": 35
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-07",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

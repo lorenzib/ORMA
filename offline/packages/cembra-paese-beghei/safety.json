@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cembra-paese-beghei",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4,
     "ascentM": 200,
-    "highestPointM": 867,
+    "highestPointM": 878,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 51
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

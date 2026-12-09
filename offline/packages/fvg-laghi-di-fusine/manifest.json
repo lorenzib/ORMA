@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-laghi-di-fusine",
   "name": "Laghi di Fusine",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.922Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:03.590Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 902046,
+  "packageBytes": 902335,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.46952,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.3,
     "ascentM": 104,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Laghi di Fusine OSM offline map",
       "url": "map.svg",
-      "bytes": 678913,
-      "sha256": "8e6cb845db1a7256704052bd52189787d31696926eba518e2871e67125a3105c"
+      "bytes": 679106,
+      "sha256": "35e97b44821be3616573da57efed00658eb710b40d67ba9b3753714bee765328"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Laghi di Fusine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65106,
-      "sha256": "200500da923e1de2fd8bf93b25ee10aeca95c0e74f2256d7b907273f31003b74"
+      "sha256": "75ecdd0e5c0c15e335f3bcdd441e39bd5e219571042224ff7c728e11891fd288"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Laghi di Fusine stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 820,
-      "sha256": "77f61173120440b81b6b354058c077c778fd9577dceee93b07d0d6ed6590a9d7"
+      "bytes": 916,
+      "sha256": "2dc3e895714bd6fd39e63ccabe7ba6646872b81fb28c536b0da46bc1a79eccd1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Laghi di Fusine safety information",
       "url": "safety.json",
       "bytes": 2099,
-      "sha256": "6c0ddd60217ef3ac90cc94f9d19e11716c4dc64368a060d69db6524cd0e50df0"
+      "sha256": "f5ec545e92a693e6dbce662659b5da6b180feb6c0bc2ab309ae1640a7b60054b"
     }
   ]
 }

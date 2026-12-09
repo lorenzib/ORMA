@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "limone-sentiero-del-sole",
   "name": "The Sentiero del Sole and the cycle path above Lake Garda at Limone",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T14:49:07.965Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:22.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1215253,
+  "packageBytes": 1215302,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81053,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.2,
     "ascentM": 249,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Sentiero del Sole and the cycle path above Lake Garda at Limone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 214876,
-      "sha256": "66267492766e73379ee8473a077f586dd7ca130cef38b26270e7fcbd974f7061"
+      "sha256": "1f4b1020043dacf6c0fa58320344e5c9b563048437e30689274722cd8a21800b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Sentiero del Sole and the cycle path above Lake Garda at Limone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 872,
-      "sha256": "9f3dbf53fa1fb9ea3d428f6b3eb79cef5343093b3a64bd1bef795b49660275e4"
+      "bytes": 921,
+      "sha256": "d0b191e901064969b10ed886c3b259ab4779d4770e5611b96231da070e4fc14f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Sentiero del Sole and the cycle path above Lake Garda at Limone safety information",
       "url": "safety.json",
       "bytes": 2833,
-      "sha256": "bd55732b14351ae30ca57dcbf7c3854b0970c6644737ad51afb3d5c713be9534"
+      "sha256": "d74f04fe628f7fef50d0a85a48ef2a8cc71aea28f517a41406a104d73d143047"
     }
   ]
 }

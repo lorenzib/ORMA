@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lesachtal-spazierweg-maria-luggau-gailweg",
   "name": "Gail river walk, Maria Luggau",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.053Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:16.737Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 297116,
+  "packageBytes": 297309,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69861,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Gail river walk, Maria Luggau OSM offline map",
       "url": "map.svg",
-      "bytes": 127108,
-      "sha256": "f8b2012de2e6190ad71ea0452129a9f75da510cd67a6582b23096b22effe7e9f"
+      "bytes": 127301,
+      "sha256": "eaa5919e17c770f28bb3bde4855898d51a7251e057515877689c07fed055e471"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Gail river walk, Maria Luggau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38545,
-      "sha256": "82d9625dc55c6d95b859980a1ebf2c9e8001f36481980c7b4d326985ace69e00"
+      "sha256": "8bd2c52ac74cb1d36bb2a65d5e6b0bbbea4236c7a1852feba1ca5619b3ce33ad"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Gail river walk, Maria Luggau stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 855,
-      "sha256": "a7fc2173229e774c76193b108893b7c2df6282116229f5c5beb05f0e60b69466"
+      "sha256": "2b86ee63b8c729d33c6a051a9842af4dbbd9856bb8a35a62272297c2cdc3b6b0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Gail river walk, Maria Luggau safety information",
       "url": "safety.json",
       "bytes": 2027,
-      "sha256": "3cc285a690aa8ce5b33d2fd9919b0b75eda5c0cb7ba0adaaaa99121f5524d0cb"
+      "sha256": "74a5b51e9e1f4acb6de9b7aade72bbaa8c24bff1b542e52d5022bd8400c1a58a"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7547983",
   "name": "Anello di Valzalina",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.394Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:20.127Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 397420,
+  "packageBytes": 397662,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.47732,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.2,
     "ascentM": 580,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello di Valzalina OSM offline map",
       "url": "map.svg",
-      "bytes": 220688,
-      "sha256": "8a3309b4697d1e8c25d76e6b5e1c698f0b626bff53e634f86b89068f48ce0068"
+      "bytes": 220881,
+      "sha256": "11af0469d86d10d09a484567caaf46e9fb5e9543d210b6d18a335da6293e316a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Anello di Valzalina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 46560,
-      "sha256": "1a0e64848ca072bee7af154698921783f85e784feb0defaa518d9b168aeddecb"
+      "sha256": "23ab8b6b2a0c0077686835f80a26d48ea35d92916abdadc67d2867f2652c598a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Anello di Valzalina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 826,
-      "sha256": "83a7c415bb7ac419b8861e435b75eab878b501b4ad86d5ce9ebed568b82f3c5c"
+      "bytes": 875,
+      "sha256": "4939b7e0762e76a03ad780f5084805e1ee1c31a2b0d2292d09bb424e3bc51093"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello di Valzalina safety information",
       "url": "safety.json",
       "bytes": 1753,
-      "sha256": "f991f38eaf177d1ed9d108985932cf825d30cd2d8226d04c5d7ad5a6c361e1a9"
+      "sha256": "4155ce608178cb02bfa259e9ba63704aac77d8e3b48b894b41fa0af8399ed11d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-rifugio-boz-da-rifugio-fonteghi",
   "name": "Rifugio Boz from Rifugio Fonteghi in Val Noana",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:47:07.779Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:19.294Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 762660,
+  "packageBytes": 762765,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1257,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13.1,
     "ascentM": 598,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Boz from Rifugio Fonteghi in Val Noana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 207837,
-      "sha256": "dbe9b1261a1ba5c28109345d25c65c6fd5a04b13bf0037f423be73a373088e1f"
+      "sha256": "d2066c45b97a7f25b3830897d83e43d77b766603e792f39e1982ab5893167c79"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Boz from Rifugio Fonteghi in Val Noana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "6f7af072598adfd05c960065e62bb9701e0f55bd6fb3283419421869c4129d10"
+      "bytes": 997,
+      "sha256": "446ea3515c30105b970a2d26bc4159c2c989ae556cc24ca8fe19c1d2e46ef85e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Boz from Rifugio Fonteghi in Val Noana safety information",
       "url": "safety.json",
       "bytes": 3239,
-      "sha256": "fcaa4b619e4fdb2bfeb88c15a985b4f252a5e719dd5583cc95ca8f42ec66867b"
+      "sha256": "ff9aa6c3f1795f1756ad271cd4ddd7016526bdf80d396ef305319750a66db3bc"
     }
   ]
 }

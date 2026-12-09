@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261208-3">
+<link rel="stylesheet" href="/styles.css?v=20261208-4">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -269,9 +269,6 @@
   #trailCountHeading{margin:0;}
   .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
   .browse-dogline .orma-icon{width:26px;height:26px;}
-  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
-  .browse-dogline a:hover{text-decoration:underline;}
-  .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
   /* The bar, its divider, the map and the list keep the same left and
      right edges as the title row (5 Dec: they used to bleed into the
@@ -417,11 +414,12 @@
   </div>
 </div>
 
-<!-- Title row: the page name and, on the same line, whose dog the scores
-     are for. Guests get the way to add theirs; members never see that link. -->
+<!-- Title row: the page name and, for a member, whose dog the scores are
+     for. A guest gets the site's "Add your dog" banner under the top bar
+     instead (owner, 8 Dec 2026), so this line stays hidden for them. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Sentieri</h1>
-  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" hidden><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -866,6 +864,7 @@
 <a href="/it/trails/passeggiata-gourmet-cortina.html" style="display:block;color:inherit;">Passeggiata gourmet</a>
 <a href="/it/trails/rio-gambis-cavalese.html" style="display:block;color:inherit;">Passeggiata insolita lungo il Rio Gambis</a>
 <a href="/it/trails/ciajeole-malga-roncac-moena.html" style="display:block;color:inherit;">Passi nella storia: da Ciajeole a Malga Roncac</a>
+<a href="/it/trails/passo-alplaner-malga-bordolona.html" style="display:block;color:inherit;">Passo Alplaner da Malga Bordolona (Val di Bresimo)</a>
 <a href="/it/trails/cimabanche-forcella-lerosa.html" style="display:block;color:inherit;">Da Passo Cimabanche a Forcella Lerosa</a>
 <a href="/it/trails/passo-cinque-croci-val-campelle.html" style="display:block;color:inherit;">Passo Cinque Croci da Ponte Conseria</a>
 <a href="/it/trails/costalunga-to-lake-carezza.html" style="display:block;color:inherit;">Da Passo Costalunga al Lago di Carezza</a>
@@ -913,6 +912,7 @@
 <a href="/it/trails/rifugio-fonda-savio-cadini-misurina.html" style="display:block;color:inherit;">Rifugio Fonda Savio nei Cadini di Misurina</a>
 <a href="/it/trails/rifugio-graffer-groste-vallesinella.html" style="display:block;color:inherit;">Rifugio Graffer (Grostè) da Vallesinella</a>
 <a href="/it/trails/rifugio-maranza-bindesi-trento.html" style="display:block;color:inherit;">Rifugio Maranza dal Rifugio Bindesi</a>
+<a href="/it/trails/rifugio-paolina-hirzelweg-passo-costalunga.html" style="display:block;color:inherit;">Rifugio Paolina e Hirzelweg dal Passo di Costalunga</a>
 <a href="/it/trails/rifugio-segantini-loop.html" style="display:block;color:inherit;">Anello del Rifugio Segantini</a>
 <a href="/it/trails/sesvenna-hut-to-malles.html" style="display:block;color:inherit;">Dal Rifugio Sesvenna a Mals</a>
 <a href="/it/trails/rifugio-sette-selle-palu-del-fersina.html" style="display:block;color:inherit;">Rifugio Sette Selle da Palù del Fersina</a>
@@ -967,6 +967,7 @@
 <a href="/it/trails/seerundweg.html" style="display:block;color:inherit;">Seerundweg</a>
 <a href="/it/trails/seerundweg-antholzer-see.html" style="display:block;color:inherit;">Seerundweg Antholzer See</a>
 <a href="/it/trails/seeweg-val-d-ultimo.html" style="display:block;color:inherit;">Seeweg, Val d'Ultimo</a>
+<a href="/it/trails/sella-di-zoccolo-malga-preghena.html" style="display:block;color:inherit;">Sella di Zoccolo da Malga Preghena (Val di Bresimo)</a>
 <a href="/it/trails/selva-way-of-the-cross.html" style="display:block;color:inherit;">Via Crucis di Selva</a>
 <a href="/it/trails/senter-dei-popi-madonna-del-lares.html" style="display:block;color:inherit;">Senter dei Popi – Madonna del Lares</a>
 <a href="/it/trails/sentiero-botanico-grauno-capriana.html" style="display:block;color:inherit;">Sentiero botanico naturalistico</a>
@@ -1223,6 +1224,8 @@
 <a href="/it/trails/santuario-di-montecastello-tignale.html" style="display:block;color:inherit;">Anello del santuario di Montecastello, Tignale</a>
 <a href="/it/trails/troi-da-li-tea-livigno.html" style="display:block;color:inherit;">Troi da li Tea, il sentiero delle tee sopra Livigno</a>
 <a href="/it/trails/val-brandet-sant-antonio-corteno-golgi.html" style="display:block;color:inherit;">Val Brandet da Sant’Antonio, andata e ritorno</a>
+<a href="/it/trails/val-di-rezzalo-san-bernardo-fontanaccia.html" style="display:block;color:inherit;">Val di Rezzalo fino alla piana di San Bernardo</a>
+<a href="/it/trails/val-zebru-baite-campo-niblogo.html" style="display:block;color:inherit;">Val Zebrù fino alle Baite Campo da Niblogo</a>
 <a href="/it/trails/valle-delle-cartiere-toscolano-maderno.html" style="display:block;color:inherit;">Nella Valle delle Cartiere, Toscolano Maderno, andata e ritorno</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Friuli Venezia Giulia, Italia</p>
 <a href="/it/trails/anello-casera-vas-monte-buoi.html" style="display:block;color:inherit;">Anello Casera Vas - Casera Monte Buoi</a>
@@ -1346,8 +1349,10 @@
 <a href="/it/trails/burgarena-finkenstein.html" style="display:block;color:inherit;">Da Faak intorno al Kanzianiberg ai ruderi del castello di Finkenstein</a>
 <a href="/it/trails/hundsmarhof.html" style="display:block;color:inherit;">Da Heiligengeist all’Hundsmarhof</a>
 <a href="/it/trails/rundwanderung-aussichtsplattform-brunschkopf-moesern.html" style="display:block;color:inherit;">Da Mösern intorno al Brunschkopf fino alla piattaforma panoramica</a>
+<a href="/it/trails/schoenwieshuette-obergurgl.html" style="display:block;color:inherit;">Da Obergurgl per il bosco di pini cembri alla Schönwieshütte</a>
 <a href="/it/trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">Da Ostbach per il Muggenmoos fino alla Wildmoosalm</a>
 <a href="/it/trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">Da Seefeld oltre il Wildsee fino all’Hochleithenkopf</a>
+<a href="/it/trails/kleblealm-soelden.html" style="display:block;color:inherit;">Da Sölden per il vecchio sentiero alpino alla Kleblealm</a>
 <a href="/it/trails/rundwanderung-wildmoos-lottenseehuette.html" style="display:block;color:inherit;">Dal Möserer See per il Wildmoos fino alla Lottenseehütte</a>
 <a href="/it/trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Passeggiata lungo il Gail, Maria Luggau</a>
 <a href="/it/trails/genoesns-bruendl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Genösn’s Bründl, Weissensee</a>
@@ -1386,6 +1391,7 @@
 <a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
 <a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Anello del Tuffbad, Lesachtal</a>
 <a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Sentiero natura delle cascate dell’Umbal</a>
+<a href="/it/trails/stallwiesalm-winter-walk-soelden.html" style="display:block;color:inherit;">Sulla strada forestale invernale da Sölden alla Stallwiesalm</a>
 <a href="/it/trails/berglsteiner-see-leichter-lernen-wanderweg.html" style="display:block;color:inherit;">Al lago Berglsteiner See</a>
 <a href="/it/trails/ruine-khuenburg-rw-n15.html" style="display:block;color:inherit;">Ai ruderi di Khünburg sopra il Pressegger See</a>
 <a href="/it/trails/wanderung-zur-wildmoosalm.html" style="display:block;color:inherit;">Alla Wildmoosalm da Seefeld</a>
@@ -1572,15 +1578,10 @@
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
   window.addEventListener('DOMContentLoaded', () => {
-    // Guest bar mirrors the homepage: members never see it.
-    const guestBar = document.getElementById('browseGuestBar');
-    function syncGuestBar(){
-      let authed = false;
-      try { authed = !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){}
-      if(guestBar) guestBar.hidden = authed;
+    // Signed in or not, as the top bar knows it: the dog line is for members.
+    function signedIn(){
+      try { return !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){ return false; }
     }
-    syncGuestBar();
-    window.addEventListener('dolopaws-auth-changed', syncGuestBar);
 
     const list = document.getElementById('simpleTrailsList');
     if(!list || typeof trails === 'undefined') return;
@@ -2368,20 +2369,13 @@
     function syncFiltersChip(){
       renderChipMenus();
       const dogLine = document.getElementById('browseDogLineText');
-      const addDog = document.getElementById('browseAddDog');
-      const named = guestDog();
       const dogLineRow = document.getElementById('browseDogLine');
-      // A guest who named their dog gets the site's "Save {name}'s profile"
-      // banner instead of a size line (owner, 7 Dec 2026): the heading
-      // already says whose walks these are.
-      if(dogLineRow) dogLineRow.hidden = !!named;
-      if(named){
-        if(dogLine) dogLine.textContent = '';
-      } else {
-        if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
-        // Back to this view, filters and all, once the dog is added.
-        if(addDog){ addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget()); addDog.textContent = bt('hp.guest.addDog', 'Add your dog'); }
-      }
+      // A guest gets the site's banner under the top bar: "Add your dog", or
+      // "Save {name}'s profile" once they have named one (owner, 7 and 8 Dec
+      // 2026). The line beside the title is the member's.
+      const member = signedIn();
+      if(dogLineRow) dogLineRow.hidden = !member;
+      if(dogLine) dogLine.textContent = member ? bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() }) : '';
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -2993,6 +2987,8 @@
     }
     window.addEventListener('dolopaws-auth-ready', loadSavedTrails, { once:true });
     window.addEventListener('dolopaws-auth-changed', loadSavedTrails);
+    // The member's dog line follows the account as the top bar learns of it.
+    window.addEventListener('dolopaws-profile-summary-changed', syncFiltersChip);
     renderPage('replace');
     // Arriving with a search in the address ("See all for alassio", a shared
     // link): fetch the towns and the Italian names now rather than on a key.

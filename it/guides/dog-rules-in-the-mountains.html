@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261208-3">
+<link rel="stylesheet" href="../../styles.css?v=20261208-4">
 <link rel="stylesheet" href="../../guides/guide-scan-cards.css?v=20260825-1">
 <style>
   /* Same reading pattern as the heat guide: three "what are you seeing?"
@@ -61,6 +61,31 @@
   .rules-list span{color:var(--ink-soft);font-size:.8rem;line-height:1.5;}
   .rules-list .rules-list__strict strong{color:var(--safety-stop);}
   @media(max-width:620px){.rules-list li{grid-template-columns:1fr;gap:4px;}}
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table td,body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs) .gp-table th{background:transparent;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  .safety-guide-article .guide-quick.guide-quick--side{padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  .rules-sign{grid-template-columns:minmax(0,260px) minmax(0,1fr)!important;margin-top:16px!important;padding:0!important;border:0!important;background:transparent!important;}
+  @media(max-width:620px){.rules-sign{grid-template-columns:1fr!important;}}
 </style>
 <link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261208-2">
 <script type="application/ld+json">
@@ -121,100 +146,61 @@
   <div class="scan-meta"><strong>Guida da 3 min</strong></div>
 </div>
 
-<main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Porta guinzaglio, museruola e sacchetti. Su autobus, treni e funivie di solito servono guinzaglio e museruola.</li><li>Nei parchi, nelle riserve e sui pascoli tieni il cane al guinzaglio. Alcuni parchi nazionali vietano i cani nella zona centrale, anche al guinzaglio.</li><li>Le regole cambiano da un posto all’altro. Vale il cartello all’inizio del sentiero.</li></ul>
-  </section>
+<main class="gp-body scan-shell water-guide-body content-canvas" id="mainContent">
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCarryTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3ZM8.5 10.5C10.5 14.5 14.5 12.5 16 16M17.5 18.2c2.3.2 3.3 2.4 1.9 3.4-1.2.8-2.6 0-2.4-1.2M15.400000000000002 17.3a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Quasi ovunque</span></div>
+        <h2 id="rulesCarryTitle">Tre cose da portare</h2>
+        <p><strong>Guinzaglio.</strong> Corto, e sempre con te. In Italia non può superare 1,5 m.</p>
+        <p><strong>Museruola.</strong> Nello zaino. In Italia è obbligatoria, e autobus, treni e funivie spesso la chiedono.</p>
+        <p><strong>Sacchetti.</strong> Raccogli nei paesi, e porta via i bisogni anche dal sentiero.</p>
+        <p><strong>Documenti.</strong> Il microchip e, per passare un confine, il passaporto europeo per animali con la vaccinazione antirabbica valida. Vale anche in Svizzera.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesCarryTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Quasi ovunque</span>
-      <h2 id="rulesCarryTitle">Tre cose da portare</h2>
-      <p>Ogni paese e ogni regione ha le sue regole, ma queste valgono quasi ovunque nelle Alpi. Sei responsabile di tutto ciò che fa il tuo cane.</p>
-    </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Guinzaglio</span>
-        <h3>Corto, e sempre con te</h3>
-        <p>Usalo nei paesi, sui sentieri affollati e dove lo chiede un cartello. In Italia non può superare 1,5 m.</p>
-      </article>
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Museruola</span>
-        <h3>Nello zaino</h3>
-        <p>Autobus, treni e funivie spesso la chiedono. In Italia devi averla sempre con te. Va bene rigida o morbida.</p>
-      </article>
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Sacchetti</span>
-        <h3>Raccogli</h3>
-        <p>Nei paesi devi raccogliere i bisogni del cane. Sul sentiero, portali via anche lì.</p>
-      </article>
-    </div>
-    <p class="guardian-note"><strong>Documenti.</strong> Il cane deve avere il microchip. Per passare un confine serve il passaporto europeo per animali, con la vaccinazione antirabbica valida. Vale anche in Svizzera.</p>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesStricterTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4h14v9H5Z" fill="#F1E3B8" transform="translate(1.8 1.8)"/><path d="M5 4h14v9H5ZM12 13v8M9 21h6M8 7.3h8M8 9.9h5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Dove le regole sono più severe</span></div>
+        <h2 id="rulesStricterTitle">Qui metti il guinzaglio</h2>
+        <p><strong>Zone centrali dei parchi nazionali.</strong> Alcune vietano del tutto i cani, anche al guinzaglio. Guarda la mappa del parco prima di partire.</p>
+        <p><strong>Parchi naturali e riserve.</strong> Quasi tutti accolgono i cani al guinzaglio. Qualche riserva li vieta: leggi il cartello all’ingresso.</p>
+        <p><strong>Pascoli.</strong> Guinzaglio corto, tieniti a distanza e gira intorno alla mandria. Se le mucche caricano, lascia il guinzaglio. Leggi <a href="livestock-guard-dogs.html">Cani da guardiania</a>.</p>
+        <p><strong>Da aprile a luglio.</strong> Gli animali selvatici hanno i piccoli, e in alcune zone serve il guinzaglio nei boschi e nei prati. Leggi <a href="wildlife-on-the-trail.html">Animali selvatici sul sentiero</a>.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesStricterTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Dove le regole sono più severe</span>
-      <h2 id="rulesStricterTitle">Qui metti il guinzaglio</h2>
-      <p>In quasi tutte le Alpi questi posti hanno regole più severe.</p>
-    </div>
-    <ul class="rules-list">
-      <li class="rules-list__strict"><strong>Zone centrali dei parchi nazionali</strong><span>Alcune vietano del tutto i cani, anche al guinzaglio e sui sentieri segnati. Guarda la mappa del parco prima di partire.</span></li>
-      <li><strong>Parchi naturali e riserve</strong><span>Quasi tutti accolgono i cani al guinzaglio. Qualche riserva li vieta, quindi leggi il cartello all’ingresso.</span></li>
-      <li><strong>Pascoli con mucche o pecore</strong><span>Guinzaglio corto, tieniti a distanza e gira intorno alla mandria. Se le mucche caricano, lascia il guinzaglio. Per le greggi con i cani da guardia leggi <a href="livestock-guard-dogs.html">Cani da guardiania</a>.</span></li>
-      <li><strong>Primavera e inizio estate</strong><span>Gli animali selvatici hanno i piccoli. In alcune zone serve il guinzaglio nei boschi e nei prati da aprile a luglio. Leggi <a href="wildlife-on-the-trail.html">Animali selvatici sul sentiero</a>.</span></li>
-    </ul>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCountryTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Paese per paese</span></div>
+        <h2 id="rulesCountryTitle">Cosa cambia</h2>
+        <p><strong>Italia.</strong> Guinzaglio di 1,5 m al massimo nei centri abitati e nei luoghi pubblici, museruola sempre nello zaino. In Alto Adige un cane senza guinzaglio in paese deve portare la museruola. Niente cani nelle zone A del Parco Nazionale Dolomiti Bellunesi.</p>
+        <p><strong>Svizzera.</strong> Ogni cantone e ogni comune ha le sue regole. Il Parco Nazionale Svizzero vieta i cani, anche al guinzaglio. Nelle bandite federali di caccia serve il guinzaglio.</p>
+        <p><strong>Francia.</strong> Niente cani nelle zone centrali dei parchi nazionali come Vanoise ed Écrins, anche al guinzaglio, né in alcune riserve naturali. Alcuni comuni vietano i cani sui pascoli in estate.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesTransportTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Come arrivare</span>
-      <h2 id="rulesTransportTitle">Autobus, treni e funivie</h2>
-      <p>Leggi <a href="dogs-on-cable-cars.html">In funivia con il tuo cane</a> per abituare alla museruola un cane nervoso.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>Cani piccoli</strong><span>In borsa o nel trasportino di solito viaggiano gratis.</span></li>
-      <li><strong>Autobus e treni</strong><span>Guinzaglio per tutto il viaggio, spesso la museruola, niente cani sui sedili. I cani più grandi di solito pagano il biglietto.</span></li>
-      <li><strong>Funivie</strong><span>Aspettati guinzaglio e museruola. Alcune fanno pagare i cani.</span></li>
-    </ul>
-  </section>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesTransportTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 11h12v8.5H6Z" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M6 11h12v8.5H6ZM12 11V6.2M3 8.2L21 4.2M6 15h12M12 15v4.5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Come arrivare</span></div>
+        <h2 id="rulesTransportTitle">Autobus, treni e funivie</h2>
+        <p><strong>I cani piccoli</strong> in borsa o nel trasportino di solito viaggiano gratis.</p>
+        <p><strong>Autobus e treni:</strong> guinzaglio per tutto il viaggio, spesso la museruola, niente cani sui sedili. I cani più grandi di solito pagano il biglietto.</p>
+        <p><strong>Funivie:</strong> aspettati guinzaglio e museruola, e a volte un supplemento. Leggi <a href="dogs-on-cable-cars.html">In funivia con il tuo cane</a>.</p>
+      </section>
 
-  <section class="hs-section" aria-labelledby="rulesCheckTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Prima di partire</span>
-      <h2 id="rulesCheckTitle">Come controllare la regola del posto</h2>
-      <p>Un comune o un parco può essere più severo di questa guida, e le regole cambiano.</p>
+      <section class="water-card water-card--info water-card--wide" aria-labelledby="rulesCheckTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Prima di partire</span></div>
+        <h2 id="rulesCheckTitle">Controlla la regola del posto</h2>
+        <p>Un comune o un parco può essere più severo di questa guida. Leggi la pagina del sentiero, dove indichiamo la regola quando la troviamo, o chiedi all’ufficio turistico. All’inizio del sentiero vale il cartello.</p>
+        <figure class="guardian-sign rules-sign">
+          <img src="../../images/editorial/safety-library/dog-rules-bilingual-sign-v1.jpg" alt="Un cartello bianco con una persona e un cane al guinzaglio, che chiede in tedesco e in italiano di tenere i cani al guinzaglio." width="650" height="520" loading="lazy" decoding="async">
+          <figcaption>
+            <h3>Cosa dice il cartello</h3>
+            <p>Un cartello in Alto Adige, in tedesco e in italiano: per favore, tieni il cane al guinzaglio.</p>
+          </figcaption>
+        </figure>
+      </section>
     </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Leggi la pagina del sentiero</strong><span>Indichiamo la regola del parco o del comune quando la troviamo.</span></div>
-      <div class="hs-action"><strong>Chiedi all’ufficio turistico</strong><span>Conosce le regole del posto, compresi i divieti estivi su alcuni pascoli.</span></div>
-      <div class="hs-action"><strong>Segui il cartello</strong><span>Se un cartello all’inizio dice guinzaglio o niente cani, rispettalo.</span></div>
-    </div>
-    <figure class="guardian-sign">
-      <img src="../../images/editorial/safety-library/dog-rules-bilingual-sign-v1.jpg" alt="Un cartello bianco con una persona e un cane al guinzaglio, che chiede in tedesco e in italiano di tenere i cani al guinzaglio." width="650" height="520" loading="lazy" decoding="async">
-      <figcaption>
-        <h3>Cosa dice il cartello</h3>
-        <p>Un cartello in Alto Adige, in tedesco e in italiano.</p>
-        <ol>
-          <li>Per favore, tieni il cane al guinzaglio.</li>
-        </ol>
-      </figcaption>
-    </figure>
-  </section>
-
-  <section class="hs-section" aria-labelledby="rulesCountryTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Paese per paese</span>
-      <h2 id="rulesCountryTitle">Cosa cambia</h2>
-      <p>Le regole principali nei paesi che ORMA copre.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>Italia</strong><span>Guinzaglio non più lungo di 1,5 m nei centri abitati e nei luoghi pubblici, e museruola sempre nello zaino. In Alto Adige un cane senza guinzaglio in paese deve portare la museruola. Niente cani nelle zone A del Parco Nazionale Dolomiti Bellunesi.</span></li>
-      <li><strong>Svizzera</strong><span>Ogni cantone e ogni comune ha le sue regole. Il Parco Nazionale Svizzero vieta i cani, anche al guinzaglio. Nelle bandite federali di caccia serve il guinzaglio.</span></li>
-      <li><strong>Francia</strong><span>Niente cani nella zona centrale dei parchi nazionali come Vanoise ed Écrins, anche al guinzaglio, e in alcune riserve naturali. Alcuni comuni vietano i cani sui pascoli d’alta quota in estate.</span></li>
-    </ul>
-  </section>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+      <ul><li>Porta guinzaglio, museruola e sacchetti. Su autobus, treni e funivie di solito servono guinzaglio e museruola.</li><li>Nei parchi, nelle riserve e sui pascoli tieni il cane al guinzaglio. Alcuni parchi nazionali vietano i cani nella zona centrale, anche al guinzaglio.</li><li>Le regole cambiano da un posto all’altro. Vale il cartello all’inizio del sentiero.</li></ul>
+    </aside>
+  </div>
 
   <nav class="safety-continue" aria-label="Continua nelle guide di sicurezza">
     <a class="safety-continue__previous" href="breed-group-caveats.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Guida precedente</span><strong>Razza e corporatura del tuo cane</strong></a>

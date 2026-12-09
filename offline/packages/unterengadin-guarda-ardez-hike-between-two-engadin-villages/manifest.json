@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "unterengadin-guarda-ardez-hike-between-two-engadin-villages",
   "name": "Guarda to Ardez",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.750Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:40.266Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 781194,
+  "packageBytes": 781973,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.76454,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4977,
-    "edgeCount": 5037,
+    "nodeCount": 4980,
+    "edgeCount": 5040,
     "trailNodeCount": 409,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 47,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Guarda to Ardez OSM offline map",
       "url": "map.svg",
-      "bytes": 384118,
-      "sha256": "8d751bb2f13cdc47d2063aa25cb9333d401b67665527a1ccb6c454565872f075"
+      "bytes": 384693,
+      "sha256": "967dda1348a5a38cfeccf41123f499e7c914a01014cf3e20afbc745551c90ca4"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Guarda to Ardez routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 248575,
-      "sha256": "d71a43b975e3af6f4c9c1c5f7de6c14d763c8f26a1c568438327d6a5cbcb934c"
+      "bytes": 248730,
+      "sha256": "11709a5f54cc76f9b30a06bc155c03730aa66002010d8edcc09e78706c64ac65"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Guarda to Ardez stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 922,
-      "sha256": "601f3ae4330d7c6ac319cf2a3e238b692f55173b5a06a702d9f4a25f4cd4e493"
+      "bytes": 971,
+      "sha256": "5dd68fd4da3247aa94f396995df02c233e5ed890cc446333eff65683d9ad4ace"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Guarda to Ardez safety information",
       "url": "safety.json",
       "bytes": 1988,
-      "sha256": "c0c4cf9980884d9c35918bb9dd77d9413f64011beff4d541a83ad6c20d961a80"
+      "sha256": "c7882379828042e8e6893632f0a951082914dbde192a2aac2f0506ba566280d7"
     }
   ]
 }

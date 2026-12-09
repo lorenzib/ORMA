@@ -270,7 +270,11 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     root.className = 'app-saved';
     // Under the website's green header, which the app shows on every screen.
     const header = document.querySelector('body > .topnav');
-    if(header) header.after(root);
+    // The "Add your dog" banner sits right under the top bar; the screen
+    // goes below it (owner, 8 Dec 2026).
+    const dogBanner = header && header.nextElementSibling && header.nextElementSibling.classList.contains('dog-profile-banner') ? header.nextElementSibling : null;
+    if(dogBanner) dogBanner.after(root);
+    else if(header) header.after(root);
     else document.body.insertBefore(root, document.body.firstChild);
     root.addEventListener('click', onClick);
     if(window.DoloPawsAuth) load();

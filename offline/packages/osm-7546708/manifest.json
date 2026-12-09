@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7546708",
   "name": "Anello di Soracrode",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:32.144Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:47:19.778Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 601543,
+  "packageBytes": 601591,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.48478,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.4,
     "ascentM": 480,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Anello di Soracrode stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 819,
-      "sha256": "a6b27ea6fd11c5e72f6aee074712009710e8094845885668152385867cee28fb"
+      "bytes": 867,
+      "sha256": "33e7982cd7d7bd71861d51a3ad0e4307d8e550aa24dd7f57901f310ccc7a8726"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello di Soracrode safety information",
       "url": "safety.json",
       "bytes": 2326,
-      "sha256": "8a2459d15def5896af1b8b9f5aab938d178cad3d50468778bd2285ec53f3bf04"
+      "sha256": "7e92d18f6e162eabb2135c6d34e1df6d71fea12c9b3d1d2139568b6a5a45a56d"
     }
   ]
 }

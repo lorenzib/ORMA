@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "seiseralm-dal-passo-nigra-al-maso-jocher-e-attraverso-la-forcella-del",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 13.7,
     "ascentM": 431,
-    "highestPointM": 1691,
+    "highestPointM": 1700,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
     "shadePercent": 33
@@ -59,7 +59,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

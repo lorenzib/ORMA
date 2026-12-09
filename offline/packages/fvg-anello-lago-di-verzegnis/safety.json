@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fvg-anello-lago-di-verzegnis",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.6,
     "ascentM": 93,
-    "highestPointM": 502,
+    "highestPointM": 506,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Easy",
     "shadePercent": 52
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

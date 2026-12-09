@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bosentino-madonna-del-feles",
   "name": "The Madonna del Feles walk in the Parco delle Fratte",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T12:25:23.622Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:27.078Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 429236,
+  "packageBytes": 429332,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0008,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 2.9,
     "ascentM": 91,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Madonna del Feles walk in the Parco delle Fratte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60645,
-      "sha256": "3003d6bfa4dff7db4ec9756318319ed2213e26d6078ced6118f4756fe5d032af"
+      "sha256": "6b0249aef9ffc783f9717787c83e4809907dd571fa0470f78fae3997beae194e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Madonna del Feles walk in the Parco delle Fratte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "e6abf6eabd5a79b23fe39c68557c91ab0321b07768f4cf66c3300391ccdee26b"
+      "bytes": 923,
+      "sha256": "b4ec09a914fd5b5f962dd6fac56c72d7e47b76d837743b387840e4e4ae3a5e1b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Madonna del Feles walk in the Parco delle Fratte safety information",
       "url": "safety.json",
       "bytes": 1863,
-      "sha256": "1146f5be279323776236e79aed126391e7545161adf4ef7bbaab27ca6b8b7cbc"
+      "sha256": "5f0fa941c49a8687445f839faed17d9fec7ea2e4fc57b41a0fd31cdc70b00171"
     }
   ]
 }

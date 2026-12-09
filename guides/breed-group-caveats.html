@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261208-3">
+<link rel="stylesheet" href="../styles.css?v=20261208-4">
 <link rel="stylesheet" href="guide-scan-cards.css?v=20260825-1">
 <style>
   html{scroll-behavior:smooth;}
@@ -125,6 +125,27 @@
     .breed-guide-card.is-enhanced h2{font-size:.88rem;}
     .breed-guide-card.is-enhanced .scan-examples{font-size:.59rem!important;}
   }
+  /* 8 Dec redesign: cards on the cream page, summary in a blue side box */
+  .safety-guide-article .breed-check-experience{grid-template-columns:minmax(0,1fr) 280px;column-gap:22px;row-gap:18px;align-items:start;padding:0;border:0;background:transparent;box-shadow:none;}
+  .breed-check-experience>*{grid-column:1;}
+  .safety-guide-article .breed-check-experience>.guide-quick{grid-column:2;grid-row:1 / span 3;position:sticky;top:88px;margin:0;padding:22px 24px 24px;background:#DCEBF2;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .breed-check-experience>.guide-quick .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;margin:0!important;}
+  body.safety-guide-article main .breed-check-experience>.guide-quick li{color:#1F3A4A!important;}
+  .breed-check-experience>.guide-quick ul{gap:10px!important;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#FFFFFF;}
+  .guide-quick__icon svg,.water-card__icon svg{display:block;width:100%;height:100%;}
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  body.safety-guide-article main .breed-emergency{background:#FFFFFF!important;border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;border-radius:16px;padding:22px 24px!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .breed-emergency .breed-emergency__kicker{color:var(--safety-safe)!important;font-size:16px!important;font-weight:800;letter-spacing:.08em;text-transform:uppercase;}
+  body.safety-guide-article main .breed-emergency strong{display:block;color:var(--ink)!important;font-size:1.25rem!important;margin-bottom:6px;}
+  body.safety-guide-article main .breed-emergency p{color:var(--ink-soft)!important;}
+  .safety-guide-article .breed-check-experience .breed-finder{background:#FFFFFF;}
+  @media (max-width:900px){
+    .safety-guide-article .breed-check-experience{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .breed-check-experience>.guide-quick{grid-column:1;grid-row:auto;order:99;position:static;}
+  }
 </style>
 <link rel="stylesheet" href="safety-guide-system.css?v=20261208-2">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/guides/breed-group-caveats.html">
@@ -156,17 +177,18 @@
 <main class="scan-shell content-canvas" id="mainContent">
   <div class="breed-check-experience">
   <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
+    <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
     <ul><li>Type your breed below to see only the cards that apply.</li><li>If more than one card fits, follow the most careful advice.</li><li>How your dog breathes, moves and behaves today matters more than the breed.</li></ul>
   </section>
 
   <aside class="scan-alert breed-emergency">
-    <strong>Stop the outing and get veterinary help</strong>
-    <p>Collapse, blue or grey gums, struggling to breathe, repeated retching that brings nothing up with a swollen belly, sudden spinal pain, weakness or a new wobbly gait aren’t breed quirks. Treat them as urgent.</p>
+    <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="breed-emergency__kicker">Any breed</span></div>
+    <strong>When to stop and call a vet</strong>
+    <p>Collapse, blue or grey gums, struggling to breathe, retching with a swollen belly, sudden back pain or a new wobbly gait. These aren’t breed quirks: stop the walk and get help.</p>
   </aside>
 
   <section class="breed-finder" data-breed-finder aria-labelledby="breedFinderTitle">
-    <div class="breed-finder__head"><h2 id="breedFinderTitle">Find your dog’s cards</h2><p>Type the breed or tap what you know. Cards that don’t apply are hidden.</p></div>
+    <div class="breed-finder__head"><h2 id="breedFinderTitle">Find your dog’s cards</h2><p>Type the breed or tap what you know.</p></div>
     <div class="breed-finder__search">
       <label for="breedFinderInput">Breed</label>
       <input id="breedFinderInput" type="search" list="breedFinderList" autocomplete="off" placeholder="e.g. Bernese Mountain Dog, Dachshund" data-breed-input>
@@ -186,13 +208,13 @@
 
   <section class="scan-section" aria-labelledby="breedCardsTitle">
     <div class="scan-section-head">
-      <div><span class="scan-kicker">By trait</span><h2 id="breedCardsTitle">Cards for your dog</h2><p class="breed-card-instruction"><strong>If more than one card fits, follow the most careful one.</strong> Open a card to see its advice.</p></div>
+      <div><span class="scan-kicker">By trait</span><h2 id="breedCardsTitle">Cards for your dog</h2><p class="breed-card-instruction"><strong>If more than one card fits, follow the most careful one.</strong></p></div>
     </div>
     <div class="scan-grid breed-guide-grid" data-breed-grid>
       <article class="scan-card breed-guide-card" id="flat-faced" data-breed-trait="airway">
         <img class="breed-card-image" src="../images/editorial/breed-photos/airway.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Breathing &amp; heat</span><h2>Flat or short nose</h2>
-        <p class="scan-examples">Pug, French or English Bulldog, Boston Terrier, Boxer, Shih Tzu, Pekingese, Japanese Chin, Brussels Griffon, Dogue de Bordeaux</p>
+        <p class="scan-examples">Pug, French or English Bulldog, Boston Terrier, Boxer, Shih Tzu</p>
         <div class="scan-rule"><strong>Pick</strong> short, cool, shady routes with water and a quick way out.</div>
         <ul class="scan-list"><li>Noisy or laboured breathing at rest or on light effort isn’t normal.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Cavaliers and some crosses have shorter muzzles than they look. Extra weight or airway disease adds risk.</p></details>
@@ -202,7 +224,7 @@
       <article class="scan-card breed-guide-card" id="dense-coated" data-breed-trait="dense">
         <img class="breed-card-image" src="../images/editorial/breed-photos/dense.jpg" alt="" width="360" height="360" loading="lazy" decoding="async">
         <span class="scan-card-label">Coat &amp; heat</span><h2>Dense or double coat</h2>
-        <p class="scan-examples">Chow Chow, Husky, Malamute, Akita, Samoyed, Keeshond, Newfoundland, Bernese Mountain Dog, German Spitz</p>
+        <p class="scan-examples">Husky, Malamute, Samoyed, Chow Chow, Newfoundland, Bernese</p>
         <div class="scan-rule"><strong>Go</strong> in the coolest hours, with shade along the way.</div>
         <ul class="scan-list"><li>Coping with cold doesn’t mean coping with heat. Stop at the first change in pace or breathing.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Dark coats, extra weight and dogs new to heat need even more care.</p></details>
@@ -212,27 +234,27 @@
       <article class="scan-card breed-guide-card" id="giant-heavy" data-breed-trait="giant">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/giant.jpg" alt="" width="480" height="320" style="object-position:center 45%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Joints &amp; rescue</span><h2>Large, giant or heavy</h2>
-        <p class="scan-examples">Great Dane, Saint Bernard, Newfoundland, Bernese, Leonberger, Mastiff, Rottweiler, large livestock guardians</p>
+        <p class="scan-examples">Great Dane, Saint Bernard, Newfoundland, Leonberger, Mastiff</p>
         <div class="scan-rule"><strong>Choose</strong> gentle descents and a route where you could get help if you can’t carry your dog.</div>
         <ul class="scan-list"><li>Turn back for a shorter stride, stiffness or a changed gait. These can show first on downhills.</li></ul>
-        <details class="breed-edge"><summary>Good to know</summary><p>Large-breed puppies and dogs with arthritis or past joint surgery need an exercise plan from their vet.</p></details>
+        <details class="breed-edge"><summary>Good to know</summary><p>Large-breed puppies and dogs with arthritis need an exercise plan from their vet.</p></details>
         <p class="breed-photo-credit">Photo: Bernese Mountain Dog, FriendlyToaster, CC BY 4.0 (<a href="https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="deep-chested" data-breed-trait="deep">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/deep.jpg" alt="" width="300" height="300" loading="lazy" decoding="async">
         <span class="scan-card-label">Bloat (GDV)</span><h2>Deep chest</h2>
-        <p class="scan-examples">Great Dane, Weimaraner, Irish or Gordon Setter, Standard Poodle, Doberman, German Shepherd, Saint Bernard</p>
+        <p class="scan-examples">Great Dane, Weimaraner, Setters, Standard Poodle, Doberman, German Shepherd</p>
         <div class="scan-rule"><strong>Know</strong> where the nearest emergency vet is, and follow your vet’s feeding advice.</div>
         <ul class="scan-list"><li>Repeated retching that brings nothing up, drooling, distress or a swelling belly is an emergency.</li><li>Before remote trips, ask your vet about GDV risk and preventive gastropexy.</li></ul>
-        <details class="breed-edge"><summary>Good to know</summary><p>Any breed can get gastric dilatation or volvulus. Age, a close relative with GDV and large or giant size can add risk.</p></details>
+        <details class="breed-edge"><summary>Good to know</summary><p>Any breed can get gastric dilatation or volvulus (GDV).</p></details>
         <p class="breed-photo-credit">Photo: Weimaraner, Rufus46, CC BY-SA 3.0, cropped (<a href="https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="long-backed" data-breed-trait="spine">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/spine.jpg" alt="" width="480" height="355" loading="lazy" decoding="async">
         <span class="scan-card-label">Back &amp; drops</span><h2>Long back or short legs</h2>
-        <p class="scan-examples">Dachshund, Corgi, Basset Hound, Pekingese, Beagle, Lhasa Apso, Shih Tzu and other chondrodystrophic dogs</p>
+        <p class="scan-examples">Dachshund, Corgi, Basset Hound, Beagle, Shih Tzu</p>
         <div class="scan-rule"><strong>Choose</strong> smooth ground with few jumps, ledges or high steps.</div>
         <ul class="scan-list"><li>Stop for back or neck pain, trembling, weakness, crossing hind feet or a new wobbly gait.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>After a previous disc episode, let your vet set the activity plan.</p></details>
@@ -242,7 +264,7 @@
       <article class="scan-card breed-guide-card" id="small-toy" data-breed-trait="small">
         <img class="breed-card-image" src="../images/editorial/breed-photos/small.jpg" alt="" width="480" height="320" style="object-position:center 40%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Stride &amp; cold</span><h2>Small or toy size</h2>
-        <p class="scan-examples">Chihuahua, Yorkshire Terrier, Maltese, Papillon, Toy Poodle, Pomeranian, Miniature Pinscher and small crosses</p>
+        <p class="scan-examples">Chihuahua, Yorkshire Terrier, Maltese, Toy Poodle, Pomeranian</p>
         <div class="scan-rule"><strong>Keep</strong> walks short with sheltered rests, and bring a secure carrier.</div>
         <ul class="scan-list"><li>Wind, rain and cold wear small dogs down fast, especially when they stop.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Don’t count on carrying your dog over ground that’s unsafe for you.</p></details>
@@ -252,7 +274,7 @@
       <article class="scan-card breed-guide-card" id="thin-coated" data-breed-trait="thin">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/thin.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Cold, sun &amp; skin</span><h2>Thin, short, hairless or pale coat</h2>
-        <p class="scan-examples">Greyhound, Whippet, Italian Greyhound, Vizsla, Pointer, Dalmatian, Chinese Crested, Xoloitzcuintli; dogs with pink noses or pale skin</p>
+        <p class="scan-examples">Greyhound, Whippet, Vizsla, Dalmatian, Chinese Crested; pale or pink skin</p>
         <div class="scan-rule"><strong>Pack</strong> a dry warm layer, and plan shade on sunny, exposed routes.</div>
         <ul class="scan-list"><li>Head back if your dog shivers, lifts paws, hunches or won’t walk.</li><li>Ask your vet about dog-safe sun protection for thin-furred or pale skin.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Sharp limestone and scrub can cut thin skin.</p></details>
@@ -262,17 +284,17 @@
       <article class="scan-card breed-guide-card" id="high-drive" data-breed-trait="drive">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/drive.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Drive &amp; pacing</span><h2>High working or sporting drive</h2>
-        <p class="scan-examples">Border Collie, Australian Shepherd, Cattle Dog, Belgian Malinois, working Spaniels, Retrievers, Pointers and Setters</p>
+        <p class="scan-examples">Border Collie, Australian Shepherd, Malinois, working Spaniels and Retrievers</p>
         <div class="scan-rule"><strong>Plan</strong> shady rests before your dog looks tired.</div>
         <ul class="scan-list"><li>Put the lead on before livestock. In heat, stop repeated chasing, fetching or circling.</li></ul>
-        <details class="breed-edge"><summary>Good to know</summary><p>Keen dogs can forget to pace themselves and overheat while still eager. Watch their coordination and recovery.</p></details>
+        <details class="breed-edge"><summary>Good to know</summary><p>Keen dogs overheat while still eager. Watch their recovery.</p></details>
         <p class="breed-photo-credit">Photo: Border Collie, Hans-Jörg Hellwig, CC BY-SA 3.0, cropped (<a href="https://commons.wikimedia.org/wiki/File:Wet_border_collie_running_through_the_grass.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="hunting-scent" data-breed-trait="prey">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/prey.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Recall &amp; wildlife</span><h2>Strong scent or prey drive</h2>
-        <p class="scan-examples">Beagle, Bloodhound and scent hounds; Terriers; Pointers and Setters; Sighthounds; Nordic and primitive breeds; many crosses</p>
+        <p class="scan-examples">Beagle and scent hounds, Terriers, Sighthounds, Nordic breeds</p>
         <div class="scan-rule"><strong>Use</strong> a lead or long line near wildlife, livestock, cliffs or roads.</div>
         <ul class="scan-list"><li>Don’t try off-lead for the first time on risky ground.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Good recall at home may not hold near marmots, deer or livestock. Local lead rules always come first.</p></details>
@@ -282,7 +304,7 @@
       <article class="scan-card breed-guide-card" id="guardian-farm" data-breed-trait="guardian">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/guardian.jpg" alt="" width="480" height="320" style="object-position:22% 55%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Space &amp; guarding</span><h2>Guardian or territorial instinct</h2>
-        <p class="scan-examples">Maremma, Great Pyrenees, Kuvasz, Kangal, Anatolian Shepherd, Tibetan Mastiff, Hovawart and guardian-type crosses</p>
+        <p class="scan-examples">Maremma, Great Pyrenees, Kangal, Tibetan Mastiff and guardian crosses</p>
         <div class="scan-rule"><strong>Choose</strong> open trails with room to keep your distance from dogs, people and livestock.</div>
         <ul class="scan-list"><li>Never approach a working guardian dog or the animals it protects.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>If your dog goes still, blocks the way or barks as others approach, avoid narrow spots and turn back early.</p></details>
@@ -292,19 +314,19 @@
       <article class="scan-card breed-guide-card" id="collapse-airway" data-breed-trait="collapse">
         <img class="breed-card-image" src="../images/editorial/breed-photos/collapse.jpg" alt="" width="480" height="313" loading="lazy" decoding="async">
         <span class="scan-card-label">Medical history</span><h2>Collapse or noisy breathing before</h2>
-        <p class="scan-examples">Exercise-induced collapse is known in Labradors and some related breeds. Border Collies and related herding breeds can also collapse after exercise. Laryngeal paralysis is most common in older large dogs, especially Labradors.</p>
+        <p class="scan-examples">Labradors (exercise-induced collapse), Border Collies, older large dogs (laryngeal paralysis)</p>
         <div class="scan-rule"><strong>Before you hike,</strong> get a diagnosis and a limit from your vet. Don’t “test” your dog on a remote trail.</div>
-        <ul class="scan-list"><li>Heat, excitement and hard exercise can make these worse. Collapse, confusion, staggering, blue gums or struggling to breathe need urgent help.</li></ul>
-        <details class="breed-edge"><summary>Good to know</summary><p>In an older large dog, a changed bark, raspy breathing, coughing, gagging or new heat intolerance needs a vet check before the next hike.</p></details>
+        <ul class="scan-list"><li>Heat, excitement and hard exercise make these worse. Collapse, staggering, blue gums or struggling to breathe need urgent help.</li></ul>
+        <details class="breed-edge"><summary>Good to know</summary><p>In an older large dog, a changed bark or raspy breathing needs a vet check before the next hike.</p></details>
         <p class="breed-photo-credit">Photo: Labrador Retriever, IDS.photos from Tiverton, UK, CC BY-SA 2.0 (<a href="https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="long-coated" data-breed-trait="coat">
         <img class="breed-card-image" src="../images/editorial/breed-photos/coat.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Grass awns</span><h2>Long coat, feathering or floppy ears</h2>
-        <p class="scan-examples">Spaniels, Setters, long-coated Retrievers, Poodles and doodle-type coats, Bearded Collie, Briard, long-eared hounds</p>
+        <p class="scan-examples">Spaniels, Setters, Poodles and doodles, Bearded Collie, long-eared hounds</p>
         <div class="scan-rule"><strong>After long grass or scrub,</strong> check ears, eyes, armpits, groin and between the toes.</div>
-        <ul class="scan-list"><li>Barbed grass awns can work into skin, ears, eyes, nose or paws. See a vet soon for constant sneezing, head shaking, eye pain or licking one paw.</li></ul>
+        <ul class="scan-list"><li>Barbed grass awns work into ears, eyes, nose and paws. See a vet for constant sneezing, head shaking or licking one paw.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Short-coated dogs can still breathe them in or step on them.</p></details>
         <p class="breed-photo-credit">Photo: English Cocker Spaniel, Kokeri com, CC BY-SA 4.0, cropped (<a href="https://commons.wikimedia.org/wiki/File:Bella_belogradchik.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
@@ -312,7 +334,7 @@
       <article class="scan-card breed-guide-card" id="individual-needs" data-breed-trait="individual">
         <img class="breed-card-image breed-card-image--full" src="../images/editorial/breed-photos/individual.jpg" alt="" width="480" height="339" style="object-position:center 35%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Any breed</span><h2>Young, old or with health limits</h2>
-        <p class="scan-examples">Puppies; seniors; overweight or under-conditioned dogs; pregnancy; recent illness or surgery; heart, lung, neurologic, joint or metabolic disease; sensory or mobility differences</p>
+        <p class="scan-examples">Puppies, seniors, overweight dogs, recent illness or surgery, long-term health problems</p>
         <div class="scan-rule"><strong>Choose</strong> a vet-approved distance on simple ground, and check on your dog often.</div>
         <ul class="scan-list"><li>One good day, medication or surgery doesn’t mean they’re ready for a longer route.</li></ul>
         <details class="breed-edge"><summary>Good to know</summary><p>Blind, deaf and three-legged dogs can hike well with the right route and handling.</p></details>

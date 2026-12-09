@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-giro-cavalese-castello",
   "name": "Giro ad anello Cavalese - Castello di Fiemme",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.895Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:40.142Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 822969,
+  "packageBytes": 823307,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27795,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.7,
     "ascentM": 65,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro ad anello Cavalese - Castello di Fiemme OSM offline map",
       "url": "map.svg",
-      "bytes": 499408,
-      "sha256": "142f9f9eb564f2986930fe1178e2fc1727d97d12b222f3d167507e8b8d47444d"
+      "bytes": 499601,
+      "sha256": "ea0fd1e29e2a0fbe833d009491aec2dcd9cbf318e138a4b62b86c1973e5b8d18"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Giro ad anello Cavalese - Castello di Fiemme routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 183630,
-      "sha256": "d6538cde6f97205f242bf459fdd353659997c507cf52c18f335e344acbbc1f54"
+      "sha256": "662df42292829dfeab949f26fedc4689281e2eeb5828ad06a8c71867d75b62a3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro ad anello Cavalese - Castello di Fiemme stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 835,
-      "sha256": "0e900be11f86cc3b08ae3700dab6cdac3f1199a947d30f49074e45510059cec6"
+      "bytes": 980,
+      "sha256": "cdb484ff5e712f87bb2cd6355d0b4c4722bd7b9a55b539c1fc39a4068f720155"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro ad anello Cavalese - Castello di Fiemme safety information",
       "url": "safety.json",
       "bytes": 2447,
-      "sha256": "9b133e3c327621abc878b940da023af7df4c6c648142eeaa3af817c0b38c6f8d"
+      "sha256": "3148958597b133034e5d6deb75c9d4cda18e94a3fe3f0a9c633a1ea7afdcbff6"
     }
   ]
 }

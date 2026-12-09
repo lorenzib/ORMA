@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "surselva-brigels-la-cuorta",
   "name": "La Cuorta loop from Brigels to Waltensburg",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:38:13.952Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:30.291Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 557904,
+  "packageBytes": 557951,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.76394,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 207,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "La Cuorta loop from Brigels to Waltensburg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 146312,
-      "sha256": "a693ec8cbbeddfda8e9fbe074f5e47fa489ce512f6d8f94511cc0fdd09d6e6e5"
+      "sha256": "0acf9982475d6740964151ddad48bd65dcf90c351a7a59c6f099fdad527bd6ad"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La Cuorta loop from Brigels to Waltensburg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "9451ac23577efe04d563299d79bd3efe638a50dddb2771fe373ffc25199d3d75"
+      "bytes": 935,
+      "sha256": "feb60dd1978cacfcd587a10124a1c40d408e0b82559cfb61110c7cdeccd18af6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Cuorta loop from Brigels to Waltensburg safety information",
       "url": "safety.json",
       "bytes": 2608,
-      "sha256": "880844d7e935fb755e013b356a23626bedc88350798d241354e587c18b3530fc"
+      "sha256": "58a3781a9ea5ab636ab8769f027df3c77faaa131d61f0d51409ba5b798aae686"
     }
   ]
 }

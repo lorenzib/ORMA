@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valle-gesso-rifugio-soria-ellena",
   "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T19:07:33.767Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:10.527Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 608207,
+  "packageBytes": 608256,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.13408,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 13.7,
     "ascentM": 608,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Soria Ellena from San Giacomo di Entracque routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86910,
-      "sha256": "dcb9d326bf8035c1b962896857ee064bfee4ceefa25008b38b85bb9207422d12"
+      "sha256": "d6fb1536f5a2a5de18a6b7ed82391de27fe70f289af5c584ac559e968f9dfd1c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Soria Ellena from San Giacomo di Entracque stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "abb5fc6f4f6a6a55d9d9f4620bf0b1b20ce49ef27597e13fdb65f2f664045dbd"
+      "bytes": 953,
+      "sha256": "228f600001894e0d206ae25b84643eb08252aa1f445814afe0f134d0fdf7c954"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Soria Ellena from San Giacomo di Entracque safety information",
       "url": "safety.json",
       "bytes": 2851,
-      "sha256": "8de675e158032377469f9235764077bfcd1d7d5322fd8924d9838e1b44c8775e"
+      "sha256": "3feb0b99091faff65959e5b332b9123ff802676a851b7f47e218caef1416c283"
     }
   ]
 }

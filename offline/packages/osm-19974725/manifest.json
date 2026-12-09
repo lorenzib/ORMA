@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-19974725",
   "name": "Langer Rundweg am Karer See",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.307Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:25.674Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439286,
+  "packageBytes": 439577,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.39883,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 98,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Langer Rundweg am Karer See OSM offline map",
       "url": "map.svg",
-      "bytes": 225700,
-      "sha256": "20ea5e55ba90ada6d352782af419c5666e5230e92fd1739f0590468be3b2bee9"
+      "bytes": 225893,
+      "sha256": "cff7154bb5672cc93a682ed9544bd94a85270a89d14dc72d0afdabde072ce770"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Langer Rundweg am Karer See routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 84017,
-      "sha256": "ae4baef941a17b6750063cc4abd9c5084620fee5e6df6f78137c2c4403d4f589"
+      "sha256": "cd8ee06fa123b4385041f05a8409c87b416e1fa3e73ee6daca29b0c5e1ec7142"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Langer Rundweg am Karer See stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 824,
-      "sha256": "7d34205218c43ff10e8186c658c0bc4701a10a807712315e8246ca391249e472"
+      "bytes": 922,
+      "sha256": "a31eecb66da1660284bf22a9b9996ea758605788c77672baed102dfd79ce5884"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Langer Rundweg am Karer See safety information",
       "url": "safety.json",
       "bytes": 1821,
-      "sha256": "04460e98bd1d9f9a1e8976901e30ab1ede194ed95693a67dc95ee72fdf4453d3"
+      "sha256": "742b6c2ffdc5aca9a3cd2bd977cd748fe43d68b167527d3f2839a08cd826d76a"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ahrntal-sentiero-panoramico-cadipietra",
   "name": "Steinhaus panoramic path",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.525Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:30.125Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 428362,
+  "packageBytes": 428604,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.98699,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.2,
     "ascentM": 80,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Steinhaus panoramic path OSM offline map",
       "url": "map.svg",
-      "bytes": 212202,
-      "sha256": "d5a56127c7ae6a77a724733110324bc6e6608fa2cae72c37641a1377dca97241"
+      "bytes": 212395,
+      "sha256": "408dc7c87dabdd56e8f455100c52ccf8eed2a000d9b9ba39112490c3d3932553"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Steinhaus panoramic path routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81471,
-      "sha256": "8ffbaba70f2463ea7ee836af05f387cdc9dbf5c8bf5c012252c79991e508661b"
+      "sha256": "b851d30d4ddb8c529c06735fb3421dc7ef78f47d284fd9288e79bc494b6e90e1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Steinhaus panoramic path stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "d0663edcaf56b12f8c8f8144c75900a0adf91cecdfaea08ca2b99703c87e11ae"
+      "bytes": 897,
+      "sha256": "f3de95c7054723bf55005f1164bfb6737a34004e1dfe661f0233e44eee78abf8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Steinhaus panoramic path safety information",
       "url": "safety.json",
       "bytes": 2021,
-      "sha256": "b37029235454d86f878dc42a7f9816fde9c7f008316510db1277b5a45b81a0ed"
+      "sha256": "3fa5d37b4e311288da45351d7a375dd9e53a7261be0a7fc13515bd5b8d529c08"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-dalla-cappella-santa-croce-al-brogles",
   "name": "Santa Croce – Brogles",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.822Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:50.732Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 664176,
+  "packageBytes": 664468,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58877,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13,
     "ascentM": 422,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santa Croce – Brogles OSM offline map",
       "url": "map.svg",
-      "bytes": 331718,
-      "sha256": "fad8c1860fd910d96da5c82df8d771ccd28464e17d5337e68ca8a0283eabbe57"
+      "bytes": 331911,
+      "sha256": "b72b0f1e34ebc6db2528279070601168d887392cb8e7e0d0dbcf02700df297cc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Santa Croce – Brogles routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 152087,
-      "sha256": "d65f06bfb0fe6a8eb681c0576d4db6b746867f4c9ad527dce3a6dc5131106fb1"
+      "sha256": "11ca121cd7a7ee63ad7d1fe24860678112c1390c1baf1df4f5a733d42f83fdfb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Croce – Brogles stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 918,
-      "sha256": "4cf124a0687e0cd59d670de98f28c8933cd0b92a85025ca81828fd5fc05d3fbe"
+      "bytes": 1017,
+      "sha256": "8fdb982c094b6f4d1a380c08c23c0b2af7cc9b1ce448739f6866dbd2fc423a6b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Croce – Brogles safety information",
       "url": "safety.json",
       "bytes": 2073,
-      "sha256": "796c8e58e874cbde71bc4dcfd93c6e1fc7057d904b48bbeb80ed1a8ae6d9acbc"
+      "sha256": "85c4b9af8270e5d3dd3e56bd4cb98bed548c0d46c33132b192d2b8ff625112da"
     }
   ]
 }

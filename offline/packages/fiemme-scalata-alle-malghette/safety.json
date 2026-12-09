@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-scalata-alle-malghette",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.9,
     "ascentM": 163,
-    "highestPointM": 1583,
+    "highestPointM": 1588,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 47
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

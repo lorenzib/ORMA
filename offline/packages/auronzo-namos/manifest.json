@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "auronzo-namos",
   "name": "Santa Caterina to Pian de Namos",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.609Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:46.941Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 371532,
+  "packageBytes": 371772,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.5313,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 271,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santa Caterina to Pian de Namos OSM offline map",
       "url": "map.svg",
-      "bytes": 199221,
-      "sha256": "3cecb71e5fbd1bdcc34dd5699ceab959892322b4a33234bd31083abc3169e567"
+      "bytes": 199414,
+      "sha256": "0734875f50a68dfcaf85b0ea7d12966ed306c73e2252d1c796a078e28c2bb6ec"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Santa Caterina to Pian de Namos routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36706,
-      "sha256": "9703600141131e3888f56196190386f17dc50d8847e83bc37dbd23d5490169ae"
+      "sha256": "1013e6a3139a3b7b0f4301038b994148f49a4115f43f730b85fc08b1e050eb3a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Caterina to Pian de Namos stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 864,
-      "sha256": "39d036a04809e65f224e479c265a40ce99cbdccc4811d980a68e8b2d1c68ca4c"
+      "bytes": 911,
+      "sha256": "5af60e6150d0cadd52ad81b340a7e553253d89ac1c033a7b21f864a96e0bfb90"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Caterina to Pian de Namos safety information",
       "url": "safety.json",
       "bytes": 2658,
-      "sha256": "faad627803dd5b5f7f9e3a422013962694fe0704b37b2ab3239f6e87216ef80b"
+      "sha256": "69691f0fe7a83ebc237939764e1744a6792e4e4f8943a71ae4cbe66c3a43ad31"
     }
   ]
 }

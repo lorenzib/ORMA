@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 6.2,
     "ascentM": 221,
-    "highestPointM": 1629,
+    "highestPointM": 1641,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Moderate",
     "shadePercent": 22
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

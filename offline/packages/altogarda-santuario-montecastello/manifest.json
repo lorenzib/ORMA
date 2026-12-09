@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altogarda-santuario-montecastello",
   "name": "Tignale to the Montecastello sanctuary",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.583Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:53.405Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1163657,
+  "packageBytes": 1163799,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73791,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.8,
     "ascentM": 283,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Tignale to the Montecastello sanctuary routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85858,
-      "sha256": "e2231c9fc68b2dd508966b0d189fe4c0c61744bbb59eed67e68b64be13e7cd4e"
+      "sha256": "fa1cef565286ceb6fd0c8caf9163f67778fbaa118447d08abe1bebd8f6fab072"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Tignale to the Montecastello sanctuary stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "b96dcd2edb629bac66318c7c33a43fe6220d5029b7b2f6c7f073ef39bf85601a"
+      "bytes": 976,
+      "sha256": "4bc105a271160637e86c016b9ecc6bda4e3d405caabf43f7e0f94b3707e8b441"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tignale to the Montecastello sanctuary safety information",
       "url": "safety.json",
       "bytes": 2467,
-      "sha256": "bc537fba0cd3f365274d644ffd713bc2653dd34dada1a4b79b07eacbc7fa68cc"
+      "sha256": "ecff2ad16840ff645ad462880a5994eb0f08737cd3b117fd37a2f00634ed2520"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7549783",
   "name": "Anello del Troi de le Ciaure",
-  "version": "2026.11.21-beta.9",
-  "generatedAt": "2026-11-21T22:46:49.400Z",
+  "version": "2026.12.09-beta.10",
+  "generatedAt": "2026-12-09T04:47:20.396Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 549897,
+  "packageBytes": 549946,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.48794,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 380,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Anello del Troi de le Ciaure stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 866,
-      "sha256": "7fb79849809e13d65801c6c97d02efcf6b096319e709f17d947d21c938c6d64e"
+      "bytes": 915,
+      "sha256": "b8840b6754b00e1de920d3fcaf58d8817cd49e84e4a7e7e8415c103a969a3aee"
     },
     {
       "role": "safety",

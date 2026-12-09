@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "anniviers-chandolin-lac-noir-illsee",
   "name": "From Chandolin to the Lac Noir and the Illsee",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T22:04:38.753Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:26.945Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 631256,
+  "packageBytes": 631307,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.22999,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.5,
     "ascentM": 760,
     "source": "ORMA route profile",
@@ -201,7 +201,7 @@
       "label": "From Chandolin to the Lac Noir and the Illsee OSM offline map",
       "url": "map.svg",
       "bytes": 249404,
-      "sha256": "fef56197022600f16a9637e293d80ec4ca1af1f2c7b43586f02caaff76964b00"
+      "sha256": "8ad23b2a1d32164ced830c5846ed29df7b44a8843f2e31dc0fa48c40798493f9"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "From Chandolin to the Lac Noir and the Illsee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 216690,
-      "sha256": "d083646f11f10fe6f52319387ddf5939bcf6c633b8923277b1c06c639e2d90bc"
+      "sha256": "bd0e070e09271da7b429f85e1275de0a1464079bbe5c5590eab3c6219a07c511"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Chandolin to the Lac Noir and the Illsee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "75c770335f48929f73e39d8f28be0ecec0739c30375690dcb0ad87ae9b490c07"
+      "bytes": 954,
+      "sha256": "93d666173c50da473a3d1acaef2e6e4cd63f483891ac8bc5c2d3d3bc5c109f47"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Chandolin to the Lac Noir and the Illsee safety information",
       "url": "safety.json",
       "bytes": 2710,
-      "sha256": "a800974a2007d3a0f88bb514d4c180383bb11f95468327dec6b4b7109f1189f0"
+      "sha256": "bc0c0bec6b5a2723e54e621704dba79ac384a9a00f1a908216957d6ff74f849b"
     }
   ]
 }

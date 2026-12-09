@@ -225,6 +225,8 @@
     ['Teglio', 46.1717, 10.0640, 'Valtellina', 'lombardy', 'sondrio'],
     ['Tirano', 46.2160, 10.1690, 'Valtellina', 'lombardy', 'sondrio'],
     ['Aprica', 46.1540, 10.1500, 'Valtellina', 'lombardy', 'sondrio'],
+    ['Sondalo', 46.3303, 10.3267, 'Bormio – Livigno', 'lombardy', 'sondrio'],
+    ['Valfurva', 46.4630, 10.4110, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Chiesa in Valmalenco', 46.2667, 9.8500, 'Valmalenco', 'lombardy', 'sondrio'],
     ['Bormio', 46.4669, 10.3705, 'Bormio – Livigno', 'lombardy', 'sondrio'],
     ['Valdidentro', 46.4980, 10.2600, 'Bormio – Livigno', 'lombardy', 'sondrio'],
@@ -363,6 +365,10 @@
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
+    // Ötztal (queue row 14, owner "Yes, queue Ötztal", 8 Dec 2026): village
+    // centres from the OSM place nodes.
+    ['Sölden', 46.9686, 11.0076, 'Ötztal – Sölden', 'tyrol', 'imst'],
+    ['Obergurgl', 46.8705, 11.0272, 'Ötztal – Obergurgl', 'tyrol', 'imst'],
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "altabadia-escursione-da-la-villa-al-lago-lech-da-sompunt",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.5,
     "ascentM": 172,
-    "highestPointM": 1478,
+    "highestPointM": 1508,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 11
@@ -66,7 +66,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sentiero-gustav-mahler",
   "name": "Gustav Mahler path",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.723Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:51.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 641191,
+  "packageBytes": 641480,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71949,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 72,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Gustav Mahler path OSM offline map",
       "url": "map.svg",
-      "bytes": 388064,
-      "sha256": "cb294c93a4d30c1caf895eb5f727d82a2fbe31c4c1f72cc212968a1e4ea13d35"
+      "bytes": 388257,
+      "sha256": "429aed3e9735f36aa00514165d075e0a837c695662911c249ef418c0ac909ef8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Gustav Mahler path routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 107368,
-      "sha256": "6806a3bcc1b0dc194d21f6c8a300a85de60c09b9821ea0b991bb7df851259c6a"
+      "sha256": "aabeb61b77ce87f709a2ee4bf969237b6f6f2ce5800ff7eafd4c29754b3c017d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Gustav Mahler path stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "327edd34acfc76bb43f4c34f6e0566ee9373ac14e43a6f3a31233df5376aa71f"
+      "bytes": 940,
+      "sha256": "26084366d061a372b2d99a11be19e4a9983de3e42c7e64bb57b56723f7e994f0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Gustav Mahler path safety information",
       "url": "safety.json",
       "bytes": 2204,
-      "sha256": "2ba1f09a40be65da47089606328f7c33309242c5ebb1ca8d0cb111eaa0add442"
+      "sha256": "fa45a0a13c452eed8f85588dd62f5fc60374e00a0e5ef25a30b814a698026893"
     }
   ]
 }

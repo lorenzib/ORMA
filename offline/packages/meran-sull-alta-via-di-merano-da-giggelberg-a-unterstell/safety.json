@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 8.3,
     "ascentM": 360,
-    "highestPointM": 1622,
+    "highestPointM": 1632,
     "expectedDuration": "3 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 41
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

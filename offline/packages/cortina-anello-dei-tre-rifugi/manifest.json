@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-anello-dei-tre-rifugi",
   "name": "Three-hut loop from Malga Ra Stua",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.698Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:44.475Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 570004,
+  "packageBytes": 570194,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.62175,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Three-hut loop from Malga Ra Stua OSM offline map",
       "url": "map.svg",
-      "bytes": 178679,
-      "sha256": "95a5edb7aa0507dba2f5f456e0c9d269e4d6e3a5811c4166ec0ae853e9bdb17e"
+      "bytes": 178872,
+      "sha256": "a2107efc273a9365afe3ac29d41a6d67e8ed04edbd7db3750b85184e0e99df2d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Three-hut loop from Malga Ra Stua routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 190596,
-      "sha256": "fa82858715f7347be1f874b7e1912434823487d24a4298e23637dcfc9cd1704a"
+      "sha256": "415c8fd87f0048b121be598330b449fa0397a89095de3b2e6ec8a721f2eaf247"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Three-hut loop from Malga Ra Stua stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "7aab80f3c0a55fe296ff4af530f0253c29e2ca80d65298457a9b1c93ad5a33bd"
+      "bytes": 899,
+      "sha256": "ab25b5a26628271e7976d31f5e9f73643c438edf5ac081ad657e6de42e32c2d4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Three-hut loop from Malga Ra Stua safety information",
       "url": "safety.json",
       "bytes": 3163,
-      "sha256": "db7fbbcffd1444253c73a134fc4dfd6a1c47e5825b9f5e39d003bac3aa217b16"
+      "sha256": "33974f18098b24513b0a0707eb3c0f425df82af6aef72e4207661e46ee4be1ed"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "anniviers-st-luc-chandolin-sentier-historique",
   "name": "The historic trail from St-Luc to Chandolin",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T22:04:05.250Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:26.698Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 941092,
+  "packageBytes": 943834,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21698,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 6528,
-    "edgeCount": 6584,
-    "trailNodeCount": 344,
+    "nodeCount": 6571,
+    "edgeCount": 6628,
+    "trailNodeCount": 343,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.6,
     "ascentM": 263,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The historic trail from St-Luc to Chandolin OSM offline map",
       "url": "map.svg",
-      "bytes": 460975,
-      "sha256": "80ee93dc7ce06f9dd45dfbc8ae355d2acc6b2005b9cb6b77b39a4ae551e7608d"
+      "bytes": 461633,
+      "sha256": "cc89ed49693c97ae376a76d14c12e57107b287e90af007a72a4c891d817f29d4"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "The historic trail from St-Luc to Chandolin routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 313619,
-      "sha256": "7738dfc24a999369be43d13349fe199ea313705e38a362a2a8842c86d0c3d021"
+      "bytes": 315656,
+      "sha256": "e9aa9c1b2f12a946462cdd2f08d6b2b0fd1ee3dfacaff40426611825981fc80b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The historic trail from St-Luc to Chandolin stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 911,
-      "sha256": "0803e557ead1fdb200809dd6c413734bf33a22b8c64f5081c99ce530706f3268"
+      "bytes": 958,
+      "sha256": "de839771112147208e4bb45f9dac975269b8efea8a8ed1c31b654439202591cd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The historic trail from St-Luc to Chandolin safety information",
       "url": "safety.json",
       "bytes": 2609,
-      "sha256": "33ccee315c96d69ef71bb027aaa5855760ea1f3a147d1b16c08f888d8841b535"
+      "sha256": "2d8716bbea722e287c040ca070852ad6cf70baeb0133d596d240b156bbb90cbe"
     }
   ]
 }

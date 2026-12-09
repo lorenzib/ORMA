@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11795251",
   "name": "Dörferrundweg (Vintl)",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.139Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:21.926Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1633070,
+  "packageBytes": 1633359,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.79966,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 9.6,
     "ascentM": 170,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Dörferrundweg (Vintl) OSM offline map",
       "url": "map.svg",
-      "bytes": 1075414,
-      "sha256": "d24bc9bd008ea3d6a0669c3f237ed0be27530e78c9d4dc6c2318bfd6366055c6"
+      "bytes": 1075607,
+      "sha256": "c58c41398c1c518b134fc577bbc4c7b387bb2a150fe5021769a1523663bb35e4"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Dörferrundweg (Vintl) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 384079,
-      "sha256": "920d9edf334eea09722c27b709a43a6aa14689e91ca92f3744c4ce2b5cfcf45b"
+      "sha256": "7cdac5ea212dc1fa14054a6194764a9bdbd5edeff096b3f7f020d0beef079a02"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Dörferrundweg (Vintl) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 813,
-      "sha256": "071fd666ff829b8f13184dc9b46c5b0450181f8c6733748a5b2c1c5aa059e462"
+      "bytes": 909,
+      "sha256": "cf77eac8f4a27e76f7ecc078eeb788d46ef51565fc2f3f9ac9057e1eafbec539"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Dörferrundweg (Vintl) safety information",
       "url": "safety.json",
       "bytes": 2680,
-      "sha256": "174f77444be1760e4e209b4bb55aba33b748f2b71873bb945b9a7e273d1be416"
+      "sha256": "50e3055d9075e5d1121bd166f2ac9cdb3dbacd5bc50263f629f64d35bca4cc85"
     }
   ]
 }

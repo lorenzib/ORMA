@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "villach-warmbad-birkenhain",
   "name": "The Birkenhain loop at Warmbad",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T15:30:21.145Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:22.738Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 512958,
@@ -217,7 +217,7 @@
       "label": "The Birkenhain loop at Warmbad routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90543,
-      "sha256": "cf6c8efd239fe5672b148989cb04d9f254b46948abaacbe1f42d729949f2c0f2"
+      "sha256": "6c269aa94458003dbbb6bf622e6a08ddf749bb636d4a55afdda021d8f9a12ea5"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "The Birkenhain loop at Warmbad stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 824,
-      "sha256": "2dbfb2ed8ba115b7bf4fa9989c7fe52859a30201025259935b7099ce07de9607"
+      "sha256": "461b13a233cdadd6f054c6e5366cf25b45d175fa9bcfd8840b1519bad6bcbbbc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Birkenhain loop at Warmbad safety information",
       "url": "safety.json",
       "bytes": 1975,
-      "sha256": "f2cee6c85cfa2bb22a0994540143822aba90ba96487da20560ba72aa991b7b73"
+      "sha256": "3cc7965bb049cf30a8c3be514016e629254918d47b14f9a2661b3d6fcc26ac92"
     }
   ]
 }

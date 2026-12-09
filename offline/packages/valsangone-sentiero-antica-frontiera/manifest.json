@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsangone-sentiero-antica-frontiera",
   "name": "The Sentiero dell’Antica Frontiera by the Colle del Besso",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:56:23.314Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:04.365Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433227,
+  "packageBytes": 433325,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.97749,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 12.9,
     "ascentM": 673,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Sentiero dell’Antica Frontiera by the Colle del Besso routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 135493,
-      "sha256": "af7f15f929385aa5de771d8e76c43132a9e2fc5e30b465d4ba728a08d21038c7"
+      "sha256": "01a7582079a74fc264986095e077c54d2c4658978a7f214a2091b7f153a403f0"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Sentiero dell’Antica Frontiera by the Colle del Besso stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "f20afc6cfff8e0f1c47150cb3e3390718eaf839b3cb7830bc0a8e7d1ab37e0e2"
+      "bytes": 995,
+      "sha256": "a660b575b87140f50902633b46e161d9aed700e91a719b4e17daa977f4473f70"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Sentiero dell’Antica Frontiera by the Colle del Besso safety information",
       "url": "safety.json",
       "bytes": 2487,
-      "sha256": "7e5b566629c64e626e9b82be3c74c2f4b079c9edc2c1d468763ea6f896f0f4b9"
+      "sha256": "416a3a52d0f39c0ae779a4f0a1dae537c5f4974e63f4b545eea749deea832755"
     }
   ]
 }

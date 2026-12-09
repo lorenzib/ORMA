@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-anello-lago-di-verzegnis",
   "name": "Anello del Lago di Verzegnis",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.915Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:04.072Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 369187,
+  "packageBytes": 369380,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37391,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello del Lago di Verzegnis OSM offline map",
       "url": "map.svg",
-      "bytes": 191022,
-      "sha256": "cb28d27f123ba012469068788aed2832250c6177136673c909042d7061a90e24"
+      "bytes": 191215,
+      "sha256": "1aa01c9017d24b694b323c82964fa39677cec09db88b00c65d7a718135b10c1e"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Anello del Lago di Verzegnis routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40400,
-      "sha256": "8b8810df358199d1786b68d2bc0b9eee70e1640a6aae9f2a78bf4366eb76358e"
+      "sha256": "c69ad20a7307ef3bc0eb51a327008bcca98bf7830d289010c864bbf67b0865c6"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Anello del Lago di Verzegnis stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 826,
-      "sha256": "5cdfe708f7f4d1dc7bf597350b1390b4b5295e507334bc913817107316dadbe0"
+      "sha256": "2aa9c8c01333d62cb3db8479b2b01b5da17ac9de7f7e2e658414740ac11d4296"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello del Lago di Verzegnis safety information",
       "url": "safety.json",
       "bytes": 2349,
-      "sha256": "0555a9837ba87008a4c4af0a3fe73f49d2ce188484f7a6ddfe5882d1c73cecd1"
+      "sha256": "000249cf9f633bcf856afc2e3ad7cc49d70fb4b37f1cbae68495b7d64a07cc71"
     }
   ]
 }

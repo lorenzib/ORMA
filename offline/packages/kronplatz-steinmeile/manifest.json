@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-steinmeile",
   "name": "Steinmeile stone trail",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.007Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:46.776Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 475665,
+  "packageBytes": 475954,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.7544,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.1,
     "ascentM": 79,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Steinmeile stone trail OSM offline map",
       "url": "map.svg",
-      "bytes": 274132,
-      "sha256": "e85cfdae729e5a477ae6dc23f651204c010f30276dbbe6411a3f6f9d6c57df8a"
+      "bytes": 274326,
+      "sha256": "30471ee0afec8457c32d06e04adbb5d0b400db638b0c6767507c62653910750c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Steinmeile stone trail routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 64079,
-      "sha256": "5730ed415327b7798137506efdb3d74c282c81e5e8a7e5350a70161447ce1189"
+      "sha256": "c2e581e88f6f67145219eb920fe5edee2097c4b6823c8f66cc1e695905b58611"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Steinmeile stone trail stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 831,
-      "sha256": "44fa3d58cd8875fe5a7b3481f8c65a16abc31bf851a8ffc7d1f2ccb493019297"
+      "bytes": 926,
+      "sha256": "4857a35466c822af9d69cca3ad166cedebb1e9a5757eb2d822e25879820eb305"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Steinmeile stone trail safety information",
       "url": "safety.json",
       "bytes": 2931,
-      "sha256": "44784655958b0a62cd95f298a84dec9004b38c77f2ba24e963bda17fa5e80b39"
+      "sha256": "627386f3b93c658ddc26a39322cba1185bedffa164b15ffb4612818cb4bec606"
     }
   ]
 }

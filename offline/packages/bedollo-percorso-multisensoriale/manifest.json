@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "bedollo-percorso-multisensoriale",
   "name": "Multisensory path from Centrale to the Lago delle Buse",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T11:36:02.193Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:39.232Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 785596,
@@ -217,7 +217,7 @@
       "label": "Multisensory path from Centrale to the Lago delle Buse routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 191466,
-      "sha256": "a09542cab8e943c6b24c975a31da3cec63f006921f97f58309e7f59ec01bdd2d"
+      "sha256": "8bb30f1bb5f9b39d83d41585a7d42594bf32791260c51df02aa92ce5fcaeeb73"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Multisensory path from Centrale to the Lago delle Buse stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 895,
-      "sha256": "056cebf01d3c4ac368127bc2cdc2d8649e670c4a4623062bc5634d50f9cd6861"
+      "sha256": "5a3614d6cf2534aaf8ccc45c79af8dba4bdde1d8939fefb9424deb2ca7a5ab35"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Multisensory path from Centrale to the Lago delle Buse safety information",
       "url": "safety.json",
       "bytes": 2457,
-      "sha256": "11051e931ac6ebf9580a68cb49a9595b0370416740d9446a4efa9b0d980f0edc"
+      "sha256": "9b1c65f4035cc5e0b57e0e2906189ab5f7ac3568068cb90153609b86f8e8112e"
     }
   ]
 }

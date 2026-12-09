@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "auronzo-pian-di-barco",
   "name": "Santa Caterina to Pian di Barco",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.610Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:48.059Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 371194,
+  "packageBytes": 371486,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.52549,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.7,
     "ascentM": 184,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santa Caterina to Pian di Barco OSM offline map",
       "url": "map.svg",
-      "bytes": 202957,
-      "sha256": "ecf62ae92eb22a1a205986b1cc49fe3c88deaf462567151a50dd5870deac2196"
+      "bytes": 203150,
+      "sha256": "ec5bcec00eab78168a0a01b1f6b6cb05db520d391b51b50f95f008d363fbd863"
     },
     {
       "role": "route",
@@ -217,23 +217,23 @@
       "label": "Santa Caterina to Pian di Barco routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31429,
-      "sha256": "0444d4d3515b2c2845a9d322e6c3a12aa16427efdcd329709fbe1d009abbcdcf"
+      "sha256": "0885c56adb973946a89de20d5dd17cfeea0dd4628d557c218a4677490383fde4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Caterina to Pian di Barco stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 870,
-      "sha256": "76c47d0f0ba4ec10480e9a5027f07ba7aefe459c92d1ec98e53acf813806720a"
+      "bytes": 968,
+      "sha256": "b70e1755d5009ff9b2a9c73e5a687e4cb7a4ef965c84f566dbad7190d8b45666"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Santa Caterina to Pian di Barco safety information",
       "url": "safety.json",
-      "bytes": 2384,
-      "sha256": "67120a65976a40a63fbf4a69cc63853081d1efbfeb305ecc4daf4eabe619f516"
+      "bytes": 2385,
+      "sha256": "7d52de379f543d57c5142bd75b3abaa21029b45770d74b1777a81bf2fbd8627c"
     }
   ]
 }

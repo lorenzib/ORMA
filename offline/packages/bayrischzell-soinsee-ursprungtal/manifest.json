@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "bayrischzell-soinsee-ursprungtal",
   "name": "From the Ursprungtal up to the Soinsee",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T19:45:09.854Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:29.095Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 454426,
@@ -217,7 +217,7 @@
       "label": "From the Ursprungtal up to the Soinsee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 105399,
-      "sha256": "0f9aabac98d76483fa5201780cd05e6bf40d9a682e5ce020c4fa4605defe679e"
+      "sha256": "365c27b97b72489726d20f728eb8be868ec0a9df4a93e92040fcde730a14cb18"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "From the Ursprungtal up to the Soinsee stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 895,
-      "sha256": "70710c07ed5d0775ce1f47ebaa9ce35f39b94b07f97a86f3389f9c3422de5f76"
+      "sha256": "703ae484df242b5928013437b18e44b04240455bf94e83b2fc830b3de3ed83f1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From the Ursprungtal up to the Soinsee safety information",
       "url": "safety.json",
       "bytes": 2586,
-      "sha256": "d9c4b8a5fe2f014fcd12bb7cd15ec1750f164dee6d9468fb0ad1ccc728601b01"
+      "sha256": "2426c2f2d0b6c1adb2f4d34e5378285c3a8a20d587b624d47da13b7fe6b5f8ed"
     }
   ]
 }

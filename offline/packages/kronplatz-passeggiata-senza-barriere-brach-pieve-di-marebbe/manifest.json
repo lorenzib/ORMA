@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-passeggiata-senza-barriere-brach-pieve-di-marebbe",
   "name": "Brach to Pieve di Marebbe",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.992Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:20.975Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264275,
+  "packageBytes": 264468,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71539,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Brach to Pieve di Marebbe OSM offline map",
       "url": "map.svg",
-      "bytes": 104728,
-      "sha256": "0f8984c1b89223ce96f9507b755ae0389ce0a4a5d429716b01e02ce9d5ef0c7a"
+      "bytes": 104921,
+      "sha256": "7a85c081054b46c22affe56730d8e93fa534add4a7347c94607628f69fbb5d61"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Brach to Pieve di Marebbe routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32418,
-      "sha256": "f75d27296212c35eb30d3b80731bf90118fd3cb05af3f56f88dc26f505129d94"
+      "sha256": "f2c19478d4d6a685090ed7f1de985719c283e0c7bc10f9a8b830b7ca5230e843"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Brach to Pieve di Marebbe stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 580,
-      "sha256": "938535da017474810c438348836cbc1856e11a163e5517ddb63e9d87f43ca044"
+      "sha256": "f175d2935c1696292ae57b681023d62cd7841176d5d93ae91caa5cb4e4c91366"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Brach to Pieve di Marebbe safety information",
       "url": "safety.json",
       "bytes": 2288,
-      "sha256": "4f58cd4380268283484ce978d352a18f5f6574631e4c816b7956826fd810455e"
+      "sha256": "4e489580d6bddb186486ec975ace66be9acc534593955eeb27ea3b19e8de7f96"
     }
   ]
 }

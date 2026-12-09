@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-dipinti-del-giotto",
   "name": "Sulle tracce dei dipinti del Giotto della Val di Fassa",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.853Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:53.600Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 462487,
+  "packageBytes": 462729,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43666,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 152,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sulle tracce dei dipinti del Giotto della Val di Fassa OSM offline map",
       "url": "map.svg",
-      "bytes": 238794,
-      "sha256": "d344b4c52f1ee15b8310d5ee9c99779063aa98ee0a35b93191c91548987376e7"
+      "bytes": 238987,
+      "sha256": "7dcf25a2c97419a8858b19a36c38e8f22292325e8f5133523a6a4c848e3aa34a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sulle tracce dei dipinti del Giotto della Val di Fassa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 84375,
-      "sha256": "2a625b0124b5b399291f17afd3e629425e2fbdd737660b2f121c6d032899fb1c"
+      "sha256": "555c2ed116fd731b9d921f227bcf19f7fa8eca55ecd6191a14bf858df811af48"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sulle tracce dei dipinti del Giotto della Val di Fassa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "684d21d7c15b246dd1248f5e2363927f6fe1e3f4cd78de77b2905f225185e893"
+      "bytes": 939,
+      "sha256": "1a462dc5c273db86bee2fd01433e62f0285957da336db689d30c6b1ad5015c6a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sulle tracce dei dipinti del Giotto della Val di Fassa safety information",
       "url": "safety.json",
       "bytes": 2595,
-      "sha256": "73ad58f292ce08ca72069a6c8e50e1a681317b73c1a2abd539ca35c54f182a1d"
+      "sha256": "3ffe4bc70028eaab9bdb56bc0370bb72aea8b9eb2978b139caa18ff1b45d0376"
     }
   ]
 }

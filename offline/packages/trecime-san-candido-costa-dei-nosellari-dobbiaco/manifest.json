@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-san-candido-costa-dei-nosellari-dobbiaco",
   "name": "Innichen – Haselsberg – Toblach",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.717Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:51.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 859247,
+  "packageBytes": 859489,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.7218,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.9,
     "ascentM": 161,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Innichen – Haselsberg – Toblach OSM offline map",
       "url": "map.svg",
-      "bytes": 522314,
-      "sha256": "7e4b33ac556e9a637aab031a68e5ff4e9d16addbb5318429b6c0135ce2be43c9"
+      "bytes": 522507,
+      "sha256": "5b285ed7499f7abb1ad9137f23d7e3f49e3696f532cd1eaa90d27fe68d87d527"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Innichen – Haselsberg – Toblach routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 197259,
-      "sha256": "f5882ca332c43e0e695afc3d70e80872a091f040dba6755bdca1ec6c9ceca35f"
+      "sha256": "b72de9188881145b40b91e7e7a4cbbde7c6b1de95e51e355dc1891858175d36c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Innichen – Haselsberg – Toblach stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 912,
-      "sha256": "61898d922969daea1aa212db0d80faf8f67b25c62f20788d8aff708c7766c58b"
+      "bytes": 961,
+      "sha256": "d898dcde9e59e822084cb750bd0643129697af9a9e70e099a63dfc5ea8acf21e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Innichen – Haselsberg – Toblach safety information",
       "url": "safety.json",
       "bytes": 2978,
-      "sha256": "daf9f22491d687a8862e956b0cb7dbc60fb15616796cbabe44d7586423a9a3cc"
+      "sha256": "014ed08eb9ebac9c21bc8d4a67dd7e0011c96a3853abbb888b47bad0dc32054b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "laghi-mergozzo-montorfano",
   "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T15:53:59.403Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:35.473Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 551891,
+  "packageBytes": 551939,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93983,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.1,
     "ascentM": 224,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Mergozzo to Montorfano along the Sentiero Azzurro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 151894,
-      "sha256": "88d1428111f80c01faa29faae9fb456129058b2fb55d259a64007fe321743c44"
+      "sha256": "204f302d5aaa918be307e34bfe7ab3b544a4083ac705bc44e91dd64e040da42a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Mergozzo to Montorfano along the Sentiero Azzurro stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "3d5ac28fd6ddf6b412b1cef58f0f3d38711345ad8f88e42c2087a3d69f8b4fc1"
+      "bytes": 922,
+      "sha256": "c43686ea6b241c0f9d4274d3d024358bbbf9c012e77c8a90ac83c1c05153c798"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Mergozzo to Montorfano along the Sentiero Azzurro safety information",
       "url": "safety.json",
       "bytes": 2191,
-      "sha256": "6effa1c2212944ceb7f282fcfdcb35bcd915b28e2c618aa47937eba022855773"
+      "sha256": "fbeb6ce8128183bf07ddd281bf65953bec083ae68b41e573472b98dff78484da"
     }
   ]
 }

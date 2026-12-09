@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "heidiland-sargans-mels-wine-route",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.2,
     "ascentM": 303,
-    "highestPointM": 568,
+    "highestPointM": 598,
     "expectedDuration": "2 h 35 min",
     "difficulty": "Hard",
     "shadePercent": 10
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

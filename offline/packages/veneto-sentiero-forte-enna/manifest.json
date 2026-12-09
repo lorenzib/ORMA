@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "veneto-sentiero-forte-enna",
   "name": "Forte Enna Loop above Torrebelvicino",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.941Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:55.000Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 655622,
+  "packageBytes": 655670,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72433,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.4,
     "ascentM": 368,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Forte Enna Loop above Torrebelvicino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 875,
-      "sha256": "09e880ff5c1ca6f562202bf597fa8cd045672fa10bdaca43bf0af16f72a1623e"
+      "bytes": 923,
+      "sha256": "4ec7001bc758983d1f285a763e49ad83651b1b3a86b049f1ace94c1e6059702d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forte Enna Loop above Torrebelvicino safety information",
       "url": "safety.json",
       "bytes": 3256,
-      "sha256": "2735bb2577d8e6206735eb76dd0c5763f50852aab96ab30fb88779ebff2c68e4"
+      "sha256": "8eff9c6a12f3e1d79b5c6770c4b608a0d1ce56fbeeded11e231e1e0c4cb25b4b"
     }
   ]
 }

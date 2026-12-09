@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "traversella-sentiero-delle-anime",
   "name": "Sentiero delle Anime, Traversella",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.658Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:51.151Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 806437,
+  "packageBytes": 806489,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.5055,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.9,
     "ascentM": 549,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Sentiero delle Anime, Traversella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 209068,
-      "sha256": "b4c2de3cd5fb36677dea32f98e293e831d8af2ec219f023cd149a9fbccdd15c7"
+      "sha256": "0b4f76fd8aa801f88f924624d7f6cb857cbf3e651a736132582d54695cef0747"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero delle Anime, Traversella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "89b99c922401f926ab2b45f870d35d9e8e9959c75971d013dfee6e61cb41ff84"
+      "bytes": 937,
+      "sha256": "e10575a5a3d30ad50fc0411ce60f0cfe6f497a8b38c241d0310e8e8c209a8cc2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero delle Anime, Traversella safety information",
       "url": "safety.json",
       "bytes": 3166,
-      "sha256": "cb2fecdfd212b2a9ab557fd062751bfd1944a40a096b32fdb261dcaf88899f2b"
+      "sha256": "3be86a3d516e61e176642d3d918798279461bbfeded9324d7563edd8de611842"
     }
   ]
 }
