@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-nordic-5-genoesns-bruendl",
   "name": "Genösn’s Bründl loop, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.993Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:17.472Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 409454,
+  "packageBytes": 409747,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70309,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.5,
     "ascentM": 88,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Genösn’s Bründl loop, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 207638,
-      "sha256": "07bffc966db9f6834103d207172e7dc61339226f68abe52400a20fb20695f7dc"
+      "bytes": 207831,
+      "sha256": "41001da30109e98d764c4a79fc4fbaf49f7f48dad34fef7265c6cd5e4568fa8c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Genösn’s Bründl loop, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 64810,
-      "sha256": "bd84f487e18985c45266cd10dd4fa67de9343863079c41d1cb86b68f5c384a46"
+      "sha256": "f9f58b6a5183ff64e9fc63ae8fbc262c7496b54bfa46142eb5d216e243421191"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Genösn’s Bründl loop, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "db2c96f1b184d3879100df4e16ef51ffcdbacf0edaca3b21142f228254baa4c0"
+      "bytes": 938,
+      "sha256": "6d8137070839b7519fc6bc49326cc4355371d85c72df654f9aa5dad9c483c6ff"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Genösn’s Bründl loop, Weissensee safety information",
       "url": "safety.json",
       "bytes": 1962,
-      "sha256": "bbb4e54346c5ff10515e0d434c60c2365a655afc0fdcde62e8ac2148b28a46b7"
+      "sha256": "0530ed459e8ad45b71060b7d099915564c6bdda932c9a62d7e4b9044282741d5"
     }
   ]
 }

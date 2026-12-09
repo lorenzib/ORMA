@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-carbonin-rifugio-vallandro",
   "name": "Schluderbach – Dürrensteinhütte",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.671Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:57.966Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 325596,
+  "packageBytes": 325838,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61754,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6,
     "ascentM": 579,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Schluderbach – Dürrensteinhütte OSM offline map",
       "url": "map.svg",
-      "bytes": 98537,
-      "sha256": "dbc7e4f86a5d950d548aa9b590e79d32aa3553ad0c2fc4fe44d85c61f52a96b0"
+      "bytes": 98730,
+      "sha256": "a145ae074fa46139c119e35abe6cb98763c483066d98c9c2720f0d40d0faaba3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Schluderbach – Dürrensteinhütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 82127,
-      "sha256": "1ca59d46377db763dcd50700dbc58305541b3b448491ba421ce5d9eef85dc084"
+      "sha256": "e6af26135909e0c1da59fb82608135f8d8224aac47c0fb3fe49bf9d8157117f1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Schluderbach – Dürrensteinhütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "4280d76e85150a4168e1e4233db5fb10d270ec7f259e18a242c5427405e55164"
+      "bytes": 943,
+      "sha256": "ef4d04c72a77099ac32d9b9dcd70fed47aadd46ad2b386647c168182de6f5c4c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Schluderbach – Dürrensteinhütte safety information",
       "url": "safety.json",
       "bytes": 2047,
-      "sha256": "4c5b645ca9ed033150be30e3e773523cfc1af993b34b346cbc964e4b12dc1a56"
+      "sha256": "ecfdf586ab4da082986e043e7243b7165701ecff44935f06c2912823928086c0"
     }
   ]
 }

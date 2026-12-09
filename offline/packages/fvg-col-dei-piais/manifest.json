@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-col-dei-piais",
   "name": "Col dei Piais",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:38.901Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:09.064Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 452180,
+  "packageBytes": 452278,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26503,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 285,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Col dei Piais stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 818,
-      "sha256": "87bccdfe4c6474d8c462e5ca174fe3f3d49c554876317440b7d3ab5d2edd1220"
+      "bytes": 916,
+      "sha256": "836f91b3b336ef7253fe7a93295c2ecf6389ecd8b9b9db952f033074feb45c31"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Col dei Piais safety information",
       "url": "safety.json",
       "bytes": 1645,
-      "sha256": "f9cfdb8a01c6f2c7a2656bfeb802ca918d992700d6f8021066650f043b1ed17f"
+      "sha256": "f7349481ec5342d9047019fa7f95a70151ff527ec810fe304cfb64d3e151c34c"
     }
   ]
 }

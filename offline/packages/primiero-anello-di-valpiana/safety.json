@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "primiero-anello-di-valpiana",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.2,
     "ascentM": 184,
-    "highestPointM": 1236,
+    "highestPointM": 1242,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 84
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

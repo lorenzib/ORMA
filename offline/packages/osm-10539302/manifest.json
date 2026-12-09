@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-10539302",
   "name": "Sentier éco-sylve de Poingt-Ravier",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:38.412Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:47:32.304Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 751669,
+  "packageBytes": 751767,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.16013,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.9,
     "ascentM": 305,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Sentier éco-sylve de Poingt-Ravier stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "2ef098d27f87978ceb17e9e2ce1c76075d5f23fd11901e33012e2c1044883199"
+      "bytes": 925,
+      "sha256": "87801da81039fcf20d2c892434a31232b49cacdbe3e7ea759ea7b3df68001ff3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentier éco-sylve de Poingt-Ravier safety information",
       "url": "safety.json",
       "bytes": 2616,
-      "sha256": "09c8d0eab1160d76e890264d3e208df5332167538537422ab27a7b9a0223d3c6"
+      "sha256": "ce1ce1265aa25497c19b1dd5603f3cfdc1815f328bae930cf235585c45572079"
     }
   ]
 }

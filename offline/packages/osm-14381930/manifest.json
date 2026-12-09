@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-14381930",
   "name": "La Plagne",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:32.680Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:47:33.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 662957,
+  "packageBytes": 663006,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.1988,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.4,
     "ascentM": 382,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "La Plagne stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "c9019a2be33e68f10957c2d412bcf80eae8ccd877a38648760f62b1d2a0c92c9"
+      "bytes": 923,
+      "sha256": "a57ba29789ce0db7f0cb63a3648e5c81c10936b40457be6b122703d1153e7c41"
     },
     {
       "role": "safety",

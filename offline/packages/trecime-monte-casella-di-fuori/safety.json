@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-monte-casella-di-fuori",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 13.2,
     "ascentM": 832,
-    "highestPointM": 2043,
+    "highestPointM": 2059,
     "expectedDuration": "5 h 5 min",
     "difficulty": "Hard",
     "shadePercent": 55
@@ -94,7 +94,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

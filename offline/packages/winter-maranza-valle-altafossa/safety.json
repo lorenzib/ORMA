@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "winter-maranza-valle-altafossa",
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 10.2,
     "ascentM": 308,
-    "highestPointM": 1837,
+    "highestPointM": 1853,
     "expectedDuration": "3 h 20 min",
     "difficulty": "Moderate",
     "shadePercent": 35
@@ -59,7 +59,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-01",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

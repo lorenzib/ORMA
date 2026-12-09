@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bindesi-rifugio-maranza",
   "name": "Rifugio Maranza from the Rifugio Bindesi",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:53:35.357Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:49.398Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 475695,
+  "packageBytes": 475743,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01844,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.9,
     "ascentM": 470,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Maranza from the Rifugio Bindesi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 113262,
-      "sha256": "d265ef5f298f3157d5f700b68a1f9118ca14e08cfc4849222013d37e83f12318"
+      "sha256": "2949b4efcea6d12ff9d30b749d4b21f14a455208adfdd2f2d930a72797f5496e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Maranza from the Rifugio Bindesi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "caed402af44a0079d4c8a65e4d9d51f58053254a20ac6dd6619f4b4f47a495b2"
+      "bytes": 924,
+      "sha256": "279ee2d56d50b3e0948949a6f0936aa39a45c9ec617ab52c7192035831873044"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Maranza from the Rifugio Bindesi safety information",
       "url": "safety.json",
       "bytes": 1968,
-      "sha256": "30ec10b69a1bc4ce1ea791ed4a0ce3f8af6f5a055dd567b59a22f17e4798302c"
+      "sha256": "4e503fe617930bfc0357b12d4ba8dab87d39dbfa18de1ecacf42e3346fd2c858"
     }
   ]
 }

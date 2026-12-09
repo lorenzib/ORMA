@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alpbachtal-alpbacher-heimatweg",
   "name": "The Heimatweg loop round Alpbach",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:47:02.010Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:52:17.436Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 572411,
+  "packageBytes": 572459,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.39254,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.1,
     "ascentM": 200,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Heimatweg loop round Alpbach routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 139402,
-      "sha256": "29d659ceebd5aacd829e9b11d218017fd97fb4c3ca833d54f9bed2d965f36aaa"
+      "sha256": "5e7a50fa69fef9db7f9c84da33d71320c557802b6a8460d7b5619f958f96732d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Heimatweg loop round Alpbach stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "9c610a737a5d18fe4f9344f78cec988520ba55f04f265e9fc8de279e599a4a24"
+      "bytes": 937,
+      "sha256": "bfe6ab30d3c56468432fdbdac5f8ada3f7962b859f5502cb9d176667634fc948"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Heimatweg loop round Alpbach safety information",
       "url": "safety.json",
       "bytes": 1868,
-      "sha256": "7e6082fe8a58f4ac1db76705116a871d0ea142ce59bc1cf1e7405e445c5efe8a"
+      "sha256": "76470c98ecf6ece6fbde8741e68404368b648f9e179c1cdfdc8c4d35b5807eb0"
     }
   ]
 }

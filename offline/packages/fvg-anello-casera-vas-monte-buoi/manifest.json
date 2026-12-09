@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-anello-casera-vas-monte-buoi",
   "name": "Anello Casera Vas - Casera Monte Buoi",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.801Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:16.466Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 615045,
+  "packageBytes": 615094,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.57276,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.1,
     "ascentM": 659,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Anello Casera Vas - Casera Monte Buoi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "1b3061857b437d3f0e07d4f26324bc670d2334ab44b904f247e47d06c73ffce9"
+      "bytes": 949,
+      "sha256": "c2a97c85fc4c187908df7ca8c00c08c213d58faf2eab91a8acac988cc4bd5996"
     },
     {
       "role": "safety",

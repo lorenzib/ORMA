@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-tino-aime-gravere-losa-direct",
   "name": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:25:04.783Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:29.784Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 504923,
+  "packageBytes": 504972,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.11057,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.3,
     "ascentM": 380,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 132993,
-      "sha256": "b7a5818228cafd27aff714ffcf75a52069ee8ad268100e1939bb7941496ed634"
+      "sha256": "9048dc31e158158fa4de27d17b081f8ffbc08e4a944711e87323679e63f22e19"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "7ad387b28e2524c0a2c5eb99814f4583844ffe1d1fb4a26e126dcac3e8444ece"
+      "bytes": 940,
+      "sha256": "24ccaca794da6c2ec046171ebd705a747a24d3a184df8e9c25613344cc51abf4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A) safety information",
       "url": "safety.json",
       "bytes": 2592,
-      "sha256": "ccee1ef282083cf026823368c00c723f77f5671fbd4d52080343a53b15b8fc9a"
+      "sha256": "f434c5b2e3d22586b7777547961a288dc960723f3a2a5984640c32af528d93a9"
     }
   ]
 }

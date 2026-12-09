@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "dolomitiunesco-lavaze-malga-costa",
   "name": "Passo Lavazè to Malga Costa",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.716Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:47.353Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 449491,
+  "packageBytes": 449782,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.35116,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 81,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Lavazè to Malga Costa OSM offline map",
       "url": "map.svg",
-      "bytes": 227610,
-      "sha256": "30b9e2e773f0ab5a669fe35a6985ff1de0ed26f1f51919ed818302774b97a82d"
+      "bytes": 227803,
+      "sha256": "3ba34d2fc2de66c3b9d75abb4c8b8b315e572a59955b5797502d33df07fb3957"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Lavazè to Malga Costa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 78734,
-      "sha256": "4028fe5d5a2fa2f7e9a3bdbbb6494e9e32e6b90a130e1e32652928d7d49b207e"
+      "sha256": "eee897293f62c8bd64b7e2dc7ff253d47a936edef508d9e1a82b4082f9dd7e4a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Lavazè to Malga Costa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "2855390e841b274623a14387fb42fdd12e0aa97d9c895ed0643698a157c7854b"
+      "bytes": 994,
+      "sha256": "404e1616b93c355f15c9b0e6bd52bae81bd3bd5d2cf9880b68f7b5b6f9420512"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Lavazè to Malga Costa safety information",
       "url": "safety.json",
       "bytes": 2702,
-      "sha256": "038a2ff4ad8e68dadbf3b18da5030b80b2404f9d37f027bb7a3559250e020d0c"
+      "sha256": "9321650f057dabc5892dd75989596f2f7a58b810442dd35c2da5e029de9eb00c"
     }
   ]
 }

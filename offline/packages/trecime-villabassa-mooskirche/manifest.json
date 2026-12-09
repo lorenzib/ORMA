@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-villabassa-mooskirche",
   "name": "Niederdorf – Mooskirche",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.746Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:53.043Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 939690,
+  "packageBytes": 939979,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73449,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 2.5,
     "ascentM": 21,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Niederdorf – Mooskirche OSM offline map",
       "url": "map.svg",
-      "bytes": 586543,
-      "sha256": "af413731e27a075c6b2691ab81d98525652a3c1a751673016fd3c230ef2c8309"
+      "bytes": 586736,
+      "sha256": "9664e41d05e0e11c339f974e41c9406391ce892cd6a76610c142b74b738d7eae"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Niederdorf – Mooskirche routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 214867,
-      "sha256": "9aa72c90493a2f8afbef1c4182c73f2729e05379f072e7a475106ebc6963edf2"
+      "sha256": "85cfa9c6efd37cc48020b9fccc460dc14255fc919a9e33869fda6f8c40f47e68"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Niederdorf – Mooskirche stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "e89708d7b9e8a3343f3afdd776ec20088dab591f8f856632784619da39bd2097"
+      "bytes": 990,
+      "sha256": "32bdfe4b7771eca45147e081034022ef701da09a2a1961b63008d3c406461a87"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Niederdorf – Mooskirche safety information",
       "url": "safety.json",
       "bytes": 2998,
-      "sha256": "68016b9dbefd09fe82e759f037bda9b4cf2ba5cf297be5b61ff0a2c224d655bd"
+      "sha256": "bdf62618262e07939060d9d2a20f0a693214cd38a7fc45ad20c47a337efc9ccb"
     }
   ]
 }

@@ -140,7 +140,7 @@ function initHikeMode(map, trail, options){
   startBtn.type = 'button';
   startBtn.id = 'mapStartHikeBtn';
   startBtn.innerHTML = hikeButtonHtml(hikeLabel('hike.start', 'Record this walk'));
-  startBtn.style.cssText = 'position:absolute;top:10px;left:10px;z-index:6;padding:9px 18px;border-radius:14px;background:var(--ink);color:#fff;border:none;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);';
+  startBtn.style.cssText = 'position:absolute;top:10px;left:10px;z-index:6;padding:9px 18px;border-radius:14px;background:var(--forest,#3D5445);color:#fff;border:none;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);';
   container.appendChild(startBtn);
 
   const pauseBtn = document.createElement('button');

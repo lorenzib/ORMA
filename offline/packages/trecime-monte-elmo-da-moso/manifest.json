@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-monte-elmo-da-moso",
   "name": "Moos – Helm",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.705Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:10.342Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 596354,
+  "packageBytes": 596594,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68759,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.8,
     "ascentM": 1063,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Moos – Helm OSM offline map",
       "url": "map.svg",
-      "bytes": 274395,
-      "sha256": "2d87f53e901b458950909f5f21780a7fe46b8d1e7bab8e810906ca002d942597"
+      "bytes": 274588,
+      "sha256": "0cd3c95b133f7673f32d254e1352f4c0c938858384ab1afc92f2a9488c8d8171"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Moos – Helm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 139467,
-      "sha256": "35f4eb68efaf8b868168b8f932a0abb815541a33f8957af8e08075d7ebbc68cd"
+      "sha256": "92cf36f31f2f7df997c03d4f2c89fdc040bc9e7eb53676e819f41c943e337dd9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Moos – Helm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "624ce2995f7db8de0f9d9281324621111f316de3f34a2f2b40b3133f142d8a9e"
+      "bytes": 938,
+      "sha256": "05c26def037cb3895a1ba396cf10b92cacfe68526f6bf763647e9ac0959a2bd5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Moos – Helm safety information",
       "url": "safety.json",
       "bytes": 2078,
-      "sha256": "62050830170cff2093ae4061d2a511c278d2df08e05418a2f2ef95ea22401935"
+      "sha256": "1ee003082116df0f6399e57d037ff7ff49ff0b01c6df9a3d8c6b22142148a80f"
     }
   ]
 }

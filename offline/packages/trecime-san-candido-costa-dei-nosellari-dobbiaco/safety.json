@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-san-candido-costa-dei-nosellari-dobbiaco",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 4.8,
     "ascentM": 161,
-    "highestPointM": 1372,
+    "highestPointM": 1399,
     "expectedDuration": "1 h 50 min",
     "difficulty": "Moderate",
     "shadePercent": 15
@@ -81,7 +81,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

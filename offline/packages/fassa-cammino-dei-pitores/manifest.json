@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-cammino-dei-pitores",
   "name": "Il cammino dei pitores",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.841Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:42.124Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 494586,
+  "packageBytes": 494928,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45234,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 7.6,
     "ascentM": 248,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il cammino dei pitores OSM offline map",
       "url": "map.svg",
-      "bytes": 223937,
-      "sha256": "989595ab1ff9d092c82bd84ae5d57a324faca9153a7b73ad70765a4e1c61517d"
+      "bytes": 224130,
+      "sha256": "a2762738ff4dabb1e1a097e27fafc9745bb0891d780689ab59593c6ff1d9f460"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il cammino dei pitores routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 119695,
-      "sha256": "188c839accec5da336047743847a5cf8e4263cd70d9db7c5a3debff40f93973b"
+      "sha256": "ed712f0f2f75e66134209a107603cf689e87ad62b30f83293f9b5d719cb94223"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il cammino dei pitores stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "2b7e7cae2bfaa3540d312c8730a7dd2819b459d8acfe182aa9346bdf7f3da8b2"
+      "bytes": 989,
+      "sha256": "2d7bf5b972ff4a7f9ab7a0f3dbfd4600d90de55db31ce7863b7d57955697c26c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il cammino dei pitores safety information",
       "url": "safety.json",
       "bytes": 3407,
-      "sha256": "34620f7144ded29acada5ddb86a21887e4e29976ef58519b67445bdec9608437"
+      "sha256": "99116664d0b630b56ecb33974a8429a766929421938f5b893e01db1a74b63aef"
     }
   ]
 }

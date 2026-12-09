@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia",
   "name": "Altfasstal to the Wieserhütte",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.634Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:29.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1063903,
+  "packageBytes": 1064145,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.82112,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5,
     "ascentM": 253,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Altfasstal to the Wieserhütte OSM offline map",
       "url": "map.svg",
-      "bytes": 574548,
-      "sha256": "72b00d6632d83d186c2b4af9ee2ac62fe6c772c1eefb8b86ebf766b07f092a8a"
+      "bytes": 574741,
+      "sha256": "9eff14e62e357033bf5e9454d72cc34daf047985f69b1e57d82406288e27b8c5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Altfasstal to the Wieserhütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 344670,
-      "sha256": "d4147beb98afed6a71ccc56d0623e1cec2223c4b4e5659cf5bc89fb12d6b21b7"
+      "sha256": "934b95ca6b7a4e3f132de01a389fb1a5113408c8565876f4b15c760a91fce379"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Altfasstal to the Wieserhütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "923dca390880fc6f5fb8b15a2de22de038c7d50b37a1603267933c2b65fc38ce"
+      "bytes": 923,
+      "sha256": "ed0e6cd8a63b9475c749f8f03ac033f83d83fd56ea71d3a4ef0ab88b282c07f2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Altfasstal to the Wieserhütte safety information",
       "url": "safety.json",
       "bytes": 2605,
-      "sha256": "8d2f3972a03bc3e7f532588bd6f5edb63aa84cdf373012de1ad0dadd33796239"
+      "sha256": "c280e025c076c7de528735b977771d718ffe4221321dc5b2dd13591b66f92c29"
     }
   ]
 }

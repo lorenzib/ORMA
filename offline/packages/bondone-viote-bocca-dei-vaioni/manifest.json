@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bondone-viote-bocca-dei-vaioni",
   "name": "Bocca dei Vaioni from the Viote del Bondone",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T11:33:04.527Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:39.503Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 599995,
+  "packageBytes": 600456,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.00377,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 954,
-    "edgeCount": 959,
+    "nodeCount": 961,
+    "edgeCount": 966,
     "trailNodeCount": 65,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.4,
     "ascentM": 185,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bocca dei Vaioni from the Viote del Bondone OSM offline map",
       "url": "map.svg",
-      "bytes": 422551,
-      "sha256": "6215bb262a2ceb277c3ee8602146f43b17a2d201a4b02055e38bdb373d155fe9"
+      "bytes": 422649,
+      "sha256": "2b5fe579fb5bf851c4e30726b5ab65c0e92a98af31f02aa36231b67024fd5711"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Bocca dei Vaioni from the Viote del Bondone routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 44285,
-      "sha256": "7429dcd8f8fdc8b473d9c7cbf11ae66528a40446e7c7a9cdc23c72ac29a2c7f9"
+      "bytes": 44599,
+      "sha256": "708bb20befb746bac0b10890409ac51e643e7d0aac93660705b1fd8a2e8840d9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bocca dei Vaioni from the Viote del Bondone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 845,
-      "sha256": "d1fa7f91cfb5053b2a5576eff7d2b7f5f704a66ac29e4103017184b458f3eade"
+      "bytes": 894,
+      "sha256": "c8f5ce8056f892b264a986061ccf14c27cb064f823ee7a901dff71f54673dbb3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bocca dei Vaioni from the Viote del Bondone safety information",
       "url": "safety.json",
       "bytes": 2372,
-      "sha256": "f6c2865486124ce8324dc563fe4eb79427b3c4a2781346d8ebb16e9d0882aa25"
+      "sha256": "fc6e94309f59ec104a9f59076dce316bd0acbbe10d44076b461be6cd3e34b9e2"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-eupilio-tra-segrino-e-cornizzolo",
   "name": "Eupilio and the Madonna della Neve",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.039Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:59.602Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 654321,
+  "packageBytes": 654656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81386,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.3,
     "ascentM": 397,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Eupilio and the Madonna della Neve OSM offline map",
       "url": "map.svg",
-      "bytes": 359202,
-      "sha256": "168000afa5224080549a332071c52ca23272430f25895a97bc51b7f3c61bd863"
+      "bytes": 359395,
+      "sha256": "04fadf954442a770d2bc1195e7264cd6e06936547381f925735093011741e782"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Eupilio and the Madonna della Neve routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 140596,
-      "sha256": "2dc943ac953cf1cf2304dc84f3e68bb06d7c6631788f7abd78c74014f72f3900"
+      "sha256": "a89fa4fd341e6b3feb31865c6deee93679036c51267902e136fda2704c21141c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Eupilio and the Madonna della Neve stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "c348dacc3757cbe276a5ca9abb147cc37f040bacc5452294c6aa4227a5e448b6"
+      "bytes": 981,
+      "sha256": "1102e5d92ec2a65c7247045aa501c6b6ce2201c83c6b6f48b4da5c31ee949d7c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Eupilio and the Madonna della Neve safety information",
       "url": "safety.json",
       "bytes": 2412,
-      "sha256": "49175e6fc7fafa6e1acafaf3f48151b5f25f5de47f306a14e432f704990998fa"
+      "sha256": "95a7fd6f0ad13a62c5261c863bd8f3f5c5aabd11dfe752575faaf932a723a137"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-cascata-di-cavalese-salanzada",
   "name": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T14:12:30.276Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:45.951Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 817866,
+  "packageBytes": 817913,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25552,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.9,
     "ascentM": 276,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142956,
-      "sha256": "6e307b606f3151fb1c77e6f996137a942a1f700eefdfc9a3e682987ee854700f"
+      "sha256": "7effcfb2e82f1266d787e5b28d8bb06cd1f345a82c4b0e74020cbbb405e86dff"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "ad0f301bca02f9c10b8d0fd43c3da5ca9a1beae7d387cb5589ac9b2ba3a827b8"
+      "bytes": 940,
+      "sha256": "d2e4d2541adfd3722c86895a42027d3987a7199a9262edc871ad72af90084bfb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada safety information",
       "url": "safety.json",
       "bytes": 3197,
-      "sha256": "460a57cbee1a9990113b86e00bace35d8acd57628e9fdbe6f12f99fbed3ea21c"
+      "sha256": "aad3a5cffedf2a7dd35c543dd0da3b1ca4aa8bc2d5fa8926b24f2ad4737342ed"
     }
   ]
 }

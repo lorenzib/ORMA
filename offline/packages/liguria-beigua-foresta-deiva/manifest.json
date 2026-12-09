@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beigua-foresta-deiva",
   "name": "The Foresta della Deiva loop",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T11:02:16.555Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:01.373Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 669272,
+  "packageBytes": 669369,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.45137,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 12,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Foresta della Deiva loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219557,
-      "sha256": "62c0cd13690c6dc611000ca96148667be38147e4ea5a8d415fe8a40716a853e7"
+      "sha256": "7976ea9a50991369875da277d6ee314d46dcaa5083e48b89a74ee06c080e25e6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Foresta della Deiva loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 878,
-      "sha256": "452df63910031e719ebfe4e84f10ef26f0db2d7a038a51f9558f94843232b228"
+      "bytes": 975,
+      "sha256": "691f98fe3292735f3da66e614afaec84e9e1b08aeefe48cd45dda675f1dcedff"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Foresta della Deiva loop safety information",
       "url": "safety.json",
       "bytes": 2081,
-      "sha256": "9c417e0b75b4dbf9cf7aab46be4bb817f9f790412e97c5e80372ea4939c81ef4"
+      "sha256": "67401631435ad5373049b15caab21b7f2ee99ee9ff592ae652500a4e7e5c30c0"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12173549",
   "name": "Mühlenweg",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.192Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:30.235Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 667771,
+  "packageBytes": 668062,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.82624,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 15,
     "distanceKm": 4.2,
     "ascentM": 235,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Mühlenweg OSM offline map",
       "url": "map.svg",
-      "bytes": 383250,
-      "sha256": "01d43370c2f905e925a105243bb85bc1e8be40c9092c87373c3dbecae5c2d048"
+      "bytes": 383443,
+      "sha256": "1f2f409f9d1cec2048ce1e6757dee4ab7bca5f36252f98610d63adb2bdd41005"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Mühlenweg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 154745,
-      "sha256": "eb04e971428b2185da16e3609f268701c05e5c71ab252c12bb254f19027acae8"
+      "sha256": "d53fccbf980e9fe17e2bc2ad3cc631e29f5bdaa83edcba40c0b7be42aec11b34"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Mühlenweg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 780,
-      "sha256": "e9a737c931a77011209b0aef1fe004afd09a09bc40fec310bc30d0693ec191bc"
+      "bytes": 878,
+      "sha256": "334cca5ee8420025b3f76acde2cc9ecdcb353b75bc39e19e3df253b99f59a79f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Mühlenweg safety information",
       "url": "safety.json",
       "bytes": 2352,
-      "sha256": "95c5970ace4e4bb4d779696633ed4a8f95db58f46ab0dfb6369ec74125ce6170"
+      "sha256": "4f2365733ae5772843dc6794e18b0979409eb53903fc16ae2ccfdc2535553542"
     }
   ]
 }

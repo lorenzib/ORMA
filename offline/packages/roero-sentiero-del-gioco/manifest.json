@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "roero-sentiero-del-gioco",
   "name": "Sentiero del Gioco, Santo Stefano Roero",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T17:43:09.412Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:37.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 338621,
+  "packageBytes": 338763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.7854,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.1,
     "ascentM": 149,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Sentiero del Gioco, Santo Stefano Roero routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 58254,
-      "sha256": "0be3db0a030c0ef68cf4c56b6e55955bcdcfeef9f2e592b82cb77f3d37911d97"
+      "sha256": "64c92c178df4b63056fc8e78d050ddccf60866bfe1b7ca51f358504af32867e6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero del Gioco, Santo Stefano Roero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "7e1c86b70617f906e251003ed8fb6354166104b24daab8efa6f9dc154fd983c1"
+      "bytes": 967,
+      "sha256": "9a7a534706d31636e57eae9c42b4c2048bc4f0f46de8172d82b640a008a36deb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero del Gioco, Santo Stefano Roero safety information",
       "url": "safety.json",
       "bytes": 2182,
-      "sha256": "db97393cef749b6172cd8d6758590abb951a32ffbdb8f29187548a035f9edfa4"
+      "sha256": "166ec1af82e1ed697751487566dbb53d9aab3b6ab4f5dc89642fc47baf19fcaa"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-passeggiata-valdaora-monguelfo",
   "name": "Olang to Welsberg by the reservoir",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.996Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:20.256Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1165729,
+  "packageBytes": 1165818,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.74369,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.1,
     "ascentM": 34,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Olang to Welsberg by the reservoir OSM offline map",
       "url": "map.svg",
-      "bytes": 610805,
-      "sha256": "4e641eece246e036bc018d2d0e50de732ad271a6dc507315fe0d68a7cebf0ac1"
+      "bytes": 610794,
+      "sha256": "f7fed6d6f3974421c440ea388be47a8fb993209a852f23400da25320d049d33d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Olang to Welsberg by the reservoir routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 407129,
-      "sha256": "41d0100c3e9a436be46d73e85add3a4bd36718161736d73c4167915944298c65"
+      "sha256": "1709929c409d73a158bae56e49896c54355c92f56b508482f7ac242f8b1eb7dc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Olang to Welsberg by the reservoir stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "d5134fd8bb1dab87a559f813879d5a5a54b2a3e2b77b2c71bfaf57da9fc275a8"
+      "bytes": 1003,
+      "sha256": "bd8104c881a70e9b20e915a574177bd996443fac76e3a1291281d1c343a8ec43"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Olang to Welsberg by the reservoir safety information",
       "url": "safety.json",
       "bytes": 2461,
-      "sha256": "2c9d17f74b9b15ff5db85ed81fccb5bad4b0d59a7a48818fdee727f42daefe38"
+      "sha256": "b22909f598fdd4d23b8a417504de846f39e79591a05fc0f0da0cc067ebe16eeb"
     }
   ]
 }

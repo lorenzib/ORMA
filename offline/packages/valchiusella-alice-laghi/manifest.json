@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valchiusella-alice-laghi",
   "name": "Alice and Meugliano Lakes, Val di Chy",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T10:19:45.374Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:00.890Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 551972,
+  "packageBytes": 552072,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.45732,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.7,
     "ascentM": 229,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Alice and Meugliano Lakes, Val di Chy routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 165694,
-      "sha256": "f9526d7d32dca19feafb84335551dc993020a5d800c315cedf58b4781bab03f6"
+      "sha256": "32a762ed050be15a6fec14883f55adb2f85512392c8676ac7db1f2935099eac4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alice and Meugliano Lakes, Val di Chy stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 867,
-      "sha256": "aaf8d677913ca251dba9307cf6be8f7b55eafc36c747bd3fb1df40d952429647"
+      "bytes": 967,
+      "sha256": "ca1776ace960cb6b481e86a6f0c05d646657640d0ecaee7804ef41000c18c26b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alice and Meugliano Lakes, Val di Chy safety information",
       "url": "safety.json",
       "bytes": 2338,
-      "sha256": "8ec6560b5d30aa4a05aabb6bf26d6ed84c3e53c94529dc666a81eb27d6fc629f"
+      "sha256": "f5645a4509c7603a8dfc0aa14fce63122a6be28c4e75d315c2a91576d017027f"
     }
   ]
 }

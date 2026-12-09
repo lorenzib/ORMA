@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "rendena-ciclabile-javre-dare-vigo-pelugo",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.2,
     "ascentM": 79,
-    "highestPointM": 620,
+    "highestPointM": 626,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 23
@@ -67,7 +67,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-kulturweg-koednitz",
   "name": "Ködnitz culture walk, Kals",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.401Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:13.019Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 337021,
+  "packageBytes": 336972,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.99673,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 13,
     "distanceKm": 1.8,
     "ascentM": 34,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Ködnitz culture walk, Kals stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 841,
-      "sha256": "aeb5249c04a41f5df43da76e2f34ff2906bbd0278818ccfc9c8200d433d10fbe"
+      "bytes": 792,
+      "sha256": "90d2e4e6c045bce4aff8700fe46d484ea7ddc23eec5647935fd7c42280a178b1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ködnitz culture walk, Kals safety information",
       "url": "safety.json",
       "bytes": 1833,
-      "sha256": "41c9769692bb2e2350ab5c5cdebe91ec609bd276d69b4e49c81d6103da4d556c"
+      "sha256": "a4e05a229c17433d60ab0e4e46025eaff812f6d9ae3487cc3d81d1233e598056"
     }
   ]
 }

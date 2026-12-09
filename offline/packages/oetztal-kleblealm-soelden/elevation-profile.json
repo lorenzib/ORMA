@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-kleblealm-soelden",
+  "distanceKm": 10.6,
+  "ascentM": 641,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1353
+    },
+    {
+      "km": 0.3,
+      "elev": 1350
+    },
+    {
+      "km": 0.8,
+      "elev": 1438
+    },
+    {
+      "km": 1.6,
+      "elev": 1583
+    },
+    {
+      "km": 2.4,
+      "elev": 1679
+    },
+    {
+      "km": 3.2,
+      "elev": 1765
+    },
+    {
+      "km": 3.9,
+      "elev": 1913
+    },
+    {
+      "km": 4.7,
+      "elev": 1969
+    },
+    {
+      "km": 4.9,
+      "elev": 1995
+    },
+    {
+      "km": 5.5,
+      "elev": 1984
+    },
+    {
+      "km": 6.3,
+      "elev": 1919
+    },
+    {
+      "km": 7.2,
+      "elev": 1800
+    },
+    {
+      "km": 8,
+      "elev": 1703
+    },
+    {
+      "km": 8.8,
+      "elev": 1586
+    },
+    {
+      "km": 9.6,
+      "elev": 1430
+    },
+    {
+      "km": 10.4,
+      "elev": 1350
+    },
+    {
+      "km": 10.6,
+      "elev": 1353
+    }
+  ]
+}

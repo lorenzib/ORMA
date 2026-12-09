@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-lac-de-gers-from-samoens",
   "name": "Lac de Gers from the Pont de Lédédian",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T15:30:53.042Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:07.569Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 603919,
+  "packageBytes": 604014,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02491,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 12.2,
     "ascentM": 467,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lac de Gers from the Pont de Lédédian routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 87871,
-      "sha256": "2e0383e73132edd610648fcc21676e8965fa63bc73f8401ea032ad98d1c1d6e9"
+      "sha256": "e8ab203fe9209ba7c0d8a906a8e76d51e542afb1171e107a08d0adebc4ef53ed"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lac de Gers from the Pont de Lédédian stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 908,
-      "sha256": "aa68ac66b98f0bbd971a88dc14c6da84de466843d083173f0e24f0aeaac4f90c"
+      "bytes": 1003,
+      "sha256": "48802588187ee05ceafc094e8a3c64e8edd44dc64c9665b5e37ffad83fc64c22"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac de Gers from the Pont de Lédédian safety information",
       "url": "safety.json",
       "bytes": 2532,
-      "sha256": "275050d9706e67741e14bc60f8590744448de44ec1635de397139f813438c404"
+      "sha256": "7596851c76375a6e55a7a33e0014bae34c468b8f8d6de249882de87cd08af8b1"
     }
   ]
 }

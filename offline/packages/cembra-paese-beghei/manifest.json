@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-paese-beghei",
   "name": "Il paese dei “Beghei”",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.676Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:46.391Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 553954,
+  "packageBytes": 554153,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16628,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 200,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il paese dei “Beghei” OSM offline map",
       "url": "map.svg",
-      "bytes": 342724,
-      "sha256": "7969bdbd0b95175f06466aefd6b7979f8a5350905a476c02ad596b4e291a5a11"
+      "bytes": 342875,
+      "sha256": "b0b20f95d2bdaaf8f75b03c34974faf90875bef5f28f1ad054e7ddb36843e401"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il paese dei “Beghei” routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76554,
-      "sha256": "2112b428451070efc2fa9a9c9b315ac8667a34c81e36b2f07ed2cd5d757b91e4"
+      "sha256": "75b507b81c5177bcb39b6848353ff2bccaef50604dcc0ee5e9456659e8444652"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il paese dei “Beghei” stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 864,
-      "sha256": "d2b0712b06f7989604c53b7642c7aff189a9c4af6903fb3e0b43f9997eadf8c3"
+      "bytes": 912,
+      "sha256": "16968c258f8a96e10931ca2014ee45429c9aca3ba4ef08feb20530909bda4995"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il paese dei “Beghei” safety information",
       "url": "safety.json",
       "bytes": 2015,
-      "sha256": "3c839fdf545d96492f9d8d52e29637d12ab45c0a1c4dd5f8e37032b29522d82b"
+      "sha256": "a2b2526f1c416b28d62179fca2147241067e5cca7ff0ffbb0d6da83d4edad2bf"
     }
   ]
 }

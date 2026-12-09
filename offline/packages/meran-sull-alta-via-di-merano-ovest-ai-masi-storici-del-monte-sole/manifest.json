@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole",
   "name": "Meraner Höhenweg west and the Sonnenberg farms, Partschins",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.104Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:32.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 760200,
+  "packageBytes": 760513,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67041,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 221,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Meraner Höhenweg west and the Sonnenberg farms, Partschins OSM offline map",
       "url": "map.svg",
-      "bytes": 418170,
-      "sha256": "b87a0e296db49b3fe19775a4aff0cc570d5d9675cda88005215d4bed24af1165"
+      "bytes": 418434,
+      "sha256": "df0c8c9bf6701666ef93ff9143e3110e6fa3c885da1ee5e72b4ab3958c7989c5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Meraner Höhenweg west and the Sonnenberg farms, Partschins routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 188176,
-      "sha256": "ffdcb776bb9069f1d4f8ec00aee0b18b04d8804db55d1d190b5646f29e965b21"
+      "sha256": "984f5483ed819549557a443f1d5bf00d1bda9369cdfcdab1c2dfb6113dd2c7a6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Meraner Höhenweg west and the Sonnenberg farms, Partschins stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 927,
-      "sha256": "35b3d8fa0f8e4d11aa1aef248636ea5863c5d628b39376d453581f47a8e82a24"
+      "bytes": 976,
+      "sha256": "ca9a9f8755a142854e3cd50db04b104d80f2883280b5953b4324e23481c3c8bb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Meraner Höhenweg west and the Sonnenberg farms, Partschins safety information",
       "url": "safety.json",
       "bytes": 2467,
-      "sha256": "271c78afed6ecb43778500cd940c8d1bc048d6e718aa73ec5ada3432ada23722"
+      "sha256": "794d74f98c3a75c217d0cc8ae44fa6712cb68ed148223109de869607911b1ab5"
     }
   ]
 }

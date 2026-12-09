@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-rundwanderung-schloss-weissenstein",
   "name": "Schloss Weißenstein loop, Matrei",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:33.624Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:12.858Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 794432,
+  "packageBytes": 794529,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.99747,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.2,
     "ascentM": 88,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Schloss Weißenstein loop, Matrei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "d967573739f207852d0a088f09bf3977c35e5a02c89e8f2ff76c9f816119162c"
+      "bytes": 995,
+      "sha256": "143205321e73f27f9a205532dd6130e7c13bb9e4040bd57efdc0bd5a1c967bb8"
     },
     {
       "role": "safety",

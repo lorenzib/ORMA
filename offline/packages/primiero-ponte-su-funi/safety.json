@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "primiero-ponte-su-funi",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.2,
     "ascentM": 240,
-    "highestPointM": 928,
+    "highestPointM": 929,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 48
@@ -68,7 +68,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

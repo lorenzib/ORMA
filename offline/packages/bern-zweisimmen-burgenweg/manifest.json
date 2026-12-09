@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-zweisimmen-burgenweg",
   "name": "Zweisimmen castles trail",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:48:03.484Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:18.732Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1581443,
+  "packageBytes": 1581539,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.54965,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.3,
     "ascentM": 200,
     "source": "ORMA route profile",
@@ -217,23 +217,23 @@
       "label": "Zweisimmen castles trail routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 372507,
-      "sha256": "6ff374eb09f3afa8a28521fa167e8c12fac9e2a1d00076ef5d5554f6fcc49c78"
+      "sha256": "5fd717e704f7bc44cd95c5ac8d6276cf58291aaa32767e0f6559965b8f5ef4e3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Zweisimmen castles trail stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "dfe5c8f96f606c21be2b8990d8835d271a328aa43dea85c7654218ea0b52a353"
+      "bytes": 969,
+      "sha256": "9b52d1674872144ea35ed4d9dbd1b6c6dbdc7a6788af3dbcd8d5dd288c899cec"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Zweisimmen castles trail safety information",
       "url": "safety.json",
-      "bytes": 2533,
-      "sha256": "3af5b0c099218bf1b1f7b805732de728490cdda344bca60e162f8a85bed3ba97"
+      "bytes": 2534,
+      "sha256": "b36638dca0a4ef116e7e4a7932335b57bd618668815d2897c0d25a478bb2bc9c"
     }
   ]
 }

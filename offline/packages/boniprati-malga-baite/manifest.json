@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "boniprati-malga-baite",
   "name": "Boniprati and Malga Baite loop",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:51:55.156Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:38.433Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 224640,
+  "packageBytes": 224738,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93187,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.8,
     "ascentM": 293,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Boniprati and Malga Baite loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 28708,
-      "sha256": "b9ecb7ee8eb761ce5a85210136080275b028da30abadaec7ee8bbe12a1012bfe"
+      "sha256": "91154fe31fea2c58e794f846e9d623eca89b13737b81b5422c7db4fd45cd1728"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Boniprati and Malga Baite loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "9f2df9c20926d85e07c806c46f023ed8867cc6a0c6fead7e96c0a730be468b43"
+      "bytes": 983,
+      "sha256": "0cabfe4de12ad6d5cf1e425e054afdec890ee56d9d5f6096121c00d5d62e83c0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Boniprati and Malga Baite loop safety information",
       "url": "safety.json",
       "bytes": 3151,
-      "sha256": "e23691a82a7c0f7529131b248a4f8b2bb0598bf1d87eb8b0b8283d52c4d2770a"
+      "sha256": "d3a2a48b4315f4248f4f26f96f5a22a929dc96761fa4c5d3192ed6ebc3a6a597"
     }
   ]
 }

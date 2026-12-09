@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-laval-drayeres",
   "name": "Laval to the Refuge des Drayères",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T10:58:48.243Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:03.142Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 477855,
+  "packageBytes": 467713,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.05578,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3944,
-    "edgeCount": 3956,
+    "nodeCount": 3721,
+    "edgeCount": 3733,
     "trailNodeCount": 599,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.1,
     "ascentM": 171,
     "source": "ORMA route profile",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Laval to the Refuge des Drayères routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 181812,
-      "sha256": "01dd648008ca4358cb78337f6e3219680fa2b32c4e1b1eb6b7622f97dcc90041"
+      "bytes": 171621,
+      "sha256": "44920ae2b43953ef708335c2addb5536699441f7663e9ec3279c6b9aab3fc8bc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Laval to the Refuge des Drayères stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "61efd28109038d9434f72d6404c1b5b85fbd2dd4bd3d60bf24f5c4edb49b7e8a"
+      "bytes": 940,
+      "sha256": "c749d498f0799f69ec973bc20c9f5d6162ace9437d42b54e3bf9847f8b4500f1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Laval to the Refuge des Drayères safety information",
       "url": "safety.json",
       "bytes": 2170,
-      "sha256": "306ec13bd8bc78b6777adb7c908aa51c7f6b7a0c8b3e74484c3812777a73c8d4"
+      "sha256": "a45b923285fe334bed204cda012e0b47524aa647f8a6b62011669ae4062155a0"
     }
   ]
 }

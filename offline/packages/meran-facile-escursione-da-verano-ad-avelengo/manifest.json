@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-facile-escursione-da-verano-ad-avelengo",
   "name": "Vöran to Hafling past the Bruggen pond",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.084Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:31.082Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1035339,
+  "packageBytes": 1035630,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.60452,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 135,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Vöran to Hafling past the Bruggen pond OSM offline map",
       "url": "map.svg",
-      "bytes": 613668,
-      "sha256": "2f4fced6cf8a78db22e2df76be77443e4f2470eb321f5fde5262bd647d246ab3"
+      "bytes": 613861,
+      "sha256": "039be55f3f3100cfc01968313b825e31e673ded44cd1b8486942c7629c50339b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Vöran to Hafling past the Bruggen pond routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 278478,
-      "sha256": "20ce6722defbfdd7135c01e1cb724bff33fc00426966b2b069f705eef7490cf0"
+      "sha256": "03afd07a8850055f5b848bbcba87434041453c287a59dbd24e7624dbd90d2122"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Vöran to Hafling past the Bruggen pond stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 860,
-      "sha256": "911338b12779d562e3e20f17931e35469ef335fc8f1ab458f0907696ff9e3cc9"
+      "bytes": 958,
+      "sha256": "ad1012ab92b95687bcd812406728f6f41b046477433c9a013e0ee14d21883d6e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Vöran to Hafling past the Bruggen pond safety information",
       "url": "safety.json",
       "bytes": 2345,
-      "sha256": "d3aad4382e35806fd2a13f9f4d67cc101c15a9c2c266f6f6eccc8640c6a18f34"
+      "sha256": "458d9082a4d0408b73707801c7e5ec8e343523be2fe611989214c900bb16a57a"
     }
   ]
 }

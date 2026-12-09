@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-strada-lombarda",
   "name": "Strada Lombarda",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.602Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:00.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 717589,
+  "packageBytes": 715774,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76165,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 5110,
-    "edgeCount": 5122,
+    "nodeCount": 5076,
+    "edgeCount": 5088,
     "trailNodeCount": 253,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.3,
     "ascentM": 155,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Strada Lombarda OSM offline map",
       "url": "map.svg",
-      "bytes": 337466,
-      "sha256": "f1b894b8d32bfd2d173292f8b839653f79c1399bd8212837ab573c29120288ec"
+      "bytes": 337122,
+      "sha256": "4026e5cf3b5e9cf6a8683254ba1676bc1d7c55555e37e30c307e2d696ec8791c"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Strada Lombarda routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 240162,
-      "sha256": "831b388afdebe55e734c5a34559902fc2f45fd7432d705075f4f77f5c1ff330a"
+      "bytes": 238593,
+      "sha256": "961ece61c03abfe60bf6b3d0c6544cc60c4db2bc97ee96dc01d977ff425c707c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Strada Lombarda stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 832,
-      "sha256": "e2ce7dfc6b1af5b0e3fc35dd703d668c0f0f8530d9687331973ffbe59d5e4a95"
+      "bytes": 930,
+      "sha256": "097a5f1fee780ff14983153aa7d34d15fd1563b32df3f1cb1666349df5685c74"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Strada Lombarda safety information",
       "url": "safety.json",
       "bytes": 2463,
-      "sha256": "314aa73c5f9666220c1d09acc5a63eed87487c081b883b9ebefa8e6686e78285"
+      "sha256": "6f9783d4c911601c0265f6f55dccba25a1e166ee581fe5e3d04b4e55c64a3751"
     }
   ]
 }

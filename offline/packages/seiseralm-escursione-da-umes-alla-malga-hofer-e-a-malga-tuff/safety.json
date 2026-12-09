@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "seiseralm-escursione-da-umes-alla-malga-hofer-e-a-malga-tuff",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.3,
     "ascentM": 476,
-    "highestPointM": 1341,
+    "highestPointM": 1356,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
     "shadePercent": 68
@@ -59,7 +59,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

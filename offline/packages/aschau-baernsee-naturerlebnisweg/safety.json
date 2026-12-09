@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "aschau-baernsee-naturerlebnisweg",
-  "generatedAt": "2026-12-06T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.8,
     "ascentM": 1,
-    "highestPointM": 610,
+    "highestPointM": 613,
     "expectedDuration": "40 min",
     "difficulty": "Easy",
     "shadePercent": 50
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-06",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

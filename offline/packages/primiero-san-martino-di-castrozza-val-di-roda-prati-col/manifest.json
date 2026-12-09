@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-san-martino-di-castrozza-val-di-roda-prati-col",
   "name": "San Martino di Castrozza - Val di Roda - Prati Col",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.558Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:38.885Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 659352,
+  "packageBytes": 659643,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.24584,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 154,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Martino di Castrozza - Val di Roda - Prati Col OSM offline map",
       "url": "map.svg",
-      "bytes": 416567,
-      "sha256": "36c28ab6b41f8683f71a00acf78db47b8d9131e054700d7196c501b5a8223553"
+      "bytes": 416760,
+      "sha256": "e67544d2c1064b78f50a9bc4197e630d186910dcc40499026d81ee17d5fbedde"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Martino di Castrozza - Val di Roda - Prati Col routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91518,
-      "sha256": "35071b05a871ad714c864f7f1045ab407679ea064039539aeebb3a25b90032aa"
+      "sha256": "b6605562ad336e4d64b884812130e079212d410d93ad7c89942da2ba52cc9760"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Martino di Castrozza - Val di Roda - Prati Col stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 919,
-      "sha256": "2ff8b3bea575ff37b4fdf551152997a9ee4a11a82828c09096d6b6dcc02d9795"
+      "bytes": 1017,
+      "sha256": "c78b004f3e902aaead58bf36ea8914f490f0acbd74deb26853dd57215dd4a521"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Martino di Castrozza - Val di Roda - Prati Col safety information",
       "url": "safety.json",
       "bytes": 2217,
-      "sha256": "b6c5f8d3cc974cb038ccfffc4d4e3f53fc984fbf5df8d83cb75ca3b803be3a03"
+      "sha256": "bb8a10e2fc92bd91749ca32fe87088f808e48d2551fc160625a63b43792eba51"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-rifugio-stavel-denza",
   "name": "Rifugio Stavel – Francesco Denza",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.801Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.284Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 362942,
+  "packageBytes": 363235,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.23979,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.4,
     "ascentM": 594,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Stavel – Francesco Denza OSM offline map",
       "url": "map.svg",
-      "bytes": 136893,
-      "sha256": "06d8a7b86435b7918ab354438e2381128a2e4c043c72423014d2aa618e35e4c1"
+      "bytes": 137086,
+      "sha256": "1d0d31b1fb10ae8b4931459f49b553bad6902f0075f15d39d9deae450fd50763"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rifugio Stavel – Francesco Denza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 46970,
-      "sha256": "75f278f3615b8497414bbd0fcbf942813e54fdc30abe02467023b9e594e9b034"
+      "sha256": "d594a155da1154f6e9f62e33da1d6c376fd9c3aebdd26aea2f57edfa3e6aa06e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Stavel – Francesco Denza stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "9e0578bca3002933a4b8f0e04459fd8eaaee6739da8954770a666c13c1470b34"
+      "bytes": 994,
+      "sha256": "15b3cd2c3cb10fefd123039792143275c134715d1e8d8cc68baf5668db78ce58"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Stavel – Francesco Denza safety information",
       "url": "safety.json",
       "bytes": 1892,
-      "sha256": "faa3fbff453f6e1a8fd1ee32a35f033f861b25f58fabba12b161d8d3c3589614"
+      "sha256": "f80b48992d87e293378023d90d5ff53430bb7815d140ba501d80071bcbe6a3c5"
     }
   ]
 }

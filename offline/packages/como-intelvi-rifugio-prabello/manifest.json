@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "como-intelvi-rifugio-prabello",
   "name": "Rifugio Prabello on the Swiss border",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T16:44:54.852Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:09.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1237910,
+  "packageBytes": 1238069,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90948,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.5,
     "ascentM": 340,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Prabello on the Swiss border OSM offline map",
       "url": "map.svg",
-      "bytes": 1013759,
-      "sha256": "6b5d7c87fa5322f984fcc84e9ad333803de0d5d2146b687e656174867caecee1"
+      "bytes": 1013775,
+      "sha256": "ab3cc418c789f16e83f07d860a7e0326b5cbf89e1a489966019a98665e2f324c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rifugio Prabello on the Swiss border routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 79350,
-      "sha256": "81a367d669b9acc66a090798ea606726c25f384793352b2ce47a5dda73b7fbe3"
+      "sha256": "27b64f20c93ebe9ffdb9028e3cc5f6bac9a5a148bfad8024b115b3e2ee4ad39a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Prabello on the Swiss border stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 841,
-      "sha256": "e3a33cc65515549f8ff63018f31377f9aa723403108a550b8c50be3f8d13a96c"
+      "bytes": 984,
+      "sha256": "8a3ec398083a276a99ca6b5f0bc3276c68829c18ddc2e947c53f5be9b4df7a5b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Prabello on the Swiss border safety information",
       "url": "safety.json",
       "bytes": 2453,
-      "sha256": "32a27edf43b54082d948d4caa034f2bc908f5972120f51683c6bb22a85ad105f"
+      "sha256": "cb39dd708d88704e97d8f91b393ea5e9de8db6060e37e66b685b874ff878422b"
     }
   ]
 }

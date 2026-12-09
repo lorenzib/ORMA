@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsesia-cervatto-madonna-del-balmone",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 3.2,
     "ascentM": 350,
-    "highestPointM": 1401,
+    "highestPointM": 1405,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 100
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

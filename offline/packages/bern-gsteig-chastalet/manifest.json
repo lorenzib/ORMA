@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-gsteig-chastalet",
   "name": "Chastalet loop from Gsteig",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:44:16.522Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:16.205Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 768531,
+  "packageBytes": 757109,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37071,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.7,
     "ascentM": 440,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chastalet loop from Gsteig OSM offline map",
       "url": "map.svg",
-      "bytes": 451189,
-      "sha256": "3454e785d0d6638ab09bb372bd6a463d986c497ce69b9f77f35e53edd1a933b7"
+      "bytes": 439675,
+      "sha256": "58b7816393975a0eeb413b3ebcc577badcc582817fc465ba135ff0b7494f5b0c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Chastalet loop from Gsteig routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 151002,
-      "sha256": "ffe86ba5d7d463dc46c3c91ef07a635a6e093c070baa552fd4a7faacaf9b0104"
+      "sha256": "e5150969f9850d9966cd38fa849ad1b3d7feb3fc5bbc7f34e319e69568b6fae1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chastalet loop from Gsteig stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "213a22c70016fa597ccfef57beebd9a86a5f726ca2804330e9ad13c30d710595"
+      "bytes": 973,
+      "sha256": "1d0d8481ef8158046bbad8905f10e662a1c376472561d38a9297444a25248f03"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chastalet loop from Gsteig safety information",
       "url": "safety.json",
       "bytes": 2603,
-      "sha256": "3ea3458bef204944a6adc02b5681190d420be6573b96137b27f53c515e447339"
+      "sha256": "a60c25d5dfef4a4def42e7c82241d8a91a33edb88a0fbf0508275f295095548b"
     }
   ]
 }

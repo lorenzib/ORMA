@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "eggental-lago-di-carezza-baita-haeusler-sam",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

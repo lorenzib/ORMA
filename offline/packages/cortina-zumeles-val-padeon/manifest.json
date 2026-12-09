@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-zumeles-val-padeon",
   "name": "Forcella Zumeles and Val Padeon",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.714Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:44.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 559842,
+  "packageBytes": 560133,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.54785,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.5,
     "ascentM": 499,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Forcella Zumeles and Val Padeon OSM offline map",
       "url": "map.svg",
-      "bytes": 231370,
-      "sha256": "bb09faffbeb4acf82af43820c8aaefb9b3c8da6a1a4e55cc9d4187b7c2b85ff0"
+      "bytes": 231563,
+      "sha256": "f5f6f54e1d766d0c64f15793172752e6f24a312f819cc66881fa39c85ea63b51"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Forcella Zumeles and Val Padeon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 173199,
-      "sha256": "9f9d88af1eb3bb93ff449b2233cf8c49db616f8a2459b39f5c3f5e8efef80577"
+      "sha256": "f44768c572d94c41b9f2a9c464b6d11f71ef2f72550c93dead83ec2a73ba94fd"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Forcella Zumeles and Val Padeon stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "532ae96faaf528c1a2dc503399ee796beb3d1787dcd565f4b9846e4a1d025573"
+      "bytes": 988,
+      "sha256": "4b2a7fb29bf9620e563491c186a80a260098373259d614340ff71f6368082d9b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forcella Zumeles and Val Padeon safety information",
       "url": "safety.json",
       "bytes": 2838,
-      "sha256": "19fdcb7c74ca817828670c12a00a47fd894601e83df7a745c5e7c290606341ac"
+      "sha256": "5516a5be34b8816767d699ecf83835e2502801d474e1334e2c321056ccb3da47"
     }
   ]
 }

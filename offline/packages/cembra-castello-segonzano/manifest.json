@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-castello-segonzano",
   "name": "Il Castello di Segonzano e il canyon del Prà",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.658Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:46.173Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 885957,
+  "packageBytes": 888309,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17972,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3821,
-    "edgeCount": 3859,
+    "nodeCount": 3848,
+    "edgeCount": 3886,
     "trailNodeCount": 385,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5.8,
     "ascentM": 190,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il Castello di Segonzano e il canyon del Prà OSM offline map",
       "url": "map.svg",
-      "bytes": 546088,
-      "sha256": "3d049887185041ee00592630edfce6885a96f49e4314b09791dbba35f278155c"
+      "bytes": 547113,
+      "sha256": "a8a6ce255202606973c0b65b96dbe82f1e939213b8fd38ee5c5e0efc5b28315f"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Il Castello di Segonzano e il canyon del Prà routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 191900,
-      "sha256": "726edb37456d34eadcf157c96457f240b0c5bde22b776495f9321668b1a44fe1"
+      "bytes": 193177,
+      "sha256": "1e2030b2d079de3a87aff97ce477bdecd40f66378d0aa4290860d8b934d4257a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il Castello di Segonzano e il canyon del Prà stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 826,
-      "sha256": "4c343664cf621efb1a6f45ebeeff3cb3bd01875058b6927273c8c2bb0e43f76b"
+      "bytes": 876,
+      "sha256": "2b05d4e80ee63cf45ded6303c13e5409dc754660d0286c38c3e2b471792313ca"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il Castello di Segonzano e il canyon del Prà safety information",
       "url": "safety.json",
       "bytes": 2221,
-      "sha256": "8099e7f58223bc192f45cbf48d400b708ffa28945d863a87c76675aa5f1616e7"
+      "sha256": "4c6a473e3088f999d5e1cdf6818d7730c8ab460cf040562bb5d3179df02b9292"
     }
   ]
 }

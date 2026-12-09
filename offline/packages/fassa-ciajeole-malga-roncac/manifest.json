@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-ciajeole-malga-roncac",
   "name": "Passi nella storia: da Ciajeole a Malga Roncac",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.844Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:53.791Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 537436,
+  "packageBytes": 537725,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37313,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3,
     "ascentM": 137,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passi nella storia: da Ciajeole a Malga Roncac OSM offline map",
       "url": "map.svg",
-      "bytes": 336233,
-      "sha256": "38d81c1b1bd429cecce761b850850be6dbcc2bab3fe23cd4b73b52ad48505308"
+      "bytes": 336426,
+      "sha256": "e0df1cfd3bf2ed998fce69df3ad0e5dbcad3f7a9e6a32b84d5c43834e63dfc03"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passi nella storia: da Ciajeole a Malga Roncac routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65261,
-      "sha256": "e72faf8fd73558dca231f418c7ed47a9697f1689fded3122ce0c7c342f80c334"
+      "sha256": "694d9667c3f99db9b305dd42cecab278a3d384d5ce64a9412ee730704e6105d8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passi nella storia: da Ciajeole a Malga Roncac stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "689edc0b8b06d79282aa985ed0b5c7a0935f51aec61c2af9cbba7186608b8b9d"
+      "bytes": 985,
+      "sha256": "b390360eb0da4bc8743b30759e954277ab81b7279074c1fa7f7c671dd9e65f2e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passi nella storia: da Ciajeole a Malga Roncac safety information",
       "url": "safety.json",
       "bytes": 2199,
-      "sha256": "a1eacd040cd2161e01d0e1adafdc27f7061cce9f408cd6a0561e31b4a5625412"
+      "sha256": "5dabe28485e49150eabd5d0a48012539e6c590eac3bb7c22a0e1c16d37eb313e"
     }
   ]
 }

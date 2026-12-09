@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-malga-ra-stua",
   "name": "Malga Ra Stua",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.703Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:39.183Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 332461,
+  "packageBytes": 332703,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.59944,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 6.3,
     "ascentM": 332,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Malga Ra Stua OSM offline map",
       "url": "map.svg",
-      "bytes": 112878,
-      "sha256": "b1341c885b03543821f4f34d58632b71ff882450de82de553d83afd49934d875"
+      "bytes": 113071,
+      "sha256": "0eeed9ea9c94eece027ed821a3b7a92d19e2c4be94e67941e63b547dc7e35a92"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Malga Ra Stua routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74178,
-      "sha256": "f5578602049244d5d5b5194f095b51a431d8f0f2ddbb73d44dbfa54a20a120e2"
+      "sha256": "1447978bb0fc6f48115dfa729a27f5490f3e827f71564e027e92a4f463671328"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Malga Ra Stua stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "3538e0cf7f8920af53dd0ad6723665d775338bf6880db2592b10e31fe25211c0"
+      "bytes": 885,
+      "sha256": "c90c1a273b45066067e37c5f2d248092d36637a60ca977fa9f4bd464b6e0d9d9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Malga Ra Stua safety information",
       "url": "safety.json",
       "bytes": 2065,
-      "sha256": "30b8f145ae52dfc56c840d638cf8aefc9119a7d6cd30572e47f00f1382bd1c03"
+      "sha256": "43726666373dc0aa2bd3e4c031176ca8c6355368a267e4760da5c498c1bb3186"
     }
   ]
 }

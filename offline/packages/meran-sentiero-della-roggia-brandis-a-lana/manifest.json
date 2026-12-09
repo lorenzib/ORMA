@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-sentiero-della-roggia-brandis-a-lana",
   "name": "Brandis-Waalweg, Lana to the Brandis waterfall",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.098Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:30.639Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 737403,
+  "packageBytes": 737644,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.59035,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.8,
     "ascentM": 29,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Brandis-Waalweg, Lana to the Brandis waterfall OSM offline map",
       "url": "map.svg",
-      "bytes": 448974,
-      "sha256": "4bd6b9bcbe0bcb02b31360d55531d5b787923ad99cb16e5e23543ddd112d4745"
+      "bytes": 449167,
+      "sha256": "7dc79c503d349742baa7d8c168526e7f53811f1b6dffecbc390f0df1ec50ac21"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Brandis-Waalweg, Lana to the Brandis waterfall routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 156856,
-      "sha256": "7eab12035453481957e8ea2f500ebffe79c05fafb5c9f1644d24e6bc7ab48c00"
+      "sha256": "86fa017f2cd7111d641327121ef05f6ffbad432102c9135395724db25b806883"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Brandis-Waalweg, Lana to the Brandis waterfall stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "9e0206ca09deb4667d96264629aa5865a5d44c1ad377b8e103bf7af36cb6886f"
+      "bytes": 892,
+      "sha256": "c47864350cac0497572277bf5c2de79f2243f3b30245e22ea34da3748344b312"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Brandis-Waalweg, Lana to the Brandis waterfall safety information",
       "url": "safety.json",
       "bytes": 2538,
-      "sha256": "43fb9b5762e534f8a1af199427322cfd85c7be6e112d0e6dbde2442107bc8ca3"
+      "sha256": "70263dfaa271e310b6dd4f5ba39018779d20d954c038a608b5fdedaaadd9e2e1"
     }
   ]
 }

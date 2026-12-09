@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-ortsee-ronacherfels",
   "name": "Neusach to the east shore by the Kleine Steinwand, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.020Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:19.503Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1201218,
+  "packageBytes": 1201493,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6858,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.5,
     "ascentM": 69,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Neusach to the east shore by the Kleine Steinwand, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 704641,
-      "sha256": "bee65521b8532d412de0f0185252e608ab2b9dffaa925d3fec0ab2ac94e17e6d"
+      "bytes": 704819,
+      "sha256": "9e49319dd133ef0d63b5bde200953e9418288b1827de4e2fe8a38b0f5865d1fd"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Neusach to the east shore by the Kleine Steinwand, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 348766,
-      "sha256": "f1544d2dd9e4fd0839e267e4d6503f1300f0a2f453afe097b577cce4bf997be3"
+      "sha256": "29a2a876c61680e3b6433fca913c50ca87f4bcc9f48552f91fabea8d9e934ae5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Neusach to the east shore by the Kleine Steinwand, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "0f76ebedc7615ce1ddefec6ea13090949a87ad7ca99cc27b06cee9d268d4f124"
+      "bytes": 978,
+      "sha256": "06c24ab92dc7d4f854b2b66018f286fff9442f9a52ead6d98298818654499f32"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Neusach to the east shore by the Kleine Steinwand, Weissensee safety information",
       "url": "safety.json",
       "bytes": 2951,
-      "sha256": "d5ae55064dd4d87d90e165b2dd6303848780c80e115648b2fc90ae2171086f60"
+      "sha256": "ef649d958226303b99eac8f457016f7092e061ca620e88d00726974a9c2f0fc2"
     }
   ]
 }

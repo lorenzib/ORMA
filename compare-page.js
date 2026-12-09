@@ -70,9 +70,16 @@
     return profiles[dog] || profiles.medium;
   }
 
+  // The Back link comes from the ?from= parameter. Never hand that string on
+  // as it is: keep only a link to the browse page, rebuilt from a fixed path
+  // and its re-encoded filters (any #fragment is dropped).
   function safeReturn(value){
-    return typeof value === 'string' && /^browse-trails\.html(?:\?[^#]*)?(?:#.*)?$/.test(value)
-      ? value : 'browse-trails.html';
+    const page = 'browse-trails.html';
+    if(typeof value !== 'string' || !/^browse-trails\.html(?:\?[^#]*)?(?:#.*)?$/.test(value)) return page;
+    const filters = new URLSearchParams(value.slice(page.length).split('#')[0].replace(/^\?/, ''));
+    const pairs = [];
+    filters.forEach((v, k) => pairs.push(encodeURIComponent(k) + '=' + encodeURIComponent(v)));
+    return pairs.length ? page + '?' + pairs.join('&') : page;
   }
 
   function currentHref(){

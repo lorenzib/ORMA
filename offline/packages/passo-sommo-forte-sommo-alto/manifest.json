@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "passo-sommo-forte-sommo-alto",
   "name": "From Passo Sommo to Forte Sommo Alto",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:06:58.246Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:31.432Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 639771,
+  "packageBytes": 639974,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88807,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3035,
-    "edgeCount": 3040,
+    "nodeCount": 3037,
+    "edgeCount": 3042,
     "trailNodeCount": 224,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "From Passo Sommo to Forte Sommo Alto OSM offline map",
       "url": "map.svg",
-      "bytes": 336856,
-      "sha256": "b7b2f1f2ea01aca29428b4f04d605726c7c8d356e0209eb25e2779ecd6c36ff8"
+      "bytes": 336868,
+      "sha256": "73f406c246b83a7667f7ed8996478e6c7ade9ef14e96b6ef8c007d090fc2c836"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "From Passo Sommo to Forte Sommo Alto routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 151181,
-      "sha256": "83ccdddd80fc68ccbeec223bf747cea67368617f69219d408e0fa32d6625a4b5"
+      "bytes": 151274,
+      "sha256": "58557a5ea98ab1afa05ad0c97ff41d4b7ee56dcd2dea1193cf6e4ac09c17800d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Passo Sommo to Forte Sommo Alto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "e25065cb19909fb4e33da98c1534e20d44f5beb1d10b37dc702d75d5e3ee5d54"
+      "bytes": 988,
+      "sha256": "76641c7bb6c3b58f71bdc17d8640e109757c2603cded63766e50be9cf662c5e0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Passo Sommo to Forte Sommo Alto safety information",
       "url": "safety.json",
       "bytes": 1672,
-      "sha256": "a34f7ceb16c6db3caeaba9eb88591e8449e50687f9b34885c158795b694d2f1d"
+      "sha256": "31c9d17ba2c9b5f68855cf6b3ea9d88ee9334b574237ac636773529de2f7b91c"
     }
   ]
 }

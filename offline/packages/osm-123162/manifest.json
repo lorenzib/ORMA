@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-123162",
   "name": "Planetenweg - Sentiero dei pianeti",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.221Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:18.868Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 734600,
+  "packageBytes": 734857,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44688,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9,
     "ascentM": 262,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Planetenweg - Sentiero dei pianeti OSM offline map",
       "url": "map.svg",
-      "bytes": 481546,
-      "sha256": "d4e9f9a88c727de7a206375b2b1837a12f0681bb09e654cd64221a100749073b"
+      "bytes": 481756,
+      "sha256": "45ee72638e3a94f3b09f39493774dfb1567602b890dc818def57af82d5382b6d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Planetenweg - Sentiero dei pianeti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 117133,
-      "sha256": "efb115139857e3d9f7a5cfffa4993cb41f224aac489705366de9e1800466582a"
+      "sha256": "487c59bfc567bb2e1eadcab1058474ce69eba1bf2377e8bc2a42412c31c1fb82"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Planetenweg - Sentiero dei pianeti stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 872,
-      "sha256": "5986e4b81602f3d6f82c9ea41187bfeac838bc34c0556f241b1d40be7e6182d2"
+      "bytes": 919,
+      "sha256": "5149234c104b4c19286d7960125797ca275ddb89fddf99e8c2fa44dabb015fcd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Planetenweg - Sentiero dei pianeti safety information",
       "url": "safety.json",
       "bytes": 1829,
-      "sha256": "7ae575e3db82b8e4db192f7e479e860b9759c5536c3ef316d330fb1301681080"
+      "sha256": "7abe3298a80680fbfc191a448e2ca0bbf25c65781bf8d2e1570ccb849b8763e1"
     }
   ]
 }

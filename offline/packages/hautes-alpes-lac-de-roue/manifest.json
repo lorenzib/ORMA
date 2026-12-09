@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-lac-de-roue",
   "name": "Lac de Roue belvederes from Arvieux",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T11:23:08.458Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:02.415Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 381211,
+  "packageBytes": 381262,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.75411,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.9,
     "ascentM": 196,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lac de Roue belvederes from Arvieux routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86878,
-      "sha256": "841af6433ba9f2e95d3e15faa9c4442af7d2f2984eea408f3e59de5775832c63"
+      "sha256": "254c6d7938f6790e2bd89e4591c45356ac65868271cbdd2282c09f48173bdad2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lac de Roue belvederes from Arvieux stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "0dc2d1ffd125c464de4c27e35fff95eb267cfaf95bf09fa7752e4077b85cee9b"
+      "bytes": 939,
+      "sha256": "9b9275f7de7695a3705dda15feabb8f0cf1d6de38b4a7c24e2d54535d11dc3b3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac de Roue belvederes from Arvieux safety information",
       "url": "safety.json",
       "bytes": 2774,
-      "sha256": "ebd8d40a75607e047abf78e6c6a75e47ce79d71ba59579f40da2dc2e0c3be772"
+      "sha256": "77b0a13a7acde2d94444b37c5d11e2720a507a9ad349119a5d92e04d5b62e236"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-seceda-da-col-raiser",
   "name": "Col Raiser – Seceda",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.851Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:08.675Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 426255,
+  "packageBytes": 426497,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58153,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.4,
     "ascentM": 423,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Col Raiser – Seceda OSM offline map",
       "url": "map.svg",
-      "bytes": 156221,
-      "sha256": "6adc8d3215c5544e99c72696b14bc327769dc6ab4fc8e6f4a5d70713714b3024"
+      "bytes": 156414,
+      "sha256": "c7183c180056fe0f252433102eaf374ab983c74524e799e6a8623a7210a6f297"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Col Raiser – Seceda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 127094,
-      "sha256": "5e87416cc3bc4ca2dc935414711b2ece1e9bcbacdaf9116cf3c7f109066b30b6"
+      "sha256": "f30c303dbf0a049f729c92b30a44dba88af7291d0631943aac38e5c61bc051fc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Col Raiser – Seceda stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "a927c9553f6f6bf67d3930e8776624b0843a8936a94a89fe097eb0206c35b33e"
+      "bytes": 897,
+      "sha256": "d077ea156e327cc59e788eed1509586d6dbe32e89bf5da8f874ea54ef2f9163f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Col Raiser – Seceda safety information",
       "url": "safety.json",
       "bytes": 2284,
-      "sha256": "6e5dd9753b757347353953174517e612bac9acba1ea29b7b4b888b2ae94bbaff"
+      "sha256": "1b5e205e50256e143bd7e20dadf50c13a451240e883d22d3bdcb91980dd71ed4"
     }
   ]
 }

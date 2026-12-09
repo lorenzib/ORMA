@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beigua-piampaludo-monte-rama",
   "name": "Piampaludo to Monte Rama",
-  "version": "2026.11.28-beta.2",
-  "generatedAt": "2026-11-28T21:44:06.519Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:57.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1178007,
+  "packageBytes": 1178102,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42437,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 14.6,
     "ascentM": 407,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Piampaludo to Monte Rama stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "369296f142cf39f53ada9aa8081566baa2a1d6c8db0ec4a47b81c907e1a10376"
+      "bytes": 992,
+      "sha256": "b7e592f42148b1db88db82e4275ff77aa331337df85ddb89418c9612ac0ed825"
     },
     {
       "role": "safety",

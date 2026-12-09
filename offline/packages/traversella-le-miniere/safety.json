@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "traversella-le-miniere",
-  "generatedAt": "2026-11-28T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.3,
     "ascentM": 415,
-    "highestPointM": 1154,
+    "highestPointM": 1161,
     "expectedDuration": "3 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 25
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-28",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

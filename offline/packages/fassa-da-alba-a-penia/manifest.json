@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-da-alba-a-penia",
   "name": "Da Alba a Penìa",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.847Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:53.455Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402003,
+  "packageBytes": 402292,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45238,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.5,
     "ascentM": 97,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Da Alba a Penìa OSM offline map",
       "url": "map.svg",
-      "bytes": 173260,
-      "sha256": "095f1aa62cc6bee10d037c241ab093546924d0c2083ae211d2e2bcacfc7f9a72"
+      "bytes": 173453,
+      "sha256": "5fe08a2bb661817d0d02abd6b5c22690ebb916600fd01eee5d3ef4bcc139c871"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Da Alba a Penìa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91472,
-      "sha256": "7e78e2dee6b76df6fdb55d7c0e6c9610cbc2d05fa8a969e72b83d2d141eadcac"
+      "sha256": "291f4d1a659fc452da6e25b8e4ef8aba34c4dff9da8f81a0637eb2945078ac58"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Da Alba a Penìa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "d8eb110351a83237930edff1d321eb1e52561ce1d03f5c8394a225b395e023d0"
+      "bytes": 980,
+      "sha256": "8c19508be82ffbdfd59050a4e96bec447344d4254a71de1fe1c5b673ac05358f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Da Alba a Penìa safety information",
       "url": "safety.json",
       "bytes": 2432,
-      "sha256": "fbabf59b429a09cb6554a0c9d795594037cc6fc2844cc72e4f4ac1e2198a6cbb"
+      "sha256": "6476ffb31e8f63161b86e55b5e3ce4f8acf0124d1fbb71347891da7f66f8b858"
     }
   ]
 }

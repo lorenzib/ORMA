@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-giaglione-vigne-mandorli",
   "name": "Vineyards and Almond Trees Loop, Giaglione",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.916Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:51.604Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 789077,
+  "packageBytes": 794137,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.13016,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4025,
-    "edgeCount": 4086,
+    "nodeCount": 4096,
+    "edgeCount": 4156,
     "trailNodeCount": 596,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.6,
     "ascentM": 241,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Vineyards and Almond Trees Loop, Giaglione OSM offline map",
       "url": "map.svg",
-      "bytes": 433948,
-      "sha256": "8bfb0f4be7752fd6e0afa7c49994f3de38c28974f3e9016fb75100cdca80f71e"
+      "bytes": 435629,
+      "sha256": "5d7f2f26e4369bb1b371899365ada6e38af4ca26ac066bed917b8c991e7c7418"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Vineyards and Almond Trees Loop, Giaglione routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 195936,
-      "sha256": "65aecedc097d24c09cd2e541b1ff91d9cda82309ef4cdc784107d05c3270aa91"
+      "bytes": 199221,
+      "sha256": "78fc3d0727ba5b00c0c23ecc7fb46ff55e9de1b28d2679698585a6ee99819f3a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Vineyards and Almond Trees Loop, Giaglione stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "01ee285b79e1b46226e6ad6c6efd94255e5ffedb9a9386fea590c353dc712f0a"
+      "bytes": 975,
+      "sha256": "512d0d89afebe93253c763d75301465cb61d764167740c2a741db83bdc98deaa"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Vineyards and Almond Trees Loop, Giaglione safety information",
       "url": "safety.json",
       "bytes": 2388,
-      "sha256": "f1392f150f35a4ac20a86ad5b139f149e628d1f1f2635573f7315ede3112091a"
+      "sha256": "6389e388717d1364838c846b6dd9ee0ea30e0f48a6ebd1ab7544396fd3b65b3a"
     }
   ]
 }

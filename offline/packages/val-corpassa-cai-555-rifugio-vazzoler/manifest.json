@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "val-corpassa-cai-555-rifugio-vazzoler",
   "name": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa",
-  "version": "2026.12.07-beta.1",
-  "generatedAt": "2026-12-07T18:07:25.163Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T05:10:23.885Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 244411,
+  "packageBytes": 244507,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.34053,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.5,
     "ascentM": 593,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27091,
-      "sha256": "37fb07f76d59e5e3b144e12b5453ee63fe90647830afc0ef9498918e9d7f9165"
+      "sha256": "b2bf0cc18e1f7b44f578a407f95219a025e41effd77bebb00a3f2e6c50457258"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "a4319bf77cbe6b3ba7f002146ffa32daa8065a96f4c8c44949a9511b1fe69210"
+      "bytes": 999,
+      "sha256": "a3e6bdfbca5553f51d2a2df10b93a92507fc734f7196212aff3648124bddc09e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Vazzoler from the Capanna Trieste in Val Corpassa safety information",
       "url": "safety.json",
       "bytes": 3113,
-      "sha256": "2373f1d259f4e075f0f85078bc5cb1c23d467217fbbf37e3f700e690ae1394e7"
+      "sha256": "eeecee6d42a4983580243e6a601e2c5d14f1234dbaff64e57c9a1baf5c27cee9"
     }
   ]
 }

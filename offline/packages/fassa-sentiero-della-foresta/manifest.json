@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-sentiero-della-foresta",
   "name": "Sentiero della Foresta",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.883Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:34.486Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 338758,
+  "packageBytes": 339000,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42992,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3,
     "ascentM": 6,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero della Foresta OSM offline map",
       "url": "map.svg",
-      "bytes": 135597,
-      "sha256": "faa305beb6272174dbe6e3134e0a138d1b41bf460485914a9ddec99334b870a9"
+      "bytes": 135790,
+      "sha256": "f5883c992fb411f0f0d9656f1fe6b40f4eee91970ce78b96c141e14cc6d711f4"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sentiero della Foresta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66190,
-      "sha256": "e0ecddb5a19d137dd5b67009d84420ea169e59b88853d4a40e68f7b166c80442"
+      "sha256": "2cfb44d8808e98272e4703b8e7cb432d8cf616519b8db866ea55d98766237356"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero della Foresta stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "aa2a7c3e844035b1f56e16c80103f6ac33b39052ac8a619e7d9b5323591ca779"
+      "bytes": 935,
+      "sha256": "eebbd22c184564af50c7bc76c30996804e3dad8e3b590a1b734d16f862465518"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero della Foresta safety information",
       "url": "safety.json",
       "bytes": 2161,
-      "sha256": "6562ba2a4cfbfa4cf1a9818fcf5b630e6a4000da307c49d261fd63ce3f44c975"
+      "sha256": "13bfcb6b70dfaebd777bcd6094d3f82c92d290416acd6e211d91b755f9d816ec"
     }
   ]
 }
