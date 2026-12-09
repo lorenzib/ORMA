@@ -600,6 +600,18 @@ describe('menu wording written after translation', () => {
   });
 });
 
+// 9 Dec 2026: on Collections the top bar read tabbarMode ahead of its
+// declaration, threw, and the rest of this file never ran there.
+describe('the top bar never reads tabbarMode before it exists',()=>{
+  test('it is declared ahead of the first renderHeader() call',()=>{
+    const src=require('fs').readFileSync(require('path').join(__dirname,'mobile-nav.js'),'utf8');
+    const declared=src.indexOf('let tabbarMode = false;');
+    const firstRender=src.indexOf("renderHeader(!!summary, summary && summary.name ? String(summary.name) : '');");
+    expect(declared).toBeGreaterThan(-1);
+    expect(firstRender).toBeGreaterThan(declared);
+  });
+});
+
 // Audit 2: the dog prompt shows only where something is scored, and on
 // My walks, where the owner asked for it on 8 Dec 2026.
 describe('the dog prompt stays off pages that score nothing',()=>{
