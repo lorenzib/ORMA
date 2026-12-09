@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valgardena-passeggiata-alla-chiesetta-di-san-giacomo",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6,
     "ascentM": 330,
-    "highestPointM": 1578,
+    "highestPointM": 1601,
     "expectedDuration": "2 h",
     "difficulty": "Hard",
     "shadePercent": 84
@@ -65,7 +65,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

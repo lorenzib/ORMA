@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa",
   "name": "San Giuliano, Garzonè and Vacarsa lakes",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.641Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:11.399Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486087,
+  "packageBytes": 486329,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13158,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.8,
     "ascentM": 665,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Giuliano, Garzonè and Vacarsa lakes OSM offline map",
       "url": "map.svg",
-      "bytes": 215572,
-      "sha256": "74c4b2d329afa686c2d7b2cd77e0226f0125f27f11d56203d634851e8c4b6ae1"
+      "bytes": 215765,
+      "sha256": "d08b78624f3fed598d672742f23ed1afcc2b35730414f841972e865efb0b4686"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Giuliano, Garzonè and Vacarsa lakes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100143,
-      "sha256": "9acc8d3f102fd96ace0ab51aacf0d66c7b082023832b1f0ac45e10883389864f"
+      "sha256": "373e29fa02beed0d1fd2e4e873ca8dd64ef5856714da920fa52c79d04795a6f9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Giuliano, Garzonè and Vacarsa lakes stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 916,
-      "sha256": "50eba71bd3fedf8cf5ea68b6a841d8b729fb97520d877af5db956e6205444d0a"
+      "bytes": 965,
+      "sha256": "61b41d256026243973c661a2b896ff5efcee572556291f1e665a8f5d01d4bbb1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Giuliano, Garzonè and Vacarsa lakes safety information",
       "url": "safety.json",
       "bytes": 2467,
-      "sha256": "99c2de02e28cdb8cbb0a186b522939eabd295302169d9dd12e62a0fcd95ebee1"
+      "sha256": "e586dac3e23a8c2542189ea22c4792110974c438dfbd7bef5b5370c5b2ef3e55"
     }
   ]
 }

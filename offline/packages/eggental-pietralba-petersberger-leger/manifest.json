@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-pietralba-petersberger-leger",
   "name": "Pietralba to the Petersberger Leger",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.754Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:41.963Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 261252,
+  "packageBytes": 261592,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37678,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.6,
     "ascentM": 139,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pietralba to the Petersberger Leger OSM offline map",
       "url": "map.svg",
-      "bytes": 59494,
-      "sha256": "9efe7e3e97567a8e9d7e10b41f637cd679611c5fbd99c8e9c4963114c71dc51e"
+      "bytes": 59687,
+      "sha256": "884cd16c0381e730ecc5b1082b2dd40854f35dce0e5fb1d4b97d5840afc0f436"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pietralba to the Petersberger Leger routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50589,
-      "sha256": "3501924ac7f69cc8bbb45dbd8da6dfcf8ed8861bc4e6c7e818eead20cb222dca"
+      "sha256": "2c02f37980028077fcac45d8d29a0654627289016a70953662522fe257be7f33"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pietralba to the Petersberger Leger stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 852,
-      "sha256": "162072dac88f071b4c0c641dfa018b3bc4e4e620afa8c26056635eae48281915"
+      "bytes": 999,
+      "sha256": "f15125a9a4d82135cb7423362544db1620a5a18f5b0f640f8b9074f126a6c1d5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pietralba to the Petersberger Leger safety information",
       "url": "safety.json",
       "bytes": 2625,
-      "sha256": "8ea6cfec6bc3e885c58b2e47183c860534a4ba1728d817c361f018acb0cf4da9"
+      "sha256": "2672c1e96320b5318e374c72c0d84332839d613532098aeee8eec7185174b3f8"
     }
   ]
 }

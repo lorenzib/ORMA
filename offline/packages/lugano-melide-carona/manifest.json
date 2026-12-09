@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-melide-carona",
   "name": "Old path from Melide to Carona",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T19:29:15.980Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:39.167Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 605052,
+  "packageBytes": 605100,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9515,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.6,
     "ascentM": 325,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Old path from Melide to Carona routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 115175,
-      "sha256": "8f2a1e364888acd3074061043f9a1e15c210cf8bb81935bc5ad6f0d0ad6d2dbf"
+      "sha256": "f580e1dcb5a0221ecc34f72b27a0ac17cf07f756481b096e3bfe52430f7cc55d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Old path from Melide to Carona stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 821,
-      "sha256": "ea445cec1885e39b32e116a55796c7788be5315d2e9397c24517b8e72b45317f"
+      "bytes": 869,
+      "sha256": "4cd3a07d84d6567bf2d6041c5352c58f4477ff01eb0f77493673b127b998a96a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Old path from Melide to Carona safety information",
       "url": "safety.json",
       "bytes": 2105,
-      "sha256": "bee655f10e871c6653bb517f07ac18deb6952467ff3a272e36a3a36dc3c9574e"
+      "sha256": "c2aae6aec2f423c82b14d1ab32cf2f15912aade807f233198de50e2d405f72b9"
     }
   ]
 }

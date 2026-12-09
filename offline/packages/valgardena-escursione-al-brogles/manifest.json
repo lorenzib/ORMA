@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-al-brogles",
   "name": "Resciesa – Brogles",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.807Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:07.380Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 490684,
+  "packageBytes": 490926,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.59384,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.9,
     "ascentM": 126,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Resciesa – Brogles OSM offline map",
       "url": "map.svg",
-      "bytes": 284294,
-      "sha256": "860cc588e45a12d1e0e33a066be2ac762408e228a5cd91c17256f633160a4797"
+      "bytes": 284487,
+      "sha256": "66c095d5dabcb30e55d449206704a84bef50aca5040953153f08d3c7064c4bdc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Resciesa – Brogles routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61515,
-      "sha256": "7e0e2089314f7add79e044372fd5323086bd8be6e0e21e53efc84f377c887ee6"
+      "sha256": "240087a2b91858357ae81a9e056853b0a56a0d2aa1cf6e4eac00b3b3b1bc6f47"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Resciesa – Brogles stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "3b6341403120f27a7581cac6d7b65c3f55b58eee5a523bd42a39928ac7b2d05c"
+      "bytes": 945,
+      "sha256": "f560fe28e32d0b84c25c444b1e6a884bb57e6a67f7e2fa400a1635da3819527e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Resciesa – Brogles safety information",
       "url": "safety.json",
       "bytes": 1932,
-      "sha256": "fee8fac777306c7b46ee4ceda5e07ef6cd7ad4e0763943a81f9a070bea8a6977"
+      "sha256": "8984246231ade25d1aff8ae88cd10f7a13980c47be3fa65915a13086113f06d3"
     }
   ]
 }

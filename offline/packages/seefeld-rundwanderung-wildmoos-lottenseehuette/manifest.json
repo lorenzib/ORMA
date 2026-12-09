@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-rundwanderung-wildmoos-lottenseehuette",
   "name": "From the Möserer See over the Wildmoos to the Lottenseehütte",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T18:24:31.604Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:25.971Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 633556,
+  "packageBytes": 633656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.30973,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.9,
     "ascentM": 310,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From the Möserer See over the Wildmoos to the Lottenseehütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 186942,
-      "sha256": "d333c120626b6a691c47167c52c48241ff8de39a1369b46d83a1be250c2c73d3"
+      "sha256": "17443dd6b99eaaa4843e2bdb6207535f6767f8b3df1906dfb6f3be39c64d0802"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From the Möserer See over the Wildmoos to the Lottenseehütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 908,
-      "sha256": "44c0139c0fd085205b794edf083d08f8be39b681412ef087f0be725bc6f8f459"
+      "bytes": 1008,
+      "sha256": "fa1e02249bd809905ddf5cd88d7d7529b49764236ab08ee5d317484ade5a0419"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From the Möserer See over the Wildmoos to the Lottenseehütte safety information",
       "url": "safety.json",
       "bytes": 2182,
-      "sha256": "5cfc4a8fc235fc692e358efdea64d08da5e2e298eb6a93e085619887b54d1d69"
+      "sha256": "a0c8970fd1303e2145a6fbfb9966886c8e8c48eb7f4d43e0ec2830616b42f9f5"
     }
   ]
 }

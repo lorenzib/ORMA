@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-hameaux-de-vallouise",
-  "generatedAt": "2026-11-29T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 11,
     "ascentM": 351,
-    "highestPointM": 1299,
+    "highestPointM": 1334,
     "expectedDuration": "5 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 50
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-29",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

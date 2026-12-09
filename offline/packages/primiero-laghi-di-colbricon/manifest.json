@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-laghi-di-colbricon",
   "name": "Laghi di Colbricon from Malga Rolle",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.492Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:42.613Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488454,
+  "packageBytes": 488745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27805,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.2,
     "ascentM": 101,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Laghi di Colbricon from Malga Rolle OSM offline map",
       "url": "map.svg",
-      "bytes": 327228,
-      "sha256": "608511e974d0ea30163daafc13a8a13465cc8bd03de1ca1da9c7b698e32420f6"
+      "bytes": 327421,
+      "sha256": "eff3e839cc58bce0abf7ab33293def25d2872f94beb51b08926a8a1696bc8200"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Laghi di Colbricon from Malga Rolle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 19340,
-      "sha256": "f82b3ce68628e42232f72a01eb4c8fb978ce2eed034d3fc4a38e133294b3e2a4"
+      "sha256": "dc92f07100807ae64b3962e6fc02bcb6747fa2076f06e9cc67bf8684e1e1ae04"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Laghi di Colbricon from Malga Rolle stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "952f44065433164f15ee5e4483c4ee3627b7019aa220dbb5bd4cd8939464dbe0"
+      "bytes": 940,
+      "sha256": "51a1e4cf6fc6c37729152e1b75225ade36d9bfed9b8f3c4f3aa0adf6bfcafe97"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Laghi di Colbricon from Malga Rolle safety information",
       "url": "safety.json",
       "bytes": 2099,
-      "sha256": "f1753bb6389fef7ee759d86b98963d888fc83606aabff545e292b0873102ce04"
+      "sha256": "56efc464e1ca4d09e0d00de9b4889345c28bf5443f835a9f181fd0b0ad23da90"
     }
   ]
 }

@@ -1261,6 +1261,40 @@
       }
     },
     {
+      "id": "bresimo-sat-bordolona-passo-alplaner",
+      "approvedReviewId": "commons-bresimo-sat-bordolona-passo-alplaner-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bresimo-sat-bordolona-passo-alplaner.jpg",
+        "heroImage": "images/trails/bresimo-sat-bordolona-passo-alplaner.jpg",
+        "imageAlt": "A long stone and timber alpine barn and a small white stone hut on a green pasture, with a gravel track, a cow and grassy slopes with rock outcrops rising behind",
+        "imageCredit": "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner",
+        "imageCreditText": "Malga Bordolona di Sopra and the pastures above it, on the way up to the Passo Alplaner by giovanni bidi",
+        "imageCreator": "giovanni bidi",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_Bordolona_di_Sopra_-_m_2085_slm_-_Bresimo_-_(TN)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bresimo-sat-preghena-sella-di-zoccolo",
+      "approvedReviewId": "commons-bresimo-sat-preghena-sella-di-zoccolo-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bresimo-sat-preghena-sella-di-zoccolo.jpg",
+        "heroImage": "images/trails/bresimo-sat-preghena-sella-di-zoccolo.jpg",
+        "imageAlt": "A gravel track on a dry grassy slope looking down on a small alpine hut and a little pond in a green pasture ringed by larches, with forested mountains under low cloud behind",
+        "imageCredit": "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk",
+        "imageCreditText": "The track above Malga Preghena di Sotto, with the malga and its small pond below, at the start of the walk by fpaolo71",
+        "imageCreator": "fpaolo71",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Laghetto_di_Malga_Preghena_in_Val_di_Bresimo_(TN)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "brixen-alto-sentiero-di-lazfons",
       "approvedReviewId": "commons-brixen-alto-sentiero-di-lazfons-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -3059,6 +3093,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marmolada_in_Giugno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-passo-costalunga-paolina-hirzelweg",
+      "approvedReviewId": "commons-fassa-sat-passo-costalunga-paolina-hirzelweg-on-route",
+      "approvedAt": "2026-12-08T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-passo-costalunga-paolina-hirzelweg.jpg",
+        "heroImage": "images/trails/fassa-sat-passo-costalunga-paolina-hirzelweg.jpg",
+        "imageAlt": "A cream-coloured mountain hut with brown shutters and a dark roof on a gravel terrace, with wild flowers in the foreground and the grey rock towers of the Latemar against a clear blue sky behind",
+        "imageCredit": "The Rifugio Paolina with the Latemar behind, halfway along the walk",
+        "imageCreditText": "The Rifugio Paolina with the Latemar behind, halfway along the walk by Petr1888",
+        "imageCreator": "Petr1888",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Paolinah%C3%BCtte_in_July_2015_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6662,6 +6713,57 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passo_di_Giau.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-kleblealm-soelden",
+      "approvedReviewId": "commons-oetztal-kleblealm-soelden-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-kleblealm.jpg",
+        "heroImage": "images/trails/oetztal-kleblealm.jpg",
+        "imageAlt": "A small white chapel with a wooden bell tower beside an old wooden alm house, on a green slope with a few stone pines under a blue sky with white clouds",
+        "imageCredit": "The chapel and the old alm house at the Kleblealm, the turning point",
+        "imageCreditText": "The chapel and the old alm house at the Kleblealm, the turning point by Doronenko",
+        "imageCreator": "Doronenko",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kleble_Alm_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-schoenwieshuette-obergurgl",
+      "approvedReviewId": "commons-oetztal-schoenwieshuette-obergurgl-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-schoenwieshuette.jpg",
+        "heroImage": "images/trails/oetztal-schoenwieshuette.jpg",
+        "imageAlt": "A modern mountain hut clad in wooden shingles, with a glass-fronted terrace and parasols, above a gravel path on an alpine meadow, with bare rocky peaks under a blue sky",
+        "imageCredit": "The Schönwieshütte above Obergurgl, the turning point",
+        "imageCreditText": "The Schönwieshütte above Obergurgl, the turning point by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nwiesh%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-stallwiesalm-winter",
+      "approvedReviewId": "commons-oetztal-stallwiesalm-winter-on-route",
+      "approvedAt": "2026-12-08T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-stallwiesalm.jpg",
+        "heroImage": "images/trails/oetztal-stallwiesalm.jpg",
+        "imageAlt": "Wooden alm huts with a sun terrace and a swing on a green meadow behind a split-rail fence, beside a gravel forest road, with snow-streaked mountains across the valley under grey clouds",
+        "imageCredit": "The Stallwiesalm above Sölden, the turning point",
+        "imageCreditText": "The Stallwiesalm above Sölden, the turning point by Lutzto",
+        "imageCreator": "Lutzto",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stallwiesalm-S%C3%B6lden.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -13809,6 +13911,40 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-val-di-rezzalo-san-bernardo",
+      "approvedReviewId": "commons-valtellina-val-di-rezzalo-san-bernardo-on-route",
+      "approvedAt": "2026-12-08T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-val-di-rezzalo-san-bernardo.jpg",
+        "heroImage": "images/trails/valtellina-val-di-rezzalo-san-bernardo.jpg",
+        "imageAlt": "A cobbled mule track edged by a low dry-stone wall curves towards a group of stone huts on a grassy slope, with a wide flat green valley, larch woods and bare mountains under a deep blue sky",
+        "imageCredit": "Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo",
+        "imageCreditText": "Stone huts beside the mule track where the Val di Rezzalo opens onto the plain of San Bernardo by Dispe",
+        "imageCreator": "Dispe",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Rezzalo_-_2019_-_Baite.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-val-zebru-baite-campo",
+      "approvedReviewId": "commons-valtellina-val-zebru-baite-campo-on-route",
+      "approvedAt": "2026-12-08T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-val-zebru-baite-campo.jpg",
+        "heroImage": "images/trails/valtellina-val-zebru-baite-campo.jpg",
+        "imageAlt": "A grassy clearing with weathered tree stumps in front of green conifer woods, a stony gully between them and a long wall of pale grey rock under a blue sky with white clouds",
+        "imageCredit": "Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road",
+        "imageCreditText": "Larch woods and the rock walls on the north side of the Val Zebrù, from the valley road by Vanderlei Bissiato",
+        "imageCreator": "Vanderlei Bissiato",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:23030_Valfurva,_Province_of_Sondrio,_Italy_-_panoramio_(6).jpg",
         "imageSourceType": "licensed-source"
       }
     },

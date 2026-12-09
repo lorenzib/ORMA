@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-sigriswil-blueme",
   "name": "Blueme lookout tower from Sigriswil",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T18:08:50.989Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:36.219Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1270013,
+  "packageBytes": 1270109,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71408,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 12.8,
     "ascentM": 635,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Blueme lookout tower from Sigriswil routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 355374,
-      "sha256": "a64216ccba6cad19608997c957618078b3cef791d07e0ae1d11bc71525e11a69"
+      "sha256": "3ff144f32949590b74439e69ca728fdc8106545087c0e8929625a855f3e0bcfc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Blueme lookout tower from Sigriswil stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "54ecca7262a456566a0ecc12c9db41c7ce40bab339d0033bebe94a47a4afb6ed"
+      "bytes": 983,
+      "sha256": "2c993744b351d01e110173b71d0ad593b8fcef6a3a26f539cb0e2d007fb1a463"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Blueme lookout tower from Sigriswil safety information",
       "url": "safety.json",
       "bytes": 2372,
-      "sha256": "2f431685aa3f07834f6b24adbf1856d7a38ef298a402cce1a411f3312ad0b639"
+      "sha256": "14e8c3bbf22a38c6623567b026f37c6ad599e5039e04ebafca3e915d44189fa3"
     }
   ]
 }

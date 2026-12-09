@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-cavalese-passeggiata-panoramica",
   "name": "Cavalese - Passeggiata panoramica",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.890Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:39.833Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 595041,
+  "packageBytes": 595282,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28133,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.9,
     "ascentM": 100,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cavalese - Passeggiata panoramica OSM offline map",
       "url": "map.svg",
-      "bytes": 351775,
-      "sha256": "2e712e9f6478f5948dc1030797aaea4b9fa32bb7153584d070a5480995f2af0e"
+      "bytes": 351968,
+      "sha256": "d5e56d2cb084dbd68fda2df8a0b6c282fb24bbc259049cb9fa84a7a2996f0b7e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cavalese - Passeggiata panoramica routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 109184,
-      "sha256": "dc0b1a828caa5f00dcc98c70726ce1b814388c43152d67a6c07a7a6b28f02d95"
+      "sha256": "62ff8b930193fafe5fdf2a3a63e54de236f9dbb5bed90674ddcdfb13f23d0dbc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cavalese - Passeggiata panoramica stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "db1e93e4eaff23b9decc99d00025a27f5597f67e2d0e2e24f80b83c10f7dd717"
+      "bytes": 887,
+      "sha256": "715b6a39792f8b9b7fb5233fcf56c997d298e34531c21a4ba5855d2ed2221384"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cavalese - Passeggiata panoramica safety information",
       "url": "safety.json",
       "bytes": 2226,
-      "sha256": "0608de91cda3026dcf23e8967c0938ac1c243258a3d379df2d082fbcee429979"
+      "sha256": "aa9d8db7b2f2be876de634bd0107a6ebb67766ecc4b0a1c6b2105f2913258f6b"
     }
   ]
 }

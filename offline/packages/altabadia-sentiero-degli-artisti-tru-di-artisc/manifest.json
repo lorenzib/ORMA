@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-sentiero-degli-artisti-tru-di-artisc",
   "name": "Tru di artisć",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.579Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:48.358Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 851130,
+  "packageBytes": 851323,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55735,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Tru di artisć OSM offline map",
       "url": "map.svg",
-      "bytes": 400747,
-      "sha256": "c0ee82b7207871eba8c8fe2aa4fb9fd622b0d094bea2250c77feb8bfb3fa6683"
+      "bytes": 400940,
+      "sha256": "344fa0a07724c2d5deb907e2b4b0eb7595ed527721080e57b3fbf6189f1e9a4f"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Tru di artisć routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 303636,
-      "sha256": "8c26778738ba2ca1c528c921afe651a9740f36a6f14219c91da83f6a064dd469"
+      "sha256": "73309232217c40e5cafc14154f41f56ddbc4ad767dee22dfdadb3b425be38b60"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Tru di artisć stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 908,
-      "sha256": "027d6bb60dee73e0d05444432791e35c63b0225d0ddf5925b47b991d356032fb"
+      "sha256": "3b8c4232063f3f0d819901f2941330e9208ecbae1e00d43ae7800b0e468ae675"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tru di artisć safety information",
       "url": "safety.json",
       "bytes": 2220,
-      "sha256": "21e1777dde2df079aaf578793403d14d79c6b646e986fc501860669f97f4ff67"
+      "sha256": "9627210b864874b84a73fd122dfe483f0124ec5d8b734891abe528ca8c1746a2"
     }
   ]
 }

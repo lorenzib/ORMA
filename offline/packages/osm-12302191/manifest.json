@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12302191",
   "name": "Dorfrundweg Rasen",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.219Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:24.830Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 661713,
+  "packageBytes": 664336,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.7723,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2746,
-    "edgeCount": 2758,
-    "trailNodeCount": 333,
+    "nodeCount": 2773,
+    "edgeCount": 2780,
+    "trailNodeCount": 336,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 8.5,
     "ascentM": 233,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Dorfrundweg Rasen OSM offline map",
       "url": "map.svg",
-      "bytes": 390431,
-      "sha256": "774b4baca62b0be5cc3f1e9ae2ce4ffc44655a7190faeb8f195a71c02a27b7d6"
+      "bytes": 391692,
+      "sha256": "0095335e60dad9d5339ce58c4e57fcf1c0cd2e51de6275845cae9ef7e37b1aba"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Dorfrundweg Rasen routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 136986,
-      "sha256": "d8c7f47cecb32baa492e31aac0b0f23d244c08153014e3f959b75276309b360e"
+      "bytes": 138250,
+      "sha256": "40f3087b5f5b0434628ca5df963d2fcb014073132edfa4a21ffcf5b2cc27f50a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Dorfrundweg Rasen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "8374b447f3104dc327fc6179f65dcac88d7458c3967982cf6fd193195fffda0b"
+      "bytes": 925,
+      "sha256": "a812b21096a8ce2b6bf958b31b9913f57cc8cb6c09821f7ef03679505c57e11d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Dorfrundweg Rasen safety information",
       "url": "safety.json",
       "bytes": 3377,
-      "sha256": "3e785afa61a7867449c42b30224de349c41b8bd908bcad2614071aa3e3710c43"
+      "sha256": "2a485a916c5dc5407d4ab2173dc59f3a5ce778d0298804d36c984a6705a42405"
     }
   ]
 }

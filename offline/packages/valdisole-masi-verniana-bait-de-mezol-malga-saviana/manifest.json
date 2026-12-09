@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-masi-verniana-bait-de-mezol-malga-saviana",
   "name": "Forte Strino to Malga Verniana and Malga Saviana",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.786Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.446Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 608410,
+  "packageBytes": 608699,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27602,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 14.7,
     "ascentM": 837,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Forte Strino to Malga Verniana and Malga Saviana OSM offline map",
       "url": "map.svg",
-      "bytes": 304463,
-      "sha256": "61c074629a575da1cfc9547e78d4de03a225e7484cff4e4a75d33d0b73096096"
+      "bytes": 304656,
+      "sha256": "7ba96526389d213f018a8fccc8df1d926b0a124d6ea031e381f512a698179963"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Forte Strino to Malga Verniana and Malga Saviana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 134377,
-      "sha256": "6c54f38af7dcb2240e385538eaafcdfe036ebb3030c5477d12ab2696cbbe093f"
+      "sha256": "517be7300b2f714d58080fe897403730e18040b3f30005912e07bf56fee42320"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Forte Strino to Malga Verniana and Malga Saviana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 924,
-      "sha256": "3d76f7397cd031db38b5e142facd97e4a4a1b94fccf84e49e80edcb7ad7dc35f"
+      "bytes": 1020,
+      "sha256": "0c721fbcf7e6364563b87afad5bed9e2619c31f7ab540c94d8a8adc934f3a224"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forte Strino to Malga Verniana and Malga Saviana safety information",
       "url": "safety.json",
       "bytes": 2952,
-      "sha256": "d3004c0bd819f959ce7fb47469d75e1a3424d732736db40f96203dcc78e75944"
+      "sha256": "150569e87b8f3db6dbd55c07d141f088c1f78f343e11df52c7d790cd52c71388"
     }
   ]
 }

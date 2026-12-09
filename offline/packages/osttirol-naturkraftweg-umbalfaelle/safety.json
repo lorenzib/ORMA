@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "osttirol-naturkraftweg-umbalfaelle",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.97,
     "ascentM": 257,
-    "highestPointM": 1661,
+    "highestPointM": 1669,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 0.9
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

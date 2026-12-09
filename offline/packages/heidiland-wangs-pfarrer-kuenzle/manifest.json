@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "heidiland-wangs-pfarrer-kuenzle",
   "name": "Pastor Künzle trail at Wangs",
-  "version": "2026.12.03-beta.3",
-  "generatedAt": "2026-12-03T18:49:19.355Z",
+  "version": "2026.12.09-beta.4",
+  "generatedAt": "2026-12-09T04:50:41.970Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 990370,
+  "packageBytes": 988547,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.0199,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 5033,
-    "edgeCount": 5255,
-    "trailNodeCount": 803,
+    "nodeCount": 5022,
+    "edgeCount": 5243,
+    "trailNodeCount": 801,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6,
     "ascentM": 167,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pastor Künzle trail at Wangs OSM offline map",
       "url": "map.svg",
-      "bytes": 570248,
-      "sha256": "194468999b704aad4adc7b4f5449a75205934dc21991e862c2097ca799cbcab0"
+      "bytes": 568928,
+      "sha256": "3583f96f4cbce8b57098ee222ff59ff00c61848898b00a343d919c3842592c29"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Pastor Künzle trail at Wangs routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 257887,
-      "sha256": "4b05b3eed9ad4bbceb5abc673610990b01bc9d8e7d916550295b9c88a9f33323"
+      "bytes": 257292,
+      "sha256": "98af69bb020c8c52aef11c7a3e828088fd2489fed62f8521f07130a7a24d6526"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pastor Künzle trail at Wangs stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "330ab2aba6d8608691c3d91e56f45853cfd027422968c861123e3ddadf0a3702"
+      "bytes": 922,
+      "sha256": "cca9a748811780b8dcd6218fe0f513f6f070cdb0f273aefa7429cc7de705c54b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pastor Künzle trail at Wangs safety information",
       "url": "safety.json",
       "bytes": 2133,
-      "sha256": "1b03c88ec283c8253832a16c91d785cf01e577da1de1b3fd4681c2f1093d7125"
+      "sha256": "7f2535bcecf595a24038b8629707f5a11e60a51f6968bfec07766f13eb59a78e"
     }
   ]
 }

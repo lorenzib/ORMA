@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-raunis-cascate-belepeit",
   "name": "Borgo Raunis e le cascate del rio Belepeit",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.128Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:09.317Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 536196,
+  "packageBytes": 536244,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.40009,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.8,
     "ascentM": 333,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Borgo Raunis e le cascate del rio Belepeit stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 878,
-      "sha256": "151dd2266860b2921bc11ab84039d14053acfdb6cedb5f4b8435a295a6f1598f"
+      "bytes": 926,
+      "sha256": "f465d7b081e54c536e93ac56763a0c2ee68088a3604bb6f48d7062b502ac7f94"
     },
     {
       "role": "safety",

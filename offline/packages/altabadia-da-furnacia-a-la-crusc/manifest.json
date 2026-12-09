@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-da-furnacia-a-la-crusc",
   "name": "Furnacia – La Crusc",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.538Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:48.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 434176,
+  "packageBytes": 434465,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61081,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.2,
     "ascentM": 324,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Furnacia – La Crusc OSM offline map",
       "url": "map.svg",
-      "bytes": 177316,
-      "sha256": "642aed135196a3640d9369d98683c112c560295fbe6f43e8917e8e66ddbae5fc"
+      "bytes": 177509,
+      "sha256": "6199684a0a63f4555a4c45209df1df251b61199b6044fb1bb2bea53d01fe3b79"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Furnacia – La Crusc routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 115392,
-      "sha256": "ae6854e08c244379c420d00a062069e494f71f27dc9d6d87d30bd2458ddc08cc"
+      "sha256": "c841b1568a68ced0ef7d0205faa7a1f3cf1a2d7f2d10047c998c3f3786105b85"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Furnacia – La Crusc stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 847,
-      "sha256": "2ad1e5374ba816c88028bff4dfff3b37d985611dd77451556fa4d09cfbabcf7b"
+      "bytes": 943,
+      "sha256": "e2f2e18de55f87e25b16a97e52204bcce1049cbb8ffb5127f7437061209b8881"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Furnacia – La Crusc safety information",
       "url": "safety.json",
       "bytes": 1898,
-      "sha256": "9be246d803e0db1b30b3f6c37d3b0ea95ae7ab2e7ff048a92d4b6a0aacacd50b"
+      "sha256": "24ee950d572f1362ddb720c8c5c4ad92d9f616b9e5024735ed81f9d8c15ed969"
     }
   ]
 }

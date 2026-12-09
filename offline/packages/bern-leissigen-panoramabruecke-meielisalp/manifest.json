@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-leissigen-panoramabruecke-meielisalp",
   "name": "Leissigen suspension bridge and Meielisalp loop",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:43:42.567Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:15.869Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 642957,
+  "packageBytes": 643053,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64268,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Leissigen suspension bridge and Meielisalp loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106778,
-      "sha256": "99358ebd04d7efa55305c320cbc5923302560c712e9dff937844fc24ceaa6f2d"
+      "sha256": "146d42d5b7f361d35fd9ae99e7e015d39f72f785c1159c451d813e1449d6d580"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Leissigen suspension bridge and Meielisalp loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "0cd404b104b0f7087f52d3f44fc43a09b0a0fda8719549355fdacd738f018f02"
+      "bytes": 938,
+      "sha256": "ed1052eb9013a540774d0585cc8fd117a62cc0d08d9f1ae16776b7e032050256"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Leissigen suspension bridge and Meielisalp loop safety information",
       "url": "safety.json",
       "bytes": 2785,
-      "sha256": "272bf4a314859103e0e27b39068ae136878a7186106c544472583defec8330e8"
+      "sha256": "c7179f960ca6e2fc57f114bad1d8548358b63d9e921f56618bf521f91be3830f"
     }
   ]
 }

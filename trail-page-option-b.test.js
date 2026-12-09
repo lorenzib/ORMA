@@ -21,7 +21,7 @@ describe('trail page option B', () => {
     expect(read('trail-mobile.js')).toContain('put(save, saveHome, saveNext, null, more);');
   });
   test('Directions is the main button on wide screens', () => {
-    expect(html).toMatch(/\.td2-actrow>#getDirectionsBtn\{order:-1;grid-column:1 \/ -1;[^}]*background:#2E4034;color:#fff;/);
+    expect(html).toMatch(/\.td2-actrow>#getDirectionsBtn\{order:-1;grid-column:1 \/ -1;[^}]*background:#3D5445;color:#fff;/);
   });
   test('the wide-only parts are hidden on phones', () => {
     expect(html).toContain('.tp-reasons,.td2-save-word,.td2-stat .f-icon{display:none!important;}');

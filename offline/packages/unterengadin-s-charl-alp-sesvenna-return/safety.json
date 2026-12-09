@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "unterengadin-s-charl-alp-sesvenna-return",
-  "generatedAt": "2026-11-04T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.2,
     "ascentM": 288,
-    "highestPointM": 2075,
+    "highestPointM": 2100,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 57
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-04",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

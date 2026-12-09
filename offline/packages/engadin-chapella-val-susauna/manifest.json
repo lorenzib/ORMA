@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-chapella-val-susauna",
   "name": "Val Susauna from Chapella",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.771Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:34.440Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436317,
+  "packageBytes": 443767,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.62773,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2037,
-    "edgeCount": 2036,
+    "nodeCount": 2057,
+    "edgeCount": 2056,
     "trailNodeCount": 321,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.6,
     "ascentM": 236,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Val Susauna from Chapella OSM offline map",
       "url": "map.svg",
-      "bytes": 172339,
-      "sha256": "97ac9e3688b86089c56f82dc2dff1e684aa3d9174215f67c2ec009b298a7c875"
+      "bytes": 178812,
+      "sha256": "aa19216536f42f33e0e6b744ae6a9759fb301d23982f82c4171bdc4ced97d504"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Val Susauna from Chapella routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 98619,
-      "sha256": "adc4c9f8b822d357b36975a08700e0bc3b7000494ff282d1977d6a3a62d84419"
+      "bytes": 99545,
+      "sha256": "bfac51fe653294463922494dac7b3513013c62a213bae9e1e645f5d8df878c04"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val Susauna from Chapella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "c2bc49e6a4da8f2abcec46b1b6b5105ccf9c8e00b58e37204af3c0988d63ae8d"
+      "bytes": 945,
+      "sha256": "1ba3dfb7d355faafd03a77817b2395fe0e62181ea11edb110f52e3c987137439"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val Susauna from Chapella safety information",
       "url": "safety.json",
       "bytes": 2191,
-      "sha256": "55d4046772721710dee70b7bc85fb5af8bd5ff8d75c29837732f9636a74ef8b8"
+      "sha256": "fc70915aed95a742c5aa16189f4ddf255cb1d2404fed67bed4ab37bc7e5811a9"
     }
   ]
 }

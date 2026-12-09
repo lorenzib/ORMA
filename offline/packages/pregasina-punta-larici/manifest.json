@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pregasina-punta-larici",
   "name": "Punta Larici above Pregasina",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:40:53.435Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:35.215Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 927102,
+  "packageBytes": 927150,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83172,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.9,
     "ascentM": 406,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Punta Larici above Pregasina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 104454,
-      "sha256": "ec5668ed7ac94d9517a9be6fa9420e67fe8bbf469206566fc1e61f2c8eddfbbe"
+      "sha256": "0fa6625e2f9c72c6e4057f3d4f84e2639f5a0f95a96be3a9f7efb9d74ae0e333"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Punta Larici above Pregasina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 873,
-      "sha256": "ab48a7abcede039d4ca3f7b2e1b5ad7a20064c3b90f117ce554962611f7d176c"
+      "bytes": 921,
+      "sha256": "880a90284f7008d93e266620e8f278a562194c22b578205e0f75a848a14fa108"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Punta Larici above Pregasina safety information",
       "url": "safety.json",
       "bytes": 3150,
-      "sha256": "a94176c2f61ee4e38cb23c8de5c6de12d2dcce65ffdda1a92dd119159d464bed"
+      "sha256": "b0e53a4e4c78369ade8b0dd3369207847d40104c194a0705f034d749f9b75156"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-around-lake-st-moritz",
   "name": "Lake St. Moritz shore loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.760Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.625Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 796917,
+  "packageBytes": 797342,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.48511,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.3,
     "ascentM": 2,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lake St. Moritz shore loop OSM offline map",
       "url": "map.svg",
-      "bytes": 416644,
-      "sha256": "c4e40e7f8ddb6378055dc223e999a2b423a97e6cf6d9ed6c845119a52a683727"
+      "bytes": 417016,
+      "sha256": "95157ed1f65f7813eda8b33ee57babc71ec058d2a57b049d277d4f4ce8b76245"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lake St. Moritz shore loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 242352,
-      "sha256": "cc057e99d6aef72acfd7631d2c0361beeeba02bf73f97e28ef17131adf773c49"
+      "sha256": "f3a45942b265bcefe2e09441dcf0dd0eac0568f17c070f1c38b42f02f007a89d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lake St. Moritz shore loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "65e9a4c66800a8ef9de362fbea8e7df6fce51ee971b0ab3232133f2997bff2f2"
+      "bytes": 889,
+      "sha256": "58b0f80fa931bc853df873123a4bc2dd06aac02d66608cd800abce88c2905ed7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lake St. Moritz shore loop safety information",
       "url": "safety.json",
       "bytes": 1945,
-      "sha256": "4a7c401d1fc759678189e4d045a52c8959a2af8db8b8193337748a586f284e1b"
+      "sha256": "8e0be476cd9c0354aa132cfb6903d3e50454c33374eb27df35caa5e849761f83"
     }
   ]
 }

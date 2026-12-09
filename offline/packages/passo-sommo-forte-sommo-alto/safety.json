@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "passo-sommo-forte-sommo-alto",
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9,
     "ascentM": 350,
-    "highestPointM": 1581,
+    "highestPointM": 1589,
     "expectedDuration": "3 h 10 min",
     "difficulty": "Moderate",
     "shadePercent": 50
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-02",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

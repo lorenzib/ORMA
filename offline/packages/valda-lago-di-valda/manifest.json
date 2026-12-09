@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valda-lago-di-valda",
   "name": "Lago di Valda bog from Valda",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T01:45:09.704Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:45.352Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 662783,
+  "packageBytes": 662880,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20322,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.2,
     "ascentM": 650,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lago di Valda bog from Valda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 116599,
-      "sha256": "eb345b13c732ea493b014f2f5c6234ef94a405197232293082831ce95d607f27"
+      "sha256": "b3b04fff8c184402662819df74f3e765c050fcf6dcf19b423cb897faf36f8246"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Valda bog from Valda stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "c16d2a4c5a39e36078dd36f3ac2697190ddbd6d12ae3af8e550f1ef6a15db798"
+      "bytes": 978,
+      "sha256": "5504d46b3d7ba2ad2b3c14e9012a9e77370779ceb9c0a3ab73864f193b7f7ad6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Valda bog from Valda safety information",
       "url": "safety.json",
       "bytes": 3034,
-      "sha256": "977bec7e01605595fc4b733e55e15ecfe8e68fb9861602b78953f71f87f044bb"
+      "sha256": "cbb83b81f5734cb99a918ea295933dcf765b089d45b73dae99455427c6747021"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12182895",
   "name": "Talrundweg",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.206Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:23.993Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1522984,
+  "packageBytes": 1523273,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61928,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 15.6,
     "ascentM": 543,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Talrundweg OSM offline map",
       "url": "map.svg",
-      "bytes": 791288,
-      "sha256": "ed49bb21a7b1f622ebb7dbd486f3ef0ef92794c82a821ef9acdde76f9de5537f"
+      "bytes": 791481,
+      "sha256": "0f3d99049b3f23ef22d22c4e5917682f1f4aba5b781a9d8a6162f6a865c7c639"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Talrundweg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 590096,
-      "sha256": "18f2931909ee8bffa930c6fbc4d8751e9938a15b6e5004b981d42f40edf141da"
+      "sha256": "78766ea86325ebf98eabe66a8b09f35a35b6b7cb7dbb309698f481958cb76b62"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Talrundweg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 828,
-      "sha256": "21f5bf5faf6c333b805f557909493c01d7118b3a26f07c1bc1c0da7e2809ad9d"
+      "bytes": 924,
+      "sha256": "b7bfef17bbb5b0e5e5ca33fdc2c20c8324bbc33a84fd4c92366e3ab496e1795b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Talrundweg safety information",
       "url": "safety.json",
       "bytes": 2539,
-      "sha256": "15c953aac0b3eda84ae5490c782b009361410a9a3de3de6fe239be27e4688d2b"
+      "sha256": "02b9c30c43ed028b3fb4f0062100bf9bc7a491d46164e0ab7da52da52b72f8f9"
     }
   ]
 }

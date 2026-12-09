@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-sentiero-della-regina",
   "name": "Sentiero della Regina",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.599Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:00.327Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 623787,
+  "packageBytes": 622107,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76243,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4058,
-    "edgeCount": 4070,
-    "trailNodeCount": 242,
+    "nodeCount": 4028,
+    "edgeCount": 4040,
+    "trailNodeCount": 239,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.4,
     "ascentM": 104,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero della Regina OSM offline map",
       "url": "map.svg",
-      "bytes": 292982,
-      "sha256": "2d6284b796af1efdddf1a1a6c6f32578bb6b0b4df4a43fe7833fef9ce88417c2"
+      "bytes": 292597,
+      "sha256": "981a9b63a2d24a035be52b03b592d2e4cf8814c2519bedc9d689f787e910bb56"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Sentiero della Regina routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 191131,
-      "sha256": "27a805ecd1552e4d3242e4c7906bad09d0c057f2f123c1fb72ae1dbdb16e83ed"
+      "bytes": 189738,
+      "sha256": "fd2f37e5bea7b29bb4052643664f2eba317fb47d250fee59d17f5fb47620ce5f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero della Regina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "728c05cc4128826661a34422d5dc7dda1b50108199eca5d863681f63f42b4599"
+      "bytes": 940,
+      "sha256": "5568643a9a12b9c397f637a2dee2c15b894f463d97876015dc0a35bbd80732f3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero della Regina safety information",
       "url": "safety.json",
       "bytes": 2234,
-      "sha256": "46ced91c477fa7d09f2a5f5557b29b23768d2e0e30b8d811cdad03bf76b58bb7"
+      "sha256": "e19cf9c7489fa741a4e14b96898051975f4f41cb34a0b4a4c914ba305f5c93e3"
     }
   ]
 }

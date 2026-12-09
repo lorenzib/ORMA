@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-slow-trail",
   "name": "Slow Trail Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.024Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:18.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 925945,
+  "packageBytes": 926219,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68758,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.7,
     "ascentM": 72,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Slow Trail Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 605749,
-      "sha256": "0a30f53ad8060e03c7fd5390b4bf3e9a79fade5b00c52c191585a1225118afe9"
+      "bytes": 605926,
+      "sha256": "901cfadd4118bf0ca95f06ef61f8fd9058e805ac717f4c98870b2c3b128f9290"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Slow Trail Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 177670,
-      "sha256": "5016f2ab99390e1dea4ceb3d48599e2b492734cf7d5845d82da3a2bc3e39a88f"
+      "sha256": "8e1dbf7c2e2115f697a4afb8332f086d9d780f8edafc2584b3618aa605357ec9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Slow Trail Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 871,
-      "sha256": "5fa48f97841cf71b0f5d14a81c3f0ad0e14a92c3f16b9dc1ab27acf953b1ec0b"
+      "bytes": 968,
+      "sha256": "c8caea8f2775cd6eecce4d25fc56afd67407c4f3595e937a327e11d6557e1a13"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Slow Trail Weissensee safety information",
       "url": "safety.json",
       "bytes": 2532,
-      "sha256": "b2aa8afac3e929c5459ff2ebce958a39330883b1c02fda89f618fa7f30a584ca"
+      "sha256": "fd7cdcd7b3757b618545120d62e106e3934e0ae22bc34b3c4ff00a7b0f6c145f"
     }
   ]
 }

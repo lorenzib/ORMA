@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bormio-da-arnoga-al-rifugio-federico",
   "name": "Arnoga – Rifugio Federico, Val Viola",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.617Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:13.491Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 565830,
+  "packageBytes": 566072,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.4176,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.6,
     "ascentM": 562,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Arnoga – Rifugio Federico, Val Viola OSM offline map",
       "url": "map.svg",
-      "bytes": 228073,
-      "sha256": "a10bc43c9c5bc5283cbcf0172816faf1701bd14f49eeab39c6649d693524ef41"
+      "bytes": 228266,
+      "sha256": "e2b7ecf9912d99fc821e30da5be17524f535349afc9c38134598e8f92ac08b74"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Arnoga – Rifugio Federico, Val Viola routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 194669,
-      "sha256": "68ba5e873312d9a72d3f959f8a713831fbeca1daab17a1fee5aa792f0eefb9c3"
+      "sha256": "ce1f5148606ee5cefca7423df0ae32568270824143d0b740de0bd8cb1aca6050"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Arnoga – Rifugio Federico, Val Viola stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "989ffb278d8784aa6135c0db0d396bf688487abef9df12be94bcfab8a2aa7b74"
+      "bytes": 941,
+      "sha256": "01f0238cf1935550efbb34b6d6fae627e616dddbb94f6c1fb84035a43081cdd2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Arnoga – Rifugio Federico, Val Viola safety information",
       "url": "safety.json",
       "bytes": 2378,
-      "sha256": "60a15fe6106b7f0f8b4980109cc0b37225906ee31c50e9bd807db6a64f351153"
+      "sha256": "9b1c3f4b5f49fd989ca7213cde9935391c2b97162d6a5f0808f1e94f42af28cc"
     }
   ]
 }

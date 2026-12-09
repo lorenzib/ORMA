@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-terrassettes",
   "name": "Les Terrassettes from Boscodon Abbey",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T16:10:38.720Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:58.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 371342,
+  "packageBytes": 371438,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.49393,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6,
     "ascentM": 506,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Les Terrassettes from Boscodon Abbey stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "bea712776938093645ca460f14e2e9aaa3763498931324e178fffe8fb7c2bb25"
+      "bytes": 985,
+      "sha256": "0dc27ca92dee023f9fabd4fccaba4e10893fb2b9f95a785daeaf9829b9a1a2f9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Les Terrassettes from Boscodon Abbey safety information",
       "url": "safety.json",
       "bytes": 2900,
-      "sha256": "b95aab0e07d1296a21d4ab9db0b37b5d7a84d8c3b1aa4ce72e72b6bfca52f427"
+      "sha256": "9bad9faff698863c86163eb87b9d4f00f0b3ea3cb237527d176f1c14ae28f7b6"
     }
   ]
 }

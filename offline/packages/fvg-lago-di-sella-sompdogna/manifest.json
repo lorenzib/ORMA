@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-lago-di-sella-sompdogna",
   "name": "Il laghetto di sella Sompdogna",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.924Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:15.673Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 324492,
+  "packageBytes": 324785,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45366,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 2.2,
     "ascentM": 123,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il laghetto di sella Sompdogna OSM offline map",
       "url": "map.svg",
-      "bytes": 145907,
-      "sha256": "8d6cf91c46e4b25987dd7df3f32bd11ae29e07bba8cf06d4116b1cf57e444b2a"
+      "bytes": 146100,
+      "sha256": "b8e7052f90f8f7048ab55b63c90e43b41ca08be97316fe9b7fe5b557b9ddc87d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il laghetto di sella Sompdogna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42621,
-      "sha256": "ed417fc45944fa7b5d43f6584c0706dd9e90c2a474728315ecc9158d9a314bc8"
+      "sha256": "d5fe9d65a848175d7ba8554aa50a6fb46e46cdce2eed49d55e99625c680e0838"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il laghetto di sella Sompdogna stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "26d7af90d5de022f084c2f3ecbf28ad79c53f77154ced810e81fed580bc33d79"
+      "bytes": 989,
+      "sha256": "fdc1fae82672460a870acb7dff68e0e0a14f47d97f9b6e286d9782fb0cf5f485"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il laghetto di sella Sompdogna safety information",
       "url": "safety.json",
       "bytes": 1902,
-      "sha256": "5cd23cdd4aab251401f14718ef910fbf5b2f244abe6bd5ebb16f52f9fccca620"
+      "sha256": "99f331f84274910f9edea0fe3c8475c00f8592c9fb5f69f7e778008193162988"
     }
   ]
 }

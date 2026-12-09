@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-moso-monte-arnese",
   "name": "Moos to Monte Arnese (Hornischeck)",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.711Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:43.228Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 717706,
+  "packageBytes": 717948,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67896,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.4,
     "ascentM": 1212,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Moos to Monte Arnese (Hornischeck) OSM offline map",
       "url": "map.svg",
-      "bytes": 315371,
-      "sha256": "bec19fd79252cc441aceebb78feff60d2ebdc3535c7b800aab6a0c77e04f8b36"
+      "bytes": 315564,
+      "sha256": "c67503057b12ffa2289a77e6418294cca28e949b5f61a26aa4a0c119a6bf6b48"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Moos to Monte Arnese (Hornischeck) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 240375,
-      "sha256": "7a470931a5feeadaf3cfa7141449537ef3e0b12087efce531fcae20f271fd52c"
+      "sha256": "5b5e81ed2579580cfdbebf2442f7f1a0016056e9496ed6e99f4bc9d1761c3859"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Moos to Monte Arnese (Hornischeck) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "54b91480d0a3a6a9ceaa5c1226e2992ba6fa3dc895e4ddd5e8f51a42d3e2f8d1"
+      "bytes": 939,
+      "sha256": "c8232690ef8e686fa6e69037b2d31e698c7c3e045705f32f81d16b3280404b73"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Moos to Monte Arnese (Hornischeck) safety information",
       "url": "safety.json",
       "bytes": 2726,
-      "sha256": "56161503d0b294fdacdea6ca39984e2ea70c3cfdfa55e5d4eed10c0c30b2a986"
+      "sha256": "2143a7da23b57487f4b8861c502e93343cec846b28cef09467d2fb31003b0acb"
     }
   ]
 }

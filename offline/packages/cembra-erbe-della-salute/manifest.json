@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-erbe-della-salute",
   "name": "Le erbe della salute",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.663Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:45.811Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 482788,
+  "packageBytes": 482982,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.22589,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Le erbe della salute OSM offline map",
       "url": "map.svg",
-      "bytes": 300218,
-      "sha256": "865f81f224e22b35d7d7e30c53cba69d90a66f393155b218cff300ad353aac2e"
+      "bytes": 300411,
+      "sha256": "1d9a8b9985682916a7265b228c95e8cb6e8914ed2e68ced721f83b7b12808b61"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Le erbe della salute routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 52073,
-      "sha256": "d320d062f131f50f3096bc6935cce5319795c4549dc6ca9569a7586138c639f9"
+      "sha256": "da0466fdac8dad24c954c2545508ae18c69f86af729e759c5ef467356dcfa060"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Le erbe della salute stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "eec8795a716fb8b72655c20772156dd104e627a2402761298c1bd9de7dcb5fcc"
+      "bytes": 831,
+      "sha256": "6b6f9f46799471833ce1df4f3211f5838e95289b6699d25ae79edb6a7c1fe712"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Le erbe della salute safety information",
       "url": "safety.json",
       "bytes": 1861,
-      "sha256": "00da0e0701a0602ecb64fc1ae0075d806b97053378c5edfd251ce35fceb3d440"
+      "sha256": "01c1a83fee7fa963b6345582983d12023106be4f3919f3be7199d01d1e688c31"
     }
   ]
 }

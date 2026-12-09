@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-giro-monte-corona",
   "name": "Giro panoramico sul Monte Corona",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.668Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:45.195Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 584362,
+  "packageBytes": 584557,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16159,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro panoramico sul Monte Corona OSM offline map",
       "url": "map.svg",
-      "bytes": 321955,
-      "sha256": "eb7e93fd5229d44852f8f568bfd1fde39ef2e67db804b1728c85873c6f105e66"
+      "bytes": 322148,
+      "sha256": "3297314e044c326d9e83e9c8591ae08a50677bf8f958961139fd10304d8ef517"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Giro panoramico sul Monte Corona routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 109978,
-      "sha256": "bce425d66403391ff96ba035589f0cf86c8245bf4639d74dd0ec6e75a050bc95"
+      "sha256": "1ddb9137f3d13295e1360677448144f6d24ed9663ea629179d0a6e36f742a717"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro panoramico sul Monte Corona stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 875,
-      "sha256": "4ae7514f00bfd5d800f693188007efb13fced70629f4ce5711f43cf585203db5"
+      "bytes": 877,
+      "sha256": "3191925e397cf96dce0ed124f295955a0dc92f33770af1059d08127fdd3c8484"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro panoramico sul Monte Corona safety information",
       "url": "safety.json",
       "bytes": 2114,
-      "sha256": "90e25811b663f5fe08c83edf933b5a9af10124b2fa52379a3e44d44f1bbf6f02"
+      "sha256": "52431a6c91ca45bbaeea97fc54f3b762189c905e17181c5db37dc38ccd74ef46"
     }
   ]
 }

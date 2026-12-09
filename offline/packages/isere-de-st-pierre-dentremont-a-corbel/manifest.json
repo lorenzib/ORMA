@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-de-st-pierre-dentremont-a-corbel",
   "name": "Saint-Pierre-d’Entremont to Corbel loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.965Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:39.251Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 712708,
+  "packageBytes": 713191,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.41152,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3157,
-    "edgeCount": 3166,
-    "trailNodeCount": 783,
+    "nodeCount": 3159,
+    "edgeCount": 3169,
+    "trailNodeCount": 785,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9,
     "ascentM": 450,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Saint-Pierre-d’Entremont to Corbel loop OSM offline map",
       "url": "map.svg",
-      "bytes": 379601,
-      "sha256": "6d84cfc506433e66157d9367e4c58e1609025c8cadcd7173dd1110428146f1cd"
+      "bytes": 379864,
+      "sha256": "66198a924afded065ab63d7a978d3ba442a85db1a4fa7c4347dc04b51c145337"
     },
     {
       "role": "route",
@@ -216,24 +216,24 @@
       "required": true,
       "label": "Saint-Pierre-d’Entremont to Corbel loop routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 156637,
-      "sha256": "b3457d4aaedac5574e0f3f55ac8d2275bbbc2bf2420a260a96629ccedf42c1d5"
+      "bytes": 156761,
+      "sha256": "eb87427b39427c21dbff21642484a5cf4fe54e1788b71e0ef31f7c95b287193c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Saint-Pierre-d’Entremont to Corbel loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 883,
-      "sha256": "83178508e80a925a5207f685a23fe84dc46152f8f7b6c9e64a3cd00396340770"
+      "bytes": 978,
+      "sha256": "62137d3708d9458e04ab1c8561152ffd4b08287d1907ecee3a660d3e1da4edd7"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Saint-Pierre-d’Entremont to Corbel loop safety information",
       "url": "safety.json",
-      "bytes": 3754,
-      "sha256": "0033c14d875cbc38f274ea06a655b6bd45cd7ada2d84269b4a61190d27080ef0"
+      "bytes": 3755,
+      "sha256": "1be10a7b0a10c1126a39a296217bd343390d99605f225c8eb03fed76f4d04334"
     }
   ]
 }

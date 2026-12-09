@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trambileno-eremo-lago-san-colombano",
   "name": "The hermitage and lake of San Colombano",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T15:47:34.587Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:50:40.666Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1017093,
+  "packageBytes": 1017237,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85556,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 6.2,
     "ascentM": 130,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The hermitage and lake of San Colombano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 210307,
-      "sha256": "9aa3324e528a6d44ca9abfd4edbc7689e98164fa170149fd136a51853bd60a28"
+      "sha256": "31753c7e9710a42e894635625756e8546318257dae869b4c1c59633b82469017"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The hermitage and lake of San Colombano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "2e53c51c50f7008fb4050ea94ba2cfa6052a658eab48ede0a1bf53eae447aa02"
+      "bytes": 980,
+      "sha256": "e7b55048d5e36ab7107e23a9d1d6c27988756960ff955a94fa30ba304c6a9d2e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The hermitage and lake of San Colombano safety information",
       "url": "safety.json",
       "bytes": 2856,
-      "sha256": "d45468a1979aa0028c97ad3834e01f871d914604ad938fe86b83ca921a86ad8b"
+      "sha256": "594e4103a794afb3af663e64e2ee1c70ae5cdc35ce14271dd206ab705d93ebb3"
     }
   ]
 }

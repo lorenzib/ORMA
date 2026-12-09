@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "settimo-vittone-pergole-castagneti",
-  "generatedAt": "2026-11-21T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 6.7,
     "ascentM": 308,
-    "highestPointM": 459,
+    "highestPointM": 472,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 6
@@ -74,7 +74,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-21",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bayrischzell-bayrischzeller-hoehenweg",
   "name": "The Bayrischzell high path over the Seeberg and round the Sillberg",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T19:45:08.229Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:28.621Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 571512,
+  "packageBytes": 571563,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.63538,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 15.2,
     "ascentM": 643,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Bayrischzell high path over the Seeberg and round the Sillberg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142791,
-      "sha256": "cfa24631cbd22a1ef74df0c407f4d30ae503abbb573c2eb27d98c9a0f03587a0"
+      "sha256": "733680094e811377e4f8f6bdba7e651f1d94a3d6a6fa5c526d155c4a6648c2ba"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Bayrischzell high path over the Seeberg and round the Sillberg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "050683a76546966da961c2734bef26314c1074b29ff442fd4a8e07dcce13eff9"
+      "bytes": 952,
+      "sha256": "3ed3dbc9a38a994edd3f22f2ff905e7d5dc9edeb087c1b1f2a7d2171af9aa86a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Bayrischzell high path over the Seeberg and round the Sillberg safety information",
       "url": "safety.json",
       "bytes": 2465,
-      "sha256": "dca2294d5386ba2cae4e5a9897ca73ee50cc11fe8dbfaa036595a12a152669d6"
+      "sha256": "e0427ae985ed25aac806122f8274015aad61a66f9d930b84096abc5f2709fcca"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-rundwanderung-um-den-weidachsee",
   "name": "Round the Weidachsee",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T14:13:54.557Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:32.257Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 533212,
+  "packageBytes": 533277,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.35913,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.8,
     "ascentM": 40,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Round the Weidachsee OSM offline map",
       "url": "map.svg",
-      "bytes": 290182,
-      "sha256": "aa3b07f87564acb60ed9c6e09b2c85c3f02e74308535023aa274188e6b7f478c"
+      "bytes": 290198,
+      "sha256": "be9ecf5ae9489375f40032074087a9c7dc538f1f5b7d8acd66f3e647cb95707b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Round the Weidachsee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 105230,
-      "sha256": "aacd59d13a83653ff7d35d6527e983ea05c50d6f1c97b94aaa7130df9f694210"
+      "sha256": "7449250345dc59a6680b37ca09ccc63972636d82a5e36477f8586303bb37b886"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Round the Weidachsee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 853,
-      "sha256": "091acba6d88a6771fb7df80c6b65cbbbc96b1f07a3e6c65683bba84be339cf87"
+      "bytes": 902,
+      "sha256": "7eaa015a9209ea5b484d4b6cfe494e9e1dfb95ef49fee407901d1e61a0c4c832"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Round the Weidachsee safety information",
       "url": "safety.json",
       "bytes": 1941,
-      "sha256": "cc0a387e7a082baf40b3155d378a96277f6b3002f74986155634bb312e62a63e"
+      "sha256": "d8b77ebb00113b1605f7e3e265804813217b614ed986ebd3dab44dac55c00b4b"
     }
   ]
 }

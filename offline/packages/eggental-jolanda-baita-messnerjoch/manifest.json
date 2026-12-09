@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-jolanda-baita-messnerjoch",
   "name": "Jolanda to the Baita Messnerjoch",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.745Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:41.636Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 521556,
+  "packageBytes": 521845,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43032,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 152,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Jolanda to the Baita Messnerjoch OSM offline map",
       "url": "map.svg",
-      "bytes": 325979,
-      "sha256": "2742739b98ed179f33997de13d7905afcc5199139cafce340ba31414cc8c6a1e"
+      "bytes": 326172,
+      "sha256": "55186160dc5de88ebb7b0b697b88863789f65b804ae8ee2ceed0a4a83f90de6e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Jolanda to the Baita Messnerjoch routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 57382,
-      "sha256": "0a2eb9a30a7c78371923ec8821f4baca57e385bc24263840e7feb59f06c303a7"
+      "sha256": "8edd5bc77c2ed2de4026488b3da5db88946baadfc10d55870f0458a3b9a01b99"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Jolanda to the Baita Messnerjoch stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 845,
-      "sha256": "dd0de125b5b61fd6bcece81e4a5d976b4ac784e5cfe583314b3af96d44fc6b45"
+      "bytes": 941,
+      "sha256": "6118d049b5b832e7ca1241fcfe547bf6a7e24a6b146353ba6b081aaa9b9edba5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Jolanda to the Baita Messnerjoch safety information",
       "url": "safety.json",
       "bytes": 1856,
-      "sha256": "d3616f5a6f2923f4f017075bb74d8c9f7ed0af86f857078a99dd64103b6601fe"
+      "sha256": "f27ec32e43190e30796fd8006f71e924d103dc3bcd3f6d08f8ef2d234fabc989"
     }
   ]
 }

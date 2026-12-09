@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brentonico-cazzano",
   "name": "Brentonico to Cazzano through the vineyards",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T23:43:58.197Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:26.429Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1534023,
+  "packageBytes": 1534119,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80758,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.2,
     "ascentM": 178,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Brentonico to Cazzano through the vineyards routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 244061,
-      "sha256": "69f8dff181b74d821006b86cb386de7bc538646f4bea8dad7fb122eb109a73d7"
+      "sha256": "7005f3990d7ee1428cec8192c1c9539dda6400f57afa4a98a51957a350bc8e4e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Brentonico to Cazzano through the vineyards stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 819,
-      "sha256": "9887d4b8deca1ea5e19e3eeeac238457dc6492c90c54464bba30796fc82014a2"
+      "bytes": 915,
+      "sha256": "1fdf40a981aabe4db736559566f4c0affb97ffd23aa55b31cfecbd0fdb81b98f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Brentonico to Cazzano through the vineyards safety information",
       "url": "safety.json",
       "bytes": 4495,
-      "sha256": "ccfb9879a5d940c30f018968b8af726a5af94bdcaa19871181140efe9ad1d3b9"
+      "sha256": "c790446a6b3bd782c86fdcfd51a285ca20022810cd65e402d9cac1c1540d561c"
     }
   ]
 }

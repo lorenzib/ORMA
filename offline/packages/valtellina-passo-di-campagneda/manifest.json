@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valtellina-passo-di-campagneda",
   "name": "Campo Moro to the Passo di Campagneda",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.930Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.151Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359330,
+  "packageBytes": 359573,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28765,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Campo Moro to the Passo di Campagneda OSM offline map",
       "url": "map.svg",
-      "bytes": 140905,
-      "sha256": "5c54cd1dfeb9df638f99db5f2b97a27e67db8596536ed21989336d5ffd22060c"
+      "bytes": 141148,
+      "sha256": "6c0fccc9e9a3d272271a04665e05bf2a624a3c41cd6dac19d849f9798c09fae3"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Campo Moro to the Passo di Campagneda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75388,
-      "sha256": "7e346bd4a696d4b5d6f0ef6f1068f1a4e5b03d067e2852b002ce576c95126b29"
+      "sha256": "49a977bb95ca46568e8eed7acd3106d7485c6df96f05c68bd4eef9162f2035ae"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Campo Moro to the Passo di Campagneda stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 845,
-      "sha256": "38d88ba220a1002847cf22fd5d9fcdf5f465b9c910bf6b4ba65bb9537eb3044d"
+      "sha256": "d3320e1627173050b55096c6f2de3575a2177c80a97f8a9f1e6e119ac8ee200b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Campo Moro to the Passo di Campagneda safety information",
       "url": "safety.json",
       "bytes": 2243,
-      "sha256": "633c34ce6ffd2b2599c88b0484c463cfb18bf29076144d596f7f897addf0395e"
+      "sha256": "9a275d9cb685f46cfafb27799ac2b2771883f019e4a4b7358faf14fdc5f0b009"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-tonadico",
   "name": "Tonadico",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.568Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:37.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 896777,
+  "packageBytes": 897068,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17217,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.8,
     "ascentM": 57,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Tonadico OSM offline map",
       "url": "map.svg",
-      "bytes": 612205,
-      "sha256": "1e44be51e97dd9ce512152b925c0a6bb007dde3b0910a3985a5e6d75ee6e6498"
+      "bytes": 612398,
+      "sha256": "a6999634dcf8871e95dbd5c70f8ff8ea2ca282584e7c238be4d7e2c217685d67"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Tonadico routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 147170,
-      "sha256": "6aec85cf3426d15ca3936868b7d9af6d3be7c39f204ef7e8f52ba8c6d2d4fe16"
+      "sha256": "04e631b51ad9ca03efbec6ecb2e8b77d494a2fecfe6471d1d9fafcd9f3dd4c24"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Tonadico stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 815,
-      "sha256": "52083d444dfa61316df581ba841c2fe36c4c354bd5ab9574f18fd2dd784f7339"
+      "bytes": 913,
+      "sha256": "29461458a357f40736f70d1a0f30f63839fa0fa9bffc1debd72e0170c87bcd9e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tonadico safety information",
       "url": "safety.json",
       "bytes": 2493,
-      "sha256": "00c51b2264fff38e40f6015b023b72b5133d06501d4b1728b43f2cd5daaed6cc"
+      "sha256": "14c22eb00176afeda94c6a0fa144527652986ab5dc2986a455607125134d1cc0"
     }
   ]
 }

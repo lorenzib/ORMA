@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kiens-murmeltierweg-gruensee",
   "name": "Marmot trail to the Grünsee",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T16:23:49.208Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:51:41.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 653716,
+  "packageBytes": 653761,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.8351,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10,
     "ascentM": 703,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Marmot trail to the Grünsee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 139082,
-      "sha256": "71f402c2c0105292488c32456cdf1fae1b96d31a4ff30d4fdb0ad50c8762ffd1"
+      "sha256": "8870acf51011fe3adb224a2b72f5e1af63fc6986867f330f32c546d90ab3512c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Marmot trail to the Grünsee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "a479ffeaef3d1e4b6bf28c09e15b4b614f143eb170616d4ec0d70651d355e9c1"
+      "bytes": 935,
+      "sha256": "6cdd6f36d4b3ae3f5798af0b13d410f7abcca25ed4faa9ed446d9ed89c88a3e2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Marmot trail to the Grünsee safety information",
       "url": "safety.json",
       "bytes": 2366,
-      "sha256": "64b65c76854f94f6ceaf3fd0541ce13cc07f7e1977e56be1bfae663ed1d6b5b8"
+      "sha256": "650d270be0b9e204c8a62a433aa6b14e5380989dc114d570c7d1f12f799209c7"
     }
   ]
 }

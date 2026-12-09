@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "eggental-escursione-per-famiglie-dal-lago-di-carezza-alla-malga-stadl",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 4.2,
     "ascentM": 32,
-    "highestPointM": 1571,
+    "highestPointM": 1578,
     "expectedDuration": "1 h",
     "difficulty": "Easy",
     "shadePercent": 21
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-29",
       "licence": "ODbL"
     }
   ],

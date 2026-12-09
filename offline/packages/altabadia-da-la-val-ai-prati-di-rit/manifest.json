@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-da-la-val-ai-prati-di-rit",
   "name": "La Val – Prati di Rit",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.549Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:49.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 697499,
+  "packageBytes": 697742,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6429,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 14,
     "ascentM": 728,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La Val – Prati di Rit OSM offline map",
       "url": "map.svg",
-      "bytes": 292736,
-      "sha256": "1c7559668a995f61dcfb7584f94b67e3378dd2954199baa629a65df0c996cd30"
+      "bytes": 292929,
+      "sha256": "a8103381bad300afffe61ed79378ae54aec021bd10368c63db7106eb8ff7880b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "La Val – Prati di Rit routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 228211,
-      "sha256": "ca7e42311ebe0aa6bfd0466c48837b33bf26f42dcac00383d1db13f3e6b81fe5"
+      "sha256": "133a3bc4615d0a7e3cc1ccd815621dfd45aa592fd02a5be3522ba9a1fdbf504b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La Val – Prati di Rit stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "b236da814aacbe105af3136e8b5e5c67520e30334c5c8a74e4b5e7a3ffededd4"
+      "bytes": 953,
+      "sha256": "5ef8cecae5bcaadb91cdf7608203454984c756980e37ead416f2e380c78392e0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Val – Prati di Rit safety information",
       "url": "safety.json",
       "bytes": 2408,
-      "sha256": "a8ecb9476a0115022489f88c71258486d4c752fb43d7252b913d06767800e937"
+      "sha256": "ee187c0f5a3c5a401b34b53554970c863a822e524096b5e0866013e25b259fa9"
     }
   ]
 }

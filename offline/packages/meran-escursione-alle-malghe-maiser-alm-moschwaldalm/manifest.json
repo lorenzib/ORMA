@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-escursione-alle-malghe-maiser-alm-moschwaldalm",
   "name": "Maiser and Moschwald alms loop from Falzeben",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.079Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:35.615Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 511070,
+  "packageBytes": 511361,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65954,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.1,
     "ascentM": 369,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Maiser and Moschwald alms loop from Falzeben OSM offline map",
       "url": "map.svg",
-      "bytes": 232269,
-      "sha256": "1d6f73efc5b59df8f2448c14e8c906fd3dd1bcbc58ca215c916dfe655fd7f1e4"
+      "bytes": 232462,
+      "sha256": "0e2755ab027a8ceff4d580ef2f74124306330e74f8a0e2d74106dae2aae6bdd3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Maiser and Moschwald alms loop from Falzeben routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122012,
-      "sha256": "a968ee40bc242652638b9c3c454de4e6bd1c26dcf0ed39c5b5337b9c3c50b8d5"
+      "sha256": "9d45c7aa0b4b53d415ee3cb9f76acb58dc0ec70b46de02702b3e9a92b70a220f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Maiser and Moschwald alms loop from Falzeben stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 916,
-      "sha256": "af4b8cefafd42f782536196918765cab1e68347524a76fc13fa960374f94b291"
+      "bytes": 1014,
+      "sha256": "5384849f78aca33b6a4bb8a60d35e4fa9840b077ae7271c14f2af7b93095099c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Maiser and Moschwald alms loop from Falzeben safety information",
       "url": "safety.json",
       "bytes": 2656,
-      "sha256": "7abdfa3c0ca4d48ee5f2c1d56ec6908facbaa1c2182c5c555a5770c426299ce1"
+      "sha256": "78cf2ed0e0dce89ac12eb178b9693f70578a14cb978b49a8127cc1c386349e91"
     }
   ]
 }

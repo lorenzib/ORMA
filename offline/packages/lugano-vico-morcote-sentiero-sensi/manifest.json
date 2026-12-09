@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-vico-morcote-sentiero-sensi",
   "name": "Path of the senses at Vico Morcote",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T19:30:10.484Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:39.327Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 446874,
+  "packageBytes": 446920,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92619,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2,
     "ascentM": 90,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Path of the senses at Vico Morcote routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61056,
-      "sha256": "d3b5af889c32fb5cea5b5a8d82e5c71116fb9d2aff25fdc1a7db03f5a0873f6f"
+      "sha256": "5d5026581ac0a2c85987796866f34c30634457da0a3590ee2e73274d8f8d6d39"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Path of the senses at Vico Morcote stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 832,
-      "sha256": "b5859604f50aaa5694b641b109b276f96c92daf2af36d17800326d6f325e55c9"
+      "bytes": 878,
+      "sha256": "9536e117c58bdc4c7ce267ae7cb3031fc0cdcb8d9acbabda2083d18c10e896b0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Path of the senses at Vico Morcote safety information",
       "url": "safety.json",
       "bytes": 2171,
-      "sha256": "11f80d0bb4d06ca91cfbe41d5db6a2e1cd7cda1cf2b2b64bdf1d6f639d807662"
+      "sha256": "a7c4d31f7701683970b2ee424ac713f0d0568a4b3074281920a2b695f14473b6"
     }
   ]
 }

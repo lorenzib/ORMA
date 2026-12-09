@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "haut-giffre-chatillon-sur-cluses-to-cluses",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.7,
     "ascentM": 260,
-    "highestPointM": 749,
+    "highestPointM": 759,
     "expectedDuration": "2 h",
     "difficulty": "Hard",
     "shadePercent": 46
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

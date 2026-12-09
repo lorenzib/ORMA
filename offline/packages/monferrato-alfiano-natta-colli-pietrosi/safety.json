@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "monferrato-alfiano-natta-colli-pietrosi",
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6.52,
     "ascentM": 178,
-    "highestPointM": 442,
+    "highestPointM": 447,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 49
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-02",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

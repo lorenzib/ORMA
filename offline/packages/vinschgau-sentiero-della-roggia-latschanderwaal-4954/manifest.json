@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-sentiero-della-roggia-latschanderwaal-4954",
   "name": "Latschanderwaal, Latsch to Kastelbell",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.978Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:27.236Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 878536,
+  "packageBytes": 878775,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61013,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5.6,
     "ascentM": 25,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Latschanderwaal, Latsch to Kastelbell OSM offline map",
       "url": "map.svg",
-      "bytes": 471437,
-      "sha256": "4fcba81c9681e559ce5faad35560bea0d5dceef131f21d6291d4545c19df3c4f"
+      "bytes": 471630,
+      "sha256": "252192d2ff803342629781caa0fe56005033ee20234ba4203a345eebfa358178"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Latschanderwaal, Latsch to Kastelbell routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 268611,
-      "sha256": "aca6d66a0ccb685983360e2c29e5a450ccc3440e700224b12da55290d94df84d"
+      "sha256": "912e9401f2a852e37592464f1179972ade07d3dc6b28ababe3f80bf51dca5c80"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Latschanderwaal, Latsch to Kastelbell stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 852,
-      "sha256": "ad347a199a8619a6fcf78daecc3b1a7fd046a2b06eb6d89e753610805a29c333"
+      "bytes": 898,
+      "sha256": "9abd6e203792d0f7f5cb0a6676de01e7775a4095e92c3a7b8aed9c84a3bb947a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Latschanderwaal, Latsch to Kastelbell safety information",
       "url": "safety.json",
       "bytes": 2736,
-      "sha256": "74625c7858fb0c2960bd79bf04b11edabd2ae5b84f92ad0aaa42312d64cb990a"
+      "sha256": "5ef17a1b3e073ab23a28459a08a9c80747e30b9c45a5d3ca9b94a58cb781f3e6"
     }
   ]
 }

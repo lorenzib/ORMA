@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-lago-di-carezza-baita-haeusler-sam",
   "name": "From the Lago di Carezza to the Häusler Sam hut",
-  "version": "2026.12.04-beta.2",
-  "generatedAt": "2026-12-04T10:46:58.974Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:51:42.118Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 627733,
+  "packageBytes": 627831,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.39247,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13.1,
     "ascentM": 214,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From the Lago di Carezza to the Häusler Sam hut routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 167255,
-      "sha256": "344c4ed235759c357ecdba1185f48b66553f81b986ebf909b8f766a73b5fa4a7"
+      "sha256": "a073d757df64f1ce0291ac21987b379a0d0655964d3dd2a12e8734056864a547"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From the Lago di Carezza to the Häusler Sam hut stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "92d4b846b8abafee86b2ac52b9254163f6e951fd3f02325f1d150acc64ec4336"
+      "bytes": 998,
+      "sha256": "d90d0049edec8a554769ca43f43cc9fbeafeb1234b7a3dfb91b6f42695ca528c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From the Lago di Carezza to the Häusler Sam hut safety information",
       "url": "safety.json",
       "bytes": 2622,
-      "sha256": "9a83ecda7a524f48b35bbe8e05de2696673d0ac07a8ce22cbba76a6af39399b1"
+      "sha256": "a6f3ff8074da1fc602914b4c05810a5abf6c7359c0f2130553c0229407b77620"
     }
   ]
 }

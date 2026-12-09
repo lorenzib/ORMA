@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beigua-vara-monte-rama",
   "name": "Vara Inferiore to Monte Rama",
-  "version": "2026.11.28-beta.2",
-  "generatedAt": "2026-11-28T21:44:06.973Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:58.223Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1150734,
+  "packageBytes": 1150783,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42437,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 13.7,
     "ascentM": 666,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Vara Inferiore to Monte Rama stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "1c2de2d0d61b9b40e654398591dc36a25f9f9ccf33ffc63fec279de07ed9e69e"
+      "bytes": 942,
+      "sha256": "1d3695a22b8ae66b4cea622ffda6c538b420ef6aeca7c9c0c5377034641e3c0f"
     },
     {
       "role": "safety",

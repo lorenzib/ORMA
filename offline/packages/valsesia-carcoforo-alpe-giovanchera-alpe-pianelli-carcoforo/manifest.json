@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo",
   "name": "Giro del Ginepro from Carcoforo",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.893Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:36.485Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 397388,
+  "packageBytes": 397923,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90483,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1792,
-    "edgeCount": 1811,
-    "trailNodeCount": 530,
+    "nodeCount": 1795,
+    "edgeCount": 1814,
+    "trailNodeCount": 533,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 500,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro del Ginepro from Carcoforo OSM offline map",
       "url": "map.svg",
-      "bytes": 154396,
-      "sha256": "69e15cd85551de5105015c406c08fb692606e440dc1fe942df29b9d7bc4db11e"
+      "bytes": 154691,
+      "sha256": "cfb2e5cfdf45b15a8a89ebef4e86930d31419b2e8c73cb316c4d87c118f836e9"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Giro del Ginepro from Carcoforo routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 84893,
-      "sha256": "e4a7b75192d95a59a3c33bc218bfb5ed3c5900a3fdf2261407a4f0ac0d421236"
+      "bytes": 85035,
+      "sha256": "518e1362f025e0b49aa880e9f893643c06d93399da005edda999cce5df779983"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro del Ginepro from Carcoforo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 923,
-      "sha256": "d27443c66ef5f1bc169c5b41e96c049f5cec06514a870e9aecba43d9558a7748"
+      "bytes": 1021,
+      "sha256": "3efe7e8ca870c1c29cb2d575969a83be004c1f683938f06260133a227f72a67c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro del Ginepro from Carcoforo safety information",
       "url": "safety.json",
       "bytes": 2029,
-      "sha256": "2522b1805e76effaa355d81871177dc2a3a81f4d6b2041738cce7e1add024de8"
+      "sha256": "99773fcd5aca5be0118a38d9c8047202c96afdbc09f858efc0dbcc30bddb4607"
     }
   ]
 }

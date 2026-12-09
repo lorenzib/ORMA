@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "veneto-tre-croci-marana-passo-della-porta",
   "name": "Marana to Passo della Porta (CAI 203)",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T19:38:21.880Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:10.894Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 927776,
+  "packageBytes": 927778,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.64043,
@@ -217,15 +217,15 @@
       "label": "Marana to Passo della Porta (CAI 203) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219234,
-      "sha256": "93e4876d96ade18476bb9f7da78e5b54dd1cfcd5e7a246d7c7ff03f22bcf3fae"
+      "sha256": "205ab6e5595d47ff31f6558a980f8cbed176ba3ed1f57a9b3e3075d5f78befa5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Marana to Passo della Porta (CAI 203) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "2ac93fd89eeed78ffd80f28b6f5e79491c4b1f77f0e950aac133073d119724cb"
+      "bytes": 904,
+      "sha256": "76799a517b8df664ea15cf13609330f7eb6bebfcc1af8b5c2421b1313728ee39"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Marana to Passo della Porta (CAI 203) safety information",
       "url": "safety.json",
       "bytes": 2836,
-      "sha256": "ab7f08e94b7c778181629416a95934920c75eb53e8a78c326ce4ee2afd7c8e7c"
+      "sha256": "2dd13c345bbce12a496b5f5cecaca96c993ee79223bb4411bb429aa3d005eb9c"
     }
   ]
 }

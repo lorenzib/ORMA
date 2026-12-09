@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-14376573",
   "name": "Crêt de Talière",
-  "version": "2026.11.21-beta.10",
-  "generatedAt": "2026-11-21T22:46:49.250Z",
+  "version": "2026.12.09-beta.11",
+  "generatedAt": "2026-12-09T04:47:32.834Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 280819,
+  "packageBytes": 281059,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.19973,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.1,
     "ascentM": 291,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Crêt de Talière OSM offline map",
       "url": "map.svg",
-      "bytes": 93207,
-      "sha256": "4f4a3ec63a2a1b12309b7f666b8ff892b916d565bf0c5e893b87f2530e5263a9"
+      "bytes": 93400,
+      "sha256": "93eeffb0520d05a52255007cdb4ff5e0dbf3b86cdea75a656cf7c5facf39674f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Crêt de Talière routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 57891,
-      "sha256": "3445424d7042c0696934e2f5f095a23dd8936ca1e547d3ae50a6ce4dabb4c883"
+      "sha256": "2c379821e0e58e57ba3c0c2346dfdd97f960b60f44fc3ebf0207c037adba2d4b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Crêt de Talière stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "417f1cc969810455d9ae28f52ab828e75da4e75656c4bb4934c92148dee7e467"
+      "bytes": 874,
+      "sha256": "6cf1a8efbd752672400cf1952c1fc7efffec1c4e21766d2f300a5beb28bcac7f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Crêt de Talière safety information",
       "url": "safety.json",
       "bytes": 1387,
-      "sha256": "485bb5b74a4d6ab2ed17f37605113df38dc26cd8172929c925136194ca55652e"
+      "sha256": "9e2888b48f2b70935546c9762a54c7abbdb1591ec1c42e9d086ab802a36c8748"
     }
   ]
 }

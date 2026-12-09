@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "paganella-passeggiata-del-ciclamino",
   "name": "Passeggiata del Ciclamino",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.472Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:12.572Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 636747,
+  "packageBytes": 636986,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1343,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.9,
     "ascentM": 76,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passeggiata del Ciclamino OSM offline map",
       "url": "map.svg",
-      "bytes": 411482,
-      "sha256": "cb3d31fd1a1513263b9faceba3c9d0ef2de2b2772664f95646c03dffcd706d87"
+      "bytes": 411675,
+      "sha256": "9993a5611d16679602d2186ddf0846cd8494675602fddfb916cd03817f4fc6dc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passeggiata del Ciclamino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91167,
-      "sha256": "2c2cf886c251431534c3d5cb91dddc6d6f90e03651991703f12d9909bc044b3b"
+      "sha256": "0777c53821986070234da6f188a3300172bc0225ab374cded47687898960ca3d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passeggiata del Ciclamino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 883,
-      "sha256": "b7b9b2d7c2c3736e604246169ab5c35c3ba7ef51a1f91f7ba9c6cc9c480677c6"
+      "bytes": 929,
+      "sha256": "af94441208e53d1283d5dbda8bba5c072bb0d4961b182b834e7cefc63da71345"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passeggiata del Ciclamino safety information",
       "url": "safety.json",
       "bytes": 1937,
-      "sha256": "1fa10e4c6b0294bff185f23d2c07badd5996841869b5bad2e9de654688a8c01b"
+      "sha256": "fb01a4b33a8cd8d851c7b9100c2c63144d39a1e7ce3009da0900beea95a32217"
     }
   ]
 }

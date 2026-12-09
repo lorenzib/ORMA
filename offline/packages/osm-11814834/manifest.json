@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11814834",
   "name": "Geotrail Bula - Pufels - Bulla",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.143Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:22.328Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 866726,
+  "packageBytes": 867111,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56036,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 7,
     "ascentM": 345,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Geotrail Bula - Pufels - Bulla OSM offline map",
       "url": "map.svg",
-      "bytes": 633518,
-      "sha256": "448252d3bc8b9c7408bfe3bba2134531ec3ad9d2e7f9da77a1006a2b05b7a9ec"
+      "bytes": 633756,
+      "sha256": "a5da3cb84340f57e7fc9cafd3777b22f38894fb244ed2e89b6e3938144cfd6dc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Geotrail Bula - Pufels - Bulla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97753,
-      "sha256": "967cfe79e9e9b3c98ace6c4f4a34ec9d186a90b5ce5e35868070c3cccdefcb06"
+      "sha256": "dfa30d1e6e661a194cc6101b1e80af545976722d8004aa6478435a7c45e44161"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Geotrail Bula - Pufels - Bulla stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "e08637753392129df2d8573560215daabafefe8829ffbf727ef70283657f822f"
+      "bytes": 972,
+      "sha256": "b539b9a13d7829501036fa7f4db396cc2242d93146ad34b136f837e157c89db8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Geotrail Bula - Pufels - Bulla safety information",
       "url": "safety.json",
       "bytes": 2282,
-      "sha256": "6d4d56e19cde237f0faf8b4872c9a56ff3cde5c3b9848321521408bcb082603e"
+      "sha256": "c214490208baa6af2192f96c847b56cd46c17e3dd4d4d0c309728338c98b6e2a"
     }
   ]
 }

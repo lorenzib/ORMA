@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valtellina-rifugi-porro-e-ventina",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 3.1,
     "ascentM": 372,
-    "highestPointM": 1958,
+    "highestPointM": 1959,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 9
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "dolomitiunesco-val-san-nicolo",
   "name": "Val San Nicolò to the Jonta waterfalls",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.721Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:47.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 361790,
+  "packageBytes": 362087,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41085,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.5,
     "ascentM": 261,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Val San Nicolò to the Jonta waterfalls OSM offline map",
       "url": "map.svg",
-      "bytes": 131713,
-      "sha256": "9a8c3e15b4afc4cfa493a6cc8d41b0961b8e3f5c1fc9fdbc5dda0cc53e3bfdaf"
+      "bytes": 131906,
+      "sha256": "34d8d8e208bc5233774b5e040fbc0ca5b515dc374cf124c5eb52781467428352"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Val San Nicolò to the Jonta waterfalls routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86185,
-      "sha256": "9a3f65c5338b1d5910e69eac19a0877a8f30e7c3cbe4c798bbfee61df1cff71c"
+      "sha256": "f7da3164fa8ca5503745f2be4d240394cfad79a12b7a806a806b410f3264288e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val San Nicolò to the Jonta waterfalls stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "e3eefe65ea85e234d433ef451e2eebce85ae053130adc26883ff23374876ce9c"
+      "bytes": 938,
+      "sha256": "4ffee9ba2d35e4f88c9fca4a12bb2775b62ff892c6c3b752423a1afbab5255ae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val San Nicolò to the Jonta waterfalls safety information",
       "url": "safety.json",
       "bytes": 2815,
-      "sha256": "6abe2b2b818817ab43cfb7340bfb9721aa4f15a026057f27c36f53d094f8d348"
+      "sha256": "a3219ee7e05953dbcf848578272174a698835bde857a4be2c5a5b166a6682e33"
     }
   ]
 }

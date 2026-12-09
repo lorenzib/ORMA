@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "auronzo-zamberlan",
   "name": "Cima Gogna to Zamberlan",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.614Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:46.180Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 450561,
+  "packageBytes": 450851,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51606,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 528,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cima Gogna to Zamberlan OSM offline map",
       "url": "map.svg",
-      "bytes": 248707,
-      "sha256": "aed682bf0273d65488648babe3994d78683b765f7b099cf3919c4e149b7b8ecf"
+      "bytes": 248900,
+      "sha256": "e46bb0173cfab250e285ee6c501f6b4b70dab00ea1b656e22aa253d65174f576"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cima Gogna to Zamberlan routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53092,
-      "sha256": "0d7c1584aa9f9d36a26f6b0c444e980708957fc92e7b0f690f5a1d5ac9341919"
+      "sha256": "bf1dd3b9c25c76f109b083f20e9b6ca83780cf42803afccc63b2a4a0b427330b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cima Gogna to Zamberlan stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 826,
-      "sha256": "9de84ddc997347a7fc661744983ecb2fbfe6981ac5f877e42a68802c1101bc9f"
+      "bytes": 923,
+      "sha256": "e0155e4344c63023e326b2137261ab0183cb68ad5832ca7fa675ee989e4932bd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima Gogna to Zamberlan safety information",
       "url": "safety.json",
       "bytes": 2166,
-      "sha256": "e4bd007be170be8480be3b04740515eb5759587f661811670a6443df87c8158b"
+      "sha256": "d8fb967c449112a729a1f0c0292aec53a708c724b60cd13304ebfbaa2b9fd4b1"
     }
   ]
 }

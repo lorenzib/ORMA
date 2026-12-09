@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "campiglio-carisolo-centro-storico",
-  "generatedAt": "2026-11-06T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 3.5,
     "ascentM": 88,
-    "highestPointM": 870,
+    "highestPointM": 888,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 35
@@ -86,7 +86,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-06",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

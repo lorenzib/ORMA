@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-anello-di-valpiana",
   "name": "Anello di Valpiana",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.480Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:38.247Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 390990,
+  "packageBytes": 391283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12724,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.2,
     "ascentM": 184,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello di Valpiana OSM offline map",
       "url": "map.svg",
-      "bytes": 165250,
-      "sha256": "9585c442fb34de6664b64676c1a9d51f2cc94ee278378f84dc15e3009e5762cb"
+      "bytes": 165443,
+      "sha256": "8dac5927a50d05ca0ca1002d5c4e67c81c2289aa7dfe7429c3386e45df21abe8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Anello di Valpiana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 79924,
-      "sha256": "fc0dafe04fc937f383f299331ff4a2d6f710088510f9fae94702dcdcd6b531dd"
+      "sha256": "309d704c65ad96c73565a557d21d76e95df5c3fd83bf29ed8315d4e9f0d3457c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Anello di Valpiana stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "36598d2c60bb5b8546f4656feb6fbc556852b5adf9006e2fe6238bd4713225aa"
+      "bytes": 940,
+      "sha256": "8c97d91b5b8d1a090e1a050ff2fa9f2600b48ea07d30b790c2c92ded4773364b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello di Valpiana safety information",
       "url": "safety.json",
       "bytes": 2060,
-      "sha256": "9e4ea36682f024251c02ff1988c16a1c2b624522e474d618ab6a774f5881bec5"
+      "sha256": "cee62cfc82161ef9e4657585f4053f5f0aa86c5e71da6cb18b469536a7884409"
     }
   ]
 }

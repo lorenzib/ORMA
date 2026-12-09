@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kufsteinerland-winterspaziergang-um-den-thiersee",
   "name": "Around the Thiersee",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T22:35:52.876Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:24.653Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 351170,
+  "packageBytes": 351172,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.58266,
@@ -217,15 +217,15 @@
       "label": "Around the Thiersee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 57430,
-      "sha256": "683c728748993b4b3d99f64ad1ecca28fbac1f3650e697f25ac169802310fa68"
+      "sha256": "3e037a33d354a0603015d4c3c1e13cb3a73d665ffb3f17fd9858143a3ae6b98d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Around the Thiersee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "abb0e3bca263fde6bf01608be0d1101cb60fd2e03b51ae7e1f909489ff6c1362"
+      "bytes": 895,
+      "sha256": "ea88bfc3c35af79aeec153055e1fd27fabc7bd5b886b4710dab65b1b63f9e20c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Around the Thiersee safety information",
       "url": "safety.json",
       "bytes": 2050,
-      "sha256": "6431678dd3ee237f344cc71764486551f30c6ae2654912c2d490b2151a9ff54b"
+      "sha256": "d175439a27bcf4ec70e9e1a68b415308bcf0e501d3dd5f9159b0409d87f50983"
     }
   ]
 }
