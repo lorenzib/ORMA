@@ -6,14 +6,33 @@ const data = require('./data/alpine-plants.json');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('Alpine plants guide', () => {
-  test('opens with the In 20 seconds box like the other Safety guides, in both languages', () => {
+  test('opens on season tabs, each season with its own In 20 seconds box, in both languages (owner 8 Dec)', () => {
     for (const [file, title] of [['guides/alpine-plants-for-dogs.html', 'In 20 seconds'], ['it/guides/alpine-plants-for-dogs.html', 'In 20 secondi']]) {
       const html = read(file);
       const main = html.slice(html.indexOf('<main'));
-      expect(main.indexOf('class="guide-quick"')).toBeLessThan(main.indexOf('id="grass-awns"'));
-      expect(html).toContain(`id="guideQuickTitle">${title}</h2>`);
-      expect((html.match(/<section class="guide-quick"[\s\S]*?<\/section>/)[0].match(/<li>/g) || []).length).toBe(3);
+      expect(main.indexOf('id="plant-seasons"')).toBeLessThan(main.indexOf('id="plantFindHeading"'));
+      for (const season of ['winter', 'spring', 'summer', 'autumn']) {
+        expect(html).toContain(`id="season-tab-${season}" aria-controls="season-${season}"`);
+        const panel = html.match(new RegExp(`<div class="apg-season-panel" id="season-${season}"[\\s\\S]*?</aside>`))[0];
+        expect(panel).toContain(`id="guideQuickTitle-${season}">${title}</h2>`);
+        expect((panel.match(/<li>/g) || []).length).toBe(3);
+        expect((panel.match(/class="apg-season-card"/g) || []).length).toBe(6);
+        expect((panel.match(/class="apg-season-flag"/g) || []).length).toBe(3);
+      }
     }
+  });
+
+  test('season tabs open on the season of today and switch panels', () => {
+    document.body.innerHTML = ['winter', 'spring', 'summer', 'autumn'].map(k => `<button class="apg-season-tab" id="season-tab-${k}" aria-controls="season-${k}" data-season="${k}"><span class="apg-season-now" hidden></span></button><div id="season-${k}"></div>`).join('');
+    guide.initSeasons(new Date(2026, 6, 10));
+    expect(document.getElementById('season-summer').hidden).toBe(false);
+    expect(document.getElementById('season-winter').hidden).toBe(true);
+    expect(document.querySelector('#season-tab-summer .apg-season-now').hidden).toBe(false);
+    document.getElementById('season-tab-autumn').click();
+    expect(document.getElementById('season-autumn').hidden).toBe(false);
+    expect(document.getElementById('season-summer').hidden).toBe(true);
+    expect(document.getElementById('season-tab-autumn').getAttribute('aria-selected')).toBe('true');
+    guide.initSeasons(new Date(2026, 11, 8));
   });
 
   test('imports all 37 stable plant records without claiming approval', () => {
@@ -133,7 +152,7 @@ describe('Alpine plants guide', () => {
     expect(html).not.toContain('apg-hero-mosaic');
     expect(html).not.toContain('apg-emergency-mark');
     expect(html).not.toContain('class="apg-emergency"');
-    expect(html).toContain('<aside class="apg-top-card apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">');
+    expect(html).toContain('<aside class="apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">');
     expect(html).toContain('<h2 id="plantEmergencyHeading">If your dog eats a plant</h2>');
     expect(html).not.toMatch(/your dog.s mouth/);
     expect(html).toContain('id="plantSafety"');
@@ -173,15 +192,15 @@ describe('Alpine plants guide', () => {
     expect(added.every(plant => plant.evidence.length && plant.evidence.every(source => source.accessed === '2026-11-05'))).toBe(true);
   });
 
-  test('grass awns lead the page, in English and Italian, and their card does not say "if eaten"', () => {
+  test('grass seeds lead spring and summer, in English and Italian, and their card does not say "if eaten"', () => {
     ['guides/alpine-plants-for-dogs.html', 'it/guides/alpine-plants-for-dogs.html'].forEach(file => {
       const html = read(file);
-      expect(html.indexOf('id="grass-awns"')).toBeGreaterThan(-1);
-      expect(html.indexOf('id="grass-awns"')).toBeLessThan(html.indexOf('id="plant-emergency"'));
-      expect(html).toContain('images/editorial/alpine-plants/wall-barley.jpg');
+      const summer = html.match(/<div class="apg-season-panel" id="season-summer"[\s\S]*?<\/aside>/)[0];
+      expect(summer.indexOf('wall-barley.jpg')).toBeLessThan(summer.indexOf('monkshood.jpg'));
+      expect(html.match(/<div class="apg-season-panel" id="season-spring"[\s\S]*?<\/aside>/)[0]).toContain('wall-barley.jpg');
     });
     expect(read('guides/alpine-plants-for-dogs.html')).toContain('See a vet the same day. Don’t dig one out');
-    expect(read('it/guides/alpine-plants-for-dogs.html')).toContain('<h2 id="awnsHeading">Forasacchi</h2>');
+    expect(read('it/guides/alpine-plants-for-dogs.html')).toContain('<h4>Forasacchi</h4>');
     const awns = data.plants.find(plant => plant.id === 'wall-barley');
     const card = guide.plantCard(awns);
     expect(card).toContain('Lodged in the body: see a vet');
@@ -193,18 +212,17 @@ describe('Alpine plants guide', () => {
     expect(guide.localizePlant(awns, italian).severityLabel).toBe('Se si conficca: dal veterinario');
   });
 
-  test('three start-here cards sit side by side above the filters, and the toxic count matches the catalogue', () => {
-    const toxic = data.plants.filter(plant => plant.safety === 'dangerous').length;
-    [['guides/alpine-plants-for-dogs.html', `See all ${toxic} toxic plants`], ['it/guides/alpine-plants-for-dogs.html', `Vedi tutte le ${toxic} piante tossiche`]].forEach(([file, link]) => {
+  test('every season card uses a catalogue plant and photo, and the emergency card comes before the filters', () => {
+    const ids = new Set(data.plants.map(plant => plant.id));
+    ['guides/alpine-plants-for-dogs.html', 'it/guides/alpine-plants-for-dogs.html'].forEach(file => {
       const html = read(file);
-      const order = ['class="apg-top"', 'id="grass-awns"', 'id="toxic-plants"', 'id="plant-emergency"', 'id="plantFindHeading"'].map(marker => html.indexOf(marker));
-      expect(order.every(index => index > -1)).toBe(true);
+      const photos = [...html.matchAll(/class="apg-season-card">(?:<span class="apg-season-flag">[^<]*<\/span>)?<img src="[^"]*alpine-plants\/([a-z-]+)\.jpg"/g)].map(m => m[1]);
+      expect(photos).toHaveLength(24);
+      photos.forEach(id => expect(ids.has(id)).toBe(true));
+      const order = ['id="plant-seasons"', 'id="plant-emergency"', 'id="plantFindHeading"'].map(marker => html.indexOf(marker));
       expect([...order].sort((a, b) => a - b)).toEqual(order);
-      expect(html).toContain(link);
-      expect(html).toContain('href="?safety=dangerous#plantResults"');
     });
     expect(guide.stateFromUrl({ search:'?safety=dangerous' }).safety).toBe('dangerous');
-    expect(read('alpine-plants-guide.css')).toContain('.apg-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))');
   });
 
   test('cards open photographs in a dismissible modal lightbox', () => {
