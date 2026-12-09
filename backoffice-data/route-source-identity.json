@@ -1492,19 +1492,6 @@
       "officialDistanceKm": 4.7,
       "distanceDeltaPercent": 1.3
     },
-    "osm-14058492": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/14058492",
-      "checkedAt": "2026-09-06T09:26:59.788Z",
-      "reviewState": "ready-for-human-review",
-      "blockers": [],
-      "closedLoop": true,
-      "relationName": "Herrnsteig",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 2.36,
-      "officialDistanceKm": 2.4,
-      "distanceDeltaPercent": -1.7
-    },
     "osm-14058632": {
       "pathContainmentPercent": 100,
       "externalRelationId": "relation/14058632",
@@ -1693,19 +1680,6 @@
       "reconstructedDistanceKm": 5.15,
       "officialDistanceKm": 5.1,
       "distanceDeltaPercent": 1
-    },
-    "osm-12121548": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/12121548",
-      "checkedAt": "2026-09-06T09:27:19.381Z",
-      "reviewState": "ready-for-human-review",
-      "blockers": [],
-      "closedLoop": true,
-      "relationName": "B02 - Le tour de l'Armélaz",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 11.58,
-      "officialDistanceKm": 11.4,
-      "distanceDeltaPercent": 1.6
     },
     "osm-12121798": {
       "pathContainmentPercent": 100,
