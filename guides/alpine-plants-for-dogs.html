@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css?v=20261208-4">
-<link rel="stylesheet" href="../alpine-plants-guide.css?v=20261208-2">
+<link rel="stylesheet" href="../alpine-plants-guide.css?v=20261209-2">
 <link rel="stylesheet" href="safety-guide-system.css?v=20261208-2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"Alpine Plants Guide for Dogs","description":"Photos and notes on the Alpine plants that can harm dogs on the trail.","url":"https://www.app-orma.com/guides/alpine-plants-for-dogs.html","mainEntity":{"@type":"ItemList","numberOfItems":37}}
@@ -47,67 +47,99 @@
   <div class="apg-hero-copy">
     <div class="safety-topic">Dog safety / Plants &amp; trail edges</div>
     <h1>Alpine plants and your dog</h1>
-    <p class="section-page-subtitle">Filter by risk, month or where you’re walking. Tap a plant to see how to spot it and when it flowers.</p>
+    <p class="section-page-subtitle">What to watch for this season, and every plant to check.</p>
   </div>
 </header>
 
 <main class="apg-wrap content-canvas" id="alpinePlantsGuide">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>Check paws, ears and eyes for grass seeds after every walk. If one may have gone in, see a vet the same day.</li><li>If your dog eats a plant, lead it away, photograph the plant and call your vet, even if your dog seems fine.</li><li>Don’t make your dog vomit or give food or medicine unless a vet says so.</li></ul>
+  <section class="apg-seasons" id="plant-seasons" aria-label="Plants by season">
+    <div class="apg-season-tabs" role="tablist" aria-label="Plants by season">
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-winter" aria-controls="season-winter" aria-selected="false" data-season="winter"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Winter<span class="apg-season-now" hidden>Now</span></b><small>Dec – Feb</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-spring" aria-controls="season-spring" aria-selected="false" data-season="spring"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M12 14.7V21M12 18.5c2-2.2 4-2.4 5.2-1.8" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Spring<span class="apg-season-now" hidden>Now</span></b><small>Mar – May</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-summer" aria-controls="season-summer" aria-selected="false" data-season="summer"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Summer<span class="apg-season-now" hidden>Now</span></b><small>Jun – Aug</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-autumn" aria-controls="season-autumn" aria-selected="false" data-season="autumn"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 19C6 11 11 6 19 6c0 8-4 13-11 13Z" fill="#E8B07A" transform="translate(1.8 1.8)"/><path d="M6 20C6 11 11 6 20 6c0 9-4 14-12 14ZM6 20l7.5-7.5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Autumn<span class="apg-season-now" hidden>Now</span></b><small>Sep – Nov</small></span></button>
+    </div>
+    <div class="apg-season-panel" id="season-winter" role="tabpanel" aria-labelledby="season-tab-winter" data-season="winter">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Little in flower. Watch the evergreen berries.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/european-yew.jpg" alt="Yew" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Yew</h4><p>Needles and the seed in each red berry are toxic.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/european-holly.jpg" alt="Holly" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Holly</h4><p>Red berries in hedges and woods. Stop any snacking.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/english-ivy.jpg" alt="Ivy" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Ivy</h4><p>Evergreen climber with dark berries. Stop any chewing.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/hellebore.jpg" alt="Christmas rose" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Christmas rose</h4><p>White flowers in winter, in limestone woods.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/mezereon.jpg" alt="Mezereon" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Mezereon</h4><p>Pink flowers on bare twigs from February. All parts toxic.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/hens-and-chicks.jpg" alt="Hens and chicks" loading="lazy"><div><span class="apg-season-tag apg-season-tag--safe">Low concern</span><h4>Hens and chicks</h4><p>Rosettes on rocks and walls. Fine to walk past.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-winter">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-winter">In 20 seconds</h2></div>
+        <ul><li>Yew, holly and ivy keep their leaves and berries all winter.</li><li>Fewer grass seeds while meadows are under snow.</li><li>If your dog eats a plant, photograph it and call your vet.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-spring" role="tabpanel" aria-labelledby="season-tab-spring" data-season="spring">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Bulbs near villages, young shoots in meadows.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/daffodil.jpg" alt="Daffodil" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Daffodil</h4><p>Near villages and verges. The bulb is the most toxic part.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/lily-of-the-valley.jpg" alt="Lily of the valley" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Lily of the valley</h4><p>White bells in woods. All parts toxic.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/mezereon.jpg" alt="Mezereon" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Mezereon</h4><p>Pink flowers on bare twigs. All parts toxic.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/arum.jpg" alt="Lords-and-ladies" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Lords-and-ladies</h4><p>Arrow-shaped leaves in shady woods. Biting it burns the mouth.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/autumn-crocus.jpg" alt="Autumn crocus" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Autumn crocus</h4><p>Broad leaves come up in meadows. Very toxic.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/wall-barley.jpg" alt="Grass seeds (forasacchi)" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Grass seeds (forasacchi)</h4><p>Start in May. Check paws, ears and eyes after walks.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-spring">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-spring">In 20 seconds</h2></div>
+        <ul><li>Keep your dog out of flower beds: bulbs are toxic.</li><li>Autumn crocus leaves come up in meadows in spring.</li><li>Grass seeds start in May. Check paws, ears and eyes.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-summer" role="tabpanel" aria-labelledby="season-tab-summer" data-season="summer">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Grass seeds everywhere. Tall toxic plants in pastures.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/wall-barley.jpg" alt="Grass seeds (forasacchi)" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Grass seeds (forasacchi)</h4><p>They work into toes, ears and nose. See a vet the same day. Don’t dig one out yourself.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/monkshood.jpg" alt="Monkshood" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Monkshood</h4><p>Violet helmets by streams and huts. Among the most toxic.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/white-false-hellebore.jpg" alt="White false hellebore" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>White false hellebore</h4><p>Big pleated leaves in pastures. All parts toxic.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/alpine-rhododendron.jpg" alt="Alpine rhododendron" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Alpine rhododendron</h4><p>Pink shrubs above the trees. Stop any biting.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/foxglove.jpg" alt="Foxglove" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Foxglove</h4><p>Tall spotted bells in clearings. Affects the heart.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/giant-hogweed.jpg" alt="Giant hogweed" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Giant hogweed</h4><p>Huge white umbels. The sap burns skin in sunlight.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-summer">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-summer">In 20 seconds</h2></div>
+        <ul><li>Check paws, ears and eyes for grass seeds after every walk.</li><li>Monkshood and false hellebore grow by huts, streams and pastures.</li><li>If your dog eats a plant, photograph it and call your vet.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-autumn" role="tabpanel" aria-labelledby="season-tab-autumn" data-season="autumn">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Mushrooms, berries and the autumn crocus.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/wild-mushrooms.jpg" alt="Wild mushrooms" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Wild mushrooms</h4><p>Woods after rain. One mushroom can be an emergency.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/autumn-crocus.jpg" alt="Autumn crocus" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Autumn crocus</h4><p>Pink-lilac flowers in meadows, no leaves. Very toxic.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Watch most</span><img src="../images/editorial/alpine-plants/bittersweet-nightshade.jpg" alt="Bittersweet nightshade" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Bittersweet nightshade</h4><p>Red berries on scrambling stems. Stop any scavenging.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/alpine-cyclamen.jpg" alt="Alpine cyclamen" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Alpine cyclamen</h4><p>Pink flowers in woods. The tuber is the riskiest part.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/european-yew.jpg" alt="Yew" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Toxic if eaten</span><h4>Yew</h4><p>Red berries ripen. The seed inside is toxic.</p></div></article>
+          <article class="apg-season-card"><img src="../images/editorial/alpine-plants/english-ivy.jpg" alt="Ivy" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">In-between</span><h4>Ivy</h4><p>Dark berries on walls and trunks.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-autumn">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-autumn">In 20 seconds</h2></div>
+        <ul><li>Don’t let your dog eat mushrooms. One can be an emergency.</li><li>Autumn crocus flowers in meadows, often without leaves.</li><li>Berries ripen: yew, nightshade, ivy. Stop any chewing.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-after">
+      <aside class="apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">
+        <span class="apg-help-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><span class="apg-help-kicker">If it happens</span><h2 id="plantEmergencyHeading">If your dog eats a plant</h2><p>Lead your dog away, photograph the plant and call your vet now, even if your dog seems fine. Don’t make your dog vomit or give food or medicine unless a vet says so.</p></div>
+      </aside>
+      <a class="apg-finder-link" href="#plantFindHeading"><span><b>All 37 plants</b> · Search by name, month or place.</span><span class="apg-finder-btn">Open the plant finder</span></a>
+    </div>
   </section>
-
-  <div class="apg-top">
-    <section class="apg-top-card apg-top-card--awns" id="grass-awns" aria-labelledby="awnsHeading">
-      <img class="apg-top-photo" src="../images/editorial/alpine-plants/wall-barley.jpg" alt="Bristly seed heads of wall barley" width="1280" height="1861" decoding="async">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">Late spring to late summer</span>
-        <h2 id="awnsHeading">Grass seeds (forasacchi)</h2>
-        <p>Barbed seeds of wall barley, brome and similar grasses catch in the coat and work into the body. They aren’t poisonous, but they keep moving deeper.</p>
-        <dl class="apg-top-facts">
-          <div><dt>Where</dt><dd>Between the toes, ears, nose, eyes and genitals.</dd></div>
-          <div><dt>Signs</dt><dd>Sudden head shaking, sneezing or a nosebleed, licking a paw, a swelling between the toes, squinting.</dd></div>
-          <div><dt>Do</dt><dd>See a vet the same day. Don’t dig one out of an ear or nose yourself.</dd></div>
-          <div><dt>Prevent</dt><dd>Keep off dry grass at path edges. Check your dog after every walk, and keep the hair between the toes short.</dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="apg-top-card apg-top-card--toxic" id="toxic-plants" aria-labelledby="toxicHeading">
-      <img class="apg-top-photo" src="../images/editorial/alpine-plants/monkshood.jpg" alt="Violet, helmet-shaped monkshood flowers" decoding="async">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">Toxic if eaten</span>
-        <h2 id="toxicHeading">The most toxic</h2>
-        <p>Walking past is fine. Eating a few leaves, berries or one mushroom can be an emergency.</p>
-        <ul class="apg-top-list">
-          <li>Monkshood (aconite)</li>
-          <li>White false hellebore</li>
-          <li>Yew</li>
-          <li>Autumn crocus</li>
-          <li>Foxglove and lily of the valley</li>
-          <li>Alpine rhododendron</li>
-          <li>Wild mushrooms</li>
-        </ul>
-        <a class="apg-top-link" href="?safety=dangerous#plantResults">See all 20 toxic plants</a>
-      </div>
-    </section>
-    <aside class="apg-top-card apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">If it happens</span>
-        <h2 id="plantEmergencyHeading">If your dog eats a plant</h2>
-        <ol class="apg-help-steps">
-          <li><b>Move away</b>Lead your dog away so it can’t chew any more.</li>
-          <li><b>Take photos</b>Of the plant and where it grew. Note the time, the part eaten and about how much.</li>
-          <li><b>Call your vet</b>Or the nearest emergency clinic, now, even if your dog seems fine.</li>
-        </ol>
-        <p class="apg-help-dont">Don’t make your dog vomit or give food, milk, charcoal or medicine unless a vet tells you to.</p>
-      </div>
-    </aside>
-  </div>
 
   <section class="apg-tools" aria-labelledby="plantFindHeading">
     <h2 id="plantFindHeading" class="sr-only">Find a plant</h2>
     <div class="apg-safety-switch" id="plantSafety" role="group" aria-label="Risk for dogs"></div>
-    <p class="apg-tools-note">Most dangerous first. Low concern means fine to walk past, not fine to eat.</p>
+    <p class="apg-tools-note">Most dangerous first. Low concern means fine to walk past, not to eat.</p>
     <label class="apg-field">Search plants<input id="plantSearch" type="search" placeholder="Try monkshood, red berries or purple flowers…" autocomplete="off"></label>
     <div class="apg-field-group">
       <span class="apg-field-label" id="plantMonthLabel">When are you walking? <small>Bars show what’s in flower</small></span>
@@ -216,6 +248,6 @@
 <script src="../mobile-nav.js?v=20261207-1"></script>
 <script src="../accessibility-runtime.js?v=20260810-1" defer></script>
 <script src="../guide-navigation.js?v=20260825-1"></script>
-<script src="../alpine-plants-guide.js?v=20261105-1" defer></script>
+<script src="../alpine-plants-guide.js?v=20261208-1" defer></script>
 </body>
 </html>

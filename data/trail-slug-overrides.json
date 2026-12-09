@@ -25,14 +25,6 @@
       ],
       "gloss": "the Plagnes balcony"
     },
-    "osm-12121548": {
-      "name": "Le tour de l'Armélaz",
-      "slug": "le-tour-de-l-armelaz",
-      "retired": [
-        "b02-le-tour-de-l-armelaz"
-      ],
-      "gloss": "the Armélaz circuit"
-    },
     "osm-12121346": {
       "name": "Le tour des hameaux de Montandré, Champessuit et Grenis",
       "slug": "le-tour-des-hameaux-de-montandre-champessuit-et-grenis",

@@ -50,13 +50,12 @@
   letter-spacing:-.035em;
 }
 .legal-hero .section-page-subtitle{
-  max-width:690px;
+  max-width:none;
   margin-top:20px;
   color:#d9dfd7;
   font-size:16px;
   line-height:1.65;
   white-space:normal;
-  text-wrap:pretty;
 }
 .legal-hero-mark{
   display:grid;
