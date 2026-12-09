@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-voels-voelser-weiher",
   "name": "Völs to the Völser Weiher in winter",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.035Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:43.618Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 907657,
+  "packageBytes": 908080,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51373,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.1,
     "ascentM": 247,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Völs to the Völser Weiher in winter OSM offline map",
       "url": "map.svg",
-      "bytes": 565552,
-      "sha256": "892bc464cb924208214804d32faccd99a7c2364c48a636ee8d97a0e80c4b2be3"
+      "bytes": 565927,
+      "sha256": "6c3dbf6ae8e83fc177d549e1cddb4107678adcac172f994b0c5a5aeee73421c7"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Völs to the Völser Weiher in winter routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 184408,
-      "sha256": "8bf77cd3d59e9fa5507b1786c2489fdb2d69b718a9dfe7fd03a8382f571e240d"
+      "sha256": "a77f227febe8c36f5717735636216025f16b6b3e35b0beaf39bdef9bc0131ad2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Völs to the Völser Weiher in winter stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "ec244287c70ce07758b8daae90e87c75c34739d54e1686627bf89e965cdd8c64"
+      "bytes": 927,
+      "sha256": "2c41c0ae55ac913064199298e079383b56504acf66db6e14c9fed027209fa28b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Völs to the Völser Weiher in winter safety information",
       "url": "safety.json",
       "bytes": 4439,
-      "sha256": "f8afd485cdd81ab8313f73e480691adabd64b10e06bc6c9074058f1580cb49f5"
+      "sha256": "0f3a7f601bd17a342317fcd50b0c3c13d9747c5562e9db7f9ed4c51190b647df"
     }
   ]
 }

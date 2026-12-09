@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-sentiero-olivo",
   "name": "Olive path from Castagnola to Gandria",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T19:28:19.799Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:38.914Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1911384,
+  "packageBytes": 1911493,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99595,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.3,
     "ascentM": 222,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Olive path from Castagnola to Gandria OSM offline map",
       "url": "map.svg",
-      "bytes": 1444332,
-      "sha256": "79e788d04efe6560cdda30ad3766da69ef3e5a5c1354d6c80caed6dfe8deeb46"
+      "bytes": 1444347,
+      "sha256": "1db6973251a56624a923a0fae0c80013ffafdc811ffb40d758d7366bee25ea5a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Olive path from Castagnola to Gandria routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 293214,
-      "sha256": "71934b03a202e1582fa02ef88751ca37b3b54f3c28f6affd1c65c95c22098bfb"
+      "sha256": "95cc63888353f1d1b1740158bddc494480afa8eca0c6fac9bd375f2dfd066c2e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Olive path from Castagnola to Gandria stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 870,
-      "sha256": "c96f8867ff4ce0bb2fe8e598d3aac4d2434c306952d3741a99e78fce0d21c25c"
+      "bytes": 964,
+      "sha256": "85abdbea3064cd199cbd21678747c6e2a23b6c0fe7676e926e8f26b675e18d24"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Olive path from Castagnola to Gandria safety information",
       "url": "safety.json",
       "bytes": 2676,
-      "sha256": "0192da5c4ec01c8d0c051c724e1422b9445aea1c11175c072940f43460b4972c"
+      "sha256": "7eb50525f4e9937c9b7d65c5d36889fc76f25dce513d06bdd6093b732aab729c"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cembra-vecchi-mestieri-grumes",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.3,
     "ascentM": 400,
-    "highestPointM": 1034,
+    "highestPointM": 1044,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
     "shadePercent": 68
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

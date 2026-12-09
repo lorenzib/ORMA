@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-promenadenweg-tiers",
   "name": "Promenadenweg, Tiers",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.631Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:47.894Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607628,
+  "packageBytes": 607919,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.46962,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 230,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Promenadenweg, Tiers OSM offline map",
       "url": "map.svg",
-      "bytes": 408714,
-      "sha256": "bab091a367c2c952d2a88d85192aa8cab9c3df95968777be6acbcb591ad2dbd0"
+      "bytes": 408907,
+      "sha256": "44492ab8e69153e78d77794189875b0903db75704507bd09289ad35282b9d20e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Promenadenweg, Tiers routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56639,
-      "sha256": "0e1242e04d73962961340ae72d8a7fae7791d1a98107ea04ff21c9ecd06316fa"
+      "sha256": "1bd013b232f9756b5a51fb1bf7b9227e04cc0e3086fd29d0121f7b439c56e604"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Promenadenweg, Tiers stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "ead38333444eb6e98fd9069e504d6b6c546d29ffe417ba5be1c672054348ffa2"
+      "bytes": 942,
+      "sha256": "71c1b70fcd634d3746b542d4198531177d64df0b3e284be89cbac90b02a6c270"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Promenadenweg, Tiers safety information",
       "url": "safety.json",
       "bytes": 2626,
-      "sha256": "b8364aa870595baa77ce685b28ee4ac50fdf9c9cf7345a2f1cd949c02e6105bd"
+      "sha256": "80a4d29f8633f877f9fbcab64f6883fb1fd49fb0cce7bf4001e051e8eb6140dc"
     }
   ]
 }

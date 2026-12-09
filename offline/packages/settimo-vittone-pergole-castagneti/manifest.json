@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "settimo-vittone-pergole-castagneti",
   "name": "Pergolas and Chestnut Woods, Settimo Vittone",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.650Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:56.166Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 655518,
+  "packageBytes": 655566,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.54794,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 6.7,
     "ascentM": 308,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Pergolas and Chestnut Woods, Settimo Vittone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 161682,
-      "sha256": "29735e9e99087758f0630d55e75e734786466032fc1a071d6809ef27d2574004"
+      "sha256": "ef6919668e03db1f8b664c1d1b59c1873551a2cd649bf9fcd97e64f4452f37ea"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pergolas and Chestnut Woods, Settimo Vittone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 833,
-      "sha256": "b1438b6a570c7c61225d63cd03454cead04345dd7ce5d6d524ea11928d859e39"
+      "bytes": 881,
+      "sha256": "53d9bd16844f1b080ce7302e34af6cc4f8e437c2bdab41b30d2a8f655eafba32"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pergolas and Chestnut Woods, Settimo Vittone safety information",
       "url": "safety.json",
       "bytes": 3277,
-      "sha256": "63658bba88beb7a4b1360c8f1a1228daf57d80106f6ef44cd906da5cc799c33f"
+      "sha256": "f90507c5f7c6231c7a9d59fb064a9c017618f0e959e015db3393f53175e1c1e4"
     }
   ]
 }

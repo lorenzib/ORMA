@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sesto-alte-saege-val-campo-di-dentro",
   "name": "Sexten – Innerfeldtal",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.726Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:10.725Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 874640,
+  "packageBytes": 874882,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67106,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 18.6,
     "ascentM": 457,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sexten – Innerfeldtal OSM offline map",
       "url": "map.svg",
-      "bytes": 413349,
-      "sha256": "171a83c02d150fc9717575b0c599fee7ad7abbf260591ece4a75adff106b5440"
+      "bytes": 413542,
+      "sha256": "adc85603d717f9f65aa517d393b7ab86f16edd782e07b56d7cfb0f1854b065da"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sexten – Innerfeldtal routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 278614,
-      "sha256": "11bd025167d146e21ebdf1f5cdb5f1c9b21ec753b1aeee837b8bc192fb027f7d"
+      "sha256": "dddc3551c896825528ece6a1bb980d645071bde2df4bdcd65c5f484ef2d70823"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sexten – Innerfeldtal stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 918,
-      "sha256": "64506bab55c391ea5143499d16e8a8b91e95f2fddf2e6ffb348ad9a6266f4010"
+      "bytes": 967,
+      "sha256": "899363d42a662ca17289e907725649420ad22259a64ad7b3e048e6c9601353fe"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sexten – Innerfeldtal safety information",
       "url": "safety.json",
       "bytes": 2600,
-      "sha256": "83674d8d680567158b0d6c7052de6430044990afedd24314764f760c5572b5fc"
+      "sha256": "bebf01428f74913eb2b2f3c74008666d5d41e04dd3b002eff0640a0a41e8ba0c"
     }
   ]
 }

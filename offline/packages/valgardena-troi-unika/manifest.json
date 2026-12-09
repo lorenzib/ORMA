@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-troi-unika",
   "name": "Troi Unika art trail on Monte Pana",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.865Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.898Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 250510,
+  "packageBytes": 250703,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.54611,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Troi Unika art trail on Monte Pana OSM offline map",
       "url": "map.svg",
-      "bytes": 86776,
-      "sha256": "73b46f1d9e487bc42f95fbb078d2b8e30c37a640474d5e0ccce1bc30e770ea31"
+      "bytes": 86969,
+      "sha256": "ee64a57762b10b7a694e74436cef3ce81633e13bef386d31187a79bd3e320227"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Troi Unika art trail on Monte Pana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32636,
-      "sha256": "bebd683d205d4e29f7c687fd6d50568d0da7e717d60f22b5855f2dfa15c3d813"
+      "sha256": "a5742bb1008ab9608879e32c773583bb9f0267b7c877ac53e7ae0da4ee2cef94"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Troi Unika art trail on Monte Pana stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 835,
-      "sha256": "fcad71647d84543d0059eb73c6d1222201ba0a64e3acd7af3fbb07ea500bf24d"
+      "sha256": "93b2330b2df13591b6a6384c3e89dc2b257bb8933479b421e3019fc2cf3176a1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Troi Unika art trail on Monte Pana safety information",
       "url": "safety.json",
       "bytes": 1915,
-      "sha256": "f1e73132a1fa4d359bea07c2d685cdf785d0ec612150ce200cea2eaa072d49b1"
+      "sha256": "2a1f2124ac11dbfaa42950e36e0ccded7376c63c7f5cfca91935a81b8c74f715"
     }
   ]
 }

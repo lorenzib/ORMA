@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-arte-e-storia",
   "name": "Selva Way of the Cross",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.803Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:07.178Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318536,
+  "packageBytes": 318776,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.5572,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2,
     "ascentM": 76,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Selva Way of the Cross OSM offline map",
       "url": "map.svg",
-      "bytes": 113862,
-      "sha256": "a061d7caf27f2accc575f93a86ea03774ee9ee81484cba01a0f86be7fae1d875"
+      "bytes": 114055,
+      "sha256": "c69fb3686b2e73fa1ea896e0b00655edfe4fc27e8474e108bc5fd0f6112e77b0"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Selva Way of the Cross routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 72142,
-      "sha256": "66d2e973eb78f9ad369d0ddc8943fbd63db8b92898f21faccd16517caa2da507"
+      "sha256": "029f07a399f5ef36afa457d6a3480b044ec3558d0bc1eff02093695c4fe22a5a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Selva Way of the Cross stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "61ebd7030f6a6d48f1f1da55f9eb8d03c99cfe7ff50792b725ca6db9982631e1"
+      "bytes": 883,
+      "sha256": "0658ab120f9cd4668a5b9f12eff69f25e2165ca41bc104620616e90bd05356f7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Selva Way of the Cross safety information",
       "url": "safety.json",
       "bytes": 2261,
-      "sha256": "c9c522ec17c42ca6fea456251aed805fa7ef0fcf2ad133f2959d3883e9dc23e8"
+      "sha256": "b43c1d74783d9ad87cbdb7d1b57cbc98429264543cf8c14ca73ae8e0be6864b9"
     }
   ]
 }

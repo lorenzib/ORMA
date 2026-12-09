@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "malcesine-faigo-san-michele",
   "name": "Faigo and San Michele above Malcesine",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:35:27.414Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:29.513Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1128256,
+  "packageBytes": 1128304,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75603,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.1,
     "ascentM": 568,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Faigo and San Michele above Malcesine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 254784,
-      "sha256": "ed3ddf2b03296c21cfefec0e24f54d6536e6d5ccefa638091cbc371fecabba97"
+      "sha256": "5a2c41577e875f4aee0828d742dc26fc3f2143c352d01bede9a07cdbbd10fc38"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Faigo and San Michele above Malcesine stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 873,
-      "sha256": "6647e9a757fe7468492d1f2f623397c04610fa17f69f0da0f298388358234e01"
+      "bytes": 921,
+      "sha256": "e46681333a595a42da11261f2df8fd8449319d5837a9ed0bbce041d103e20035"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Faigo and San Michele above Malcesine safety information",
       "url": "safety.json",
       "bytes": 3903,
-      "sha256": "7b0ab85c7ac4509c32cb73ec000a8b794f40fc9d5d11277e2b6999559597df0c"
+      "sha256": "1f4fc75b4a6a1a786cbb5df2c67fa7b88864a43dcf10a34c89265467580348e7"
     }
   ]
 }

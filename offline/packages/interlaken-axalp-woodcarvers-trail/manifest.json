@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-axalp-woodcarvers-trail",
   "name": "Woodcarvers’ trail from Axalp to the Hinterburgseeli",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T17:11:55.061Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:47.963Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 510127,
+  "packageBytes": 510227,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71148,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.5,
     "ascentM": 189,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Woodcarvers’ trail from Axalp to the Hinterburgseeli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92030,
-      "sha256": "e3005eff05e3621dc1e981497dfb2aea92125be2156cbb0f817932897009c496"
+      "sha256": "9328485d194ec01f25426fc9f134d97512dccb4d037329168243d27f19975df0"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Woodcarvers’ trail from Axalp to the Hinterburgseeli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "4d37c4c68b0f31f58ec36c0398e1adafc10664dbc96bfd672047e74ed0ec5ec3"
+      "bytes": 998,
+      "sha256": "a1f10b888dd158283d87491cac83c1e146aa72bc2e9e8769c3ff0fd9e1eccb7b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Woodcarvers’ trail from Axalp to the Hinterburgseeli safety information",
       "url": "safety.json",
       "bytes": 2520,
-      "sha256": "3d105620a65a6937a5abe1761aff7e2959a2e5495adb530933823c210398b04d"
+      "sha256": "e19ff655050b6006f2a941693bd345da8566a1c6ca9c2077462281f24c243531"
     }
   ]
 }

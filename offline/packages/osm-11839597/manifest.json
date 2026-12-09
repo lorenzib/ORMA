@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11839597",
   "name": "Fenn Promenade",
-  "version": "2026.11.21-beta.10",
-  "generatedAt": "2026-11-21T22:46:49.157Z",
+  "version": "2026.12.09-beta.11",
+  "generatedAt": "2026-12-09T04:47:22.507Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 393289,
+  "packageBytes": 400050,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.53432,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1359,
-    "edgeCount": 1366,
+    "nodeCount": 1361,
+    "edgeCount": 1368,
     "trailNodeCount": 108,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 12,
+    "pointCount": 13,
     "distanceKm": 2.2,
     "ascentM": 100,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fenn Promenade OSM offline map",
       "url": "map.svg",
-      "bytes": 192911,
-      "sha256": "e833d6734ecdf753eab0ccaf75ca3b7341b46ef8698696c5f0955640e8d169b8"
+      "bytes": 199513,
+      "sha256": "3174939b92786d6479cc9bc543f91e66a194b008fb754893e4b5413822362e81"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Fenn Promenade routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 67789,
-      "sha256": "d2837d39db4f922ba62438681943709eda3d624c1f91a3dbe0bd159749675091"
+      "bytes": 67899,
+      "sha256": "0c606f77f00c55dd013a8d8c8288308104da1c7962163fbcb75c304b25465173"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fenn Promenade stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 729,
-      "sha256": "bb73a10bdf59d3e0ef0f3ff79e735dd9aa979ff7a9d451edd0601bcf1c5590dc"
+      "bytes": 778,
+      "sha256": "29e741fd1e0cee9cd8e8395009f858c25f6cdcb7591732e432289de2fc739382"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fenn Promenade safety information",
       "url": "safety.json",
       "bytes": 1363,
-      "sha256": "d1f209eb699272376fb858af2e65b0b1653c882bdce568d7870945117fc8922e"
+      "sha256": "9c8de70980fc7ab19d7aff46de99f7b0e34dc41ed6756f4a01d6ff0c5e0bda4e"
     }
   ]
 }

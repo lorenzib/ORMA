@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-passeggiata-da-ortisei-a-s-cristina",
   "name": "Ortisei valley promenade",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.842Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:50.099Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1005161,
+  "packageBytes": 1005352,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55598,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ortisei valley promenade OSM offline map",
       "url": "map.svg",
-      "bytes": 559720,
-      "sha256": "2b8662f106a0689780ed3c8cce2a25247468595783700e529247272c03ff0854"
+      "bytes": 559913,
+      "sha256": "fffbb79025c6fd57b5a2b7f66c67edd82c0a68926874c837490e0cba34119c39"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Ortisei valley promenade routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 290560,
-      "sha256": "ad1ef62f6ae640912dd52597dc23f176a1c921324dbeca91acb2a4baca0555aa"
+      "sha256": "fed2fd13f11615bb595e2ba54aa5b07188061742440f15b6eae6f5efc31e418c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Ortisei valley promenade stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 912,
-      "sha256": "275210cbfbde2c02830ce97b9b8e669c7139fa688068b1d42766dc96fd1afe6c"
+      "bytes": 910,
+      "sha256": "a6bdb318dfa794ecaeed555a3b11ac2c78cc3ca38ba6409f266ff30c3b5f3f86"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ortisei valley promenade safety information",
       "url": "safety.json",
       "bytes": 2485,
-      "sha256": "47b795887308d5d5a95b0f7ab5beec6c3036d4ef906276738d0c8ac4339a25d9"
+      "sha256": "cdefda2573f2851226e0527d29c5994d040650556fa4b482159eb7fbf47dc643"
     }
   ]
 }

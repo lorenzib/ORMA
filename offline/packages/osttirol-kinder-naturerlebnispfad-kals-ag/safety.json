@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "osttirol-kinder-naturerlebnispfad-kals-ag",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.36,
     "ascentM": 130,
-    "highestPointM": 1485,
+    "highestPointM": 1498,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 0.5
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "corio-sentiero-del-redio",
   "name": "Sentiero del Redìo, Corio",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.695Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:56.441Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 610725,
+  "packageBytes": 610777,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.32714,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.4,
     "ascentM": 465,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Sentiero del Redìo, Corio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 176259,
-      "sha256": "3af0bc220c170d093bd8e028f1260af83dc6480cb9b5d9c13ddccc7bc3f41aae"
+      "sha256": "2286008f79ff207a71b2cc58124ee19906a92bf090e63341649ee202e4dc22f9"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero del Redìo, Corio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 883,
-      "sha256": "f20b388352424dc0b384134aad753112b722b672b5746a5a48f53939db4b9f14"
+      "bytes": 935,
+      "sha256": "5fadccbce2ace9d884d8428f57d9f395269368e14ff20b12f754bfb766aabba8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero del Redìo, Corio safety information",
       "url": "safety.json",
       "bytes": 2019,
-      "sha256": "4a0966707698fee349364df27789f16fa9f4adf4e25a36b9bb68e82a50fb955b"
+      "sha256": "8056555438c4b754663a79075f12b78462a9af87db9cb0bcfbcffb707529cdeb"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-monclassico-presson-meridiane",
   "name": "Monclassico and Presson, the sundial villages",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.788Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:02.737Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311480,
+  "packageBytes": 311769,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32884,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 1.7,
     "ascentM": 39,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monclassico and Presson, the sundial villages OSM offline map",
       "url": "map.svg",
-      "bytes": 143704,
-      "sha256": "8810160253670e01f0235cda9319fd9a2dd115f77ad2ec7d70af93373ef15f65"
+      "bytes": 143897,
+      "sha256": "80e30895a3c0a8be46032483eff46f89fb847a1f496a0dd3cfb8bc40cbad4246"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Monclassico and Presson, the sundial villages routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35992,
-      "sha256": "c598da62620497806a811e38b612281cd6e59182cbecf00c98b5fa4cc140fcb5"
+      "sha256": "5caba863427314f12e84993c3d0c9c003b4e83d1ffca0293717cbf73e468dd5d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monclassico and Presson, the sundial villages stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "83ad6be43f41a36bf41692d444a5ba36c45d76a1d93d99294305495f0956edf4"
+      "bytes": 935,
+      "sha256": "91fb49101e5d5d0949cc12950892c6e86295afd6996d8c3583e7cc170b6d1035"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monclassico and Presson, the sundial villages safety information",
       "url": "safety.json",
       "bytes": 3031,
-      "sha256": "8ad90986b8f6e1f341e1e60235f54f2eb4c93ae547ed9c6952a8abc502f00ac8"
+      "sha256": "51c762559dbc4e3335a8008a9a21d87e38808b79ad9e61caca510d54bb9395dc"
     }
   ]
 }

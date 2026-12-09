@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-pastori-erranti",
   "name": "Sulla via degli antichi pastori erranti",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.873Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:35.771Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 567114,
+  "packageBytes": 567354,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.40282,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.2,
     "ascentM": 245,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sulla via degli antichi pastori erranti OSM offline map",
       "url": "map.svg",
-      "bytes": 301836,
-      "sha256": "24dfe4dab53451d86c460a9394cfaba3170b06ead9761b9d47e1efebfea85e91"
+      "bytes": 302029,
+      "sha256": "838f21bbae95fdf45eb8eff250b3be16a130c8ae9845c5709fb64647d64b57d8"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sulla via degli antichi pastori erranti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 112410,
-      "sha256": "003011e3b57baf021e8f1021111594d5a1551f4b1ce068a5dbaf09716d32a041"
+      "sha256": "dd77713f75aa9f433e4c760ed5dc25db1befc28308f05426103d6b4a95f3de9e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sulla via degli antichi pastori erranti stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "1ea9a927c1c8757640aa93c068828d0ba179493aa55479c8861d6058eb2d060d"
+      "bytes": 932,
+      "sha256": "1ce613148012e514c3d38b06d07e0148bdac95410c17de9043e5fd968052abd7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sulla via degli antichi pastori erranti safety information",
       "url": "safety.json",
       "bytes": 2540,
-      "sha256": "425749c621c20d2bce844d688abed4cbb1b78c116eb98f3a46ef10fd780a31b6"
+      "sha256": "d1cd6ac8a8e28ceb8cd63d96a10e26ebacc851b6496e153ecbba80aa0742afa5"
     }
   ]
 }

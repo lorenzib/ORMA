@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-nordic-6-rothns-bichl",
   "name": "Rothn’s Bichl loop, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.004Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:17.337Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 644748,
+  "packageBytes": 644974,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70308,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.9,
     "ascentM": 89,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rothn’s Bichl loop, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 394805,
-      "sha256": "d16d331b97913c91ff1621d4f7b130bfab4fd959f9b4c7485eba651645c53c18"
+      "bytes": 394982,
+      "sha256": "bafe9427e4d44f74b42bfdb7e2d717400d4ff8c7d61b88a0e28c3067bcdedff1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rothn’s Bichl loop, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106273,
-      "sha256": "78ec2b28a910d058df56b45bb1f1791cef4991a0678b688fca02014d461a282b"
+      "sha256": "9b251b6e25f111cef6afa2f9523551ef863bda4f3497e740a327615c5756739e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rothn’s Bichl loop, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "c9723714f9c58b5768d4d05d0effb95ff980e75886297027da261e9957c88051"
+      "bytes": 930,
+      "sha256": "8143d8f138ce69adf3c64caaa905234cfa2942cdd5db9284b1516d012a1c947d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rothn’s Bichl loop, Weissensee safety information",
       "url": "safety.json",
       "bytes": 1953,
-      "sha256": "08c61b62c3a9df49fc8e5b18b8d3f36f9add17472b900eed64de327414d47f39"
+      "sha256": "adc2c2074fca3460919009327538665748ad2d01e84d3b40608152653b8cac8b"
     }
   ]
 }

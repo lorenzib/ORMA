@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haut-giffre-chatillon-sur-cluses-to-cluses",
   "name": "Châtillon-sur-Cluses down to Cluses and back",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:22:44.660Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:43.729Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 666941,
+  "packageBytes": 667087,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06651,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.7,
     "ascentM": 260,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Châtillon-sur-Cluses down to Cluses and back routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91278,
-      "sha256": "6a5f2d549bfd3afea1020da3ccf23eda53ba4c5911b41a6f8351c3fd1754a936"
+      "sha256": "f502d09baf6d317ebf102de692c97473c80cc9af81b84b9bc7169de05c124d79"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Châtillon-sur-Cluses down to Cluses and back stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 843,
-      "sha256": "1383acfb8d915eb6136a9cd74208eebfa27ae6808a4d818f3e556fade1073fed"
+      "bytes": 989,
+      "sha256": "8495032e6f3c32fab0db417b263e8b25c8621e5f6c1e5284fc72ddcb7f68f6dc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Châtillon-sur-Cluses down to Cluses and back safety information",
       "url": "safety.json",
       "bytes": 2639,
-      "sha256": "2c780006b317f3c2a5a94aca3bb7be7e3f5191470c3bdc5d21d677dfaff68896"
+      "sha256": "e248f1dc345cb712e0226f5501ee2dbbb9e0042a92f1ab427b8d4482b091679d"
     }
   ]
 }

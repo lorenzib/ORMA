@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-varena-spianez",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.6,
     "ascentM": 120,
-    "highestPointM": 1200,
+    "highestPointM": 1212,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 12
@@ -53,7 +53,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

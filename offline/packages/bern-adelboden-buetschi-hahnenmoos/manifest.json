@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-adelboden-buetschi-hahnenmoos",
   "name": "Hahnenmoos pass from Bergläger by Bütschi",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:49:01.712Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:19.016Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 656311,
+  "packageBytes": 656410,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43819,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 14.3,
     "ascentM": 761,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Hahnenmoos pass from Bergläger by Bütschi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 184249,
-      "sha256": "d2e538a844094c9dbd60704e147cc23c456de9de6e610eabfb5d6ef8906fa6b5"
+      "sha256": "852e2c17e06b92f719015439f1568cdc238418c1845c67335398e35f5a69f6f2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Hahnenmoos pass from Bergläger by Bütschi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "51a5134a0d4ec8b2adfe400ef546d10abc421e0ab218a85bbfa5dd52c5168520"
+      "bytes": 1003,
+      "sha256": "0b50fc3edd8522720d50e11ecf7dd0e7927b34258ada55eaec2f4e2bf7855328"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Hahnenmoos pass from Bergläger by Bütschi safety information",
       "url": "safety.json",
       "bytes": 2850,
-      "sha256": "5835cd72351057e19a26827dcebda17458db0174129a506ba2db5cb2b5f08764"
+      "sha256": "cdaab194e28411a70c3c487b39ed79164c379e8368de4924a56118bed666ae20"
     }
   ]
 }

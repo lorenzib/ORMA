@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-fort-du-murier",
   "name": "Fort du Murier loop above Gières",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.971Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:41.154Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 451361,
+  "packageBytes": 451507,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.15839,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.3,
     "ascentM": 152,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Fort du Murier loop above Gières stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 822,
-      "sha256": "b588c091cc5625a0dd0927cd55b36b1be92920e06a787e3e10fa8ea1b520b847"
+      "bytes": 968,
+      "sha256": "6c17707bd8fa16ebb3a0c133e58545fccf2b897d377e8cd85ea15eb72e71592f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fort du Murier loop above Gières safety information",
       "url": "safety.json",
       "bytes": 2159,
-      "sha256": "86c995cd92b68f459eb6b091296351efc3099377a37ce3ca96b9da0a230d669c"
+      "sha256": "5c8f3712e4a43bcb83aa9c6d9b9a05483ddd75d83bc1cbff213001680b6080e8"
     }
   ]
 }

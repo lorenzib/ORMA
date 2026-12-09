@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cimirlo-chegul",
   "name": "Chegul loop from the Passo Cimirlo",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:55:52.527Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:44.428Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 799464,
+  "packageBytes": 799561,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03821,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 607,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Chegul loop from the Passo Cimirlo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 257246,
-      "sha256": "3238ad8fa42db86269a37ccb3875934ff5c2ced7aa9866362f75b44c439bc6c0"
+      "sha256": "bf33b36b4139aea9c12cbb033647fb9074c3e4b27be2d9ede74c7e65023dd891"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chegul loop from the Passo Cimirlo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 871,
-      "sha256": "756538d2380737089f93c9b1dd012e81afc4e02a615ff96ec3db96b14586382a"
+      "bytes": 968,
+      "sha256": "962a903f7fd9ddfa5d2a4964a587893af21018d414dbfbfd1a810a6d26ebb346"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chegul loop from the Passo Cimirlo safety information",
       "url": "safety.json",
       "bytes": 2933,
-      "sha256": "794b5b6c38e690ea146d897c44298ad716dbd4a9b1586408a1a54dbc8efacc9d"
+      "sha256": "0fd3e1a15dfeea3be7c24bb72e5a8bf16e174fa62108f15317af8860322ddef2"
     }
   ]
 }

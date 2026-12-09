@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "ahrntal-sentiero-del-conte-cadipietra",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.1,
     "ascentM": 86,
-    "highestPointM": 1082,
+    "highestPointM": 1089,
     "expectedDuration": "45 min",
     "difficulty": "Easy",
     "shadePercent": 0
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

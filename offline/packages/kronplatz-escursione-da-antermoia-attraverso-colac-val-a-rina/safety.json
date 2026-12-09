@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 5.5,
     "ascentM": 143,
-    "highestPointM": 1610,
+    "highestPointM": 1632,
     "expectedDuration": "1 h 35 min",
     "difficulty": "Moderate",
     "shadePercent": 45
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

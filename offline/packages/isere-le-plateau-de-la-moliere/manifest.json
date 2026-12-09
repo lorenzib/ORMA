@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-plateau-de-la-moliere",
   "name": "Molière plateau loop above Autrans",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.973Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:41.018Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 377897,
+  "packageBytes": 377993,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.17589,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.1,
     "ascentM": 153,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Molière plateau loop above Autrans stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "add6b4327cdcb0ca24c78eb3f76d56d53b063968d39f099d0f498cfc3f39018d"
+      "bytes": 990,
+      "sha256": "a9ddbf8856194c2dfd95a0f445ff2afe645fab583be6fb234d57d12f06334234"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Molière plateau loop above Autrans safety information",
       "url": "safety.json",
       "bytes": 2816,
-      "sha256": "44f21e80848c46ee143b199957582d7e2070bb642e86909afa7136c425a1d5d2"
+      "sha256": "9309217f9e2126c2ee9d80aa431df6229bc4e6cc153844ae05a5db321deeebc5"
     }
   ]
 }

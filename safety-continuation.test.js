@@ -77,7 +77,7 @@ describe('Safety Library continuation component', () => {
     expect(css).toContain('display:flex;');
     expect(css).toContain('.safety-continue__next{');
     expect(systemCss).toContain('.safety-continue__previous,.safety-continue__next');
-    expect(systemCss).toContain('background:var(--ink);');
+    expect(systemCss).toContain('background:var(--forest,#3D5445);');
     expect(css).toContain('@media(max-width:760px)');
     expect(css).toContain('@media(max-width:560px)');
     expect(css).toContain('.safety-sources{');

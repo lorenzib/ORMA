@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-trekking-al-rifugio-segantini",
   "name": "Rifugio Segantini loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.651Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:13.314Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 230508,
+  "packageBytes": 230797,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2004,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 397,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Segantini loop OSM offline map",
       "url": "map.svg",
-      "bytes": 50194,
-      "sha256": "d3d59878c89b33a0dc221d8fe6fbfcb1905cd03e5bcf51d594789da1f7e1a418"
+      "bytes": 50387,
+      "sha256": "59af308b4fe6ab561eef5f5f787154e2620b14160df6265dc01376fa7d7bd00a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rifugio Segantini loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 29317,
-      "sha256": "fb57f0801b78c41ed05e453fe447ee8da2a940295b69275d2be693d85ef85149"
+      "sha256": "680a633cb05d642ebf4123a2151b616c1e3fcf749ce94ba730279f82fc38c064"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Segantini loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 856,
-      "sha256": "a0672fdc17ab6870d2534151c58868b6aaf74f966f7887a2756012c159d05427"
+      "bytes": 952,
+      "sha256": "608cb682d73350593d2a58cb5d023384a175321ff7dc78796adce721723f8c3b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Segantini loop safety information",
       "url": "safety.json",
       "bytes": 1800,
-      "sha256": "7c593ff2f818b683b4b45c2108e250663929bcd5e798a1a2c6d29edd9ac62050"
+      "sha256": "622aec969812eff163f23255b58950ae1d7cdd9be8fed991ce8eebce5ece548e"
     }
   ]
 }

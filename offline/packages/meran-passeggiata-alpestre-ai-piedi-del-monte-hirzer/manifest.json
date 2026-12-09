@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-passeggiata-alpestre-ai-piedi-del-monte-hirzer",
   "name": "Hirzer alms loop from Klammeben",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.093Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:32.958Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 362260,
+  "packageBytes": 362496,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73426,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.7,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Hirzer alms loop from Klammeben OSM offline map",
       "url": "map.svg",
-      "bytes": 117105,
-      "sha256": "86273988bb9f7abe878294d0a0bbf194b31201c1ee5a1087a77f11e5ee92c7d3"
+      "bytes": 117298,
+      "sha256": "439c01920ddc612ba0a70bd6d177666691392f572f47d7cf1617058be540d617"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Hirzer alms loop from Klammeben routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85182,
-      "sha256": "28e39fb0a242e3c75061ff96d10121ae15f311e8446e7bb8743a14da4ea9596c"
+      "sha256": "f5bc93a46092d08bfc686b3d9ce81382e387b1fbb9d82eff1a4267b195313764"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Hirzer alms loop from Klammeben stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 916,
-      "sha256": "4aec007a89bbcb0bc65badaad9d9c2117ba1b4c5c5bfe75ff1ef90b94db2c68e"
+      "bytes": 959,
+      "sha256": "13daf62bfe1607e2117595300b28e45af017b91ab7c6c699a86a7353da11e08b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Hirzer alms loop from Klammeben safety information",
       "url": "safety.json",
       "bytes": 2415,
-      "sha256": "6d160b7996c917e29b26b5d97ee1eac20791e9baa0226de9382d9fad515a5372"
+      "sha256": "7e6a449a5d7c3bcdc0e5bce9f7b7870b1d0541053b9841ccf9535be597e80c18"
     }
   ]
 }

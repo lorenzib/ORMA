@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-chalets-de-doran",
   "name": "Chalets de Doran loop from Plan Chevallier",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T15:31:35.341Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:07.692Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 417917,
+  "packageBytes": 417965,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95844,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.8,
     "ascentM": 722,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Chalets de Doran loop from Plan Chevallier routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 112099,
-      "sha256": "b16cef15290b1891e566e57e2340f92196c8290e6eb75b02e87939ea2e5ed1f3"
+      "sha256": "8a2e6d8cdb535d02fa8ff28b6b856355364cb8c4b9bc12b8c91489707fa12c63"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chalets de Doran loop from Plan Chevallier stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "872c7d0d0789e292ebe19bdaae97516f18cb751302f55180b5f17f57826785bb"
+      "bytes": 935,
+      "sha256": "e0db648a744f3a776a2b3dac77b078e8a28f67a4dd3f50d23f3e4a04c98fb393"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chalets de Doran loop from Plan Chevallier safety information",
       "url": "safety.json",
       "bytes": 3163,
-      "sha256": "8a04d32a5e50c6cc726a4256d635e7c95c7bf25bd3d97f36a37b351048b6ad23"
+      "sha256": "4223a01876a4e71c3076aa2c26297a6b6ac37a91bc91d27f5d3a038175a1a443"
     }
   ]
 }

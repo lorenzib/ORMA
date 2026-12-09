@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "zoldo-passo-duran-rifugio-carestiato",
   "name": "Passo Duran to the Rifugio Carestiato",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T16:58:04.684Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:14.704Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282135,
+  "packageBytes": 282184,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.31633,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.2,
     "ascentM": 237,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Passo Duran to the Rifugio Carestiato routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42729,
-      "sha256": "8367b572e293793710eb9993bbd7854a0034b4cf3054ef3bb96518d9d4acadbd"
+      "sha256": "dca9a54b64e4852a8253fcd00653d853ff36c2be206ac12d791a7cb98247ad74"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Duran to the Rifugio Carestiato stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "c443e2e14d4c17be60e3eff63fb12c4e622d436309ff1a43c96d02b2d4450107"
+      "bytes": 949,
+      "sha256": "9dffc429d22b65eace59ad2a3f0c95e78ebc3176bb478198eda749180daf2972"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Duran to the Rifugio Carestiato safety information",
       "url": "safety.json",
       "bytes": 2980,
-      "sha256": "081a0111b4c65913f764c05523957bde27fd62d790e721bc6954a24e22f6f268"
+      "sha256": "187cc4ba0e473850a3fdb1f60385db1fcff92a419fb488e4df910d2c9778341d"
     }
   ]
 }

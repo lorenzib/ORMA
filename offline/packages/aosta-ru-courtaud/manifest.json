@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-ru-courtaud",
   "name": "Rû Courtaud",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.596Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:00.015Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 985363,
+  "packageBytes": 985654,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80436,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6,
     "ascentM": 174,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rû Courtaud OSM offline map",
       "url": "map.svg",
-      "bytes": 463565,
-      "sha256": "41c072d623bcd10062100dfd64c201a739b4b758a755f30634b76eaca222c16a"
+      "bytes": 463758,
+      "sha256": "fe55882dcd29831a7cc3b4259f8d405d1d27d40d43dbecddf42da560916ba82f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rû Courtaud routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 349047,
-      "sha256": "358234b193f52cd82eb95d3895c4431403fb99c37e6b1a447e727b10c76f0817"
+      "sha256": "aa00cf5fb3f0579aa59c307960c597e91b744e972b2eebeb0b90467d6dfa30f8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rû Courtaud stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "dfdd93c7ace1e3891b57b2edd385da62e6fe355368e22b9bb5e18cc09e548521"
+      "bytes": 928,
+      "sha256": "0505bf0807e397cd4d2ec327466dfe0477026f6ea9d7015475b3c2ad562cacc1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rû Courtaud safety information",
       "url": "safety.json",
       "bytes": 2616,
-      "sha256": "d8cce88b89e74995ac88b3ef8784ead19f821f01ff8554d0d7ebe37047d25596"
+      "sha256": "d9ad903663db32029b34ca9cf90134e084bfebd424f189a3d6e236d13dd79a00"
     }
   ]
 }

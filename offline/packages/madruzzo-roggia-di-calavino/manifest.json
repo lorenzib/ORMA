@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "madruzzo-roggia-di-calavino",
   "name": "The Roggia di Calavino gorge",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:38:58.596Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:12.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 903154,
+  "packageBytes": 903248,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04212,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.8,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Roggia di Calavino gorge routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 154942,
-      "sha256": "17efa93b47653db29e11a4d79474ed6107478cd08e0d7fe88dead414c61aa209"
+      "sha256": "b7984faa4b540f47b8bf82fad763254fd694769ee6143db1f8c8d1370a65f444"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Roggia di Calavino gorge stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "f9e9f566be6425f86015b0abb6b9f95fbe086413904f1148863c39aa38021821"
+      "bytes": 924,
+      "sha256": "bb27c76cc2637987c0df4479c1e6c57eedafd4f36623e773d1fca7b75d12ce33"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Roggia di Calavino gorge safety information",
       "url": "safety.json",
       "bytes": 3421,
-      "sha256": "83be94e066f5c75f0862bdf89227ab18fa00c3b6aa26e773595a2296cc1e0354"
+      "sha256": "251a5ef1b4c85ad60c51310c4590c03617b7a9f186df1ac8baad51c169618e55"
     }
   ]
 }

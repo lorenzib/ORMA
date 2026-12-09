@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-diavolezza-sass-queder",
   "name": "Sass Queder from Diavolezza",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.806Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.813Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 156204,
+  "packageBytes": 156397,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.40655,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sass Queder from Diavolezza OSM offline map",
       "url": "map.svg",
-      "bytes": 21190,
-      "sha256": "b0114607a39890e5d0fa9e9ec9fc6ac38fa70c92723d1739617b33f730f8918a"
+      "bytes": 21383,
+      "sha256": "7a51f163d5fe081c0c076fc0a94eb3afbbd199ccc072f1635f0a7271de1d9e61"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Sass Queder from Diavolezza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 3358,
-      "sha256": "96b14fcd0db104316a37586d61db536015833cd719af4774dcc2ec4f75c74f06"
+      "sha256": "ec46307dd474442f10f35ff8501594ec13bf26e9a5faa71f5e60fbb8c75ae81d"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Sass Queder from Diavolezza stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 796,
-      "sha256": "50182fc9dfed78a4eb24eb0637e4f408dadb767cc376030e7bd69bd8bd50098d"
+      "sha256": "2dc87c91ad0e7047a156e15bd9f31cd1d42324919498f4f1d78af1a07645b188"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sass Queder from Diavolezza safety information",
       "url": "safety.json",
       "bytes": 2265,
-      "sha256": "b7874b6663e3d720231d09aa61e36d5f53bde2497ba8240e496eea2a951fde53"
+      "sha256": "4a47045727c7c06713275d359d0c0f97ccaad017412f975dfe7b81c57d7aabc4"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-areches-beaufort-la-grande-berge",
   "name": "La Grande Berge from the Plan de la Lai",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.595Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:33.266Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 361795,
+  "packageBytes": 362037,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67318,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.6,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La Grande Berge from the Plan de la Lai OSM offline map",
       "url": "map.svg",
-      "bytes": 131126,
-      "sha256": "54a3909874e63870f30414e259a10dc1cde4ca988e64b967b8ebf22bf0c0f2c0"
+      "bytes": 131319,
+      "sha256": "44f0d97cd256f7bccf25214b2001adffb616e640145549bfd41fa243d7e46b7b"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "La Grande Berge from the Plan de la Lai stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "1e0f2e86a92fc14897f69d6666f309fe6dcb38bae4132bbe66fc24f8ac118331"
+      "bytes": 952,
+      "sha256": "e6f2d84343a4fefee33e0352d35cd0f532c25562a1f5778dc1ff82fad2db95e9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Grande Berge from the Plan de la Lai safety information",
       "url": "safety.json",
       "bytes": 2680,
-      "sha256": "4fb74f29526d698f9e83ccf98b31f09cc177e6575ba00ec32461e2d5d6f27d08"
+      "sha256": "f19a23aa1f142b0b28d34c9a13fd7487b9e857192571499d824eb4fd2259032e"
     }
   ]
 }

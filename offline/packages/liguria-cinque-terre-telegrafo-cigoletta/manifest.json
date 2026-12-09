@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-cinque-terre-telegrafo-cigoletta",
   "name": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T21:02:06.070Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:24.559Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1273205,
+  "packageBytes": 1273255,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.08938,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 14.1,
     "ascentM": 438,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 516348,
-      "sha256": "1740ae06cbe6f542128cd3a1f80102ecd1b75fd60aabdf75db71f9474b6afc74"
+      "sha256": "543ea32c29f0bf510d2bd0b76605e8bcffa8bac7fde459cffe3deaacc44e66db"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 895,
-      "sha256": "7db3a6c755c00dc7f181d847388fcb50782cc57736831d8bc02fe80491ac92b4"
+      "bytes": 945,
+      "sha256": "0c4dc7376c01a745d0b78f6440a2cf62ba0ad934acd43f624ad84b63521f2270"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T) safety information",
       "url": "safety.json",
       "bytes": 2649,
-      "sha256": "e0e2e87b0b39cd2698c6094e027f2d4dccf9fea44255d921ea94b3ddcfda6157"
+      "sha256": "65ed6bb88ef7285ab2a3bdd5e9a57daeb693188823bb4d3cb9e05dac095c2068"
     }
   ]
 }

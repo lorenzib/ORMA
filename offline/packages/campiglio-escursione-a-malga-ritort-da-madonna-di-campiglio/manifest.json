@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio",
   "name": "Madonna di Campiglio – Malga Ritort",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.638Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:11.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 469823,
+  "packageBytes": 470067,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20816,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.7,
     "ascentM": 212,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Madonna di Campiglio – Malga Ritort OSM offline map",
       "url": "map.svg",
-      "bytes": 239415,
-      "sha256": "9623e2febf955574ae9e4c544d1ce4d88cb9b0581bd8362f3f6585645c8b1f02"
+      "bytes": 239608,
+      "sha256": "916ba17c98d8bf49de3188c20f90b82cabb279fe515f052e2f673c2b63a606c6"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Madonna di Campiglio – Malga Ritort routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86037,
-      "sha256": "86e22c23267fbc40662f3a033aff78ddd4400ce6f5953627be9b1b34a0a8babf"
+      "sha256": "14c2430e4e8e9dba1d8f9aca9ab1aff25b211808dd45654fbaceeea6769013cb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Madonna di Campiglio – Malga Ritort stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 923,
-      "sha256": "07957ac4fe0539b85ed86b3295c12b60645f661047c657a205118069b83a2ccf"
+      "bytes": 974,
+      "sha256": "54802b8bb72b5767acc5e7a70a502bf58fb59ff209f0a47c44ca6af199907879"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Madonna di Campiglio – Malga Ritort safety information",
       "url": "safety.json",
       "bytes": 1706,
-      "sha256": "cdcbf3b78e5e76b154a89af0554428d0390c6750b7134ed70f46871837acb533"
+      "sha256": "e449b54eae5d5b6619479a2de1e3704d7ddea8a9397b6b95c1f6b80cd63f3284"
     }
   ]
 }

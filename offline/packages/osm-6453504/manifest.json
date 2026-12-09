@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-6453504",
   "name": "Walderlebnispfad Aschbach",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.352Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:29.892Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 236015,
+  "packageBytes": 236304,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.63271,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.3,
     "ascentM": 152,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Walderlebnispfad Aschbach OSM offline map",
       "url": "map.svg",
-      "bytes": 48802,
-      "sha256": "e8403cc981fcb9bf2903a02bdcde7befab2fb19c98d4d9651138c37b719bf9a8"
+      "bytes": 48995,
+      "sha256": "6c68973267dc4a5af25da53fe69276ba57cbe0d0d7498a532a954837e754c2fe"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Walderlebnispfad Aschbach routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 57914,
-      "sha256": "68d52284ab9b00a8989ec7982b7889c81e19325a092cc5dc946bc2d3fc0dabf7"
+      "sha256": "07f68664439228a078daccdb40003c9d7ffef2f36b9d85feb7fd01ebf287e5f3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Walderlebnispfad Aschbach stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 875,
-      "sha256": "ccbaf67138018de1f6de49e1652a055f1fd22750a5e51c65579ab2c7aa8d3941"
+      "bytes": 971,
+      "sha256": "5921d5cda20aa6543e14704eae08c5e7faedace925f54c00f31c35ecc794a6ec"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Walderlebnispfad Aschbach safety information",
       "url": "safety.json",
       "bytes": 2185,
-      "sha256": "1e1a626181b97808da463479ce8e6d6d9503a190976a3a66db047906c8c25d00"
+      "sha256": "9602acdc4943f85de28f2289bed5fb71811de277b871d1bcd5786ea1a6eb9ce3"
     }
   ]
 }

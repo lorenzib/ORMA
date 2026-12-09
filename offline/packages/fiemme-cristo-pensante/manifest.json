@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-cristo-pensante",
   "name": "Cristo Pensante on Monte Castellazzo",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.892Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.062Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 387427,
+  "packageBytes": 387671,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2941,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.1,
     "ascentM": 428,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cristo Pensante on Monte Castellazzo OSM offline map",
       "url": "map.svg",
-      "bytes": 140930,
-      "sha256": "b239e2b2830946e281678596f6b42c963e4d02b046e1700d6dd6bde6f063a457"
+      "bytes": 141123,
+      "sha256": "a0ba3782f115897d0b2561dc7925c31328b3ffce1e57ac3664b78f68e15321b5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cristo Pensante on Monte Castellazzo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 71451,
-      "sha256": "916d6ec7ff7bf3c8149b7b01370c43ede5fd2c3a751923967967fd66da33b731"
+      "sha256": "86e3c21367ee7da5717d230a3db28a9d6c60ea6db42e125a8e71605457aa2c44"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cristo Pensante on Monte Castellazzo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "665651b328a8bf489ea559eeb6e1118fcf1584b4279d0fb2d3971323ed34e1d5"
+      "bytes": 937,
+      "sha256": "8d542991b775598d8430f2f23be576b85828f39c8fb55ee601f4980588935a9d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cristo Pensante on Monte Castellazzo safety information",
       "url": "safety.json",
       "bytes": 2244,
-      "sha256": "8ace51517becdb28bd149f0b146054893f7cfa2e4680585197c62c6be7f98074"
+      "sha256": "bbb706a7160674c178e36ff2961648370d60008bdea3ecadec6b1b43df48fc01"
     }
   ]
 }

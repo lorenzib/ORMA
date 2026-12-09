@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "iseo-piramidi-zone",
   "name": "The earth pyramids of Zone",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.954Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:54.746Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418789,
+  "packageBytes": 418835,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74584,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.7,
     "ascentM": 162,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The earth pyramids of Zone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50307,
-      "sha256": "d9f62c73e0fb92334bd954894fb74378d30478e76cfba1bb4cf16ac60826fabc"
+      "sha256": "1b449a50ded71dd0905be11eee47ee9630563d0d58e8cc55a79662a082b655f5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The earth pyramids of Zone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 819,
-      "sha256": "f6922be21189b39f0911b13fa607c799b91f9d7e470d084d204b8b0dd6b9f289"
+      "bytes": 865,
+      "sha256": "5ea2d45becb910101ce64862f719b6144379b0a6a5c325ee6143a5c7ff0a8b50"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The earth pyramids of Zone safety information",
       "url": "safety.json",
       "bytes": 2678,
-      "sha256": "45634e1b05d23152277a2f9568bc16d86f619e2e840109e370db6881aed39b4e"
+      "sha256": "55347b3625d4a095c6b7bc70135726c4ef2e5a2655915c50ba965fe923ac3c6c"
     }
   ]
 }

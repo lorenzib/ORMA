@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
   "name": "From Mösern round the Brunschkopf to its viewing platform",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T18:25:12.004Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:26.313Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 795616,
+  "packageBytes": 795665,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.30771,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.8,
     "ascentM": 395,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Mösern round the Brunschkopf to its viewing platform routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 250315,
-      "sha256": "920d58d9e7be977a47883397db87c1d398854d4b5cb3e19d62fd69b18cc3d5cb"
+      "sha256": "2682c5b0d1f6b132aa873b65b0428e4e214daeaeb0e7ab1c9e99cd9b8d8725b2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Mösern round the Brunschkopf to its viewing platform stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 917,
-      "sha256": "84e8f813f1f395ce59b17ea76daa99b27f2a73f76d7d2ec3e2514d95c36e7691"
+      "bytes": 966,
+      "sha256": "915cda98a3f73fe5fbf692e413c225d5bc4793539a723001c1dfc39ebbed3e77"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Mösern round the Brunschkopf to its viewing platform safety information",
       "url": "safety.json",
       "bytes": 2503,
-      "sha256": "5ce1bfe2fd271920764f5cb86c7dc0900dfc3b717be18d084105fef4c2caf569"
+      "sha256": "566faa979fbbf9c2fa4651ee966f4a66d57a24b4bdea009a953d176c322579aa"
     }
   ]
 }

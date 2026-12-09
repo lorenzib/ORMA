@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-passeggiare-in-capriasca",
   "name": "Passeggiare in Capriasca from Tesserete",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T19:33:03.866Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:40.427Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1556335,
+  "packageBytes": 1556431,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0468,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.2,
     "ascentM": 355,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Passeggiare in Capriasca from Tesserete routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 439142,
-      "sha256": "2fe37e10bbd2f067d7ef435dd9f99ddbddfc1d09b574b7451323379fb965561a"
+      "sha256": "f2e6e17a0607185e5c0df98e27495563847d02bb36a32eeb2d751ad7a7d318c7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passeggiare in Capriasca from Tesserete stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "3a73d7c4c1e5e6bdb1aaa134eea9e2dae3404f16252b6256417e4bac8760a1a9"
+      "bytes": 980,
+      "sha256": "4cb43e7abeba5889d41a310686483c25df689fa58b3a8cc397d30868d3202c13"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passeggiare in Capriasca from Tesserete safety information",
       "url": "safety.json",
       "bytes": 2226,
-      "sha256": "bb597c73b1b1b070a39af2bc60002103ebbf658a124471bf7638561f817fc1da"
+      "sha256": "971bd7483dfc4ba66a62067c554c1e160aab11a63de56fca67195da5d4e78dac"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-lach-da-la-forcola",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.13,
+    "ascentM": 354,
+    "highestPointM": 2660,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.44181,
+    "lng": 10.055347,
+    "label": "The P10 “La Forcola” car park at the Forcola di Livigno pass (2,306 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.7 km is a mountain path (T2) across a steep slope: wear proper shoes, keep your dog on a short lead and take care not to knock stones onto the road below, as the board warns.",
+    "The whole walk is above 2,300 m with no shelter: the weather turns quickly and snow can lie into early summer.",
+    "The first 100 m run beside the pass road: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcola lakes from the Forcola di Livigno": "Laghi della Forcola dalla Forcola di Livigno",
+    "The P10 “La Forcola” car park at the Forcola di Livigno pass (2,306 m), the published start": "Il parcheggio P10 “La Forcola” alla Forcola di Livigno (2.306 m), la partenza ufficiale",
+    "About 1.7 km is a mountain path (T2) across a steep slope: wear proper shoes, keep your dog on a short lead and take care not to knock stones onto the road below, as the board warns.": "Circa 1,7 km sono sentiero di montagna (T2) su un pendio ripido: porta scarpe adatte, tieni il cane al guinzaglio corto e fai attenzione a non far cadere sassi sulla strada sottostante, come avverte l’ente.",
+    "The whole walk is above 2,300 m with no shelter: the weather turns quickly and snow can lie into early summer.": "Tutto il percorso è sopra i 2.300 m senza ripari: il tempo cambia in fretta e la neve può restare fino all’inizio dell’estate.",
+    "The first 100 m run beside the pass road: keep your dog close.": "I primi 100 m corrono accanto alla strada del passo: tieni il cane vicino."
+  }
+}

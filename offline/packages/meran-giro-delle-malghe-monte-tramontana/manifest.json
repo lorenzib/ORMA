@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-giro-delle-malghe-monte-tramontana",
   "name": "Nörderberg alms loop, Naturns",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.087Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:35.944Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 432396,
+  "packageBytes": 432688,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.60516,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.9,
     "ascentM": 541,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Nörderberg alms loop, Naturns OSM offline map",
       "url": "map.svg",
-      "bytes": 228500,
-      "sha256": "abdd953dbab24497d71860c9afc266c52ed6a1c8ca9e79839a9c467e1aee456c"
+      "bytes": 228693,
+      "sha256": "54b055d37dfa52c2eb0d7a3dd125885a888c5a72269f4a9a7579126617e3df17"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Nörderberg alms loop, Naturns routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56868,
-      "sha256": "f51ee39a18b0a31a352399948d9a90da0ad54cbb495b943d9cb9aedf547fff27"
+      "sha256": "f6f00821bb2931f21e0c94c7c298ebd88edbf763403a1d015ef547c761a2a02b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Nörderberg alms loop, Naturns stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 906,
-      "sha256": "747bb437621df92840962dc5a2c4e9ef81bcd089687e1172b952629cb8e503ba"
+      "bytes": 1005,
+      "sha256": "e9ee243160d7d578907d9960e43c73413086bff27cd89712a45216d027b10f8e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Nörderberg alms loop, Naturns safety information",
       "url": "safety.json",
       "bytes": 2842,
-      "sha256": "517255ac97ede3f62e708b8f9b6c94b9e28dfa635735ed0a6a06e142316f72cd"
+      "sha256": "30f0ed4206c66eff7197e5aa7377c6321806e99c8a546531d32c8ad7f85d22b8"
     }
   ]
 }

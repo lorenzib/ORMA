@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-w18-winterwanderung-wildmoos",
   "name": "From Ostbach through the Muggenmoos to the Wildmoosalm",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T11:41:46.124Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:21.544Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 603921,
+  "packageBytes": 604020,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.32703,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.4,
     "ascentM": 230,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Ostbach through the Muggenmoos to the Wildmoosalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 174580,
-      "sha256": "7f7d2c54d3a9c150c49ae488c152f7c148d0cdf49dc871be534a6a9a25c5420a"
+      "sha256": "73cc3dd5a75110d2cb4190e7cd02bf093f7da790a51ba5d6ecea5511037ab774"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Ostbach through the Muggenmoos to the Wildmoosalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "bc1c8a3065e0b0eabfd8c2d6bed6f350b4ffdc341282479cd54ce6648e6aa974"
+      "bytes": 1003,
+      "sha256": "86e33ac8c17c74066df76f2866d01f3d79be9088b4f951cfd66c5cf2de381cb9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Ostbach through the Muggenmoos to the Wildmoosalm safety information",
       "url": "safety.json",
       "bytes": 2447,
-      "sha256": "4b4f5f39bf2e7ad67185a77f4cb512fc5adad87a1b18c40c308ab8f252f55f57"
+      "sha256": "8eefd9706c815ceb4806d86a71c8cbbd7a52d7034ae6d70d3bb3878cb906b204"
     }
   ]
 }

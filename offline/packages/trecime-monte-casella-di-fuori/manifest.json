@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-monte-casella-di-fuori",
   "name": "Außergsell – Innergsell loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.702Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:09.700Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607255,
+  "packageBytes": 607552,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67143,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13.2,
     "ascentM": 832,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Außergsell – Innergsell loop OSM offline map",
       "url": "map.svg",
-      "bytes": 293285,
-      "sha256": "aba369e93844af94af80e9fb1004fe95b8a823deb60497d3191cf931c757857b"
+      "bytes": 293478,
+      "sha256": "5461809d45259bea02af1cddcbea5339b59eba31ccb93ca9778099d29722decb"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Außergsell – Innergsell loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 150622,
-      "sha256": "440ed42e75571a190eec62929d7707fb445eb015b43dbbd29c7054ab3c5b8e26"
+      "sha256": "51c6a2edc067e495b44fae416dacbe8d04eda96b8ea9b5711c57a8656446e371"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Außergsell – Innergsell loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "1b9986eff876a8341e9df8f217078388834bfba7533303cbb339145692e05fae"
+      "bytes": 980,
+      "sha256": "cb20242d4b5149d78533b8eff9faf72cc4abdbc292dfb34deeba95831bd2fab5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Außergsell – Innergsell loop safety information",
       "url": "safety.json",
       "bytes": 3323,
-      "sha256": "d8008cd542f170e9ac2905a1d81abf6462d4724cf031b039bf7e1f1e2493f463"
+      "sha256": "3c117ba0c82b8f81cbe17d82306e246495ce8af30d921d9f47194f4eaea63c3f"
     }
   ]
 }

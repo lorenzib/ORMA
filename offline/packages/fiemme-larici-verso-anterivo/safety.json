@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-larici-verso-anterivo",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.5,
     "ascentM": 60,
-    "highestPointM": 1249,
+    "highestPointM": 1270,
     "expectedDuration": "2 h",
     "difficulty": "Easy",
     "shadePercent": 68
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-sulle-tracce-della-lacerta-prima",
   "name": "Lacerta Prima theme trail at Valdaora di Sopra",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.009Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:45.966Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 544869,
+  "packageBytes": 545162,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.74282,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.3,
     "ascentM": 128,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lacerta Prima theme trail at Valdaora di Sopra OSM offline map",
       "url": "map.svg",
-      "bytes": 320240,
-      "sha256": "2f2360e869741ec0a526bf6d5b3b505cf035704a4968631220098a523b062997"
+      "bytes": 320433,
+      "sha256": "4eb173b8da9dc4de15a223128a93ba4fa5b6733fdc00993bc2429845264abb1e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lacerta Prima theme trail at Valdaora di Sopra routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86477,
-      "sha256": "1dfeceeb6523b9a36ff121d2b5bf70963b65d0debfbd14e9c2f0896a987ac58d"
+      "sha256": "62fad080db325532096b8809f04b745441dc0ebafa039ee9841ad3cfa6b281fb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lacerta Prima theme trail at Valdaora di Sopra stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 906,
-      "sha256": "0ac6a886ea1fb48bcb985b692031b29deaf9fc1df3c0bb861eeefe9f6894e0a8"
+      "bytes": 1006,
+      "sha256": "878eb22d1f0fba7b406354cff6356a12d9a6b19538d488a73f25430b3226f588"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lacerta Prima theme trail at Valdaora di Sopra safety information",
       "url": "safety.json",
       "bytes": 3422,
-      "sha256": "f80c337b8bd0ec11508539edde63f356ea6bf20759b0539a9f8c05d135bf6846"
+      "sha256": "92ded8233a149507e35a30f2c4b14c340987b9c7698c481493c42f27a1214a31"
     }
   ]
 }

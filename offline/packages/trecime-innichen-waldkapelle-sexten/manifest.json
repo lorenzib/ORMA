@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-innichen-waldkapelle-sexten",
   "name": "Innichen – Waldkapelle – Sexten",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.696Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:56.806Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1023955,
+  "packageBytes": 1023493,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6979,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 7432,
-    "edgeCount": 7530,
+    "nodeCount": 7414,
+    "edgeCount": 7515,
     "trailNodeCount": 449,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.1,
     "ascentM": 400,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Innichen – Waldkapelle – Sexten OSM offline map",
       "url": "map.svg",
-      "bytes": 499279,
-      "sha256": "6cacfa3075f95893b6c12844fcf46541c70e1f8be62f722211b7e1c6dfefbc90"
+      "bytes": 499531,
+      "sha256": "2639eed5bb28e0903dee2a4a37348611bdbedce8ff37075d4e5ab15824b5b8d6"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Innichen – Waldkapelle – Sexten routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 370079,
-      "sha256": "8a3dfc1fca8430cb6caaa6654149754a3166c2a3ddb16275290da0e19200f628"
+      "bytes": 369267,
+      "sha256": "d34d66527e426d89bae20432ae82c63637f501571d06c30e26cf1a6c8fb6862a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Innichen – Waldkapelle – Sexten stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 899,
-      "sha256": "322e1927585063d2bfa2a190f37de9a87a709d51c934a68107f8a279b717d524"
+      "bytes": 997,
+      "sha256": "6962306b7efcd5feae4fb905b70d1a8be8c16fd8c6ea3fa11e8a1421af3132a4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Innichen – Waldkapelle – Sexten safety information",
       "url": "safety.json",
       "bytes": 2743,
-      "sha256": "b898c0282bf59721a725e13158cc67497211be5c6f3982236304699ef451a419"
+      "sha256": "cbbc7dc5d6c149a86b8691c28112acb6d1ab9a0ae0f99ef0af7e228834a6dda0"
     }
   ]
 }

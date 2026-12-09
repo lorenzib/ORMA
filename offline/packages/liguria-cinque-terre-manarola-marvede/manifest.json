@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-cinque-terre-manarola-marvede",
   "name": "Manarola to the Sella del Monte Marvede (path 506)",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T21:00:27.666Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:23.894Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 677294,
+  "packageBytes": 677385,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.10322,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8,
     "ascentM": 640,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Manarola to the Sella del Monte Marvede (path 506) routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219109,
-      "sha256": "25126f64280e2c413a98c071563e2e3a74fb9953b8117002a44560396c50fa2f"
+      "sha256": "dbfbbdb4661ae8ef01fb5aa2714b2091b39ebe18d52d0b02e7ffa1092e4adb06"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Manarola to the Sella del Monte Marvede (path 506) stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "c39395244c21af4618bf41bd037228d9435a20bd2f0ce74e53cc5ea28559ddf7"
+      "bytes": 970,
+      "sha256": "a91b1272db708d60b34e95944095a07cf99608f28f924302c839a0dbbd9ba329"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Manarola to the Sella del Monte Marvede (path 506) safety information",
       "url": "safety.json",
       "bytes": 2518,
-      "sha256": "3e0bd1c5cbb672b8ca4d9b394d8da4aa71c01f756ca1d43597fb5ec85608a806"
+      "sha256": "c485cd7a982ebc86ec80e9f84555fba067b543099947871232c9bc44c191ace7"
     }
   ]
 }

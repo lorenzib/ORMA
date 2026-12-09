@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-scalata-alle-malghette",
   "name": "La “scalata” alle Malghette",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.908Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:46.473Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 230041,
+  "packageBytes": 230332,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2879,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.9,
     "ascentM": 163,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La “scalata” alle Malghette OSM offline map",
       "url": "map.svg",
-      "bytes": 48323,
-      "sha256": "5c0a6c9aa84b925803d41e802a97bfeb1ef919f75ee0439aa4a064ab18a6b10b"
+      "bytes": 48516,
+      "sha256": "ec9af57baeb64e40be4a9bc45e31506ef89f89af8e5fbb76162553bd81d3174b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "La “scalata” alle Malghette routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 34054,
-      "sha256": "11a410abf3f3a82cf0ed426685c82ab6c31cfeae83a810a333d2244b6c6781e7"
+      "sha256": "9dc0e36e0cfe1899b33bb274bf81fd4e05b12638f581a0bf832dc11f68c4f9f5"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La “scalata” alle Malghette stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "fefa7814b8614650f5c56c79426097df552263052819428b68deb29a12161b11"
+      "bytes": 991,
+      "sha256": "dd5707560e1fc9ac4eb65301efedebb22e020015cfa38a5243c9ab48bf4b62a4"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La “scalata” alle Malghette safety information",
       "url": "safety.json",
       "bytes": 2075,
-      "sha256": "e00a428c83554631970b47256083c9aea1436ce213c25760e462dbd6ba451c95"
+      "sha256": "4f430eedae8d20f6cfb2c287641fc00520c4bbc52761960188009d6d63432452"
     }
   ]
 }

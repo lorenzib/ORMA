@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "katschberg-herzerlweg",
-  "generatedAt": "2026-12-05T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.1,
     "ascentM": 196,
-    "highestPointM": 1854,
+    "highestPointM": 1856,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 30
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-05",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

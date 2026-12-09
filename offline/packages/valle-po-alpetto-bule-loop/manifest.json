@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valle-po-alpetto-bule-loop",
   "name": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:17:37.180Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:29.637Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 399298,
+  "packageBytes": 399297,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.63555,
@@ -217,15 +217,15 @@
       "label": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76022,
-      "sha256": "d2852338c3cb2eb6f98357b8bdddeef66fd414404ead293b9ab526c56b92c687"
+      "sha256": "4f8478e10d3c2305c270baa383e0356a7a6fcac6be493a785db97943eee56936"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "0e4baa6b9fcd381de82d420b98cbe21a2d5f91b90ed91dc402acdb0b18a9f0a9"
+      "bytes": 890,
+      "sha256": "dc7bdc7eeaff369e62a8e9b4c742da59e39e17e1fa5c06ae35fe20aadb8bd7d5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant safety information",
       "url": "safety.json",
       "bytes": 2797,
-      "sha256": "1c9fd6b6f56385f6e8c70ce6e112a6e342fd0b912a035c50cad9b324cb7a5aeb"
+      "sha256": "406394178da14fc592a74411a0bc7146aacd4ebfe06a2a52dcc00be799f60932"
     }
   ]
 }

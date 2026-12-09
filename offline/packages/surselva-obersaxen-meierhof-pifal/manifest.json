@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "surselva-obersaxen-meierhof-pifal",
   "name": "Meierhof, Miraniga and Pifal loop",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:45:15.203Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:30.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607620,
+  "packageBytes": 607671,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73912,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.8,
     "ascentM": 202,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Meierhof, Miraniga and Pifal loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 147710,
-      "sha256": "1a0c451ce6cd5c48225ab42e637485975ac6f95a93d461a5839a554a87113cbb"
+      "sha256": "374d8ce6a3be0b453e5000ab4887152a8d9d5259e892534da85070be13adfdca"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Meierhof, Miraniga and Pifal loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 897,
-      "sha256": "a5adbbd1d7ec9faf7c3b84288dc539135a309fab087211475e0d0fbc364682da"
+      "bytes": 948,
+      "sha256": "94594af6a52ec6fb1cb485a08939d3947e308c76f996589748b7075f617a0311"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Meierhof, Miraniga and Pifal loop safety information",
       "url": "safety.json",
       "bytes": 2062,
-      "sha256": "1b67f37589068e184230ba7a9562030a0bec0cf0942f28ee3b42e213ff8c8ead"
+      "sha256": "2178204d14ee3962c9e76108d584d273d4b046354361f4b15b902041f3b22f27"
     }
   ]
 }

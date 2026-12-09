@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "katschberg-herzerlweg",
   "name": "The Herzerlweg from the Katschberg to the Gamskogelhütte",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T00:31:49.095Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:29.212Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 379321,
+  "packageBytes": 379368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.04665,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.1,
     "ascentM": 196,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Herzerlweg from the Katschberg to the Gamskogelhütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56019,
-      "sha256": "43efb1659db633520599a3aa6a036c97b3ba6b73a8ec18651867cb73bc398108"
+      "sha256": "6d17b74fd14c3aa669741b5393219cab5f247c54ae09e9808956ac67e4acb4a8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Herzerlweg from the Katschberg to the Gamskogelhütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "e53d1f9319c5a05cf23dec6e1141aae82a13be5f8749772d1a3e724652911d2e"
+      "bytes": 932,
+      "sha256": "8d4c1e3235d7bba8749d339c3e69c18dd9f4e4c0ebb2912a9e5e433e29ccee1e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Herzerlweg from the Katschberg to the Gamskogelhütte safety information",
       "url": "safety.json",
       "bytes": 2964,
-      "sha256": "8e000c0e1bd6bb6a33a83ab2b760da9ec2ac13f732f0d659f0b0afe4e3d9f3c7"
+      "sha256": "a025651cddd829b4856aa3bf822ed5371fc85c8b1a451107ffe5b6f294f6dcc9"
     }
   ]
 }
