@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "giro-del-tomazol-lanzino",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.9,
     "ascentM": 214,
-    "highestPointM": 1355,
+    "highestPointM": 1372,
     "expectedDuration": "2 h 50 min",
     "difficulty": "Moderate",
     "shadePercent": 90
@@ -87,7 +87,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

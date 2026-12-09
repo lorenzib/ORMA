@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-itineraire-poussette-des-chalets-brules",
   "name": "Chalets Brûlés pasture track, Crest-Voland",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.602Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:31.669Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 258772,
+  "packageBytes": 258979,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78497,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chalets Brûlés pasture track, Crest-Voland OSM offline map",
       "url": "map.svg",
-      "bytes": 99762,
-      "sha256": "83af4f26aa7be467c3fff47e8d51c25951559d72617d00269eeaf2a2d5f243be"
+      "bytes": 99969,
+      "sha256": "c183d9d121e1a0ed6cd54d18647e9ed1cc5feae0103b464c22224702900d1dc8"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Chalets Brûlés pasture track, Crest-Voland routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 26757,
-      "sha256": "f3577e054d90169bbbcb7205d2766fadb1ebb0a30ad61d087bcb0eb144e385dd"
+      "sha256": "09a6dcb663ddb0eaa16e50e768da9205fa09537e6ffc3b70e7b49561e8533fdc"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Chalets Brûlés pasture track, Crest-Voland stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 860,
-      "sha256": "09e10d7802808d3e52c0bc5b79c6b91561ed82314f0a4ee65d73499601f5a7eb"
+      "sha256": "701bf3b7531b6c16c94eb58c395c1f3750c5c79e87604a7ae20c200c35a55c8f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chalets Brûlés pasture track, Crest-Voland safety information",
       "url": "safety.json",
       "bytes": 2226,
-      "sha256": "7475d0ec036e71db1dba9783af4ed7bbfe912443204ccc6012a227b17ecac0e6"
+      "sha256": "d12bd95bc88011720030e47743d81e4b5f45abee59c8e1654c902ef487a4d0a6"
     }
   ]
 }

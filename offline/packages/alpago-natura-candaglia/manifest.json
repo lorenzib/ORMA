@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alpago-natura-candaglia",
   "name": "Archeton to Ceresera in the Cansiglio forest",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:00:24.288Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:44.059Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 611208,
+  "packageBytes": 611313,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06003,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.4,
     "ascentM": 337,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Archeton to Ceresera in the Cansiglio forest OSM offline map",
       "url": "map.svg",
-      "bytes": 350116,
-      "sha256": "1ff3a8ce2db5dd962ed04d6bd6b59e89c60d7a17c89823ef47e3273ef177ecce"
+      "bytes": 350172,
+      "sha256": "b1ca13b83b79097b5216bbb159225b3bff87d282172061e8bcd32c856b6b6d68"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Archeton to Ceresera in the Cansiglio forest routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99091,
-      "sha256": "c67e2aace37a674fcee85c08993313458711720c908faade570a4e4f39dca3b3"
+      "sha256": "e45d8c5f90149779feea8ec2b8bb9f104b7d0337554c7b110d0976acfe626eda"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Archeton to Ceresera in the Cansiglio forest stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "d680e0da2178efb89a2e34c69dcff33b96d470b9a3a155ee9d66fa074ef9f58c"
+      "bytes": 941,
+      "sha256": "87e32725a8acfd444e01f7590fc32a6aefe8e53a27a895fe0d2455ad4cfc5a6f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Archeton to Ceresera in the Cansiglio forest safety information",
       "url": "safety.json",
       "bytes": 2726,
-      "sha256": "07d811d3cf075c2e5ef29f4fe31a6684cb3c6600d0c2e6c2a37f5a72a9cfd99c"
+      "sha256": "07989edffe463c8a784699b008b2ec43ca59c8460716186672464d5b48002ec4"
     }
   ]
 }

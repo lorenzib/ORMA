@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-pozza-canto-acqua",
   "name": "Pozza along the Avisio in winter",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.031Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:43.843Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 589129,
+  "packageBytes": 589420,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42628,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 29,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pozza along the Avisio in winter OSM offline map",
       "url": "map.svg",
-      "bytes": 347021,
-      "sha256": "03e4ba57098e221619e625d25c19d230ecb0cbfa709c27d297085bcd2f2f9d98"
+      "bytes": 347214,
+      "sha256": "912dd4bc4952f6d5a51833991d9fe49d8e98e78aeb99c62e6951d0d076c5b4ee"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pozza along the Avisio in winter routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106488,
-      "sha256": "cbfc883bc41600916bc79e590255754d5c4c14434c226140b2881c29be6c4e4d"
+      "sha256": "13e39cded9f8f88a0e4e0f626d4b70aec571b666bea14674f3de2314bc296c13"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pozza along the Avisio in winter stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "348dc03623ddc9548e5617af84c5f42629a197ef74f882dda5d5614241baed09"
+      "bytes": 936,
+      "sha256": "14a4c5d4b0b5a9cc15968e2d214a8905f1de7e677c653455ef69a5b137440705"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pozza along the Avisio in winter safety information",
       "url": "safety.json",
       "bytes": 3708,
-      "sha256": "be0bfb3f6057c82023090d5f1b21c344903b190c637a4d27a95e89f0d8cfe5cf"
+      "sha256": "3ca02e52f0f1ee050ed2854ab86b833d37022d0368a166888cc879e97ad25899"
     }
   ]
 }

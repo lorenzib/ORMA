@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-il-sentiero-del-viandante",
   "name": "Sentiero del Viandante: Varenna – Bellano",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.042Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:05.481Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1444375,
+  "packageBytes": 1444412,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.00329,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.3,
     "ascentM": 400,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero del Viandante: Varenna – Bellano OSM offline map",
       "url": "map.svg",
-      "bytes": 964627,
-      "sha256": "06d8dfa03f6c7ef8ed550e015a191542f573d58ce147c03f6245d46be2010ab7"
+      "bytes": 964616,
+      "sha256": "f178ac46a5eb1a2a190bc676aa9ebba2fdd986397879729ea19f2bbe65bb75c1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sentiero del Viandante: Varenna – Bellano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 318981,
-      "sha256": "ecc87ffb1d990741773873fd3fceff57c46cc3daeea6cafc3f527c7fabda6237"
+      "sha256": "a1afafc3e9c369ad88fbf153eaad66a2bcff9de49c1b65782e2b04dae79ae4dc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero del Viandante: Varenna – Bellano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "26c94ed81cebfe0111356816c419f6bf188eac6beee2bdca43f1501061a3681e"
+      "bytes": 928,
+      "sha256": "ec3b9b60891b163e190745f1088d8787dda6eb7371e167dba6cda1df60d149eb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero del Viandante: Varenna – Bellano safety information",
       "url": "safety.json",
       "bytes": 2814,
-      "sha256": "274419a7307f736ed8130467f165d2ab0f9fd8be4f36aa6382b0384ab53d8f16"
+      "sha256": "7a34305dfab780a13fbe20302d3a5d305c9b3fb2288ec473601ea3cd589637c0"
     }
   ]
 }

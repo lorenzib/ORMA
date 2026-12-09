@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trecime-giro-delle-baite-lago-di-braies",
-  "generatedAt": "2026-11-12T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 7.5,
     "ascentM": 590,
-    "highestPointM": 1997,
+    "highestPointM": 2067,
     "expectedDuration": "4 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 45
@@ -45,7 +45,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-12",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

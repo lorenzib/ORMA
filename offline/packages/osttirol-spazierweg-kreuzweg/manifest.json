@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-spazierweg-kreuzweg",
   "name": "Kreuzweg to Klaunz, Matrei",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.447Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:13.751Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 738847,
+  "packageBytes": 739135,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.99281,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3,
     "ascentM": 130,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Kreuzweg to Klaunz, Matrei OSM offline map",
       "url": "map.svg",
-      "bytes": 438387,
-      "sha256": "88e43709d5234fd0c4f87ac09a465a51de470fb3b5e387536f50d449f3538368"
+      "bytes": 438580,
+      "sha256": "79a8af0dd5b9d5acf84bedfbffb159cc83740c69915f3cb64df30b086bffaede"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Kreuzweg to Klaunz, Matrei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 160777,
-      "sha256": "3c26b88bfad245c18d5fdbb7397c306e762cc773a35bf49aa56245023c434412"
+      "sha256": "a567f248eab438c5ef064d87dac335d55b10068f0272ab51a9957034e41db9a3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Kreuzweg to Klaunz, Matrei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "3bbb80d9620ea12285d5539bd65cb410e31ad58a8b8f30032654af91cda535f0"
+      "bytes": 933,
+      "sha256": "08632607a69e68fad2bcfed856129be3e6b2fbcb1ebae3102b801aa917633a4c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Kreuzweg to Klaunz, Matrei safety information",
       "url": "safety.json",
       "bytes": 1820,
-      "sha256": "af6b24f6848c83848f347a2da061f5af2040a2206eb0416bc8e8ac1bfa05a0e6"
+      "sha256": "d5bc9eec140f801f9b952fe6f3bb1b4994e8d50b1dc6fed752f32379aabb7ba4"
     }
   ]
 }

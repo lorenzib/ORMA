@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "brixen-escursione-al-rifugio-bressanone",
   "name": "Fane Alm to the Brixner Hütte",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.630Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:30.001Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 415217,
+  "packageBytes": 415459,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.87647,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.3,
     "ascentM": 580,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fane Alm to the Brixner Hütte OSM offline map",
       "url": "map.svg",
-      "bytes": 145247,
-      "sha256": "fb48564480054e9846d50fd5fd44cf4dbb4e756a8fb41950c0542da932684b46"
+      "bytes": 145440,
+      "sha256": "5f98790dbb502f2a028a971a3d55872d5e8552c02279b9592118fc693331bad5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fane Alm to the Brixner Hütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122739,
-      "sha256": "fef618d2cd4362c63c146372b27ce84d00769e36b7a6f0e25bb761af9281788f"
+      "sha256": "35f60f1578ee403af8833ea7ffdea6756df0a78561e38c27fc7209328a27a9cd"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fane Alm to the Brixner Hütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "d9b930f1dd9ad730391edf837c43711afcaaa99c45976a02ac0a47cb3beead9d"
+      "bytes": 897,
+      "sha256": "4b9e067b785a9de873a4f1016a8c19e6f7d5309c72bf458a3fd16333831d9a3c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fane Alm to the Brixner Hütte safety information",
       "url": "safety.json",
       "bytes": 2288,
-      "sha256": "4718c57cbbc0148ddcd2a6ddac61d585c13dacb8e005d404cadd7dd390dd2f97"
+      "sha256": "5c901176ed1da90489274c4b773284745ae49e2bb94e0b87a7827303d63284da"
     }
   ]
 }

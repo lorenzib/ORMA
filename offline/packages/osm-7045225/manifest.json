@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-7045225",
   "name": "Giro del Fausior",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.359Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:19.213Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 902666,
+  "packageBytes": 695264,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17305,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 7.4,
     "ascentM": 436,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Giro del Fausior OSM offline map",
       "url": "map.svg",
-      "bytes": 555842,
-      "sha256": "6eb5b4e0ee60234d7076ee4a447621c5240a96f177fb4337b532df5cb8863155"
+      "bytes": 348391,
+      "sha256": "f5e45098b6cf19db3033d122f11a98f7c95d80ffbef7ec6c19d73ac67ae1173a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Giro del Fausior routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 211470,
-      "sha256": "ed705c6fe58faf2a0802fd5f32987fcbcfee3a7e0c3c6bc2bbf9d2b2f66d8277"
+      "sha256": "00e332d2d922022775c802a00c6ad7cf902c393a676baf2c5639ba9548157f15"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Giro del Fausior stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 825,
-      "sha256": "60796b724da4b7cab149599564ec9204d0e7842a664e53d0ae166233ef197e54"
+      "bytes": 874,
+      "sha256": "161efd28c4980112ec7d1aa6f4fd1114210a40a9f01adb783ac134214b901844"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Giro del Fausior safety information",
       "url": "safety.json",
       "bytes": 2463,
-      "sha256": "af3d01785de65d664cf13683c5d7863e146cecdd4dffef22c8b17fca710220f9"
+      "sha256": "4ba59097933a901d6a11fa2bf5e6e8f16a819561b4996c8c72906cf807f4c4a5"
     }
   ]
 }

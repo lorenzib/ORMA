@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "unterengadin-s-charl-alp-sesvenna-return",
   "name": "S-charl to Alp Sesvenna and back",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.752Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:40.298Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 209776,
+  "packageBytes": 210067,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71186,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.2,
     "ascentM": 288,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "S-charl to Alp Sesvenna and back OSM offline map",
       "url": "map.svg",
-      "bytes": 50415,
-      "sha256": "7d210a606ab61f20b684f5bdb0ef63b7966e6025f6150675f330fb9a51e9e575"
+      "bytes": 50608,
+      "sha256": "9ea005c2f5c99580276e45588093d7d4b7327e1efead86bd0b4a21f1182040f9"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "S-charl to Alp Sesvenna and back routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 21946,
-      "sha256": "bc3e2f3a621fab257afca624151bf84a7338274ccdd1d8f21b86506e41c1b587"
+      "sha256": "c39a7aa7108405e83e350df7d91ccab794da024e7395c9791e2f2c3a050e1480"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "S-charl to Alp Sesvenna and back stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 853,
-      "sha256": "4e5ce57ae6513d1c2a8f01b290836a480e151d94f955c1b73e3d8dcde51006fa"
+      "bytes": 951,
+      "sha256": "96ea29c1c0c6d09b87f2817b8ef0b41f097cfe885992a800acf2372b3decb8ab"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "S-charl to Alp Sesvenna and back safety information",
       "url": "safety.json",
       "bytes": 2144,
-      "sha256": "82c11139e0ba3fbc278893b5fd4a4ee47752fe52a9514cf127df4728ae58d7a7"
+      "sha256": "ee54f2e16e39e2890cfe8f5e5f9669cb11183a85ed75cd61185894c34c122730"
     }
   ]
 }

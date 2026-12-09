@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-cristo-pensante",
-  "generatedAt": "2026-11-10T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.2,
     "ascentM": 428,
-    "highestPointM": 2251,
+    "highestPointM": 2284,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
     "shadePercent": 0
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-10",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

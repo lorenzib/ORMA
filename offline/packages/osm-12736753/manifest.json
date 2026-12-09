@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12736753",
   "name": "Albeins-Klerant-Milland - Albes-Cleran-Millan",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.230Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:25.402Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1253833,
+  "packageBytes": 1255763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.67235,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 7545,
-    "edgeCount": 7692,
+    "nodeCount": 7559,
+    "edgeCount": 7707,
     "trailNodeCount": 685,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Albeins-Klerant-Milland - Albes-Cleran-Millan OSM offline map",
       "url": "map.svg",
-      "bytes": 733051,
-      "sha256": "a619f83209604d009ba1163cf44e266113d379acc530e5408e123c2427289231"
+      "bytes": 734247,
+      "sha256": "5ef246b13bfb33c20372dc652bf9102ee15b3232f721e5736a812a89f0de4a7d"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Albeins-Klerant-Milland - Albes-Cleran-Millan routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 383571,
-      "sha256": "4f6700f8df377def5dd40186367fb60ac8de88d926af4cacce101eacdb1a024f"
+      "bytes": 384305,
+      "sha256": "0b5b8c1ce6200f6bea3429284611f7e287f45423f582548ea41e9e5e5124e610"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Albeins-Klerant-Milland - Albes-Cleran-Millan stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 867,
-      "sha256": "56255c156ab792379e0f92272146dd4dbd6240d6bd69c7bcd217d1a1481ea9f3"
+      "sha256": "9331e7144b462126fc55cba680a9a28d31affbec6ee0d837046f74e0e8f128bc"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Albeins-Klerant-Milland - Albes-Cleran-Millan safety information",
       "url": "safety.json",
       "bytes": 2972,
-      "sha256": "bba1d0b2712345782c8c389b751a8b4f958ac029d9e36dcf6566dc79e2c660f7"
+      "sha256": "b4f96f0405b0105fd2a0e9aa6eb0a53d51989263be22dcc1fd48037c8c1fc85e"
     }
   ]
 }

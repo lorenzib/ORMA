@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fvg-laghi-di-fusine",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.4,
     "ascentM": 104,
-    "highestPointM": 974,
+    "highestPointM": 982,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
     "shadePercent": 50
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

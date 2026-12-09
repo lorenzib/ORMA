@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-kinder-naturerlebnispfad-kals-ag",
   "name": "Children’s nature trail, Kals",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.442Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:15.053Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523424,
+  "packageBytes": 523713,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.00677,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.5,
     "ascentM": 130,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Children’s nature trail, Kals OSM offline map",
       "url": "map.svg",
-      "bytes": 241802,
-      "sha256": "75199456703e196865294c8e24b019b9ac1f5e68b18b6da298b4e2b1bfd2d42e"
+      "bytes": 241995,
+      "sha256": "0a96709816432e786523a3258997fb8ca845945864efceaf362ba0317e1caa9b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Children’s nature trail, Kals routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 139406,
-      "sha256": "71940f5838dcec205222bfefa266f3b06beb60923a0ae535f625dfa0bbb0ea7f"
+      "sha256": "2baadf968099bef9c1f7f823fb63aa4ccff4a02823b5a42e1a748e7e647ac4a3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Children’s nature trail, Kals stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 856,
-      "sha256": "eb3ddcde5a93516429654f97a761a91bb83832415e13e4134fcc1ef8bf16a3ef"
+      "bytes": 952,
+      "sha256": "f449fedd8936b9d0ab8ebd2e7b17e1cd9b0f44575bbc52676dbcba5434336f6d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Children’s nature trail, Kals safety information",
       "url": "safety.json",
       "bytes": 2086,
-      "sha256": "4415467a521d3a59bd9897d02fe1a1930c775c9f22fcdf1c55ee8e8cfd420051"
+      "sha256": "71f9628cca1860137eab72cf08756377487c5627cd792e51a2eb1f2d69bd4c75"
     }
   ]
 }

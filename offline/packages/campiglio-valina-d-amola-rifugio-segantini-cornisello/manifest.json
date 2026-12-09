@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-valina-d-amola-rifugio-segantini-cornisello",
   "name": "Valina d’Amola – Segantini – Cornisello",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.654Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:13.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 411696,
+  "packageBytes": 411985,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20167,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.4,
     "ascentM": 559,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Valina d’Amola – Segantini – Cornisello OSM offline map",
       "url": "map.svg",
-      "bytes": 145842,
-      "sha256": "ae75ac39c34f2a59f7de39fc197c659f713a27a26170f945e2999ec0fc9931f2"
+      "bytes": 146035,
+      "sha256": "2a36009cd772980d1836aed8be98c1fa1ead8959cdcb0845a119bcb2651fdef1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Valina d’Amola – Segantini – Cornisello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 98487,
-      "sha256": "04d32ed3f55717ed9e8db132bacc46f2c4b83097a42f6e19b200de16b42788ca"
+      "sha256": "c6c9fa54b23ba419881c9818dfb1ee453a8dbbfb5900c44b55a8a968aea2384e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Valina d’Amola – Segantini – Cornisello stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 917,
-      "sha256": "7932ebfe2ced97cea393d9dba7bc2464387fa94e7af6e5531d90983d4cdba3d5"
+      "bytes": 1013,
+      "sha256": "d83b882312d2485afeb126212b9639b3712449f39ac69b587508150b98ed97c8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Valina d’Amola – Segantini – Cornisello safety information",
       "url": "safety.json",
       "bytes": 1865,
-      "sha256": "383a04fc0fae689acce17d556a9b474060a6656d4552c300218662e6a5edcb00"
+      "sha256": "2a87601b5ffffe1c2101353b577bdff97d7d68266e03b7a3a0882c8d77da1cda"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-naturkraftweg-umbalfaelle",
   "name": "Umbal Falls nature walk",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.444Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:12.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 297522,
+  "packageBytes": 297813,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.00473,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6,
     "ascentM": 257,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Umbal Falls nature walk OSM offline map",
       "url": "map.svg",
-      "bytes": 99470,
-      "sha256": "3ee34ea9df06110357b8f2a9afca8320c1f3506e2b1f37467ee4a6e05d5fc63c"
+      "bytes": 99663,
+      "sha256": "3b497fa66b62669c949e2770ca4ea9cab755dfe4715a64baabcd62654a49564c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Umbal Falls nature walk routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42128,
-      "sha256": "5d85ac7da5672ff679362d9d248978b51f06fc335dd1a5373ae20c36451a0191"
+      "sha256": "81d44071fe7950cfda5229275a65f38f73f72ae388c7bff4f5877228392f7190"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Umbal Falls nature walk stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "92ed30cca80f6d5fbfb684ad9595dd4ad00842a16a80151ee7e179ff9f6a94ba"
+      "bytes": 992,
+      "sha256": "a48ea88b1c03e7936780f52c8e3d193a694bfb07f23bca00c38895b9b412a285"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Umbal Falls nature walk safety information",
       "url": "safety.json",
       "bytes": 2335,
-      "sha256": "4355b0d859a1e4c51211d6cf1ca39232af90f42a554388011bde83726a7abee1"
+      "sha256": "0263c7a74e48543b19baa47d758227f5b5b2c8f11a2546a7edde63bc6dfb7abe"
     }
   ]
 }

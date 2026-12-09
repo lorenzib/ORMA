@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fiemme-giro-cavalese-castello",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-26T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.8,
     "ascentM": 65,
-    "highestPointM": 1024,
+    "highestPointM": 1027,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Easy",
     "shadePercent": 0
@@ -53,7 +53,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-26",
       "licence": "ODbL"
     }
   ],

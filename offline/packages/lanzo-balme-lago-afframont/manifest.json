@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lanzo-balme-lago-afframont",
   "name": "Lake Afframont from Villaggio Albaron",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:45:29.307Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:03.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310396,
+  "packageBytes": 310492,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2886,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6,
     "ascentM": 597,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lake Afframont from Villaggio Albaron routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42608,
-      "sha256": "28dda7603a38c23beca4a9aa5722d5b3ceaae8daf8eaf0c4e1fd955c133c0bb0"
+      "sha256": "90493049b43ebe842cf66c7e8eeaced9e2e1420e6e999c972c87034889e6d343"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lake Afframont from Villaggio Albaron stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "ea28c134b63a5d029fe006e0c8c4d42499554b701fc0435759bf228bea97a9a7"
+      "bytes": 982,
+      "sha256": "5dc7805583bd83458624d1866a10e974c7fb1627593f96925b9a560ebbf2fadd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lake Afframont from Villaggio Albaron safety information",
       "url": "safety.json",
       "bytes": 2387,
-      "sha256": "97502b058a4ce8cb65228acf6644bf52ace138fde707dbf7786e6ddb4dcbdfda"
+      "sha256": "bd361547da5dffd916f98e8100e8e73b542a37d167530884f4c61ad2e5978c60"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-11768853",
   "name": "Panoramaweg in Feldthurns",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.124Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:31.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 658842,
+  "packageBytes": 659084,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65606,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 249,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Panoramaweg in Feldthurns OSM offline map",
       "url": "map.svg",
-      "bytes": 369731,
-      "sha256": "d19e71cfbe37b687a40d8292beb79cf5b20a428d9b344aa778b225a2d17e06d8"
+      "bytes": 369924,
+      "sha256": "767af66ca1b4af51ef423273463864ba8f42abfb542a1d58088c1914f72dc537"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Panoramaweg in Feldthurns routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 156917,
-      "sha256": "6a1ac505f71904ffa83d34139398d9e399098bfbd935db69fcf0cde3c736b6a8"
+      "sha256": "ed1f93ab0125ff0199a9c3b1a584f88ee44743b60d47530ff9e2022dd0f86f89"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Panoramaweg in Feldthurns stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 862,
-      "sha256": "fe13e134b48678931fcea7fcd25e6fcd38e6994d00e45706fb63f427b1e0704a"
+      "bytes": 911,
+      "sha256": "8850c02ca21b8adc99a3a7dede07ebcf94d56d0aa61685287d3f2f1569ba84e3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Panoramaweg in Feldthurns safety information",
       "url": "safety.json",
       "bytes": 2181,
-      "sha256": "a1665f6cfa5194fb78b99ab177daa4d5e34ac47b36145981af5bd450b5e16ca8"
+      "sha256": "ecc77614019c4e7165751473539c30c0ad3d39eb9af8bbf8aaf78cd6e0d66ba6"
     }
   ]
 }

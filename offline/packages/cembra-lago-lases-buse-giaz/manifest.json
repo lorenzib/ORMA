@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-lago-lases-buse-giaz",
   "name": "Il Lago di Lases e le buse del giaz",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.670Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:44.209Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 640317,
+  "packageBytes": 640604,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13193,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 150,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Il Lago di Lases e le buse del giaz OSM offline map",
       "url": "map.svg",
-      "bytes": 402949,
-      "sha256": "c46c7e3806038bfed9dcf08651078b84ee1fdcd63ead930bd768c646338f763c"
+      "bytes": 403142,
+      "sha256": "3288818c6d5cc7024ea86a230581e151ad2d63151214d78cbac7d63afc9cbf32"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Il Lago di Lases e le buse del giaz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90548,
-      "sha256": "470a167c7e1e7d87081915417773d132825871a7a8e0eee67e7ea2267344d359"
+      "sha256": "d89e0072ceae168b848169528198f0813080e0f47ce3c1394f3a1c37a8355926"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Il Lago di Lases e le buse del giaz stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "3d1c640036bbf82c13f134f19d8e14dacbcebad3c47684fd853b9c7a54e2af19"
+      "bytes": 924,
+      "sha256": "e75d7d123a2a1069febf437182fbf2388756b6c81160e06a4f53593d2a8dcb75"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Il Lago di Lases e le buse del giaz safety information",
       "url": "safety.json",
       "bytes": 2169,
-      "sha256": "7e936bfbf59a209a613b1ff50f3b65c77e1c042def143e8597331f9f598ea251"
+      "sha256": "2fb8eb3fb4e1ffb717bd01e9540ece291853f8b6df09e94078a3a7207c0f2f4a"
     }
   ]
 }

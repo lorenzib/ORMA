@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "lesachtal-spazierweg-maria-luggau-gailweg",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 1.6,
     "ascentM": 76,
-    "highestPointM": 1180,
+    "highestPointM": 1173,
     "expectedDuration": "30 min",
     "difficulty": "Moderate",
     "shadePercent": 0.25
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

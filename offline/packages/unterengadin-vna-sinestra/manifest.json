@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "unterengadin-vna-sinestra",
   "name": "Vnà to Val Sinestra",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.761Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:39.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 317454,
+  "packageBytes": 318229,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.83903,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1741,
-    "edgeCount": 1743,
+    "nodeCount": 1746,
+    "edgeCount": 1748,
     "trailNodeCount": 247,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 77,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Vnà to Val Sinestra OSM offline map",
       "url": "map.svg",
-      "bytes": 92073,
-      "sha256": "b77fa84f174d93cd4ff909513a1815113a6976d58956f2196f35715d5ec7c519"
+      "bytes": 92480,
+      "sha256": "0399aae746b6774a28b507d97fea60a31940dec9aadd6b8fc72d776d4433db15"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Vnà to Val Sinestra routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 84524,
-      "sha256": "d96b5c9b21e16cdbe1d539ef30cc882a4e1dbe61bc41dec36f32f596add26fde"
+      "bytes": 84794,
+      "sha256": "c44941eca99f0c47533ab72ea685303f9f231701327c735c08ff8494f6938897"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Vnà to Val Sinestra stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "47cb53f5dde9f74221488494d721839887b278c58b6e2277935a742e8a3f19c3"
+      "bytes": 937,
+      "sha256": "669812ef13c21dbc0d3a3f7089f85265199ab7f7b0d01291f9001d8a0a82df07"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Vnà to Val Sinestra safety information",
       "url": "safety.json",
       "bytes": 2040,
-      "sha256": "e925382ec727bbabc54237bed6eb7afc96d319864b70309ce73c482407ade964"
+      "sha256": "35bbd449e1b6f96ecbf07edf720d8c282245d9336a8cd2549b2b0dec91beb3cf"
     }
   ]
 }

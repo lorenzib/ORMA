@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "veneto-anello-del-muccion",
   "name": "Mucciòn Loop above Valdagno",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.934Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:54.362Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 526550,
+  "packageBytes": 526598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65789,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.6,
     "ascentM": 265,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Mucciòn Loop above Valdagno stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 874,
-      "sha256": "76647a2d86dd42e48a4966b5935cc5feeb1e24cf4518af55c0409b6cdf1cb368"
+      "bytes": 922,
+      "sha256": "2b53ea51dfe448dc843e990f0c3dfb231f03a3d3aa7a1fe90cf20b60ef5a839e"
     },
     {
       "role": "safety",

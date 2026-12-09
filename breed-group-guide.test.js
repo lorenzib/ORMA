@@ -90,7 +90,7 @@ describe('interactive breed and build guide', () => {
     const sourcesBody = document.querySelector('.safety-sources__body');
     const caveat = sourcesBody.querySelector('.safety-sources__caveat').textContent.trim();
 
-    expect(instruction).toBe('If more than one card fits, follow the most careful one. Open a card to see its advice.');
+    expect(instruction).toBe('If more than one card fits, follow the most careful one.');
     expect(instruction).not.toMatch(/AI-generated images/i);
     expect(sourcesBody.querySelectorAll('p')).toHaveLength(1);
     expect(caveat).toMatch(/^This is general information, not a diagnosis or a substitute for veterinary care\./);

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "nago-monte-corno",
   "name": "Monte Corno and the Busa dei Capitani above Nago",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T23:43:08.617Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:25.740Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 919204,
+  "packageBytes": 919302,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87503,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.3,
     "ascentM": 317,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Monte Corno and the Busa dei Capitani above Nago routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 149040,
-      "sha256": "eafeaad536ae72a6410f907e9e315b4f3f994286ecfc1c4538b9b3bac99eb0c6"
+      "sha256": "7a11d2cc667c67140721b0736561575c29fa39eb9870f2eafcc63c90a59adea7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Corno and the Busa dei Capitani above Nago stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 861,
-      "sha256": "d13429d141cae9f5c37cb25100d401629ea51626b3d150c4e39bba57ee6725b7"
+      "bytes": 959,
+      "sha256": "a7c28f366b23ece5e7d4984ff672b6dd1abd66583a17461f68a2458e7647b57b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Corno and the Busa dei Capitani above Nago safety information",
       "url": "safety.json",
       "bytes": 3916,
-      "sha256": "2d66ed736c5b694785ba14c31047c560a529e664879e4db0ef0e0ddc316b0028"
+      "sha256": "48f85674ba10b425a1566730f6932fcc747345a4ef260cc968845137c218aef4"
     }
   ]
 }

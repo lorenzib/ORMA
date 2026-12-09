@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-sentiero-della-roggia-schnalswaal",
   "name": "Schnalswaal, Kastelbell to Staben",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.986Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:28.585Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1229959,
+  "packageBytes": 1230200,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.62333,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.9,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Schnalswaal, Kastelbell to Staben OSM offline map",
       "url": "map.svg",
-      "bytes": 648259,
-      "sha256": "ba89d0d99255b60aafbae4d3a1b5f66c8a0c326b3baace4e95a2f5413aa82020"
+      "bytes": 648452,
+      "sha256": "52b4f5f16a5a9ceb1e2e9349df7149de42af8a2e9c120594a823bbfd7d7bbbf4"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Schnalswaal, Kastelbell to Staben routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 435921,
-      "sha256": "77bf60c9e2c77f02ec05d0e7155347dfd94141f33e7d0bd13fdcd6e6f8a91a73"
+      "sha256": "50194dea64b896aff49d059720beb97e78bdd674ea9eaa10cbff42245ee9b219"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Schnalswaal, Kastelbell to Staben stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "24855b1daa6cc88b9df0a40b3676f494002c8777e2d0f2acd503eb1381c11d61"
+      "bytes": 942,
+      "sha256": "e198162bda7ccc7ac06f5dbf919a27f48353e813745f324758f5a109fd57fae1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Schnalswaal, Kastelbell to Staben safety information",
       "url": "safety.json",
       "bytes": 2399,
-      "sha256": "ba9af64d5fbeb71a2b598f0acaad1d7c8c09f0f5c0403ee621430f5d2e00e251"
+      "sha256": "7fe428a797b8657b8c94b174c60eb06099fad9ebd21ddc7278d2238f78266625"
     }
   ]
 }

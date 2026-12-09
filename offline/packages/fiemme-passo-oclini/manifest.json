@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-passo-oclini",
   "name": "Passo Oclini, tra il Corno Nero e il Corno Bianco",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.906Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:41.065Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 479196,
+  "packageBytes": 479487,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33768,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Oclini, tra il Corno Nero e il Corno Bianco OSM offline map",
       "url": "map.svg",
-      "bytes": 270589,
-      "sha256": "c5d2b243302a0a9496d76ce57b8e3a303148fb803af42191a8fade50350996c7"
+      "bytes": 270782,
+      "sha256": "1c0f54908b40057263f89afead9d7489eeb953ac2d3850ce1d6dbba280ecac8f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Oclini, tra il Corno Nero e il Corno Bianco routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65973,
-      "sha256": "83d8e9d6c59d67eb806b863f7525c8a8fd9a967ba81a6ec3faf8fd42b77552e8"
+      "sha256": "d4f1b234b096ccac74abc61bdd878cca18204eb68816a4f33dfbcbe6ce9cb6aa"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Oclini, tra il Corno Nero e il Corno Bianco stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "c132971b6218097a7a79582a1615e5bb3836c19454fe16a1f4ccc993cb837758"
+      "bytes": 934,
+      "sha256": "ca125509953d74c65ffc2d3093d1e39e8887d8affd9a6b59bdadb72f322103e6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Oclini, tra il Corno Nero e il Corno Bianco safety information",
       "url": "safety.json",
       "bytes": 2082,
-      "sha256": "a3a822eea0efd4f657b22a6e378fb0b36e9a8f09f2e91c9908c4ad8a32063174"
+      "sha256": "bd39b112257303c72cd3c5a66dec9beb8366459c9175e1fc304172fbe6ed995b"
     }
   ]
 }

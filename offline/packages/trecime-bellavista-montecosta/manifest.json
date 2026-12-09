@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-bellavista-montecosta",
   "name": "Niederdorf – Bellavista",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.668Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:57.638Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1612533,
+  "packageBytes": 1612822,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73459,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.7,
     "ascentM": 360,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Niederdorf – Bellavista OSM offline map",
       "url": "map.svg",
-      "bytes": 961786,
-      "sha256": "d8b0139ecbc16f4bb2e60ed95735e9347c973c8195d8adafa660e0401225339c"
+      "bytes": 961979,
+      "sha256": "59af9f169f6ffac6abe38b1090ae4b21bfa0527b9aedd3462fa5c00c028bd088"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Niederdorf – Bellavista routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 495606,
-      "sha256": "d4132a11bfe325bd7cf24c316012d39c1541716efe362534479485ace1703a3a"
+      "sha256": "bc417ecbca5f02936ae8e11c6a58568e818fa6e1adeedfc5f3a3dfff61c5f698"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Niederdorf – Bellavista stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "7839ab5599af75410c05aa0502e5a1e0b754bb637745998ec7560ea2084f6c29"
+      "bytes": 989,
+      "sha256": "f6330dcaadc93834695b398f919ea6195dea5e12a315a1c759467a3b53b57818"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Niederdorf – Bellavista safety information",
       "url": "safety.json",
       "bytes": 3385,
-      "sha256": "287f2768d3c2b73b011460168c5065b191196c2ff20e416a6a1d737678afd5d0"
+      "sha256": "f249111d17d23cb1e93e08f3c04c7ac8ed41af1e5b24fe164702d58af9522ba4"
     }
   ]
 }

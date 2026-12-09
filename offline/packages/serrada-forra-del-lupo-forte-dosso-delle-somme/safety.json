@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "serrada-forra-del-lupo-forte-dosso-delle-somme",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 7.6,
     "ascentM": 437,
-    "highestPointM": 1611,
+    "highestPointM": 1649,
     "expectedDuration": "3 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 70
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

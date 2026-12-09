@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-larici-verso-anterivo",
   "name": "Passeggiata col passeggino tra i larici verso Anterivo",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.899Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:40.281Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286957,
+  "packageBytes": 287150,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27258,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passeggiata col passeggino tra i larici verso Anterivo OSM offline map",
       "url": "map.svg",
-      "bytes": 87913,
-      "sha256": "369d0466c16ac6a17dfe6235999a40c4051f2dac3dadbfae6134e20425573e22"
+      "bytes": 88106,
+      "sha256": "75d826436445137be9f4ec1d801b6c0fcf3455e446af012fee1176ae771f8af3"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Passeggiata col passeggino tra i larici verso Anterivo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56846,
-      "sha256": "682dd49c19c3ee2991848aeca8e73eaa7326a5c7623c4e22044c95d604dad399"
+      "sha256": "6accbd57b193d449f5cd06b90a12780380f5fadf01678e8ea809d95eb60025db"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Passeggiata col passeggino tra i larici verso Anterivo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 891,
-      "sha256": "bbbe56de0c8d717819f6312d67171be1c4a5c58f4968401d8d30391b1ea5f7eb"
+      "sha256": "872359e47cb02ed56ac5e802584ad89a8623ac027a4e5fb37012227cc4f3095c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passeggiata col passeggino tra i larici verso Anterivo safety information",
       "url": "safety.json",
       "bytes": 2275,
-      "sha256": "2b57ffc5a1b269e2292bafc20535d02ba15bc2cea6d9ccc2a8308bd3805a69f0"
+      "sha256": "cba78f19a0799e05c56f79985c3148a0500a1e85eb5c1f9854a7c282d066b83a"
     }
   ]
 }

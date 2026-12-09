@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valdisole-passo-tonale-forte-mero",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 3.7,
     "ascentM": 31,
-    "highestPointM": 1998,
+    "highestPointM": 2003,
     "expectedDuration": "2 h 30 min",
     "difficulty": "Easy",
     "shadePercent": 27
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

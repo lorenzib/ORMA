@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-escursione-corvara-colfosco",
   "name": "Corvara – Colfosco",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.563Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:48.043Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 568075,
+  "packageBytes": 568366,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.54466,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.8,
     "ascentM": 128,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Corvara – Colfosco OSM offline map",
       "url": "map.svg",
-      "bytes": 271548,
-      "sha256": "b80bc1e3d3f7a34bde7df37663ef0b59c46429802fc6a4fc1d34fd3b05caf096"
+      "bytes": 271741,
+      "sha256": "85d1df4e93e82177c136e63ff1615923b96c93a1e1c6e1f7a68b75e772577d6f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Corvara – Colfosco routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 148895,
-      "sha256": "a4366f7d7a68fe4c964cf84d751d3b7771b35e48f3d6f120b32a7f9bed03ae55"
+      "sha256": "2f89bdfa26c1439af68ca2b40d12997af18e43e333d83a8f84fe4a604d979ff6"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Corvara – Colfosco stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "8956a5a9c5365e09b186f2e84ad01058277f48de7afc35d6c6703a21d0a6e9ae"
+      "bytes": 999,
+      "sha256": "6113e29f8ef8d99829f24ba80d4b6dbbf2bfb7dd33790dfe87559dee9eb189e7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Corvara – Colfosco safety information",
       "url": "safety.json",
       "bytes": 2519,
-      "sha256": "120ef6e4288bd85282a8d8772ea956f3552b1162f3359b98e56c22d9b0e1b2a9"
+      "sha256": "7570e6d8caed56db3425f24e0f1e23f2865ff35c85a957c18c39fd74c7dcda07"
     }
   ]
 }

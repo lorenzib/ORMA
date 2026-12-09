@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-rundwanderung-am-staller-sattel",
   "name": "Obersee loop at the Staller Sattel",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:33.715Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:13.114Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 358855,
+  "packageBytes": 359000,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.8861,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.7,
     "ascentM": 70,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Obersee loop at the Staller Sattel stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 856,
-      "sha256": "68842ed0e804cd19e27cf1d0c0a85bbf0b93c416729c61b925bfa6fb7eaffec1"
+      "bytes": 1001,
+      "sha256": "3d40eb5b53aa0c52420a264d0fd82a2124064d4eab581a36551f62a5410d2e24"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Obersee loop at the Staller Sattel safety information",
       "url": "safety.json",
       "bytes": 2675,
-      "sha256": "410cd9afd1d426a5d2335ae7462a3b142ede1595c302a478594c527d1f3ca6ec"
+      "sha256": "91d21ab506313c702ed1d2d9c193040118ab0dd87a6fd3608cd3d54ccec96f52"
     }
   ]
 }

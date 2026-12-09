@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-alla-ricerca-di-un-panorama-unico",
   "name": "Brogno to the Nuvolone viewpoint",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.022Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:58.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 773476,
+  "packageBytes": 773720,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93203,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.9,
     "ascentM": 679,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Brogno to the Nuvolone viewpoint OSM offline map",
       "url": "map.svg",
-      "bytes": 484189,
-      "sha256": "4130be983ca729aa6f711db0fb744d3836235a4138891238393ca6687dd2679b"
+      "bytes": 484382,
+      "sha256": "4439e41ff1c857fd97ff6d54d01f1240f4a00529eb38f8227d670b448c3a3021"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Brogno to the Nuvolone viewpoint routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 127246,
-      "sha256": "55de05ea80a3ab6a8a4969d19aca089df4498aad7c7c90c0cb44df16aefaa4dd"
+      "sha256": "f433be5f6570bc6939ee6cd025e4fb772ea4e2beef25a0cf05c954a2497dbb9c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Brogno to the Nuvolone viewpoint stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 889,
-      "sha256": "a1febf6ff96b5e1f9e93ab7f97bfb78ad742d1b64ce5aac898980f67c948e67c"
+      "bytes": 940,
+      "sha256": "38881dd0428dd4e046234fbe6aab6922b54ee44fff62fc9fdd6aaf3845d722be"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Brogno to the Nuvolone viewpoint safety information",
       "url": "safety.json",
       "bytes": 1949,
-      "sha256": "16f566e7f4fcd19322bae6df68d766394e3543071486558526030794af7b19b7"
+      "sha256": "02e550f3a8055caec2806c1556523445e3bde56e3d687d55cfd1dab7f672dd7e"
     }
   ]
 }

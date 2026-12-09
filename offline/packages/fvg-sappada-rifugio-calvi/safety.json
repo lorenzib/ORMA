@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fvg-sappada-rifugio-calvi",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4,
     "ascentM": 333,
-    "highestPointM": 2147,
+    "highestPointM": 2159,
     "expectedDuration": "1 h 40 min",
     "difficulty": "Hard",
     "shadePercent": 0
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

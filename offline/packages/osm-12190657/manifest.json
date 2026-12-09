@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-12190657",
   "name": "Rundweg Langfenn",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:49.212Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:24.526Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 513521,
+  "packageBytes": 513763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.57259,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
+    "pointCount": 17,
     "distanceKm": 4.5,
     "ascentM": 141,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rundweg Langfenn OSM offline map",
       "url": "map.svg",
-      "bytes": 337316,
-      "sha256": "74ebaeaa110a16925536cb530612a6a0088a5de919927438f8674705ffde640c"
+      "bytes": 337509,
+      "sha256": "aa638bae9661c706f2a8f9c133866125254583af2d38bfda989501b531fd49e7"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rundweg Langfenn routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 48148,
-      "sha256": "930a3ba46c6830acb20c62ca056243ea9e8acd4d3ecc6d0a8c50ee61e4051f79"
+      "sha256": "6d8d66c3caf20446514170bbdd47930713d95b060bffc7e624887c1c0044fba1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rundweg Langfenn stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 925,
-      "sha256": "1524a015348f09b7d67c25fd18c8e4bfd4ed2c071feb26393d1d17fc1f41f0ec"
+      "bytes": 974,
+      "sha256": "fea60bab1967fdf006c7600a800b5e97e4da53d528371233732cf66d508fee05"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rundweg Langfenn safety information",
       "url": "safety.json",
       "bytes": 1441,
-      "sha256": "6695416fa8504ca9ee05331abf76eeb38b1d0f1f857d5e24dcc3c0ac531c7997"
+      "sha256": "5c7f89f93d945d28229ffcbe9b6f77daf8d10f0c31792175c897aebdc486000d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-giaglione-forte-santa-chiara",
   "name": "Forte di Santa Chiara, Giaglione",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.912Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:55.937Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 821717,
+  "packageBytes": 821812,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.13601,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.8,
     "ascentM": 750,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Forte di Santa Chiara, Giaglione routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 222772,
-      "sha256": "0da0f5a560afcb660af7105ec9dd5d88ea818611fe227834b0831bb5d042fea3"
+      "sha256": "be50ada985898926aa7c73bcd7b9fc0ff3d5ba3ded64f48980ad456358de30b3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Forte di Santa Chiara, Giaglione stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "630bddf68c5b240b0a8d56fba6b0a5e4a750707660661f505245f8e81c1ffed9"
+      "bytes": 988,
+      "sha256": "3cc7387a57b8d3937762e17bbe24e577eb0bba2ff21f9ab413ff6088b1298bf0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Forte di Santa Chiara, Giaglione safety information",
       "url": "safety.json",
       "bytes": 2418,
-      "sha256": "2475700513a22739909af7241246e14b3ffab85db87ebe5c07e2d3726b707e40"
+      "sha256": "792b13d3af914b250dc38d5cd2eee25f2f1cc4bfac087bd7653530da6a2a43f6"
     }
   ]
 }

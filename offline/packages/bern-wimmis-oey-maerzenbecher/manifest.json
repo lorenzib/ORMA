@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-wimmis-oey-maerzenbecher",
   "name": "Wimmis to Oey snowdrop walk",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:45:38.884Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:17.928Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1718532,
+  "packageBytes": 1719596,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64974,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 14.3,
     "ascentM": 597,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Wimmis to Oey snowdrop walk OSM offline map",
       "url": "map.svg",
-      "bytes": 975558,
-      "sha256": "affc9792f10b91bf983960f3fd69da6d9f58e0ca1ef91a9d0da82dc257454735"
+      "bytes": 976572,
+      "sha256": "a0ba490bf76a141e2843008e944c4220241509ded579f684456f7db57fca386d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Wimmis to Oey snowdrop walk routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 538516,
-      "sha256": "41a17eaed4b50539627072248f56eff4f87d3d05a9bb430183a5b59267d16bf8"
+      "sha256": "9956fd2a48ab2f2a225cc590b7a8e20781daa3f734c93b326c86b3ffa8edf137"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Wimmis to Oey snowdrop walk stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "605d76048c721f2467edb09f808c3ac8b3d9c7770a8f6d1618f24050ae58487b"
+      "bytes": 934,
+      "sha256": "631790192273a64a660b0b9daa12048ff9c80f5ccd885b104e75cd3095a7b63b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Wimmis to Oey snowdrop walk safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "5d616f443862eb4434fbc553215d5c0cbb2c5944245c30d5935439d971e5fc12"
+      "sha256": "360572791164f1311519ec80add2f590d71bf2c917d984c5dec96439172a6d34"
     }
   ]
 }

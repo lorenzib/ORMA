@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-varena-spianez",
   "name": "Col passeggino tra Varena e Spianez",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.914Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:47:40.466Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 561067,
+  "packageBytes": 561358,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29102,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8.5,
     "ascentM": 120,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Col passeggino tra Varena e Spianez OSM offline map",
       "url": "map.svg",
-      "bytes": 271727,
-      "sha256": "87ae066e7e02d1b89c9be946cdbf2f7add6ac1ab048f56e3215c48dd703cc3e2"
+      "bytes": 271920,
+      "sha256": "7f99c03636e267e606029c1cb3a38ff5333151bca7bedec62359c1c1cb13b73d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Col passeggino tra Varena e Spianez routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 138455,
-      "sha256": "b8c7ebbd66713d218af95778541446341f58f44241fc6874cf1db86a6628a0a9"
+      "sha256": "799c35ee8b370c3cdbfd2d0c19c1aa0f5ea1a8134118c9baa1fc9ed3ac158d9d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Col passeggino tra Varena e Spianez stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "25d30e9daeb0420a7e8d42c23b44d60b863eca98f0f337cf57a16df339a9a1d6"
+      "bytes": 983,
+      "sha256": "0f921156c4faa4d8d970ab7496881b1e01c973973141edfd69ca2faeadf79ed6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Col passeggino tra Varena e Spianez safety information",
       "url": "safety.json",
       "bytes": 2643,
-      "sha256": "455e9b392658010fc186167e9c20b7972ec4cbea2417261d32d6be80911b0860"
+      "sha256": "0465dfb86a2acecd3b65f8e001ef252ab507424454f6b20328465a9f56a0ce72"
     }
   ]
 }

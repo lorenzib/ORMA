@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valposchiavo-lake-tour",
   "name": "Lago di Poschiavo loop from Le Prese",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.883Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 564854,
+  "packageBytes": 565581,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26931,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 7.3,
     "ascentM": 26,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago di Poschiavo loop from Le Prese OSM offline map",
       "url": "map.svg",
-      "bytes": 267745,
-      "sha256": "b2e4dffd3dd08b5f729a1a06ed082bde255f5647eae4333b7cd75683a1cfa78f"
+      "bytes": 268327,
+      "sha256": "5fec4a0bad168a9575fd47c3d7edccbc98b56c5313cdd544c10223d125c5ac00"
     },
     {
       "role": "route",
@@ -217,23 +217,23 @@
       "label": "Lago di Poschiavo loop from Le Prese routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 145831,
-      "sha256": "8b4f9db670013e0ba8c6ad4716d4392e84f665409ef518202e6a5afa81e615b5"
+      "sha256": "1afb644b8cf9923d0bf0b40339e4045b1e3356830aef683d673e11cdc607ef4a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Poschiavo loop from Le Prese stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 822,
-      "sha256": "03f188ab5d73122d8a6de799c32ce4527a05c9e7ff9b5e183293d529dbc95cb4"
+      "bytes": 966,
+      "sha256": "6fea4fa4b6061dbc35014d54f03843a79e5b5093e92591a2a7254eaed96ac38f"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Lago di Poschiavo loop from Le Prese safety information",
       "url": "safety.json",
-      "bytes": 2115,
-      "sha256": "b8d49f69a2c5a3a6b43955b77b0d92f647081c5fa2931f4b4f156319a3c23a04"
+      "bytes": 2116,
+      "sha256": "02407dba3f82ac6a724ea27652533d07138c9316af2f1ed1385a7ccd4e31138a"
     }
   ]
 }

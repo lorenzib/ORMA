@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ahrntal-sentiero-del-conte-cadipietra",
   "name": "Count’s path above Steinhaus",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.523Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:30.233Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 384891,
+  "packageBytes": 385133,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.98895,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.1,
     "ascentM": 86,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Count’s path above Steinhaus OSM offline map",
       "url": "map.svg",
-      "bytes": 186918,
-      "sha256": "ece7ef35c51ac4acdb3e7bf013ac6869475b70198d12fc02a188e8b03f18ded9"
+      "bytes": 187111,
+      "sha256": "3d82d2dcdae2b7513b65fbb66db8bc97426abe6f0ae56e07daffe833ba216256"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Count’s path above Steinhaus routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66594,
-      "sha256": "06397abe08a383c9858fe1aa7aadaf979dd99371d089a8abd937ce5c4458ea30"
+      "sha256": "c7d5fc56833fc750052e0182d9982be75264848d93148018e2760463c6f53e19"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Count’s path above Steinhaus stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 851,
-      "sha256": "3474bbcf33e2cb8705a7ab3a4e5bbee30e195056ae0ec3bf2fbc1ca8a9f83e45"
+      "bytes": 900,
+      "sha256": "4125c6ddc192b017630ddd1fb9d0378e5d7d9ca69df59b5f98235e0975ab562e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Count’s path above Steinhaus safety information",
       "url": "safety.json",
       "bytes": 2218,
-      "sha256": "9740a3d8cdce9f1ac537a83ab64d296795cbccb3dfd316d8e5e26499f0ad2ef7"
+      "sha256": "36722bc9ccf3b1f1041670d0af59d5026898218a9c4dbe1d2d2489e626af39f3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsusa-san-giorio-geat-montebenedetto",
   "name": "Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.925Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:52.343Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 341326,
+  "packageBytes": 341424,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.0812,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7,
     "ascentM": 361,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76495,
-      "sha256": "58a7f5117d70679a424d8486b42452af4eb85ca00d8cd2a2fdeaa37a31ed02fe"
+      "sha256": "423a2d72ca5815b2747d0e02a0f8367b9e9ed505c8361af2931d7e519eb28179"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "d10eac736bf4caf109d05ec72d91e632ea47242f3e6ad780b933c56eb27fa23c"
+      "bytes": 998,
+      "sha256": "f6a2a2c04fc33999ee5599547ec4d3e8407c7f7be11b07c6bc48583af623c50a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio safety information",
       "url": "safety.json",
       "bytes": 2377,
-      "sha256": "cca2deb5ac7ce6fe530b299460d2dbeb1f64c721fabee8d472f39ae6bcf12d91"
+      "sha256": "b0b6451cdeecce23d227990c4dc512f52927ab7f347e301429c0003a523b685b"
     }
   ]
 }

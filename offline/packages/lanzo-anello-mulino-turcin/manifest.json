@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lanzo-anello-mulino-turcin",
   "name": "Mulino Turcin Loop, Lanzo Torinese",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.019Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:50.673Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1031594,
+  "packageBytes": 1031690,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.27483,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 260,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Mulino Turcin Loop, Lanzo Torinese routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 282612,
-      "sha256": "ca7445cf6fe761ea249341f9ed3f7a3a7335ccb1aa986a876028210cbdf047b7"
+      "sha256": "11a5665b23b2072601e0ac1c80215ea2bbfa4ecc15912244de6a9aba2e84f99f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Mulino Turcin Loop, Lanzo Torinese stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 878,
-      "sha256": "a68feed34e3307e82180a0998c880dc16511f83d6a00e80f46a9b32218b279b4"
+      "bytes": 974,
+      "sha256": "a87a5dbf1a13c68a591dfcd315268ba1e642f870129bc51a1beb4a141e1953ed"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Mulino Turcin Loop, Lanzo Torinese safety information",
       "url": "safety.json",
       "bytes": 2163,
-      "sha256": "7bf0d573e5d493cfce44ac4c0db47a7ef185bd7eafc1f334f9647ae72b2154cf"
+      "sha256": "8990f25697d2edfab8e5c2f03998b5da8e90b942f336e4c23d2eb90d6d5c46e9"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-circolare-maistatt",
   "name": "Maistatt loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.677Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:52.657Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1016657,
+  "packageBytes": 1016948,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.72366,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 133,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Maistatt loop OSM offline map",
       "url": "map.svg",
-      "bytes": 625314,
-      "sha256": "2dc9ab53e0c3415b0015258128d6e18800261109555439e27f0297f7b94212ef"
+      "bytes": 625507,
+      "sha256": "bdcffc1bf5dbe966b9a1fa740c863025dc562483edafc7cdc9cb9587bc150a3e"
     },
     {
       "role": "route",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Maistatt loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 841,
-      "sha256": "3a8179401bd7f41582505df395e420e2fc019b9eea0ce15b5239bae9576b43ed"
+      "bytes": 939,
+      "sha256": "7e307b8e2734609bf426eea622b39bba948f1e96f9420fea81e8540424228d74"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Maistatt loop safety information",
       "url": "safety.json",
       "bytes": 3574,
-      "sha256": "ce0d2f495a1cc3e63f300438b8b7737b108a1f6eba90775e46b97c08879449a3"
+      "sha256": "dd09190d2766de2be3751d049cbbe58455af4e87ef8fcdedf1b92ccf4a27f6ee"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-masi-comunicanti",
   "name": "Masi Comunicanti",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.901Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:41.372Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 714963,
+  "packageBytes": 715253,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25256,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.2,
     "ascentM": 400,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Masi Comunicanti OSM offline map",
       "url": "map.svg",
-      "bytes": 475726,
-      "sha256": "ed2f8c8d964ab2a8711bef2a87e586122ddf5cc6cbde0ebb8d5d00a0a1f14755"
+      "bytes": 475919,
+      "sha256": "50e6e992240f2ac4f63ec38ad7078ec24a40346c2d988cfb0cb122fff31d9c72"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Masi Comunicanti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89979,
-      "sha256": "a34ef0df4728930335b885528a0c813993847f2f434d47ab9f8c08e789ce5849"
+      "sha256": "01d2611e507e86a3b1728595b58717529b1c01521a4f07aae3ea4336a95c20cf"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Masi Comunicanti stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 877,
-      "sha256": "975a252433f399198b7865c9706e319bab488b3e4b35bd835be736b471d51d54"
+      "bytes": 974,
+      "sha256": "b19082f6aed21c92bd7b711cb6f2196e116dd1a5f1af32b5df0aec618c0bbcae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Masi Comunicanti safety information",
       "url": "safety.json",
       "bytes": 2899,
-      "sha256": "0be4f82005d261de9fbd6372925409930df99453a80615fa9ecb546992a8f716"
+      "sha256": "ba477b50ada71890757f5a37a9f33054a7c6c6e930832064a6cffe18a8612647"
     }
   ]
 }

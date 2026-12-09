@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
   "name": "Canal de l’Adroit loop from Colmars",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T17:38:18.485Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:09.548Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 457088,
+  "packageBytes": 451020,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.17563,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2222,
-    "edgeCount": 2243,
-    "trailNodeCount": 322,
+    "nodeCount": 2100,
+    "edgeCount": 2117,
+    "trailNodeCount": 205,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.8,
     "ascentM": 166,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Canal de l’Adroit loop from Colmars OSM offline map",
       "url": "map.svg",
-      "bytes": 208124,
-      "sha256": "14cec51976fc0686853bec561326db4304a37e3c8e68e1421f1f1bfef9e52f75"
+      "bytes": 208409,
+      "sha256": "b5659b1063d50b13db45ac5867120bdba6e512304c0e2b2322a6580ff184af3c"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Canal de l’Adroit loop from Colmars routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 106034,
-      "sha256": "26c2252608ef93bb5eac8c502fbbadb7fda3d956795251870c91f079dfa2ea92"
+      "bytes": 99632,
+      "sha256": "e624da993676d24e976e8286f9821c6efbd106548abd11d1691f55a9d1becfbf"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Canal de l’Adroit loop from Colmars stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 864,
-      "sha256": "6526f6a3b847c26ed413dd06be0fbc690cfd04b240ef88c31d5dc4cc441cb585"
+      "bytes": 913,
+      "sha256": "3c8d74bdec39f0d68752cce78523bb7b4b7ceee9b54454d6cf16a7ff67d1ed4c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Canal de l’Adroit loop from Colmars safety information",
       "url": "safety.json",
       "bytes": 1821,
-      "sha256": "593200ce2c008e0d2b2488340f56dc92ecb331125df9d9f78fa987c5e8c44d7b"
+      "sha256": "861984932fe7336e8ae3b726fdbdf2f7493167da6a9914500c895b6685459c89"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-percorso-della-fauna-in-val-di-peio",
   "name": "Wildlife trail in the Val di Peio",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.797Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.762Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 407125,
+  "packageBytes": 407369,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33249,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 13.1,
     "ascentM": 799,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Wildlife trail in the Val di Peio OSM offline map",
       "url": "map.svg",
-      "bytes": 165573,
-      "sha256": "f915106a5bb489806983104e35d6794398de544f199ca416d5e4b8e33a1c19d5"
+      "bytes": 165766,
+      "sha256": "77ff684613a81c1c012c21aaf6661b3a1c59209c73ef4ec2d91b46e24a241de1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Wildlife trail in the Val di Peio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 70034,
-      "sha256": "43c9ceb9517bb3a2215cd66a76b5ca916f62e95b962505021887f796dd21ea97"
+      "sha256": "dcc80a8d4ba4f691552836c796d88eef4c720e58244db93b28bc6d8cac5f7de4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Wildlife trail in the Val di Peio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "8c3decfce4ff2c563fc70ec9021d91059ae6f5f11fcbfe927408628f7a7ba19c"
+      "bytes": 953,
+      "sha256": "f6716c92d1b848490d7a9162b13970f16a54e0ffaeaa3b8d28422d09fcd0f5e3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Wildlife trail in the Val di Peio safety information",
       "url": "safety.json",
       "bytes": 3319,
-      "sha256": "0e877e9dc06833db467410eebade1a750bc6e12906df9b3abad0942269e158e8"
+      "sha256": "0c928cc6c99e660286b4171d367831e32b6c78e1451731ce80bedee1ee0cb217"
     }
   ]
 }

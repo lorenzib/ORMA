@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-malga-strino",
   "name": "Malga Strino",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.781Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:44.714Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 308451,
+  "packageBytes": 308742,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27241,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 338,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Malga Strino OSM offline map",
       "url": "map.svg",
-      "bytes": 115392,
-      "sha256": "6bb3df5600aa4505690a0d151e0d70cb42a5b03d1e07def45465087e9536e1f0"
+      "bytes": 115585,
+      "sha256": "8391d38c17841c0d998def4861d6b1405a525d3d58a21640ced3f1a11b807fd3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Malga Strino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 48100,
-      "sha256": "1ef59c7d1b047d1a0e8c3f1107d53f69f0113aaf2454cc4b14bc7ee100215a4f"
+      "sha256": "7454d04c2a4357a0e2d4e7c9a7e8ac109eb34c16deeec9cc0176588cd1d6a72f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Malga Strino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 837,
-      "sha256": "71dd670b668ec697db055907914d016eaecee1506ccc988e16def4239bef3bbe"
+      "bytes": 935,
+      "sha256": "53435119b7af79d026de14ecbfa4cdb0825e675dd2a9557f9b57c51e66f35a49"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Malga Strino safety information",
       "url": "safety.json",
       "bytes": 2034,
-      "sha256": "eca440ba736feccca8c8c58143adb47224694b849e1d0d56f472120c49fd7629"
+      "sha256": "186241d0375e3f83cf183f896f6afd941cb483c7eca40ded8729caefbfad3059"
     }
   ]
 }

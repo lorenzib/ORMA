@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "iseo-colmi",
   "name": "Santa Maria del Giogo to I Colmi",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.952Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:52.735Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 846609,
+  "packageBytes": 846705,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66133,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.2,
     "ascentM": 252,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Santa Maria del Giogo to I Colmi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 180510,
-      "sha256": "b13e83b4cbe2bc1a9bb20dc01d20f0baefdfdf8bc9fd5969d8a4358b6aafcf62"
+      "sha256": "4c7b5cecfe1120eefa1a687205b3f412b7ceb77938802364026555b1ce582c6f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Santa Maria del Giogo to I Colmi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 859,
-      "sha256": "6328298d50ce94faa189a053b8eb84af4ce6c220fc1cb729ce45a8e9ee2613a0"
+      "bytes": 955,
+      "sha256": "d46cf5bc765b016e9e0ff98943356b9c53ebe254f2b15408aa0b5d818503197a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Santa Maria del Giogo to I Colmi safety information",
       "url": "safety.json",
       "bytes": 2482,
-      "sha256": "b8c133e9e84e68239682147a51f1411f5e887bf8d9927435c8d9f4c22b4e0c5d"
+      "sha256": "f3a5ff77f152a2facc9ac4a56e7f7a3e09ec96623b4df35711ff338f41e5814f"
     }
   ]
 }

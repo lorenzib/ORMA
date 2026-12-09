@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsesia-campello-monti-colle-dell-usciolo",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 3.2,
     "ascentM": 700,
-    "highestPointM": 2020,
+    "highestPointM": 2026,
     "expectedDuration": "2 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 0
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-entlang-dem-achweg",
   "name": "Along the Achweg in the Leutasch valley",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T11:37:54.352Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:20.263Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1025279,
+  "packageBytes": 1025343,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.35693,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 10.7,
     "ascentM": 90,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Along the Achweg in the Leutasch valley OSM offline map",
       "url": "map.svg",
-      "bytes": 597110,
-      "sha256": "3621c029c0fd45d78c36e3e50a4bc3a0e023bb0feb75a1b4ed77f2ca570eeec9"
+      "bytes": 597125,
+      "sha256": "dfd1c1344196241fb2a1386e70089c7d480fca0de88f19b8134ae7fd2d9caf21"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Along the Achweg in the Leutasch valley routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 269041,
-      "sha256": "f8e1d7e7baf3d9266bd38dfb6f50ea29ba77d480032ac2ac34dce230aa985762"
+      "sha256": "5604c0a242b2afe715c269ecb6f1cbe14a167efc772af7b9ce86291dbd378cc8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Along the Achweg in the Leutasch valley stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "c35cfd433b2c459b23d142714b6028cd257071eff5f733c32e81293636be1804"
+      "bytes": 951,
+      "sha256": "53737819b2c0b7837fcc8cf8ddc880007af24fd08ced93b608202df3db962dd2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Along the Achweg in the Leutasch valley safety information",
       "url": "safety.json",
       "bytes": 2394,
-      "sha256": "bc1af3fc97d840ee34d96399b3b904f354f3b95ce2793b8f58b702bf7e48ed1b"
+      "sha256": "074a554693128c41937fb55f474c404681152e33ba8ac8fb0278d21630ee7d3f"
     }
   ]
 }

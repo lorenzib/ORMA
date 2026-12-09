@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-novaggio-sentiero-meraviglie",
   "name": "Sentiero delle meraviglie from Novaggio",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T19:32:00.793Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:39.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 642825,
+  "packageBytes": 642867,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0063,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.7,
     "ascentM": 365,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Sentiero delle meraviglie from Novaggio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 136855,
-      "sha256": "a992f76c5385ce9045f0f908a21f91043b311cf03240bf7db92ab3ce0ca0a7fe"
+      "sha256": "20b07c20ad7cd372396a11e2809c9abce5c4ae59afaf3ad0e8a922f6e369b1b7"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero delle meraviglie from Novaggio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 882,
-      "sha256": "7959853788cb350a365cae88ca86e51cc10576d4026d620539cfd2d5c11b0ba2"
+      "bytes": 924,
+      "sha256": "a332bf3c43148e6bfa494ed1b09f8bd528be2b64ba80694cb5bcc704c0c87ae7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sentiero delle meraviglie from Novaggio safety information",
       "url": "safety.json",
       "bytes": 2484,
-      "sha256": "4a47be89c91b46b329b16f04ef2a0b5f8875cc2bc77ab6089e27b60c9abc986c"
+      "sha256": "3a912c2360c9804ef0b0176ceee78d3e00f523af18ff957893b39093238203d8"
     }
   ]
 }
