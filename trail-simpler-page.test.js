@@ -31,9 +31,9 @@ describe('the simpler trail page', () => {
     expect(trail).toContain("+ ' h'");
   });
 
-  test('the verdict is words, not a percentage', () => {
+  test('the verdict shows its words and its score (owner, 10 Dec)', () => {
     expect(recommendation).toContain('td2-verdict-pill');
-    expect(recommendation).not.toContain('td2-verdict-score');
+    expect(recommendation).toContain('td2-verdict-score');
   });
 
   test('out of season, Save for the month leads and Record moves into More', () => {
