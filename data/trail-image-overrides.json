@@ -7395,23 +7395,6 @@
       }
     },
     {
-      "id": "osm-12121548",
-      "approvedReviewId": "commons-osm-12121548",
-      "approvedAt": "2026-09-07T19:55:05.873Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-12121548-massif-lauziere.jpg",
-        "heroImage": "images/trails/osm-12121548-massif-lauziere.jpg",
-        "imageAlt": "Autumn pasture and turning larch above Montpascal, with the Lauzière massif across the valley under a clear sky.",
-        "imageCredit": "Massif de la Lauzière",
-        "imageCreditText": "Massif de la Lauzière by Florian Pépellin",
-        "imageCreator": "Florian Pépellin",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Massif_de_la_Lauzi%C3%A8re%2C_panoramique.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "osm-12121798",
       "approvedReviewId": "panoramax-ign-osm-12121798",
       "approvedAt": "2026-09-09T10:28:03.553Z",
@@ -7950,23 +7933,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_Guslon.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-14058492",
-      "approvedReviewId": "commons-osm-14058492",
-      "approvedAt": "2026-09-06T11:51:13.811Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-14058492-commons.jpg",
-        "heroImage": "images/trails/osm-14058492-commons.jpg",
-        "imageAlt": "Dawn over the Isarco valley",
-        "imageCredit": "Alba sulla valle Isarco",
-        "imageCreditText": "Alba sulla valle Isarco by Llorenzi",
-        "imageCreator": "Llorenzi",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alba_sulla_valle_Isarco.JPG",
         "imageSourceType": "licensed-source"
       }
     },

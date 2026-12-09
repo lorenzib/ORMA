@@ -98,7 +98,7 @@ describe('the directions reach the crawlable page',()=>{
     const none=trails.filter(trail=>!hasDirections(trail));
     // The count falls as directions are written (96 on 3 November 2026);
     // the floor only keeps the sample from being empty.
-    expect(none.length).toBeGreaterThan(50);
+    expect(none.length).toBeGreaterThan(40);
     expect(none.map(directionsSection).filter(Boolean)).toEqual([]);
   });
 

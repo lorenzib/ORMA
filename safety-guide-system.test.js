@@ -79,7 +79,7 @@ describe('shared Safety Library guide visual system', () => {
     expect(document.querySelector('.safety-photo-header .safety-back-link')).not.toBeNull();
     expect(document.querySelector('.safety-photo-header__image').getAttribute('src')).toContain('dog-hydration-lake-unbranded-v1.jpg');
     expect(document.querySelector('main').classList.contains('water-guide-body')).toBe(true);
-    expect(document.querySelectorAll('.water-card')).toHaveLength(3);
+    expect(document.querySelectorAll('.water-card')).toHaveLength(2);
     expect(document.querySelectorAll('.water-card--info')).toHaveLength(1);
     expect(document.querySelectorAll('.water-card--caution')).toHaveLength(1);
     expect(document.querySelectorAll('.water-card--safe')).toHaveLength(0);

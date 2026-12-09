@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styles.css?v=20261208-4">
-<link rel="stylesheet" href="../../alpine-plants-guide.css?v=20261208-2">
+<link rel="stylesheet" href="../../alpine-plants-guide.css?v=20261209-2">
 <link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261208-2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"Guida alle piante alpine per cani","description":"Foto e note sulle piante alpine che possono far male al cane sul sentiero.","url":"https://www.app-orma.com/it/guides/alpine-plants-for-dogs.html","mainEntity":{"@type":"ItemList","numberOfItems":37}}
@@ -46,67 +46,99 @@
   <div class="apg-hero-copy">
     <div class="safety-topic">Sicurezza del cane / Piante e bordi del sentiero</div>
     <h1>Il tuo cane e le piante alpine</h1>
-    <p class="section-page-subtitle">Filtra per rischio, mese o luogo. Tocca una pianta per vedere come riconoscerla e quando fiorisce.</p>
+    <p class="section-page-subtitle">Cosa tenere d’occhio in questa stagione, e tutte le piante da controllare.</p>
   </div>
 </header>
 
 <main class="apg-wrap content-canvas" id="alpinePlantsGuide">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Dopo ogni passeggiata guarda zampe, orecchie e occhi: cerca i forasacchi. Se pensi che uno sia entrato, vai dal veterinario in giornata.</li><li>Se il cane mangia una pianta, portalo via, fotografa la pianta e chiama il veterinario, anche se sembra stare bene.</li><li>Non farlo vomitare e non dargli cibo o medicine se non te lo dice il veterinario.</li></ul>
+  <section class="apg-seasons" id="plant-seasons" aria-label="Piante per stagione">
+    <div class="apg-season-tabs" role="tablist" aria-label="Piante per stagione">
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-winter" aria-controls="season-winter" aria-selected="false" data-season="winter"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Inverno<span class="apg-season-now" hidden>Ora</span></b><small>dic – feb</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-spring" aria-controls="season-spring" aria-selected="false" data-season="spring"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M12 14.7V21M12 18.5c2-2.2 4-2.4 5.2-1.8" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Primavera<span class="apg-season-now" hidden>Ora</span></b><small>mar – mag</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-summer" aria-controls="season-summer" aria-selected="false" data-season="summer"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Estate<span class="apg-season-now" hidden>Ora</span></b><small>giu – ago</small></span></button>
+      <button type="button" class="apg-season-tab" role="tab" id="season-tab-autumn" aria-controls="season-autumn" aria-selected="false" data-season="autumn"><span class="apg-season-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 19C6 11 11 6 19 6c0 8-4 13-11 13Z" fill="#E8B07A" transform="translate(1.8 1.8)"/><path d="M6 20C6 11 11 6 20 6c0 9-4 14-12 14ZM6 20l7.5-7.5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Autunno<span class="apg-season-now" hidden>Ora</span></b><small>set – nov</small></span></button>
+    </div>
+    <div class="apg-season-panel" id="season-winter" role="tabpanel" aria-labelledby="season-tab-winter" data-season="winter">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Poche fioriture. Attenzione alle bacche sempreverdi.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/european-yew.jpg" alt="Tasso" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Tasso</h4><p>Gli aghi e il seme di ogni bacca rossa sono tossici.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/european-holly.jpg" alt="Agrifoglio" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Agrifoglio</h4><p>Bacche rosse in siepi e boschi. Non lasciargliele mangiare.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/english-ivy.jpg" alt="Edera" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Edera</h4><p>Rampicante sempreverde con bacche scure. Non lasciarla masticare.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/hellebore.jpg" alt="Rosa di Natale" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Rosa di Natale</h4><p>Fiori bianchi d’inverno nei boschi calcarei.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/mezereon.jpg" alt="Fior di stecco" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Fior di stecco</h4><p>Fiori rosa sui rami spogli da febbraio. Tutta tossica.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/hens-and-chicks.jpg" alt="Semprevivo dei tetti" loading="lazy"><div><span class="apg-season-tag apg-season-tag--safe">Rischio basso</span><h4>Semprevivo dei tetti</h4><p>Rosette su rocce e muretti. Puoi passarci accanto.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-winter">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-winter">In 20 secondi</h2></div>
+        <ul><li>Tasso, agrifoglio ed edera tengono foglie e bacche tutto l’inverno.</li><li>Meno forasacchi finché i prati sono sotto la neve.</li><li>Se il cane mangia una pianta, fotografala e chiama il veterinario.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-spring" role="tabpanel" aria-labelledby="season-tab-spring" data-season="spring">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Bulbi vicino ai paesi, germogli nei prati.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/daffodil.jpg" alt="Narciso" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Narciso</h4><p>Vicino ai paesi e a bordo strada. Il bulbo è la parte più tossica.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/lily-of-the-valley.jpg" alt="Mughetto" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Mughetto</h4><p>Campanelle bianche nei boschi. Tutto tossico.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/mezereon.jpg" alt="Fior di stecco" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Fior di stecco</h4><p>Fiori rosa sui rami spogli. Tutta tossica.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/arum.jpg" alt="Gigaro" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Gigaro</h4><p>Foglie a freccia nei boschi ombrosi. Morderlo brucia la bocca.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/autumn-crocus.jpg" alt="Colchico d’autunno" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Colchico d’autunno</h4><p>Foglie larghe che spuntano nei prati. Molto tossico.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/wall-barley.jpg" alt="Forasacchi" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Forasacchi</h4><p>Da maggio. Controlla zampe, orecchie e occhi dopo la passeggiata.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-spring">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-spring">In 20 secondi</h2></div>
+        <ul><li>Tieni il cane fuori dalle aiuole: i bulbi sono tossici.</li><li>In primavera le foglie del colchico spuntano nei prati.</li><li>I forasacchi iniziano a maggio. Controlla zampe, orecchie e occhi.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-summer" role="tabpanel" aria-labelledby="season-tab-summer" data-season="summer">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Forasacchi ovunque. Piante alte e tossiche nei pascoli.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/wall-barley.jpg" alt="Forasacchi" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Forasacchi</h4><p>Entrano tra le dita, nelle orecchie e nel naso. Vai dal veterinario in giornata. Non toglierli da solo.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/monkshood.jpg" alt="Aconito napello" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Aconito napello</h4><p>Elmi viola vicino a ruscelli e baite. Tra le più tossiche.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/white-false-hellebore.jpg" alt="Veratro bianco" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Veratro bianco</h4><p>Grandi foglie pieghettate nei pascoli. Tutto tossico.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/alpine-rhododendron.jpg" alt="Rododendro alpino" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Rododendro alpino</h4><p>Arbusti rosa sopra il bosco. Non lasciarlo mordere.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/foxglove.jpg" alt="Digitale purpurea" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Digitale purpurea</h4><p>Campanule maculate nelle radure. Colpisce il cuore.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/giant-hogweed.jpg" alt="Panace di Mantegazza" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Panace di Mantegazza</h4><p>Enormi ombrelle bianche. La linfa ustiona la pelle al sole.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-summer">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-summer">In 20 secondi</h2></div>
+        <ul><li>Dopo ogni passeggiata cerca forasacchi in zampe, orecchie e occhi.</li><li>Aconito e veratro crescono vicino a baite, ruscelli e pascoli.</li><li>Se il cane mangia una pianta, fotografala e chiama il veterinario.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-panel" id="season-autumn" role="tabpanel" aria-labelledby="season-tab-autumn" data-season="autumn">
+      <div class="apg-season-main">
+        <h3 class="apg-season-head">Funghi, bacche e colchico.</h3>
+        <div class="apg-season-grid">
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/wild-mushrooms.jpg" alt="Funghi selvatici" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Funghi selvatici</h4><p>Nei boschi dopo la pioggia. Un solo fungo può essere un’emergenza.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/autumn-crocus.jpg" alt="Colchico d’autunno" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Colchico d’autunno</h4><p>Fiori rosa-lilla nei prati, senza foglie. Molto tossico.</p></div></article>
+          <article class="apg-season-card"><span class="apg-season-flag">Da tenere d’occhio</span><img src="../../images/editorial/alpine-plants/bittersweet-nightshade.jpg" alt="Dulcamara" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Dulcamara</h4><p>Bacche rosse su fusti rampicanti. Non lasciarle mangiare.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/alpine-cyclamen.jpg" alt="Ciclamino delle Alpi" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Ciclamino delle Alpi</h4><p>Fiori rosa nei boschi. Il tubero è la parte più rischiosa.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/european-yew.jpg" alt="Tasso" loading="lazy"><div><span class="apg-season-tag apg-season-tag--dangerous">Tossica se ingerita</span><h4>Tasso</h4><p>Maturano le bacche rosse. Il seme dentro è tossico.</p></div></article>
+          <article class="apg-season-card"><img src="../../images/editorial/alpine-plants/english-ivy.jpg" alt="Edera" loading="lazy"><div><span class="apg-season-tag apg-season-tag--caution">Intermedio</span><h4>Edera</h4><p>Bacche scure su muri e tronchi.</p></div></article>
+        </div>
+      </div>
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle-autumn">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle-autumn">In 20 secondi</h2></div>
+        <ul><li>Non lasciare che il cane mangi funghi. Uno solo può essere un’emergenza.</li><li>Il colchico fiorisce nei prati, spesso senza foglie.</li><li>Maturano le bacche: tasso, dulcamara, edera. Non lasciarle masticare.</li></ul>
+      </aside>
+    </div>
+    <div class="apg-season-after">
+      <aside class="apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">
+        <span class="apg-help-icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><span class="apg-help-kicker">Se succede</span><h2 id="plantEmergencyHeading">Se il tuo cane mangia una pianta</h2><p>Porta via il cane, fotografa la pianta e chiama subito il veterinario, anche se il cane sembra stare bene. Non provocare il vomito e non dare cibo o farmaci se non te lo dice il veterinario.</p></div>
+      </aside>
+      <a class="apg-finder-link" href="#plantFindHeading"><span><b>Tutte le 37 piante</b> · Cerca per nome, mese o luogo.</span><span class="apg-finder-btn">Apri la ricerca piante</span></a>
+    </div>
   </section>
-
-  <div class="apg-top">
-    <section class="apg-top-card apg-top-card--awns" id="grass-awns" aria-labelledby="awnsHeading">
-      <img class="apg-top-photo" src="../../images/editorial/alpine-plants/wall-barley.jpg" alt="Spighe pelose di orzo selvatico" width="1280" height="1861" decoding="async">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">Da fine primavera a fine estate</span>
-        <h2 id="awnsHeading">Forasacchi</h2>
-        <p>I semi uncinati di orzo selvatico, forasacco e graminacee simili si impigliano nel pelo ed entrano nel corpo. Non sono velenosi, ma continuano ad andare più a fondo.</p>
-        <dl class="apg-top-facts">
-          <div><dt>Dove</dt><dd>Tra le dita, e in orecchie, naso, occhi e genitali.</dd></div>
-          <div><dt>Segnali</dt><dd>Scuote la testa all’improvviso, starnutisce o perde sangue dal naso, si lecca una zampa, ha un gonfiore tra le dita, socchiude un occhio.</dd></div>
-          <div><dt>Cosa fare</dt><dd>Vai dal veterinario in giornata. Non provare a toglierli da solo da orecchio o naso.</dd></div>
-          <div><dt>Prevenzione</dt><dd>Stai lontano dall’erba secca a bordo sentiero. Controlla il cane dopo ogni passeggiata e tieni corto il pelo tra le dita.</dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="apg-top-card apg-top-card--toxic" id="toxic-plants" aria-labelledby="toxicHeading">
-      <img class="apg-top-photo" src="../../images/editorial/alpine-plants/monkshood.jpg" alt="Fiori viola a forma di elmo dell'aconito" decoding="async">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">Tossiche se ingerite</span>
-        <h2 id="toxicHeading">Le più pericolose</h2>
-        <p>Passarci accanto va bene. Mangiarne poche foglie, qualche bacca o un solo fungo può essere un’emergenza.</p>
-        <ul class="apg-top-list">
-          <li>Aconito napello</li>
-          <li>Veratro bianco</li>
-          <li>Tasso</li>
-          <li>Colchico d’autunno</li>
-          <li>Digitale e mughetto</li>
-          <li>Rododendro alpino</li>
-          <li>Funghi selvatici</li>
-        </ul>
-        <a class="apg-top-link" href="?safety=dangerous#plantResults">Vedi tutte le 20 piante tossiche</a>
-      </div>
-    </section>
-    <aside class="apg-top-card apg-help" id="plant-emergency" aria-labelledby="plantEmergencyHeading">
-      <div class="apg-top-body">
-        <span class="apg-top-kicker">Se succede</span>
-        <h2 id="plantEmergencyHeading">Se il tuo cane mangia una pianta</h2>
-        <ol class="apg-help-steps">
-          <li><b>Allontanati</b>Porta via il cane, così smette di masticare.</li>
-          <li><b>Scatta delle foto</b>Alla pianta e al punto in cui cresceva. Segnati l’ora, quale parte ha mangiato e più o meno quanto.</li>
-          <li><b>Chiama il veterinario</b>O la clinica d’urgenza più vicina, subito, anche se il cane sembra stare bene.</li>
-        </ol>
-        <p class="apg-help-dont">Non provocare il vomito e non dare cibo, latte, carbone o farmaci se non te lo dice il veterinario.</p>
-      </div>
-    </aside>
-  </div>
 
   <section class="apg-tools" aria-labelledby="plantFindHeading">
     <h2 id="plantFindHeading" class="sr-only">Trova una pianta</h2>
     <div class="apg-safety-switch" id="plantSafety" role="group" aria-label="Rischio per il cane"></div>
-    <p class="apg-tools-note">Prima le più pericolose. Rischio basso vuol dire che puoi passarci accanto, non che si può mangiare.</p>
+    <p class="apg-tools-note">Prima le più pericolose. Rischio basso vuol dire che puoi passarci accanto, non mangiarla.</p>
     <label class="apg-field">Cerca le piante<input id="plantSearch" type="search" placeholder="Prova aconito, bacche rosse o fiori viola…" autocomplete="off"></label>
     <div class="apg-field-group">
       <span class="apg-field-label" id="plantMonthLabel">Quando cammini? <small>Le barre mostrano cosa è in fiore</small></span>
@@ -216,6 +248,6 @@
 <script src="../../mobile-nav.js?v=20261207-1"></script>
 <script src="../../accessibility-runtime.js?v=20260810-1" defer></script>
 <script src="../../guide-navigation.js?v=20260825-1"></script>
-<script src="../../alpine-plants-guide.js?v=20261105-1" defer></script>
+<script src="../../alpine-plants-guide.js?v=20261208-1" defer></script>
 </body>
 </html>

@@ -1947,7 +1947,7 @@ body.map-fs-open{overflow:hidden;}
 .od-loading::before,.collection-map-loading::before,.browse-map-placeholder::before{
   content:"";display:block;width:54px;height:56px;margin:0 auto 10px;justify-self:center;
   background:var(--forest,#3D5445);
-  -webkit-mask:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;mask:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;
+  -webkit-mask:url('images/orma-paw-mark.png') center/contain no-repeat;mask:url('images/orma-paw-mark.png') center/contain no-repeat;
   opacity:0;
   animation:orma-paw-pulse 1.5s ease-in-out .35s infinite alternate;
 }
@@ -2689,7 +2689,7 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   /* Owner, 8 Dec: much bigger and easier to see. The paw alone (no square),
      so nothing but the paw and its outline shows on the footer's green. */
   content:"";position:absolute;right:-60px;bottom:-190px;width:480px;height:500px;
-  background:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;
+  background:url('images/orma-paw-mark.png') center/contain no-repeat;
   opacity:.16;
   -webkit-mask-image:radial-gradient(ellipse 62% 62% at 50% 46%, #000 56%, transparent 80%);
   mask-image:radial-gradient(ellipse 62% 62% at 50% 46%, #000 56%, transparent 80%);
@@ -2760,6 +2760,9 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   .hp-footer-links a{white-space:normal;}
   .hp-footer-base{align-items:flex-start;}
   .hp-footer::after{width:350px;height:365px;right:-80px;bottom:-95px;opacity:.14;}
+  /* Owner, 9 Dec: on a phone the header's logo is on screen with the footer's,
+     so the footer keeps the name alone. Laptops keep the logo here. */
+  .hp-footer-brand img{display:none;}
 }
 
 /* ============ SPLIT-IMAGE AUTH MODAL ============ */
