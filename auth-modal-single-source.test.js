@@ -45,7 +45,7 @@ describe('the login dialog has one definition', () => {
   test('the dialog is the slim-bar frame, with no photo to load', () => {
     const markup = authUi.slice(authUi.indexOf('host.innerHTML ='), authUi.indexOf('document.body.appendChild'));
     expect(markup).toContain('class="tf-bar auth-bar"');
-    expect(markup).toContain('logo.svg?v=5');
+    expect(markup).toContain('logo.svg?v=6');
     expect(markup).not.toContain('<picture>');
     expect(markup).not.toMatch(/images\//);
   });

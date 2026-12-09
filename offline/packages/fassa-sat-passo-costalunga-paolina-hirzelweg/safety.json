@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-passo-costalunga-paolina-hirzelweg",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 482,
+    "highestPointM": 2221,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 46.405126,
+    "lng": 11.608931,
+    "label": "The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4247237,
+      "lng": 11.6138165,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.3 km of the walk is mountain path (T2) on open slopes, with stones and roots: take it slowly with old dogs and with care on the way down.",
+    "In South Tyrol (from the provincial border above the pass) the Welschnofen dog rule asks for a lead of at most 1.5 m and a muzzle carried also outside the villages, and dogs are not allowed on farmed meadows.",
+    "The Hirzelweg is busy on summer days: keep your dog close where the path is narrow.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Paolina and the Hirzelweg from Passo Costalunga": "Rifugio Paolina e Hirzelweg dal Passo di Costalunga",
+    "The Passo Costalunga (Karerpass), at the top of the short lane where SAT path 552 leaves the SS241": "Il Passo di Costalunga (Passo Carezza), in cima alla breve stradina dove il sentiero SAT 552 lascia la SS241",
+    "About 2.3 km of the walk is mountain path (T2) on open slopes, with stones and roots: take it slowly with old dogs and with care on the way down.": "Circa 2,3 km del percorso sono sentiero di montagna (T2) su pendii aperti, con sassi e radici: vai piano con cani anziani e con attenzione in discesa.",
+    "In South Tyrol (from the provincial border above the pass) the Welschnofen dog rule asks for a lead of at most 1.5 m and a muzzle carried also outside the villages, and dogs are not allowed on farmed meadows.": "In Alto Adige (dal confine provinciale sopra il passo) il regolamento di Nova Levante chiede un guinzaglio di al massimo 1,5 m e la museruola con te anche fuori dai paesi, e i cani non sono ammessi sui prati coltivati.",
+    "The Hirzelweg is busy on summer days: keep your dog close where the path is narrow.": "L’Hirzelweg è frequentato nelle giornate d’estate: tieni il cane vicino dove il sentiero è stretto."
+  }
+}
