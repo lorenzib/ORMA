@@ -216,7 +216,9 @@ async function getFavorites() {
 async function setFavorites(favoritesObj) {
   if (!currentUser) return writeGuestFavorites(favoritesObj);
   try {
-    await setDoc(doc(db, "users", currentUser.uid), { favorites: favoritesObj }, { merge: true });
+    // mergeFields replaces the whole favorites map. { merge: true } would
+    // deep-merge it, so a removed walk's key would stay in the account.
+    await setDoc(doc(db, "users", currentUser.uid), { favorites: favoritesObj }, { mergeFields: ["favorites"] });
     return true;
   } catch (e) {
     console.error("Failed to save favorites:", e);
