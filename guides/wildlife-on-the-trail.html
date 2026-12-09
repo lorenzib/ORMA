@@ -61,6 +61,82 @@
   .rules-list strong{color:var(--ink);font-size:.88rem;line-height:1.4;}
   .rules-list span{color:var(--ink-soft);font-size:.8rem;line-height:1.5;}
   @media(max-width:620px){.rules-list li{grid-template-columns:1fr;gap:4px;}}
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;width:1%;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td{vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--paper-line);}
+  body.safety-guide-article main .winter-layout .water-card .gp-table tr:last-child td{border-bottom:0;}
+  @media (max-width:640px){
+    body.safety-guide-article main .winter-layout .water-card .gp-table td{display:block;width:auto;padding:0;border:0;white-space:normal;}
+    body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{padding-top:10px;}
+    body.safety-guide-article main .winter-layout .water-card .gp-table td:last-child{padding-bottom:10px;border-bottom:1px solid var(--paper-line);}
+    .wildlife-sign{grid-template-columns:96px minmax(0,1fr)!important;}
+    .wildlife-sign img{width:96px!important;}
+  }
+  .wildlife-sign{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--paper-line);}
+  .wildlife-sign img{width:150px;height:auto;border-radius:10px;}
+  body.safety-guide-article main .wildlife-sign h3{margin:0 0 4px!important;font-size:15px!important;}
+  body.safety-guide-article main .wildlife-sign p,body.safety-guide-article main .wildlife-note{margin:0!important;color:var(--ink-soft)!important;font-size:14px!important;}
+  body.safety-guide-article main .wildlife-note{margin-top:10px!important;}
+
+  .wl-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .wl-side{position:sticky;top:88px;display:grid;gap:14px;}
+  .safety-guide-article .wl-side .guide-quick.guide-quick--side{margin:0;}
+  body.safety-guide-article main .wl-layout h2.wl-title{margin:0 0 12px!important;font-size:24px!important;line-height:1.2!important;}
+  body.safety-guide-article main .wl-layout h2.wl-title--all{margin-top:24px!important;}
+  .wl-seasons{display:grid;gap:12px;}
+  .wl-season,.wl-card{background:#FFFFFF;border:1px solid var(--paper-line);border-radius:16px;box-shadow:0 1px 3px rgba(38,64,47,.06);padding:18px 22px;}
+  .wl-season{display:flex;gap:16px;align-items:flex-start;}
+  .wl-season.is-now{border:2px solid var(--ink);}
+  .wl-ic{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:7px;border-radius:50%;background:#F3F1EA;}
+  .wl-season .wl-ic{width:52px;height:52px;}
+  .wl-ic svg{display:block;width:100%;height:100%;}
+  .wl-kick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--safety-safe);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;}
+  .wl-badge{padding:2px 7px;border-radius:999px;font-size:10px;letter-spacing:.08em;}
+  .wl-badge--now{background:#F2E3B8;color:var(--ink);}
+  .wl-badge--most{background:var(--ink);color:#FFFFFF;}
+  body.safety-guide-article main .wl-layout .wl-season h3,body.safety-guide-article main .wl-layout .wl-card h3{margin:6px 0 4px!important;font-size:21px!important;line-height:1.25!important;}
+  body.safety-guide-article main .wl-layout .wl-main p,body.safety-guide-article main .wl-layout .wl-sign p{margin:0!important;font-size:15px!important;line-height:1.5!important;color:var(--ink-soft)!important;}
+  body.safety-guide-article main .wl-layout p strong{color:var(--ink);}
+  .wl-all{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .wl-card__head{display:flex;gap:12px;align-items:center;margin-bottom:8px;}
+  .wl-card--warm{border-left:5px solid var(--safety-caution);}
+  .wl-card--warm .wl-kick{color:var(--safety-caution);}
+  body.safety-guide-article main .wl-layout .wl-card h3{font-size:18px!important;}
+  .wl-big{margin:4px 0 6px;font:800 30px/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);}
+  .wl-sign{margin:0;}
+  .wl-sign img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:10px;}
+  body.safety-guide-article main .wl-layout .wl-card.wl-sign h3{font-size:16px!important;margin-top:0!important;}
+  body.safety-guide-article main .wl-sign p{font-size:13.5px!important;}
+  @media (max-width:900px){
+    .wl-layout{grid-template-columns:minmax(0,1fr);}
+    .wl-side{position:static;}
+    .wl-all{grid-template-columns:minmax(0,1fr);}
+  }
+  @media (max-width:900px){ .wl-sign{display:flex;gap:14px;align-items:center;} .wl-sign img{width:110px!important;margin:0!important;flex:none;} }
+  @media (max-width:640px){ .wl-season{flex-direction:column;gap:8px;} .wl-season .wl-ic{width:44px;height:44px;} }
 </style>
 <link rel="stylesheet" href="safety-guide-system.css?v=20261209-1">
 <script type="application/ld+json">
@@ -112,78 +188,39 @@
   <div class="scan-meta"><strong>3 min guide</strong></div>
 </div>
 
-<main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>Keep your dog on a lead in woods, meadows and above the tree line. Even a dog with good recall can bolt once it has a scent.</li><li>Spring and early summer matter most: fawns hide in the grass and grouse nest on the ground.</li><li>In South Tyrol, letting a dog roam in a hunting district is against the law.</li></ul>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeWhyTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Why it matters</span>
-      <h2 id="wildlifeWhyTitle">A chase costs more than it looks</h2>
-      <p>Alpine animals live on tight energy budgets. Every time they run from a dog, they spend some of it.</p>
+<main class="gp-body scan-shell water-guide-body content-canvas" id="mainContent">
+  <div class="wl-layout">
+    <div class="wl-main">
+      <h2 class="wl-title" id="wildlifeSeasonTitle">What to do this time of year</h2>
+      <div class="wl-seasons">
+        <article class="wl-season" data-months="12,1,2,3" id="season-winter">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Winter · Dec – Mar<span class="wl-badge wl-badge--now" hidden>Now</span></span><h3>Stay on the path</h3><p>Chamois and deer in snow spend up to 60 times the energy fleeing, and repeated chases can kill them. Keep away from forest edges and snow-free patches.</p></div>
+        </article>
+        <article class="wl-season" data-months="4,5,6,7" id="season-spring">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M12 14.7V21M12 18.5c2-2.2 4-2.4 5.2-1.8" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Spring – early summer · Apr – Jul<span class="wl-badge wl-badge--now" hidden>Now</span><span class="wl-badge wl-badge--most">Most sensitive</span></span><h3>Lead on, leave the young</h3><p>Fawns hide in the grass in May and June, and grouse nest on the ground. A fawn isn’t lost: don’t touch it, walk on. If it seems hurt, tell the local gamekeeper.</p></div>
+        </article>
+        <article class="wl-season" data-months="8,9,10,11" id="season-summer">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Summer – autumn · Aug – Nov<span class="wl-badge wl-badge--now" hidden>Now</span></span><h3>Lead on in marmot meadows</h3><p>Marmots fatten up for winter. Every minute hiding from a dog is a minute not eating.</p></div>
+        </article>
+      </div>
+      <h2 class="wl-title wl-title--all" id="wildlifeAllTitle">All year</h2>
+      <div class="wl-all">
+        <section class="wl-card wl-card--warm" aria-labelledby="wildlifeBearTitle"><div class="wl-card__head"><span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wl-kick">Bear country · Trentino</span></div><h3 id="wildlifeBearTitle">Keep your dog on the lead</h3><p>A loose dog can find a bear and run back to you with the bear behind it. <strong>If you see a bear:</strong> stay calm, move away slowly, never run or follow it. Call 112 afterwards.</p></section>
+        <section class="wl-card" aria-labelledby="wildlifeLawTitle"><div class="wl-card__head"><span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4h14v9H5Z" fill="#F1E3B8" transform="translate(1.8 1.8)"/><path d="M5 4h14v9H5ZM12 13v8M9 21h6M8 7.3h8M8 9.9h5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wl-kick">The law · South Tyrol</span></div><h3 id="wildlifeLawTitle">Don’t let your dog roam in a hunting district</h3><div class="wl-big">€100 – €1,048</div><p>Fines for a first offence and for a repeat. Away from villages, gamekeepers may shoot a stray dog that endangers wildlife or grazing animals. Working hunting, herding, rescue and guide dogs are exempt.</p></section>
+      </div>
     </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Winter and late winter</span>
-        <h3>Chamois and deer in snow</h3>
-        <p>Fleeing through snow takes up to 60 times the energy of moving normally. Chased again and again, animals can die of exhaustion.</p>
-      </article>
-      <article class="hs-observation hs-observation--emergency">
-        <span class="hs-observation-label">Spring and early summer</span>
-        <h3>Fawns and nesting grouse</h3>
-        <p>Many young are born in May and June and hide on the ground. Capercaillie, black grouse and ptarmigan nest on the ground too, and a disturbed hen can abandon her brood.</p>
-      </article>
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Summer and autumn</span>
-        <h3>Marmots before hibernation</h3>
-        <p>Marmots have only a few weeks to fatten up. Time spent hiding from dogs is time not eating, and young marmots may not survive the winter.</p>
-      </article>
+    <div class="wl-side">
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
+        <ul><li>Lead on in woods, meadows and above the tree line. Good recall isn’t enough once there’s a scent.</li><li>Spring and early summer matter most: fawns and ground nests.</li><li>In South Tyrol, letting a dog roam in a hunting district is against the law.</li></ul>
+      </aside>
+      <figure class="wl-card wl-sign"><img src="../images/editorial/safety-library/wildlife-hunters-lead-sign-v1.jpg" alt="A yellow hunters’ sign on a tree showing a walker with a dog on a lead, headed “Achtung, Attenzione, Attention”, asking for dogs to be kept on a lead in German, Italian and English." width="650" height="521" loading="lazy" decoding="async"><figcaption><h3>Look for this sign</h3><p>“Sensitive wildlife habitat. Please keep dogs on a lead.” A hunters’ sign in Carinthia, Austria.</p></figcaption></figure>
     </div>
-    <figure class="guardian-sign">
-      <img src="../images/editorial/safety-library/wildlife-hunters-lead-sign-v1.jpg" alt="A yellow hunters’ sign on a tree showing a walker with a dog on a lead, headed “Achtung, Attenzione, Attention”, asking for dogs to be kept on a lead in German, Italian and English." width="650" height="521" loading="lazy" decoding="async">
-      <figcaption>
-        <h3>What the sign says</h3>
-        <p>A hunters’ sign on a path in Carinthia, Austria, in German, Italian and English.</p>
-        <ol>
-          <li>You are in a sensitive wildlife habitat.</li>
-          <li>Please keep dogs on a lead.</li>
-          <li>Thank you, from the local hunters.</li>
-        </ol>
-      </figcaption>
-    </figure>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeDoTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">On the trail</span>
-      <h2 id="wildlifeDoTitle">What to do</h2>
-      <p>Every dog has a hunting instinct. Plan for it rather than hoping for good recall.</p>
-    </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Lead in wildlife country</strong><span>Woods, forest edges, marmot meadows and above the tree line. A lead is the only reliable way to stop a chase before it starts.</span></div>
-      <div class="hs-action"><strong>Stay on the path</strong><span>In winter, keep away from forest edges and snow-free patches, where animals gather to feed and rest.</span></div>
-      <div class="hs-action"><strong>Found a fawn? Walk on</strong><span>Don’t touch it: the mother is usually close and reacts to foreign smells. If it really seems hurt, tell the local gamekeeper.</span></div>
-    </div>
-    <div class="scan-alert">
-      <strong>Bear country: keep your dog close</strong>
-      <p>Brown bears live in Trentino. A loose dog can find a bear and run back to you with the bear behind it, so keep it on the lead. If you see a bear, stay calm and move away slowly. Never run and never follow it. Call 112 afterwards.</p>
-    </div>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeLawTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">The law</span>
-      <h2 id="wildlifeLawTitle">In South Tyrol</h2>
-      <p>The provincial hunting law protects wildlife from dogs. Working hunting, herding, rescue and guide dogs are exempt.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>In a hunting district</strong><span>Dogs only under the closest supervision. Letting them roam is banned.</span></li>
-      <li><strong>Fines</strong><span>€100 for a first offence, €292 to €1,048 for a repeat.</span></li>
-      <li><strong>Stray dogs</strong><span>Away from villages, provincial gamekeepers and foresters may shoot a stray dog that endangers wildlife or grazing animals.</span></li>
-    </ul>
-  </section>
+  </div>
+  <script>(function(){var m=new Date().getMonth()+1;document.querySelectorAll('.wl-season').forEach(function(c){if(c.dataset.months.split(',').map(Number).indexOf(m)>-1){c.classList.add('is-now');var b=c.querySelector('.wl-badge--now');if(b)b.hidden=false;}});})();</script>
 
   <nav class="safety-continue" aria-label="Continue in the Safety Library">
     <a class="safety-continue__previous" href="livestock-guard-dogs.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Past guide</span><strong>Livestock guardian dogs</strong></a>
