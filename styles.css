@@ -477,6 +477,21 @@ img,svg{max-width:100%;height:auto;}
   /* Owner, 6 Dec: bigger, and just the logo (no outline). The app shows
      this same header. */
 }
+/* Owner, 9 Dec: on wide screens the name carries the tagline, "ORMA | Your
+   Dog's Next Trail"; phones and the app show the logo and ORMA only. The
+   tagline is drawn here so every page's header has it without its own copy. */
+@media (min-width:1241px){
+  .topnav .brand::after,.li-brand::after{
+    content:"Your Dog\2019s Next Trail";
+    font:600 15px/1 'Inter',sans-serif;letter-spacing:.01em;color:#DCE1D4;white-space:nowrap;
+    margin-left:4px;padding:5px 0 5px 14px;border-left:1.5px solid #8FA08F;
+  }
+  html[lang="it"] .topnav .brand::after,html[lang="it"] .li-brand::after{content:"Sentieri a misura di cane";}
+}
+/* Italian labels are longer: the tagline waits for a wider screen. */
+@media (min-width:1241px) and (max-width:1399px){
+  html[lang="it"] .topnav .brand::after,html[lang="it"] .li-brand::after{content:none;}
+}
 /* Owner, 8 Dec: the logo sits a little raised, like an app icon. The light
    along its top edge is drawn in logo.svg itself. */
 .brand img,.li-brand img,.tf-bar__brand img,.hp-footer-brand img{filter:drop-shadow(0 2px 3px rgba(16,26,20,.42));}
@@ -1091,11 +1106,12 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   /* Phones: the logo, the search pill and the dog's round picture (or Log
      in); the sections are in the tab bar along the bottom. */
   .topnav{gap:10px;min-height:62px;padding:10px 12px;}
-  .topnav .brand{font-size:0;gap:0;}
-  .topnav .brand img{width:50px;height:50px;border-radius:12px;}
+  .topnav{gap:8px;}
+  .topnav .brand{font-size:18px;gap:7px;}
+  .topnav .brand img{width:36px;height:36px;border-radius:9px;}
   /* The pill leaves the bar room to breathe: Log in or the dog sits at the
      far right, not squeezed against it. */
-  .topbar-search{flex:0 1 180px;min-width:0;max-width:180px;height:36px;padding:0 12px;margin-left:12px;}
+  .topbar-search{flex:1 1 150px;min-width:0;max-width:190px;height:36px;padding:0 10px;margin-left:4px;}
   .topnav .links{margin-left:auto;gap:0;}
   .topnav .links > a:not(.account-btn),
   .topnav .links > .nav-bellwrap{display:none;}
@@ -1927,6 +1943,22 @@ body.map-fs-open{overflow:hidden;}
 .skeleton--light{background:linear-gradient(90deg,rgba(255,255,255,.18) 25%,rgba(255,255,255,.32) 50%,rgba(255,255,255,.18) 75%);background-size:200% 100%;}
 @keyframes dp-shimmer{to{background-position:-200% 0;}}
 @media (prefers-reduced-motion: reduce){ .skeleton{animation:none;} }
+/* While something loads: the faded paw, gently pulsing above the message.
+   It waits a third of a second before showing, so a fast load never flashes it. */
+.od-loading,.browse-map-placeholder{text-align:center;}
+.collection-map-loading{align-content:center;}
+.od-loading::before,.collection-map-loading::before,.browse-map-placeholder::before{
+  content:"";display:block;width:54px;height:56px;margin:0 auto 10px;justify-self:center;
+  background:var(--forest,#3D5445);
+  -webkit-mask:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;mask:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;
+  opacity:0;
+  animation:orma-paw-pulse 1.5s ease-in-out .35s infinite alternate;
+}
+.collection-trail-map[data-map-state="error"] .collection-map-loading::before{display:none;}
+@keyframes orma-paw-pulse{from{opacity:.22;transform:scale(.88);}to{opacity:.6;transform:scale(1);}}
+@media (prefers-reduced-motion: reduce){
+  .od-loading::before,.collection-map-loading::before,.browse-map-placeholder::before{animation:none;opacity:.4;}
+}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto!important;}
   *,*::before,*::after{
@@ -2656,11 +2688,13 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
 
 .hp-footer{background:var(--forest,#3D5445);color:#D4DED3;padding:38px var(--wrap-gutter) 22px;text-align:left;font-size:14px;position:relative;overflow:hidden;}
 .hp-footer::after{
-  content:"";position:absolute;right:-65px;bottom:-120px;width:390px;height:410px;
-  background:url('logo.svg?v=6') center/contain no-repeat;
-  opacity:.12;filter:grayscale(55%);
-  -webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 46%, #000 52%, transparent 76%);
-  mask-image:radial-gradient(ellipse 60% 60% at 50% 46%, #000 52%, transparent 76%);
+  /* Owner, 8 Dec: much bigger and easier to see. The paw alone (no square),
+     so nothing but the paw and its outline shows on the footer's green. */
+  content:"";position:absolute;right:-60px;bottom:-190px;width:480px;height:500px;
+  background:url('images/brand/orma-paw-mountain.png?v=2') center/contain no-repeat;
+  opacity:.16;
+  -webkit-mask-image:radial-gradient(ellipse 62% 62% at 50% 46%, #000 56%, transparent 80%);
+  mask-image:radial-gradient(ellipse 62% 62% at 50% 46%, #000 56%, transparent 80%);
   pointer-events:none;
 }
 .hp-footer-grid,.hp-footer-base{position:relative;z-index:1;}
@@ -2700,7 +2734,7 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
 .hp-footer-install:hover{background:#3D5445;border-color:#8FA392;}
 .hp-footer-base{width:100%;max-width:none;margin:28px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;}
 .hp-footer-legal{display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap;}
-.hp-footer-base span,.hp-footer-legal a{font-size:12px;color:#8DA290;text-decoration:none;}
+.hp-footer-base span,.hp-footer-legal a{font-size:12px;color:#B4C3B6;text-decoration:none;}
 .hp-footer-legal a:hover{color:#D4DED3;}
 .hp-footer-social{display:flex;gap:18px;}
 .hp-footer-social a{font-size:12px;color:#8DA290;text-decoration:none;}
@@ -2727,7 +2761,7 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   .hp-footer-grid>div:first-child{grid-column:1/-1;}
   .hp-footer-links a{white-space:normal;}
   .hp-footer-base{align-items:flex-start;}
-  .hp-footer::after{width:270px;height:280px;right:-70px;bottom:-70px;}
+  .hp-footer::after{width:350px;height:365px;right:-80px;bottom:-95px;opacity:.14;}
 }
 
 /* ============ SPLIT-IMAGE AUTH MODAL ============ */
