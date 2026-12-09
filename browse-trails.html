@@ -1988,9 +1988,8 @@
     function activeDogProfile(){
       const profiles = {
         medium: { name:'Medium dog', fitness:'moderate', conditions:[], weightBand:'15-20' },
-        rufus: { name:'Rufus', fitness:'moderate', conditions:['heat'], weightBand:'30-40' },
-        bella: { name:'Bella', fitness:'low', conditions:[], weightBand:'5-10' },
-        milo: { name:'Milo', fitness:'high', conditions:[], weightBand:'15-20' },
+        small: { name:'Small dog', fitness:'moderate', conditions:[], weightBand:'5-10' },
+        large: { name:'Large dog', fitness:'moderate', conditions:[], weightBand:'30-40' },
       };
       let dogProfile = profiles[dogValue] || profiles.medium;
       if(dogValue === 'custom') dogProfile = deviceDogProfile() || dogProfile;
@@ -2005,6 +2004,8 @@
     function scoredSubjectName(){
       const dog = dogValue === 'custom' ? deviceDogProfile() : null;
       if(dog && dog.name) return dog.name;
+      if(dogValue === 'small') return bt('hp.preset.small.subject', 'a small dog');
+      if(dogValue === 'large') return bt('hp.preset.large.subject', 'a large dog');
       return window.t ? window.t('recommendation.subject.guest') : 'a medium dog';
     }
 
