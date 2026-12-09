@@ -91,11 +91,6 @@
   // ---- element refs ----
   var el = {
     search: document.getElementById('hpSearch'),
-    dogPill: document.getElementById('hpDogPill'),
-    dogLabel: document.getElementById('hpDogLabel'),
-    dogEmoji: document.querySelector('.hp-dog-emoji'),
-    dogMenu: document.getElementById('hpDogMenu'),
-    dogOptions: document.getElementById('hpDogOptions'),
     filtersBtn: document.getElementById('hpFiltersBtn'),
     filtersBadge: document.getElementById('hpFiltersBadge'),
     filtersPanel: document.getElementById('hpFiltersPanel'),
@@ -430,23 +425,6 @@
   }
 
   // ---- renderers ----
-  function renderDogPill() {
-    var m = dogMeta();
-    el.dogLabel.textContent = m.name;
-  }
-
-  function renderDogMenu() {
-    var keys = state.custom ? ['custom', 'small', 'medium', 'large'] : ['small', 'medium', 'large'];
-    el.dogOptions.innerHTML = keys.map(function (k) {
-      var m = k === 'custom' ? state.custom.meta : PRESETS[k];
-      var check = k === state.dog ? '<span class="hp-menu-check">✓</span>' : '';
-      return '<button type="button" class="hp-menu-item" data-dog="' + k + '">' +
-        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
-        '<span style="flex:1"><span class="hp-mi-name">' + esc(m.name) + '</span><span class="hp-mi-sub">' + esc(m.sub) + '</span></span>' +
-        check + '</button>';
-    }).join('');
-  }
-
   function segHtml(opts, cur, kind) {
     return opts.map(function (o) {
       var sel = String(cur) === String(o.v) ? ' sel' : '';
@@ -1186,8 +1164,8 @@
   function closeMenus() { state.menu = null; syncMenus(); }
 
   function syncMenus() {
-    var map = { dog: el.dogMenu, filters: el.filtersPanel };
-    var btns = { dog: el.dogPill, filters: el.filtersBtn };
+    var map = { filters: el.filtersPanel };
+    var btns = { filters: el.filtersBtn };
     Object.keys(map).forEach(function (k) {
       var open = state.menu === k;
       map[k].hidden = !open;
@@ -1206,8 +1184,6 @@
   }
 
   function renderAll() {
-    renderDogPill();
-    renderDogMenu();
     renderFiltersPanel();
     renderFiltersButton();
     renderGuestBar();
@@ -1501,13 +1477,7 @@
     });
     el.searchBtn.addEventListener('click', runSearch);
 
-    el.dogPill.addEventListener('click', function () { state.menu = state.menu === 'dog' ? null : 'dog'; state.focused = false; syncMenus(); renderSuggest(); });
     el.filtersBtn.addEventListener('click', function () { state.menu = state.menu === 'filters' ? null : 'filters'; state.focused = false; syncMenus(); renderSuggest(); if (state.menu === 'filters') renderFiltersPanel(); });
-
-    el.dogOptions.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-dog]'); if (!b) return;
-      state.dog = b.getAttribute('data-dog'); closeMenus(); renderAll();
-    });
 
     el.filtersPanel.addEventListener('click', function (e) {
       var seg = e.target.closest('[data-seg]');
@@ -1590,16 +1560,6 @@
       } else if (a === 'reset') {
         resetFilters();
         renderFiltersPanel(); renderFiltersButton(); renderContent();
-      } else if (a === 'edit-dog') {
-        e.preventDefault();
-        state.menu = 'dog';
-        state.focused = false;
-        syncMenus();
-        renderSuggest();
-        window.requestAnimationFrame(function () {
-          el.dogPill.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          el.dogPill.focus({ preventScroll: true });
-        });
       } else if (a === 'create-dog-profile') {
         e.preventDefault();
         if (state.dog === 'custom' && window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup();
