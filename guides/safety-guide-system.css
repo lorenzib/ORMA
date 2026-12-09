@@ -40,14 +40,12 @@
   max-width:min(760px,54vw);
   font-size:var(--text-title-banner)!important;
   white-space:normal;
-  text-wrap:balance;
 }
 
 .safety-guide-article .safety-photo-header :is(.section-page-subtitle,.sub,.alt-subtitle){
   max-width:min(700px,51vw);
   font-size:clamp(12px,1.05vw,17px)!important;
   white-space:normal;
-  text-wrap:pretty;
 }
 .safety-guide-article .safety-topic{
   margin:0 0 10px;
@@ -222,7 +220,7 @@
 
 /* Water is an editorial article, but its information is scanned as cards too. */
 .water-guide-body{padding-top:28px!important;padding-bottom:56px!important;}
-.water-guide-lead{max-width:900px;margin:0 0 22px;color:var(--ink-soft);font-size:.96rem;line-height:1.68;}
+.water-guide-lead{margin:0 0 22px;color:var(--ink-soft);font-size:.96rem;line-height:1.68;}
 .water-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:stretch;}
 .water-card{padding:22px 24px;border:1px solid var(--paper-line);background:var(--card);}
 .water-card--wide{grid-column:1/-1;}
