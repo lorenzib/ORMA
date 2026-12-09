@@ -38,6 +38,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAW = os.path.join(ROOT, 'images/brand/merch/orma-paw-4096.png')
 MASTER = os.path.join(ROOT, 'images/brand/orma-icon-square-2048.png')
 PAW_OUT = os.path.join(ROOT, 'images/brand/orma-paw-mountain.png')
+# The same paw for the site itself (footer corner, 404 page, loading):
+# images/brand is not published, so the site needs its own smaller copy.
+PAW_SITE = os.path.join(ROOT, 'images/orma-paw-mark.png')
 GREEN = (52, 74, 59)          # the logo tile's green, #344A3B: one shade darker than the site's --forest
 LIGHT_TOP = 0.14              # the square's glow: this much lighter at the top,
 LIGHT_BOTTOM = -0.10          # this much darker at the bottom,
@@ -62,6 +65,8 @@ def load_paw():
     """The redrawn paw, saved as a brand file for other uses."""
     paw = paw_mountain.mountain_paw(PAW)
     paw.save(PAW_OUT, optimize=True)
+    site = paw.resize((round(paw.width * 1000 / paw.height), 1000), Image.LANCZOS)
+    site.save(PAW_SITE, optimize=True)
     return paw
 
 
