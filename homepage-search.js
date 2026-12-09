@@ -44,10 +44,10 @@
               profile: { name: 'Medium dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '15-20' } },
     // Plain sizes, not made-up dogs (owner, 9 Dec 2026), here and in the
     // shared dog key that browse and compare read.
-    small:  { key: 'small', name: t('hp.preset.small.name', 'Small dog'), sub: t('hp.preset.small.sub', 'Up to 10 kg'), badge: 'S',
+    small:  { key: 'small', name: t('hp.preset.small.name', 'Small dog'), sub: t('hp.preset.small.sub', 'Up to 10 kg'), badge: '', badgeIcon: true,
               chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
               profile: { name: 'Small dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '5-10' } },
-    large:  { key: 'large', name: t('hp.preset.large.name', 'Large dog'), sub: t('hp.preset.large.sub', 'Over 25 kg'), badge: 'L',
+    large:  { key: 'large', name: t('hp.preset.large.name', 'Large dog'), sub: t('hp.preset.large.sub', 'Over 25 kg'), badge: '', badgeIcon: true,
               chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
               profile: { name: 'Large dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '30-40' } },
   };
