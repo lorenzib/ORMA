@@ -29,5 +29,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Museo Etnografico della Valvestino, above Magasa": "Museo Etnografico della Valvestino, sopra Magasa",
   "Free": "Gratuito",
   "Signed turn off the road just before Magasa": "Svolta segnalata dalla strada poco prima di Magasa",
+  "Walk past the old thatched barns of Cima Rest and the ethnographic museum.": "Passa accanto ai vecchi fienili col tetto di paglia di Cima Rest e al Museo Etnografico.",
+  "Follow the track, path 299, as it climbs gently through pastures and beech woods towards Malga Alvezza, among the summer farms where Tombea cheese is made.": "Segui la strada sterrata, il sentiero 299, che sale dolcemente tra pascoli e faggete verso Malga Alvezza, tra le malghe dove si fa il formaggio Tombea.",
+  "From the top of the walk, at about 1,330 m, come back the same way.": "Dal punto più alto, a circa 1.330 m, torna per la stessa via.",
   "The track past the thatched barns of Cima Rest at the start": "Lo sterrato tra i fienili col tetto di paglia di Cima Rest, alla partenza"
 });

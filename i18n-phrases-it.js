@@ -536,6 +536,7 @@ window.ORMA_PHRASES_IT = {
   "Thank you": "Grazie",
   "We check every note before changing the page.": "Controlliamo ogni segnalazione prima di modificare la pagina.",
   "Seen them? Send a photo": "L’hai vista? Mandaci una foto",
+  "From here, follow": "Da qui segui",
   "Tell us": "Diccelo",
   "Choose what isn’t right.": "Scegli cosa non va.",
   "Thank you. We check every note before changing the page.": "Grazie. Controlliamo ogni segnalazione prima di modificare la pagina.",

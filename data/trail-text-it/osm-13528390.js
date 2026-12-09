@@ -5,6 +5,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "paved (62%), gravel (38%), unpaved (0%), from OSM surface data": "asfalto (62%), ghiaia (38%), non asfaltato (0%), dai dati sul fondo di OSM",
   "Piazza 11 gennaio 1945, Pianon (official start)": "Piazza 11 gennaio 1945, Pianon (partenza ufficiale)",
   "Tambre on its shelf in the Alpago with pasture and forest above it, Monte Guslon behind still carrying snow in the gullies.": "Tambre sul suo terrazzo nell'Alpago, con pascoli e bosco sopra, e alle spalle il Monte Guslon con la neve ancora nei canaloni.",
+  "A loop from the square at Pianon in Tambre, down the old Sabbadalt path to the Puos–Tambre road and back up through the hamlet of Sabbadalt and the beech wood of the Bosco delle Fratte.": "Un anello dalla piazza di Pianon a Tambre, giù per l’antico sentiero di Sabbadalt fino alla strada Puos–Tambre e di nuovo su attraverso la frazione di Sabbadalt e la faggeta del Bosco delle Fratte.",
+  "Main road": "Strada principale",
+  "Steep descent": "Discesa ripida",
+  "Fountains": "Fontane",
+  "Two crossings and a short stretch along it: keep close.": "Due attraversamenti e un breve tratto lungo la strada: tienilo vicino.",
+  "On cement, then asphalt; a paved road back to Pianon.": "Su cemento, poi asfalto; ritorno a Pianon su strada asfaltata.",
+  "On the way, including the Fontana delle Lavine.": "Lungo il percorso, tra cui la Fontana delle Lavine.",
   "Drinking water": "Acqua potabile",
   "Tambre e il Monte Guslon": "Tambre e il Monte Guslon"
 });

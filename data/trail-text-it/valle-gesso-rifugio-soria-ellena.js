@@ -30,6 +30,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "Just past the park’s hikers’ refuge, where the road turns to dirt": "Subito dopo il posto tappa del parco, dove la strada diventa sterrata",
   "Paid in summer": "A pagamento d’estate",
-  "Stay on the dirt road up the Vallone della Barra": "Resta sulla strada sterrata su per il Vallone della Barra",
+  "Follow the dirt road from San Giacomo as it climbs in a few hairpins into the Vallone della Barra, from beech wood to open pastures.": "Segui la strada sterrata da San Giacomo che sale con qualche tornante nel Vallone della Barra, dalla faggeta ai pascoli aperti.",
+  "Leave the Gias Isterpis on the left and carry on along the long traverse to the Piazzale dei Cannoni; ignore the mule track on the left to the Gias della Siula.": "Lascia a sinistra il Gias Isterpis e continua il lungo traverso fino al Piazzale dei Cannoni; trascura a sinistra la mulattiera per il Gias della Siula.",
+  "The road climbs in hairpins and traverses through the Passaggio di Peirastretta; ignore the path on the right to the Colle di Fenestrelle.": "La strada sale tra tornanti e traversi oltre il Passaggio di Peirastretta; trascura a destra il sentiero per il Colle di Fenestrelle.",
+  "At the entrance to the Piano del Praiet the road fords the Torrente Gesso della Barra: on foot, cross on the wooden footbridge on the left a few metres before the ford.": "All’imbocco del Piano del Praiet la sterrata guada il Torrente Gesso della Barra: a piedi attraversa sulla passerella in legno a sinistra, pochi metri prima del guado.",
+  "Rejoin the road across the Piano del Praiet to another branch of the stream, at the junction on the right for the Colle di Finestra.": "Riprendi la sterrata attraverso il Piano del Praiet fino a un altro ramo del torrente, al bivio a destra per il Colle di Finestra.",
+  "The road fords this stream too and climbs north to the Rifugio Soria Ellena. Come back the same way.": "La strada guada anche questo corso d’acqua e sale verso nord al Rifugio Soria Ellena. Torna per la stessa via.",
   "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk": "Il Rifugio Soria Ellena sotto il Monte Gelas, alla fine del percorso"
 });

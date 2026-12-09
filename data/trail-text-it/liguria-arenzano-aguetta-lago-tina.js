@@ -31,5 +31,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 6 km of T2 with rock slabs; slippery after heavy rain.": "Circa 6 km di T2 con placche di roccia; scivoloso dopo forti piogge.",
   "First and last 100 m on Via Pecorara: keep close.": "Primi e ultimi 100 m su Via Pecorara: tienilo vicino.",
   "About 60% of the walk.": "Circa il 60% della passeggiata.",
+  "Waymarks for park path 119": "Segnavia del sentiero del parco 119",
+  "Follow park path 119 from Agueta up past Passo Gua to the Lago della Tina, and take the short path down to the pool.": "Segui il sentiero del parco 119 da Agueta, su oltre il Passo Gua, fino al Lago della Tina, e scendi per il breve sentiero fino alla pozza.",
+  "Carry on on path C5 and take the side path towards the Sambuco hut, then come back to the junction.": "Prosegui sul sentiero C5 e prendi la deviazione verso il rifugio Sambuco, poi torna al bivio.",
+  "Turn back on path 122 through I Ruggi and over the Ponte dei Ruggi.": "Rientra sul sentiero 122 per I Ruggi e oltre il Ponte dei Ruggi.",
+  "Follow the track past Cianella, where a short side path leads to the Cianelli hut, to Passo Gua.": "Segui la strada sterrata oltre Cianella, dove un breve sentiero porta al rifugio Cianelli, fino al Passo Gua.",
+  "From there walk back down path 119 the way you came to Agueta.": "Da lì scendi per il sentiero 119, la stessa via dell’andata, fino ad Agueta.",
   "The waterfall and pool of the Lago della Tina, in January": "La cascata e la pozza del Lago della Tina, a gennaio"
 });

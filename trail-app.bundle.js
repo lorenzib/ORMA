@@ -22428,7 +22428,14 @@ if(document.querySelector('.td2')){
     // The turns, from the most specific record the walk has.
     let steps = [];
     if (Array.isArray(t.walkSteps) && t.walkSteps.length) {
-      steps = t.walkSteps.map(step => esc(trailWords(step)));
+      // Written short steps; "From here, follow …" where the signs begin.
+      steps = t.walkSteps.map(step => {
+        const item = typeof step === 'string' ? { text:step } : step;
+        const follow = item.follow
+          ? `<span class="tp-from"><span class="tp-look-k">${esc(tx('From here, follow'))}</span><span class="tp-sign tp-sign--plain">${lineIcon('next')}${esc(trailWords(item.follow))}</span></span>`
+          : '';
+        return follow + esc(trailWords(item.text));
+      });
     } else if (guidanceSteps) {
       steps = guidanceSteps.steps.map(step => step.source
         ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
@@ -22472,7 +22479,9 @@ if(document.querySelector('.td2')){
       look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="td2-route-ref-list" aria-label="${tx('Trail numbers in order')}">${routeRefs.map((ref, index) =>
         `${index ? '<span class="td2-route-ref-arrow" aria-hidden="true">→</span>' : ''}<span class="td2-route-ref">${esc(ref)}</span>`).join('')}</span></div>`;
     } else if (t.signs && t.signs.text) {
-      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${esc(t.signs.kind)}">${esc(trailWords(t.signs.text))}</span></div>`;
+      // Drawn as it looks only once confirmed; else words in a plain chip.
+      const style = t.signs.confirmed ? esc(t.signs.kind) : 'plain';
+      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${style}">${t.signs.confirmed ? '' : lineIcon('next')}${esc(trailWords(t.signs.text))}</span></div>`;
     } else if (!SIGN_WORDS.test(stepText)) {
       // The gap asks to be filled (owner's option B, 9 Dec): a walker who has
       // seen the signs can send a photo of them.

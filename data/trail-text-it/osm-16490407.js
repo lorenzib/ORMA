@@ -9,6 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "This walk carries no route number of its own. The mapped route runs along numbered trails 17, 24 and then 17, in that order from the start. Read off the map (OpenStreetMap), not from directions the trail’s operator published.": "Questa passeggiata non ha un numero del sentiero proprio. Il percorso tracciato segue i sentieri numerati 17, 24 e poi 17, in quest'ordine dalla partenza. Ricavato dalla mappa (OpenStreetMap), non da indicazioni pubblicate dal gestore del sentiero.",
   "The mapped route runs along numbered trails 17 and 24 and 17 throughout, with no change of number recorded along it. Read off the map (OpenStreetMap), not from directions the trail’s operator published.": "Il percorso tracciato segue per tutta la sua lunghezza i sentieri numerati 17, 24 e 17, senza cambi di numero registrati lungo il tragitto. Ricavato dalla mappa (OpenStreetMap), non da indicazioni pubblicate dal gestore del sentiero.",
   "This route follows trails 17, 24. Look for those numbers at junctions; ORMA has not checked how they are shown on local signs. This is ORMA’s suggestion, not one published by the trail’s operator.": "Questo percorso segue i sentieri 17, 24; cerca quei numeri ai bivi. ORMA non ha verificato come compaiono sui cartelli locali. È un suggerimento di ORMA, non pubblicato dal gestore del sentiero.",
+  "A loop near Albanne, in Montricher-Albanne, along numbered trails 17 and 24 of the local network.": "Un anello vicino ad Albanne, a Montricher-Albanne, lungo i sentieri numerati 17 e 24 della rete locale.",
+  "From the start, follow trail 17.": "Dalla partenza segui il sentiero 17.",
+  "Then follow trail 24.": "Poi segui il sentiero 24.",
+  "Then follow trail 17 again.": "Poi segui di nuovo il sentiero 17.",
   "Drinking water": "Acqua potabile",
   "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
 });

@@ -26,6 +26,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Near the Bruggen pond.": "Vicino al laghetto di Bruggen.",
   "Almost all the way.": "Quasi per tutto il percorso.",
   "Leadner Alm and the Waldbichl inn, near the Bruggen pond.": "La Leadner Alm e la locanda Waldbichl, vicino al laghetto di Bruggen.",
+  "Follow path 16 gently uphill through the woods to the Bruggen pond, with the Leadner Alm and the Waldbichl inn nearby.": "Segui il sentiero 16 in leggera salita nel bosco fino al laghetto di Bruggen, con la Leadner Alm e la locanda Waldbichl nei dintorni.",
+  "Below the pond path 16 forks: keep to the branch signed down to Hafling.": "Sotto il laghetto il sentiero 16 si biforca: resta sul ramo segnalato in discesa verso Avelengo.",
+  "The walk ends at the bus in the village of Hafling.": "La passeggiata finisce all’autobus, nel paese di Avelengo.",
   "Drinking water": "Acqua potabile",
   "Path 16 by the Bruggen pond": "Il sentiero 16 presso lo stagno di Bruggen"
 });

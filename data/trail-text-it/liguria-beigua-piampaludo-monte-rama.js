@@ -17,12 +17,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Lanes and road": "Stradine e strada",
   "Stony path": "Sentiero sassoso",
-  "Open ridge": "Crinale scoperto",
+  "Open ridge": "Crinale aperto",
   "Some shade": "Un po’ d’ombra",
   "Everywhere in the Beigua park, all year.": "Ovunque nel parco del Beigua, tutto l’anno.",
   "About 2 km each way on lanes open to cars, and one road crossing.": "Circa 2 km per senso su stradine aperte alle auto e un attraversamento.",
   "About 7 km of T2 in all: watch your dog’s paws.": "Circa 7 km di T2 in tutto: attento alle zampe del cane.",
   "Turn back in thunderstorms, strong wind or mist.": "Torna indietro con temporali, vento forte o nebbia.",
   "About half the walk.": "Circa metà della passeggiata.",
+  "Waymarks for path 633": "Segnavia del sentiero 633",
+  "Follow path 633 along the village lanes past the Buschiazzi houses and the sports ground.": "Segui il sentiero 633 lungo le stradine del paese oltre le case Buschiazzi e il campo sportivo.",
+  "Cross the Urbe–Piampaludo road and keep on the quiet lane, then take the path past Moja del Gattun across the plateau.": "Attraversa la strada Urbe–Piampaludo e prosegui sulla stradina tranquilla, poi prendi il sentiero oltre Moja del Gattun attraverso l’altopiano.",
+  "Join the Alta Via dei Monti Liguri at Prato Ferretto and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama.": "Raggiungi l’Alta Via dei Monti Liguri a Prato Ferretto e segui il sentiero di crinale oltre Cima Fontanaccia fino alla vetta del Monte Rama.",
+  "Come back the same way.": "Torna per la stessa via.",
   "A river of grey stones across the ridge meadows near Monte Rama, on the walk": "Un fiume di pietre grigie tra i prati del crinale vicino al Monte Rama, lungo il percorso"
 });

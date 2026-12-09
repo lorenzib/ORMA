@@ -21,5 +21,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Military training area: ask the Osttirol tourist office before you go.": "Area di addestramento militare: chiedi all’ufficio turistico dell’Osttirol prima di andare.",
   "Narrower, with a few steps; can be icy in winter: keep close.": "Più stretto, con qualche gradino; d’inverno può ghiacciare: tienilo vicino.",
   "About 85% of the walk.": "Circa l’85% della passeggiata.",
+  "Leave Wacht on the broad gravel track into the forest.": "Lascia Wacht sulla larga strada sterrata che entra nel bosco.",
+  "Turn off onto the narrower, easy path that climbs gently to the Frauenbach waterfall, and walk out to the viewing platform over the falls.": "Prendi il sentiero più stretto e facile che sale dolcemente alla cascata del Frauenbach, e vai fino alla piattaforma panoramica sulla cascata.",
+  "Go back the same short way to the gravel track.": "Torna per la stessa breve via alla strada sterrata.",
+  "Follow the track along the Frauenbach through the north-eastern part of the forest, past the carved wooden animals of the nature trail, back to Wacht.": "Seguila lungo il Frauenbach nella parte nord-est del bosco, passando per gli animali di legno del sentiero natura, fino a Wacht.",
   "The Frauenbach waterfall from the viewing platform": "La cascata del Frauenbach dalla piattaforma panoramica"
 });

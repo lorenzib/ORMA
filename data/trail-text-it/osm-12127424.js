@@ -6,5 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "natural ground (85%), pebblestone (15%), from OSM surface data": "terreno naturale (85%), ciottoli (15%), dai dati sul fondo di OSM",
   "La Combe 1 car park, Saint-Jean-de-Maurienne": "Parcheggio La Combe 1, Saint-Jean-de-Maurienne",
   "The Arvan valley in summer seen from the Croix-de-Fer road, with a tarn on alpine pasture and the Aiguilles d Arves on the skyline.": "La valle dell'Arvan d'estate vista dalla strada della Croix-de-Fer, con un laghetto sul pascolo alpino e le Aiguilles d Arves all'orizzonte.",
+  "A short woodland loop on footpaths at La Combe, just outside Saint-Jean-de-Maurienne, with a short stem from the car park walked out and back. All path, with no road stretches.": "Un breve anello nel bosco su sentieri a La Combe, appena fuori Saint-Jean-de-Maurienne, con un breve tratto dal parcheggio percorso andata e ritorno. Tutto su sentiero, senza tratti di strada.",
+  "Runners": "Podisti",
+  "Drinking water": "Acqua potabile",
+  "Part of it is a running circuit: keep your dog close.": "Una parte è un circuito di corsa: tieni il cane vicino.",
+  "At the toilets by the sports ground, 55 m off the route.": "Ai servizi igienici vicino al campo sportivo, a 55 m dal percorso.",
   "Vallee de l Arvan": "Vallee de l Arvan"
 });

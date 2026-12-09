@@ -29,6 +29,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "Above Saint-Jacques, at the head of the Val d’Ayas": "Sopra Saint-Jacques, in fondo alla Val d’Ayas",
   "By the houses in the hamlet": "Vicino alle case della frazione",
+  "Signs for path 7": "Indicazioni per il sentiero 7",
+  "Leave Blanchard on path 7 and go up the farm track to the old hamlet of Beau Bois.": "Esci da Blanchard sul sentiero 7 e sali per la strada poderale fino alla vecchia frazione di Beau Bois.",
+  "Above Beau Bois, climb through larch woods to the open meadows of Plan de Verraz, below the Monte Rosa.": "Sopra Beau Bois sali tra i lariceti fino ai prati aperti del Plan de Verraz, sotto il Monte Rosa.",
+  "Carry on up the valley beside the Torrent de Verraz, past a drinking fountain, to the shore of the Lago Blu.": "Prosegui su per la valle accanto al Torrent de Verraz, oltre una fontanella, fino alla riva del Lago Blu.",
+  "Turn back at the lake, where path 7 goes on up the valley, and come back the same way.": "Al lago torna indietro, dove il sentiero 7 prosegue su per la valle, e rientra per la stessa via.",
   "Drinking water": "Acqua potabile",
   "The Lago Blu in the Val d’Ayas, where the walk turns back": "Il Lago Blu in Val d’Ayas, dove il percorso torna indietro"
 });

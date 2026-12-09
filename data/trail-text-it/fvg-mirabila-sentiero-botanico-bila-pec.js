@@ -15,7 +15,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Cable car": "Funivia",
   "Sharp limestone": "Calcare tagliente",
-  "High and open": "Alto e scoperto",
+  "High and open": "In alto e allo scoperto",
   "No shade": "Niente ombra",
   "Always, in the Prealpi Giulie park; 1.5 m at most, with a muzzle carried.": "Sempre, nel parco delle Prealpi Giulie; al massimo 1,5 m, con la museruola al seguito.",
   "Lead and muzzle, one dog per cabin; €3 ticket for medium and large dogs.": "Guinzaglio e museruola, un cane per cabina; biglietto da 3 € per cani medi e grandi.",
@@ -24,9 +24,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bring water for your dog.": "Porta acqua per il cane.",
   "Rifugio Gilberti": "Rifugio Gilberti",
   "Where": "Dove",
-  "Note": "Nota",
   "At the top of the Canin cable car from Sella Nevea": "In cima alla funivia del Canin da Sella Nevea",
-  "Also reached on foot by CAI path 635": "Si raggiunge anche a piedi con il sentiero CAI 635",
   "Path CAI 635 and the park’s Bila Pec botanical path, with information panels on the alpine flora: from the Rifugio Gilberti (reached by the Canin cable car from Sella Nevea, or on foot by CAI path 635) along path 635 under the walls of Bila Pec; at the big rock wall left, climbing among large boulders and flowers, with steeper and easier stretches and a series of hairpins, to the Bila Pec saddle (2,006 m) facing the Foran dal Mus karst plateau. Back down the same path, keeping right on 635; at 1,830 m right across the floor of a debris-filled sinkhole, and in a few minutes back to the hut.": "Sentiero CAI 635 e sentiero botanico Bila Pec del parco, con pannelli informativi sulla flora alpina: dal Rifugio Gilberti (raggiungibile con la funivia del Canin da Sella Nevea, oppure a piedi per il sentiero CAI 635) lungo il sentiero 635 sotto le pareti del Bila Pec; alla grande parete rocciosa svolta a sinistra, salendo tra grandi massi e fiori, con tratti più ripidi e altri più facili e una serie di tornanti, fino alla sella del Bila Pec (2.006 m), di fronte all'altopiano carsico del Foran dal Mus. Ritorno per lo stesso sentiero, tenendo la destra sul 635; a 1.830 m svolta a destra attraversando il fondo di una dolina piena di detriti e in pochi minuti torni al rifugio.",
   "The basin below Monte Canin": "La conca sotto il Monte Canin"
 });

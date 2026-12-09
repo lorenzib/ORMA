@@ -10,7 +10,7 @@ Tools: `node scripts/trail-about-draft.js --todo | --facts out.json | --merge ba
 
 Write only what the walk's facts say (`desc`, `tips`, `dogNotes`, `hazards`,
 `shadePercent`, `heat`, `water`, `huts`, `startLabel`, `walkIn`,
-`trailNumbers`, `guidanceStart`). Never add a fact: no "free parking", no
+`trailNumbers`, `directions`). Never add a fact: no "free parking", no
 "busy at weekends", no opening hours, no bus line, unless it is written there.
 If a fact is not given, leave it out.
 
@@ -65,28 +65,53 @@ Add `start` when `startLabel` is long (over about 60 characters), opens with
 
 Leave `start` out when the label is already a short place name.
 
-## Signs (only when the facts name them)
+## Signs (only when the directions name them)
 
-`signs` is `{ "kind": "board" | "waymark" | "landmark", "text" }`. Add it only
-when the walk has no trail numbers (`trailNumbers` empty or "no number") and
-the facts name what to follow:
+Never invent a sign, and never say what one looks like: the facts name signs,
+they don't describe them. A sign appears in one of two places.
 
-- `board`: a named signed route ("Rundweg St. Magdalena", "Sentiero del Redio").
-- `waymark`: a painted mark ("Yellow-and-red marks", "Blue triangle").
-- `landmark`: what to keep to ("Keep the lake on your right", "Follow the stream down").
+**`signs`, at the top**, is `{ "kind": "signpost" | "waymark" | "board", "text" }`.
+Add it only when the walk has no `trailNumbers` and the named signs hold
+**from the very start** (a named loop whose boards begin at the car park).
+The text says in words what the thing is: "Signposts for Lac du Crachet",
+"Yellow-and-red painted marks", "Signs for the Heimatweg". It shows as a plain
+chip. Don't set `confirmed`: only a walker's photo or our own check does that.
 
-Never invent a sign. With nothing named, leave `signs` out: the page then says
-plainly that the signs aren't recorded yet.
+**`follow`, on a step**, is for signs that start partway: the step is
+`{ "text": "…", "follow": "Signposts for Monte Fubia – San Michele" }` and
+the page prints "From here, follow …" above that step.
 
-## Steps
+A landmark ("keep the lake on your right", "stay on the dirt road") is not a
+sign: put it in the step's sentence. With no sign named, write none: the page
+says plainly that the signs aren't recorded yet.
 
-Leave `steps` out. The page builds them from the walk's existing guidance.
-Write them only when asked for a particular walk.
+## Steps (when `stepsNeeded` is true)
+
+Write `steps` from `directions` only: a shortening of the walk's sourced
+directions, never new directions. Everything else in the facts (desc, tips)
+is for the summary and rows, not the steps.
+
+- 3–8 steps in walking order. Each is one turn or stretch: one or two short
+  sentences, at most about 200 characters (the build refuses over 260).
+- Don't repeat the start: step one of the card is already the start place.
+  Begin at the first move away from it.
+- Keep **every** turn in `directions.keyTurns`: every left and right, every
+  place it names, every "not the path to …". Dropping a turn is the worst
+  mistake; merge checks it.
+- Keep place names exactly as written (accents and all). Add no place, no
+  sign, no distance, no time and no "no …" / "not …" claim that the
+  directions don't make. Merge refuses a step naming a place the directions
+  don't name.
+- Keep cautions that are in the directions ("the stream may need crossing
+  after rain") in the step where they happen.
+- Plain verbs: "Take", "Cross", "Keep left", "Go down". No "ORMA", no
+  source names, no "according to".
+- When `stepsNeeded` is false, leave `steps` out.
 
 ## Italian
 
 Every sentence you write (summary, row titles and texts, start place, labels
-and lines, sign text) needs its Italian in the batch's `it` map:
+and lines, sign text, every step and every `follow`) needs its Italian in the batch's `it` map:
 `{ "English sentence": "Frase italiana" }`. Use natural Italian, the
 informal "tu", and the same words the site uses: "guinzaglio",
 "museruola", "ombra", "acqua", "rifugio", "ripido". Keep the names of places,
@@ -103,5 +128,7 @@ paths and signs as they are, except where the place has a usual Italian name.
 }
 ```
 
-Merge it with `node scripts/trail-about-draft.js --merge batch.json`. Then run
-the two commands it prints.
+Check it with `node scripts/trail-about-draft.js --merge batch.json --check`
+(nothing is written) and fix every problem it lists. Merge it with
+`--merge batch.json` (add `--replace` to redo a walk already written). Then
+run the two commands it prints.

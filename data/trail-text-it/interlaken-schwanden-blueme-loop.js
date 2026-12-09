@@ -21,6 +21,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Tschingelallmi and the pastures round Schwanden in summer.": "Al Tschingelallmi e sui pascoli intorno a Schwanden in estate.",
   "Busy at weekends: keep close by the fires and the tower.": "Affollato nei fine settimana: tienilo vicino ai fuochi e alla torre.",
   "About 63% of the loop.": "Circa il 63% dell’anello.",
-  "Blueme": "Blueme",
+  "Follow the Meiersmaadstrasse for a few metres, then turn left at the “Blueme” sign onto the forest road into the Cheerwald.": "Segui per pochi metri la Meiersmaadstrasse, poi al cartello «Blueme» svolta a sinistra sulla strada forestale nel Cheerwald.",
+  "Keep right on the old forest road along the shady slope.": "Tieni la destra sulla vecchia strada forestale lungo il versante ombreggiato.",
+  "A last climb of about 350 m brings you to the Blueme and its lookout tower.": "Un’ultima salita di circa 350 m porta al Blueme e alla sua torre panoramica.",
+  "Come back by the Schwändiblueme, Hinterport and the Tschingelallmi.": "Torna per la Schwändiblueme, Hinterport e la Tschingelallmi.",
+  "Follow the panoramic path back to the bus stop at Schwanden, Säge.": "Segui il sentiero panoramico fino alla fermata Schwanden, Säge.",
   "Meadows and farmhouses above Schwanden, below the limestone ridge": "Prati e case coloniche sopra Schwanden, sotto la cresta calcarea"
 });

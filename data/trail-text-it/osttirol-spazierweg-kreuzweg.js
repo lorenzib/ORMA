@@ -8,6 +8,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "the Rauterplatz in the centre of Matrei in Osttirol, the board’s start": "La Rauterplatz nel centro di Matrei in Osttirol, la partenza indicata dalla scheda ufficiale",
   "Farmhouses on a green meadow at Klaunz above Matrei in Osttirol, with forested slopes and a rocky peak in cloud behind": "Masi su un prato verde a Klaunz sopra Matrei in Osttirol, con pendii boscosi e una cima rocciosa tra le nuvole alle spalle",
   "Mostly open: village lanes and meadows at Klaunz, with a little woodland on the climb to the chapel.": "Per lo più aperto: stradine di paese e prati a Klaunz, con un po' di bosco nella salita alla cappella.",
+  "A short loop from the centre of Matrei in Osttirol up the Stations of the Cross to the old hamlet and chapel of Klaunz above the parish church.": "Un breve anello dal centro di Matrei in Osttirol su per la Via Crucis fino alla vecchia frazione e alla cappella di Klaunz sopra la parrocchiale.",
+  "On a lead": "Al guinzaglio",
+  "Keep close": "Tienilo vicino",
+  "Little shade": "Poca ombra",
+  "Places to eat": "Dove mangiare",
+  "Mostly village lanes: lead throughout, muzzle carried.": "Quasi tutto su stradine di paese: guinzaglio sempre, museruola al seguito.",
+  "Village lanes with some traffic, and the Felbertauern road bridge.": "Stradine di paese con un po’ di traffico e il ponte della strada del Felbertauern.",
+  "About a fifth of the walk.": "Circa un quinto della passeggiata.",
+  "Tauerncenter Stüberl, Gasthof Hinteregger and more.": "Tauerncenter Stüberl, Gasthof Hinteregger e altri.",
+  "Rauterplatz, Matrei in Osttirol": "Rauterplatz, Matrei in Osttirol",
+  "Where": "Dove",
+  "The centre of Matrei": "Il centro di Matrei",
   "From the Rauterplatz along the Tauernbach to the Boch chapel (St. Florian), up the Stations of the Cross to the Klaunz chapel, east on the wide path to the commune road, past the Hotel Goldried and under the Felbertauern road bridge back to the centre.": "Dalla Rauterplatz lungo il Tauernbach fino alla cappella Boch (St. Florian), su per la Via Crucis fino alla cappella Klaunz, verso est sul sentiero largo fino alla strada comunale, oltre l'Hotel Goldried e sotto il ponte della strada del Felbertauern di nuovo fino al centro.",
   "The hamlet of Klaunz above Matrei": "La frazione di Klaunz sopra Matrei"
 });

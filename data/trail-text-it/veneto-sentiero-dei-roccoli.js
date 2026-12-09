@@ -24,7 +24,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Chiesetta del Mucciòn": "Chiesetta del Mucciòn",
   "Where": "Dove",
   "The little church on the pass above Monte Magrè": "La chiesetta sul passo sopra Monte Magrè",
-  "Anello ecoturistico Piccole Dolomiti": "Anello ecoturistico Piccole Dolomiti",
+  "Take the dirt lane of Località Mucchione from the church.": "Dalla chiesetta prendi la stradina sterrata di Località Mucchione.",
+  "Take the Strada dei Rocoli track past the Ex Voto dell’Emigrante wayside shrine.": "Prendi la carrareccia della Strada dei Rocoli oltre il capitello dell’Ex Voto dell’Emigrante.",
+  "Keep on the Strada dei Rocoli along the ridge past the old Castellani Mondin fountain (1924) to the Capitello Cima wayside shrine.": "Resta sulla Strada dei Rocoli lungo il crinale oltre la vecchia fontana Castellani Mondin (1924) fino al Capitello Cima.",
+  "Step out to Località Cima, the saddle on the Agno–Leogra ridge, and back.": "Fai un breve tratto fino a Località Cima, la sella sul crinale Agno–Leogra, e ritorno.",
+  "Follow the Strada dei Rocoli round the loop signed Maronari Lungo, then walk back along the ridge the way you came to the church.": "Segui la Strada dei Rocoli per l’anello segnato Maronari Lungo, poi torna lungo il crinale per la stessa via fino alla chiesetta.",
+  "Signs for the Anello ecoturistico Piccole Dolomiti": "Indicazioni per l’Anello ecoturistico Piccole Dolomiti",
   "Drinking water": "Acqua potabile",
   "The Strada dei Rocoli in the wood on the ridge, on the walk": "La Strada dei Rocoli nel bosco sul crinale, lungo il percorso"
 });

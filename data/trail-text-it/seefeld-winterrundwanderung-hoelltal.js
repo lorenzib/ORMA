@@ -12,5 +12,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Reith bei Seefeld station on the Mittenwald railway, where the Tourismusverband Seefeld starts the walk.": "Parti dalla stazione di Reith bei Seefeld sulla ferrovia di Mittenwald, dove il Tourismusverband Seefeld fa partire l’escursione.",
   "Walk along the road to the next junction. Just before the railway underpass, cross the road and walk beside the tracks until the signed panorama path (Panoramaweg) branches off to the right. Follow it through the Hölltal and back down to Reith. In the village, join the old Roman road (Römerstraße), turn right across the village square, and walk on a little way back to the station.": "Segui la strada fino al primo incrocio. Subito prima del sottopassaggio ferroviario attraversa la strada e cammina lungo i binari finché a destra si stacca il sentiero panoramico segnalato (Panoramaweg). Seguilo attraverso l’Hölltal e di nuovo giù fino a Reith. In paese prendi l’antica strada romana (Römerstraße), gira a destra attraverso la piazza del paese e prosegui per un breve tratto fino alla stazione.",
   "Along the road from the station to the next junction; across it before the railway underpass and beside the tracks; right onto the signed Panoramaweg through the Hölltal; back into Reith on the Römerstraße; right across the village square to the station.": "Lungo la strada dalla stazione al primo incrocio; attraversamento prima del sottopassaggio ferroviario e lungo i binari; a destra sul Panoramaweg segnalato attraverso l’Hölltal; rientro a Reith sulla Römerstraße; a destra attraverso la piazza fino alla stazione.",
+  "A loop from Reith bei Seefeld station on the panorama path through the Hölltal and back through the village on the old Roman road. A groomed winter walk.": "Un anello dalla stazione di Reith bei Seefeld sul sentiero panoramico attraverso l’Hölltal e ritorno in paese sull’antica strada romana. Una passeggiata invernale battuta.",
+  "On a lead": "Al guinzaglio",
+  "Roads": "Strade",
+  "Some shade": "Un po’ d’ombra",
+  "In the village: a lead or a muzzle, by Tyrolean law.": "In paese: guinzaglio o museruola, per legge tirolese.",
+  "The L58 by the station, beside the railway, then streets in Reith: short lead.": "La L58 vicino alla stazione, lungo la ferrovia, poi le strade di Reith: guinzaglio corto.",
+  "Over half the walk.": "Più di metà della passeggiata.",
+  "Walk along the road to the next junction.": "Segui la strada fino al primo incrocio.",
+  "Just before the railway underpass, cross the road and walk beside the tracks.": "Subito prima del sottopassaggio ferroviario attraversa la strada e cammina lungo i binari.",
+  "Turn right where the panorama path branches off, and follow it through the Hölltal and back down to Reith.": "Gira a destra dove si stacca il sentiero panoramico, e seguilo attraverso l’Hölltal e di nuovo giù fino a Reith.",
+  "In the village, take the old Roman road (Römerstraße), turn right across the village square and walk on a little way back to the station.": "In paese prendi l’antica strada romana (Römerstraße), gira a destra attraverso la piazza del paese e prosegui per un breve tratto fino alla stazione.",
+  "Signs for the Panoramaweg": "Indicazioni per il Panoramaweg",
   "The Nikolauskapelle in Reith bei Seefeld, on the way back through the village": "La Nikolauskapelle a Reith bei Seefeld, sulla via del ritorno attraverso il paese"
 });

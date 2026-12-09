@@ -30,6 +30,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Keep your dog out of the current.": "Tieni il cane fuori dalla corrente.",
   "Bring all your dog needs.": "Porta tutta l’acqua che serve al cane.",
   "Above the larches: start early on hot days.": "Sopra i larici: nelle giornate calde parti presto.",
-  "Lac du Crachet": "Lac du Crachet",
+  "Signs for the Lac du Crachet": "Indicazioni per il Lac du Crachet",
+  "From the car park take the path on the right after the earth mound, signed Lac du Crachet.": "Dal parcheggio prendi il sentiero a destra dopo il cumulo di terra, indicato Lac du Crachet.",
+  "Higher up, in the forest, the path runs beside the Crachet torrent.": "Più su, nel bosco, il sentiero corre accanto al torrente del Crachet.",
+  "Near the shepherd’s hut take the path on the right along the stream up to the lake.": "Vicino alla capanna del pastore prendi il sentiero a destra lungo il ruscello fino al lago.",
+  "Come back the same way to La Chalp.": "Torna per la stessa via fino a La Chalp.",
   "The path beside the Crachet torrent below the lake": "Il sentiero lungo il torrente del Crachet sotto il lago"
 });

@@ -15,7 +15,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Along the Schlierach; right and steeply up to the Café Huberalm; zigzags to the Huberspitz; the access road, then the forest path to the Gindelalm; down to the Hennererhof and the reservoir; left down the Waxensteinweg; along the slopes back to Hausham.": "Lungo la Schlierach; a destra e ripido fino al Café Huberalm; a tornanti fino alla Huberspitz; la strada d’accesso, poi il sentiero nel bosco fino alla Gindelalm; giù fino allo Hennererhof e al bacino; a sinistra giù per il Waxensteinweg; lungo i pendii fino a Hausham.",
   "A loop from Hausham up over the Huberspitz to the Gindelalm pastures, and back past the Hennererhof above the Schliersee. An optional detour to the Gindelalmschneid adds a view. Listed from April to October.": "Un anello da Hausham sopra lo Huberspitz fino ai pascoli della Gindelalm, e ritorno passando dallo Hennererhof sopra lo Schliersee. Una deviazione facoltativa alla Gindelalmschneid aggiunge un panorama. Indicato da aprile a ottobre.",
   "On a lead": "Al guinzaglio",
-  "Village lanes": "Stradine di paese",
+  "Village lanes": "Stradine del paese",
   "Cattle grazing": "Bovini al pascolo",
   "Steep path": "Sentiero ripido",
   "Some shade": "Un po’ d’ombra",
@@ -26,5 +26,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Short but steep up to the Café Huberalm.": "Breve ma ripido fino al Café Huberalm.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Café Huberalm, the Huberspitz inn and the Hennererhof.": "Café Huberalm, la locanda dello Huberspitz e lo Hennererhof.",
+  "Walk upstream along the Schlierach until a path branches right to the Café Huberalm, and climb steeply to it.": "Risali la Schlierach finché un sentiero si stacca a destra verso il Café Huberalm, e sali ripido fino al caffè.",
+  "From there a narrow path climbs in zigzags to the Huberspitz and its inn.": "Da lì un sentiero stretto sale a tornanti fino alla Huberspitz e alla sua locanda.",
+  "Stay on the access road uphill; at its end a forest path carries on, gently up and down, to the Gindelalm pastures.": "Resta sulla strada d’accesso in salita; alla sua fine prosegue un sentiero nel bosco, in leggero saliscendi, fino ai pascoli della Gindelalm.",
+  "Go down to the Hennererhof inn and on down the valley to a small reservoir.": "Scendi alla locanda Hennererhof e giù per la valle fino a un piccolo bacino.",
+  "Take the Waxensteinweg down on the left, and walk back along the slopes above Schliersee and Hausham to the start.": "Prendi a sinistra il Waxensteinweg in discesa, e torna lungo i pendii sopra Schliersee e Hausham fino alla partenza.",
   "A gravel clearing at the edge of the forest near the Huberspitz, about 3.3 km into the walk": "Uno spiazzo di ghiaia al margine del bosco vicino alla Huberspitz, a circa 3,3 km dalla partenza"
 });

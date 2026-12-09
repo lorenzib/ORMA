@@ -12,5 +12,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the car park above the west end of the Reintaler See, Kramsach (the board names the east and west car parks), where Alpbachtal Tourismus starts the walk.": "Parti dal parcheggio sopra l’estremità ovest del Reintaler See, a Kramsach (l’ente turistico indica i parcheggi est e ovest), dove Alpbachtal Tourismus fa partire l’escursione.",
   "Walk down to the lake and follow the lakeside path signed “Seerundweg” all the way round the Reintaler See, keeping the water on your left, past the campsites, the bathing areas and the inns, and back to the car park.": "Scendi al lago e segui il sentiero lungo la riva segnalato “Seerundweg” tutto intorno al Reintaler See, con l’acqua alla tua sinistra, oltre i campeggi, le zone balneari e le locande, fino al parcheggio.",
   "Down to the lake; the signed Seerundweg round the Reintaler See; back up to the car park.": "Discesa al lago; il Seerundweg segnalato intorno al Reintaler See; risalita al parcheggio.",
+  "A flat walk all the way round the Reintaler See above Kramsach on the lakeside path, past campsites, bathing areas and inns. It is the board’s winter walk.": "Una passeggiata pianeggiante tutto intorno al Reintaler See sopra Kramsach, sul sentiero lungo la riva, oltre campeggi, zone balneari e locande. È la passeggiata invernale proposta dall’ente turistico.",
+  "On a lead": "Al guinzaglio",
+  "Not in the lake": "Non nel lago",
+  "Ice in winter": "Ghiaccio d’inverno",
+  "Some shade": "Un po’ d’ombra",
+  "The whole walk, around the bathing lake.": "Per tutta la passeggiata, intorno al lago balneabile.",
+  "Dogs are banned from the water, above all at the bathing areas.": "I cani non possono entrare in acqua, soprattutto nelle zone balneari.",
+  "Step on the ice only where signs say it is checked and open.": "Sali sul ghiaccio solo dove i cartelli dicono che è controllato e aperto.",
+  "About a third of the walk.": "Circa un terzo della passeggiata.",
+  "Signs for the Seerundweg": "Cartelli del Seerundweg",
+  "Walk down to the lake and follow the lakeside path signed “Seerundweg” round the Reintaler See, keeping the water on your left.": "Scendi al lago e segui il sentiero lungo la riva segnalato “Seerundweg” intorno al Reintaler See, con l’acqua alla tua sinistra.",
+  "Pass the campsites, the bathing areas and the inns.": "Passa oltre i campeggi, le zone balneari e le locande.",
+  "Walk back up to the car park.": "Risali al parcheggio.",
   "The Reintaler See from a jetty on the lake path": "Il Reintaler See da un pontile lungo il sentiero del lago"
 });
