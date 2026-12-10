@@ -366,6 +366,11 @@
     ['Reith bei Seefeld', 47.3010, 11.2010, 'Seefeld plateau – Reith', 'tyrol', 'innsbruck-land'],
     ['Baumkirchen', 47.3017, 11.5650, 'Hall-Wattens – Baumkirchen', 'tyrol', 'innsbruck-land'],
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
+    // Wilder Kaiser batch 1 (10 Dec 2026): the villages below the Wilder Kaiser (OSM place nodes).
+    ['Ellmau', 47.5131, 12.3005, 'Wilder Kaiser – Ellmau', 'tyrol', 'kufstein'],
+    ['Going am Wilden Kaiser', 47.5143, 12.3324, 'Wilder Kaiser – Going', 'tyrol', 'kitzbuehel'],
+    ['Scheffau am Wilden Kaiser', 47.5294, 12.2468, 'Wilder Kaiser – Scheffau', 'tyrol', 'kufstein'],
+    ['Söll', 47.5043, 12.1919, 'Wilder Kaiser – Söll', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
     // Ötztal (queue row 14, owner "Yes, queue Ötztal", 8 Dec 2026): village
