@@ -97,6 +97,30 @@
         `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
   }
+  // What moved here from the dog card (owner's Your dog layout A, 10 Dec
+  // 2026): the walk's written snow and ice lines, high ground, and today's
+  // sunset with the latest start, October to March.
+  function whenExtraHtml(t) {
+    const out = [];
+    const rows = t.about && Array.isArray(t.about.when) ? t.about.when : [];
+    rows.forEach(row => out.push(`<p><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</p>`));
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    const out_ = seasonWords && t.season && seasonWords.outOfSeason(t.season, month);
+    const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
+    if (!out_ && !rows.length && maxAlt >= 1800) {
+      out.push(`<p><b>${esc(tx('High ground'))}</b> ${esc(tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }))}</p>`);
+    }
+    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
+    if (daylight) {
+      const locale = isItalian() ? 'it-IT' : 'en-GB';
+      out.push(`<p><b>${esc(tx('Short days'))}</b> ${esc(tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
+        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
+        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
+      }))}</p>`);
+    }
+    return out.join('');
+  }
   // A sentence with its source as a quiet link: the text reads as text, the
   // link shows on hover, and the source and date sit in its title (4 Dec).
   function quietHtml(line, sources) {
@@ -756,18 +780,21 @@
     // cautions. A walk written for the layout (data/trail-about.json) shows
     // its summary and rows; any other walk shows its description and its
     // notes as plain text, no boxed "Good to know".
-    const descEl = $('matchDescription');
+    // Owner's Overview option B (10 Dec 2026): the summary opens the first
+    // tab, above the dog lines; Route details keeps the rows.
+    const descEl = $('td2OverviewSummary') || $('matchDescription');
+    if ($('td2OverviewSummary') && $('matchDescription')) $('matchDescription').hidden = true;
     const aboutRows = $('td2AboutRows');
     const tipsEl = $('td2GoodToKnow');
     if (t.about && (t.about.summary || (t.about.rows || []).length)) {
-      if (descEl) descEl.textContent = cardCopy(trailWords(t.about.summary || ''));
+      if (descEl) { descEl.textContent = cardCopy(trailWords(t.about.summary || '')); descEl.hidden = !descEl.textContent; }
       if (aboutRows && window.ORMAIcons) {
         aboutRows.innerHTML = (t.about.rows || []).map(row => `<li>${window.ORMAIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
           + `<span><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</span></li>`).join('');
         aboutRows.hidden = !aboutRows.children.length;
       }
     } else {
-      if (descEl && t.desc) descEl.textContent = cardCopy(readerWords(t.desc));
+      if (descEl && t.desc) { descEl.textContent = cardCopy(readerWords(t.desc)); descEl.hidden = false; }
       // The notes that used to sit in the "Good to know" box: the summer road
       // booking, parking rules, cows on the pastures (audit finding 1).
       if (tipsEl && t.tips && t.curated !== false) {
@@ -776,7 +803,7 @@
       }
     }
     const whenCard = $('td2WhenCard');
-    const whenHtml = whenToGoHtml(t);
+    const whenHtml = whenToGoHtml(t) + whenExtraHtml(t);
     if (whenCard && whenHtml) {
       $('td2WhenBody').innerHTML = whenHtml;
       whenCard.hidden = false;
@@ -853,6 +880,24 @@
     const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
     const rows = [];
     const caution = (title, sub, guideId, items, icon) => rows.push({ title, sub, guideId, items: items || [], icon: icon || null });
+    // Owner's Your dog layout A (10 Dec 2026): each fact in one place. A walk
+    // with an About card shows its written dog lines here (rule first, then
+    // what to act on); they were written from the same route facts as the
+    // computed rows, so those are left out. Season and daylight sit in "When
+    // to go"; ground and steepness in About, by the route.
+    const card = t.about && Array.isArray(t.about.dog) ? t.about.dog : null;
+    // Owner's Overview option B (10 Dec 2026): the same lines in walking
+    // order, each stretch with a place on the line showing its km, which
+    // also shows it on the map (trail-along-the-way.js).
+    const along = window.ORMAAlongTheWay;
+    if (card) {
+      const GUIDE = { livestock: 'livestock', water: 'water', heat: 'heat', shade: 'heat', drops: 'exposure', paws: 'paws', steepness: 'steepness' };
+      const ordered = along ? along.lines(t, card, { words: trailWords, num }) : card.map(row => ({ ...row, title: trailWords(row.title), text: trailWords(row.text) }));
+      ordered.forEach(row => rows.push({
+        title: row.title, sub: row.text, guideId: GUIDE[row.icon] || null, items: [], icon: row.icon, plain: !row.care,
+        ranges: row.ranges || null, kind: row.kind || null,
+      }));
+    }
     // An assessment may name its own guide, or none (`guide: null`) when no
     // guide fits, such as cold advice on a page whose guide is about heat.
     // Each row carries an ORMA icon for its topic (3 Dec trail page), in
@@ -864,6 +909,7 @@
       caution(item.title, item.detail, guide, item.items, icon === 'heat' && guide === null ? 'snow' : icon);
     };
 
+    if (!card) {
     addAssessment(trust ? trust.exposureAssessment(t) : (t.exposure
       ? { ok: false, title: tx('Exposure'), detail: tx('Narrow ledges or unprotected drop-offs occur on parts of the route.') }
       : null), 'exposure', 'drops');
@@ -877,45 +923,22 @@
     addAssessment(trust ? trust.waterAssessment(t) : (hasWater
       ? { ok: true, title: tx('Water'), detail: tx('A water source is mapped on this route. Bring a bowl.') }
       : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water', 'water');
-    // This month against the walk's season (trail-season-words.js): outside the
-    // board's months, snowy by the altitude estimate, or a month the ski runs on
-    // the line are likely open. The altitude line stays for the other months.
-    const seasonWords = window.DoloPawsTrailSeasonWords;
-    const month = new Date().getMonth() + 1;
-    if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
-      const words = seasonWords.describe(t.season);
-      const basis = t.season.recommended ? words.line : '';
-      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
-    } else if (maxAlt >= 1800) {
-      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
+    } else {
+      // Heat follows today's forecast, which the written lines cannot know.
+      addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat', 'heat');
     }
-    // Short days (daylight.js): sunset today and the latest start that still
-    // finishes in daylight, October to March.
-    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
-    if (daylight) {
-      const locale = isItalian() ? 'it-IT' : 'en-GB';
-      caution(tx('Short days'), tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
-        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
-        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
-      }), null);
-    }
+    // Season, high ground and short days are in "When to go" (whenExtraHtml).
     // Seasonal risks to dogs that apply this month (data/dog-seasons.json),
     // each with the months and where they come from.
-    if (seasonWords && t.season && (t.season.dogSeasons || []).length) {
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    if (!card && seasonWords && t.season && (t.season.dogSeasons || []).length) {
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
         caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
-    // A shady walk in midwinter: where the sun never reaches, the path stays
-    // icy and a short-coated dog gets cold.
-    const sunTag = seasonWords && seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, month) : null;
-    if (sunTag && sunTag.kind === 'shady') {
-      const sun = seasonWords.winterSunLine(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString()));
-      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude', null, 'snow');
-    }
-
     if (!rows.length) {
       box.innerHTML = '<p class="safety-clear">' + tx('No additional route cautions are highlighted. Continue to check live weather and local signs.') + '</p>';
       return;
@@ -936,14 +959,18 @@
       const icons = window.ORMAIcons;
       if (!icons) return '';
       if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
-      return icons.print(r.icon, { mark: 'care' });
+      return icons.print(r.icon, r.plain ? undefined : { mark: 'care' });
     };
     const rowMarkup = r => `
-      <div class="safety-row is-caution"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
-        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${tx('Caution')}</span></span>
-        <span class="safety-row-copy"><b>${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
+      <div class="safety-row ${r.plain ? 'is-note' : 'is-caution'}"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
+        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${r.plain ? '' : tx('Caution')}</span></span>
+        <span class="safety-row-copy"><b>${r.ranges && along ? `<button type="button" class="tp-km" data-stretch="${esc(r.kind || '')}" data-ranges="${esc(JSON.stringify(r.ranges))}" aria-label="${esc(tx('Show on the map'))}: km ${esc(along.kmWords(r.ranges, num))}">km ${esc(along.kmWords(r.ranges, num))}</button> ` : ''}${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');
+    // With a km on any line the card reads as the walk, start to end.
+    const placed = rows.some(r => r.ranges);
+    if ($('td2SafetyKickDog')) $('td2SafetyKickDog').hidden = placed;
+    if ($('td2SafetyKickAlong')) $('td2SafetyKickAlong').hidden = !placed;
     // A repaint drops the guide links trail-recommendation.js added; it adds
     // them again on the same event, and only to rows that lack one.
   }

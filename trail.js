@@ -999,6 +999,62 @@ function setupElevationProfile(map, t){
   });
 }
 
+// Owner's Overview option B (10 Dec 2026): where the walk gets tricky for a
+// dog, on the map as on the home page's "How a walk fits your dog" map: the
+// steepest stretch, the lanes and streets, the high point
+// (trail-along-the-way.js). A km on an Overview line shows its stretch here.
+let pendingStretch = null;
+let showStretch = null;
+function addAlongTheWayMarks(map, t, beforeId){
+  const along = window.ORMAAlongTheWay;
+  if(!along || !Array.isArray(t.path) || t.path.length < 2) return;
+  const marks = along.marks(t, num);
+  const lines = (pieces) => ({ type:'FeatureCollection', features:pieces.map(p => ({ type:'Feature', properties:{}, geometry:{ type:'LineString', coordinates:p.map(([lat, lng]) => [lng, lat]) } })) });
+  const before = map.getLayer(beforeId) ? beforeId : undefined;
+  map.addSource('along-roads', { type:'geojson', data:lines(marks.roads) });
+  map.addLayer({ id:'along-roads-line', type:'line', source:'along-roads', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#B8842F', 'line-width':5, 'line-opacity':0.9 } }, before);
+  map.addSource('along-steep', { type:'geojson', data:lines(marks.steep) });
+  map.addLayer({ id:'along-steep-line', type:'line', source:'along-steep', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#9C3A25', 'line-width':6 } }, before);
+  map.addSource('along-focus', { type:'geojson', data:lines([]) });
+  map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
+  const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  marks.points.forEach(p => {
+    const el = document.createElement('div');
+    el.className = 'along-mark along-mark--' + p.kind;
+    el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
+    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+  });
+  showStretch = ranges => {
+    const pieces = along.pieces(t, ranges);
+    if(!pieces.length) return;
+    map.getSource('along-focus').setData(lines(pieces));
+    const bounds = new maplibregl.LngLatBounds();
+    pieces.forEach(p => p.forEach(([lat, lng]) => bounds.extend([lng, lat])));
+    map.fitBounds(bounds, { padding:80, maxZoom:16, duration:600 });
+    const box = document.getElementById('trailMapBox');
+    if(box && box.getBoundingClientRect && (box.getBoundingClientRect().top < 0 || box.getBoundingClientRect().bottom > window.innerHeight)){
+      box.scrollIntoView({ behavior:'smooth', block:'center' });
+    }
+  };
+  if(pendingStretch){ showStretch(pendingStretch); pendingStretch = null; }
+}
+document.addEventListener('click', event => {
+  const button = event.target.closest && event.target.closest('.tp-km[data-ranges]');
+  if(!button) return;
+  event.preventDefault();
+  event.stopPropagation();
+  let ranges = [];
+  try { ranges = JSON.parse(button.getAttribute('data-ranges')) || []; } catch(e) { return; }
+  if(showStretch) return showStretch(ranges);
+  // A phone loads the map on request: load it, then show the stretch.
+  pendingStretch = ranges;
+  const load = document.getElementById('mobileMapLoadBtn');
+  if(load && !load.hidden) load.click();
+});
+
 function makeIconEl(iconKey, bgColor){
   if(window.DoloPawsIcons) return window.DoloPawsIcons.createMarkerElement(iconKey, { color: bgColor });
   const fallback = document.createElement('div');
@@ -2138,17 +2194,22 @@ function renderTrail(t){
       [routeReturn.VIEWS.ONE_WAY, routeLabel('trail.routeView.oneWay', 'One way')],
       [routeReturn.VIEWS.OUT_AND_BACK, routeLabel('trail.routeView.outAndBack', 'There and back')],
     ];
-    const note = document.createElement('span');
-    note.className = 'td2-route-switch-note';
+    // Owner's option A (10 Dec 2026): the switch is its own white card above
+    // the figures, a question in plain words, so it no longer reads as part
+    // of the figures box. No note under it (owner, 10 Dec 2026).
+    const card = document.createElement('div');
+    card.className = 'td2-route-card';
+    const question = document.createElement('span');
+    question.className = 'td2-route-card-q';
+    question.id = 'routeViewQuestion';
+    question.textContent = routeLabel('trail.routeView.question', 'How will you walk it?');
+    wrap.setAttribute('aria-labelledby', question.id);
     const paint = () => {
       wrap.querySelectorAll('button').forEach(button => {
         const on = button.dataset.routeView === routeReturn.view(t);
         button.classList.toggle('is-on', on);
         button.setAttribute('aria-pressed', String(on));
       });
-      note.textContent = routeReturn.view(t) === routeReturn.VIEWS.OUT_AND_BACK
-        ? routeLabel('trail.routeView.noteBack', 'Walking back the same way')
-        : routeLabel('trail.routeView.noteOneWay', 'Ends away from the start');
     };
     views.forEach(([value, label]) => {
       const button = document.createElement('button');
@@ -2158,7 +2219,8 @@ function renderTrail(t){
       button.addEventListener('click', () => { routeReturn.setView(value, t); paint(); });
       wrap.appendChild(button);
     });
-    wrap.appendChild(note);
+    card.appendChild(question);
+    card.appendChild(wrap);
     paint();
     // The hero lays its parts out by grid area, so the switch and the strip
     // share the facts area inside one block rather than the switch landing in
@@ -2166,7 +2228,7 @@ function renderTrail(t){
     const block = document.createElement('div');
     block.className = 'td2-facts-block';
     factsEl.parentNode.insertBefore(block, factsEl);
-    block.appendChild(wrap);
+    block.appendChild(card);
     block.appendChild(factsEl);
   }
 
@@ -2940,9 +3002,14 @@ function renderTrail(t){
         // via trail-blueprint.js.
         const bounds = new maplibregl.LngLatBounds();
         t.path.concat(accessLine || []).forEach(([lat, lng]) => bounds.extend([lng, lat]));
-        map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
+        // The buttons along the map's bottom edge (directions, report a
+        // hazard, map style) cover about 170 px on a phone: the first view
+        // keeps the walk above them, not hidden behind them (10 Dec 2026).
+        const narrowMap = map.getContainer().clientWidth < 600;
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: 180, left: 40 } : 60, maxZoom: 17 });
 
         setupElevationProfile(map, t);
+        addAlongTheWayMarks(map, t, firstLabelId);
 
         // NOTE: curated rifugi/water emoji markers used to be placed here
         // from the trail's km data, removed: they duplicated the real OSM
