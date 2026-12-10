@@ -248,6 +248,31 @@ describe('The Bavarian Alps are Germany, and take no Tyrolean trail with them', 
   });
 });
 
+describe('The Apennines are central Italy, and take no Alpine or Ligurian trail with them', () => {
+  const regions = loadRegions();
+  test.each([
+    ['Castelluccio di Norcia', 42.8288, 13.2077, 'Monti Sibillini – Norcia'],
+    ['Campo Imperatore', 42.4430, 13.5587, 'Campo Imperatore'],
+    ['Prati di Tivo', 42.4998, 13.5596, 'Gran Sasso – Prati di Tivo'],
+    ['Caramanico Terme', 42.1564, 14.0032, 'Majella – Caramanico'],
+    ['Pescasseroli', 41.8084, 13.7893, 'Alto Sangro'],
+    ['Lagdei', 44.4120, 10.0095, 'Appennino Parmense'],
+    ['Camaldoli', 43.7940, 11.8204, 'Casentino'],
+    ['Abbadia San Salvatore', 42.8810, 11.6724, 'Monte Amiata'],
+  ])('%s is labelled in its own area, in Italy', (name, lat, lng, valley) => {
+    const n = regions.nearestLocality(lat, lng);
+    expect(n.valley).toBe(valley);
+    expect(n.region).toBe('apennines');
+    expect(regions.countryForRegion(n.region)).toBe('IT');
+  });
+  test.each([
+    ['Portofino', 44.3036, 9.2097],
+    ['Varazze', 44.3600, 8.5770],
+  ])('%s stays out of the Apennines', (name, lat, lng) => {
+    expect(regions.nearestLocality(lat, lng).region).not.toBe('apennines');
+  });
+});
+
 describe('Provence & Côte d’Azur is its own French region, and the Alpine valleys stay French Alps', () => {
   const regions = loadRegions();
   test.each([

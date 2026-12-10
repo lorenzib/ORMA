@@ -15,6 +15,7 @@ const { applyRoadSeasons } = require('./road-seasons');
 const { applyDogSeasons } = require('./dog-seasons');
 const { applyStartAccessPaths } = require('./start-access-paths');
 const { applyTrailAbout } = require('./trail-about');
+const { applyRoadStretches } = require('./road-stretches');
 const { normaliseRouteRef, applyRouteNumberEvidence } = require('./route-number-evidence');
 // The same slug the static page generator names its files after, from the same
 // function and the same trail list, so trails/<slug>.html and
@@ -109,7 +110,8 @@ function loadTrails() {
   const dogSeasons = JSON.parse(fs.readFileSync(path.join(root, 'data', 'dog-seasons.json'), 'utf8'));
   const access = JSON.parse(fs.readFileSync(path.join(root, 'data', 'start-access-paths.json'), 'utf8'));
   const about = JSON.parse(fs.readFileSync(path.join(root, 'data', 'trail-about.json'), 'utf8'));
-  const withOverrides = applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about);
+  const roadStretches = JSON.parse(fs.readFileSync(path.join(root, 'data', 'road-stretches.json'), 'utf8'));
+  const withOverrides = applyRoadStretches(applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about), roadStretches);
   // Last, as load-production-trails does: the regional and detail files fed the
   // dynamic page and the cards the importer's name ("Itinerario \"Raststeinweg\"")
   // while the static page printed the published one.

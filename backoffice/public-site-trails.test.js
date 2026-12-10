@@ -673,11 +673,14 @@ describe('the existing-site verification boundary',()=>{
     // (the year-round Pian de le Femene loop, the Monte Pezza loop above
     // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
     // Visentin).
-    // Then 894 and 892 with the first walks of the new Provence & Côte
+    // Then 876 and 874 with two summer mountain walks off the Kühtai road
+    // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
+    // by Marlstein and the Feldringalm).
+    // Then 896 and 894 with the first walks of the new Provence & Côte
     // d’Azur region, from the regional nature parks of the Verdon,
     // Mont-Ventoux, Sainte-Baume and Préalpes d’Azur.
-    expect(catalogue).toHaveLength(894);
-    expect(currentSiteTrails(catalogue)).toHaveLength(892);
+    expect(catalogue).toHaveLength(896);
+    expect(currentSiteTrails(catalogue)).toHaveLength(894);
   });
 
   test('requires the artwork the public trail page needs',()=>{
