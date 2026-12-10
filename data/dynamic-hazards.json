@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-10T08:25:28.964Z",
+  "generatedAt": "2026-12-10T11:18:28.215Z",
   "hazards": [
     {
       "id": "avalanche-aineva:avalanche-3:it-23-ao-06",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-09T23:00:00Z",
       "expiresAt": "2026-12-10T23:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-blanchard-lago-blu"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel"
@@ -120,7 +120,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -154,7 +154,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -179,7 +179,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -212,7 +212,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle"
@@ -239,7 +239,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -306,7 +306,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -361,7 +361,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -400,7 +400,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -521,7 +521,7 @@
       "effectiveAt": "2026-12-10T05:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -588,7 +588,7 @@
       "effectiveAt": "2026-12-10T05:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T11:18:28.215Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
