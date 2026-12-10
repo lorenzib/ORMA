@@ -14,18 +14,18 @@ describe('paw protection question-led guide', () => {
   });
 
   test('leads with the selected question-led concept and Safety Library return CTA', () => {
-    expect(document.querySelector('h1').textContent.trim()).toBe('Paw protection for mountain trails');
+    expect(document.querySelector('h1').textContent.trim()).toBe('Paw protection');
     expect(document.title).toBe('Paw protection for mountain trails | ORMA');
-    expect(document.querySelector('.section-page-subtitle').textContent).toMatch(/main surface/i);
+    expect(document.querySelector('.section-page-subtitle').textContent).toMatch(/check the ground/i);
     const returnLink = document.querySelector('.safety-back-link');
     expect(returnLink.getAttribute('href')).toBe('../safety-guide.html');
     expect(returnLink.textContent.trim()).toBe('← Dog safety');
-    expect(document.querySelector('.safety-topic').textContent.trim()).toBe('Dog safety / Terrain & paws');
+    expect(document.querySelector('.guide-crumb__here').textContent.trim()).toBe('Paws');
   });
 
   test('uses the Safety Library card image behind the compact page header', () => {
     const image = document.querySelector('.paw2-hero.safety-photo-header .safety-photo-header__image');
-    expect(image.getAttribute('src')).toContain('safety-library/paw-protection-forest-dog-v4.jpg');
+    expect(image.getAttribute('src')).toContain('safety-library/paw-protection-legs-v1.jpg');
     expect(image.getAttribute('alt')).toBe('');
     expect(html).not.toContain('class="paw2-hero-image"');
     // The section is named by the page and the lit Dog safety link, not

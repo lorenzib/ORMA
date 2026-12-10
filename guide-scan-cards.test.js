@@ -35,6 +35,7 @@ describe('scan-first safety guide layouts', () => {
     expect(document.querySelector('.guide-quick.guide-quick--side')).not.toBeNull();
     expect(document.querySelectorAll('.guide-quick li')).toHaveLength(3);
     expect(document.querySelector('a[href="dogs-on-cable-cars.html"]')).not.toBeNull();
+    expect(document.querySelector('h1').textContent).toBe('Dogs at rifugi');
     expect(document.title).toBe('Dogs at rifugi: taking your dog to a mountain hut | ORMA');
     expect(document.body.textContent).toContain('Last reviewed 25 August 2026');
   });
