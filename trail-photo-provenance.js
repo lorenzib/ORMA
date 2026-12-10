@@ -31,18 +31,25 @@
   // NOT_A_PHOTOGRAPH in backoffice/workflows/build-publication-staging.js.
   const ILLUSTRATION_TYPES=['ai-illustration','orma-illustration'];
   function isIllustration(trail){return ILLUSTRATION_TYPES.includes(String(trail?.imageSourceType||''));}
+  // A walk with no photograph is published with its ORMA route map as the
+  // picture (owner, 10 Dec 2026). Unlike an illustration it keeps its seal.
+  const ROUTE_MAP_TYPE='orma-route-map';
+  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  // The picture is not a real photo: the page and cards say "Photo wanted",
+  // and the walk stays off the home page and collections until one arrives.
+  function needsPhoto(trail){return isRouteMap(trail)||isIllustration(trail);}
 
   // ORMA's own caption for the picture is the trail's words, so an Italian
   // reader gets it in Italian (data/trail-text-it); a source's own credit
   // ("Title, author, licence") stays as written. The static page generator
   // passes its own translator, since it runs without i18n.js.
-  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration'];
+  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration','orma-route-map'];
   function heroCredit(trail,words=trailWords){
     const own=CAPTIONED.includes(String(trail?.imageSourceType||''));
     const say=text=>own&&typeof text==='string'?words(text.trim()):text;
-    if(isIllustration(trail)){
+    if(needsPhoto(trail)){
       const credit=normalizeCredit({text:say(typeof trail.imageCredit==='string'?trail.imageCredit:trail?.imageCredit?.text),bare:true});
-      return credit?{...credit,url:'',isIllustration:true}:null;
+      return credit?{...credit,url:'',isIllustration:isIllustration(trail),notAPhoto:true}:null;
     }
     const raw=trail?.imageCredit;
     const credit=typeof raw==='string'?say(raw):(raw&&typeof raw==='object'?{...raw,text:say(raw.text)}:raw);
@@ -90,5 +97,5 @@
 
   function photoAlt(photo){return clean(trailWords(photo?.alt),500)||clean(photo?.caption,500)||tx('Trail photograph');}
 
-  return {clean,normalizeCredit,heroCredit,isIllustration,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
+  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,needsPhoto,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
 });

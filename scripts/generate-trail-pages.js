@@ -800,7 +800,7 @@ function photoCreditHtml(t){
   // Creator and licence stay, as the licence asks.
   const quiet=(href,text,rel)=>`<a class="q-src" href="${escapeHtml(href)}" rel="${rel}">${escapeHtml(text)}</a>`;
   let content=credit.url?quiet(credit.url,credit.label,'noopener nofollow'):escapeHtml(credit.label);
-  if(t.imageCreator&&t.imageLicence&&!credit.isIllustration){
+  if(t.imageCreator&&t.imageLicence&&!credit.notAPhoto){
     const creator=credit.url?quiet(credit.url,t.imageCreator,'noopener nofollow'):escapeHtml(t.imageCreator);
     const licence=t.imageLicenceUrl?quiet(t.imageLicenceUrl,t.imageLicence,'license noopener'):escapeHtml(t.imageLicence);
     content=`${L('Photo:')} ${creator} <span aria-hidden="true">·</span> ${licence}`;
@@ -1299,7 +1299,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261210-1">
+<link rel="stylesheet" href="${up}styles.css?v=20261210-2">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
