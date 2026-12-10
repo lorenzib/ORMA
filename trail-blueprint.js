@@ -368,7 +368,7 @@
     };
     grid.innerHTML = picks.map(o => `
       <a class="tcard tcard--small near-card" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(o.id) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}`}" data-near-id="${esc(o.id)}">
-        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}><span class="tcard__verdict near-verdict" hidden></span></span>
+        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}>${o.imageIcon && window.DoloPawsTrailVisual && window.DoloPawsTrailVisual.photoWanted ? window.DoloPawsTrailVisual.photoWanted(o) : ''}<span class="tcard__verdict near-verdict" hidden></span></span>
         <span class="tcard__body">
           <span class="tcard__name">${esc(trailDisplayName(o))}${nearTick(o)}</span>
           <span class="tcard__meta">${esc(nearMeta(o))}</span>
@@ -432,7 +432,7 @@
     // Breadcrumb: "← Trails · {region} · {valley}"
     const crumb = $('tdBreadcrumb');
     if (crumb && /^browse-trails\.html(?:[?#]|$)/.test(crumb.getAttribute('href') || '')) {
-      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : t.region === 'apennines' ? tx('Apennines') : tx('Dolomites');
+      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'provence' ? tx('Provence & Côte d’Azur') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : t.region === 'apennines' ? tx('Apennines') : tx('Dolomites');
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 

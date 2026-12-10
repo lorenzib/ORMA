@@ -1072,12 +1072,6 @@
       ],
       "highPoint": 1637
     },
-    "fassa-campitello-pian": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1742
-    },
     "fassa-ciajeole-malga-roncac": {
       "regions": [
         "IT-32-TN-09",
@@ -1139,18 +1133,6 @@
         "IT-32-TN-16"
       ],
       "highPoint": 1540
-    },
-    "fassa-penia-ega-te-cuna": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1540
-    },
-    "fassa-pozza-pra-repe": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1575
     },
     "fassa-prato-di-sorte": {
       "regions": [
@@ -3056,12 +3038,6 @@
       ],
       "highPoint": 1299
     },
-    "osttirol-thurn-friedensweg": {
-      "regions": [
-        "AT-07-28"
-      ],
-      "highPoint": 1317
-    },
     "osttirol-tristachersee-runde": {
       "regions": [
         "AT-07-29",
@@ -3711,13 +3687,6 @@
         "DE-BY-42"
       ],
       "highPoint": 1335
-    },
-    "tegernsee-riederstein": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-42"
-      ],
-      "highPoint": 1197
     },
     "tenna-anello-del-colle": {
       "regions": [
