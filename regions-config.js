@@ -369,6 +369,8 @@
     // centres from the OSM place nodes.
     ['Sölden', 46.9686, 11.0076, 'Ötztal – Sölden', 'tyrol', 'imst'],
     ['Obergurgl', 46.8705, 11.0272, 'Ötztal – Obergurgl', 'tyrol', 'imst'],
+    // Ötztal batch 2 (10 Dec 2026): the Kühtai road above Oetz (OSM place node).
+    ['Ochsengarten', 47.2285, 10.9355, 'Ötztal – Ochsengarten (Kühtai road)', 'tyrol', 'imst'],
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],

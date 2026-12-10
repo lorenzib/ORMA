@@ -1799,6 +1799,12 @@
       ],
       "highPoint": 1995
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "regions": [
+        "AT-07-09"
+      ],
+      "highPoint": 2025
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "regions": [
         "AT-07-21"
@@ -1810,6 +1816,13 @@
         "AT-07-22"
       ],
       "highPoint": 1913
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 2209
     },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T23:00:38.257Z",
+  "generatedAt": "2026-12-10T10:30:15.315Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
@@ -827,8 +827,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 62,
-      "trails": "data/regions/tyrol-trails.js?v=4c521573fcf8",
+      "trailCount": 64,
+      "trails": "data/regions/tyrol-trails.js?v=4c0d420da0d8",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -891,7 +891,9 @@
         "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9",
         "oetztal-stallwiesalm-winter": "data/trail-details/oetztal-stallwiesalm-winter.js?v=f10565499bb4",
         "oetztal-schoenwieshuette-obergurgl": "data/trail-details/oetztal-schoenwieshuette-obergurgl.js?v=19ebb9524538",
-        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161"
+        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161",
+        "oetztal-zwoelferkoepfl-issbruecke": "data/trail-details/oetztal-zwoelferkoepfl-issbruecke.js?v=b7c9db941cf8",
+        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1788,6 +1790,8 @@
     "oetztal-stallwiesalm-winter": "tyrol",
     "oetztal-schoenwieshuette-obergurgl": "tyrol",
     "oetztal-kleblealm-soelden": "tyrol",
+    "oetztal-zwoelferkoepfl-issbruecke": "tyrol",
+    "oetztal-sattele-runde-ochsengarten": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2729,6 +2733,8 @@
     "oetztal-stallwiesalm-winter": "stallwiesalm-winter-walk-soelden",
     "oetztal-schoenwieshuette-obergurgl": "schoenwieshuette-obergurgl",
     "oetztal-kleblealm-soelden": "kleblealm-soelden",
+    "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
+    "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3599,6 +3605,8 @@
     "stallwiesalm-winter-walk-soelden": "oetztal-stallwiesalm-winter",
     "schoenwieshuette-obergurgl": "oetztal-schoenwieshuette-obergurgl",
     "kleblealm-soelden": "oetztal-kleblealm-soelden",
+    "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
+    "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
