@@ -654,8 +654,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 862 and 860 with a Piedmont walk on a CAI waymarked path: the
     // old mule track from Sant’Ambrogio di Torino to the Sacra di San
     // Michele.
-    expect(catalogue).toHaveLength(862);
-    expect(currentSiteTrails(catalogue)).toHaveLength(860);
+    // Then 865 and 863 with three walks in the mountains south of Belluno
+    // (the year-round Pian de le Femene loop, the Monte Pezza loop above
+    // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
+    // Visentin).
+    expect(catalogue).toHaveLength(865);
+    expect(currentSiteTrails(catalogue)).toHaveLength(863);
   });
 
   test('requires the artwork the public trail page needs',()=>{

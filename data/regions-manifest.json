@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:33:16.937Z",
+  "generatedAt": "2026-12-08T22:28:01.458Z",
   "regions": {
     "dolomites": {
-      "trailCount": 481,
-      "trails": "data/regions/dolomites-trails.js?v=ee1b10376d69",
+      "trailCount": 484,
+      "trails": "data/regions/dolomites-trails.js?v=03f62c50533b",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -486,6 +486,9 @@
         "val-corpassa-cai-555-rifugio-vazzoler": "data/trail-details/val-corpassa-cai-555-rifugio-vazzoler.js?v=426357ceb0b9",
         "pecol-cai-556-rifugio-coldai": "data/trail-details/pecol-cai-556-rifugio-coldai.js?v=a9968acbcd6b",
         "misurina-cai-115-rifugio-fonda-savio": "data/trail-details/misurina-cai-115-rifugio-fonda-savio.js?v=d3048ebc5f7c",
+        "dmo-belluno-pian-de-le-femene": "data/trail-details/dmo-belluno-pian-de-le-femene.js?v=e69143418b30",
+        "dmo-belluno-anello-monte-pezza": "data/trail-details/dmo-belluno-anello-monte-pezza.js?v=40a136d6af10",
+        "dmo-belluno-sentiero-delle-creste": "data/trail-details/dmo-belluno-sentiero-delle-creste.js?v=23dbc7a04daa",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1466,6 +1469,9 @@
     "val-corpassa-cai-555-rifugio-vazzoler": "dolomites",
     "pecol-cai-556-rifugio-coldai": "dolomites",
     "misurina-cai-115-rifugio-fonda-savio": "dolomites",
+    "dmo-belluno-pian-de-le-femene": "dolomites",
+    "dmo-belluno-anello-monte-pezza": "dolomites",
+    "dmo-belluno-sentiero-delle-creste": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2711,6 +2717,9 @@
     "valtellina-alpe-federia": "alpe-federia-val-federia-livigno",
     "valtellina-troi-da-li-tea": "troi-da-li-tea-livigno",
     "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": "sacra-di-san-michele-sant-ambrogio-mulattiera",
+    "dmo-belluno-pian-de-le-femene": "anello-di-pian-de-le-femene",
+    "dmo-belluno-anello-monte-pezza": "anello-del-monte-pezza",
+    "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3575,6 +3584,9 @@
     "alpe-federia-val-federia-livigno": "valtellina-alpe-federia",
     "troi-da-li-tea-livigno": "valtellina-troi-da-li-tea",
     "sacra-di-san-michele-sant-ambrogio-mulattiera": "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele",
+    "anello-di-pian-de-le-femene": "dmo-belluno-pian-de-le-femene",
+    "anello-del-monte-pezza": "dmo-belluno-anello-monte-pezza",
+    "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
