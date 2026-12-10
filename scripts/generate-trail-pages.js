@@ -1608,7 +1608,7 @@ function updateBrowseIndex(entries) {
       (r) =>
         `<p style="font-weight:700;color:var(--ink);break-inside:avoid;">${escapeHtml(REGION_LABEL[r])}</p>\n` +
         byRegion[r]
-          .map((e) => `<a href="trail.html?id=${encodeURIComponent(e.slug || e.id)}" style="display:block;color:inherit;">${escapeHtml(e.name)}</a>`)
+          .map((e) => `<a href="trails/${encodeURIComponent(e.slug || e.id)}.html" style="display:block;color:inherit;">${escapeHtml(e.name)}</a>`)
           .join('\n')
     )
     .join('\n');

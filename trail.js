@@ -781,6 +781,7 @@ function nearbyWalkMatch(trail){
 }
 
 function nearbyWalkHref(id){
+  if(window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref) return window.DoloPawsRegionalData.trailHref(id);
   const slug = window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor
     ? window.DoloPawsRegionalData.slugFor(id) : id;
   return `trail.html?id=${encodeURIComponent(slug)}`;

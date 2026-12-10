@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T11:41:52.433Z",
+  "generatedAt": "2026-12-10T13:27:33.254Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
@@ -3629,5 +3629,19 @@
     "geotrail-bula-pufels-bulla-osm-11814834": "osm-11814834",
     "geotrail-bulla": "osm-11814834",
     "archeo": "osm-12953352"
-  }
+  },
+  "noPage": [
+    "cadini",
+    "fassa-moena-soraga-acqua",
+    "fassa-val-freida",
+    "osm-12165590",
+    "osm-12182936",
+    "osm-13337921",
+    "osm-14058632",
+    "osm-14381788",
+    "osm-7548489",
+    "weissensee-nordic-2-urschitz",
+    "weissensee-nordic-8-naggler-alm",
+    "weissensee-techendorf-tschabitscher-kreuzwirt"
+  ]
 }

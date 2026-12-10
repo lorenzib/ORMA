@@ -25,7 +25,7 @@ const { normaliseRouteRef, applyRouteNumberEvidence } = require('./route-number-
 // the audits and, last, the name overrides as the production loader does, so a
 // dynamic page names a trail the way its static page does; the slugs still come
 // from one list. A test asserts every published slug equals its page filename.
-const { assignSlugs } = require('./trail-adapter');
+const { assignSlugs, buildCanonicalCatalog } = require('./trail-adapter');
 const { loadProductionTrails } = require('./load-production-trails');
 const { loadSlugOverrides, applyTrailNameOverrides, allRetiredSlugs, validateSlugOverrides } = require('./trail-slug-overrides');
 
@@ -249,6 +249,10 @@ const manifest = {
   // a URL must keep resolving forever.
   trailSlug: {},
   slugToId: {},
+  // Walks in the catalogue with no page of their own (not published: a draft,
+  // a held walk). Every other walk's link is its page, trails/<slug>.html;
+  // these keep trail.html?id=<slug> (regional-trails-loader.js trailHref).
+  noPage: [],
 };
 
 {
@@ -265,6 +269,9 @@ const manifest = {
     // An id is also accepted as a slug, so resolution needs no special case.
     if (!manifest.slugToId[slug]) manifest.slugToId[slug] = trail.id;
   });
+  const published = new Set(buildCanonicalCatalog(canonical, { slugOverrides: overrides }).records
+    .filter(record => record.lifecycle === 'published').map(record => record.id));
+  manifest.noPage = Object.keys(manifest.trailSlug).filter(id => !published.has(id)).sort();
   // A retired slug keeps answering. The loader resolves any key through
   // slugToId, so an address somebody shared or Google indexed before a rename
   // still reaches the trail -- without claiming a slug that is somebody's live

@@ -278,7 +278,7 @@
   function trailHref(t) {
     return window.DoloPawsDiscoveryState
       ? window.DoloPawsDiscoveryState.trailHref(t.id, canonicalBrowseState())
-      : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
+      : (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(t.id) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id))));
   }
   function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
   // "26 km from Alassio" when the search names a town and the walk was found
