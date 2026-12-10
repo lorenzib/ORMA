@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-piano-audi-case-picat",
+  "distanceKm": 4.7,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 870
+    },
+    {
+      "km": 0.1,
+      "elev": 868
+    },
+    {
+      "km": 0.4,
+      "elev": 893
+    },
+    {
+      "km": 0.7,
+      "elev": 896
+    },
+    {
+      "km": 1.1,
+      "elev": 934
+    },
+    {
+      "km": 1.4,
+      "elev": 937
+    },
+    {
+      "km": 1.8,
+      "elev": 975
+    },
+    {
+      "km": 2.1,
+      "elev": 953
+    },
+    {
+      "km": 2.5,
+      "elev": 943
+    },
+    {
+      "km": 2.8,
+      "elev": 969
+    },
+    {
+      "km": 2.9,
+      "elev": 979
+    },
+    {
+      "km": 3.2,
+      "elev": 942
+    },
+    {
+      "km": 3.5,
+      "elev": 927
+    },
+    {
+      "km": 3.9,
+      "elev": 903
+    },
+    {
+      "km": 4.3,
+      "elev": 892
+    },
+    {
+      "km": 4.6,
+      "elev": 882
+    },
+    {
+      "km": 4.7,
+      "elev": 870
+    }
+  ]
+}

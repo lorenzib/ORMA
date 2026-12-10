@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fael-rifugio-sec-marisa-consigliere",
+  "distanceKm": 6.3,
+  "ascentM": 762,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 339
+    },
+    {
+      "km": 0.5,
+      "elev": 390
+    },
+    {
+      "km": 1,
+      "elev": 472
+    },
+    {
+      "km": 1.4,
+      "elev": 624
+    },
+    {
+      "km": 1.9,
+      "elev": 758
+    },
+    {
+      "km": 2.4,
+      "elev": 873
+    },
+    {
+      "km": 2.9,
+      "elev": 1015
+    },
+    {
+      "km": 3.2,
+      "elev": 1098
+    },
+    {
+      "km": 3.3,
+      "elev": 1071
+    },
+    {
+      "km": 3.8,
+      "elev": 923
+    },
+    {
+      "km": 4.2,
+      "elev": 809
+    },
+    {
+      "km": 4.7,
+      "elev": 659
+    },
+    {
+      "km": 5.2,
+      "elev": 527
+    },
+    {
+      "km": 5.7,
+      "elev": 411
+    },
+    {
+      "km": 6.2,
+      "elev": 354
+    },
+    {
+      "km": 6.3,
+      "elev": 339
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-canfinello-la-loccia",
+  "distanceKm": 6.2,
+  "ascentM": 739,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 762
+    },
+    {
+      "km": 0.5,
+      "elev": 848
+    },
+    {
+      "km": 1,
+      "elev": 962
+    },
+    {
+      "km": 1.4,
+      "elev": 1125
+    },
+    {
+      "km": 1.9,
+      "elev": 1254
+    },
+    {
+      "km": 2.4,
+      "elev": 1364
+    },
+    {
+      "km": 2.9,
+      "elev": 1464
+    },
+    {
+      "km": 3.2,
+      "elev": 1503
+    },
+    {
+      "km": 3.7,
+      "elev": 1387
+    },
+    {
+      "km": 4.2,
+      "elev": 1297
+    },
+    {
+      "km": 4.7,
+      "elev": 1177
+    },
+    {
+      "km": 5.1,
+      "elev": 1009
+    },
+    {
+      "km": 5.6,
+      "elev": 873
+    },
+    {
+      "km": 6.1,
+      "elev": 787
+    },
+    {
+      "km": 6.2,
+      "elev": 762
+    }
+  ]
+}

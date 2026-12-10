@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-l-outre-pont-lyveroulaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 286,
+    "highestPointM": 971,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.702391,
+    "lng": 7.198384,
+    "label": "L'Outre-Pont, Villeneuve, where waymarked path 14 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lyveroulaz from L'Outre-Pont": "Da L'Outre-Pont a Lyveroulaz",
+    "L'Outre-Pont, Villeneuve, where waymarked path 14 starts": "L'Outre-Pont, Villeneuve, dove parte il sentiero 14",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

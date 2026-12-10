@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baita-remondaccia-campecc",
+  "distanceKm": 4.2,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1835
+    },
+    {
+      "km": 0.3,
+      "elev": 1870
+    },
+    {
+      "km": 0.7,
+      "elev": 1877
+    },
+    {
+      "km": 1,
+      "elev": 1863
+    },
+    {
+      "km": 1.3,
+      "elev": 1857
+    },
+    {
+      "km": 1.6,
+      "elev": 1815
+    },
+    {
+      "km": 1.9,
+      "elev": 1844
+    },
+    {
+      "km": 2.2,
+      "elev": 1835
+    },
+    {
+      "km": 2.5,
+      "elev": 1815
+    },
+    {
+      "km": 2.8,
+      "elev": 1838
+    },
+    {
+      "km": 3.1,
+      "elev": 1844
+    },
+    {
+      "km": 3.4,
+      "elev": 1898
+    },
+    {
+      "km": 3.8,
+      "elev": 1873
+    },
+    {
+      "km": 4.1,
+      "elev": 1836
+    },
+    {
+      "km": 4.2,
+      "elev": 1835
+    }
+  ]
+}

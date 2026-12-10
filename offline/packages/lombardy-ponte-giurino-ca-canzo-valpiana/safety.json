@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-giurino-ca-canzo-valpiana",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.9,
+    "ascentM": 627,
+    "highestPointM": 1004,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.797733,
+    "lng": 9.557029,
+    "label": "Ponte Giurino, Berbenno, where CAI path 572 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 35% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cà Canzo - Valpiana from Ponte Giurino": "Dal Ponte Giurino a Cà Canzo - Valpiana",
+    "Ponte Giurino, Berbenno, where CAI path 572 starts": "Ponte Giurino, Berbenno, dove parte il sentiero CAI 572",
+    "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 35% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 35% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

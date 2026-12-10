@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
+  "distanceKm": 5.8,
+  "ascentM": 202,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1547
+    },
+    {
+      "km": 0.5,
+      "elev": 1553
+    },
+    {
+      "km": 0.9,
+      "elev": 1558
+    },
+    {
+      "km": 1.3,
+      "elev": 1536
+    },
+    {
+      "km": 1.8,
+      "elev": 1529
+    },
+    {
+      "km": 2.2,
+      "elev": 1493
+    },
+    {
+      "km": 2.6,
+      "elev": 1466
+    },
+    {
+      "km": 2.9,
+      "elev": 1394
+    },
+    {
+      "km": 3,
+      "elev": 1434
+    },
+    {
+      "km": 3.4,
+      "elev": 1504
+    },
+    {
+      "km": 3.9,
+      "elev": 1533
+    },
+    {
+      "km": 4.3,
+      "elev": 1548
+    },
+    {
+      "km": 4.8,
+      "elev": 1554
+    },
+    {
+      "km": 5.2,
+      "elev": 1556
+    },
+    {
+      "km": 5.6,
+      "elev": 1547
+    },
+    {
+      "km": 5.8,
+      "elev": 1547
+    }
+  ]
+}

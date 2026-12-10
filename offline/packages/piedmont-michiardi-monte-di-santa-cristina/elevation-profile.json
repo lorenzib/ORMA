@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-michiardi-monte-di-santa-cristina",
+  "distanceKm": 5.5,
+  "ascentM": 568,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 746
+    },
+    {
+      "km": 0.4,
+      "elev": 734
+    },
+    {
+      "km": 0.8,
+      "elev": 724
+    },
+    {
+      "km": 1.2,
+      "elev": 824
+    },
+    {
+      "km": 1.7,
+      "elev": 953
+    },
+    {
+      "km": 2.1,
+      "elev": 1083
+    },
+    {
+      "km": 2.5,
+      "elev": 1230
+    },
+    {
+      "km": 2.7,
+      "elev": 1288
+    },
+    {
+      "km": 2.8,
+      "elev": 1272
+    },
+    {
+      "km": 3.2,
+      "elev": 1132
+    },
+    {
+      "km": 3.7,
+      "elev": 982
+    },
+    {
+      "km": 4.1,
+      "elev": 870
+    },
+    {
+      "km": 4.5,
+      "elev": 733
+    },
+    {
+      "km": 4.9,
+      "elev": 730
+    },
+    {
+      "km": 5.3,
+      "elev": 742
+    },
+    {
+      "km": 5.5,
+      "elev": 746
+    }
+  ]
+}

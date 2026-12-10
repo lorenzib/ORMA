@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-soi-di-dentro-alpe-ielbi",
+  "distanceKm": 3.9,
+  "ascentM": 565,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1004
+    },
+    {
+      "km": 0.3,
+      "elev": 1104
+    },
+    {
+      "km": 0.6,
+      "elev": 1175
+    },
+    {
+      "km": 0.9,
+      "elev": 1281
+    },
+    {
+      "km": 1.2,
+      "elev": 1412
+    },
+    {
+      "km": 1.5,
+      "elev": 1516
+    },
+    {
+      "km": 1.8,
+      "elev": 1519
+    },
+    {
+      "km": 1.9,
+      "elev": 1572
+    },
+    {
+      "km": 2,
+      "elev": 1551
+    },
+    {
+      "km": 2.3,
+      "elev": 1527
+    },
+    {
+      "km": 2.6,
+      "elev": 1435
+    },
+    {
+      "km": 2.9,
+      "elev": 1318
+    },
+    {
+      "km": 3.2,
+      "elev": 1201
+    },
+    {
+      "km": 3.5,
+      "elev": 1125
+    },
+    {
+      "km": 3.8,
+      "elev": 1035
+    },
+    {
+      "km": 3.9,
+      "elev": 1004
+    }
+  ]
+}

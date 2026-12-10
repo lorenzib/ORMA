@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-carenno-pertus",
+  "distanceKm": 11.5,
+  "ascentM": 615,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 636
+    },
+    {
+      "km": 0.6,
+      "elev": 623
+    },
+    {
+      "km": 0.9,
+      "elev": 646
+    },
+    {
+      "km": 1.7,
+      "elev": 811
+    },
+    {
+      "km": 2.6,
+      "elev": 947
+    },
+    {
+      "km": 3.5,
+      "elev": 1040
+    },
+    {
+      "km": 4.4,
+      "elev": 1094
+    },
+    {
+      "km": 5.2,
+      "elev": 1160
+    },
+    {
+      "km": 5.5,
+      "elev": 1174
+    },
+    {
+      "km": 6,
+      "elev": 1173
+    },
+    {
+      "km": 6.8,
+      "elev": 1129
+    },
+    {
+      "km": 7.7,
+      "elev": 1046
+    },
+    {
+      "km": 8.6,
+      "elev": 982
+    },
+    {
+      "km": 9.4,
+      "elev": 858
+    },
+    {
+      "km": 10.3,
+      "elev": 673
+    },
+    {
+      "km": 11.2,
+      "elev": 636
+    },
+    {
+      "km": 11.5,
+      "elev": 636
+    }
+  ]
+}

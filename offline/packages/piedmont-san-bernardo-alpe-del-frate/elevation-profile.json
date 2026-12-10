@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-bernardo-alpe-del-frate",
+  "distanceKm": 3.9,
+  "ascentM": 119,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 866
+    },
+    {
+      "km": 0.3,
+      "elev": 889
+    },
+    {
+      "km": 0.6,
+      "elev": 885
+    },
+    {
+      "km": 0.9,
+      "elev": 870
+    },
+    {
+      "km": 1.2,
+      "elev": 875
+    },
+    {
+      "km": 1.3,
+      "elev": 865
+    },
+    {
+      "km": 1.5,
+      "elev": 877
+    },
+    {
+      "km": 1.8,
+      "elev": 896
+    },
+    {
+      "km": 2.1,
+      "elev": 895
+    },
+    {
+      "km": 2.2,
+      "elev": 902
+    },
+    {
+      "km": 2.3,
+      "elev": 878
+    },
+    {
+      "km": 2.6,
+      "elev": 867
+    },
+    {
+      "km": 2.9,
+      "elev": 877
+    },
+    {
+      "km": 3.2,
+      "elev": 889
+    },
+    {
+      "km": 3.5,
+      "elev": 896
+    },
+    {
+      "km": 3.8,
+      "elev": 873
+    },
+    {
+      "km": 3.9,
+      "elev": 866
+    }
+  ]
+}
