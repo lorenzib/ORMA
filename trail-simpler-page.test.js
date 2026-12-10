@@ -9,7 +9,7 @@ const path = require('path');
 const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('the simpler trail page', () => {
-  const html = read('trail.html');
+  const html = require('./test-support/trail-page-source')();
   const trail = read('trail.js');
   const blueprint = read('trail-blueprint.js');
   const recommendation = read('trail-recommendation.js');

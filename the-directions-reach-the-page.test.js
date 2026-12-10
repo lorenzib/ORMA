@@ -249,16 +249,16 @@ describe('the page and the app describe the route the same way',()=>{
 describe('the published pages carry what the record established',()=>{
   const slugs=JSON.parse(read('data/regions-manifest.json')).trailSlug;
   const trails=loadProductionTrails(ROOT);
-  // A one-page pilot walk is the app page; trail-blueprint.js draws its directions.
-  const pilot=new Set(JSON.parse(read('data/one-page-pilot.json')).slugs);
+  // A walk's address serves the app page, which draws the directions with
+  // trail-blueprint.js and carries the generated words below until it does.
+  const summaryPage=require('./test-support/trail-summary-page');
 
   test('every published trail with directions shows them on its page',()=>{
     const missing=[];
     for(const trail of trails){
-      if(pilot.has(slugs[trail.id]))continue;
-      const file=path.join(ROOT,'trails',`${slugs[trail.id]}.html`);
-      if(!fs.existsSync(file))continue;
-      const html=fs.readFileSync(file,'utf8');
+      const slug=slugs[trail.id];
+      if(!slug||!fs.existsSync(path.join(ROOT,'trails',`${slug}.html`)))continue;
+      const html=summaryPage(slug);
       const shows=html.includes('How to follow this route')||html.includes('Your walk, step by step');
       if(hasDirections(trail)!==shows)missing.push(`${trail.id}: record ${
         hasDirections(trail)?'has':'has no'} directions, page ${shows?'shows':'does not show'} them`);

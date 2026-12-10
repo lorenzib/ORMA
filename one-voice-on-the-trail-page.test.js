@@ -79,7 +79,7 @@ describe('the card speaks to a walker, not about the pipeline',()=>{
 });
 
 describe('one voice inside the About card',()=>{
-  const css=read('trail.html');
+  const css=require('./test-support/trail-page-source')();
   const declaration=selector=>{
     const found=css.match(new RegExp(`${selector}\\{([^}]*)\\}`));
     expect(found).not.toBeNull();

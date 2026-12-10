@@ -29,10 +29,12 @@ const BACKOFFICE_SOURCE_PAGES = new Set([
 for(const file of htmlFiles){
   if(BACKOFFICE_SOURCE_PAGES.has(path.relative(root, file))) continue;
   const html = fs.readFileSync(file, 'utf8');
-  // A page with <base href> (the one-page trail pilot) resolves its relative
-  // links against that folder, as the browser does.
+  // A page with <base href> (every walk's page) resolves its relative links
+  // against that folder, as the browser does; "/" is the site root.
   const baseHref = (html.match(/<base\s+href=["']([^"']+)["']/i) || [])[1];
-  const from = baseHref ? path.resolve(path.dirname(file), baseHref) : path.dirname(file);
+  const from = !baseHref ? path.dirname(file)
+    : baseHref.startsWith('/') ? path.join(root, baseHref.slice(1))
+    : path.resolve(path.dirname(file), baseHref);
   for(const match of html.matchAll(/(?:href|src)=["']([^"']+)["']/g)){
     const raw = match[1];
     if(/^(?:https?:|mailto:|tel:|data:|#|javascript:|\/)/i.test(raw) || /[{}]/.test(raw)) continue;
