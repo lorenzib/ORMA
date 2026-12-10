@@ -1,0 +1,224 @@
+{
+ "publisher": "Tourismusverband Raurisertal",
+ "slug": "tourismusverband-raurisertal",
+ "funnel": {
+  "tours": 14,
+  "outOfScope": 0,
+  "size": 6,
+  "noFigures": 0,
+  "grade": 1,
+  "duplicate": 0,
+  "lineRefused": 4,
+  "lineRefusedBy": {
+   "line and board line differ": 3,
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 1,
+  "worthReading": 2
+ },
+ "rows": [
+  {
+   "id": "1508121",
+   "title": "Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm n. 20",
+   "url": "https://www.outdooractive.com/it/r/1508121",
+   "step": "drawn",
+   "why": "",
+   "km": 6.6,
+   "up": 621,
+   "time": "1:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.698513931256478,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 29,
+   "t2": 5030,
+   "t3": 0
+  },
+  {
+   "id": "1532832",
+   "title": "Rauris: Rauriser Urwald n. 30",
+   "url": "https://www.outdooractive.com/it/r/1532832",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 92% of the line is within 25 m of the guide",
+   "km": 5.1,
+   "up": 225,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9384920634920635,
+    "lc": 0.9208333333333333,
+    "km": 5.049770132207419,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "1496013",
+   "title": "Rauris: Kolm Saigurn - Niedersachsenhaus no. 111",
+   "url": "https://www.outdooractive.com/it/r/1496013",
+   "step": "size",
+   "why": "4.0 km / 870 m published"
+  },
+  {
+   "id": "1532072",
+   "title": "Rauris: Kolm Saigurn - Fraganter Scharte - Herzog Ernst Peak No. 119",
+   "url": "https://www.outdooractive.com/it/r/1532072",
+   "step": "size",
+   "why": "6.7 km / 1293 m published"
+  },
+  {
+   "id": "1532076",
+   "title": "Rauris: Hohe Sonnblick no. 122",
+   "url": "https://www.outdooractive.com/it/r/1532076",
+   "step": "size",
+   "why": "13.1 km / 1500 m published"
+  },
+  {
+   "id": "1560388",
+   "title": "Rauris: sentiero d'alpeggio Nr. 31",
+   "url": "https://www.outdooractive.com/it/r/1560388",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 90% of the line is within 25 m of the guide",
+   "km": 3,
+   "up": 190,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9320113314447592,
+    "lc": 0.8976109215017065,
+    "km": 2.9417668146235156,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "16539032",
+   "title": "Rauris: Long-distance hiking trail Fraganter Scharte - Niedere Scharte - ...",
+   "url": "https://www.outdooractive.com/it/r/16539032",
+   "step": "size",
+   "why": "16.8 km / 1759 m published"
+  },
+  {
+   "id": "1560374",
+   "title": "Rauris: High route Kolm Saigurn-Bucheben no. 24",
+   "url": "https://www.outdooractive.com/it/r/1560374",
+   "step": "size",
+   "why": "15.6 km / 518 m published"
+  },
+  {
+   "id": "1542569",
+   "title": "Rauris: Kolm Saigurn - Bockhartscharte - Silberpfennig No. 121",
+   "url": "https://www.outdooractive.com/it/r/1542569",
+   "step": "size",
+   "why": "6.3 km / 1050 m published"
+  },
+  {
+   "id": "1487155",
+   "title": "Rauris: percorso esperienza Tauerngold n. 119",
+   "url": "https://www.outdooractive.com/it/r/1487155",
+   "step": "line",
+   "why": "only 85% of the guide is within 25 m of the line; only 85% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 600 m, first at km 2.30",
+   "km": 2.7,
+   "up": 597,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8531746031746031,
+    "lc": 0.8488745980707395,
+    "km": 2.926942801047921,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "809409014",
+   "title": "Rauris: Small circular trail Krumltal car park - Lechnerhäusl",
+   "url": "https://www.outdooractive.com/it/r/809409014",
+   "step": "drawn",
+   "why": "",
+   "km": 3.8,
+   "up": 159,
+   "time": "0:40",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.8460754201075322,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.24 (95 m), km 2.6 (95 m)",
+    "winter path"
+   ],
+   "boardFold": "km 1.24 (95 m), km 2.6 (95 m)",
+   "lanes": 42,
+   "mainRoad": 0,
+   "shade": 49,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "20825726",
+   "title": "Rauris: Kolm Saigurn n. 64",
+   "url": "https://www.outdooractive.com/it/r/20825726",
+   "step": "held",
+   "why": "7810 m on tertiary or bigger roads",
+   "km": 12,
+   "up": 429,
+   "time": "1:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.963819095477387,
+    "lc": 0.9600363306085377,
+    "km": 11.940196820076501,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.66 (95 m), km 6.28 (95 m)",
+    "snowshoes",
+    "winter path"
+   ],
+   "boardFold": "km 5.66 (95 m), km 6.28 (95 m)",
+   "lanes": 30,
+   "mainRoad": 7810,
+   "shade": 51,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "16538843",
+   "title": "Rauris: Miners' Path Bodenhaus - Kolm Saigurn No. 29",
+   "url": "https://www.outdooractive.com/it/r/16538843",
+   "step": "line",
+   "why": "only 95% of the line is within 25 m of the guide",
+   "km": 9,
+   "up": 334,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.953757225433526,
+    "lc": 0.9481397970687712,
+    "km": 9.09920135561375,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "1501720",
+   "title": "Rauris: Tauerngold circular hiking trail - Glacier Trail No. 32",
+   "url": "https://www.outdooractive.com/it/r/1501720",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 5,
+   "up": 323,
+   "time": "2:30",
+   "oneWay": false
+  }
+ ]
+}

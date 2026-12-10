@@ -138,11 +138,17 @@
    "title": "Escursioni invernali sul Sentiero di Francesco",
    "url": "https://www.outdooractive.com/it/r/804413237",
    "step": "line",
-   "why": "oa804413237 is not drawable: no OSM path within 50 m of the guide at km 1.46.",
+   "why": "only 91% of the guide is within 25 m of the line; only 86% of the line is within 25 m of the guide; the line is 3.80 km against 3.4 km published (12% apart); no OSM path within 50 m of the guide for about 800 m, first at",
    "km": 3.4,
    "up": 76,
    "time": "0:30",
    "oneWay": true,
+   "verdict": {
+    "gc": 0.9127272727272727,
+    "lc": 0.8552278820375335,
+    "km": 3.796162490720777,
+    "keep": false
+   },
    "kind": "no OSM path under the board line"
   },
   {

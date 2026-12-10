@@ -1,0 +1,224 @@
+{
+ "publisher": "Wengen Tourismus",
+ "slug": "wengen-tourismus",
+ "funnel": {
+  "tours": 10,
+  "outOfScope": 0,
+  "size": 3,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 0,
+  "lineRefusedBy": {},
+  "heldByRoadsOrGrade": 3,
+  "worthReading": 4
+ },
+ "rows": [
+  {
+   "id": "28003557",
+   "title": "“Royal Walk” Männlichen - Männlichen summit No. 47",
+   "url": "https://www.outdooractive.com/it/r/28003557",
+   "step": "drawn",
+   "why": "",
+   "km": 2,
+   "up": 125,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.9434496524378824,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 29,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 40,
+   "t3": 0
+  },
+  {
+   "id": "23431972",
+   "title": "Lieselotteweg Männlichen - Holenstein No. 30",
+   "url": "https://www.outdooractive.com/it/r/23431972",
+   "step": "drawn",
+   "why": "",
+   "km": 7.4,
+   "up": 610,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.434826853959966,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 15,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34078707",
+   "title": "Männlichen - Männlichen summit «Royal Walk» (No. 60)",
+   "url": "https://www.outdooractive.com/it/r/34078707",
+   "step": "size",
+   "why": "0.9 km / 122 m published"
+  },
+  {
+   "id": "60278584",
+   "title": "Wengen – Hunneflue 35 min.",
+   "url": "https://www.outdooractive.com/it/r/60278584",
+   "step": "held",
+   "why": "98% on lanes",
+   "km": 3.2,
+   "up": 67,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.0815589810012387,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 98,
+   "mainRoad": 0,
+   "shade": 24,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60280867",
+   "title": "Wengen – Leiterhorn 60min",
+   "url": "https://www.outdooractive.com/it/r/60280867",
+   "step": "drawn",
+   "why": "",
+   "km": 2.6,
+   "up": 248,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.576475914466651,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "variant"
+   ],
+   "lanes": 9,
+   "mainRoad": 0,
+   "shade": 31,
+   "t2": 840,
+   "t3": 0
+  },
+  {
+   "id": "60282584",
+   "title": "Wengen – Steinewald 90 min (percorso)",
+   "url": "https://www.outdooractive.com/it/r/60282584",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 142,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.96,
+    "lc": 0.9630681818181818,
+    "km": 3.803581448524462,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.95 (133 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 0.95 (133 m)",
+   "lanes": 49,
+   "mainRoad": 0,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60278085",
+   "title": "Wengen – Allmend 45 Min.",
+   "url": "https://www.outdooractive.com/it/r/60278085",
+   "step": "held",
+   "why": "97% on lanes",
+   "km": 4.2,
+   "up": 222,
+   "time": "0:46",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.111332459611576,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 97,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60281154",
+   "title": "Wengen – Mendelssohn Memorial 20 min",
+   "url": "https://www.outdooractive.com/it/r/60281154",
+   "step": "size",
+   "why": "0.9 km / 80 m published"
+  },
+  {
+   "id": "60281364",
+   "title": "Wengen – Mönchblick 30min.",
+   "url": "https://www.outdooractive.com/it/r/60281364",
+   "step": "size",
+   "why": "1.4 km / 7 m published"
+  },
+  {
+   "id": "60282259",
+   "title": "Wengen – Stäublisegg 30 min (percorso)",
+   "url": "https://www.outdooractive.com/it/r/60282259",
+   "step": "held",
+   "why": "87% on lanes",
+   "km": 1.7,
+   "up": 58,
+   "time": "0:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.6901555107174218,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 87,
+   "mainRoad": 0,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}

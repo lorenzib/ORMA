@@ -1,0 +1,1607 @@
+{
+ "publisher": "Tourismusverband WILDER KAISER",
+ "slug": "tourismusverband-wilder-kaiser",
+ "funnel": {
+  "tours": 90,
+  "outOfScope": 0,
+  "size": 27,
+  "noFigures": 0,
+  "grade": 1,
+  "duplicate": 0,
+  "lineRefused": 22,
+  "lineRefusedBy": {
+   "a fold the board line does not have": 1,
+   "no OSM path under the board line": 11,
+   "line and board line differ": 4,
+   "OSM paths do not connect": 5,
+   "length differs from the published km": 1
+  },
+  "heldByRoadsOrGrade": 19,
+  "worthReading": 21
+ },
+ "rows": [
+  {
+   "id": "30805340",
+   "title": "Percorso Asten",
+   "url": "https://www.outdooractive.com/it/r/30805340",
+   "step": "drawn",
+   "why": "",
+   "km": 8.9,
+   "up": 560,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.856000033084367,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: 24% walked twice",
+    "lift"
+   ],
+   "boardFold": "24% walked twice",
+   "lanes": 14,
+   "mainRoad": 0,
+   "shade": 42,
+   "t2": 50,
+   "t3": 0
+  },
+  {
+   "id": "35843916",
+   "title": "Sentiero invernale Hollenauer Kreuz",
+   "url": "https://www.outdooractive.com/it/r/35843916",
+   "step": "held",
+   "why": "86% on lanes",
+   "km": 10.7,
+   "up": 360,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.684942774505847,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 86,
+   "mainRoad": 0,
+   "shade": 4,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "1386631",
+   "title": "Way of St. James",
+   "url": "https://www.outdooractive.com/it/r/1386631",
+   "step": "size",
+   "why": "25.6 km / 600 m published"
+  },
+  {
+   "id": "113138605",
+   "title": "Percorso Kneipp-Rehbach",
+   "url": "https://www.outdooractive.com/it/r/113138605",
+   "step": "held",
+   "why": "940 m on tertiary or bigger roads",
+   "km": 7.1,
+   "up": 330,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.027923171841168,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: 19% walked twice",
+    "lift"
+   ],
+   "boardFold": "19% walked twice",
+   "lanes": 21,
+   "mainRoad": 940,
+   "shade": 59,
+   "t2": 1500,
+   "t3": 0
+  },
+  {
+   "id": "12967067",
+   "title": "Dal lago Hintersteiner alla malga Waller",
+   "url": "https://www.outdooractive.com/it/r/12967067",
+   "step": "drawn",
+   "why": "",
+   "km": 9.3,
+   "up": 360,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.29912632079343,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.03 (857 m)",
+    "variant"
+   ],
+   "boardFold": "km 3.03 (857 m)",
+   "lanes": 8,
+   "mainRoad": 40,
+   "shade": 68,
+   "t2": 1100,
+   "t3": 0
+  },
+  {
+   "id": "17313695",
+   "title": "Parco giochi naturale Rehbachklamm",
+   "url": "https://www.outdooractive.com/it/r/17313695",
+   "step": "held",
+   "why": "1080 m on tertiary or bigger roads",
+   "km": 3.5,
+   "up": 130,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.417967226408252,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 14,
+   "mainRoad": 1080,
+   "shade": 50,
+   "t2": 580,
+   "t3": 0
+  },
+  {
+   "id": "12966933",
+   "title": "Gruttenhütten Runde",
+   "url": "https://www.outdooractive.com/it/r/12966933",
+   "step": "size",
+   "why": "15.7 km / 870 m published"
+  },
+  {
+   "id": "16809996",
+   "title": "Crossing Scheffauer summit via Widauersteig trail",
+   "url": "https://www.outdooractive.com/it/r/16809996",
+   "step": "size",
+   "why": "13.1 km / 1400 m published"
+  },
+  {
+   "id": "112912847",
+   "title": "Treffauer & Tuxeck summit tour",
+   "url": "https://www.outdooractive.com/it/r/112912847",
+   "step": "size",
+   "why": "11.1 km / 1440 m published"
+  },
+  {
+   "id": "113138607",
+   "title": "Percorso panoramico Brandstadl-Hartkaiser",
+   "url": "https://www.outdooractive.com/it/r/113138607",
+   "step": "line",
+   "why": "the line goes out and comes straight back 3 times mid-walk, at km 3.27 (143 m), km 3.56 (264 m), km 3.82 (101 m)",
+   "km": 6.3,
+   "up": 170,
+   "time": "1:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9880749574105622,
+    "lc": 0.9840764331210191,
+    "km": 6.662961520151815,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "12966710",
+   "title": "Giro invernale Kaiserblick",
+   "url": "https://www.outdooractive.com/it/r/12966710",
+   "step": "held",
+   "why": "84% on lanes",
+   "km": 8.8,
+   "up": 210,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.771655113025396,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 84,
+   "mainRoad": 110,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "12967009",
+   "title": "Crystal-clear streams - a winter circuit along the Mittersbach stream",
+   "url": "https://www.outdooractive.com/it/r/12967009",
+   "step": "held",
+   "why": "60% on lanes",
+   "km": 4.2,
+   "up": 160,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.144989850105072,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 60,
+   "mainRoad": 290,
+   "shade": 32,
+   "t2": 180,
+   "t3": 0
+  },
+  {
+   "id": "113138606",
+   "title": "Dalla KaiserWelt a Hexenwasser",
+   "url": "https://www.outdooractive.com/it/r/113138606",
+   "step": "drawn",
+   "why": "",
+   "km": 11,
+   "up": 350,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.942498600567609,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 4,
+   "mainRoad": 0,
+   "shade": 25,
+   "t2": 50,
+   "t3": 0
+  },
+  {
+   "id": "12967154",
+   "title": "Percorso Sonnseit (n. 14)",
+   "url": "https://www.outdooractive.com/it/r/12967154",
+   "step": "drawn",
+   "why": "",
+   "km": 13.5,
+   "up": 530,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.468272692951313,
+    "keep": true
+   },
+   "flags": [
+    "closed"
+   ],
+   "lanes": 25,
+   "mainRoad": 0,
+   "shade": 43,
+   "t2": 340,
+   "t3": 0
+  },
+  {
+   "id": "113138594",
+   "title": "Percorso ad anello del lago Hintersteiner See",
+   "url": "https://www.outdooractive.com/it/r/113138594",
+   "step": "drawn",
+   "why": "",
+   "km": 5.3,
+   "up": 130,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.251362905546524,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 50,
+   "mainRoad": 0,
+   "shade": 54,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "53497231",
+   "title": "Gruttenhütte tramite Klammlweg",
+   "url": "https://www.outdooractive.com/it/r/53497231",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): via ferrata",
+   "km": 5.5,
+   "up": 550,
+   "time": "3:15",
+   "oneWay": false
+  },
+  {
+   "id": "12966391",
+   "title": "Giro del Cerchio di Pietre di Ellmau",
+   "url": "https://www.outdooractive.com/it/r/12966391",
+   "step": "drawn",
+   "why": "",
+   "km": 2.4,
+   "up": 120,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.405134629298476,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 83,
+   "t2": 1230,
+   "t3": 0
+  },
+  {
+   "id": "12967062",
+   "title": "Brandstadl circuit",
+   "url": "https://www.outdooractive.com/it/r/12967062",
+   "step": "size",
+   "why": "12.8 km / 1130 m published"
+  },
+  {
+   "id": "12966247",
+   "title": "Percorso circolare di Ellmau",
+   "url": "https://www.outdooractive.com/it/r/12966247",
+   "step": "held",
+   "why": "51% on lanes",
+   "km": 5.9,
+   "up": 60,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.878124427353638,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 51,
+   "mainRoad": 0,
+   "shade": 21,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "12966409",
+   "title": "Hintere Goinger Halt summit tour",
+   "url": "https://www.outdooractive.com/it/r/12966409",
+   "step": "size",
+   "why": "9.3 km / 1090 m published"
+  },
+  {
+   "id": "112912848",
+   "title": "Ellmauer Halt summit tour",
+   "url": "https://www.outdooractive.com/it/r/112912848",
+   "step": "size",
+   "why": "9.4 km / 1250 m published"
+  },
+  {
+   "id": "16899527",
+   "title": "Ackerlspitze and Maukspitze summit tour",
+   "url": "https://www.outdooractive.com/it/r/16899527",
+   "step": "size",
+   "why": "13.1 km / 1570 m published"
+  },
+  {
+   "id": "31115085",
+   "title": "Anello Kaiseralm",
+   "url": "https://www.outdooractive.com/it/r/31115085",
+   "step": "drawn",
+   "why": "",
+   "km": 5,
+   "up": 250,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.963607382509886,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 7,
+   "mainRoad": 0,
+   "shade": 28,
+   "t2": 1090,
+   "t3": 0
+  },
+  {
+   "id": "30805223",
+   "title": "Giro della cascata Schleierwasserfall",
+   "url": "https://www.outdooractive.com/it/r/30805223",
+   "step": "drawn",
+   "why": "",
+   "km": 5.5,
+   "up": 520,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.479244855399256,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 25,
+   "t2": 2050,
+   "t3": 0
+  },
+  {
+   "id": "30805353",
+   "title": "Tauernblick panorama circular hiking route",
+   "url": "https://www.outdooractive.com/it/r/30805353",
+   "step": "size",
+   "why": "13.6 km / 980 m published"
+  },
+  {
+   "id": "12966764",
+   "title": "Anello invernale al lago Hintersteiner",
+   "url": "https://www.outdooractive.com/it/r/12966764",
+   "step": "held",
+   "why": "66% on lanes",
+   "km": 5.7,
+   "up": 70,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.653393151428902,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path",
+    "variant"
+   ],
+   "lanes": 66,
+   "mainRoad": 80,
+   "shade": 47,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "16724860",
+   "title": "Ellmauer Tor",
+   "url": "https://www.outdooractive.com/it/r/16724860",
+   "step": "size",
+   "why": "8.1 km / 900 m published"
+  },
+  {
+   "id": "12966076",
+   "title": "Round the Achleitberg mountain",
+   "url": "https://www.outdooractive.com/it/r/12966076",
+   "step": "size",
+   "why": "18.0 km / 580 m published"
+  },
+  {
+   "id": "52265045",
+   "title": "Sentiero Wochenbrunn con gola Spatlahner",
+   "url": "https://www.outdooractive.com/it/r/52265045",
+   "step": "drawn",
+   "why": "",
+   "km": 4.4,
+   "up": 285,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.389348304392951,
+    "keep": true
+   },
+   "flags": [
+    "closed"
+   ],
+   "lanes": 31,
+   "mainRoad": 0,
+   "shade": 50,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "12966273",
+   "title": "Percorso invernale di Ellmi",
+   "url": "https://www.outdooractive.com/it/r/12966273",
+   "step": "line",
+   "why": "only 67% of the guide is within 25 m of the line; only 49% of the line is within 25 m of the guide; the line is 12.07 km against 6.9 km published (75% apart); no OSM path within 50 m of the guide for about 1600 m, first ",
+   "km": 6.9,
+   "up": 25,
+   "time": "0:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6684981684981685,
+    "lc": 0.4878268710550045,
+    "km": 12.067757644233636,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "113138603",
+   "title": "Hochalm hike",
+   "url": "https://www.outdooractive.com/it/r/113138603",
+   "step": "size",
+   "why": "19.7 km / 1140 m published"
+  },
+  {
+   "id": "113138608",
+   "title": "Percorso invernale Rehbach",
+   "url": "https://www.outdooractive.com/it/r/113138608",
+   "step": "held",
+   "why": "1350 m on tertiary or bigger roads",
+   "km": 3.8,
+   "up": 170,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.7662305946169794,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 38,
+   "mainRoad": 1350,
+   "shade": 40,
+   "t2": 200,
+   "t3": 0
+  },
+  {
+   "id": "12967017",
+   "title": "Giro invernale Blaikner",
+   "url": "https://www.outdooractive.com/it/r/12967017",
+   "step": "held",
+   "why": "89% on lanes",
+   "km": 3.8,
+   "up": 70,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.7309445863375768,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 89,
+   "mainRoad": 90,
+   "shade": 5,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "16637837",
+   "title": "Dalla Kaiser-Hochalm al Seilabodenkreuz",
+   "url": "https://www.outdooractive.com/it/r/16637837",
+   "step": "held",
+   "why": "260 m graded T3 or harder in OSM",
+   "km": 12.9,
+   "up": 800,
+   "time": "5:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9977238239757208,
+    "lc": 0.9970523212969786,
+    "km": 12.889156885208282,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 22,
+   "mainRoad": 290,
+   "shade": 31,
+   "t2": 4270,
+   "t3": 260
+  },
+  {
+   "id": "35147519",
+   "title": "Percorso invernale Sunnseit",
+   "url": "https://www.outdooractive.com/it/r/35147519",
+   "step": "drawn",
+   "why": "",
+   "km": 6.4,
+   "up": 100,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.387510790757076,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path",
+    "variant"
+   ],
+   "lanes": 50,
+   "mainRoad": 0,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "12967029",
+   "title": "Percorso invernale Hausberg",
+   "url": "https://www.outdooractive.com/it/r/12967029",
+   "step": "line",
+   "why": "only 89% of the guide is within 25 m of the line; only 78% of the line is within 25 m of the guide; the line is 15.25 km against 7.2 km published (112% apart); no OSM path within 50 m of the guide for about 800 m, first ",
+   "km": 7.2,
+   "up": 460,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8922155688622755,
+    "lc": 0.7846858638743456,
+    "km": 15.254642379287146,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "113138601",
+   "title": "From the waterfall to the Kaiser-Hochalm",
+   "url": "https://www.outdooractive.com/it/r/113138601",
+   "step": "size",
+   "why": "11.8 km / 910 m published"
+  },
+  {
+   "id": "41251455",
+   "title": "Dal Brentenjoch (Kaiserlift) al Lago Hintersteiner",
+   "url": "https://www.outdooractive.com/it/r/41251455",
+   "step": "drawn",
+   "why": "",
+   "km": 8.8,
+   "up": 340,
+   "time": "3:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9954597048808173,
+    "lc": 1,
+    "km": 8.714086759009843,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 32,
+   "t2": 1690,
+   "t3": 0
+  },
+  {
+   "id": "1395258",
+   "title": "Percorso esperienza Rübezahl",
+   "url": "https://www.outdooractive.com/it/r/1395258",
+   "step": "line",
+   "why": "only 89% of the guide is within 25 m of the line; only 71% of the line is within 25 m of the guide; the line is 3.23 km against 2.5 km published (29% apart); no OSM path within 50 m of the guide for about 600 m, first at",
+   "km": 2.5,
+   "up": 0,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.89,
+    "lc": 0.7124600638977636,
+    "km": 3.2309677539699653,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "12967106",
+   "title": "Attraverso gli alpeggi",
+   "url": "https://www.outdooractive.com/it/r/12967106",
+   "step": "drawn",
+   "why": "",
+   "km": 5.1,
+   "up": 350,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.014044633131515,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.12 (180 m)"
+   ],
+   "boardFold": "km 2.12 (180 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 38,
+   "t2": 1230,
+   "t3": 0
+  },
+  {
+   "id": "29214249",
+   "title": "Giro di Hochsöll",
+   "url": "https://www.outdooractive.com/it/r/29214249",
+   "step": "drawn",
+   "why": "",
+   "km": 7.9,
+   "up": 410,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.904275542896572,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 14,
+   "mainRoad": 0,
+   "shade": 30,
+   "t2": 170,
+   "t3": 0
+  },
+  {
+   "id": "37457238",
+   "title": "Anello di Rehbach",
+   "url": "https://www.outdooractive.com/it/r/37457238",
+   "step": "held",
+   "why": "1070 m on tertiary or bigger roads",
+   "km": 5.6,
+   "up": 280,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.4419502995367255,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.64 (223 m)",
+    "lift"
+   ],
+   "boardFold": "km 2.64 (223 m)",
+   "lanes": 15,
+   "mainRoad": 1070,
+   "shade": 57,
+   "t2": 1320,
+   "t3": 0
+  },
+  {
+   "id": "30805334",
+   "title": "Moor &amp; More - percorso Rocky",
+   "url": "https://www.outdooractive.com/it/r/30805334",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 380,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.928083523814742,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 24,
+   "t2": 550,
+   "t3": 0
+  },
+  {
+   "id": "12966945",
+   "title": "Graspoint-Niederalm winter trail",
+   "url": "https://www.outdooractive.com/it/r/12966945",
+   "step": "held",
+   "why": "55% on lanes",
+   "km": 5.7,
+   "up": 250,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.658490276002377,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 55,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "37059479",
+   "title": "Rehbachklamm",
+   "url": "https://www.outdooractive.com/it/r/37059479",
+   "step": "held",
+   "why": "810 m on tertiary or bigger roads",
+   "km": 7.3,
+   "up": 300,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.1556824928591265,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.66 (245 m)"
+   ],
+   "boardFold": "km 2.66 (245 m)",
+   "lanes": 18,
+   "mainRoad": 810,
+   "shade": 55,
+   "t2": 1290,
+   "t3": 0
+  },
+  {
+   "id": "801797158",
+   "title": "Winter hiking trail Rübezahl-Alm",
+   "url": "https://www.outdooractive.com/it/r/801797158",
+   "step": "drawn",
+   "why": "",
+   "km": 10.5,
+   "up": 370,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.444362451993806,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 48,
+   "mainRoad": 0,
+   "shade": 47,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "113138600",
+   "title": "Scheffau – Gruttenhütte",
+   "url": "https://www.outdooractive.com/it/r/113138600",
+   "step": "size",
+   "why": "16.5 km / 990 m published"
+  },
+  {
+   "id": "52264992",
+   "title": "Percorso invernale Energieweg",
+   "url": "https://www.outdooractive.com/it/r/52264992",
+   "step": "drawn",
+   "why": "",
+   "km": 6.3,
+   "up": 90,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.275927057526813,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 43,
+   "mainRoad": 0,
+   "shade": 13,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "30805331",
+   "title": "Percorso Hollenauer Kreuz",
+   "url": "https://www.outdooractive.com/it/r/30805331",
+   "step": "drawn",
+   "why": "",
+   "km": 5.8,
+   "up": 290,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.746674043213921,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 27,
+   "mainRoad": 0,
+   "shade": 44,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55664567",
+   "title": "Rauher Kopf",
+   "url": "https://www.outdooractive.com/it/r/55664567",
+   "step": "drawn",
+   "why": "",
+   "km": 13.1,
+   "up": 620,
+   "time": "4:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.077206274226487,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 6.18 (4493 m)",
+    "lift"
+   ],
+   "boardFold": "km 6.18 (4493 m)",
+   "lanes": 9,
+   "mainRoad": 0,
+   "shade": 43,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "805375158",
+   "title": "Hartkaiser circuit",
+   "url": "https://www.outdooractive.com/it/r/805375158",
+   "step": "size",
+   "why": "17.1 km / 810 m published"
+  },
+  {
+   "id": "38461180",
+   "title": "Cascata al Breuergraben",
+   "url": "https://www.outdooractive.com/it/r/38461180",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 88% of the line is within 25 m of the guide; the line is 3.38 km against 3 km published (13% apart)",
+   "km": 3,
+   "up": 150,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9306569343065694,
+    "lc": 0.8844984802431611,
+    "km": 3.3799646803890173,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "12966295",
+   "title": "Winter Wonderland - Loop to the Biedringer Platte",
+   "url": "https://www.outdooractive.com/it/r/12966295",
+   "step": "size",
+   "why": "15.8 km / 470 m published"
+  },
+  {
+   "id": "812968087",
+   "title": "Brandstadl Gipfelkreuz Winterrunde",
+   "url": "https://www.outdooractive.com/it/r/812968087",
+   "step": "line",
+   "why": "only 84% of the guide is within 25 m of the line; only 80% of the line is within 25 m of the guide; the line is 3.90 km against 1.9 km published (105% apart); no OSM path within 50 m of the guide for about 1600 m, first ",
+   "km": 1.9,
+   "up": 55,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.839572192513369,
+    "lc": 0.8038147138964578,
+    "km": 3.9003325661979082,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "29214269",
+   "title": "Giro del villaggio di Söll",
+   "url": "https://www.outdooractive.com/it/r/29214269",
+   "step": "line",
+   "why": "only 92% of the line is within 25 m of the guide",
+   "km": 3.8,
+   "up": 50,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9675675675675676,
+    "lc": 0.9226804123711341,
+    "km": 4.047628771301637,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "30805365",
+   "title": "Going – Gruttenhütte circular walk",
+   "url": "https://www.outdooractive.com/it/r/30805365",
+   "step": "size",
+   "why": "14.2 km / 860 m published"
+  },
+  {
+   "id": "29214254",
+   "title": "SkiWelt Panoramic Trail",
+   "url": "https://www.outdooractive.com/it/r/29214254",
+   "step": "size",
+   "why": "36.3 km / 720 m published"
+  },
+  {
+   "id": "29214270",
+   "title": "Giro del dottor della montagna a Söll",
+   "url": "https://www.outdooractive.com/it/r/29214270",
+   "step": "line",
+   "why": "only 92% of the guide is within 25 m of the line; only 94% of the line is within 25 m of the guide; the line is 17.24 km against 12.9 km published (34% apart)",
+   "km": 12.9,
+   "up": 370,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9246275197195443,
+    "lc": 0.9394688079061149,
+    "km": 17.24076530507221,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "40911383",
+   "title": "Sentiero invernale Koglrunde",
+   "url": "https://www.outdooractive.com/it/r/40911383",
+   "step": "held",
+   "why": "88% on lanes",
+   "km": 5.7,
+   "up": 100,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.792118539760132,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.05 (52 m), km 3.15 (56 m), km 3.3 (92 m)",
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "boardFold": "km 0.05 (52 m), km 3.15 (56 m), km 3.3 (92 m)",
+   "lanes": 88,
+   "mainRoad": 0,
+   "shade": 39,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "809435841",
+   "title": "Kaiserblüte - Water Stage",
+   "url": "https://www.outdooractive.com/it/r/809435841",
+   "step": "size",
+   "why": "21.6 km / 740 m published"
+  },
+  {
+   "id": "809814846",
+   "title": "Kaiserblüte - Forest Stage",
+   "url": "https://www.outdooractive.com/it/r/809814846",
+   "step": "size",
+   "why": "21.6 km / 910 m published"
+  },
+  {
+   "id": "32362160",
+   "title": "Giro Bergdoktor Ellmau &amp; Going",
+   "url": "https://www.outdooractive.com/it/r/32362160",
+   "step": "held",
+   "why": "71% on lanes",
+   "km": 11.7,
+   "up": 180,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.719078280490352,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 71,
+   "mainRoad": 0,
+   "shade": 13,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "809814844",
+   "title": "Kaiserblüte - Rock Stage",
+   "url": "https://www.outdooractive.com/it/r/809814844",
+   "step": "size",
+   "why": "29.9 km / 1030 m published"
+  },
+  {
+   "id": "36064943",
+   "title": "Schwendt sun plateau winter circuit",
+   "url": "https://www.outdooractive.com/it/r/36064943",
+   "step": "line",
+   "why": "only 50% of the guide is within 25 m of the line; only 64% of the line is within 25 m of the guide; the line is 8.66 km against 4.8 km published (80% apart); no OSM path within 50 m of the guide for about 14000 m, first ",
+   "km": 4.8,
+   "up": 80,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.5011494252873563,
+    "lc": 0.636471990464839,
+    "km": 8.661501123134732,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "29214271",
+   "title": "Percorso delle sorgenti",
+   "url": "https://www.outdooractive.com/it/r/29214271",
+   "step": "drawn",
+   "why": "",
+   "km": 10.3,
+   "up": 530,
+   "time": "3:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9971590909090909,
+    "lc": 1,
+    "km": 10.25482481897444,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 14,
+   "mainRoad": 0,
+   "shade": 11,
+   "t2": 750,
+   "t3": 0
+  },
+  {
+   "id": "804447241",
+   "title": "Giro di Schwendt",
+   "url": "https://www.outdooractive.com/it/r/804447241",
+   "step": "line",
+   "why": "oa804447241 is not drawable: the OSM network does not connect the guide between waypoints 4 and 5.",
+   "km": 4.2,
+   "up": 70,
+   "time": "1:15",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "31115086",
+   "title": "Rebachklamm e croce Seilaboden",
+   "url": "https://www.outdooractive.com/it/r/31115086",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 88% of the line is within 25 m of the guide; the line is 15.81 km against 12.4 km published (27% apart); no OSM path within 50 m of the guide for about 800 m, first ",
+   "km": 12.4,
+   "up": 510,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9388984509466437,
+    "lc": 0.8830118232731798,
+    "km": 15.805582176433418,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "29214266",
+   "title": "Kleiner Pölven summit from Franzlhof",
+   "url": "https://www.outdooractive.com/it/r/29214266",
+   "step": "size",
+   "why": "8.4 km / 880 m published"
+  },
+  {
+   "id": "35843912",
+   "title": "Aschauer Sonnseit winter circuit",
+   "url": "https://www.outdooractive.com/it/r/35843912",
+   "step": "line",
+   "why": "only 50% of the guide is within 25 m of the line; only 62% of the line is within 25 m of the guide; the line is 5.70 km against 3.9 km published (46% apart); no OSM path within 50 m of the guide for about 19000 m, first ",
+   "km": 3.9,
+   "up": 60,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.5025,
+    "lc": 0.6227347611202636,
+    "km": 5.6951404717038265,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "804447245",
+   "title": "Sentiero Sunnseit",
+   "url": "https://www.outdooractive.com/it/r/804447245",
+   "step": "drawn",
+   "why": "",
+   "km": 11,
+   "up": 420,
+   "time": "3:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.989458012549232,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.58 (219 m)"
+   ],
+   "boardFold": "km 5.58 (219 m)",
+   "lanes": 27,
+   "mainRoad": 0,
+   "shade": 40,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "29214267",
+   "title": "Sentiero Schattseit",
+   "url": "https://www.outdooractive.com/it/r/29214267",
+   "step": "line",
+   "why": "only 95% of the guide is within 25 m of the line; only 94% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 800 m, first at km 0.38",
+   "km": 5.5,
+   "up": 100,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9489795918367347,
+    "lc": 0.9442148760330579,
+    "km": 5.5059376752751925,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "809663604",
+   "title": "Sonnwies winter circuit",
+   "url": "https://www.outdooractive.com/it/r/809663604",
+   "step": "size",
+   "why": "1.2 km / 20 m published"
+  },
+  {
+   "id": "809814845",
+   "title": "Kaiserblüte - Moor Stage",
+   "url": "https://www.outdooractive.com/it/r/809814845",
+   "step": "size",
+   "why": "19.6 km / 990 m published"
+  },
+  {
+   "id": "809814848",
+   "title": "Kaiserblüte - Alpine Meadow Stage (Astberg-Hartkaiser)",
+   "url": "https://www.outdooractive.com/it/r/809814848",
+   "step": "size",
+   "why": "25.1 km / 610 m published"
+  },
+  {
+   "id": "809814847",
+   "title": "Kaiserblüte - Alpine Meadow Stage (Hochsöll-Brandstadl)",
+   "url": "https://www.outdooractive.com/it/r/809814847",
+   "step": "size",
+   "why": "24.6 km / 770 m published"
+  },
+  {
+   "id": "35843918",
+   "title": "Percorso invernale Prama",
+   "url": "https://www.outdooractive.com/it/r/35843918",
+   "step": "line",
+   "why": "only 64% of the guide is within 25 m of the line; only 74% of the line is within 25 m of the guide; the line is 11.30 km against 7.8 km published (45% apart); no OSM path within 50 m of the guide for about 30400 m, first",
+   "km": 7.8,
+   "up": 80,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6353887399463807,
+    "lc": 0.738585496866607,
+    "km": 11.298348445847608,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "801912935",
+   "title": "Percorso del paese di Going",
+   "url": "https://www.outdooractive.com/it/r/801912935",
+   "step": "line",
+   "why": "oa801912935 is not drawable: the OSM network does not connect the guide between waypoints 2 and 3.",
+   "km": 4.2,
+   "up": 60,
+   "time": "1:15",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "62539155",
+   "title": "Giro della Prama",
+   "url": "https://www.outdooractive.com/it/r/62539155",
+   "step": "held",
+   "why": "75% on lanes",
+   "km": 3.9,
+   "up": 30,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.8942625198641947,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 75,
+   "mainRoad": 0,
+   "shade": 27,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "40911382",
+   "title": "Adventure winter trail Hexenwasser",
+   "url": "https://www.outdooractive.com/it/r/40911382",
+   "step": "line",
+   "why": "only 92% of the line is within 25 m of the guide",
+   "km": 2,
+   "up": 70,
+   "time": "0:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9664804469273743,
+    "lc": 0.9238095238095239,
+    "km": 2.0882172806825654,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "30805357",
+   "title": "Kleines Törl",
+   "url": "https://www.outdooractive.com/it/r/30805357",
+   "step": "size",
+   "why": "12.2 km / 1260 m published"
+  },
+  {
+   "id": "22401506",
+   "title": "Giro del paese di Scheffau",
+   "url": "https://www.outdooractive.com/it/r/22401506",
+   "step": "held",
+   "why": "350 m on tertiary or bigger roads",
+   "km": 4.3,
+   "up": 90,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.285332636268014,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 56,
+   "mainRoad": 350,
+   "shade": 24,
+   "t2": 180,
+   "t3": 0
+  },
+  {
+   "id": "57083192",
+   "title": "Across the fairy tale meadow to the Gaudeamus hut",
+   "url": "https://www.outdooractive.com/it/r/57083192",
+   "step": "line",
+   "why": "oa57083192 is not drawable: the OSM network does not connect the guide between waypoints 5 and 6.",
+   "km": 11,
+   "up": 500,
+   "time": "4:00",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "12966712",
+   "title": "Tour invernale del Wilder Kaiser",
+   "url": "https://www.outdooractive.com/it/r/12966712",
+   "step": "line",
+   "why": "oa12966712 is not drawable: the OSM network does not connect the guide between waypoints 10 and 11.",
+   "km": 5.1,
+   "up": 40,
+   "time": "1:45",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "35147522",
+   "title": "Giro invernale Sonnbichl",
+   "url": "https://www.outdooractive.com/it/r/35147522",
+   "step": "held",
+   "why": "51% on lanes",
+   "km": 3.5,
+   "up": 60,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.458284484592526,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 51,
+   "mainRoad": 0,
+   "shade": 20,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "801832966",
+   "title": "Salvenblick rotondo",
+   "url": "https://www.outdooractive.com/it/r/801832966",
+   "step": "line",
+   "why": "the line is 2.68 km against 1.7 km published (57% apart)",
+   "km": 1.7,
+   "up": 50,
+   "time": "0:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9659090909090909,
+    "lc": 0.950354609929078,
+    "km": 2.6763247729010153,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "29214265",
+   "title": "Giro Sonnbichl",
+   "url": "https://www.outdooractive.com/it/r/29214265",
+   "step": "drawn",
+   "why": "",
+   "km": 2.4,
+   "up": 50,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.453116991417939,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 31,
+   "mainRoad": 0,
+   "shade": 33,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804967079",
+   "title": "Anello delle cappelle di Tannbichl",
+   "url": "https://www.outdooractive.com/it/r/804967079",
+   "step": "line",
+   "why": "oa804967079 is not drawable: the OSM network does not connect the guide between waypoints 2 and 3.",
+   "km": 8.7,
+   "up": 210,
+   "time": "2:45",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "57245803",
+   "title": "Percorso lago balneabile",
+   "url": "https://www.outdooractive.com/it/r/57245803",
+   "step": "held",
+   "why": "340 m on tertiary or bigger roads",
+   "km": 6.4,
+   "up": 110,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.36896864657475,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 65,
+   "mainRoad": 340,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34655666",
+   "title": "Giro Cristallo di Neve",
+   "url": "https://www.outdooractive.com/it/r/34655666",
+   "step": "line",
+   "why": "only 41% of the guide is within 25 m of the line; only 38% of the line is within 25 m of the guide; the line is 23.78 km against 10 km published (138% apart); no OSM path within 50 m of the guide for about 13000 m, first",
+   "km": 10,
+   "up": 100,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.4092664092664093,
+    "lc": 0.3784878487848785,
+    "km": 23.780082566128808,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "807673169",
+   "title": "Hartkaiser - Giro invernale al Tanzbodensee",
+   "url": "https://www.outdooractive.com/it/r/807673169",
+   "step": "line",
+   "why": "only 78% of the guide is within 25 m of the line; only 58% of the line is within 25 m of the guide; the line is 15.09 km against 9.8 km published (54% apart); no OSM path within 50 m of the guide for about 1600 m, first ",
+   "km": 9.8,
+   "up": 25,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.7752675386444708,
+    "lc": 0.583988563259471,
+    "km": 15.08930361570424,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  }
+ ]
+}

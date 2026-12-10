@@ -1,0 +1,705 @@
+{
+ "publisher": "Saastal Tourismus AG",
+ "slug": "saastal-tourismus-ag",
+ "funnel": {
+  "tours": 31,
+  "outOfScope": 0,
+  "size": 4,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 2,
+  "lineRefusedBy": {
+   "OSM paths do not connect": 1,
+   "line and board line differ": 1
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 23
+ },
+ "rows": [
+  {
+   "id": "23425951",
+   "title": "Sentiero invernale Carl Zuckmayer",
+   "url": "https://www.outdooractive.com/it/r/23425951",
+   "step": "drawn",
+   "why": "",
+   "km": 5.2,
+   "up": 220,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.182125551131647,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "variant"
+   ],
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 72,
+   "t2": 260,
+   "t3": 0
+  },
+  {
+   "id": "23425944",
+   "title": "Saas-Balen - Heimischgarte",
+   "url": "https://www.outdooractive.com/it/r/23425944",
+   "step": "drawn",
+   "why": "",
+   "km": 8.8,
+   "up": 621,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.526114943702794,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 11,
+   "mainRoad": 60,
+   "shade": 81,
+   "t2": 3830,
+   "t3": 0
+  },
+  {
+   "id": "44773303",
+   "title": "Alpentour Saas-Balen",
+   "url": "https://www.outdooractive.com/it/r/44773303",
+   "step": "drawn",
+   "why": "",
+   "km": 10.5,
+   "up": 784,
+   "time": "4:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.245270619137388,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 7,
+   "mainRoad": 50,
+   "shade": 69,
+   "t2": 2590,
+   "t3": 0
+  },
+  {
+   "id": "23425681",
+   "title": "Percorso ad anello nella gola Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425681",
+   "step": "drawn",
+   "why": "",
+   "km": 2.6,
+   "up": 134,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.624323289570281,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 24,
+   "mainRoad": 0,
+   "shade": 55,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425987",
+   "title": "Percorso meditativo Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425987",
+   "step": "line",
+   "why": "oa23425987 is not drawable: the OSM network does not connect the guide between waypoints 1 and 2.",
+   "km": 4,
+   "up": 198,
+   "time": "1:30",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "800398994",
+   "title": "Percorso delle Suonen Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/800398994",
+   "step": "drawn",
+   "why": "",
+   "km": 6.4,
+   "up": 138,
+   "time": "1:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.315632184969553,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 32,
+   "mainRoad": 0,
+   "shade": 35,
+   "t2": 290,
+   "t3": 0
+  },
+  {
+   "id": "60214375",
+   "title": "Percorso delle fiabe Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/60214375",
+   "step": "held",
+   "why": "51% on lanes",
+   "km": 7.8,
+   "up": 270,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.696458359458832,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.78 (77 m)",
+    "lift"
+   ],
+   "boardFold": "km 5.78 (77 m)",
+   "lanes": 51,
+   "mainRoad": 0,
+   "shade": 61,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "40130340",
+   "title": "Camminata autunnale Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/40130340",
+   "step": "drawn",
+   "why": "",
+   "km": 10.9,
+   "up": 453,
+   "time": "3:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.998165137614679,
+    "km": 10.8108333913523,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 67,
+   "t2": 1950,
+   "t3": 0
+  },
+  {
+   "id": "60214311",
+   "title": "Suone Rittmal Saas-Balen",
+   "url": "https://www.outdooractive.com/it/r/60214311",
+   "step": "drawn",
+   "why": "",
+   "km": 7.7,
+   "up": 521,
+   "time": "2:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.998468606431853,
+    "lc": 0.9926578560939795,
+    "km": 7.47603303085968,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 84,
+   "t2": 3090,
+   "t3": 0
+  },
+  {
+   "id": "44773388",
+   "title": "Percorso nella valle Saas - Stalden",
+   "url": "https://www.outdooractive.com/it/r/44773388",
+   "step": "size",
+   "why": "one way, doubled 22.8 km / 729 m",
+   "km": 22.8,
+   "up": 729,
+   "time": "3:10",
+   "oneWay": true
+  },
+  {
+   "id": "23425787",
+   "title": "Winter hiking route Gletschergrotte Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425787",
+   "step": "drawn",
+   "why": "",
+   "km": 4.2,
+   "up": 209,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.19467046191745,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 8,
+   "mainRoad": 0,
+   "shade": 60,
+   "t2": 1690,
+   "t3": 0
+  },
+  {
+   "id": "23425710",
+   "title": "Sentiero delle Suone Saas-Almagell - Saas-Grund",
+   "url": "https://www.outdooractive.com/it/r/23425710",
+   "step": "drawn",
+   "why": "",
+   "km": 6.1,
+   "up": 187,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9822064056939501,
+    "lc": 0.9601518026565465,
+    "km": 6.225252418985793,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.74 (113 m)",
+    "lift",
+    "closed"
+   ],
+   "boardFold": "km 5.74 (113 m)",
+   "lanes": 2,
+   "mainRoad": 170,
+   "shade": 82,
+   "t2": 4010,
+   "t3": 0
+  },
+  {
+   "id": "23425861",
+   "title": "Percorso della famiglia Hannig",
+   "url": "https://www.outdooractive.com/it/r/23425861",
+   "step": "drawn",
+   "why": "",
+   "km": 5.6,
+   "up": 516,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.643974932610997,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 73,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "800410805",
+   "title": "Bisse Unnerwasser",
+   "url": "https://www.outdooractive.com/it/r/800410805",
+   "step": "drawn",
+   "why": "",
+   "km": 5.4,
+   "up": 190,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9982238010657194,
+    "lc": 1,
+    "km": 5.239810490345184,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 32,
+   "mainRoad": 0,
+   "shade": 29,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425920",
+   "title": "Vecchio sentiero della valle",
+   "url": "https://www.outdooractive.com/it/r/23425920",
+   "step": "held",
+   "why": "500 m on tertiary or bigger roads",
+   "km": 3.7,
+   "up": 15,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.704279679283639,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 33,
+   "mainRoad": 500,
+   "shade": 29,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425674",
+   "title": "Sentiero del villaggio di Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425674",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 227,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.96923443443116,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 22,
+   "mainRoad": 0,
+   "shade": 49,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425755",
+   "title": "Percorso di Mattmark",
+   "url": "https://www.outdooractive.com/it/r/23425755",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 57,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.988513915113847,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 11,
+   "mainRoad": 30,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425818",
+   "title": "Sentiero Carl Zuckmayer",
+   "url": "https://www.outdooractive.com/it/r/23425818",
+   "step": "drawn",
+   "why": "",
+   "km": 4.5,
+   "up": 220,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.46636592235115,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 7,
+   "mainRoad": 0,
+   "shade": 76,
+   "t2": 270,
+   "t3": 0
+  },
+  {
+   "id": "23425933",
+   "title": "Lungo il fiume Saastal",
+   "url": "https://www.outdooractive.com/it/r/23425933",
+   "step": "drawn",
+   "why": "",
+   "km": 7.8,
+   "up": 200,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.786469090033444,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 16,
+   "mainRoad": 100,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425844",
+   "title": "Pack mule path / Old pack trail Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425844",
+   "step": "drawn",
+   "why": "",
+   "km": 3,
+   "up": 260,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.911967879910062,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 8,
+   "mainRoad": 280,
+   "shade": 34,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425896",
+   "title": "Dal territorio di Bider a Saas-Fee",
+   "url": "https://www.outdooractive.com/it/r/23425896",
+   "step": "size",
+   "why": "one way, doubled 15.8 km / 1034 m",
+   "km": 15.8,
+   "up": 1034,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "810505854",
+   "title": "Winter trail to Hohe Stiege",
+   "url": "https://www.outdooractive.com/it/r/810505854",
+   "step": "size",
+   "why": "1.2 km / 59 m published"
+  },
+  {
+   "id": "23425978",
+   "title": "A Sengg",
+   "url": "https://www.outdooractive.com/it/r/23425978",
+   "step": "drawn",
+   "why": "",
+   "km": 6.4,
+   "up": 310,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9850523168908819,
+    "km": 6.485636575824506,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 40,
+   "mainRoad": 0,
+   "shade": 53,
+   "t2": 1680,
+   "t3": 0
+  },
+  {
+   "id": "23425725",
+   "title": "Percorso della quiete Saas-Grund",
+   "url": "https://www.outdooractive.com/it/r/23425725",
+   "step": "drawn",
+   "why": "",
+   "km": 1.9,
+   "up": 50,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.8959079643986507,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 4,
+   "mainRoad": 90,
+   "shade": 52,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425956",
+   "title": "Percorso del Silenzio in inverno",
+   "url": "https://www.outdooractive.com/it/r/23425956",
+   "step": "drawn",
+   "why": "",
+   "km": 3.8,
+   "up": 115,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.7971324623741673,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 13,
+   "mainRoad": 170,
+   "shade": 52,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425800",
+   "title": "Winter forest path Bodmen (forest house Bodmen - Saas-Almagell)",
+   "url": "https://www.outdooractive.com/it/r/23425800",
+   "step": "drawn",
+   "why": "",
+   "km": 6.4,
+   "up": 154,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.351219305122845,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 18,
+   "mainRoad": 0,
+   "shade": 84,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425838",
+   "title": "Kapellenweg",
+   "url": "https://www.outdooractive.com/it/r/23425838",
+   "step": "drawn",
+   "why": "",
+   "km": 3.4,
+   "up": 214,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9974424552429667,
+    "lc": 1,
+    "km": 3.1986944991912787,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 8,
+   "mainRoad": 0,
+   "shade": 50,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "805782490",
+   "title": "Winter forest path Bodmen (Saas-Fee - Waldhüs Bodmen)",
+   "url": "https://www.outdooractive.com/it/r/805782490",
+   "step": "size",
+   "why": "1.1 km / 0 m published"
+  },
+  {
+   "id": "807435595",
+   "title": "Percorso culinario Saas-Almagell",
+   "url": "https://www.outdooractive.com/it/r/807435595",
+   "step": "line",
+   "why": "only 95% of the line is within 25 m of the guide",
+   "km": 4.3,
+   "up": 11,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.986737400530504,
+    "lc": 0.9496221662468514,
+    "km": 4.517219972144354,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23425853",
+   "title": "Sentiero forestale Bodmen verso Saas-Almagell",
+   "url": "https://www.outdooractive.com/it/r/23425853",
+   "step": "drawn",
+   "why": "",
+   "km": 3.1,
+   "up": 1,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.134596090247353,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 17,
+   "mainRoad": 0,
+   "shade": 85,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23425960",
+   "title": "Sentiero della valle di Saas in inverno",
+   "url": "https://www.outdooractive.com/it/r/23425960",
+   "step": "drawn",
+   "why": "",
+   "km": 15.4,
+   "up": 203,
+   "time": "2:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 15.285842745344498,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 22,
+   "mainRoad": 170,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}
