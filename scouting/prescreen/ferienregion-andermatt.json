@@ -1,0 +1,878 @@
+{
+ "publisher": "Ferienregion Andermatt",
+ "slug": "ferienregion-andermatt",
+ "funnel": {
+  "tours": 52,
+  "outOfScope": 0,
+  "size": 22,
+  "noFigures": 0,
+  "grade": 1,
+  "duplicate": 0,
+  "lineRefused": 8,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 3,
+   "line and board line differ": 2,
+   "OSM paths do not connect": 1,
+   "length differs from the published km": 2
+  },
+  "heldByRoadsOrGrade": 13,
+  "worthReading": 8
+ },
+ "rows": [
+  {
+   "id": "24015201",
+   "title": "Vermigel Hut SAC",
+   "url": "https://www.outdooractive.com/it/r/24015201",
+   "step": "size",
+   "why": "16.3 km / 674 m published"
+  },
+  {
+   "id": "25506814",
+   "title": "5-Hut Panorama Route: Stage 4 Bergseehütte SAC to Voralphütte SAC",
+   "url": "https://www.outdooractive.com/it/r/25506814",
+   "step": "size",
+   "why": "one way, doubled 10.0 km / 1243 m",
+   "km": 10,
+   "up": 1243,
+   "time": "2:30",
+   "oneWay": true
+  },
+  {
+   "id": "59363136",
+   "title": "Stäubenweg Gurtnellen",
+   "url": "https://www.outdooractive.com/it/r/59363136",
+   "step": "held",
+   "why": "490 m on tertiary or bigger roads",
+   "km": 2.6,
+   "up": 192,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9875,
+    "km": 2.6036972313158904,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 31,
+   "mainRoad": 490,
+   "shade": 45,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23881258",
+   "title": "Realp - Furka Pass",
+   "url": "https://www.outdooractive.com/it/r/23881258",
+   "step": "size",
+   "why": "9.6 km / 973 m published"
+  },
+  {
+   "id": "24009466",
+   "title": "Chelenalphütte SAC",
+   "url": "https://www.outdooractive.com/it/r/24009466",
+   "step": "size",
+   "why": "13.4 km / 867 m published"
+  },
+  {
+   "id": "25505968",
+   "title": "5-hut panorama route: Stage 2 Dammahütte SAC to Chelenalphütte SAC",
+   "url": "https://www.outdooractive.com/it/r/25505968",
+   "step": "size",
+   "why": "one way, doubled 10.6 km / 1157 m",
+   "km": 10.6,
+   "up": 1157,
+   "time": "4:30",
+   "oneWay": true
+  },
+  {
+   "id": "24017255",
+   "title": "Capanna Sunniggrat",
+   "url": "https://www.outdooractive.com/it/r/24017255",
+   "step": "drawn",
+   "why": "",
+   "km": 5.8,
+   "up": 612,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9534412955465587,
+    "lc": 0.953360768175583,
+    "km": 6.241666101742288,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.06 (2462 m), km 5.53 (65 m)",
+    "lift"
+   ],
+   "boardFold": "km 3.06 (2462 m), km 5.53 (65 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 44,
+   "t2": 5180,
+   "t3": 0
+  },
+  {
+   "id": "25033388",
+   "title": "Listening trail Glacier blossom & time travel",
+   "url": "https://www.outdooractive.com/it/r/25033388",
+   "step": "line",
+   "why": "the line is 15.89 km against 8.3 km published (91% apart); no OSM path within 50 m of the guide for about 1600 m, first at km 7.52",
+   "km": 8.3,
+   "up": 421,
+   "time": "2:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.959214501510574,
+    "lc": 0.9983615510649918,
+    "km": 15.891118581340084,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23333553",
+   "title": "Percorso didattico della torbiera Fliesgaden",
+   "url": "https://www.outdooractive.com/it/r/23333553",
+   "step": "held",
+   "why": "920 m on tertiary or bigger roads",
+   "km": 2.6,
+   "up": 106,
+   "time": "0:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.537609495246231,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 9,
+   "mainRoad": 920,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23355326",
+   "title": "Passeggiata attorno al lago Göscheneralp",
+   "url": "https://www.outdooractive.com/it/r/23355326",
+   "step": "line",
+   "why": "the line is 15.92 km against 8.2 km published (94% apart); no OSM path within 50 m of the guide for about 2000 m, first at km 7.46",
+   "km": 8.2,
+   "up": 421,
+   "time": "2:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9528301886792453,
+    "lc": 0.9983669025585193,
+    "km": 15.915072237262725,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "24009555",
+   "title": "Dammahütte SAC",
+   "url": "https://www.outdooractive.com/it/r/24009555",
+   "step": "size",
+   "why": "10.8 km / 826 m published"
+  },
+  {
+   "id": "25505915",
+   "title": "5-hut panorama route: stage 1 from Göschenen to Dammahütte SAC",
+   "url": "https://www.outdooractive.com/it/r/25505915",
+   "step": "size",
+   "why": "13.4 km / 1416 m published"
+  },
+  {
+   "id": "24013700",
+   "title": "Leutschachhütte SAC",
+   "url": "https://www.outdooractive.com/it/r/24013700",
+   "step": "size",
+   "why": "11.1 km / 845 m published"
+  },
+  {
+   "id": "23377892",
+   "title": "Sunnig Grat",
+   "url": "https://www.outdooractive.com/it/r/23377892",
+   "step": "drawn",
+   "why": "",
+   "km": 7,
+   "up": 679,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9643463497453311,
+    "lc": 0.9640044994375703,
+    "km": 7.387013588476753,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.63 (2992 m), km 6.64 (65 m)",
+    "lift"
+   ],
+   "boardFold": "km 3.63 (2992 m), km 6.64 (65 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 39,
+   "t2": 6220,
+   "t3": 0
+  },
+  {
+   "id": "23440374",
+   "title": "Pazolastock (Oberalppass - Pazolastock - Andermatt)",
+   "url": "https://www.outdooractive.com/it/r/23440374",
+   "step": "held",
+   "why": "1220 m on tertiary or bigger roads",
+   "km": 11.8,
+   "up": 700,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9939879759519038,
+    "lc": 0.9849315068493151,
+    "km": 11.939840219187278,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.51 (752 m)",
+    "variant"
+   ],
+   "boardFold": "km 3.51 (752 m)",
+   "lanes": 1,
+   "mainRoad": 1220,
+   "shade": 0,
+   "t2": 8770,
+   "t3": 0
+  },
+  {
+   "id": "25600690",
+   "title": "Andermatt - passo Oberalp",
+   "url": "https://www.outdooractive.com/it/r/25600690",
+   "step": "size",
+   "why": "one way, doubled 16.2 km / 607 m",
+   "km": 16.2,
+   "up": 607,
+   "time": "2:50",
+   "oneWay": true
+  },
+  {
+   "id": "45412726",
+   "title": "Circular hike Continental Watershed from Oberstafel",
+   "url": "https://www.outdooractive.com/it/r/45412726",
+   "step": "size",
+   "why": "10.5 km / 922 m published"
+  },
+  {
+   "id": "23396396",
+   "title": "Göscheneralp-Göschenen",
+   "url": "https://www.outdooractive.com/it/r/23396396",
+   "step": "size",
+   "why": "one way, doubled 18.4 km / 679 m",
+   "km": 18.4,
+   "up": 679,
+   "time": "2:35",
+   "oneWay": true
+  },
+  {
+   "id": "23310062",
+   "title": "Percorso Golf",
+   "url": "https://www.outdooractive.com/it/r/23310062",
+   "step": "line",
+   "why": "only 93% of the line is within 25 m of the guide; the line is 13.55 km against 7.4 km published (83% apart)",
+   "km": 7.4,
+   "up": 113,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9899497487437185,
+    "lc": 0.9312544294826365,
+    "km": 13.552564271081284,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23361545",
+   "title": "Realp - Zumdorf (Percorso ad anello)",
+   "url": "https://www.outdooractive.com/it/r/23361545",
+   "step": "line",
+   "why": "oa23361545 is not drawable: the OSM network does not connect the guide between waypoints 2 and 3.",
+   "km": 6.8,
+   "up": 119,
+   "time": "2:00",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "23310793",
+   "title": "Andermatt-Realp",
+   "url": "https://www.outdooractive.com/it/r/23310793",
+   "step": "size",
+   "why": "one way, doubled 19.8 km / 139 m",
+   "km": 19.8,
+   "up": 139,
+   "time": "2:40",
+   "oneWay": true
+  },
+  {
+   "id": "23417379",
+   "title": "Bergseehütte SAC",
+   "url": "https://www.outdooractive.com/it/r/23417379",
+   "step": "line",
+   "why": "only 89% of the line is within 25 m of the guide; the line is 7.50 km against 6.5 km published (15% apart)",
+   "km": 6.5,
+   "up": 587,
+   "time": "2:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.8871515975526852,
+    "km": 7.5040562002673035,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23330751",
+   "title": "Arni-Gurtnellen village (with animal puzzle trail between Heissigegg and ...",
+   "url": "https://www.outdooractive.com/it/r/23330751",
+   "step": "drawn",
+   "why": "",
+   "km": 13,
+   "up": 528,
+   "time": "1:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9924098671726755,
+    "km": 13.160914816900805,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 8,
+   "mainRoad": 90,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25507991",
+   "title": "5-hut panoramic route: Stage 5 Voralphütte SAC to Salbithütte SAC",
+   "url": "https://www.outdooractive.com/it/r/25507991",
+   "step": "size",
+   "why": "one way, doubled 14.2 km / 1223 m",
+   "km": 14.2,
+   "up": 1223,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "23311602",
+   "title": "Escursione dei 5 laghi San Gottardo",
+   "url": "https://www.outdooractive.com/it/r/23311602",
+   "step": "line",
+   "why": "the line is 19.64 km against 12.3 km published (60% apart)",
+   "km": 12.3,
+   "up": 495,
+   "time": "4:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9886899151743638,
+    "lc": 0.9911339244050397,
+    "km": 19.638870638465246,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "25506731",
+   "title": "5-hut panorama route: stage 3 Chelenalphütte SAC to Bergseehütte SAC",
+   "url": "https://www.outdooractive.com/it/r/25506731",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): corde fisse",
+   "km": 10.4,
+   "up": 714,
+   "time": "2:05",
+   "oneWay": true
+  },
+  {
+   "id": "23355876",
+   "title": "Percorso avventura Gurtnellen",
+   "url": "https://www.outdooractive.com/it/r/23355876",
+   "step": "held",
+   "why": "1950 m on tertiary or bigger roads",
+   "km": 5.2,
+   "up": 128,
+   "time": "3:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9957173447537473,
+    "km": 5.151147365562726,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 2,
+   "mainRoad": 1950,
+   "shade": 9,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23417418",
+   "title": "Furka Höhenweg (Urschner Höhenweg)",
+   "url": "https://www.outdooractive.com/it/r/23417418",
+   "step": "size",
+   "why": "15.8 km / 421 m published"
+  },
+  {
+   "id": "24017486",
+   "title": "Rifugio Sidelen",
+   "url": "https://www.outdooractive.com/it/r/24017486",
+   "step": "held",
+   "why": "5570 m graded T3 or harder in OSM",
+   "km": 6,
+   "up": 276,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.984,
+    "lc": 0.9926873857404022,
+    "km": 5.999328900886964,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 250,
+   "t3": 5570
+  },
+  {
+   "id": "23333680",
+   "title": "Percorso didattico nella foresta di Urserenwald",
+   "url": "https://www.outdooractive.com/it/r/23333680",
+   "step": "held",
+   "why": "750 m on tertiary or bigger roads",
+   "km": 8.3,
+   "up": 600,
+   "time": "2:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.989010989010989,
+    "lc": 1,
+    "km": 8.086536528948274,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 5,
+   "mainRoad": 750,
+   "shade": 27,
+   "t2": 60,
+   "t3": 0
+  },
+  {
+   "id": "23396262",
+   "title": "Lolen Pass/Lola Pass",
+   "url": "https://www.outdooractive.com/it/r/23396262",
+   "step": "size",
+   "why": "16.9 km / 493 m published"
+  },
+  {
+   "id": "23362204",
+   "title": "Herbal Nature Trail, Unteralp Loop Trail along the Mur River",
+   "url": "https://www.outdooractive.com/it/r/23362204",
+   "step": "held",
+   "why": "1380 m on tertiary or bigger roads",
+   "km": 8.2,
+   "up": 227,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9763663220088626,
+    "lc": 0.9852476290832455,
+    "km": 8.208940492004022,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 25,
+   "mainRoad": 1380,
+   "shade": 0,
+   "t2": 2260,
+   "t3": 0
+  },
+  {
+   "id": "23356134",
+   "title": "Percorso circolare di Unteralp a Rohr",
+   "url": "https://www.outdooractive.com/it/r/23356134",
+   "step": "held",
+   "why": "1380 m on tertiary or bigger roads",
+   "km": 5.4,
+   "up": 153,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9915966386554622,
+    "lc": 1,
+    "km": 5.194720034440045,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.68 (62 m)"
+   ],
+   "boardFold": "km 3.68 (62 m)",
+   "lanes": 37,
+   "mainRoad": 1380,
+   "shade": 0,
+   "t2": 750,
+   "t3": 0
+  },
+  {
+   "id": "24017088",
+   "title": "Rifugio Voralphütte SAC",
+   "url": "https://www.outdooractive.com/it/r/24017088",
+   "step": "drawn",
+   "why": "",
+   "km": 11.6,
+   "up": 732,
+   "time": "4:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.963945664970156,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 11,
+   "t2": 11940,
+   "t3": 0
+  },
+  {
+   "id": "23379291",
+   "title": "Salbit bridge",
+   "url": "https://www.outdooractive.com/it/r/23379291",
+   "step": "size",
+   "why": "12.3 km / 1648 m published"
+  },
+  {
+   "id": "24014737",
+   "title": "Salbithütte SAC",
+   "url": "https://www.outdooractive.com/it/r/24014737",
+   "step": "size",
+   "why": "10.6 km / 1043 m published"
+  },
+  {
+   "id": "25508064",
+   "title": "5-Huts Panorama Route: Stage 6 Salbithütte SAC to Göschenen",
+   "url": "https://www.outdooractive.com/it/r/25508064",
+   "step": "size",
+   "why": "one way, doubled 11.0 km / 1010 m",
+   "km": 11,
+   "up": 1010,
+   "time": "2:00",
+   "oneWay": true
+  },
+  {
+   "id": "23417424",
+   "title": "Geissberg",
+   "url": "https://www.outdooractive.com/it/r/23417424",
+   "step": "size",
+   "why": "11.4 km / 1086 m published"
+  },
+  {
+   "id": "23333412",
+   "title": "Flower and Avalanche Educational Trail Chilchenberg",
+   "url": "https://www.outdooractive.com/it/r/23333412",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 448,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9869791666666666,
+    "km": 3.7994438861778357,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 12,
+   "mainRoad": 50,
+   "shade": 55,
+   "t2": 2690,
+   "t3": 0
+  },
+  {
+   "id": "800448225",
+   "title": "Nätschen-Andermatt",
+   "url": "https://www.outdooractive.com/it/r/800448225",
+   "step": "held",
+   "why": "2020 m on tertiary or bigger roads",
+   "km": 5.8,
+   "up": 403,
+   "time": "0:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.691049837069536,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 13,
+   "mainRoad": 2020,
+   "shade": 0,
+   "t2": 2720,
+   "t3": 0
+  },
+  {
+   "id": "45339224",
+   "title": "Vermigelhütte-Gemsstock",
+   "url": "https://www.outdooractive.com/it/r/45339224",
+   "step": "size",
+   "why": "10.7 km / 1013 m published"
+  },
+  {
+   "id": "23379208",
+   "title": "Gloggentürmli",
+   "url": "https://www.outdooractive.com/it/r/23379208",
+   "step": "held",
+   "why": "3410 m graded T3 or harder in OSM",
+   "km": 10.1,
+   "up": 599,
+   "time": "3:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9745958429561201,
+    "lc": 0.9890210430009149,
+    "km": 10.344307923183965,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.98 (2444 m), km 10.02 (160 m)",
+    "line goes round a gap in the map: km 4.76 (about 600 m), km 5.21 (about 600 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 4.98 (2444 m), km 10.02 (160 m)",
+   "lanes": 4,
+   "mainRoad": 280,
+   "shade": 0,
+   "t2": 0,
+   "t3": 3410
+  },
+  {
+   "id": "23417375",
+   "title": "Treschhütte SAC",
+   "url": "https://www.outdooractive.com/it/r/23417375",
+   "step": "held",
+   "why": "40 m graded T3 or harder in OSM",
+   "km": 9.7,
+   "up": 768,
+   "time": "3:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.596433748216004,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 11,
+   "mainRoad": 30,
+   "shade": 56,
+   "t2": 5180,
+   "t3": 40
+  },
+  {
+   "id": "23417391",
+   "title": "Rifugio Sustlihütte SAC via Chli Sustli – Sustlibach",
+   "url": "https://www.outdooractive.com/it/r/23417391",
+   "step": "held",
+   "why": "2430 m graded T3 or harder in OSM",
+   "km": 2.5,
+   "up": 348,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.4616509802282933,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 30,
+   "shade": 0,
+   "t2": 0,
+   "t3": 2430
+  },
+  {
+   "id": "23362336",
+   "title": "Escursione ad anello Regliberg",
+   "url": "https://www.outdooractive.com/it/r/23362336",
+   "step": "drawn",
+   "why": "",
+   "km": 7.5,
+   "up": 597,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9916943521594684,
+    "lc": 0.9793187347931873,
+    "km": 7.723238646171928,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 6,
+   "mainRoad": 110,
+   "shade": 52,
+   "t2": 4350,
+   "t3": 0
+  },
+  {
+   "id": "23954092",
+   "title": "Albert-Heim-Hütte SAC",
+   "url": "https://www.outdooractive.com/it/r/23954092",
+   "step": "drawn",
+   "why": "",
+   "km": 6.8,
+   "up": 435,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9946996466431095,
+    "lc": 1,
+    "km": 6.696273780442384,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 6510,
+   "t3": 0
+  },
+  {
+   "id": "23417377",
+   "title": "Sewenhütte SAC",
+   "url": "https://www.outdooractive.com/it/r/23417377",
+   "step": "line",
+   "why": "the line is 11.80 km against 5.6 km published (111% apart)",
+   "km": 5.6,
+   "up": 610,
+   "time": "2:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9585921325051759,
+    "lc": 0.954878736604625,
+    "km": 11.796811778252255,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "23398811",
+   "title": "Gigenstafel",
+   "url": "https://www.outdooractive.com/it/r/23398811",
+   "step": "size",
+   "why": "one way, doubled 13.2 km / 909 m",
+   "km": 13.2,
+   "up": 909,
+   "time": "2:30",
+   "oneWay": true
+  },
+  {
+   "id": "23379653",
+   "title": "Escursione Stotzigen Firsten",
+   "url": "https://www.outdooractive.com/it/r/23379653",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 92% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 600 m, first at km 6.43",
+   "km": 11.6,
+   "up": 303,
+   "time": "4:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9378292939936775,
+    "lc": 0.9238171611868484,
+    "km": 12.691155554843522,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "24014398",
+   "title": "Rotondo Hut (SAC)",
+   "url": "https://www.outdooractive.com/it/r/24014398",
+   "step": "size",
+   "why": "18.2 km / 1036 m published"
+  },
+  {
+   "id": "23355590",
+   "title": "Sentiero didattico del vento",
+   "url": "https://www.outdooractive.com/it/r/23355590",
+   "step": "drawn",
+   "why": "",
+   "km": 4.5,
+   "up": 483,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9858757062146892,
+    "lc": 0.9748427672955975,
+    "km": 4.446996138707501,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 710,
+   "t3": 0
+  },
+  {
+   "id": "800165875",
+   "title": "Andermatt-Nätschen",
+   "url": "https://www.outdooractive.com/it/r/800165875",
+   "step": "held",
+   "why": "2060 m on tertiary or bigger roads",
+   "km": 5.6,
+   "up": 404,
+   "time": "1:10",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.535342129913432,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 8,
+   "mainRoad": 2060,
+   "shade": 0,
+   "t2": 2710,
+   "t3": 0
+  }
+ ]
+}

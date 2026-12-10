@@ -671,6 +671,21 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "hours": 6.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "hours": 4.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1981,11 +1996,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -1995,11 +2005,6 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -4305,6 +4310,16 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     }
   }
 }

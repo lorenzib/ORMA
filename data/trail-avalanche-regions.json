@@ -702,6 +702,24 @@
       ],
       "highPoint": 2039
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1453
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1190
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1745
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "regions": [
         "IT-32-BZ-17",

@@ -99022,6 +99022,201 @@
       startPoint: { lat: 47.118973, lng: 12.496951, label: "Matreier Tauernhaus car park, Gschlösstal" },
       desc: "An easy walk into the Gschlösstal from the Matreier Tauernhaus up a forest track to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way. 5.2 km, about 1 h 45."
     },
+    'dmo-belluno-pian-de-le-femene': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Anello di Pian de le Femene”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (GPX on its page): 7.13 km, 272 m up and down, 2 h, E; drawn 6.99 km on 10 OSM ways, guide 100% / line 100%, no stretch walked twice. Commune: Limana for the whole line (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 460 m of the asphalt road towards Malga Canal del Gat (unclassified, 7%); the rest gravel forest road (Troi dei Cavai, forest road 2000) and path 2200; no sac_scale (T1). No ski run on the line (OSM piste tags: none within 20 m). Year-round: the board says “tutto l’anno”, top 1,170 m, with a warning that the road along the Canal di Limana can be dangerously icy in winter: caution line. Mostly in nature: woods and ridge pastures; the Resistance museum at Pian de le Femene is a stop on the way. Measured by ORMA: 278 m up, about 2 h 30 (DIN 33466, EU-DEM 25 m). Photo: the Resistance museum hut and its monument at Pian de le Femene, Mapillary, 2 August 2021, 3 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limana – Malga Montegal – Pian de le Femene (Valbelluna)",
+      distance: 7.1,
+      elevation: 272,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Malga Montegal over the ridge to Pian de le Femene and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Malga Montegal above Limana, where there is a car park and where the Dolomiti Bellunesi board starts the loop.",
+        "sequence": "Follow the asphalt road towards Malga Canal del Gat and, soon after, turn onto the gravel road 2204, known as the Troi dei Cavai. It runs through fir woods to the Casere Frascon. Carry on along forest road 2000 on a panoramic stretch of ridge to Pian de le Femene, where the Agriturismo Casera Vecia and the small Resistance museum stand; on clear days the view reaches the Venice lagoon. To come back, take path 2200 north to Malga Montegal.",
+        "switches": "The road towards Malga Canal del Gat; gravel road 2204 (Troi dei Cavai) through the fir woods; the Casere Frascon; forest road 2000 along the ridge to Pian de le Femene; path 2200 north back to Malga Montegal.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Anello di Pian de le Femene (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Resistance museum and its monument at Pian de le Femene, on the walk (CasGroenigen on Mapillary, CC BY-SA 4.0), 2 August 2021, 3 m from the line.",
+        route: "Official loop of 7.13 km from Malga Montegal above Limana (car park), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it; the stored line is drawn on 10 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Montegal on the road towards Malga Canal del Gat, then forest road 2204 (Troi dei Cavai) to the Casere Frascon, forest road 2000 along the ridge to Pian de le Femene, and path 2200 back north to Malga Montegal, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 4.7 (OSM nodes 728967413).",
+        elevation: "Official: 7.13 km, 272 m up and down, 2 h, E, between 910 m and 1,169 m (Dolomiti Bellunesi). The line ORMA drew from the board’s GPX measures 7.0 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Anello di Pian de le Femene” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Limana: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["In winter the road along the Canal di Limana can be dangerously icy, as the board warns: check the conditions and your dog’s paws","The first 460 m is on the asphalt road towards Malga Canal del Gat: keep your dog on a short lead for cars","Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them"],
+      terrainType: "Gravel forest roads, a path and a short road",
+      shadeDescription: "Half shaded: the Troi dei Cavai and path 2200 run through fir woods; the ridge to Pian de le Femene is open pasture.",
+      terrainDescription: "An easy loop in the mountains south of Belluno, through fir woods and along an open ridge to Pian de le Femene, with views that on clear days reach the Venice lagoon. On the way, the small museum of the Resistance remembers the partisans of these hills.",
+      waterDescription: "The Agriturismo Casera Vecia at Pian de le Femene serves food and drink when it is open. Bring water and a bowl.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk. Guardian dogs watch the herds on the pastures in summer: keep well away.",
+      tips: "Start at Malga Montegal: about 7.1 km with 272 m of climb, about 2 h. The board lists it for the whole year; in winter, ask about ice on the road before you go.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Anello di Pian de le Femene", url: "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.035391, lng: 12.233732, label: "Malga Montegal above Limana (car park)" },
+      desc: "An easy loop from Malga Montegal above Limana through the fir woods and along the ridge to Pian de le Femene and its view to the Venice lagoon, good all year. 7.1 km, about 2 h."
+    },
+    'dmo-belluno-anello-monte-pezza': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Anello del Monte Pezza”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (GPX on its page): 7.6 km, 491 m up and down, 3 h, E; drawn 7.42 km on 14 OSM ways, guide 100% / line 100%, no stretch walked twice. Communes: Limana for most of the line, with the ridge on the boundary of Belluno and Vittorio Veneto (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online for any of them. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 130 m of unclassified road and 20 m of service lane (2%); forest road 1.6 km, path 5.65 km. OSM sac_scale: 1.44 km mountain_hiking (T2) on the ridge to the top; the board asks for “passo sicuro”: caution line. Board months summer and autumn (June to November); top 1,453 m. Measured by ORMA: 481 m up, about 3 h 30 (DIN 33466, EU-DEM 25 m). Photo: the snowy forest road below Valmorel, Commons, 30 March 2016, 6 m from the line at km 7.1.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limana – Valmorel – Malga Van – Monte Pezza (Valbelluna)",
+      distance: 7.6,
+      elevation: 491,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Malga Van over the top of Monte Pezza and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Malga Van above Valmorel (Limana), where there is a free car park just before the hut and where the Dolomiti Bellunesi board starts the loop.",
+        "sequence": "Follow forest road 2200, signed for Malga Pianezze. At the malga, turn right onto path 2201 across the ridge of the Col della Crosetta (1,285 m), with views of Monte Sambuga. At Sella Sambuga the path turns south and climbs through the wood to the ridge pastures and the top of Monte Pezza (1,453 m), the highest summit of Limana. From the top, follow path 2000 towards Malga Cor, then go down path 2202 past the Saonera spring back to Malga Van.",
+        "switches": "Forest road 2200 to Malga Pianezze; right on path 2201 over the Col della Crosetta; south from Sella Sambuga up to the top of Monte Pezza; path 2000 towards Malga Cor; path 2202 past the Saonera spring to Malga Van.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Anello del Monte Pezza (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest road below Valmorel in late winter snow, on the way back to Malga Van (Luigi Mengato on Wikimedia Commons, CC BY-SA 2.0), 30 March 2016, 6 m from the line.",
+        route: "Official loop of 7.6 km from Malga Van above Valmorel (free car park), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Forest road 2200 from Malga Van to Malga Pianezze, path 2201 over the Col della Crosetta to Sella Sambuga and the top of Monte Pezza, path 2000 towards Malga Cor and path 2202 past the Saonera spring back to Malga Van, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 5 (OSM nodes 11108390812, 11741790110).",
+        elevation: "Official: 7.6 km, 491 m up and down, 3 h, E, between 980 m and 1,468 m (Dolomiti Bellunesi). The line ORMA drew from the board’s GPX measures 7.4 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Anello del Monte Pezza” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Limana: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "Comune di Belluno: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "Comune di Vittorio Veneto: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km on the ridge to the top is a mountain path (T2): sure-footedness needed, as the board says, so keep your dog close","Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them","The ridge pastures are open to sun and wind: bring water for your dog on warm days"],
+      terrainType: "Forest road and mountain paths",
+      shadeDescription: "Half shaded: the climb from Sella Sambuga and the way down past the Saonera spring are in the wood; the ridge pastures and the top are open.",
+      terrainDescription: "A panoramic loop to the highest summit of Limana, through woods and high pastures above Valmorel, with wide views over the Valbelluna and Monte Sambuga.",
+      waterDescription: "The board names the Saonera spring on the way down. Bring water and a bowl for the climb.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk. Guardian dogs watch the herds on the pastures in summer: keep well away.",
+      tips: "Start at Malga Van above Valmorel: about 7.6 km with 491 m of climb, about 3 h. The board recommends summer and autumn and asks for walking boots.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Anello del Monte Pezza", url: "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.044977, lng: 12.240909, label: "Malga Van above Valmorel (free car park)" },
+      desc: "A panoramic loop from Malga Van above Valmorel through woods and high pastures to the top of Monte Pezza, the highest summit of Limana. 7.6 km, about 3 h."
+    },
+    'dmo-belluno-sentiero-delle-creste': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Sentiero delle Creste”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (5.6 km, 416 m of climb, media, half a day; the GPX on the page ends at the Col Visentin), with no return given (the page also mentions following the road back as a loop): built there and back on the same path (owner rule of 12 November 2026): 11.2 km, 440 m up and down and about 3 h 55, measured by ORMA on the drawn line (DIN 33466, EU-DEM 25 m; 1,398–1,741 m). Drawn 11.03 km on 23 OSM ways, guide 100% / line 100%. Commune: Belluno for the whole line (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); the line passes the entrance of the Giardino Botanico delle Prealpi Orientali, not walked inside; Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 380 m of the Via del Col Visentin (unclassified, both ways, 3%); the rest is the Sentiero 13 delle Creste, a forestry track (10.65 km); no sac_scale (T1). The line crosses the Brigata Cadore ski run and runs near the Nevegal ski area (24 piste ways near; no piste stretch on the line): the board says “Stagione: tutte”, but on a ski area ridge at 1,400–1,740 m ORMA does not count it a winter walk, so it keeps the snow estimate. Photo: the top of the Nevegal ridge, Commons, 5 September 2021, 24 m from the line at km 1.85.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Belluno – Nevegal – Col Visentin (Valbelluna)",
+      distance: 11.2,
+      elevation: 440,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Dolomiti Bellunesi board publishes this walk one way, up from the Nevegal to the Col Visentin (5.6 km, 416 m of climb). ORMA walks it there and back on the same path: 11.2 km with 440 m up and 440 m down, and about 3 h 55, measured by ORMA (DIN 33466, EU-DEM 25 m).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large car park of the La Casera restaurant on the Nevegal above Belluno (1,399 m), where the Dolomiti Bellunesi board starts the walk.",
+        "sequence": "Climb the slope with the aqueduct on your right to 1,545 m, where the old Faverghèra 2 ski lift stood. Drop a little to the old Malga Faverghèra and, on the right, take the short rise to the Faverghèra Dolomiti UNESCO balcony (1,550 m); just before it is the Giazèra, a small cave once used to store dairy products, and a little further the entrance of the botanical garden of the Eastern Prealps. Climb the mule track to the top of the chairlift and past the old Brigata Alpina Cadore hut, then past the ARPAV weather station. Cross the Brigata Cadore ski run to the Rifugio Angelo Bristòt. The mule track carries on south above the great hollow of the Busa de Canp, past the hollow of the Coro Pìciol and below the Col dei Gai, with the Coro Grande on your right, to the little saddle and the last ramp to the Col Visentin (1,763 m). Come back the same way.",
+        "switches": "Up the slope past the aqueduct; the old Malga Faverghèra and the Faverghèra balcony; past the botanical garden; up the mule track to the chairlift top; across the Brigata Cadore run to the Rifugio Bristòt; south along the ridge above the Busa de Canp; below the Col dei Gai to the saddle and the Col Visentin; back the same way.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Sentiero delle Creste (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/sentiero-delle-creste",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Nevegal ridge above the Piave valley and the Lago di Santa Croce, about 1.8 km from the start (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 5 September 2021, 24 m from the line.",
+        route: "Official one-way walk of 5.6 km from Car park of the La Casera restaurant on the Nevegal (1,399 m), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Sentiero 13 delle Creste from the La Casera car park on the Nevegal past Malga Faverghèra and the Rifugio Bristòt along the ridge to the Col Visentin, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.6 km, 416 m of climb, media, half a day (Dolomiti Bellunesi). There and back on the same path: 11.2 km, 440 m up and down, about 3 h 55, measured by ORMA (DIN 33466, EU-DEM 25 m), between 1,398 m and 1,741 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Sentiero delle Creste” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Belluno: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Nearly all of the ridge is open grass with little shade: bring plenty of water for your dog and avoid the hottest hours","The walk crosses the Brigata Cadore ski run and passes the Nevegal ski lifts: in summer mountain bikers may come down the runs, so keep your dog close","About 190 m each way is on the Via del Col Visentin road: keep your dog on a short lead for cars"],
+      terrainType: "Forestry track and mule track on an open ridge",
+      shadeDescription: "Hardly any shade: the ridge from the Nevegal to the Col Visentin is open grassland above the tree line.",
+      terrainDescription: "A walk along the open grassy ridge of the Nevegal above Belluno, past the Faverghèra balcony with its view of the Dolomites, the botanical garden of the Eastern Prealps and the great glacial hollows of the Busa de Canp and the Coro Grande, to the Col Visentin, with the Piave valley and the Lago di Santa Croce below.",
+      waterDescription: "The old Malga Faverghèra and the Rifugio Bristòt serve food and drink when they are open; there is no fountain on the ridge. Bring water and a bowl.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk.",
+      tips: "Start at the La Casera car park on the Nevegal: 5.6 km one way to the Col Visentin, as the board lists, and the same way back, about 11.2 km and 3 h 55 in all by ORMA’s estimate. Go on a clear day for the view of the Dolomites and the Piave valley.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Sentiero delle Creste", url: "https://www.visitdolomitibellunesi.com/it/pois/sentiero-delle-creste" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
+      desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
+    },
     'oetztal-zwoelferkoepfl-issbruecke': {
       // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
       // Ötztal Tourismus on Outdooractive: “Parkplatz Issbrücke -> Zwölferköpfl”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).

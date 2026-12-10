@@ -1,0 +1,491 @@
+{
+ "publisher": "Blatten-Belalp Tourismus",
+ "slug": "blatten-belalp-tourismus",
+ "funnel": {
+  "tours": 21,
+  "outOfScope": 0,
+  "size": 3,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 1,
+  "lineRefusedBy": {
+   "length differs from the published km": 1
+  },
+  "heldByRoadsOrGrade": 9,
+  "worthReading": 8
+ },
+ "rows": [
+  {
+   "id": "55771733",
+   "title": "MUND - BIRGISCH - NATERS",
+   "url": "https://www.outdooractive.com/it/r/55771733",
+   "step": "held",
+   "why": "1530 m on tertiary or bigger roads",
+   "km": 11.8,
+   "up": 528,
+   "time": "1:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.595214929981307,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 20,
+   "mainRoad": 1530,
+   "shade": 25,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26246234",
+   "title": "BLS Südrampe LALDEN - NATERS",
+   "url": "https://www.outdooractive.com/it/r/26246234",
+   "step": "size",
+   "why": "one way, doubled 20.2 km / 1069 m",
+   "km": 20.2,
+   "up": 1069,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "26245769",
+   "title": "PERCORSO AD ANELLO PONTE SOSPESO MASSEGGA",
+   "url": "https://www.outdooractive.com/it/r/26245769",
+   "step": "line",
+   "why": "the line is 7.48 km against 6.4 km published (17% apart)",
+   "km": 6.4,
+   "up": 232,
+   "time": "2:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9515706806282722,
+    "km": 7.484826675535179,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "29490624",
+   "title": "PERCORSO NATISCHERBERG",
+   "url": "https://www.outdooractive.com/it/r/29490624",
+   "step": "held",
+   "why": "1220 m on tertiary or bigger roads",
+   "km": 12.1,
+   "up": 584,
+   "time": "5:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.998997995991984,
+    "lc": 1,
+    "km": 11.937939378640461,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 19,
+   "mainRoad": 1220,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55654677",
+   "title": "Blatten - Hegdorn - Stahlgasse- Naters",
+   "url": "https://www.outdooractive.com/it/r/55654677",
+   "step": "held",
+   "why": "1290 m on tertiary or bigger roads",
+   "km": 12.2,
+   "up": 658,
+   "time": "1:50",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9949409780775716,
+    "km": 11.983205411094234,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.13 (55 m), km 6.87 (55 m)",
+    "lift"
+   ],
+   "boardFold": "km 5.13 (55 m), km 6.87 (55 m)",
+   "lanes": 29,
+   "mainRoad": 1290,
+   "shade": 7,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25944365",
+   "title": "CIRCULAR HIKE BLATTEN - GIBIDUM RESERVOIR - RISCHINER FOREST",
+   "url": "https://www.outdooractive.com/it/r/25944365",
+   "step": "held",
+   "why": "400 m graded T3 or harder in OSM",
+   "km": 4.8,
+   "up": 270,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9939024390243902,
+    "km": 4.788365886343718,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 55,
+   "mainRoad": 0,
+   "shade": 30,
+   "t2": 90,
+   "t3": 400
+  },
+  {
+   "id": "25923290",
+   "title": "VECCHIA VIA DEI CAROVANIERI NATERS - BIRGISCH",
+   "url": "https://www.outdooractive.com/it/r/25923290",
+   "step": "held",
+   "why": "2960 m on tertiary or bigger roads",
+   "km": 13,
+   "up": 804,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9948051948051948,
+    "km": 12.945721808933204,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.43 (2625 m), km 9.51 (2625 m)"
+   ],
+   "boardFold": "km 3.43 (2625 m), km 9.51 (2625 m)",
+   "lanes": 11,
+   "mainRoad": 2960,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25944478",
+   "title": "STRADA STORICA",
+   "url": "https://www.outdooractive.com/it/r/25944478",
+   "step": "held",
+   "why": "530 m on tertiary or bigger roads",
+   "km": 11.4,
+   "up": 662,
+   "time": "2:18",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.319269094491275,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 24,
+   "mainRoad": 530,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55772806",
+   "title": "MUND - CAPPELLA GSTEIN",
+   "url": "https://www.outdooractive.com/it/r/55772806",
+   "step": "drawn",
+   "why": "",
+   "km": 5.6,
+   "up": 404,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.5477704092607665,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.66 (51 m)"
+   ],
+   "boardFold": "km 4.66 (51 m)",
+   "lanes": 23,
+   "mainRoad": 40,
+   "shade": 21,
+   "t2": 1050,
+   "t3": 0
+  },
+  {
+   "id": "38442473",
+   "title": "BLATTEN - TRÄMEL - NATERS",
+   "url": "https://www.outdooractive.com/it/r/38442473",
+   "step": "held",
+   "why": "520 m on tertiary or bigger roads",
+   "km": 15,
+   "up": 788,
+   "time": "2:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.82191850541514,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.06 (57 m), km 9.77 (57 m)",
+    "lift"
+   ],
+   "boardFold": "km 5.06 (57 m), km 9.77 (57 m)",
+   "lanes": 18,
+   "mainRoad": 520,
+   "shade": 26,
+   "t2": 670,
+   "t3": 0
+  },
+  {
+   "id": "55656483",
+   "title": "CAMMINATA AD ANELLO MUND - FINNEN",
+   "url": "https://www.outdooractive.com/it/r/55656483",
+   "step": "drawn",
+   "why": "",
+   "km": 9.3,
+   "up": 435,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9974358974358974,
+    "lc": 0.9945593035908596,
+    "km": 9.213272385294058,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.85 (99 m)"
+   ],
+   "boardFold": "km 4.85 (99 m)",
+   "lanes": 29,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 740,
+   "t3": 0
+  },
+  {
+   "id": "29488845",
+   "title": "LA FORESTA VERGINE DI VERONIKA",
+   "url": "https://www.outdooractive.com/it/r/29488845",
+   "step": "drawn",
+   "why": "",
+   "km": 2.6,
+   "up": 208,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9959349593495935,
+    "lc": 0.9880952380952381,
+    "km": 2.5573718479669387,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.2 (105 m)",
+    "lift"
+   ],
+   "boardFold": "km 1.2 (105 m)",
+   "lanes": 23,
+   "mainRoad": 0,
+   "shade": 69,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25944603",
+   "title": "IL PERCORSO DELLA STREGA VERO NELLA BLINDTAL",
+   "url": "https://www.outdooractive.com/it/r/25944603",
+   "step": "drawn",
+   "why": "",
+   "km": 4.4,
+   "up": 268,
+   "time": "0:40",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.4012727889634204,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 82,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "29434814",
+   "title": "PERCORSO DIDATTICO DELLO ZAFFERANO A MUND",
+   "url": "https://www.outdooractive.com/it/r/29434814",
+   "step": "drawn",
+   "why": "",
+   "km": 3.5,
+   "up": 256,
+   "time": "1:18",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.392162873784348,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.53 (421 m), km 2.95 (421 m)"
+   ],
+   "boardFold": "km 2.53 (421 m), km 2.95 (421 m)",
+   "lanes": 31,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 230,
+   "t3": 0
+  },
+  {
+   "id": "25944805",
+   "title": "BLINDBÄRGJI VIEWPOINT",
+   "url": "https://www.outdooractive.com/it/r/25944805",
+   "step": "size",
+   "why": "1.3 km / 122 m published"
+  },
+  {
+   "id": "57020848",
+   "title": "PERCORSO DELLE PISTE PER BIGLIE NEL RISCHINERWALD",
+   "url": "https://www.outdooractive.com/it/r/57020848",
+   "step": "drawn",
+   "why": "",
+   "km": 3.4,
+   "up": 186,
+   "time": "1:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.3460167661692477,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 22,
+   "mainRoad": 0,
+   "shade": 63,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55653156",
+   "title": "Percorso ad anello Klosi-Bellavista-Stahlgasse",
+   "url": "https://www.outdooractive.com/it/r/55653156",
+   "step": "held",
+   "why": "600 m on tertiary or bigger roads",
+   "km": 2.6,
+   "up": 157,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9767441860465116,
+    "km": 2.6689440947784995,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.8 (55 m)"
+   ],
+   "boardFold": "km 1.8 (55 m)",
+   "lanes": 30,
+   "mainRoad": 600,
+   "shade": 22,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "56183563",
+   "title": "VIA CRUCIS NATERS",
+   "url": "https://www.outdooractive.com/it/r/56183563",
+   "step": "drawn",
+   "why": "",
+   "km": 1.8,
+   "up": 101,
+   "time": "0:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9787234042553191,
+    "km": 1.6945188903550057,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 50,
+   "mainRoad": 10,
+   "shade": 22,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "808131546",
+   "title": "BIRGISCH - GEIMEN - BLRINDTÄLLI - BLATTEN B. NATERS",
+   "url": "https://www.outdooractive.com/it/r/808131546",
+   "step": "held",
+   "why": "420 m on tertiary or bigger roads",
+   "km": 13.2,
+   "up": 559,
+   "time": "2:20",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.273645756613794,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 17,
+   "mainRoad": 420,
+   "shade": 40,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55668767",
+   "title": "ESCURSIONE CIRCOLARE SALWALD-BRISCHERU",
+   "url": "https://www.outdooractive.com/it/r/55668767",
+   "step": "drawn",
+   "why": "",
+   "km": 5.7,
+   "up": 471,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.988909426987061,
+    "lc": 0.9784735812133072,
+    "km": 5.773424469327441,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 7,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 3390,
+   "t3": 0
+  },
+  {
+   "id": "55655821",
+   "title": "BLATTEN VIEWPOINT",
+   "url": "https://www.outdooractive.com/it/r/55655821",
+   "step": "size",
+   "why": "1.0 km / 9 m published"
+  }
+ ]
+}

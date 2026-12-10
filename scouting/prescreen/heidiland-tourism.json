@@ -1,0 +1,2657 @@
+{
+ "publisher": "Heidiland Tourism",
+ "slug": "heidiland-tourism",
+ "funnel": {
+  "tours": 147,
+  "outOfScope": 0,
+  "size": 38,
+  "noFigures": 0,
+  "grade": 3,
+  "duplicate": 3,
+  "lineRefused": 37,
+  "lineRefusedBy": {
+   "line and board line differ": 5,
+   "no OSM path under the board line": 22,
+   "OSM paths do not connect": 2,
+   "a fold the board line does not have": 3,
+   "did not run": 3,
+   "length differs from the published km": 2
+  },
+  "heldByRoadsOrGrade": 24,
+  "worthReading": 42
+ },
+ "rows": [
+  {
+   "id": "37422809",
+   "title": "Escursione gastronomica percorso del piacere Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/37422809",
+   "step": "drawn",
+   "why": "",
+   "km": 6.1,
+   "up": 240,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9605263157894737,
+    "lc": 0.9711711711711711,
+    "km": 6.10788414703636,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 0.38 (about 800 m)",
+    "lift",
+    "variant",
+    "closed"
+   ],
+   "lanes": 6,
+   "mainRoad": 100,
+   "shade": 13,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "808753699",
+   "title": "Weisstannen–Batöni–Wildsee–Pizol Hut",
+   "url": "https://www.outdooractive.com/it/r/808753699",
+   "step": "size",
+   "why": "11.9 km / 1620 m published"
+  },
+  {
+   "id": "23430546",
+   "title": "Percorso dello stupore Pfäfers",
+   "url": "https://www.outdooractive.com/it/r/23430546",
+   "step": "line",
+   "why": "only 95% of the line is within 25 m of the guide",
+   "km": 10.2,
+   "up": 327,
+   "time": "3:16",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9768009768009768,
+    "lc": 0.9454049135577798,
+    "km": 11.049940488760205,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23430018",
+   "title": "GEOTour Garmil – escursione con audioguida",
+   "url": "https://www.outdooractive.com/it/r/23430018",
+   "step": "drawn",
+   "why": "",
+   "km": 6.7,
+   "up": 254,
+   "time": "2:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9952904238618524,
+    "lc": 0.9944289693593314,
+    "km": 6.740519097673317,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 13,
+   "t2": 6500,
+   "t3": 0
+  },
+  {
+   "id": "803215844",
+   "title": "Hans Brühlmann circular route Vättis, Hinterbrüggler loop (stations 1 to 4) ...",
+   "url": "https://www.outdooractive.com/it/r/803215844",
+   "step": "line",
+   "why": "only 90% of the guide is within 25 m of the line; only 87% of the line is within 25 m of the guide; the line is 3.97 km against 2.1 km published (89% apart); no OSM path within 50 m of the guide for about 1800 m, first a",
+   "km": 2.1,
+   "up": 59,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9022222222222223,
+    "lc": 0.8746928746928747,
+    "km": 3.966257122470785,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "804369376",
+   "title": "Hike from Vättnerberg to Muntaluna",
+   "url": "https://www.outdooractive.com/it/r/804369376",
+   "step": "size",
+   "why": "11.7 km / 831 m published"
+  },
+  {
+   "id": "23430756",
+   "title": "Escursione Obersays",
+   "url": "https://www.outdooractive.com/it/r/23430756",
+   "step": "drawn",
+   "why": "",
+   "km": 11.9,
+   "up": 801,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9969418960244648,
+    "lc": 0.9896602658788775,
+    "km": 12.041124883748116,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 47,
+   "mainRoad": 0,
+   "shade": 4,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430729",
+   "title": "Escursione da Heididorf a Heidialp",
+   "url": "https://www.outdooractive.com/it/r/23430729",
+   "step": "drawn",
+   "why": "",
+   "km": 8.8,
+   "up": 453,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9868593955321945,
+    "lc": 1,
+    "km": 8.669547834930325,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.34 (2791 m), km 7.26 (74 m)"
+   ],
+   "boardFold": "km 4.34 (2791 m), km 7.26 (74 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 78,
+   "t2": 40,
+   "t3": 0
+  },
+  {
+   "id": "23429887",
+   "title": "Heidiland Hiking Route 5: Weisstannen - Pizol",
+   "url": "https://www.outdooractive.com/it/r/23429887",
+   "step": "size",
+   "why": "15.6 km / 1122 m published"
+  },
+  {
+   "id": "67244195",
+   "title": "Garmil percorso in vetta al Pizol",
+   "url": "https://www.outdooractive.com/it/r/67244195",
+   "step": "drawn",
+   "why": "",
+   "km": 6.6,
+   "up": 254,
+   "time": "2:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9952830188679245,
+    "lc": 0.9944055944055944,
+    "km": 6.719264280470529,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 13,
+   "t2": 6500,
+   "t3": 0
+  },
+  {
+   "id": "52949615",
+   "title": "Hut route Sardona Hut SAC",
+   "url": "https://www.outdooractive.com/it/r/52949615",
+   "step": "size",
+   "why": "26.2 km / 1561 m published"
+  },
+  {
+   "id": "33381103",
+   "title": "Calfeisental circular route in the Sardona World Heritage",
+   "url": "https://www.outdooractive.com/it/r/33381103",
+   "step": "size",
+   "why": "19.3 km / 1254 m published"
+  },
+  {
+   "id": "34540158",
+   "title": "Percorso panoramico Prodalp-Panüöl",
+   "url": "https://www.outdooractive.com/it/r/34540158",
+   "step": "line",
+   "why": "oa34540158 is not drawable: the OSM network does not connect the guide between waypoints 1 and 2.",
+   "km": 8,
+   "up": 350,
+   "time": "1:30",
+   "oneWay": true,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "44084418",
+   "title": "Prodkopf winter hiking trail at Pizol",
+   "url": "https://www.outdooractive.com/it/r/44084418",
+   "step": "size",
+   "why": "0.6 km / 30 m published"
+  },
+  {
+   "id": "62766468",
+   "title": "Vasanachopf winter hiking trail at Pizol",
+   "url": "https://www.outdooractive.com/it/r/62766468",
+   "step": "drawn",
+   "why": "",
+   "km": 1.8,
+   "up": 122,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.7369238503318358,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "winter path",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "63981566",
+   "title": "Prodalp-Panüöl",
+   "url": "https://www.outdooractive.com/it/r/63981566",
+   "step": "drawn",
+   "why": "",
+   "km": 8.2,
+   "up": 242,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.05876655789711,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "62639090",
+   "title": "Chrüz - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/62639090",
+   "step": "line",
+   "why": "only 65% of the guide is within 25 m of the line; only 54% of the line is within 25 m of the guide; the line is 3.64 km against 3.2 km published (14% apart); no OSM path within 50 m of the guide for about 6000 m, first a",
+   "km": 3.2,
+   "up": 196,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.6485623003194888,
+    "lc": 0.5446685878962536,
+    "km": 3.6418488948253764,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "34694743",
+   "title": "Maschgenkamm - Panüöl",
+   "url": "https://www.outdooractive.com/it/r/34694743",
+   "step": "line",
+   "why": "only 56% of the guide is within 25 m of the line; only 43% of the line is within 25 m of the guide; the line is 6.32 km against 3.6 km published (76% apart); no OSM path within 50 m of the guide for about 7200 m, first a",
+   "km": 3.6,
+   "up": 267,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.5615615615615616,
+    "lc": 0.4290171606864275,
+    "km": 6.318719354140536,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "58612464",
+   "title": "Escursione alle cime Gamidauerspitz al Pizol",
+   "url": "https://www.outdooractive.com/it/r/58612464",
+   "step": "line",
+   "why": "only 89% of the line is within 25 m of the guide; the line is 6.66 km against 5.2 km published (28% apart)",
+   "km": 5.2,
+   "up": 453,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9965870307167235,
+    "lc": 0.8944519621109608,
+    "km": 6.661764096932223,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "41132727",
+   "title": "Hut hike Flumserberg-Weisstannen",
+   "url": "https://www.outdooractive.com/it/r/41132727",
+   "step": "size",
+   "why": "25.3 km / 1049 m published"
+  },
+  {
+   "id": "23430111",
+   "title": "Circular hike Bettlerweg & 2-Lakes Hike Pizol",
+   "url": "https://www.outdooractive.com/it/r/23430111",
+   "step": "line",
+   "why": "the line goes out and comes straight back 3 times mid-walk, at km 6.38 (124 m), km 11.38 (53 m), km 12.04 (123 m)",
+   "km": 11.5,
+   "up": 612,
+   "time": "4:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9710743801652892,
+    "lc": 0.9680851063829787,
+    "km": 12.237276147435725,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "38589881",
+   "title": "Seeblick Circular Route",
+   "url": "https://www.outdooractive.com/it/r/38589881",
+   "step": "size",
+   "why": "0.7 km / 10 m published"
+  },
+  {
+   "id": "810383209",
+   "title": "Escursione circolare Regitzer Spitz",
+   "url": "https://www.outdooractive.com/it/r/810383209",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 674,
+   "time": "3:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.998468606431853,
+    "lc": 1,
+    "km": 7.9686327741975065,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.21 (1111 m)"
+   ],
+   "boardFold": "km 3.21 (1111 m)",
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 72,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "58830921",
+   "title": "Summit quartet at Pizol",
+   "url": "https://www.outdooractive.com/it/r/58830921",
+   "step": "size",
+   "why": "18.6 km / 1107 m published"
+  },
+  {
+   "id": "32308880",
+   "title": "Da Malans a Maienfeld",
+   "url": "https://www.outdooractive.com/it/r/32308880",
+   "step": "held",
+   "why": "2390 m on tertiary or bigger roads",
+   "km": 8.6,
+   "up": 127,
+   "time": "2:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9966703662597114,
+    "km": 8.607559493792776,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 50,
+   "mainRoad": 2390,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804565365",
+   "title": "Escursione gastronomica percorso panoramico Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/804565365",
+   "step": "line",
+   "why": "only 64% of the guide is within 25 m of the line; only 57% of the line is within 25 m of the guide; the line is 19.13 km against 10.3 km published (86% apart); no OSM path within 50 m of the guide for about 2800 m, first",
+   "km": 10.3,
+   "up": 776,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6409921671018277,
+    "lc": 0.5718085106382979,
+    "km": 19.12650077268209,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23430492",
+   "title": "Percorso della meraviglia Wangs",
+   "url": "https://www.outdooractive.com/it/r/23430492",
+   "step": "dedupe",
+   "why": "98% on main",
+   "km": 5.9,
+   "up": 167,
+   "time": "1:47",
+   "oneWay": false
+  },
+  {
+   "id": "23430724",
+   "title": "Percorso ad anello Pizalun",
+   "url": "https://www.outdooractive.com/it/r/23430724",
+   "step": "held",
+   "why": "650 m on tertiary or bigger roads",
+   "km": 7.2,
+   "up": 277,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.988562091503268,
+    "lc": 1,
+    "km": 6.988468114248862,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 41,
+   "mainRoad": 650,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430119",
+   "title": "Maschgenkamm - Murgsee",
+   "url": "https://www.outdooractive.com/it/r/23430119",
+   "step": "size",
+   "why": "17.7 km / 490 m published"
+  },
+  {
+   "id": "59439661",
+   "title": "Prodalp - Chrüz",
+   "url": "https://www.outdooractive.com/it/r/59439661",
+   "step": "drawn",
+   "why": "",
+   "km": 2,
+   "up": 118,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.997730876983254,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "42392431",
+   "title": "Percorso circolare Guschachopf",
+   "url": "https://www.outdooractive.com/it/r/42392431",
+   "step": "drawn",
+   "why": "",
+   "km": 3.3,
+   "up": 245,
+   "time": "1:18",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.285128147206115,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 22,
+   "mainRoad": 110,
+   "shade": 77,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "810279530",
+   "title": "Passeggiata sul crinale verso l'Ellhorn",
+   "url": "https://www.outdooractive.com/it/r/810279530",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 9.5,
+   "up": 387,
+   "time": "3:15",
+   "oneWay": false
+  },
+  {
+   "id": "62637881",
+   "title": "Tannenboden - Chrüz",
+   "url": "https://www.outdooractive.com/it/r/62637881",
+   "step": "line",
+   "why": "only 86% of the guide is within 25 m of the line; only 78% of the line is within 25 m of the guide; the line is 6.44 km against 4.6 km published (40% apart); no OSM path within 50 m of the guide for about 1200 m, first a",
+   "km": 4.6,
+   "up": 219,
+   "time": "0:50",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.8553615960099751,
+    "lc": 0.7849779086892489,
+    "km": 6.441169274459505,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "42753847",
+   "title": "Escursione in cima al Pizol",
+   "url": "https://www.outdooractive.com/it/r/42753847",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): cavi d'acciaio",
+   "km": 9.3,
+   "up": 632,
+   "time": "4:30",
+   "oneWay": false
+  },
+  {
+   "id": "809444821",
+   "title": "Sentiero invernale Dörfli - Fürggli",
+   "url": "https://www.outdooractive.com/it/r/809444821",
+   "step": "line",
+   "why": "only 48% of the guide is within 25 m of the line; only 36% of the line is within 25 m of the guide; the line is 8.68 km against 5.2 km published (67% apart); no OSM path within 50 m of the guide for about 6800 m, first a",
+   "km": 5.2,
+   "up": 119,
+   "time": "1:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.4779582366589327,
+    "lc": 0.3620885357548241,
+    "km": 8.680622179400013,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "806387197",
+   "title": "Anello Tannenboden - Chrüz - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/806387197",
+   "step": "line",
+   "why": "did not run",
+   "km": 7.6,
+   "up": 350,
+   "time": "2:30",
+   "oneWay": false,
+   "kind": "did not run"
+  },
+  {
+   "id": "55465041",
+   "title": "Circular route about viticulture in the Bündner Herrschaft",
+   "url": "https://www.outdooractive.com/it/r/55465041",
+   "step": "size",
+   "why": "0.8 km / 38 m published"
+  },
+  {
+   "id": "23430744",
+   "title": "Percorso ad anello Chapfensee",
+   "url": "https://www.outdooractive.com/it/r/23430744",
+   "step": "line",
+   "why": "did not run",
+   "km": 4.2,
+   "up": 125,
+   "time": "1:15",
+   "oneWay": false,
+   "kind": "did not run"
+  },
+  {
+   "id": "23430098",
+   "title": "Bad Ragaz - Vilters - Bad Ragaz",
+   "url": "https://www.outdooractive.com/it/r/23430098",
+   "step": "line",
+   "why": "did not run",
+   "km": 14.7,
+   "up": 617,
+   "time": "5:30",
+   "oneWay": false,
+   "kind": "did not run"
+  },
+  {
+   "id": "34694666",
+   "title": "Percorso Grappa",
+   "url": "https://www.outdooractive.com/it/r/34694666",
+   "step": "line",
+   "why": "only 90% of the guide is within 25 m of the line; only 88% of the line is within 25 m of the guide; the line is 5.88 km against 3.1 km published (90% apart); no OSM path within 50 m of the guide for about 600 m, first at",
+   "km": 3.1,
+   "up": 126,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.900355871886121,
+    "lc": 0.8791208791208791,
+    "km": 5.8754875989257265,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "800406551",
+   "title": "4-Gipfel-Tour Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/800406551",
+   "step": "held",
+   "why": "240 m graded T3 or harder in OSM",
+   "km": 8.7,
+   "up": 135,
+   "time": "2:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9717948717948718,
+    "lc": 0.9731610337972167,
+    "km": 8.66831193195328,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 7.96 (about 800 m)",
+    "lift",
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 70,
+   "shade": 2,
+   "t2": 3240,
+   "t3": 240
+  },
+  {
+   "id": "23430468",
+   "title": "Percorso dello stupore Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/23430468",
+   "step": "line",
+   "why": "the line is 9.02 km against 8.1 km published (11% apart); no OSM path within 50 m of the guide for about 1000 m, first at km 7.45",
+   "km": 8.1,
+   "up": 305,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9681881051175657,
+    "lc": 0.9870740305522914,
+    "km": 9.023895163629092,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "33756397",
+   "title": "High-altitude hike Calfeisental",
+   "url": "https://www.outdooractive.com/it/r/33756397",
+   "step": "size",
+   "why": "23.1 km / 1302 m published"
+  },
+  {
+   "id": "23430033",
+   "title": "St. Martin - Alp Sardona - St. Martin",
+   "url": "https://www.outdooractive.com/it/r/23430033",
+   "step": "drawn",
+   "why": "",
+   "km": 14.2,
+   "up": 720,
+   "time": "5:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9965217391304347,
+    "lc": 0.9955489614243324,
+    "km": 14.142046394558587,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 28,
+   "t2": 3600,
+   "t3": 0
+  },
+  {
+   "id": "34540308",
+   "title": "Tannenboden- Seebenalp",
+   "url": "https://www.outdooractive.com/it/r/34540308",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 365,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.983026874115983,
+    "lc": 0.9612724757952974,
+    "km": 7.709210995158474,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 5,
+   "mainRoad": 10,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33368402",
+   "title": "Sentiero invernale Pizol Panorama Höhenweg",
+   "url": "https://www.outdooractive.com/it/r/33368402",
+   "step": "line",
+   "why": "only 79% of the guide is within 25 m of the line; only 91% of the line is within 25 m of the guide; the line is 5.38 km against 3.7 km published (45% apart); no OSM path within 50 m of the guide for about 6200 m, first a",
+   "km": 3.7,
+   "up": 91,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.7927461139896373,
+    "lc": 0.9084380610412927,
+    "km": 5.3815863287995915,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "58831001",
+   "title": "Combinazione percorso cima Pizol + Hochwart al Pizol",
+   "url": "https://www.outdooractive.com/it/r/58831001",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): cavi d'acciaio",
+   "km": 11,
+   "up": 791,
+   "time": "4:30",
+   "oneWay": false
+  },
+  {
+   "id": "55655460",
+   "title": "Sentiero invernale Fürggli - Golerberg",
+   "url": "https://www.outdooractive.com/it/r/55655460",
+   "step": "drawn",
+   "why": "",
+   "km": 5.4,
+   "up": 151,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.381354328777042,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "808753943",
+   "title": "From Calfeisen valley to the Pizol summit",
+   "url": "https://www.outdooractive.com/it/r/808753943",
+   "step": "size",
+   "why": "11.7 km / 1554 m published"
+  },
+  {
+   "id": "42754051",
+   "title": "Percorso detective MounTeens",
+   "url": "https://www.outdooractive.com/it/r/42754051",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; the line is 3.67 km against 2.1 km published (75% apart); no OSM path within 50 m of the guide for about 600 m, first at km 1.23",
+   "km": 2.1,
+   "up": 97,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9339622641509434,
+    "lc": 1,
+    "km": 3.670663531159347,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23430231",
+   "title": "Vilan circular route",
+   "url": "https://www.outdooractive.com/it/r/23430231",
+   "step": "size",
+   "why": "12.3 km / 832 m published"
+  },
+  {
+   "id": "23430731",
+   "title": "Weinrunde Maienfeld-Fläsch",
+   "url": "https://www.outdooractive.com/it/r/23430731",
+   "step": "line",
+   "why": "the line is 20.71 km against 12.3 km published (68% apart)",
+   "km": 12.3,
+   "up": 171,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9989339019189766,
+    "lc": 0.9914346895074947,
+    "km": 20.709714365089056,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "58613784",
+   "title": "Escursione alla vetta Hochwart al Pizol",
+   "url": "https://www.outdooractive.com/it/r/58613784",
+   "step": "held",
+   "why": "2580 m graded T3 or harder in OSM",
+   "km": 7.9,
+   "up": 461,
+   "time": "3:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9926090169992609,
+    "km": 8.342533510243538,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.59 (89 m), km 4.06 (3470 m), km 7.64 (202 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 0.59 (89 m), km 4.06 (3470 m), km 7.64 (202 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 5100,
+   "t3": 2580
+  },
+  {
+   "id": "812019488",
+   "title": "Actionbound Nature Trail | Crapparundweg",
+   "url": "https://www.outdooractive.com/it/r/812019488",
+   "step": "drawn",
+   "why": "",
+   "km": 2.2,
+   "up": 54,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.2594038803752383,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.53 (321 m)",
+    "variant"
+   ],
+   "boardFold": "km 1.53 (321 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "38065151",
+   "title": "12th National Hiking Day: Hike 1 - Family Hike Pizol",
+   "url": "https://www.outdooractive.com/it/r/38065151",
+   "step": "line",
+   "why": "only 92% of the guide is within 25 m of the line; the line is 7.09 km against 4 km published (77% apart); no OSM path within 50 m of the guide for about 1000 m, first at km 3.65",
+   "km": 4,
+   "up": 144,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9221967963386728,
+    "lc": 0.9844311377245509,
+    "km": 7.087118067057581,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "802595719",
+   "title": "Escursione culinaria percorso d'altura Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/802595719",
+   "step": "drawn",
+   "why": "",
+   "km": 7.7,
+   "up": 90,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.995702005730659,
+    "lc": 0.9804878048780488,
+    "km": 8.167001254839318,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.68 (372 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 3.68 (372 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 6,
+   "t2": 340,
+   "t3": 0
+  },
+  {
+   "id": "34723599",
+   "title": "Seeblick Circular Route",
+   "url": "https://www.outdooractive.com/it/r/34723599",
+   "step": "size",
+   "why": "0.7 km / 12 m published"
+  },
+  {
+   "id": "34723664",
+   "title": "Tannenboden-Chrüz-Prodalp",
+   "url": "https://www.outdooractive.com/it/r/34723664",
+   "step": "line",
+   "why": "only 78% of the guide is within 25 m of the line; only 73% of the line is within 25 m of the guide; the line is 9.82 km against 7.8 km published (26% apart); no OSM path within 50 m of the guide for about 7600 m, first a",
+   "km": 7.8,
+   "up": 445,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.7793904208998549,
+    "lc": 0.7337733773377337,
+    "km": 9.81596458861772,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54671082",
+   "title": "Winter hiking trail Pardiel - Laufböden at Pizol",
+   "url": "https://www.outdooractive.com/it/r/54671082",
+   "step": "line",
+   "why": "only 43% of the guide is within 25 m of the line; only 30% of the line is within 25 m of the guide; the line is 11.06 km against 6.6 km published (68% apart); no OSM path within 50 m of the guide for about 12000 m, first",
+   "km": 6.6,
+   "up": 599,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.4260869565217391,
+    "lc": 0.30378578024007385,
+    "km": 11.06197806908772,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "38080965",
+   "title": "12th National Hiking Day: Hike 2 - Wine Hike Bündner Herrschaft",
+   "url": "https://www.outdooractive.com/it/r/38080965",
+   "step": "held",
+   "why": "1000 m on tertiary or bigger roads",
+   "km": 11.3,
+   "up": 64,
+   "time": "2:52",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.205502029495412,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 24,
+   "mainRoad": 1000,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "809905232",
+   "title": "Winter hiking trail Vättis - Kunkels",
+   "url": "https://www.outdooractive.com/it/r/809905232",
+   "step": "held",
+   "why": "95% on lanes",
+   "km": 10.4,
+   "up": 189,
+   "time": "2:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.35802153684238,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 95,
+   "mainRoad": 0,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59631903",
+   "title": "Percorso Grappa",
+   "url": "https://www.outdooractive.com/it/r/59631903",
+   "step": "drawn",
+   "why": "",
+   "km": 3,
+   "up": 70,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.0120295297539275,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 13,
+   "mainRoad": 110,
+   "shade": 16,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "41017910",
+   "title": "Off to the Falknis",
+   "url": "https://www.outdooractive.com/it/r/41017910",
+   "step": "size",
+   "why": "18.4 km / 1260 m published"
+  },
+  {
+   "id": "23429873",
+   "title": "Heidiland Hiking Route 3: Flumserberg - Kleinberg",
+   "url": "https://www.outdooractive.com/it/r/23429873",
+   "step": "size",
+   "why": "15.1 km / 856 m published"
+  },
+  {
+   "id": "59462479",
+   "title": "Oberterzen - Seebenalp - Tannenboden",
+   "url": "https://www.outdooractive.com/it/r/59462479",
+   "step": "size",
+   "why": "9.0 km / 993 m published"
+  },
+  {
+   "id": "59634158",
+   "title": "Percorso panoramico Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/59634158",
+   "step": "drawn",
+   "why": "",
+   "km": 7.7,
+   "up": 86,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.997093023255814,
+    "lc": 0.9804878048780488,
+    "km": 8.167693878463627,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.67 (372 m)",
+    "lift"
+   ],
+   "boardFold": "km 3.67 (372 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 6,
+   "t2": 330,
+   "t3": 0
+  },
+  {
+   "id": "62487781",
+   "title": "Cafrida - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/62487781",
+   "step": "drawn",
+   "why": "",
+   "km": 5,
+   "up": 283,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.9358723012101535,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 9,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430419",
+   "title": "Percorso di cresta Guscha",
+   "url": "https://www.outdooractive.com/it/r/23430419",
+   "step": "drawn",
+   "why": "",
+   "km": 7.9,
+   "up": 650,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9958904109589041,
+    "lc": 1,
+    "km": 7.722955667998043,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802806281",
+   "title": "Degustazione di vini con zaino nella Contea dei Grigioni",
+   "url": "https://www.outdooractive.com/it/r/802806281",
+   "step": "drawn",
+   "why": "",
+   "km": 5.4,
+   "up": 104,
+   "time": "1:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9955257270693513,
+    "lc": 0.9979338842975206,
+    "km": 5.5880977525024935,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.48 (109 m)",
+    "variant"
+   ],
+   "boardFold": "km 1.48 (109 m)",
+   "lanes": 18,
+   "mainRoad": 220,
+   "shade": 19,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "52859999",
+   "title": "Percorso della stella alpina al Pizol",
+   "url": "https://www.outdooractive.com/it/r/52859999",
+   "step": "line",
+   "why": "only 95% of the line is within 25 m of the guide; the line is 3.66 km against 3 km published (22% apart)",
+   "km": 3,
+   "up": 223,
+   "time": "1:09",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9901315789473685,
+    "lc": 0.947945205479452,
+    "km": 3.658618285803351,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23430764",
+   "title": "Trimmis - Malans",
+   "url": "https://www.outdooractive.com/it/r/23430764",
+   "step": "drawn",
+   "why": "",
+   "km": 12.7,
+   "up": 216,
+   "time": "3:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.675031004941772,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 10.4 (78 m)"
+   ],
+   "boardFold": "km 10.4 (78 m)",
+   "lanes": 7,
+   "mainRoad": 10,
+   "shade": 50,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "62485633",
+   "title": "Tannenheim - Angettlin",
+   "url": "https://www.outdooractive.com/it/r/62485633",
+   "step": "size",
+   "why": "1.4 km / 84 m published"
+  },
+  {
+   "id": "34724896",
+   "title": "Mittenwald-Prodalp",
+   "url": "https://www.outdooractive.com/it/r/34724896",
+   "step": "line",
+   "why": "only 77% of the guide is within 25 m of the line; only 69% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 2400 m, first at km 1.47",
+   "km": 4,
+   "up": 274,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.7690140845070422,
+    "lc": 0.6919540229885057,
+    "km": 4.389073901866785,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "34723501",
+   "title": "Panüöl - Fursch",
+   "url": "https://www.outdooractive.com/it/r/34723501",
+   "step": "line",
+   "why": "only 57% of the guide is within 25 m of the line; only 44% of the line is within 25 m of the guide; the line is 4.50 km against 3.8 km published (18% apart); no OSM path within 50 m of the guide for about 3600 m, first a",
+   "km": 3.8,
+   "up": 109,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.5663430420711975,
+    "lc": 0.4421768707482993,
+    "km": 4.500030890161927,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "58831013",
+   "title": "Summit route combination Gamidauerspitz + Garmil at Pizol",
+   "url": "https://www.outdooractive.com/it/r/58831013",
+   "step": "drawn",
+   "why": "",
+   "km": 6.6,
+   "up": 481,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.439871626361979,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.54 (224 m), km 4.17 (243 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 2.54 (224 m), km 4.17 (243 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 5210,
+   "t3": 0
+  },
+  {
+   "id": "59438736",
+   "title": "Maschgenkamm - Seeben - Chrüz",
+   "url": "https://www.outdooractive.com/it/r/59438736",
+   "step": "drawn",
+   "why": "",
+   "km": 4.9,
+   "up": 81,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.920930373135131,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 800,
+   "t3": 0
+  },
+  {
+   "id": "23430530",
+   "title": "Percorso della meraviglia Pizol Gaffia",
+   "url": "https://www.outdooractive.com/it/r/23430530",
+   "step": "drawn",
+   "why": "",
+   "km": 9.4,
+   "up": 691,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9916926272066459,
+    "km": 9.263273720309082,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 9180,
+   "t3": 0
+  },
+  {
+   "id": "23430432",
+   "title": "Percorso delle meraviglie Flums",
+   "url": "https://www.outdooractive.com/it/r/23430432",
+   "step": "held",
+   "why": "64% on lanes",
+   "km": 5,
+   "up": 71,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.910350543825191,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.99 (303 m), km 3.1 (322 m)"
+   ],
+   "boardFold": "km 0.99 (303 m), km 3.1 (322 m)",
+   "lanes": 64,
+   "mainRoad": 0,
+   "shade": 5,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803223557",
+   "title": "Hans Brühlmann circular route, Vorderbrüggler loop (stations 5 to 7)",
+   "url": "https://www.outdooractive.com/it/r/803223557",
+   "step": "size",
+   "why": "1.4 km / 56 m published"
+  },
+  {
+   "id": "23430423",
+   "title": "Percorso dello stupore Berschis",
+   "url": "https://www.outdooractive.com/it/r/23430423",
+   "step": "held",
+   "why": "67% on lanes",
+   "km": 6,
+   "up": 161,
+   "time": "1:43",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.04044506263956,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 67,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 230,
+   "t3": 0
+  },
+  {
+   "id": "23430735",
+   "title": "Percorso del vino Malans-Jenins",
+   "url": "https://www.outdooractive.com/it/r/23430735",
+   "step": "held",
+   "why": "780 m on tertiary or bigger roads",
+   "km": 10.4,
+   "up": 127,
+   "time": "2:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.270364483601364,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 34,
+   "mainRoad": 780,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "62636077",
+   "title": "Percorso Madils",
+   "url": "https://www.outdooractive.com/it/r/62636077",
+   "step": "drawn",
+   "why": "",
+   "km": 1.8,
+   "up": 24,
+   "time": "0:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9811320754716981,
+    "lc": 0.9709302325581395,
+    "km": 1.958603999730503,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.43 (77 m)",
+    "lift"
+   ],
+   "boardFold": "km 1.43 (77 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 150,
+   "t3": 0
+  },
+  {
+   "id": "34724653",
+   "title": "Alpe Tannenboden-Prodalp",
+   "url": "https://www.outdooractive.com/it/r/34724653",
+   "step": "line",
+   "why": "only 79% of the guide is within 25 m of the line; only 74% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 3600 m, first at km 0.71",
+   "km": 6.2,
+   "up": 270,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.785063752276867,
+    "lc": 0.7408056042031523,
+    "km": 6.3928103182966804,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "59436911",
+   "title": "Zigerrundweg da Maschgenkamm",
+   "url": "https://www.outdooractive.com/it/r/59436911",
+   "step": "drawn",
+   "why": "",
+   "km": 2,
+   "up": 18,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.0108025641758354,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59629123",
+   "title": "Prodalp - Panüöl - Fursch",
+   "url": "https://www.outdooractive.com/it/r/59629123",
+   "step": "drawn",
+   "why": "",
+   "km": 6.1,
+   "up": 268,
+   "time": "1:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.109107801666513,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430772",
+   "title": "Untervaz",
+   "url": "https://www.outdooractive.com/it/r/23430772",
+   "step": "size",
+   "why": "15.8 km / 966 m published"
+  },
+  {
+   "id": "33755663",
+   "title": "Vadura - Valens",
+   "url": "https://www.outdooractive.com/it/r/33755663",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 90% of the line is within 25 m of the guide; the line is 13.61 km against 9.8 km published (39% apart); no OSM path within 50 m of the guide for about 4400 m, first ",
+   "km": 9.8,
+   "up": 358,
+   "time": "2:59",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9364881693648817,
+    "lc": 0.8976674191121143,
+    "km": 13.614130676046475,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54671150",
+   "title": "Winter hiking trail Grey Horns at Pizol",
+   "url": "https://www.outdooractive.com/it/r/54671150",
+   "step": "size",
+   "why": "0.5 km / 0 m published"
+  },
+  {
+   "id": "33777895",
+   "title": "Drachenloch",
+   "url": "https://www.outdooractive.com/it/r/33777895",
+   "step": "size",
+   "why": "9.4 km / 1477 m published"
+  },
+  {
+   "id": "23430239",
+   "title": "Bettlerweg am Pizol",
+   "url": "https://www.outdooractive.com/it/r/23430239",
+   "step": "line",
+   "why": "only 90% of the guide is within 25 m of the line; only 90% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 4200 m, first at km 7.00",
+   "km": 7.5,
+   "up": 632,
+   "time": "2:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8960468521229868,
+    "lc": 0.9016189290161893,
+    "km": 7.733132958023197,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23430016",
+   "title": "Percorso della viticoltura Sargans-Mels",
+   "url": "https://www.outdooractive.com/it/r/23430016",
+   "step": "dedupe",
+   "why": "100% on main",
+   "km": 3.6,
+   "up": 143,
+   "time": "1:10",
+   "oneWay": false
+  },
+  {
+   "id": "23430458",
+   "title": "Percorso dello stupore Calfeisental",
+   "url": "https://www.outdooractive.com/it/r/23430458",
+   "step": "held",
+   "why": "1020 m graded T3 or harder in OSM",
+   "km": 9.1,
+   "up": 597,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.131781541805525,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.61 (109 m), km 1.28 (183 m), km 4.98 (2869 m)"
+   ],
+   "boardFold": "km 0.61 (109 m), km 1.28 (183 m), km 4.98 (2869 m)",
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 58,
+   "t2": 0,
+   "t3": 1020
+  },
+  {
+   "id": "23430045",
+   "title": "Flums - Chapfensee - Mels",
+   "url": "https://www.outdooractive.com/it/r/23430045",
+   "step": "size",
+   "why": "15.1 km / 842 m published"
+  },
+  {
+   "id": "33777582",
+   "title": "Vättis - Salaz - St.Margrethenberg",
+   "url": "https://www.outdooractive.com/it/r/33777582",
+   "step": "size",
+   "why": "16.1 km / 1028 m published"
+  },
+  {
+   "id": "23430738",
+   "title": "Zuckerstock",
+   "url": "https://www.outdooractive.com/it/r/23430738",
+   "step": "drawn",
+   "why": "",
+   "km": 7.4,
+   "up": 378,
+   "time": "2:31",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.329391644856839,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 6,
+   "t2": 1550,
+   "t3": 0
+  },
+  {
+   "id": "23429867",
+   "title": "Heidiland Hiking Route 3: Murgsee - Flumserberg",
+   "url": "https://www.outdooractive.com/it/r/23429867",
+   "step": "line",
+   "why": "only 91% of the guide is within 25 m of the line; only 90% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 3200 m, first at km 0.87",
+   "km": 12.4,
+   "up": 691,
+   "time": "4:26",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9149139579349904,
+    "lc": 0.8961616161616162,
+    "km": 12.50697752923204,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "33778005",
+   "title": "Valens - Muntaluna",
+   "url": "https://www.outdooractive.com/it/r/33778005",
+   "step": "size",
+   "why": "22.8 km / 1684 m published"
+  },
+  {
+   "id": "59790190",
+   "title": "Tannenboden - Chrüz",
+   "url": "https://www.outdooractive.com/it/r/59790190",
+   "step": "drawn",
+   "why": "",
+   "km": 2.2,
+   "up": 248,
+   "time": "0:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.972972972972973,
+    "km": 2.3299901129538982,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 11,
+   "mainRoad": 70,
+   "shade": 12,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33777444",
+   "title": "Da Vättis all'insediamento Walser di San Martino",
+   "url": "https://www.outdooractive.com/it/r/33777444",
+   "step": "drawn",
+   "why": "",
+   "km": 8.1,
+   "up": 447,
+   "time": "2:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.101813196909145,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 46,
+   "mainRoad": 0,
+   "shade": 61,
+   "t2": 1720,
+   "t3": 0
+  },
+  {
+   "id": "33381486",
+   "title": "Kunkelspass in the Sardona World Heritage",
+   "url": "https://www.outdooractive.com/it/r/33381486",
+   "step": "line",
+   "why": "only 93% of the line is within 25 m of the guide; the line is 15.67 km against 13.5 km published (16% apart)",
+   "km": 13.5,
+   "up": 423,
+   "time": "4:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.996142719382835,
+    "lc": 0.9295302013422819,
+    "km": 15.674867437355495,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "34724623",
+   "title": "Alp Tannenboden-Mittenwald",
+   "url": "https://www.outdooractive.com/it/r/34724623",
+   "step": "size",
+   "why": "1.2 km / 0 m published"
+  },
+  {
+   "id": "59460443",
+   "title": "Maschgenkamm - Hoch Camatsch",
+   "url": "https://www.outdooractive.com/it/r/59460443",
+   "step": "drawn",
+   "why": "",
+   "km": 4.5,
+   "up": 239,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.518771221118707,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 3330,
+   "t3": 0
+  },
+  {
+   "id": "33775413",
+   "title": "St. Martin - Weisstannen",
+   "url": "https://www.outdooractive.com/it/r/33775413",
+   "step": "size",
+   "why": "14.7 km / 1045 m published"
+  },
+  {
+   "id": "23430041",
+   "title": "Maschgenkamm - Spitzmeilen hut - Tannenbodenalp",
+   "url": "https://www.outdooractive.com/it/r/23430041",
+   "step": "size",
+   "why": "18.3 km / 234 m published"
+  },
+  {
+   "id": "62486464",
+   "title": "Mittenwald - Cafrida",
+   "url": "https://www.outdooractive.com/it/r/62486464",
+   "step": "size",
+   "why": "0.9 km / 34 m published"
+  },
+  {
+   "id": "23430022",
+   "title": "Pfäfers - Furggels - Chimmispitz - Pfäfers",
+   "url": "https://www.outdooractive.com/it/r/23430022",
+   "step": "size",
+   "why": "18.3 km / 1213 m published"
+  },
+  {
+   "id": "56036238",
+   "title": "Passeggiata Rheinau Sargans / Mels",
+   "url": "https://www.outdooractive.com/it/r/56036238",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 11,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.640647084519637,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 6,
+   "mainRoad": 0,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23429991",
+   "title": "Percorso Pfarrer Künzle Wangs",
+   "url": "https://www.outdooractive.com/it/r/23429991",
+   "step": "dedupe",
+   "why": "100% on main",
+   "km": 6,
+   "up": 167,
+   "time": "1:47",
+   "oneWay": false
+  },
+  {
+   "id": "23430748",
+   "title": "Anniversary route 1250 years celebration Flums, Mels, Sargans",
+   "url": "https://www.outdooractive.com/it/r/23430748",
+   "step": "held",
+   "why": "350 m on tertiary or bigger roads",
+   "km": 11.7,
+   "up": 470,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9874081846799581,
+    "lc": 0.986784140969163,
+    "km": 11.678243458792203,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 6.02 (444 m)"
+   ],
+   "boardFold": "km 6.02 (444 m)",
+   "lanes": 17,
+   "mainRoad": 350,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34724865",
+   "title": "Tannenheim-Mittenwald",
+   "url": "https://www.outdooractive.com/it/r/34724865",
+   "step": "held",
+   "why": "89% on lanes",
+   "km": 4.8,
+   "up": 137,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.740664715460941,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 89,
+   "mainRoad": 0,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59818929",
+   "title": "Alp Tannenboden - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/59818929",
+   "step": "size",
+   "why": "1.4 km / 190 m published"
+  },
+  {
+   "id": "59628966",
+   "title": "Tannenboden - Winkelzahn - Chrüz",
+   "url": "https://www.outdooractive.com/it/r/59628966",
+   "step": "drawn",
+   "why": "",
+   "km": 3.4,
+   "up": 238,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.373061401576226,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 22,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "27866363",
+   "title": "Percorso delle saghe Vättis",
+   "url": "https://www.outdooractive.com/it/r/27866363",
+   "step": "line",
+   "why": "the line is 4.59 km against 4 km published (15% apart)",
+   "km": 4,
+   "up": 82,
+   "time": "1:07",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9886363636363636,
+    "lc": 0.9517241379310345,
+    "km": 4.593174980050573,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "33778331",
+   "title": "Lago artificiale Mapragg",
+   "url": "https://www.outdooractive.com/it/r/33778331",
+   "step": "held",
+   "why": "340 m on tertiary or bigger roads",
+   "km": 9.3,
+   "up": 241,
+   "time": "2:43",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.328904763248437,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 36,
+   "mainRoad": 340,
+   "shade": 44,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59566345",
+   "title": "Rifugio Spitzmeilenhütte via Alp Fursch",
+   "url": "https://www.outdooractive.com/it/r/59566345",
+   "step": "drawn",
+   "why": "",
+   "km": 5.7,
+   "up": 321,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.720222467159413,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 2390,
+   "t3": 0
+  },
+  {
+   "id": "33755863",
+   "title": "Spig - Pizalun",
+   "url": "https://www.outdooractive.com/it/r/33755863",
+   "step": "held",
+   "why": "1280 m on tertiary or bigger roads",
+   "km": 12,
+   "up": 695,
+   "time": "4:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.992849846782431,
+    "lc": 0.9946605644546148,
+    "km": 11.939439372094455,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 3.59 (about 200 m)"
+   ],
+   "lanes": 3,
+   "mainRoad": 1280,
+   "shade": 0,
+   "t2": 1780,
+   "t3": 0
+  },
+  {
+   "id": "23430795",
+   "title": "Igis - Ganda - Landquart",
+   "url": "https://www.outdooractive.com/it/r/23430795",
+   "step": "held",
+   "why": "1450 m on tertiary or bigger roads",
+   "km": 10,
+   "up": 56,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.936363109154941,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 20,
+   "mainRoad": 1450,
+   "shade": 13,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430094",
+   "title": "Sargans - Gonzen - Kurhaus Alvier - Oberschan",
+   "url": "https://www.outdooractive.com/it/r/23430094",
+   "step": "size",
+   "why": "15.5 km / 1348 m published"
+  },
+  {
+   "id": "59460065",
+   "title": "Spitzmeilenhütte SAC via Zigerfurgglen/Calans",
+   "url": "https://www.outdooractive.com/it/r/59460065",
+   "step": "drawn",
+   "why": "",
+   "km": 7.2,
+   "up": 174,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.171910188737109,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 5580,
+   "t3": 0
+  },
+  {
+   "id": "23430485",
+   "title": "Percorso dello stupore Mels",
+   "url": "https://www.outdooractive.com/it/r/23430485",
+   "step": "held",
+   "why": "66% on lanes",
+   "km": 5.7,
+   "up": 53,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9894291754756871,
+    "lc": 1,
+    "km": 5.582278420526569,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 66,
+   "mainRoad": 10,
+   "shade": 29,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59413431",
+   "title": "Percorso panoramico Maschgenkamm - Prodkamm",
+   "url": "https://www.outdooractive.com/it/r/59413431",
+   "step": "drawn",
+   "why": "",
+   "km": 1.7,
+   "up": 22,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.732503942324448,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59818304",
+   "title": "Tannenboden - Seeben",
+   "url": "https://www.outdooractive.com/it/r/59818304",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 269,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.6293845183510047,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 5,
+   "mainRoad": 10,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430109",
+   "title": "Weisstannen - Foopass - Elm",
+   "url": "https://www.outdooractive.com/it/r/23430109",
+   "step": "size",
+   "why": "22.8 km / 1251 m published"
+  },
+  {
+   "id": "23430100",
+   "title": "Bad Ragaz - Porta Romana - Pfäfers - Bad Ragaz",
+   "url": "https://www.outdooractive.com/it/r/23430100",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide",
+   "km": 9.6,
+   "up": 328,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9750982961992136,
+    "lc": 0.9378036929057337,
+    "km": 10.486038122652168,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "52859629",
+   "title": "Pardiel - Laufböden al Pizol",
+   "url": "https://www.outdooractive.com/it/r/52859629",
+   "step": "line",
+   "why": "only 91% of the guide is within 25 m of the line; only 83% of the line is within 25 m of the guide; the line is 3.45 km against 3.1 km published (11% apart); no OSM path within 50 m of the guide for about 1000 m, first a",
+   "km": 3.1,
+   "up": 605,
+   "time": "1:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9142857142857143,
+    "lc": 0.8343949044585988,
+    "km": 3.4495375556697776,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "810506019",
+   "title": "Vino rotondo Zizers",
+   "url": "https://www.outdooractive.com/it/r/810506019",
+   "step": "drawn",
+   "why": "",
+   "km": 3.9,
+   "up": 104,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.9315099486503358,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 32,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59628154",
+   "title": "Tannenheim - Cafrida - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/59628154",
+   "step": "line",
+   "why": "oa59628154 is not drawable: the OSM network does not connect the guide between waypoints 4 and 5.",
+   "km": 2.8,
+   "up": 355,
+   "time": "1:10",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "59460823",
+   "title": "Maschgenkamm - Prodalp",
+   "url": "https://www.outdooractive.com/it/r/59460823",
+   "step": "drawn",
+   "why": "",
+   "km": 4.1,
+   "up": 0,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.116757834574298,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33803887",
+   "title": "Bettlerweg",
+   "url": "https://www.outdooractive.com/it/r/33803887",
+   "step": "size",
+   "why": "13.6 km / 939 m published"
+  },
+  {
+   "id": "23430210",
+   "title": "Percorso natura Flums-Kleinberg",
+   "url": "https://www.outdooractive.com/it/r/23430210",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 41,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9984779299847792,
+    "lc": 1,
+    "km": 7.488551440841029,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 26,
+   "mainRoad": 0,
+   "shade": 33,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33804230",
+   "title": "Valens - Pizolhütte",
+   "url": "https://www.outdooractive.com/it/r/33804230",
+   "step": "size",
+   "why": "21.3 km / 1403 m published"
+  },
+  {
+   "id": "23430106",
+   "title": "Vättis - Vättnerberg - Ladils - Vättis",
+   "url": "https://www.outdooractive.com/it/r/23430106",
+   "step": "size",
+   "why": "12.0 km / 1081 m published"
+  },
+  {
+   "id": "33777583",
+   "title": "Salaz - Zweierspitz - Maton",
+   "url": "https://www.outdooractive.com/it/r/33777583",
+   "step": "held",
+   "why": "880 m on tertiary or bigger roads",
+   "km": 13.9,
+   "up": 785,
+   "time": "4:43",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9554730983302412,
+    "lc": 0.9950124688279302,
+    "km": 13.212870349169613,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 6.14 (about 800 m)"
+   ],
+   "lanes": 42,
+   "mainRoad": 880,
+   "shade": 0,
+   "t2": 1860,
+   "t3": 0
+  },
+  {
+   "id": "23430522",
+   "title": "Percorso della meraviglia Pizol Pardiel",
+   "url": "https://www.outdooractive.com/it/r/23430522",
+   "step": "drawn",
+   "why": "",
+   "km": 4.8,
+   "up": 203,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.841582351473643,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.42 (295 m)",
+    "lift",
+    "closed"
+   ],
+   "boardFold": "km 4.42 (295 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804338641",
+   "title": "Raclette tour on the Grappa circular route",
+   "url": "https://www.outdooractive.com/it/r/804338641",
+   "step": "held",
+   "why": "390 m on tertiary or bigger roads",
+   "km": 3.2,
+   "up": 102,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.1646149971716175,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 24,
+   "mainRoad": 390,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430720",
+   "title": "Percorso Heidi",
+   "url": "https://www.outdooractive.com/it/r/23430720",
+   "step": "line",
+   "why": "the line is 10.59 km against 6.5 km published (63% apart); no OSM path within 50 m of the guide for about 1000 m, first at km 2.39",
+   "km": 6.5,
+   "up": 216,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9699248120300752,
+    "lc": 1,
+    "km": 10.589842356995684,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "27797326",
+   "title": "Percorso didattico dello stambecco",
+   "url": "https://www.outdooractive.com/it/r/27797326",
+   "step": "held",
+   "why": "87% on lanes",
+   "km": 1.8,
+   "up": 68,
+   "time": "0:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9883040935672515,
+    "km": 1.8887527189000717,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 87,
+   "mainRoad": 0,
+   "shade": 26,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33756033",
+   "title": "Alp Maton - Chimmispitz",
+   "url": "https://www.outdooractive.com/it/r/33756033",
+   "step": "line",
+   "why": "the line goes out and comes straight back once mid-walk, at km 8.43 (184 m)",
+   "km": 14.1,
+   "up": 612,
+   "time": "4:24",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9827742520398912,
+    "lc": 0.9907834101382489,
+    "km": 14.068935594830746,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "33805109",
+   "title": "Glarina",
+   "url": "https://www.outdooractive.com/it/r/33805109",
+   "step": "held",
+   "why": "3540 m on tertiary or bigger roads",
+   "km": 6.8,
+   "up": 185,
+   "time": "1:59",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.780973013303592,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 13,
+   "mainRoad": 3540,
+   "shade": 39,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33755936",
+   "title": "Haldensteiner Calanda",
+   "url": "https://www.outdooractive.com/it/r/33755936",
+   "step": "size",
+   "why": "16.2 km / 2344 m published"
+  },
+  {
+   "id": "33804118",
+   "title": "Lavadiel",
+   "url": "https://www.outdooractive.com/it/r/33804118",
+   "step": "line",
+   "why": "the line goes out and comes straight back 2 times mid-walk, at km 2.14 (86 m), km 2.36 (224 m)",
+   "km": 6.5,
+   "up": 281,
+   "time": "2:16",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9696969696969697,
+    "km": 6.987490745692687,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "33755569",
+   "title": "Punto panoramico Tabor",
+   "url": "https://www.outdooractive.com/it/r/33755569",
+   "step": "held",
+   "why": "1060 m on tertiary or bigger roads",
+   "km": 1.9,
+   "up": 73,
+   "time": "0:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.8979932637688965,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 20,
+   "mainRoad": 1060,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33804059",
+   "title": "Zanuzwald",
+   "url": "https://www.outdooractive.com/it/r/33804059",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 93% of the line is within 25 m of the guide; the line is 15.70 km against 7.7 km published (104% apart); no OSM path within 50 m of the guide for about 800 m, first ",
+   "km": 7.7,
+   "up": 761,
+   "time": "3:23",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9311531841652324,
+    "lc": 0.930477963997517,
+    "km": 15.698601729196854,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "33803999",
+   "title": "Glattrüti",
+   "url": "https://www.outdooractive.com/it/r/33803999",
+   "step": "held",
+   "why": "1410 m on tertiary or bigger roads",
+   "km": 4.2,
+   "up": 147,
+   "time": "1:18",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.979539641943734,
+    "lc": 0.9711111111111111,
+    "km": 4.358680230537342,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.6 (60 m)"
+   ],
+   "boardFold": "km 2.6 (60 m)",
+   "lanes": 24,
+   "mainRoad": 1410,
+   "shade": 31,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33755718",
+   "title": "Fluppibach",
+   "url": "https://www.outdooractive.com/it/r/33755718",
+   "step": "held",
+   "why": "1850 m on tertiary or bigger roads",
+   "km": 4.8,
+   "up": 10,
+   "time": "1:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.2441456808107745,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.3 (390 m), km 1.89 (110 m)"
+   ],
+   "boardFold": "km 1.3 (390 m), km 1.89 (110 m)",
+   "lanes": 12,
+   "mainRoad": 1850,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33755838",
+   "title": "Pfäfers - St.Margrethenberg",
+   "url": "https://www.outdooractive.com/it/r/33755838",
+   "step": "drawn",
+   "why": "",
+   "km": 2.8,
+   "up": 381,
+   "time": "1:12",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.764459520491598,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 100,
+   "shade": 1,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23430014",
+   "title": "Melser Geoweg",
+   "url": "https://www.outdooractive.com/it/r/23430014",
+   "step": "held",
+   "why": "56% on lanes",
+   "km": 6.2,
+   "up": 173,
+   "time": "1:53",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.103649604428334,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.67 (438 m)"
+   ],
+   "boardFold": "km 3.67 (438 m)",
+   "lanes": 56,
+   "mainRoad": 260,
+   "shade": 36,
+   "t2": 880,
+   "t3": 0
+  }
+ ]
+}
