@@ -1,5 +1,5 @@
 {
-  "_comment": "Flags on the Trails board that the owner has looked at and settled. Each entry clears one flag for one trail and says why. Any other flag on the same trail still shows. Delete an entry to raise the flag again.",
+  "_comment": "Flags on the Trails board that the owner has looked at and settled. Each entry clears one flag for one trail and says why. Any other flag on the same trail still shows. Delete an entry to raise the flag again. settles: \"held\" is a walk checked by hand and held: it leaves Research for Stopped (Decided) with the reason, until the entry is deleted.",
   "decisions": {
     "osm-20347406": {
       "settles": "stuck",
@@ -18,6 +18,84 @@
       "at": "2026-11-05",
       "decision": "Withdrawal kept",
       "note": "Cadini di Misurina viewpoint: no authority publishes a distance, climb or time, the usual approach rides the Col de Varda chairlift, and the path beyond is rated EEA (equipped) (#1280). It stays off the site unless an official source appears."
+    },
+    "osm-14379937": {
+      "settles": "held",
+      "at": "2026-12-09",
+      "decision": "Held: needs a walk photo",
+      "note": "Albannette petite boucle. No photograph taken on the walk: the only frames on the line (Mapillary, Panoramax) are shot through a car windscreen on the road, which the photo rule refuses. Reopens when a photo arrives (backoffice Photo requests sheet)."
+    },
+    "osm-15321786": {
+      "settles": "held",
+      "at": "2026-12-09",
+      "decision": "Held: needs a walk photo",
+      "note": "Circuit de la Comtesse Cécile. No photograph taken on the walk: the only frames on the line (Mapillary, Panoramax) are shot through a car windscreen on the road, which the photo rule refuses. Reopens when a photo arrives (backoffice Photo requests sheet)."
+    },
+    "osm-19760372": {
+      "settles": "held",
+      "at": "2026-12-09",
+      "decision": "Held: needs a walk photo",
+      "note": "Boucle du Moulin de Cornet. No photograph taken on the walk: the only frames on the line (Mapillary, Panoramax) are shot through a car windscreen on the road, which the photo rule refuses. Reopens when a photo arrives (backoffice Photo requests sheet)."
+    },
+    "osm-19531872": {
+      "settles": "held",
+      "at": "2026-12-02",
+      "decision": "Held: needs a walk photo",
+      "note": "Circuit des Demoiselles Coiffées: no photograph on the walk (Savoie hand check, 2 Dec). When one arrives, show the board's published 3 h, which matches the line."
+    },
+    "osm-16363583": {
+      "settles": "held",
+      "at": "2026-12-02",
+      "decision": "Held: road stretch and no photo",
+      "note": "Le Marais de Pré Lombard: road stretch over the limit and no photograph (Savoie hand check, 2 Dec; photo sheet row 336)."
+    },
+    "osm-9933643": {
+      "settles": "held",
+      "at": "2026-12-02",
+      "decision": "Held: road stretch",
+      "note": "Le Lac Vert: the line walks the tarmac road from the Plaine-Joux car park (Savoie hand check, 2 Dec)."
+    },
+    "osm-16490407": {
+      "settles": "held",
+      "at": "2026-12-02",
+      "decision": "Held: no official source",
+      "note": "Circuit des Sallanches: no authority publishes the walk's line, distance, climb or time (Savoie hand check, 2 Dec)."
+    },
+    "osm-11790553": {
+      "settles": "held",
+      "at": "2026-12-09",
+      "decision": "Held: the official line cannot be drawn",
+      "note": "Steger-Bühel-Runde: the official tour (Natz-Schabs, 2.5 km / 90 m / 1:00) has no OSM path within 50 m at km 0.92, about 400 m beside the SS49 near Viums. Re-checked 9 Dec with the line builder; reopens when the path is mapped."
+    },
+    "osm-12018939": {
+      "settles": "held",
+      "at": "2026-11-28",
+      "decision": "Held: road stretch",
+      "note": "Steinegger Höhenweg: 398 m on the Rosengartenstraße (tertiary, asphalt), over the hamlet-lanes rule (28 Nov)."
+    },
+    "osm-1116680": {
+      "settles": "held",
+      "at": "2026-11-05",
+      "decision": "Held: official page says closed",
+      "note": "Sextener Rundweg: the official page shows the route closed between station 3 (Spitzköfele) and station 4, and the line is only 11 of the official 15 km."
+    },
+    "osm-19697977": {
+      "settles": "held",
+      "at": "2026-12-02",
+      "decision": "Held: lift start",
+      "note": "Panoramaweg, Burgraviato – Merano: the start at the Kirchsteiger Alm needs the Ifinger or Falzeben gondola; walking up from Falzeben adds about 330 m and breaks the 810 m cap."
+    },
+    "osm-8510456": {
+      "settles": "held",
+      "at": "2026-11-05",
+      "decision": "Held: not sealable from official sources",
+      "note": "Dorfrundweg St. Sigmund: tried by hand on 5 Nov and not sealable from the official sources found."
+    },
+    "alpe-siusi": {
+      "settles": "held",
+      "at": "2026-12-09",
+      "decision": "Kept as Reviewed: offline-map pilot",
+      "note": "Alpe di Siusi Meadow Loop is the offline-map pilot wired into device tests, so it is never withdrawn; it stays Reviewed and is not sent through research."
     }
   }
 }

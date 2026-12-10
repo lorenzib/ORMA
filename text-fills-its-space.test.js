@@ -45,6 +45,7 @@ describe('text fills the space it has', () => {
     }
     const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
     expect(css).not.toMatch(/--guide-reading-width,760px/);
-    expect(css).not.toMatch(/\.guide-article\{max-width:760px/);
+    // About is a letter and keeps its narrow column (owner, 9 Dec).
+    expect(css).toMatch(/\.guide-article\{max-width:760px/);
   });
 });
