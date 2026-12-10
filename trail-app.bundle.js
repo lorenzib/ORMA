@@ -15161,23 +15161,28 @@ function initDetailPois(map, trail){
   // NOT_A_PHOTOGRAPH in backoffice/workflows/build-publication-staging.js.
   const ILLUSTRATION_TYPES=['ai-illustration','orma-illustration'];
   function isIllustration(trail){return ILLUSTRATION_TYPES.includes(String(trail?.imageSourceType||''));}
+  // A walk with no photograph is published with its ORMA route map as the
+  // picture (owner, 10 Dec 2026). Unlike an illustration it keeps its seal.
+  const ROUTE_MAP_TYPE='orma-route-map';
+  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  // The picture is not a real photo: the page and cards say "Photo wanted",
+  // and the walk stays off the home page and collections until one arrives.
+  function needsPhoto(trail){return isRouteMap(trail)||isIllustration(trail);}
 
   // ORMA's own caption for the picture is the trail's words, so an Italian
   // reader gets it in Italian (data/trail-text-it); a source's own credit
   // ("Title, author, licence") stays as written. The static page generator
   // passes its own translator, since it runs without i18n.js.
-  // A walk with no photo yet shows ORMA's route map of it (owner, 10 Dec 2026):
-  // not a photograph either, so it gets no "Photo:" line, but it is not an
-  // illustration under the 24 October rule and keeps the Verified seal.
-  const ROUTE_MAP_TYPE='orma-route-map';
-  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  // A route map is not a photograph either, so it gets no "Photo:" line, but
+  // it is not an illustration under the 24 October rule and keeps the
+  // Verified seal.
   const CAPTIONED=['licensed-source','moderator-upload','orma-illustration',ROUTE_MAP_TYPE];
   function heroCredit(trail,words=trailWords){
     const own=CAPTIONED.includes(String(trail?.imageSourceType||''));
     const say=text=>own&&typeof text==='string'?words(text.trim()):text;
-    if(isIllustration(trail)||isRouteMap(trail)){
+    if(needsPhoto(trail)){
       const credit=normalizeCredit({text:say(typeof trail.imageCredit==='string'?trail.imageCredit:trail?.imageCredit?.text),bare:true});
-      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail)}:null;
+      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail),notAPhoto:true}:null;
     }
     const raw=trail?.imageCredit;
     const credit=typeof raw==='string'?say(raw):(raw&&typeof raw==='object'?{...raw,text:say(raw.text)}:raw);
@@ -15225,7 +15230,7 @@ function initDetailPois(map, trail){
 
   function photoAlt(photo){return clean(trailWords(photo?.alt),500)||clean(photo?.caption,500)||tx('Trail photograph');}
 
-  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
+  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,needsPhoto,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
 });
 ;
 
@@ -16571,13 +16576,9 @@ function initTrailReports(map, trail){
       });
     updatePhotoStripControls(visible.length);
     if (!visible.length){
-      photosListEl.innerHTML = `<div class="empty-state empty-state--compact">
-        <p class="empty-state__title">${tx('No trail photos yet')}</p>
-        <p class="empty-state__copy">${tx('Add a recent, useful view so others can recognise the route and conditions.')}</p>
-        <div class="empty-state__actions"><button type="button" class="empty-state__action" data-empty-photo>${tx('Add the first photo')}</button></div>
-      </div>`;
-      const emptyPhoto = photosListEl.querySelector('[data-empty-photo]');
-      if (emptyPhoto) emptyPhoto.addEventListener('click', openPhotoModal);
+      // Photos and reviews share one card (owner, 10 Dec): with no photos the
+      // strip is simply left out; "Add a photo" sits in the card's header.
+      photosListEl.innerHTML = '';
       return;
     }
     photosListEl.innerHTML = visible.map((photo, index) => {
@@ -16836,6 +16837,24 @@ function initTrailReports(map, trail){
     });
   }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
+
+  // Only a member can rate, review or add a photo (owner, 10 Dec). A guest
+  // sees one line with Log in instead of the paws and the two buttons; after
+  // logging in they land on the review form. Nothing shows until sign-in is
+  // known, so a member never sees the guest line flash first.
+  const guestReview = document.getElementById('tpGuestReview');
+  const guestReviewBtn = document.getElementById('tpGuestReviewBtn');
+  function paintReviewAccess(user){
+    const member = !!user;
+    document.querySelectorAll('#td2ReviewsCard [data-member-only]').forEach(el => { el.hidden = !member; });
+    if (guestReview) guestReview.hidden = member;
+  }
+  if (guestReviewBtn) guestReviewBtn.addEventListener('click', () => openReviewModal());
+  function watchReviewAccess(){
+    if (window.DoloPawsAuth && typeof window.DoloPawsAuth.onChange === 'function') window.DoloPawsAuth.onChange(paintReviewAccess);
+  }
+  if (window.DoloPawsAuth) watchReviewAccess();
+  else window.addEventListener('dolopaws-auth-ready', watchReviewAccess, { once: true });
 
   let resumedAction = false;
   function resumePendingAction(user){
@@ -19576,11 +19595,21 @@ function addAlongTheWayMarks(map, t, beforeId){
   map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
     paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
   const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  const lngs = t.path.map(q => q[1]);
+  const midLng = (Math.min(...lngs) + Math.max(...lngs)) / 2;
+  const placed = [];
   marks.points.forEach(p => {
     const el = document.createElement('div');
     el.className = 'along-mark along-mark--' + p.kind;
     el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
-    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+    // A mark in the east half of the walk puts its label to the left, so it
+    // stays on the map rather than running off the right edge (10 Dec 2026).
+    // Two marks close together point their labels opposite ways.
+    const near = placed.find(q => Math.hypot((q.at[0] - p.at[0]) * 111, (q.at[1] - p.at[1]) * 111 * Math.cos(p.at[0] * Math.PI / 180)) < 0.6);
+    const flip = near ? !near.flip : p.at[1] > midLng;
+    placed.push({ at:p.at, flip });
+    if(flip) el.classList.add('along-mark--flip');
+    new maplibregl.Marker({ element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
   showStretch = ranges => {
     const pieces = along.pieces(t, ranges);
@@ -20458,13 +20487,13 @@ function renderTrail(t){
           link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
           return link;
         };
-        if(t.imageCreator && !credit.isIllustration){
+        if(t.imageCreator && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
           creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.isIllustration){
+        if(t.imageLicence && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
@@ -20473,6 +20502,28 @@ function renderTrail(t){
         }
         creditEl.hidden=false;
       }
+      // The picture is the walk's route map or an ORMA drawing, not a photo
+      // (owner, 10 Dec 2026): a small "Photo wanted" chip after its caption,
+      // leading to the walk's own Add a photo card.
+      if(creditEl && creditText && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!credit) creditText.replaceChildren();
+        const wanted=document.createElement('a');
+        wanted.href='#td2PhotosCard';wanted.className='td2-photo-wanted';wanted.textContent=tx('Photo wanted');
+        creditText.appendChild(wanted);
+        creditEl.hidden=false;
+      }
+      // The web page shows the picture as a tile on the map
+      // (trail-layout.js), where the caption is not shown: the chip hangs
+      // under the tile.
+      const tile = document.querySelector('.tl-phototile');
+      const tileNote = tile && tile.querySelector('.tl-photo-wanted');
+      if(tile && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!tileNote){
+          const note=document.createElement('span');
+          note.className='tl-photo-wanted';note.textContent=tx('Photo wanted');
+          tile.appendChild(note);
+        }
+      }else if(tileNote) tileNote.remove();
     }
   }
   document.getElementById('trailMeta').textContent =
@@ -22234,7 +22285,7 @@ if(document.querySelector('.td2')){
     };
     grid.innerHTML = picks.map(o => `
       <a class="tcard tcard--small near-card" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(o.id) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}`}" data-near-id="${esc(o.id)}">
-        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}><span class="tcard__verdict near-verdict" hidden></span></span>
+        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}>${o.imageIcon && window.DoloPawsTrailVisual && window.DoloPawsTrailVisual.photoWanted ? window.DoloPawsTrailVisual.photoWanted(o) : ''}<span class="tcard__verdict near-verdict" hidden></span></span>
         <span class="tcard__body">
           <span class="tcard__name">${esc(trailDisplayName(o))}${nearTick(o)}</span>
           <span class="tcard__meta">${esc(nearMeta(o))}</span>

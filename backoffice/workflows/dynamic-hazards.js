@@ -161,8 +161,38 @@ const FRENCH_ALPS_DEPARTMENT = Object.freeze({
   'alpes-de-haute-provence':'Alpes-de-Haute-Provence', 'alpes-maritimes':'Alpes-Maritimes',
 });
 
+// Austria and Germany warn by district (Bezirk, Kreis), not by region, and the
+// feed names each one. A walk's province is its district, so the pair is read
+// from here: the walk's province -> the district's name as the feed writes it.
+// Read against the feeds of 10 December 2026. A district missing here gets no
+// weather warning rather than a neighbour's.
+const DISTRICT_WARNING_AREA = Object.freeze({
+  'meteoalarm-austria': Object.freeze({
+    imst:'Imst', innsbruck:'Innsbruck (Stadt)', 'innsbruck-land':'Innsbruck (Land)', kufstein:'Kufstein',
+    kitzbuehel:'Kitzbühel', landeck:'Landeck', reutte:'Reutte', schwaz:'Schwaz', osttirol:'Lienz', lienz:'Lienz',
+    spittal:'Spittal an der Drau', hermagor:'Hermagor', villach:'Villach (Stadt)', 'villach-land':'Villach Land',
+    'zell-am-see':'Zell am See', 'st-johann-im-pongau':'Sankt Johann im Pongau', pongau:'Sankt Johann im Pongau',
+    tamsweg:'Tamsweg', hallein:'Hallein', 'salzburg-umgebung':'Salzburg-Umgebung',
+  }),
+  'meteoalarm-germany': Object.freeze({
+    'garmisch-partenkirchen':'Kreis Garmisch-Partenkirchen', miesbach:'Kreis Miesbach',
+    rosenheim:'Kreis und Stadt Rosenheim', traunstein:'Kreis Traunstein',
+    'berchtesgadener-land':'Kreis Berchtesgadener Land', 'bad-toelz-wolfratshausen':'Kreis Bad Tölz-Wolfratshausen',
+    'weilheim-schongau':'Kreis Weilheim-Schongau', oberallgaeu:'Kreis Oberallgäu', ostallgaeu:'Kreis Ostallgäu',
+  }),
+});
+const DISTRICT_SOURCE_FOR_REGION = Object.freeze({tyrol:'meteoalarm-austria', bavaria:'meteoalarm-germany'});
+
+/** The district a walk is warned under and the feed that names it, or null. */
+function trailWarningDistrict(trail){
+  const sourceKey = DISTRICT_SOURCE_FOR_REGION[trail.region];
+  const name = sourceKey && DISTRICT_WARNING_AREA[sourceKey][trail.province];
+  return name ? {sourceKey, name} : null;
+}
+
 function trailWarningArea(trail){
   const text = `${trail.area || ''} ${trail.valley || ''}`.toLowerCase();
+  if(trail.region === 'lombardy') return 'Lombardia';
   if(trail.region === 'savoy') return trail.province === 'haute-savoie' ? 'Haute-Savoie' : 'Savoie';
   if(trail.region === 'aosta') return 'Valle d\'Aosta';
   if(trail.region === 'piedmont') return 'Piemonte';
@@ -263,6 +293,11 @@ function warningKey(hazard){
 
 function alertAppliesToTrail(alert, trail){
   if(alert.kind === 'avalanche') return avalancheAppliesToTrail(alert, trail);
+  // A district is matched by its whole name and only in its own country's feed:
+  // "Villach Land" is not "Villach (Stadt)", and Italy has its own Imst-like names.
+  const district = trailWarningDistrict(trail);
+  if(district) return alert.sourceKey === district.sourceKey && String(alert.area || '').trim() === district.name;
+  if(DISTRICT_SOURCE_FOR_REGION[trail.region] || Object.hasOwn(DISTRICT_WARNING_AREA, alert.sourceKey)) return false;
   const target = trailWarningArea(trail);
   if(!target) return false;
   const area = alert.area.toLowerCase();
@@ -271,6 +306,8 @@ function alertAppliesToTrail(alert, trail){
   const alternatives = {
     'Trentino-Alto Adige': /trentino|alto adige|s[uü]dtirol/,
     Veneto: /veneto/,
+    Lombardia: /lombardia|lombardy/,
+    Liguria: /liguria/,
     'Friuli-Venezia Giulia': /friuli|venezia giulia/,
     "Valle d'Aosta": /aosta|vall[eé]e d.aoste/,
     Piemonte: /piemonte|piedmont/,

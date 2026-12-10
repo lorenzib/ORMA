@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261210-1">
+<link rel="stylesheet" href="styles.css?v=20261210-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -347,8 +347,11 @@
      is a compact row: photo left, facts right, four to a screen.
      ============================================================ */
   @media(max-width:700px){
-    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
-    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    /* The dog line sits beside the title when it fits whole; otherwise it
+       takes its own row under it instead of leaving a word alone on a
+       second line (10 Dec). It does not shrink, so it never breaks early. */
+    .browse-design-head{flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{flex:0 0 auto;max-width:100%;margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
     #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
@@ -1613,8 +1616,8 @@
 </footer>
 
 <script src="orma-icons.js?v=20261204-1"></script>
-<script src="mobile-nav.js?v=20261210-1"></script>
-<script src="i18n.js?v=20261210-1"></script>
+<script src="mobile-nav.js?v=20261210-2"></script>
+<script src="i18n.js?v=20261210-2"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1625,7 +1628,8 @@
 <script src="scoring.js?v=20260815-4"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
-<script src="trail-card-visual.js?v=20260902-1" defer></script>
+<script src="trail-photo-provenance.js?v=20261210-1" defer></script>
+<script src="trail-card-visual.js?v=20261210-1" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>
