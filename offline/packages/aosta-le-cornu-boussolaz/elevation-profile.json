@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-cornu-boussolaz",
+  "distanceKm": 6.5,
+  "ascentM": 661,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1494
+    },
+    {
+      "km": 0.5,
+      "elev": 1551
+    },
+    {
+      "km": 1,
+      "elev": 1632
+    },
+    {
+      "km": 1.5,
+      "elev": 1728
+    },
+    {
+      "km": 2,
+      "elev": 1855
+    },
+    {
+      "km": 2.5,
+      "elev": 1976
+    },
+    {
+      "km": 3,
+      "elev": 2124
+    },
+    {
+      "km": 3.3,
+      "elev": 2156
+    },
+    {
+      "km": 3.4,
+      "elev": 2154
+    },
+    {
+      "km": 3.9,
+      "elev": 2063
+    },
+    {
+      "km": 4.4,
+      "elev": 1888
+    },
+    {
+      "km": 4.9,
+      "elev": 1754
+    },
+    {
+      "km": 5.4,
+      "elev": 1681
+    },
+    {
+      "km": 5.9,
+      "elev": 1600
+    },
+    {
+      "km": 6.4,
+      "elev": 1510
+    },
+    {
+      "km": 6.5,
+      "elev": 1494
+    }
+  ]
+}

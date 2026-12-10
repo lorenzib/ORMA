@@ -65,10 +65,11 @@ const regionsApi = (() => {
 // Ossola lies west of 9°E too.
 // The French Alps south of Savoy are France too, so a French lift there
 // follows its nearest locality rather than going to Savoy.
-const WEST_REGIONS = ['aosta', 'piedmont', 'switzerland', 'frenchalps'];
+const WEST_REGIONS = ['aosta', 'piedmont', 'switzerland', 'frenchalps', 'provence'];
 let anchorTrails = [];
 function frenchRegionForPoint(lng, lat) {
-  return regionForPoint(lng, lat) === 'frenchalps' ? 'frenchalps' : 'savoy';
+  const region = regionForPoint(lng, lat);
+  return region === 'frenchalps' || region === 'provence' ? region : 'savoy';
 }
 function regionForPoint(lng, lat) {
   if (!Number.isFinite(lng) || !Number.isFinite(lat)) return null;
@@ -157,7 +158,7 @@ const trails = loadTrails();
 // point east of it: a lift by Lake Como is not an Aosta lift because the
 // Gressoney walks happen to be the nearest trails.
 anchorTrails = trails.filter(trail => trail.region && trail.region !== 'savoy' && trail.region !== 'aosta'
-  && trail.region !== 'piedmont' && trail.region !== 'frenchalps'
+  && trail.region !== 'piedmont' && trail.region !== 'frenchalps' && trail.region !== 'provence'
   && Number.isFinite(trail.lat) && Number.isFinite(trail.lng));
 const gondolas = loadGondolas();
 const regionIds = Object.keys(regionsApi.REGIONS);

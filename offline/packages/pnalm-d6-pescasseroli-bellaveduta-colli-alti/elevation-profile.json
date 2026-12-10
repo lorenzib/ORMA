@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+  "distanceKm": 13.5,
+  "ascentM": 344,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1158
+    },
+    {
+      "km": 1,
+      "elev": 1241
+    },
+    {
+      "km": 2.1,
+      "elev": 1237
+    },
+    {
+      "km": 3.1,
+      "elev": 1275
+    },
+    {
+      "km": 4.1,
+      "elev": 1357
+    },
+    {
+      "km": 5.2,
+      "elev": 1425
+    },
+    {
+      "km": 6.2,
+      "elev": 1455
+    },
+    {
+      "km": 6.3,
+      "elev": 1462
+    },
+    {
+      "km": 7,
+      "elev": 1446
+    },
+    {
+      "km": 8.1,
+      "elev": 1439
+    },
+    {
+      "km": 9.1,
+      "elev": 1381
+    },
+    {
+      "km": 10.1,
+      "elev": 1298
+    },
+    {
+      "km": 11.2,
+      "elev": 1245
+    },
+    {
+      "km": 12.2,
+      "elev": 1244
+    },
+    {
+      "km": 13.2,
+      "elev": 1201
+    },
+    {
+      "km": 13.5,
+      "elev": 1158
+    }
+  ]
+}

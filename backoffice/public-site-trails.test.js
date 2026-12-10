@@ -676,10 +676,23 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    // Then 936 and 934 with 60 walks on waymarked OSM/CAI paths in the
+    // Then 881 and 879 with the first Apennines walks, on paths of the
+    // Abruzzo, Lazio and Molise National Park that the park opens to dogs
+    // on a lead.
+    // Then 901 and 899 with the first walks of the new Provence & Côte
+    // d’Azur region, from the regional nature parks of the Verdon,
+    // Mont-Ventoux, Sainte-Baume and Préalpes d’Azur.
+    // Then 906 and 904 with five walks held only for the winter quota:
+    // Pian, Penìa and Prà Repe in the Val di Fassa, the Riederstein above
+    // Tegernsee and the Friedensweg above Thurn.
+    // Then 966 and 964 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley and Piedmont (OSM west lane, batch 1).
+    // Then 983 and 981 with photo-held Dolomites walks built with their
+    // route map as the picture (owner, 10 December 2026).
+    // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(936);
-    expect(currentSiteTrails(catalogue)).toHaveLength(934);
+    expect(catalogue).toHaveLength(1043);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
   });
 
   test('requires the artwork the public trail page needs',()=>{

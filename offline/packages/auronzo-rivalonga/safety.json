@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-rivalonga",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 622,
+    "highestPointM": 1510,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 46.547802,
+    "lng": 12.454238,
+    "label": "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5655472,
+      "lng": 12.4700731,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.1 km is a T2 mountain path: the steep climb beside the Salon torrent is slippery in places from the water, so wear proper shoes and come down slowly with your dog.",
+    "The gravel road in the Val Ostera is used by forestry vehicles: keep your dog close if one comes.",
+    "Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 13 up the Val Ostera to Passo Sant’Antonio": "13 - Rivalonga (Auronzo)",
+    "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start": "L’ex macello pubblico nella borgata De Filippo di Villapiccola, la partenza indicata",
+    "About 1.1 km is a T2 mountain path: the steep climb beside the Salon torrent is slippery in places from the water, so wear proper shoes and come down slowly with your dog.": "Circa 1,1 km è un sentiero di montagna T2: la ripida salita accanto al torrente Salon è a tratti scivolosa per l’acqua, quindi indossa scarpe adatte e scendi con calma con il cane.",
+    "The gravel road in the Val Ostera is used by forestry vehicles: keep your dog close if one comes.": "La strada sterrata in Val Ostera è percorsa da mezzi forestali: tieni il cane vicino se ne arriva uno.",
+    "Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there.": "Al Passo Sant’Antonio passa una strada (SP532): al passo tieni il cane al guinzaglio e torna indietro da lì."
+  }
+}
