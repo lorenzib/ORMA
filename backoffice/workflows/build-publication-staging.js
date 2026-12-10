@@ -287,13 +287,18 @@ const EXISTING_IMAGE_FIELDS=Object.freeze(['imageIcon','imageCredit','heroImage'
  * photograph of it: an illustrated trail stays Reviewed.
  */
 const NOT_A_PHOTOGRAPH=Object.freeze(['ai-illustration','orma-illustration']);
+// A walk's ORMA route map (owner, 10 December 2026: a walk with no photo
+// publishes with it and keeps the Verified seal) is not a photograph either,
+// so it never stands in for one here; it is kept out of NOT_A_PHOTOGRAPH only
+// because that list also means "never Verified".
+const NO_PHOTOGRAPH=Object.freeze([...NOT_A_PHOTOGRAPH,'orma-route-map']);
 
 function existingImageFields(trail){
   if(!trail||!String(trail.imageIcon||'').trim()||!String(trail.heroImage||'').trim()
     ||!String(trail.imageAlt||'').trim()||!String(trail.imageCreditText||trail.imageCredit||'').trim())return null;
   // Who took it, and under what terms. A credit says where it came from.
   if(!String(trail.imageLicence||'').trim()||!String(trail.imageCreator||'').trim())return null;
-  if(NOT_A_PHOTOGRAPH.includes(String(trail.imageSourceType||'')))return null;
+  if(NO_PHOTOGRAPH.includes(String(trail.imageSourceType||'')))return null;
   return Object.fromEntries(EXISTING_IMAGE_FIELDS.filter(key=>trail[key]!==undefined).map(key=>[key,trail[key]]));
 }
 
@@ -370,7 +375,7 @@ function buildPublicationStaging(editorialQueue, execution, reviewQueue, options
     const visualOutput = outputs.get(visualJobId);
     // A drawn picture never stands in for a photograph, whichever lane brings it.
     const hero = visualOutput?.result?.candidates?.find(candidate => candidate.status === 'ready'
-      && !NOT_A_PHOTOGRAPH.includes(String(candidate.imageSourceType||candidate.sourceType||''))) || null;
+      && !NO_PHOTOGRAPH.includes(String(candidate.imageSourceType||candidate.sourceType||''))) || null;
     const about = section(copyOutput?.result, 'About the trail');
     const dog = section(copyOutput?.result, 'Why it suits dogs');
     const practical = section(copyOutput?.result, 'Important practical notes');
