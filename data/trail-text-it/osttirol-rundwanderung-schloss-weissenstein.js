@@ -9,6 +9,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Rauterplatz, the centre of Matrei in Osttirol, the board’s start": "Rauterplatz, il centro di Matrei in Osttirol, la partenza indicata dalla scheda ufficiale",
   "A pale castle with a square tower on a wooded crag above a rock face, with green slopes and low cloud behind, in Matrei in Osttirol": "Un castello chiaro con una torre quadrata su uno sperone boscoso sopra una parete rocciosa, con pendii verdi e nuvole basse alle spalle, a Matrei in Osttirol",
   "About half the loop is under trees, mostly in the castle park; the village streets are open.": "Circa metà dell'anello è sotto gli alberi, soprattutto nel parco del castello; le strade del paese sono aperte.",
+  "A short loop from the centre of Matrei in Osttirol to the park below Schloss Weißenstein, with animal sculptures and nature boards along the way.": "Un breve anello dal centro di Matrei in Osttirol fino al parco sotto lo Schloss Weißenstein, con sculture di animali e pannelli sulla natura lungo il percorso.",
+  "On a lead": "Al guinzaglio",
+  "Felbertauern road": "Strada del Felbertauern",
+  "Some shade": "Un po’ d’ombra",
+  "Places to eat": "Dove mangiare",
+  "Mostly village lanes: lead throughout, muzzle carried.": "Quasi tutto su stradine di paese: guinzaglio sempre, museruola al seguito.",
+  "About 450 m on the path beside it (80 km/h), and village streets.": "Circa 450 m sul sentiero accanto (80 km/h) e strade di paese.",
+  "About half the walk.": "Circa metà della passeggiata.",
+  "Gasthof Hinteregger and more in Matrei.": "Gasthof Hinteregger e altri a Matrei.",
+  "Rauterplatz, Matrei in Osttirol": "Rauterplatz, Matrei in Osttirol",
+  "Where": "Dove",
+  "The centre of Matrei": "Il centro di Matrei",
   "From the Rauterplatz in Matrei along the Proßeggweg to the turn below the castle, up the Neuer Schlossbergweg round the castle hill to the wide gravel track (fine for pushchairs) in the Schloss Weißenstein park; along it into the park and back, then down the track through the gate to the Felbertauern road and along the path beside it, past the pharmacy, back to the centre.": "Dal Rauterplatz a Matrei lungo il Proßeggweg fino al bivio sotto il castello, su per il Neuer Schlossbergweg attorno al colle del castello fino all'ampia strada sterrata (adatta ai passeggini) nel parco di Schloss Weißenstein; lungo questa nel parco e ritorno, poi giù per la strada sterrata oltre il cancello fino alla strada del Felbertauern e lungo il percorso pedonale a fianco, oltre la farmacia, di ritorno in centro.",
   "Schloss Weißenstein above Matrei": "Schloss Weißenstein sopra Matrei"
 });
