@@ -15,6 +15,14 @@ A run **screens** one pool and reports what it finds. It never builds walks into
   - Allow at least 1 s between requests (5 s for Commons).
   - Back off on 429, 509 and 5xx.
 
+## Pre-screen first (since 10 Dec 2026)
+`node scouting/tools/prescreen.js "<publisher>"` runs steps 2 to 4 below for a whole pool in one go, unattended, and writes `scouting/prescreen/<pool>.md`: the walks worth a scout's reading, and why each of the others fell out. `--status=proposed` does every queue row with that status. It is read-only (never `--apply`, never touches the queue), so any pool can be pre-screened at any time, and a second run carries on where the first stopped.
+
+- Work folders are kept in `~/.cache/orma/prescreen/<pool>` and OSM tiles are shared by every pool in `~/.cache/orma/osm-grid`.
+- A line that goes out and back **where the board's own line does** is no longer refused in the dry run: it is listed with the flag "board's own out-and-back, owner check" and the stretches, ready for the side-trip or walkedTwice call. A fold the board line does not have is still refused.
+- The page-word flags (lift, snowshoes, winter path, variant, stage, closed) are hints for the reader, not verdicts.
+- A run that starts from a pre-screen report still does everything from "Variant wording" in step 4 onwards: the page text, times, parks, photos, dogs, directions, findings.
+
 ## 0. Setup
 ```bash
 DATE=$(date -u +%F)
