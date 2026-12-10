@@ -1,0 +1,179 @@
+{
+ "publisher": "Goms Tourismus",
+ "slug": "goms-tourismus",
+ "funnel": {
+  "tours": 11,
+  "outOfScope": 0,
+  "size": 6,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 1,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 3,
+  "worthReading": 1
+ },
+ "rows": [
+  {
+   "id": "53744826",
+   "title": "Percorso ad anello Matte - Oberwald",
+   "url": "https://www.outdooractive.com/it/r/53744826",
+   "step": "line",
+   "why": "only 57% of the guide is within 25 m of the line; only 40% of the line is within 25 m of the guide; the line is 5.49 km against 1.8 km published (205% apart); no OSM path within 50 m of the guide for about 1000 m, first ",
+   "km": 1.8,
+   "up": 9,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.572463768115942,
+    "lc": 0.4031890660592255,
+    "km": 5.487832263870291,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "19116840",
+   "title": "Cultural route in Geschinen",
+   "url": "https://www.outdooractive.com/it/r/19116840",
+   "step": "size",
+   "why": "0.6 km / 17 m published"
+  },
+  {
+   "id": "53504438",
+   "title": "Percorso culturale Grafschaft",
+   "url": "https://www.outdooractive.com/it/r/53504438",
+   "step": "held",
+   "why": "1820 m on tertiary or bigger roads",
+   "km": 6.2,
+   "up": 205,
+   "time": "0:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9961464354527938,
+    "lc": 1,
+    "km": 5.819332674581619,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.28 (67 m), km 2.06 (86 m), km 3.76 (86 m), km 4.54 (67 m)"
+   ],
+   "boardFold": "km 1.28 (67 m), km 2.06 (86 m), km 3.76 (86 m), km 4.54 (67 m)",
+   "lanes": 45,
+   "mainRoad": 1820,
+   "shade": 1,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "19116730",
+   "title": "Via Alp Lenges to the Furka Pass",
+   "url": "https://www.outdooractive.com/it/r/19116730",
+   "step": "size",
+   "why": "12.7 km / 1182 m published"
+  },
+  {
+   "id": "19116868",
+   "title": "Cultural route in Münster",
+   "url": "https://www.outdooractive.com/it/r/19116868",
+   "step": "size",
+   "why": "0.5 km / 13 m published"
+  },
+  {
+   "id": "19116837",
+   "title": "Percorso Kneipp Blitzingen",
+   "url": "https://www.outdooractive.com/it/r/19116837",
+   "step": "drawn",
+   "why": "",
+   "km": 2.8,
+   "up": 180,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9813829787234043,
+    "km": 3.0131718764618816,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 28,
+   "mainRoad": 0,
+   "shade": 31,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "19116860",
+   "title": "Circular hike from Grimsel Pass - Sidelhorn via Jostsee",
+   "url": "https://www.outdooractive.com/it/r/19116860",
+   "step": "held",
+   "why": "1620 m graded T3 or harder in OSM",
+   "km": 8.5,
+   "up": 643,
+   "time": "3:22",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9814126394052045,
+    "lc": 0.9953307392996109,
+    "km": 8.362835191643985,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 7.09 (about 200 m), km 7.12 (about 200 m)"
+   ],
+   "lanes": 7,
+   "mainRoad": 340,
+   "shade": 0,
+   "t2": 5010,
+   "t3": 1620
+  },
+  {
+   "id": "37551901",
+   "title": "Blinnenhorn route",
+   "url": "https://www.outdooractive.com/it/r/37551901",
+   "step": "size",
+   "why": "105.0 km / 7368 m published"
+  },
+  {
+   "id": "19116788",
+   "title": "Passeggiata ad anello Furkapass-Tällistock",
+   "url": "https://www.outdooractive.com/it/r/19116788",
+   "step": "held",
+   "why": "460 m graded T3 or harder in OSM",
+   "km": 10.9,
+   "up": 450,
+   "time": "3:39",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9950372208436724,
+    "lc": 0.9789954337899544,
+    "km": 11.029907518170656,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 6560,
+   "t3": 460
+  },
+  {
+   "id": "54670149",
+   "title": "Niederwald village walk",
+   "url": "https://www.outdooractive.com/it/r/54670149",
+   "step": "size",
+   "why": "0.5 km / 26 m published"
+  },
+  {
+   "id": "113264029",
+   "title": "Rottenweg",
+   "url": "https://www.outdooractive.com/it/r/113264029",
+   "step": "size",
+   "why": "19.7 km / 49 m published"
+  }
+ ]
+}

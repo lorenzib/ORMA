@@ -1,0 +1,853 @@
+{
+ "publisher": "Haslital Tourismus",
+ "slug": "haslital-tourismus",
+ "funnel": {
+  "tours": 46,
+  "outOfScope": 0,
+  "size": 20,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 5,
+  "lineRefusedBy": {
+   "line and board line differ": 2,
+   "length differs from the published km": 1,
+   "OSM paths do not connect": 1,
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 14,
+  "worthReading": 7
+ },
+ "rows": [
+  {
+   "id": "23431889",
+   "title": "Hike High Moor",
+   "url": "https://www.outdooractive.com/it/r/23431889",
+   "step": "size",
+   "why": "15.7 km / 722 m published"
+  },
+  {
+   "id": "23431935",
+   "title": "Percorso panoramico Hasliberg",
+   "url": "https://www.outdooractive.com/it/r/23431935",
+   "step": "held",
+   "why": "380 m on tertiary or bigger roads",
+   "km": 8.6,
+   "up": 355,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9978260869565218,
+    "km": 8.806387678103105,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 46,
+   "mainRoad": 380,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23432004",
+   "title": "Sidelhorn",
+   "url": "https://www.outdooractive.com/it/r/23432004",
+   "step": "held",
+   "why": "810 m graded T3 or harder in OSM",
+   "km": 7.2,
+   "up": 653,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.436171839835861,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 12,
+   "mainRoad": 210,
+   "shade": 0,
+   "t2": 5490,
+   "t3": 810
+  },
+  {
+   "id": "59438435",
+   "title": "Color magic in the Chaltenbrunnen raised bog",
+   "url": "https://www.outdooractive.com/it/r/59438435",
+   "step": "size",
+   "why": "15.0 km / 1080 m published"
+  },
+  {
+   "id": "59580385",
+   "title": "Dal passo del Brünig attraverso la Halgenfluh a Hohfluh",
+   "url": "https://www.outdooractive.com/it/r/59580385",
+   "step": "drawn",
+   "why": "",
+   "km": 10.4,
+   "up": 570,
+   "time": "3:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.440930886102118,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 30,
+   "mainRoad": 10,
+   "shade": 7,
+   "t2": 250,
+   "t3": 0
+  },
+  {
+   "id": "60021927",
+   "title": "Dal Brünig al giardino incantato Brääch",
+   "url": "https://www.outdooractive.com/it/r/60021927",
+   "step": "held",
+   "why": "580 m on tertiary or bigger roads",
+   "km": 9.4,
+   "up": 654,
+   "time": "1:40",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.243773081752696,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.41 (268 m), km 6.84 (268 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 2.41 (268 m), km 6.84 (268 m)",
+   "lanes": 20,
+   "mainRoad": 580,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60017873",
+   "title": "Lischen: paradiso floreale a Hasliberg",
+   "url": "https://www.outdooractive.com/it/r/60017873",
+   "step": "size",
+   "why": "one way, doubled 14.8 km / 811 m",
+   "km": 14.8,
+   "up": 811,
+   "time": "2:10",
+   "oneWay": true
+  },
+  {
+   "id": "23431948",
+   "title": "Gaulihütte",
+   "url": "https://www.outdooractive.com/it/r/23431948",
+   "step": "size",
+   "why": "11.3 km / 1575 m published"
+  },
+  {
+   "id": "60016235",
+   "title": "La Blindlaui: un dirupo verde sopra l'Aare",
+   "url": "https://www.outdooractive.com/it/r/60016235",
+   "step": "size",
+   "why": "one way, doubled 17.8 km / 643 m",
+   "km": 17.8,
+   "up": 643,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "60732223",
+   "title": "Isole panoramiche nel mare di bosco",
+   "url": "https://www.outdooractive.com/it/r/60732223",
+   "step": "size",
+   "why": "one way, doubled 16.6 km / 655 m",
+   "km": 16.6,
+   "up": 655,
+   "time": "2:20",
+   "oneWay": true
+  },
+  {
+   "id": "23431926",
+   "title": "Brienzer Rothorn - Br&uuml;nigpass (ridge hike)",
+   "url": "https://www.outdooractive.com/it/r/23431926",
+   "step": "size",
+   "why": "one way, doubled 25.0 km / 2186 m",
+   "km": 25,
+   "up": 2186,
+   "time": "5:00",
+   "oneWay": true
+  },
+  {
+   "id": "50823026",
+   "title": "Percorso delle palline Hasliberg",
+   "url": "https://www.outdooractive.com/it/r/50823026",
+   "step": "drawn",
+   "why": "",
+   "km": 6.6,
+   "up": 378,
+   "time": "0:57",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.49533003544443,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 19,
+   "mainRoad": 170,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431937",
+   "title": "Engelhornhütte",
+   "url": "https://www.outdooractive.com/it/r/23431937",
+   "step": "size",
+   "why": "one way, doubled 17.0 km / 1428 m",
+   "km": 17,
+   "up": 1428,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "63827198",
+   "title": "A mountain village tells, audio tour through Guttannen",
+   "url": "https://www.outdooractive.com/it/r/63827198",
+   "step": "line",
+   "why": "only 95% of the guide is within 25 m of the line",
+   "km": 3.1,
+   "up": 53,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9479553903345725,
+    "lc": 0.9664429530201343,
+    "km": 2.807905955173996,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "63230717",
+   "title": "To Alp Breitenboden in the Reichenbach valley",
+   "url": "https://www.outdooractive.com/it/r/63230717",
+   "step": "size",
+   "why": "15.0 km / 830 m published"
+  },
+  {
+   "id": "23431950",
+   "title": "Gibelweg",
+   "url": "https://www.outdooractive.com/it/r/23431950",
+   "step": "size",
+   "why": "one way, doubled 17.4 km / 791 m",
+   "km": 17.4,
+   "up": 791,
+   "time": "2:30",
+   "oneWay": true
+  },
+  {
+   "id": "59415797",
+   "title": "Valle Urbachtal per intenditori",
+   "url": "https://www.outdooractive.com/it/r/59415797",
+   "step": "drawn",
+   "why": "",
+   "km": 9.1,
+   "up": 620,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9875,
+    "km": 9.413179730830946,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.64 (2372 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 4.64 (2372 m)",
+   "lanes": 38,
+   "mainRoad": 40,
+   "shade": 58,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59578520",
+   "title": "Gems in the Reichenbachtal: Chaltenbrunnen – Engelhornhütte – Rosenlaui",
+   "url": "https://www.outdooractive.com/it/r/59578520",
+   "step": "size",
+   "why": "one way, doubled 17.6 km / 1480 m",
+   "km": 17.6,
+   "up": 1480,
+   "time": "3:50",
+   "oneWay": true
+  },
+  {
+   "id": "23432020",
+   "title": "Percorso ad anello Gschwandtenmad",
+   "url": "https://www.outdooractive.com/it/r/23432020",
+   "step": "held",
+   "why": "61% on lanes",
+   "km": 6.4,
+   "up": 146,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9894736842105263,
+    "lc": 0.9822580645161291,
+    "km": 6.498746051157203,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.01 (65 m)",
+    "lift",
+    "winter path",
+    "variant"
+   ],
+   "boardFold": "km 1.01 (65 m)",
+   "lanes": 61,
+   "mainRoad": 0,
+   "shade": 31,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802805303",
+   "title": "Percorso Goldvreneli",
+   "url": "https://www.outdooractive.com/it/r/802805303",
+   "step": "held",
+   "why": "740 m on tertiary or bigger roads",
+   "km": 3.5,
+   "up": 77,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.478337626351054,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.49 (420 m), km 1.91 (420 m)",
+    "variant"
+   ],
+   "boardFold": "km 1.49 (420 m), km 1.91 (420 m)",
+   "lanes": 76,
+   "mainRoad": 740,
+   "shade": 1,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431922",
+   "title": "Horizontweg",
+   "url": "https://www.outdooractive.com/it/r/23431922",
+   "step": "size",
+   "why": "one way, doubled 20.0 km / 833 m",
+   "km": 20,
+   "up": 833,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "59610019",
+   "title": "Dalla Tällihütte ai prati fioriti ai piedi del Titlis",
+   "url": "https://www.outdooractive.com/it/r/59610019",
+   "step": "size",
+   "why": "one way, doubled 26.6 km / 1632 m",
+   "km": 26.6,
+   "up": 1632,
+   "time": "4:45",
+   "oneWay": true
+  },
+  {
+   "id": "23431931",
+   "title": "Sonnenweg (Alpen tower - Käserstatt)",
+   "url": "https://www.outdooractive.com/it/r/23431931",
+   "step": "drawn",
+   "why": "",
+   "km": 11.4,
+   "up": 555,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9867695700110254,
+    "lc": 1,
+    "km": 11.542629031658471,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 5230,
+   "t3": 0
+  },
+  {
+   "id": "63229639",
+   "title": "Splendida arena montana a Trift",
+   "url": "https://www.outdooractive.com/it/r/63229639",
+   "step": "size",
+   "why": "one way, doubled 17.0 km / 1340 m",
+   "km": 17,
+   "up": 1340,
+   "time": "3:20",
+   "oneWay": true
+  },
+  {
+   "id": "60733736",
+   "title": "Escursione di fondovalle nella selvaggia valle di Gadmen",
+   "url": "https://www.outdooractive.com/it/r/60733736",
+   "step": "size",
+   "why": "one way, doubled 23.8 km / 777 m",
+   "km": 23.8,
+   "up": 777,
+   "time": "3:15",
+   "oneWay": true
+  },
+  {
+   "id": "804905942",
+   "title": "Percorso circolare Bsangtenfluh (punto panoramico)",
+   "url": "https://www.outdooractive.com/it/r/804905942",
+   "step": "line",
+   "why": "the line is 3.08 km against 3.5 km published (12% apart)",
+   "km": 3.5,
+   "up": 82,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.0795233997210993,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "23431939",
+   "title": "Dossenhütte",
+   "url": "https://www.outdooractive.com/it/r/23431939",
+   "step": "size",
+   "why": "19.4 km / 1474 m published"
+  },
+  {
+   "id": "804905858",
+   "title": "Giro del villaggio Goldern",
+   "url": "https://www.outdooractive.com/it/r/804905858",
+   "step": "held",
+   "why": "470 m on tertiary or bigger roads",
+   "km": 2.2,
+   "up": 113,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.2385924129636616,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 56,
+   "mainRoad": 470,
+   "shade": 4,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "63230220",
+   "title": "Oltscherenalp: mountain enjoyment away from the hustle and bustle",
+   "url": "https://www.outdooractive.com/it/r/63230220",
+   "step": "size",
+   "why": "16.4 km / 550 m published"
+  },
+  {
+   "id": "60022491",
+   "title": "Along mule tracks through the Gental to the Engstlenalp",
+   "url": "https://www.outdooractive.com/it/r/60022491",
+   "step": "size",
+   "why": "13.5 km / 1270 m published"
+  },
+  {
+   "id": "23431993",
+   "title": "Bächlitalhütte",
+   "url": "https://www.outdooractive.com/it/r/23431993",
+   "step": "held",
+   "why": "20 m graded T3 or harder in OSM",
+   "km": 4.1,
+   "up": 567,
+   "time": "1:44",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9875776397515528,
+    "lc": 0.9945533769063181,
+    "km": 4.297733343399856,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 60,
+   "shade": 0,
+   "t2": 3630,
+   "t3": 20
+  },
+  {
+   "id": "23431911",
+   "title": "Sentiero Tälli (Engstlenalp - Tälli)",
+   "url": "https://www.outdooractive.com/it/r/23431911",
+   "step": "size",
+   "why": "one way, doubled 15.4 km / 877 m",
+   "km": 15.4,
+   "up": 877,
+   "time": "4:30",
+   "oneWay": true
+  },
+  {
+   "id": "802842896",
+   "title": "GRIMSEL OPEN",
+   "url": "https://www.outdooractive.com/it/r/802842896",
+   "step": "held",
+   "why": "50 m graded T3 or harder in OSM",
+   "km": 3.5,
+   "up": 74,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.535487525300575,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.25 (100 m), km 3.43 (105 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 0.25 (100 m), km 3.43 (105 m)",
+   "lanes": 25,
+   "mainRoad": 0,
+   "shade": 30,
+   "t2": 0,
+   "t3": 50
+  },
+  {
+   "id": "54951283",
+   "title": "Hasliberg Reuti - Winterlücke",
+   "url": "https://www.outdooractive.com/it/r/54951283",
+   "step": "held",
+   "why": "67% on lanes",
+   "km": 5.5,
+   "up": 338,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.409615600150779,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant",
+    "closed"
+   ],
+   "lanes": 67,
+   "mainRoad": 200,
+   "shade": 32,
+   "t2": 320,
+   "t3": 0
+  },
+  {
+   "id": "23431941",
+   "title": "Percorso dei tre cime",
+   "url": "https://www.outdooractive.com/it/r/23431941",
+   "step": "size",
+   "why": "one way, doubled 21.4 km / 1500 m",
+   "km": 21.4,
+   "up": 1500,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "23432015",
+   "title": "Käserstatt - Mägisalp (Murmeliweg)",
+   "url": "https://www.outdooractive.com/it/r/23432015",
+   "step": "line",
+   "why": "only 86% of the guide is within 25 m of the line; only 58% of the line is within 25 m of the guide; the line is 3.35 km against 2.3 km published (46% apart)",
+   "km": 2.3,
+   "up": 51,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8641304347826086,
+    "lc": 0.5846867749419954,
+    "km": 3.348574136352944,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "59577145",
+   "title": "Vista dal Wiler Vorsass sul fiordo dell'Oberland",
+   "url": "https://www.outdooractive.com/it/r/59577145",
+   "step": "line",
+   "why": "oa59577145 is not drawable: the OSM network does not connect the guide between waypoints 1 and 2.",
+   "km": 6.3,
+   "up": 450,
+   "time": "2:30",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "804905925",
+   "title": "Giro del paese Hohfluh",
+   "url": "https://www.outdooractive.com/it/r/804905925",
+   "step": "held",
+   "why": "930 m on tertiary or bigger roads",
+   "km": 3.6,
+   "up": 153,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.615910160204965,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 52,
+   "mainRoad": 930,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431933",
+   "title": "Sentiero Sherlock Holmes",
+   "url": "https://www.outdooractive.com/it/r/23431933",
+   "step": "held",
+   "why": "1170 m on tertiary or bigger roads",
+   "km": 8.3,
+   "up": 366,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9942363112391931,
+    "lc": 1,
+    "km": 8.139203012293194,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 27,
+   "mainRoad": 1170,
+   "shade": 34,
+   "t2": 650,
+   "t3": 0
+  },
+  {
+   "id": "23432022",
+   "title": "Hasliberg - passo Brünig (percorso panoramico)",
+   "url": "https://www.outdooractive.com/it/r/23432022",
+   "step": "held",
+   "why": "500 m on tertiary or bigger roads",
+   "km": 10,
+   "up": 364,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.131485000222435,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 51,
+   "mainRoad": 500,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804905798",
+   "title": "Percorso ad anello Eigen",
+   "url": "https://www.outdooractive.com/it/r/804905798",
+   "step": "held",
+   "why": "60% on lanes",
+   "km": 4.9,
+   "up": 162,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.8478793042700525,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 60,
+   "mainRoad": 60,
+   "shade": 17,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804905722",
+   "title": "Passeggiata nel villaggio di Reuti",
+   "url": "https://www.outdooractive.com/it/r/804905722",
+   "step": "drawn",
+   "why": "",
+   "km": 1.9,
+   "up": 105,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9866666666666667,
+    "km": 1.9622466864856014,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 36,
+   "mainRoad": 290,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431892",
+   "title": "Muggestutz 2, Zwergenweg Käserstatt-Lischen",
+   "url": "https://www.outdooractive.com/it/r/23431892",
+   "step": "line",
+   "why": "only 67% of the guide is within 25 m of the line; only 64% of the line is within 25 m of the guide; the line is 10.52 km against 7.2 km published (46% apart); no OSM path within 50 m of the guide for about 7600 m, first ",
+   "km": 7.2,
+   "up": 438,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.6661045531197302,
+    "lc": 0.6379217996786288,
+    "km": 10.524125358106767,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23431897",
+   "title": "Muggestutz 1, percorso dei nani Mägisalp-Bidmi",
+   "url": "https://www.outdooractive.com/it/r/23431897",
+   "step": "drawn",
+   "why": "",
+   "km": 7.8,
+   "up": 282,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9908952959028832,
+    "lc": 0.9885452462772051,
+    "km": 7.799947056066522,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 6,
+   "mainRoad": 0,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804905893",
+   "title": "Big village tour Wasserwendi (via bathing lake and Obenbiel loop)",
+   "url": "https://www.outdooractive.com/it/r/804905893",
+   "step": "drawn",
+   "why": "",
+   "km": 3.3,
+   "up": 150,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.2801857624920263,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 48,
+   "mainRoad": 270,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23432013",
+   "title": "Valle di Gadmen",
+   "url": "https://www.outdooractive.com/it/r/23432013",
+   "step": "held",
+   "why": "2520 m on tertiary or bigger roads",
+   "km": 2.5,
+   "up": 58,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.51949666653292,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "winter path",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 2520,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}

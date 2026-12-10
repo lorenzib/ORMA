@@ -1,0 +1,847 @@
+{
+ "publisher": "Naturpark Gantrisch",
+ "slug": "naturpark-gantrisch",
+ "funnel": {
+  "tours": 50,
+  "outOfScope": 0,
+  "size": 23,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 4,
+  "lineRefusedBy": {
+   "line and board line differ": 1,
+   "length differs from the published km": 1,
+   "a fold the board line does not have": 1,
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 9,
+  "worthReading": 14
+ },
+ "rows": [
+  {
+   "id": "806575905",
+   "title": "Gantrischseeli via Alp Bire",
+   "url": "https://www.outdooractive.com/it/r/806575905",
+   "step": "drawn",
+   "why": "",
+   "km": 4.8,
+   "up": 197,
+   "time": "1:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.692219743947706,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 11,
+   "mainRoad": 290,
+   "shade": 28,
+   "t2": 600,
+   "t3": 0
+  },
+  {
+   "id": "802457677",
+   "title": "Vreneli-Wäg Guggisberg",
+   "url": "https://www.outdooractive.com/it/r/802457677",
+   "step": "held",
+   "why": "460 m on tertiary or bigger roads",
+   "km": 5.3,
+   "up": 282,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9981203007518797,
+    "km": 5.310700558647869,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 29,
+   "mainRoad": 460,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802353503",
+   "title": "Escursione Vrenelidorf Guggisberg - Rüschegg",
+   "url": "https://www.outdooractive.com/it/r/802353503",
+   "step": "size",
+   "why": "one way, doubled 20.4 km / 1096 m",
+   "km": 20.4,
+   "up": 1096,
+   "time": "3:25",
+   "oneWay": true
+  },
+  {
+   "id": "802259620",
+   "title": "Belpberg - Chutzen - escursione",
+   "url": "https://www.outdooractive.com/it/r/802259620",
+   "step": "size",
+   "why": "one way, doubled 31.0 km / 920 m",
+   "km": 31,
+   "up": 920,
+   "time": "4:40",
+   "oneWay": true
+  },
+  {
+   "id": "802764163",
+   "title": "Sentiero panoramico Breccaschlund (Schweiz Mobil 267)",
+   "url": "https://www.outdooractive.com/it/r/802764163",
+   "step": "size",
+   "why": "one way, doubled 26.0 km / 1156 m",
+   "km": 26,
+   "up": 1156,
+   "time": "4:20",
+   "oneWay": true
+  },
+  {
+   "id": "802446327",
+   "title": "Schwarzwasser-Sense Gorge Trail (SwitzerlandMobility 381)",
+   "url": "https://www.outdooractive.com/it/r/802446327",
+   "step": "size",
+   "why": "22.0 km / 737 m published"
+  },
+  {
+   "id": "806575630",
+   "title": "Passeggiata alla cascata di Gürbe",
+   "url": "https://www.outdooractive.com/it/r/806575630",
+   "step": "held",
+   "why": "310 m on tertiary or bigger roads",
+   "km": 3.2,
+   "up": 99,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.1606452033310157,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 15,
+   "mainRoad": 310,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802692265",
+   "title": "Escursione in vetta al Gantrisch, 2176 m s.l.m.",
+   "url": "https://www.outdooractive.com/it/r/802692265",
+   "step": "size",
+   "why": "one way, doubled 18.2 km / 1411 m",
+   "km": 18.2,
+   "up": 1411,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "802784005",
+   "title": "Musse:um",
+   "url": "https://www.outdooractive.com/it/r/802784005",
+   "step": "drawn",
+   "why": "",
+   "km": 5.2,
+   "up": 136,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.129842074215677,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 43,
+   "mainRoad": 0,
+   "shade": 26,
+   "t2": 450,
+   "t3": 0
+  },
+  {
+   "id": "802677766",
+   "title": "Flower Walk Schwarzenburg",
+   "url": "https://www.outdooractive.com/it/r/802677766",
+   "step": "held",
+   "why": "380 m on tertiary or bigger roads",
+   "km": 8.2,
+   "up": 250,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.133649092354878,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.24 (601 m)"
+   ],
+   "boardFold": "km 3.24 (601 m)",
+   "lanes": 40,
+   "mainRoad": 380,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806576129",
+   "title": "Passeggiata Selibüelhoger Nordschlaufe",
+   "url": "https://www.outdooractive.com/it/r/806576129",
+   "step": "drawn",
+   "why": "",
+   "km": 3.5,
+   "up": 186,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.5295110449943796,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 56,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802790244",
+   "title": "Percorso agricolo del Längenberg",
+   "url": "https://www.outdooractive.com/it/r/802790244",
+   "step": "held",
+   "why": "520 m on tertiary or bigger roads",
+   "km": 4,
+   "up": 65,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.9443291669572282,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 31,
+   "mainRoad": 520,
+   "shade": 4,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802614130",
+   "title": "Sentiero dei Nani Schwarzenburg",
+   "url": "https://www.outdooractive.com/it/r/802614130",
+   "step": "held",
+   "why": "560 m on tertiary or bigger roads",
+   "km": 4.3,
+   "up": 34,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9809782608695652,
+    "lc": 1,
+    "km": 4.241966543792523,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.07 (972 m)"
+   ],
+   "boardFold": "km 2.07 (972 m)",
+   "lanes": 76,
+   "mainRoad": 560,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806575932",
+   "title": "Passeggiata all'alpe Selibühl",
+   "url": "https://www.outdooractive.com/it/r/806575932",
+   "step": "drawn",
+   "why": "",
+   "km": 2,
+   "up": 89,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9728260869565217,
+    "lc": 1,
+    "km": 2.0412955047331356,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 1,
+   "mainRoad": 20,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "810963874",
+   "title": "Sentiero naturale Wattenwil",
+   "url": "https://www.outdooractive.com/it/r/810963874",
+   "step": "drawn",
+   "why": "",
+   "km": 4.4,
+   "up": 34,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.3700442690044135,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 12,
+   "mainRoad": 0,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802353317",
+   "title": "Alpenpanoramaweg Stage 19 (SchweizMobil 3)",
+   "url": "https://www.outdooractive.com/it/r/802353317",
+   "step": "size",
+   "why": "16.4 km / 533 m published"
+  },
+  {
+   "id": "802613953",
+   "title": "Spycherweg",
+   "url": "https://www.outdooractive.com/it/r/802613953",
+   "step": "held",
+   "why": "430 m on tertiary or bigger roads",
+   "km": 14.2,
+   "up": 252,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.75187974723192,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.37 (164 m), km 6.38 (262 m), km 7.38 (262 m), km 8.38 (164 m)"
+   ],
+   "boardFold": "km 5.37 (164 m), km 6.38 (262 m), km 7.38 (262 m), km 8.38 (164 m)",
+   "lanes": 75,
+   "mainRoad": 430,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "801370225",
+   "title": "Schwarzsee Circular Route (SchweizMobil 787)",
+   "url": "https://www.outdooractive.com/it/r/801370225",
+   "step": "held",
+   "why": "750 m on tertiary or bigger roads",
+   "km": 4.1,
+   "up": 22,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.130477659452115,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 5,
+   "mainRoad": 750,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802353450",
+   "title": "ViaJacobi stage 13 (Switzerland Mobil 4)",
+   "url": "https://www.outdooractive.com/it/r/802353450",
+   "step": "size",
+   "why": "20.5 km / 304 m published"
+  },
+  {
+   "id": "802355662",
+   "title": "Family and Nature Experience Trail Grasburg",
+   "url": "https://www.outdooractive.com/it/r/802355662",
+   "step": "drawn",
+   "why": "",
+   "km": 2.7,
+   "up": 73,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.6696244497412285,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 21,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802698676",
+   "title": "High-altitude hike Gurnigel - Stockhorn",
+   "url": "https://www.outdooractive.com/it/r/802698676",
+   "step": "size",
+   "why": "11.3 km / 896 m published"
+  },
+  {
+   "id": "802353630",
+   "title": "Vecchio percorso del Cammino di Santiago",
+   "url": "https://www.outdooractive.com/it/r/802353630",
+   "step": "size",
+   "why": "one way, doubled 24.8 km / 732 m",
+   "km": 24.8,
+   "up": 732,
+   "time": "3:40",
+   "oneWay": true
+  },
+  {
+   "id": "802678083",
+   "title": "Village route in Vreneli Village Guggisberg",
+   "url": "https://www.outdooractive.com/it/r/802678083",
+   "step": "size",
+   "why": "0.5 km / 8 m published"
+  },
+  {
+   "id": "803128351",
+   "title": "Passeggiata Gantrischseeli",
+   "url": "https://www.outdooractive.com/it/r/803128351",
+   "step": "drawn",
+   "why": "",
+   "km": 2,
+   "up": 109,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.93647358382267,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 3,
+   "t2": 440,
+   "t3": 0
+  },
+  {
+   "id": "806576134",
+   "title": "Passeggiata Selibüelhoger giro a sud",
+   "url": "https://www.outdooractive.com/it/r/806576134",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 133,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.622035432026792,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 42,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802263578",
+   "title": "Alpenpanoramaweg stage 17 (SchweizMobil 3)",
+   "url": "https://www.outdooractive.com/it/r/802263578",
+   "step": "size",
+   "why": "19.4 km / 813 m published"
+  },
+  {
+   "id": "802764294",
+   "title": "Alpine Panorama Route Stage 20 (SchweizMobil 3)",
+   "url": "https://www.outdooractive.com/it/r/802764294",
+   "step": "size",
+   "why": "one way, doubled 24.6 km / 1231 m",
+   "km": 24.6,
+   "up": 1231,
+   "time": "4:20",
+   "oneWay": true
+  },
+  {
+   "id": "802677976",
+   "title": "Percorso nel paese di Schwarzenburg",
+   "url": "https://www.outdooractive.com/it/r/802677976",
+   "step": "line",
+   "why": "only 95% of the guide is within 25 m of the line; the line is 1.84 km against 2.1 km published (12% apart)",
+   "km": 2.1,
+   "up": 24,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9476190476190476,
+    "lc": 1,
+    "km": 1.8431287605109994,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "802247078",
+   "title": "Gürbetal High Trail (SwitzerlandMobility 380)",
+   "url": "https://www.outdooractive.com/it/r/802247078",
+   "step": "size",
+   "why": "18.2 km / 553 m published"
+  },
+  {
+   "id": "802353272",
+   "title": "Alpine Panorama Trail Stage 18 (SchweizMobil 3)",
+   "url": "https://www.outdooractive.com/it/r/802353272",
+   "step": "size",
+   "why": "17.4 km / 724 m published"
+  },
+  {
+   "id": "802353355",
+   "title": "ViaJacobi Stage 12 (SchweizMobil 4)",
+   "url": "https://www.outdooractive.com/it/r/802353355",
+   "step": "size",
+   "why": "21.2 km / 597 m published"
+  },
+  {
+   "id": "802698136",
+   "title": "Escursione sulla vetta Kaiseregg, 2185 m.s.l.m.",
+   "url": "https://www.outdooractive.com/it/r/802698136",
+   "step": "drawn",
+   "why": "",
+   "km": 11.7,
+   "up": 802,
+   "time": "4:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9693446088794926,
+    "lc": 0.972203838517538,
+    "km": 11.821602793943233,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 3710,
+   "t3": 0
+  },
+  {
+   "id": "802477436",
+   "title": "Puzzle fun at Rüeggisberg monastery ruins",
+   "url": "https://www.outdooractive.com/it/r/802477436",
+   "step": "size",
+   "why": "0.1 km / 0 m published"
+  },
+  {
+   "id": "806566757",
+   "title": "Passeggiata nel paradiso alluvionale Guggersbach",
+   "url": "https://www.outdooractive.com/it/r/806566757",
+   "step": "drawn",
+   "why": "",
+   "km": 4.5,
+   "up": 82,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9975369458128078,
+    "lc": 1,
+    "km": 4.446805524234643,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 16,
+   "mainRoad": 10,
+   "shade": 69,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803278733",
+   "title": "Alpine Panorama Route (SchweizMobil 3)",
+   "url": "https://www.outdooractive.com/it/r/803278733",
+   "step": "size",
+   "why": "65.8 km / 2718 m published"
+  },
+  {
+   "id": "802698298",
+   "title": "Escursione alla vetta Ochsen, 2188 m s.l.m.",
+   "url": "https://www.outdooractive.com/it/r/802698298",
+   "step": "drawn",
+   "why": "",
+   "km": 7.9,
+   "up": 803,
+   "time": "3:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.99867197875166,
+    "lc": 1,
+    "km": 7.714649265715159,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 1,
+   "t2": 5670,
+   "t3": 0
+  },
+  {
+   "id": "802306017",
+   "title": "Schwarzwasser-Sense Gorge Path Stage 1 (SchweizMobil 381)",
+   "url": "https://www.outdooractive.com/it/r/802306017",
+   "step": "size",
+   "why": "one way, doubled 23.0 km / 728 m",
+   "km": 23,
+   "up": 728,
+   "time": "3:35",
+   "oneWay": true
+  },
+  {
+   "id": "801366119",
+   "title": "Passeggiata invernale a Guggisberg",
+   "url": "https://www.outdooractive.com/it/r/801366119",
+   "step": "line",
+   "why": "the line is 11.96 km against 6.3 km published (90% apart)",
+   "km": 6.3,
+   "up": 99,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9705263157894737,
+    "lc": 0.9991961414790996,
+    "km": 11.95763664629372,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "802860271",
+   "title": "Nature Trail Bannholz",
+   "url": "https://www.outdooractive.com/it/r/802860271",
+   "step": "size",
+   "why": "0.2 km / 4 m published"
+  },
+  {
+   "id": "806575894",
+   "title": "Escursione circolare alla sorgente della Gürbe",
+   "url": "https://www.outdooractive.com/it/r/806575894",
+   "step": "drawn",
+   "why": "",
+   "km": 8.3,
+   "up": 305,
+   "time": "2:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.270650859506867,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 8,
+   "mainRoad": 150,
+   "shade": 1,
+   "t2": 60,
+   "t3": 0
+  },
+  {
+   "id": "802783096",
+   "title": "Hansjoggelis Spüuwäute family trail in the Vreneli village of Guggisberg",
+   "url": "https://www.outdooractive.com/it/r/802783096",
+   "step": "line",
+   "why": "the line goes out and comes straight back 2 times mid-walk, at km 0.86 (69 m), km 1.14 (303 m)",
+   "km": 2.7,
+   "up": 54,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9867256637168141,
+    "lc": 0.9851851851851852,
+    "km": 2.7879472359608943,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "802306119",
+   "title": "Schwarzwasser-Sense Gorge Trail Stage 2 (SchweizMobil 381)",
+   "url": "https://www.outdooractive.com/it/r/802306119",
+   "step": "size",
+   "why": "one way, doubled 21.4 km / 768 m",
+   "km": 21.4,
+   "up": 768,
+   "time": "3:15",
+   "oneWay": true
+  },
+  {
+   "id": "802860446",
+   "title": "Summit hike Schafharnisch, 2110 m above sea level",
+   "url": "https://www.outdooractive.com/it/r/802860446",
+   "step": "size",
+   "why": "11.0 km / 919 m published"
+  },
+  {
+   "id": "801365709",
+   "title": "Passeggiata invernale Schwarzenbühl-Ottenleue",
+   "url": "https://www.outdooractive.com/it/r/801365709",
+   "step": "held",
+   "why": "2560 m on tertiary or bigger roads",
+   "km": 8.6,
+   "up": 176,
+   "time": "1:10",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.531464276843169,
+    "keep": true
+   },
+   "flags": [
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 69,
+   "mainRoad": 2560,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802416204",
+   "title": "Freiburger Voralpenweg tappa 2 (SchweizMobil 78)",
+   "url": "https://www.outdooractive.com/it/r/802416204",
+   "step": "size",
+   "why": "one way, doubled 20.4 km / 278 m",
+   "km": 20.4,
+   "up": 278,
+   "time": "2:55",
+   "oneWay": true
+  },
+  {
+   "id": "810167743",
+   "title": "Passeggiata Faggi Gemelli Gurzelen",
+   "url": "https://www.outdooractive.com/it/r/810167743",
+   "step": "drawn",
+   "why": "",
+   "km": 7.2,
+   "up": 150,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9952229299363057,
+    "km": 7.126596529283744,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.43 (154 m)"
+   ],
+   "boardFold": "km 3.43 (154 m)",
+   "lanes": 47,
+   "mainRoad": 0,
+   "shade": 19,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803603137",
+   "title": "ViaJacobi (Swiss Mobility 4)",
+   "url": "https://www.outdooractive.com/it/r/803603137",
+   "step": "size",
+   "why": "41.9 km / 871 m published"
+  },
+  {
+   "id": "801599963",
+   "title": "Escursione invernale Riffenmatt",
+   "url": "https://www.outdooractive.com/it/r/801599963",
+   "step": "line",
+   "why": "only 48% of the guide is within 25 m of the line; only 56% of the line is within 25 m of the guide; the line is 3.17 km against 1.9 km published (67% apart); no OSM path within 50 m of the guide for about 2000 m, first a",
+   "km": 1.9,
+   "up": 53,
+   "time": "0:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.4791666666666667,
+    "lc": 0.555956678700361,
+    "km": 3.165809696959559,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "801518819",
+   "title": "Percorso Gypsera-Palazzi di ghiaccio",
+   "url": "https://www.outdooractive.com/it/r/801518819",
+   "step": "drawn",
+   "why": "",
+   "km": 7,
+   "up": 88,
+   "time": "0:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9903691813804173,
+    "lc": 0.9763663220088626,
+    "km": 7.32859375768073,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.85 (66 m), km 6.48 (58 m)"
+   ],
+   "boardFold": "km 0.85 (66 m), km 6.48 (58 m)",
+   "lanes": 5,
+   "mainRoad": 90,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802355563",
+   "title": "Percorso intorno al Schwarzsee Häxewääg",
+   "url": "https://www.outdooractive.com/it/r/802355563",
+   "step": "held",
+   "why": "750 m on tertiary or bigger roads",
+   "km": 4.1,
+   "up": 1,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.134347179007479,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 5,
+   "mainRoad": 750,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}
