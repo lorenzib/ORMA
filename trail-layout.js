@@ -100,8 +100,16 @@
     titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
   }
 
-  // The description stops after two lines on a phone, with "More".
+  // The description stops after two lines on a phone, with "More". It sits
+  // right under the title, before Verified and the verdict (owner, 10 Dec).
   var gloss = $('trailNameGloss');
+  if (gloss && titleRow) titleRow.parentNode.insertBefore(gloss, titleRow.nextSibling);
+  // Out of season reads right after the summary (owner, 10 Dec).
+  var seasonStrip = $('tdSeasonStrip');
+  if (seasonStrip && titleRow) {
+    var afterName = gloss && gloss.parentNode === titleRow.parentNode ? gloss : titleRow;
+    titleRow.parentNode.insertBefore(seasonStrip, afterName.nextSibling);
+  }
   if (gloss) {
     var more = document.createElement('button');
     more.type = 'button';
