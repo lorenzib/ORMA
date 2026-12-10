@@ -794,6 +794,23 @@ body{background:#EFECE2;}
 .td2-community-card.is-empty .trail-photos-list,
 .td2-community-card.is-empty .trail-reviews-list{margin-bottom:0;}
 
+/* 10 Dec (owner): an empty card's message is plain text, not a second
+   heading under the card's own ("Hazards reported" / "No recent hazard
+   reports" read as two titles). */
+.td2 .td2-community-card .empty-state__title,
+.td2 #td2Hazards .empty-state__title{margin:0;color:var(--tp-soft,#59695D);font:400 15px/1.45 'Inter',sans-serif;letter-spacing:0;}
+/* Photos and reviews are one card: the photo strip shows only when there
+   are photos; rating, review and photo are for members, guests get one
+   line with Log in. */
+.td2 #td2PhotosCard.is-empty{display:none;}
+/* Empty hazard lists take no room, so the message sits under the heading. */
+.td2 #trailFlagsList>:empty{display:none;}
+.td2 #td2ReviewsCard .trail-photo-strip{margin:4px 0 16px;}
+.td2 #td2ReviewsCard [data-member-only][hidden],.td2 .tp-guest-review[hidden]{display:none!important;}
+.td2 .tp-guest-review{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;margin:0 0 14px;color:var(--tp-soft,#59695D);font:400 15px/1.45 'Inter',sans-serif;}
+.td2 .tp-guest-review__btn{flex:none;min-height:40px;padding:0 16px;border:1.5px solid #E4E0D3;border-radius:12px;background:#fff;color:#2E4034;font:700 14px 'Inter',sans-serif;cursor:pointer;}
+.td2 .tp-guest-review__btn:hover{border-color:#3E7A91;}
+
 .td2-fc6>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;}
 .td2-fc6>summary::-webkit-details-marker{display:none;}
 .td2-summary-action{color:#3E7A91;font-size:11.5px;font-weight:750;}
@@ -1490,6 +1507,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-people{order:60;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;align-items:start;}
   .td2 .tp-people>.tp-h{grid-column:1 / -1;}
   .td2 .tp-people .td2-section{padding:18px 20px;}
+  .td2 .tp-people>#td2ReviewsCard{grid-column:1 / -1;}
   .td2 .tp-people .td2-rev-head{flex-wrap:wrap;gap:8px;}
   .td2 .tp-people .td2-kick,.td2 #td2Hazards .td2-kick{color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 .tp-people .trail-photos-list{grid-template-columns:repeat(2,minmax(0,1fr));}

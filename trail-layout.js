@@ -93,17 +93,15 @@
   var rating = $('heroRating');
   var titleRow = page.querySelector('.td2-title-row');
   var tags = page.querySelector('.td2-hero .td2-tags');
-  if (tags && titleRow) {
-    if (rating) tags.insertBefore(rating, tags.firstChild);
-    titleRow.parentNode.insertBefore(tags, titleRow.nextSibling);
-  } else if (rating && titleRow) {
-    titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
-  }
+  if (tags && titleRow) titleRow.parentNode.insertBefore(tags, titleRow.nextSibling);
 
   // The description stops after two lines on a phone, with "More". It sits
   // right under the title, before Verified and the verdict (owner, 10 Dec).
   var gloss = $('trailNameGloss');
   if (gloss && titleRow) titleRow.parentNode.insertBefore(gloss, titleRow.nextSibling);
+  // The walkers' rating sits right under the title, before the description
+  // (owner, 10 Dec), and only once the walk has reviews (trail-reports.js).
+  if (rating && titleRow) titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
   // Out of season reads right after the summary (owner, 10 Dec).
   var seasonStrip = $('tdSeasonStrip');
   if (seasonStrip && titleRow) {

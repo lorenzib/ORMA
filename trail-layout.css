@@ -40,9 +40,12 @@ html.tl-d .td2 .td2-hero .td2-tags .dp-badge svg{color:currentColor;}
 html.tl-d .td2 #heroRating:not([hidden]){display:inline-flex;align-items:center;gap:6px;margin:0;cursor:pointer;}
 html.tl-d .td2 #heroRating .cnt{color:#59695D;font-weight:400;}
 html.tl-d .td2 #heroRating.is-empty svg{opacity:.3;}
-/* No reviews yet says nothing about the walk: the line keeps to what it does
-   say, so it fits on one phone line (7 Dec). The Reviews tab still asks. */
-html.tl-d .td2 .td2-hero .td2-tags #heroRating.is-empty{display:none;}
+/* The walkers' rating: its own line right under the title (owner, 10 Dec).
+   Same order as the title, later in the page, so it comes before the
+   description. No reviews yet says nothing about the walk: no line. */
+html.tl-d .td2 .td2-hero #heroRating{order:1;align-self:flex-start;min-height:0;margin:4px 0 0;padding:0;border:0;border-radius:0;background:none;color:#2E4034;font:600 15px/1.4 'Inter',sans-serif;letter-spacing:0;}
+html.tl-d .td2 .td2-hero #heroRating svg{color:#E8A93A;}
+html.tl-d .td2 .td2-hero #heroRating.is-empty{display:none;}
 
 /* The description: full width, a capital first letter, two lines on a phone.
    It sits right under the title (trail-layout.js moves it there, owner 10 Dec). */
