@@ -16,6 +16,8 @@ Catalogue area amendment (western Alps and Switzerland): 2026-11-03
 
 Catalogue area amendment (Bavarian Alps): 2026-12-04
 
+Catalogue area amendment (central Italy, Apennines): 2026-12-10
+
 ## Purpose
 
 This charter closes the first planning cycle and fixes the target for the first
@@ -162,6 +164,22 @@ is sealed. The owner approved it on 4 December 2026
 (`docs/editorial/germany-sources-and-dog-rules.md`: lead on all walks). It
 opens as the ORMA region `bavaria` (country DE), paused on the homepage
 features like Austria, Switzerland and France.
+
+### Catalogue area amendment (central Italy, Apennines, 2026-12-10)
+
+The product owner widened the catalogue area on 10 December 2026, asking for
+"something in the center of Italy" as part of the push to 3,000 walks. On top
+of the areas above, the catalogue may grow in:
+
+- **Italy, central Apennines:** the national parks of the Monti Sibillini, Gran
+  Sasso e Monti della Laga, Majella, Abruzzo Lazio e Molise, Appennino
+  Tosco-Emiliano and Foreste Casentinesi, plus Monte Amiata and the Monte
+  Cucco regional park.
+
+The rules of the amendments above still apply. Each park's own dog rule is read
+from its acts before a walk there is built
+(`docs/editorial/apennines-park-dog-rules.md`). It opens as the ORMA region
+`apennines` (country IT).
 
 ### Optional multiple-dog profile amendment
 

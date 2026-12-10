@@ -110,6 +110,14 @@ describe('dog-specific discovery filters', () => {
     expect(filters.matches(trail(), { country:'germany' })).toBe(false);
   });
 
+  test('the Apennines are an Italian region, inside Italy', () => {
+    const sibillini = trail({ region:'apennines', valley:'Monti Sibillini – Norcia' });
+    expect(filters.matches(sibillini, { country:'italy' })).toBe(true);
+    expect(filters.matches(sibillini, { country:'italy', region:'apennines' })).toBe(true);
+    expect(filters.matches(sibillini, { region:'dolomites' })).toBe(false);
+    expect(filters.matches(trail(), { region:'apennines' })).toBe(false);
+  });
+
   test('valley narrows results inside the selected region', () => {
     expect(filters.matches(trail(), { region:'dolomites', valley:'Val di Fassa' })).toBe(true);
     expect(filters.matches(trail(), { region:'dolomites', valley:'Val Gardena' })).toBe(false);
