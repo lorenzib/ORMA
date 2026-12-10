@@ -15134,13 +15134,18 @@ function initDetailPois(map, trail){
   // reader gets it in Italian (data/trail-text-it); a source's own credit
   // ("Title, author, licence") stays as written. The static page generator
   // passes its own translator, since it runs without i18n.js.
-  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration'];
+  // A walk with no photo yet shows ORMA's route map of it (owner, 10 Dec 2026):
+  // not a photograph either, so it gets no "Photo:" line, but it is not an
+  // illustration under the 24 October rule and keeps the Verified seal.
+  const ROUTE_MAP_TYPE='orma-route-map';
+  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration',ROUTE_MAP_TYPE];
   function heroCredit(trail,words=trailWords){
     const own=CAPTIONED.includes(String(trail?.imageSourceType||''));
     const say=text=>own&&typeof text==='string'?words(text.trim()):text;
-    if(isIllustration(trail)){
+    if(isIllustration(trail)||isRouteMap(trail)){
       const credit=normalizeCredit({text:say(typeof trail.imageCredit==='string'?trail.imageCredit:trail?.imageCredit?.text),bare:true});
-      return credit?{...credit,url:'',isIllustration:true}:null;
+      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail)}:null;
     }
     const raw=trail?.imageCredit;
     const credit=typeof raw==='string'?say(raw):(raw&&typeof raw==='object'?{...raw,text:say(raw.text)}:raw);
@@ -15188,7 +15193,7 @@ function initDetailPois(map, trail){
 
   function photoAlt(photo){return clean(trailWords(photo?.alt),500)||clean(photo?.caption,500)||tx('Trail photograph');}
 
-  return {clean,normalizeCredit,heroCredit,isIllustration,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
+  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
 });
 ;
 
