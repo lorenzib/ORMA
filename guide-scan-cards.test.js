@@ -29,7 +29,7 @@ describe('scan-first safety guide layouts', () => {
     expect(html).toContain('<h3>Terrace</h3>');
     expect(html).toContain('<h3>Inside</h3>');
     expect(html).toContain('<h3>Overnight</h3>');
-    expect(document.querySelector('h1').textContent).toBe('Taking your dog to a rifugio');
+    expect(document.querySelector('h1').textContent).toBe('Dogs at rifugi');
     expect(document.title).toBe('Dogs at rifugi: taking your dog to a mountain hut | ORMA');
     expect(document.querySelectorAll('.scan-card')).toHaveLength(6);
     expect(document.querySelectorAll('.scan-step')).toHaveLength(3);

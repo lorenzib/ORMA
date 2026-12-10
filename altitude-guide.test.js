@@ -11,14 +11,14 @@ describe('altitude health and safety guide', () => {
 
   test('leads with health-first framing and the library image behind the header', () => {
     expect(document.querySelector('h1').textContent).toBe('Your dog at altitude');
-    expect(document.querySelector('.alt-subtitle').textContent).toMatch(/altitude, effort and heat can look alike/i);
+    expect(document.querySelector('.safety-photo-header .section-page-subtitle').textContent).toMatch(/ask your vet first/i);
     const hero = document.querySelector('.alt-hero.safety-photo-header .safety-photo-header__image');
     expect(hero.getAttribute('src')).toBe('../images/editorial/safety-library/altitude-with-your-dog-v1.jpg');
     expect(hero.getAttribute('alt')).toBe('');
     expect(hero.getAttribute('width')).toBe('1200');
     expect(hero.getAttribute('height')).toBe('800');
-    expect(document.querySelector('.alt-meta').textContent).toMatch(/2 min guide/i);
-    expect(document.querySelector('.alt-meta').textContent).not.toMatch(/reviewed/i);
+    expect(document.querySelector('.guide-read').textContent).toBe('1 min read');
+    expect(document.querySelector('.guide-read').textContent).not.toMatch(/reviewed/i);
     expect(document.querySelector('.alt-jump')).toBeNull();
   });
 

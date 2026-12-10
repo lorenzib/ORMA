@@ -6,9 +6,9 @@ const path = require('path');
 const pages = [
   ['altitude-with-your-dog.html', 'altitude-with-your-dog-v1.jpg'],
   ['breed-group-caveats.html', 'breed-group-considerations-dogs-v3.jpg'],
-  ['dogs-on-cable-cars.html', 'dogs-on-cable-cars-hero-v6.jpg'],
+  ['dogs-on-cable-cars.html', 'dogs-on-cable-cars-hero-v7.jpg'],
   ['heat-overheating.html', 'heat-hydration-stream-dog-v1.jpg'],
-  ['paw-protection.html', 'paw-protection-forest-dog-v4.jpg'],
+  ['paw-protection.html', 'paw-protection-legs-v1.jpg'],
   ['livestock-guard-dogs.html', 'livestock-guardian-dogs-v1.jpg'],
   ['dogs-at-rifugi.html', 'dogs-at-rifugi.jpg'],
   ['water-for-dogs-on-trail.html', 'dog-hydration-lake-unbranded-v1.jpg'],
@@ -66,8 +66,8 @@ describe('Safety Library article headers', () => {
     const image = header.querySelector('.safety-photo-header__image');
     const pageCss = document.querySelector('style').textContent;
 
-    expect(pageCss).toMatch(/\.cg-hero\{--safety-photo-position:62% center/);
-    expect(pageCss).toMatch(/@media\(max-width:620px\)[\s\S]*\.cg-hero\{--safety-photo-position:62% center/);
+    expect(pageCss).toMatch(/\.cg-hero\{--safety-photo-position:62% 40%/);
+    expect(pageCss).toMatch(/@media\(max-width:620px\)[\s\S]*\.cg-hero\{--safety-photo-position:62% 40%/);
     expect(image.hasAttribute('style')).toBe(false);
   });
 
