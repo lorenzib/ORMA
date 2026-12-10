@@ -8,6 +8,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wide forest tracks (about three quarters) and paths, two short road stretches": "Ampie strade forestali (circa tre quarti) e sentieri, due brevi tratti su strada",
   "Les Karellis resort, by the Vinouve chairlift": "Stazione di Les Karellis, presso la seggiovia di Vinouve",
   "A quiet forest lane bending through larches on the Crêt de la Parenche loop, with flowering verges under a clear sky": "Una tranquilla stradina forestale che curva tra i larici sull'anello del Crêt de la Parenche, con bordi fioriti sotto un cielo limpido",
+  "A rolling loop from Les Karellis on wide forest tracks to the Suiffet, up through a summer pasture to the orientation table and the Col d’Albanne, with views to the Grand Galibier and the Fort du Télégraphe, and back by Bellecombe.": "Un anello ondulato da Les Karellis su ampie piste forestali fino al Suiffet, poi su per un alpeggio fino alla tavola d’orientamento e al Col d’Albanne, con vista sul Grand Galibier e sul Fort du Télégraphe, e ritorno per Bellecombe.",
+  "Grazed meadow": "Prato al pascolo",
+  "Keep close": "Tienilo vicino",
+  "Scree crossings": "Tratti di ghiaione",
+  "Tap": "Rubinetto",
+  "Some shade": "Un po’ d’ombra",
+  "On the way to the orientation table: lead on, lift it clear of the electric fence.": "Verso la tavola d’orientamento: guinzaglio, e tienilo sollevato sopra il recinto elettrico.",
+  "Two road stretches of about 150 m and a road crossing near the Col d’Albanne.": "Due tratti di strada di circa 150 m e un attraversamento vicino al Col d’Albanne.",
+  "Some forest tracks cross scree: watch paws on the sharp stones.": "Alcune piste attraversano ghiaioni: attenzione alle zampe sui sassi taglienti.",
+  "At the start.": "Alla partenza.",
+  "About 60% of the walk, on forest tracks.": "Circa il 60% della passeggiata, su piste forestali.",
   "Drinking water": "Acqua potabile",
   "Forest lane on the Crêt de la Parenche loop": "Stradina nel bosco sull'anello del Crêt de la Parenche"
 });

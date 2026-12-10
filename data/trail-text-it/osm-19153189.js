@@ -13,6 +13,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Climb quickly into the forest above the town to a viewpoint over Mont Blanc, the Beaufortain, the Grand Arc, the Lauzière, Belledonne and the Chartreuse.": "Sali rapidamente nel bosco sopra il paese fino a un punto panoramico sul Monte Bianco, il Beaufortain, il Grand Arc, la Lauzière, il Belledonne e la Chartreuse.",
   "Go on to the Mont Benoît area.": "Prosegui fino alla zona del Mont Benoît.",
   "Come back down by the Col du Taccon and the hamlet of La Noiriat.": "Ridiscendi per il Col du Taccon e la frazione di La Noiriat.",
+  "A loop above Saint-Pierre-d’Albigny, up through the village and meadows to the Mont-Benoît path and a belvedere over the Combe de Savoie, back by Mollard and the col du Taccon, with a steep descent to La Noiriat.": "Un anello sopra Saint-Pierre-d’Albigny, su attraverso il paese e i prati fino al sentiero del Mont-Benoît e a un belvedere sulla Combe de Savoie, con ritorno per Mollard e il col du Taccon e una ripida discesa fino a La Noiriat.",
+  "Road crossings": "Attraversamenti",
+  "Steep descent": "Discesa ripida",
+  "Water": "Acqua",
+  "Hot in summer": "Caldo d’estate",
+  "The D101 and the D911, twice each.": "La D101 e la D911, due volte ciascuna.",
+  "From the col du Taccon down to La Noiriat.": "Dal col du Taccon giù fino a La Noiriat.",
+  "A drinking-water point about 1 km in; a stone basin at Mont-Benoît.": "Un punto d’acqua potabile dopo circa 1 km; una vasca in pietra al Mont-Benoît.",
+  "Open, south-facing stretches; about half is wooded.": "Tratti aperti esposti a sud; circa metà è nel bosco.",
+  "Follow the plates for this trail circuit. Go up through the forest above Saint-Pierre-d’Albigny to the viewpoint.": "Segui le targhette di questo circuito. Sali nel bosco sopra Saint-Pierre-d’Albigny fino al punto panoramico.",
+  "Carry on to Mont Benoît.": "Prosegui fino al Mont Benoît.",
+  "Come down by the Col du Taccon and the hamlet of La Noiriat.": "Scendi per il Col du Taccon e la frazione di La Noiriat.",
   "Drinking water": "Acqua potabile",
   "The Combe de Savoie from above Saint-Pierre-d'Albigny": "La Combe de Savoie da sopra Saint-Pierre-d'Albigny"
 });

@@ -14,10 +14,12 @@ const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-// A <base href> (the one-page trail pilot) moves where relative links point.
+// A <base href> (every walk's page) moves where relative links point; "/"
+// (the Italian walk pages) is the built site's root.
 const pageDir = page => {
   const base = (fs.readFileSync(page, 'utf8').match(/<base\s+href=["']([^"']+)["']/i) || [])[1];
-  return base ? path.resolve(path.dirname(page), base) : path.dirname(page);
+  if (!base) return path.dirname(page);
+  return base.startsWith('/') ? path.join(SITE, base.slice(1)) : path.resolve(path.dirname(page), base);
 };
 const { createHash } = require('crypto');
 

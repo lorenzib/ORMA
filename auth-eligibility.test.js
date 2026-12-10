@@ -27,9 +27,10 @@ describe('AUTH-02 verified contributor contract', () => {
 
   test('every contribution checks eligibility and starts pending', () => {
     // Reviews, photos, hazard reports, place dog-policy reports, and hazard
-    // confirmation/dispute all require the same contributor decision.
-    expect(client.match(/await getContributionEligibility\(\)/g)).toHaveLength(6);
-    expect(client.match(/status: "pending"/g)).toHaveLength(5);
+    // confirmation/dispute, and page corrections all require the same
+    // contributor decision.
+    expect(client.match(/await getContributionEligibility\(\)/g)).toHaveLength(7);
+    expect(client.match(/status: "pending"/g)).toHaveLength(6);
     expect(client).toContain('permission-denied"))');
     expect(client).toContain('existing && existing.exists()');
     expect(rules).toContain('isOwner(resource.data.uid)');
@@ -46,7 +47,7 @@ describe('AUTH-02 verified contributor contract', () => {
     expect(popups).toContain('appears here once we have checked it.');
     expect(popups).toContain('appear here once we have checked them.');
     expect(read('trail-hazards.js')).toContain('We check every report before other owners see it.');
-    expect(rules.match(/request\.resource\.data\.status == 'pending'/g)).toHaveLength(6);
+    expect(rules.match(/request\.resource\.data\.status == 'pending'/g)).toHaveLength(7);
   });
 
   test('recovery copy names a concrete verification action', () => {

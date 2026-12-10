@@ -18,8 +18,6 @@ const editorialPages = [
   'guides/alpine-plants-for-dogs.html',
   'guides/altitude-with-your-dog.html',
   'guides/breed-group-caveats.html',
-  'guides/dog-friendly-hikes-lago-di-braies.html',
-  'guides/dog-friendly-hikes-val-gardena.html',
   'guides/dogs-at-rifugi.html',
   'guides/dogs-on-cable-cars.html',
   'guides/heat-overheating.html',

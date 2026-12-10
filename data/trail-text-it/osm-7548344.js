@@ -7,5 +7,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mapped route start at Niante Aze; verify current parking locally": "Partenza del percorso mappato a Niante Aze; verifica sul posto il parcheggio attuale",
   "Auronzo di Cadore in the Cadore valley": "Auronzo di Cadore nella valle del Cadore",
   "The official description records pine, juniper, larch and spruce along the first climb, followed by a more open view beyond Lago d’Aosto.": "La descrizione ufficiale riporta pini, ginepri, larici e abeti rossi lungo la prima salita, seguiti da una vista più aperta oltre il Lago d’Aosto.",
+  "A compact woodland loop from Niante Aze toward the marshy Lago d’Aosto, past gypsum outcrops and mixed conifers, opening to a view of the Spalti di Toro.": "Un breve anello nel bosco da Niante Aze verso il paludoso Lago d’Aosto, tra affioramenti di gesso e conifere miste, che si apre su una vista sugli Spalti di Toro.",
+  "On a lead": "Al guinzaglio",
+  "Farm buildings": "Edifici rurali",
+  "Carry water": "Porta acqua",
+  "Some shade": "Un po’ d’ombra",
+  "Lozzo rule; 1.3 m at most or a muzzle in Domegge.": "Regola di Lozzo; a Domegge al massimo 1,3 m o museruola.",
+  "Two beside the path: animals may be kept close by.": "Due accanto al sentiero: possono esserci animali.",
+  "Carry all the water you need.": "Porta tutta l’acqua che ti serve.",
+  "About 40% of the walk.": "Circa il 40% della passeggiata.",
+  "Niante Aze": "Niante Aze",
+  "Parking": "Parcheggio",
+  "Check locally": "Verifica sul posto",
   "2019 Auronzo di Cadore": "2019 Auronzo di Cadore"
 });

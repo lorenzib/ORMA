@@ -9,7 +9,7 @@ const path = require('path');
 const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('the simpler trail page', () => {
-  const html = read('trail.html');
+  const html = require('./test-support/trail-page-source')();
   const trail = read('trail.js');
   const blueprint = read('trail-blueprint.js');
   const recommendation = read('trail-recommendation.js');
@@ -31,9 +31,9 @@ describe('the simpler trail page', () => {
     expect(trail).toContain("+ ' h'");
   });
 
-  test('the verdict is words, not a percentage', () => {
+  test('the verdict shows its words and its score (owner, 10 Dec)', () => {
     expect(recommendation).toContain('td2-verdict-pill');
-    expect(recommendation).not.toContain('td2-verdict-score');
+    expect(recommendation).toContain('td2-verdict-score');
   });
 
   test('out of season, Save for the month leads and Record moves into More', () => {

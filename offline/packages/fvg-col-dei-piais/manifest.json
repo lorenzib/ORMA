@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-col-dei-piais",
   "name": "Col dei Piais",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:48:09.064Z",
+  "version": "2026.12.10-beta.3",
+  "generatedAt": "2026-12-10T12:45:28.199Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 452278,
+  "packageBytes": 452271,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26503,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col dei Piais safety information",
       "url": "safety.json",
-      "bytes": 1645,
-      "sha256": "f7349481ec5342d9047019fa7f95a70151ff527ec810fe304cfb64d3e151c34c"
+      "bytes": 1638,
+      "sha256": "7e0104e7d2761c09fc79ba2edbc78477e79481613f6ecf92d0991fe1b0ac7bd0"
     }
   ]
 }

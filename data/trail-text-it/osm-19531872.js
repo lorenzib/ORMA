@@ -5,5 +5,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Sparsely mapped: dirt (100%), from OSM surface data": "Mappatura scarsa: terra (100%), da dati OSM sul fondo",
   "Start here — Parking, 24 m from the route (OSM-verified access point)": "Parti da qui — Parcheggio, a 24 m dal percorso (punto di accesso verificato su OSM)",
   "ORMA illustration of Circuit des Demoiselles Coiffées: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Circuit des Demoiselles Coiffées: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "A loop near Saint-Martin-de-Belleville on trail 26 of the local hiking network.": "Un anello vicino a Saint-Martin-de-Belleville sul sentiero 26 della rete escursionistica locale.",
+  "Car park": "Parcheggio",
+  "Where": "Dove",
+  "24 m from the route": "A 24 m dal percorso",
   "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
 });

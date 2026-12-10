@@ -185,9 +185,12 @@ function addDir(dir){
 // scripts/check-static-assets.js so both agree on what "a local asset" means.
 function scanHtml(r){
   const html = fs.readFileSync(path.join(root, r), 'utf8');
-  // A <base href> (the one-page trail pilot) moves where relative links point.
+  // A <base href> (every walk's page) moves where relative links point.
   const baseHref = (html.match(/<base\s+href=["']([^"']+)["']/i) || [])[1];
-  const from = baseHref ? path.resolve(path.dirname(path.join(root, r)), baseHref) : path.dirname(path.join(root, r));
+  // A root <base href="/"> (the Italian walk pages) is the site's root.
+  const from = !baseHref ? path.dirname(path.join(root, r))
+    : baseHref.startsWith('/') ? path.join(root, baseHref.slice(1))
+    : path.resolve(path.dirname(path.join(root, r)), baseHref);
   for(const match of html.matchAll(/(?:href|src)=["']([^"']+)["']/g)){
     const raw = match[1];
     if(raw === baseHref) continue;

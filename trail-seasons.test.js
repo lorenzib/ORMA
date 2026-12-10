@@ -92,7 +92,7 @@ describe('the season words', () => {
 
 describe('the trail page', () => {
   test('a walk with a season shows "When to go" with its source', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trails', 'col-raiser-seceda.html'), 'utf8');
+    const html = require('./test-support/trail-summary-page')('col-raiser-seceda');
     expect(html).toContain('<h2>When to go</h2>');
     expect(html).toContain('Recommended from June to October.');
     expect(html).toMatch(/of this walk is a ski run/);
@@ -102,7 +102,7 @@ describe('the trail page', () => {
   });
 
   test('the Italian page says it in Italian', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'it', 'trails', 'giro-del-sasso-lungo.html'), 'utf8');
+    const html = require('./test-support/trail-summary-page')('giro-del-sasso-lungo', 'it');
     expect(html).toContain('<h2>Quando andare</h2>');
     expect(html).toContain('Qui la neve è probabile tra novembre e maggio.');
   });

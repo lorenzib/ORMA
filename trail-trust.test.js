@@ -236,11 +236,11 @@ describe('trail data trust states', () => {
         fs.existsSync(path.join(__dirname, 'trails', `${record.slug}.html`));
     });
     expect(importedTrail).toBeDefined();
-    const importedPage = fs.readFileSync(path.join(__dirname, 'trails', `${importedTrail.slug}.html`), 'utf8');
+    const importedPage = require('./test-support/trail-summary-page')(importedTrail.slug);
     const reviewedSource = productionTrails.find(trail => trail.id === 'lago-braies');
     const reviewedTrail = buildCanonicalCatalog(productionTrails).records.find(trail => trail.id === 'lago-braies');
     expect(reviewedTrail).toBeDefined();
-    const reviewedPage = fs.readFileSync(path.join(__dirname, 'trails', `${reviewedTrail.slug}.html`), 'utf8');
+    const reviewedPage = require('./test-support/trail-summary-page')(reviewedTrail.slug);
     expect(importedPage).toContain('Not yet verified');
     expect(importedPage).not.toContain('Estimated:');
     expect(importedPage).not.toMatch(/Partly verified|Verification in progress|\d+\/\d+ checks/i);
