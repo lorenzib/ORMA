@@ -1558,7 +1558,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-2"></script>
 </body>
 </html>
 `;
