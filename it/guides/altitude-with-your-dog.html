@@ -82,6 +82,45 @@
     .alt-hero h1{font-size:30px;}
     .alt-subtitle{font-size:14px;line-height:1.48;}
   }
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  .alt-shell>.winter-layout{margin-top:24px;}
+  body.safety-guide-article .alt-hero.safety-photo-header.section-page-head{padding-top:84px!important;}
+  .cc-fit{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px;}
+  .cc-fit li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;padding:10px 12px;border-radius:12px;}
+  .cc-fit li b{color:var(--ink);}
+  .cc-fit li.cc-warn{background:#FBF3E4;}
+  .cc-fit li.cc-no{background:#F6EDE3;}
+  .lv-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0;list-style:none;counter-reset:lv;}
+  .lv-steps li{position:relative;padding:12px 12px 12px 44px;border-radius:12px;background:#F7F5EF;counter-increment:lv;}
+  .lv-steps li::before{content:counter(lv);position:absolute;left:12px;top:12px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;font-weight:800;}
+  .lv-steps b{display:block;margin-bottom:2px;}
+  .ht-note{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--paper-line);}
+  body.safety-guide-article main .water-card h3.ht-sub{margin:18px 0 4px!important;padding-top:14px;border-top:1px solid var(--paper-line);font-size:18px!important;}
+  @media(max-width:700px){.lv-steps{grid-template-columns:1fr;}.cc-fit li{grid-template-columns:1fr;gap:2px;}}
 </style>
 <link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261209-1">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/guides/altitude-with-your-dog.html">
@@ -112,46 +151,29 @@
     <div class="alt-meta"><strong>Guida da 2 min</strong></div>
   </header>
   <div class="alt-shell content-canvas">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Se il tuo cane ha problemi al cuore o ai polmoni, chiedi prima al veterinario.</li><li>Torna indietro se compare tosse, stanchezza o un respiro strano.</li><li>Il primo giorno fai un giro breve e facile.</li><li>Non dargli mai farmaci umani per la quota o antidolorifici.</li></ul>
-  </section>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--wide" aria-labelledby="altVetTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Prima di partire</span></div>
+        <h2 id="altVetTitle">Chiedi prima al veterinario</h2>
+        <p>Se il cane ha problemi al cuore o ai polmoni, tossisce, sviene, si stanca presto o in quota ha già fatto fatica. Cuccioli, cani anziani e brachicefali richiedono più attenzione.</p>
+        <h3 class="ht-sub" id="altPlanTitle">Un primo giorno facile</h3>
+        <ol class="lv-steps alt-steps"><li><b>Com’è di solito</b>A casa: respiro, andatura, appetito ed energia.</li><li><b>Giro breve</b>Un rientro presto e una discesa facile.</li><li><b>Prima ambientatevi</b>Acqua e due passi tranquilli. Niente giro impegnativo il giorno dell’arrivo.</li></ol>
+      </section>
 
-    <section class="alt-section alt-context" id="why-altitude" aria-labelledby="altWhyTitle">
-      <div class="alt-context-copy">
-        <span class="alt-kicker">Meno ossigeno</span>
-        <h2 id="altWhyTitle">Perché in alto è più dura</h2>
-        <p>Più sali, meno ossigeno c’è. Con una salita veloce e il movimento, cuore e polmoni lavorano di più, e può venire fuori un problema al cuore o al respiro che a casa non avevi notato. Fermati se compare tosse, stanchezza o un respiro strano.</p>
-      </div>
-      <div class="alt-vet-note alt-warning-note">
-        <div class="alt-warning-item"><svg class="alt-warning-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1"/><path d="M8 15a6 6 0 1 0 12 0v-3"/><path d="M11 3v2M6 3v2"/><circle cx="20" cy="10" r="2"/></svg><p><b>Chiedi prima al veterinario</b><br>Prenota un controllo prima di partire se il tuo cane ha malattie al cuore o ai polmoni, tossisce, sviene, si stanca facilmente o ha già avuto problemi in quota. Più attenzione con cuccioli, cani anziani e cani dal muso schiacciato.</p></div>
-        <div class="alt-warning-item"><svg class="alt-warning-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l8 -8a4.94 4.94 0 0 1 7 7l-8 8a4.94 4.94 0 0 1 -7 -7"/><path d="M8.5 8.5l7 7"/></svg><p><b>Niente farmaci umani per la quota</b><br>Non dare mai farmaci umani per il mal di montagna o antidolorifici, se il veterinario non li ha prescritti per il tuo cane. Non usarli per andare avanti quando vedi segnali d’allarme.</p></div>
-      </div>
-    </section>
-
-    <section class="alt-plan" id="first-day" aria-labelledby="altPlanTitle">
-      <div class="alt-plan-head">
-        <div><span class="alt-kicker">All’arrivo</span><h2 id="altPlanTitle">Un primo giorno facile</h2></div>
-        <p>Anche un cane in forma può fare fatica dopo una salita veloce in auto o in impianto.</p>
-      </div>
-      <div class="alt-plan-grid">
-        <article class="alt-plan-panel">
-          <h3>Prima di salire</h3>
-          <ol class="alt-plan-list">
-            <li><strong>Impara com’è di solito</strong><p>A casa, osserva respiro, andatura, appetito ed energia.</p></li>
-            <li><strong>Tieniti un rientro facile</strong><p>Scegli un giro breve, da cui puoi tornare presto, con una discesa semplice.</p></li>
-          </ol>
-        </article>
-
-        <article class="alt-plan-panel">
-          <h3>Una volta arrivati</h3>
-          <ol class="alt-plan-list">
-            <li><strong>Prima ambientatevi</strong><p>Dagli da bere, fate due passi tranquilli e lascia perdere il giro impegnativo il giorno dell’arrivo.</p></li>
-            <li><strong>Guarda come si riprende</strong><p>Fai una pausa presto. Torna indietro se respiro, andatura o comportamento non tornano normali.</p></li>
-          </ol>
-        </article>
-      </div>
-    </section>
+      <section class="water-card water-card--wide water-card--signs" aria-labelledby="altSignsTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 20L11 8l8 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M3 20L11 8l8 12ZM11 8V3.2l4.2 1.6L11 6.4M8.2 12.2l2.8 2 2.8-2" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Sul sentiero</span></div>
+        <h2 id="altSignsTitle">Torna indietro al primo segnale</h2>
+        <p>In alto c’è meno ossigeno: cuore e polmoni lavorano di più.</p>
+        <ul class="cc-fit alt-signs"><li class="cc-warn"><b>Tosse nuova, respiro strano o stanchezza</b><span>Fermati e fai una pausa, poi torna indietro e scendi.</span></li><li class="cc-no"><b>Non si riprende dopo la pausa</b><span>Continua a scendere e chiama un veterinario.</span></li></ul>
+        <p class="ht-note alt-med"><strong>Non dargli mai farmaci umani per la quota o antidolorifici</strong>, a meno che non li prescriva il veterinario per il tuo cane.</p>
+      </section>
+    </div>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+      <ul><li>Problemi al cuore o ai polmoni? Chiedi prima al veterinario.</li><li>Torna indietro se compare tosse, stanchezza o un respiro strano.</li><li>Il primo giorno un giro breve e facile. Niente farmaci umani.</li></ul>
+    </aside>
+  </div>
 
     <nav class="safety-continue" aria-label="Continua nelle guide di sicurezza">
       <a class="safety-continue__previous" href="dogs-at-rifugi.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Guida precedente</span><strong>In rifugio con il cane</strong></a>
