@@ -9921,6 +9921,248 @@
         }
       }
     },
+    "provence-aiguilles-de-valbelle": {
+      "highPoint": 655,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 655
+      }
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
+    "provence-aurel-terre-de-lavande": {
+      "highPoint": 836,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 836
+      }
+    },
+    "provence-barre-de-cuers": {
+      "highPoint": 617,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 617
+      }
+    },
+    "provence-bois-de-cavaillon": {
+      "highPoint": 658,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 658
+      }
+    },
+    "provence-bois-du-defends-sault": {
+      "highPoint": 826,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 826
+      }
+    },
+    "provence-chemin-d-engardin": {
+      "highPoint": 430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 430
+      }
+    },
+    "provence-cime-du-cheiron": {
+      "highPoint": 1743,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1743
+      }
+    },
+    "provence-col-de-coursegoules": {
+      "highPoint": 1417,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1417
+      }
+    },
+    "provence-combe-de-curnier": {
+      "highPoint": 1091,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1091
+      }
+    },
+    "provence-coursegoules-saint-michel": {
+      "highPoint": 1152,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1152
+      }
+    },
+    "provence-defens-des-colettes": {
+      "highPoint": 1361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1361
+      }
+    },
+    "provence-ferme-brulee-demandolx": {
+      "highPoint": 1292,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1292
+      }
+    },
+    "provence-foret-du-pelenc": {
+      "highPoint": 552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 552
+      }
+    },
+    "provence-le-fayet-comps": {
+      "highPoint": 1162,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1162
+      }
+    },
+    "provence-mont-vial": {
+      "highPoint": 1531,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1531
+      }
+    },
+    "provence-pelenc-moissac": {
+      "highPoint": 581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 581
+      }
+    },
+    "provence-sentier-des-muletiers": {
+      "highPoint": 649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 649
+      }
+    },
+    "provence-sentier-des-pitchouns": {
+      "highPoint": 1215,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1215
+      }
+    },
+    "provence-sentier-des-sireniens": {
+      "highPoint": 1228,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1228
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {

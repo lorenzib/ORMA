@@ -3783,6 +3783,106 @@
       "name": "The Sentiero delle Creste on the Nevegal to the Col Visentin",
       "slug": "sentiero-delle-creste-nevegal",
       "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
+    },
+    "provence-barre-de-cuers": {
+      "name": "Barre de Cuers from Belgentier",
+      "slug": "barre-de-cuers-from-belgentier",
+      "gloss": "a there-and-back from Belgentier up an old stone-paved path between olive terraces to a path along the cliffs of the Barre de Cuers"
+    },
+    "provence-bois-de-cavaillon": {
+      "name": "Bois de Cavaillon loop from Garéoult",
+      "slug": "bois-de-cavaillon-loop-from-gareoult",
+      "gloss": "a loop from Garéoult up the wooded Vallon de Cavaillon to a short ridge with views of the Crêtes de l’Amarron, and back down through the woods"
+    },
+    "provence-combe-de-curnier": {
+      "name": "Combe de Curnier loop from Bédoin",
+      "slug": "combe-de-curnier-loop-from-bedoin",
+      "gloss": "a loop from Bédoin up the narrow Combe de Curnier at the foot of the Mont Ventoux to the Jas des Landerots, across the mountainside and down through the forest"
+    },
+    "provence-coursegoules-saint-michel": {
+      "name": "Chapelle Saint-Michel from Coursegoules",
+      "slug": "chapelle-saint-michel-from-coursegoules",
+      "gloss": "a short there-and-back from Coursegoules down into a small valley and up a waymarked path to the Chapelle Saint-Michel, with sound stops about the night sky along the way"
+    },
+    "provence-le-fayet-comps": {
+      "name": "Le Fayet loop from Comps-sur-Artuby",
+      "slug": "le-fayet-loop-from-comps-sur-artuby",
+      "gloss": "a loop from Comps-sur-Artuby on forest tracks through oak woods and garrigue up to the beech wood of Le Fayet, and back by the Verjon"
+    },
+    "provence-pelenc-moissac": {
+      "name": "Forêt du Pélenc loop from Moissac-Bellevue",
+      "slug": "foret-du-pelenc-loop-from-moissac-bellevue",
+      "gloss": "a loop from the village of Moissac-Bellevue on quiet lanes and wide forest tracks round the state forest of Le Pélenc"
+    },
+    "provence-aiguilles-de-valbelle": {
+      "name": "Aiguilles de Valbelle loop from the Abri de Siou Blanc",
+      "slug": "aiguilles-de-valbelle-loop-from-the-abri-de-siou-blanc",
+      "gloss": "a loop from the Siou Blanc sheepfold through the oak woods of the plateau to the rock needles of Valbelle, and back on the GR99"
+    },
+    "provence-aurel-terre-de-lavande": {
+      "name": "Lavender country loop from Aurel",
+      "slug": "lavender-country-loop-from-aurel",
+      "gloss": "a loop from the village of Aurel through woods and lavender fields by the hamlet of les Crottes and the Sources du Riou, and back through the Défends woods"
+    },
+    "provence-bois-du-defends-sault": {
+      "name": "Bois du Défends loop from Sault",
+      "slug": "bois-du-defends-loop-from-sault",
+      "gloss": "a short loop from the Sault racecourse car park on tracks and woodland paths through the Bois du Défends"
+    },
+    "provence-defens-des-colettes": {
+      "name": "Défens des Colettes loop from Soleilhas",
+      "slug": "defens-des-colettes-loop-from-soleilhas",
+      "gloss": "a loop from Soleilhas up on the GR4 to the ruins of Veraillon, down past old plaster works and travertine falls to the chapel of Saint-Pierre, and back on a path lined with oratories"
+    },
+    "provence-sentier-des-muletiers": {
+      "name": "Sentier des Muletiers loop from Sainte-Croix-du-Verdon",
+      "slug": "sentier-des-muletiers-loop-from-sainte-croix-du-verdon",
+      "gloss": "a loop from Sainte-Croix-du-Verdon along the lake lane and up an old muleteers’ path to the plateau above the Lac de Sainte-Croix"
+    },
+    "provence-mont-vial": {
+      "name": "Mont-Vial from Revest-les-Roches",
+      "slug": "mont-vial-from-revest-les-roches",
+      "gloss": "a mountain path from the village of Revest-les-Roches up in zigzags to the summit ridge of the Mont-Vial, and back"
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "name": "Aiguilles de Valbelle loop from Montrieux-le-Jeune",
+      "slug": "aiguilles-de-valbelle-loop-from-montrieux-le-jeune",
+      "gloss": "a loop from the Chartreuse de Montrieux-le-Jeune through the Morières-Montrieux forest and the cedars of the GR9 to the rock pinnacles of the Aiguilles de Valbelle"
+    },
+    "provence-cime-du-cheiron": {
+      "name": "Cime du Cheiron from Gréolières-les-Neiges",
+      "slug": "cime-du-cheiron-from-greolieres-les-neiges",
+      "gloss": "a path from the Parking du Collet at Gréolières-les-Neiges through the pines and up open slopes to the Cime du Cheiron, the highest point of the Préalpes d’Azur, and back"
+    },
+    "provence-ferme-brulee-demandolx": {
+      "name": "Ferme brûlée loop from Demandolx",
+      "slug": "ferme-brulee-loop-from-demandolx",
+      "gloss": "a loop from the village of Demandolx across a stream and up the GR4 to a ruined farm and the Cognas viewpoint over the lakes of Castillon and Chaudanne"
+    },
+    "provence-chemin-d-engardin": {
+      "name": "Chemin d’Engardin loop from La Celle",
+      "slug": "chemin-d-engardin-loop-from-la-celle",
+      "gloss": "a loop from the village of La Celle up through the garrigue below the Roc de Candelon and back down forest tracks"
+    },
+    "provence-sentier-des-pitchouns": {
+      "name": "Sentier des Pitchouns loop from the Jas des Melettes",
+      "slug": "sentier-des-pitchouns-loop-from-the-jas-des-melettes",
+      "gloss": "a short loop from the Jas des Melettes car park through the forest on the slopes of the Mont Ventoux, past nature boards for children"
+    },
+    "provence-col-de-coursegoules": {
+      "name": "Baisse de Viériou and Col de Coursegoules loop from Coursegoules",
+      "slug": "baisse-de-vieriou-and-col-de-coursegoules-loop-from-coursegoules",
+      "gloss": "a loop from the top of Coursegoules up to the Baisse de Viériou, along the ridge to the Col de Coursegoules and down by the Chapelle St-Michel"
+    },
+    "provence-sentier-des-sireniens": {
+      "name": "Sentier des Siréniens from the Col des Lèques",
+      "slug": "sentier-des-sireniens-from-the-col-des-leques",
+      "gloss": "a track and path from the Col des Lèques past a ruin and a viewpoint to the fossil bones of sea cows, and back"
+    },
+    "provence-foret-du-pelenc": {
+      "name": "Forêt du Pélenc loop from Régusse",
+      "slug": "foret-du-pelenc-loop-from-regusse",
+      "gloss": "a loop from Régusse past its windmills into the state forest of the Pélenc, on wide tracks past old charcoal sites and the maquis memorial"
     }
   }
 }

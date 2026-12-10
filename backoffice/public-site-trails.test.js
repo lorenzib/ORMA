@@ -673,8 +673,11 @@ describe('the existing-site verification boundary',()=>{
     // (the year-round Pian de le Femene loop, the Monte Pezza loop above
     // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
     // Visentin).
-    expect(catalogue).toHaveLength(874);
-    expect(currentSiteTrails(catalogue)).toHaveLength(872);
+    // Then 894 and 892 with the first walks of the new Provence & Côte
+    // d’Azur region, from the regional nature parks of the Verdon,
+    // Mont-Ventoux, Sainte-Baume and Préalpes d’Azur.
+    expect(catalogue).toHaveLength(894);
+    expect(currentSiteTrails(catalogue)).toHaveLength(892);
   });
 
   test('requires the artwork the public trail page needs',()=>{

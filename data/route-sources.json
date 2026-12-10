@@ -6801,6 +6801,166 @@
       "quote": "“Il Sentiero delle Creste inizia dall’ampio parcheggio del ristorante “La Casera” (q.1399)” · Lunghezza del percorso: 5,6 km · Dislivello: 416 m · Difficoltà: media · Durata: mezza giornata · Stagione: tutte · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-08T23:00:00.000Z"
+    },
+    "provence-barre-de-cuers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/122954",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "BELGENTIER - Barre de Cuers",
+      "quote": "Départ : La Poste, Belgentier · Aller-retour · Distance : 6,8 km · Dénivelé positif : 472 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-de-cavaillon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132118",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "GAREOULT - Le bois de Cavaillon",
+      "quote": "Départ : Chemin André Malraux - A proximité de la Bastide de Garbelle · Boucle · Distance : 5,4 km · Dénivelé positif : 261 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-combe-de-curnier": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133993",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Combe de Curnier",
+      "quote": "Départ : Parking combe de Curnier, Bédoin · Boucle · Distance : 9,3 km · Dénivelé positif : 647 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-coursegoules-saint-michel": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135384",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Sentier sonore",
+      "quote": "Départ : Coursegoules · Aller-retour · Distance : 2,8 km · Dénivelé positif : 145 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-le-fayet-comps": {
+      "url": "https://www.cheminsdesparcs.fr/trek/39090",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "COMPS-SUR-ARTUBY - Le Fayet",
+      "quote": "Départ : Place de la république devant la mairie, Comps-sur-Artuby · Boucle · Distance : 11,5 km · Dénivelé positif : 314 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pelenc-moissac": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56372",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "MOISSAC-BELLEVUE - Le Pelenc",
+      "quote": "Départ : Au village devant la fontaine, Moissac-Bellevue · Boucle · Distance : 12,2 km · Dénivelé positif : 221 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle": {
+      "url": "https://www.cheminsdesparcs.fr/trek/123760",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "SIGNES - Les Aiguilles de Valbelle",
+      "quote": "Départ : Abri de Siou Blanc, Signes · Boucle · Distance : 9,8 km · Dénivelé positif : 281 m · Durée : 3 h 45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aurel-terre-de-lavande": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132563",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "AUREL - Terre de lavande",
+      "quote": "Départ : Place de la Mairie, Aurel · Boucle · Distance : 13,6 km · Dénivelé positif : 326 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-du-defends-sault": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134598",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "SAULT - Les bois du Défends (iti court)",
+      "quote": "Départ : Parking de l'Hippodrome, Sault · Boucle · Distance : 3,0 km · Dénivelé positif : 26 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-defens-des-colettes": {
+      "url": "https://www.cheminsdesparcs.fr/trek/19829",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SOLEILHAS - Le Défens des Colettes",
+      "quote": "Départ : Rue Saint Roch, Soleilhas · Boucle · Distance : 8,3 km · Dénivelé positif : 438 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-muletiers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54240",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SAINTE-CROIX-DU-VERDON - Le sentier des Muletiers",
+      "quote": "Départ : Devant la mairie, Sainte-Croix-du-Verdon · Boucle · Distance : 4,2 km · Dénivelé positif : 180 m · Durée : 2 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-vial": {
+      "url": "https://www.cheminsdesparcs.fr/trek/62474",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "REVEST-LES-ROCHES - Le Mont-Vial",
+      "quote": "Départ : Revest-Les-Roches · Aller-retour · Distance : 9,5 km · Dénivelé positif : 715 m · Durée : 4 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127212",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "MÉOUNES - Les aiguilles de Valbelle",
+      "quote": "Départ : Parking en bas de Montrieux-le-Jeune · Boucle · Distance : 13,7 km · Dénivelé positif : 490 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cime-du-cheiron": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133881",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "GRÉOLIÈRES-LES-NEIGES - Cime du Cheiron",
+      "quote": "Départ : GREOLIERES-LES-NEIGES · Aller-retour · Distance : 8,4 km · Dénivelé positif : 504 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ferme-brulee-demandolx": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54341",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "DEMANDOLX - La Ferme brûlée",
+      "quote": "Départ : Chemin de Thuveras, Demandolx · Boucle · Distance : 5,9 km · Dénivelé positif : 279 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chemin-d-engardin": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127677",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "LA CELLE - Chemin d'Engardin",
+      "quote": "Départ : Parking du cimetière, La Celle · Boucle · Distance : 4,6 km · Dénivelé positif : 192 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-pitchouns": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133231",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Sentier des Pitchouns",
+      "quote": "Départ : Parking du Jas des Melettes, Bédoin · Boucle · Distance : 2,4 km · Dénivelé positif : 98 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-col-de-coursegoules": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133904",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Circuit de Viériou",
+      "quote": "Départ : Coursegoules · Boucle · Distance : 7,4 km · Dénivelé positif : 435 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-sireniens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/33756",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "CASTELLANE - Le sentier des Siréniens",
+      "quote": "Départ : Col des Léques, Castellane · Aller-retour · Distance : 3,8 km · Dénivelé positif : 112 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-foret-du-pelenc": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56283",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "REGUSSE - Promenade dans le Pélenc",
+      "quote": "Départ : Au village cours Alexandre Gariel · Boucle · Distance : 14,3 km · Dénivelé positif : 166 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }

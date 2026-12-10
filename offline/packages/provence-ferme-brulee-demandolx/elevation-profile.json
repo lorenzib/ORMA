@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ferme-brulee-demandolx",
+  "distanceKm": 6,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1183
+    },
+    {
+      "km": 0.5,
+      "elev": 1151
+    },
+    {
+      "km": 0.9,
+      "elev": 1154
+    },
+    {
+      "km": 1.4,
+      "elev": 1190
+    },
+    {
+      "km": 1.8,
+      "elev": 1264
+    },
+    {
+      "km": 2.1,
+      "elev": 1292
+    },
+    {
+      "km": 2.3,
+      "elev": 1255
+    },
+    {
+      "km": 2.7,
+      "elev": 1239
+    },
+    {
+      "km": 3.1,
+      "elev": 1187
+    },
+    {
+      "km": 3.6,
+      "elev": 1165
+    },
+    {
+      "km": 4.1,
+      "elev": 1223
+    },
+    {
+      "km": 4.5,
+      "elev": 1207
+    },
+    {
+      "km": 4.8,
+      "elev": 1131
+    },
+    {
+      "km": 5,
+      "elev": 1137
+    },
+    {
+      "km": 5.4,
+      "elev": 1158
+    },
+    {
+      "km": 5.9,
+      "elev": 1165
+    },
+    {
+      "km": 6,
+      "elev": 1183
+    }
+  ]
+}

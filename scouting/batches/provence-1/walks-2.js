@@ -44,11 +44,12 @@ module.exports = [
     shadeDesc: 'Shaded almost all the way: woods and a cedar forest.',
     terrainDesc: 'From the Chartreuse de Montrieux-le-Jeune, a quiet monastery, the walk climbs through the woods of the Morières-Montrieux state forest to a cedar forest on the GR9. It then passes between the Aiguilles de Valbelle, rock pinnacles carved by wind, rain and frost in a small valley, and comes back on a long forest track.',
     waterDesc: 'The park’s directions pass a basin and a spring on the climb and the Grand Jas reservoir on the GR9, but give no drinking water. Bring water and a bowl for your dog.',
-    dogNotes: 'Keep your dog close and quiet past the Chartreuse de Montrieux-le-Jeune: it still houses a monastic community, and the park asks walkers to respect the quiet of the place.',
+    dogNotes: 'Keep your dog on a lead on the commune’s public land: a 2026 order of Méounes-lès-Montrieux asks for dogs on a lead there (“les chiens doivent être tenus en laisse”). Keep your dog close and quiet past the Chartreuse de Montrieux-le-Jeune: it still houses a monastic community, and the park asks walkers to respect the quiet of the place.',
     tips: 'Start at the car park below Montrieux-le-Jeune, south of Méounes-lès-Montrieux on the D202 towards Signes: 13.7 km with 490 m of climb, 5 h as the park lists. Best from autumn to spring; in summer check the fire-risk map the evening before.',
     desc: 'A loop from the Chartreuse de Montrieux-le-Jeune up through the Morières-Montrieux forest and the cedars on the GR9 to the rock pinnacles of the Aiguilles de Valbelle, back on a long forest track: 13.7 km, 5 h as the Parc naturel régional de la Sainte-Baume lists.',
     sources: [
-      'Réserve biologique de Valbelle (order of 24 March 2025): no clause on dogs; climbing is banned in the reserve'
+      'Réserve biologique de Valbelle (order of 24 March 2025): no clause on dogs; climbing is banned in the reserve',
+      'Commune of Méounes-lès-Montrieux, order n°2026.02.21 of 6 February 2026: « Sur l’ensemble du domaine public de la commune les chiens doivent être tenus en laisse »'
     ],
     links: [
       {
@@ -69,7 +70,7 @@ module.exports = [
       shadeDesc: 'Ombra quasi ovunque: boschi e una foresta di cedri.',
       terrainDesc: 'Dalla Chartreuse de Montrieux-le-Jeune, un monastero tranquillo, il percorso sale nei boschi della foresta demaniale di Morières-Montrieux fino a una foresta di cedri sul GR9. Passa poi tra le Aiguilles de Valbelle, pinnacoli di roccia scolpiti da vento, pioggia e gelo in un piccolo vallone, e rientra su una lunga pista forestale.',
       waterDesc: 'Le indicazioni del parco passano accanto a una vasca e a una sorgente in salita e al bacino del Grand Jas sul GR9, ma non indicano acqua potabile. Porta acqua e una ciotola per il cane.',
-      dogNotes: 'Tieni il cane vicino e tranquillo passando accanto alla Chartreuse de Montrieux-le-Jeune: ospita ancora una comunità monastica e il parco chiede di rispettare la quiete del luogo.',
+      dogNotes: 'Tieni il cane al guinzaglio sul suolo pubblico del comune: un’ordinanza del 2026 di Méounes-lès-Montrieux chiede di tenere i cani al guinzaglio (“les chiens doivent être tenus en laisse”). Tieni il cane vicino e tranquillo passando accanto alla Chartreuse de Montrieux-le-Jeune: ospita ancora una comunità monastica e il parco chiede di rispettare la quiete del luogo.',
       startLabel: 'Il parcheggio sotto Montrieux-le-Jeune (Méounes-lès-Montrieux), la partenza ufficiale',
       start: 'Parti dal parcheggio sotto la Chartreuse de Montrieux-le-Jeune, a sud di Méounes-lès-Montrieux sulla D202 verso Signes, la partenza indicata dal parco.',
       sequence: 'Dal parcheggio segui i segni gialli su per la strada asfaltata fino alla Chartreuse e prosegui dritto sulla pista sassosa. Gira a sinistra sul sentierino segnato in giallo che sale nel bosco, oltre una vasca e una sorgente. Continua a salire a sinistra sul sentiero giallo, attraversa un’ampia pista e prosegui dritto sulla salita ripida e sassosa. All’incrocio gira a destra sulla pista segnata in giallo (accanto a un mucchio di pietre). Passa vicino a un rudere e, al successivo incrocio con un’ampia pista, prendila a destra. All’incrocio di sentieri con la palina, gira a destra sulla pista del GR9 (segni bianchi e rossi) e seguila per circa 1 km in una foresta di cedri. Al bacino del Grand Jas prosegui dritto in discesa sul GR9, in mezzo alle Aiguilles de Valbelle, e sempre dritto per circa 2 km. A un tornante lascia il GR e prendi a destra la pista segnata in giallo; seguila per 5 km, ignorando gli altri sentieri ai lati. Tornato all’incrocio dell’andata, scendi alla Chartreuse e rientra al parcheggio sulla stessa strada asfaltata.',
