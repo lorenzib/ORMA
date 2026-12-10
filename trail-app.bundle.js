@@ -15129,23 +15129,28 @@ function initDetailPois(map, trail){
   // NOT_A_PHOTOGRAPH in backoffice/workflows/build-publication-staging.js.
   const ILLUSTRATION_TYPES=['ai-illustration','orma-illustration'];
   function isIllustration(trail){return ILLUSTRATION_TYPES.includes(String(trail?.imageSourceType||''));}
+  // A walk with no photograph is published with its ORMA route map as the
+  // picture (owner, 10 Dec 2026). Unlike an illustration it keeps its seal.
+  const ROUTE_MAP_TYPE='orma-route-map';
+  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  // The picture is not a real photo: the page and cards say "Photo wanted",
+  // and the walk stays off the home page and collections until one arrives.
+  function needsPhoto(trail){return isRouteMap(trail)||isIllustration(trail);}
 
   // ORMA's own caption for the picture is the trail's words, so an Italian
   // reader gets it in Italian (data/trail-text-it); a source's own credit
   // ("Title, author, licence") stays as written. The static page generator
   // passes its own translator, since it runs without i18n.js.
-  // A walk with no photo yet shows ORMA's route map of it (owner, 10 Dec 2026):
-  // not a photograph either, so it gets no "Photo:" line, but it is not an
-  // illustration under the 24 October rule and keeps the Verified seal.
-  const ROUTE_MAP_TYPE='orma-route-map';
-  function isRouteMap(trail){return String(trail?.imageSourceType||'')===ROUTE_MAP_TYPE;}
+  // A route map is not a photograph either, so it gets no "Photo:" line, but
+  // it is not an illustration under the 24 October rule and keeps the
+  // Verified seal.
   const CAPTIONED=['licensed-source','moderator-upload','orma-illustration',ROUTE_MAP_TYPE];
   function heroCredit(trail,words=trailWords){
     const own=CAPTIONED.includes(String(trail?.imageSourceType||''));
     const say=text=>own&&typeof text==='string'?words(text.trim()):text;
-    if(isIllustration(trail)||isRouteMap(trail)){
+    if(needsPhoto(trail)){
       const credit=normalizeCredit({text:say(typeof trail.imageCredit==='string'?trail.imageCredit:trail?.imageCredit?.text),bare:true});
-      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail)}:null;
+      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail),notAPhoto:true}:null;
     }
     const raw=trail?.imageCredit;
     const credit=typeof raw==='string'?say(raw):(raw&&typeof raw==='object'?{...raw,text:say(raw.text)}:raw);
@@ -15193,7 +15198,7 @@ function initDetailPois(map, trail){
 
   function photoAlt(photo){return clean(trailWords(photo?.alt),500)||clean(photo?.caption,500)||tx('Trail photograph');}
 
-  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
+  return {clean,normalizeCredit,heroCredit,isIllustration,isRouteMap,ROUTE_MAP_TYPE,needsPhoto,editorialPhotos,licensedPhotos,licensedCredit,photoCaption,photoAlt};
 });
 ;
 
@@ -20450,13 +20455,13 @@ function renderTrail(t){
           link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
           return link;
         };
-        if(t.imageCreator && !credit.isIllustration){
+        if(t.imageCreator && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
           creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.isIllustration){
+        if(t.imageLicence && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
@@ -20465,6 +20470,28 @@ function renderTrail(t){
         }
         creditEl.hidden=false;
       }
+      // The picture is the walk's route map or an ORMA drawing, not a photo
+      // (owner, 10 Dec 2026): a small "Photo wanted" chip after its caption,
+      // leading to the walk's own Add a photo card.
+      if(creditEl && creditText && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!credit) creditText.replaceChildren();
+        const wanted=document.createElement('a');
+        wanted.href='#td2PhotosCard';wanted.className='td2-photo-wanted';wanted.textContent=tx('Photo wanted');
+        creditText.appendChild(wanted);
+        creditEl.hidden=false;
+      }
+      // The web page shows the picture as a tile on the map
+      // (trail-layout.js), where the caption is not shown: the chip hangs
+      // under the tile.
+      const tile = document.querySelector('.tl-phototile');
+      const tileNote = tile && tile.querySelector('.tl-photo-wanted');
+      if(tile && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!tileNote){
+          const note=document.createElement('span');
+          note.className='tl-photo-wanted';note.textContent=tx('Photo wanted');
+          tile.appendChild(note);
+        }
+      }else if(tileNote) tileNote.remove();
     }
   }
   document.getElementById('trailMeta').textContent =
@@ -22226,7 +22253,7 @@ if(document.querySelector('.td2')){
     };
     grid.innerHTML = picks.map(o => `
       <a class="tcard tcard--small near-card" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(o.id) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}`}" data-near-id="${esc(o.id)}">
-        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}><span class="tcard__verdict near-verdict" hidden></span></span>
+        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}>${o.imageIcon && window.DoloPawsTrailVisual && window.DoloPawsTrailVisual.photoWanted ? window.DoloPawsTrailVisual.photoWanted(o) : ''}<span class="tcard__verdict near-verdict" hidden></span></span>
         <span class="tcard__body">
           <span class="tcard__name">${esc(trailDisplayName(o))}${nearTick(o)}</span>
           <span class="tcard__meta">${esc(nearMeta(o))}</span>
