@@ -12,7 +12,7 @@
     distance: ['3', '5', '6', '10', '20', 'u5', '5to10', '10p'],
     duration: ['day', 'multi'],
     collection: ['shady', 'water', 'meadow', 'gentle'],
-    dog: ['medium', 'rufus', 'bella', 'milo', 'custom'],
+    dog: ['medium', 'small', 'large', 'custom'],
     difficulty: ['Easy', 'Moderate', 'Hard'],
     terrain: ['soft', 'mixed', 'rocky'],
     heat: ['shade-reviewed', 'shade-40', 'shade-60', 'low-reviewed'],

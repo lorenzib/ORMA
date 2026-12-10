@@ -5295,7 +5295,7 @@ ${points}
     const params = new URLSearchParams();
     const normalized = normalizeIds(ids);
     if(normalized.length) params.set('ids', normalized.join(','));
-    if(context && ['medium','rufus','bella','milo','custom'].includes(context.dog)){
+    if(context && ['medium','small','large','custom'].includes(context.dog)){
       if(context.dog !== 'medium') params.set('dog', context.dog);
     }
     if(context && typeof context.from === 'string' && /^browse-trails\.html(?:\?[^#]*)?(?:#.*)?$/.test(context.from)){
