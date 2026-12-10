@@ -3793,6 +3793,31 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "fassa-campitello-pian": {
+      "name": "Pian above Campitello",
+      "slug": "pian-campitello-di-fassa",
+      "gloss": "a loop from Campitello di Fassa up the steep Via Crucis path to the old Ladin hamlet of Pian, on the path towards the Val Duron, down the forest road “Borest” and across the meadows of Cherpei back to the village"
+    },
+    "fassa-penia-ega-te-cuna": {
+      "name": "L’ega te cuna water trail at Penìa",
+      "slug": "ega-te-cuna-penia-canazei",
+      "gloss": "a nature trail with 13 stations along the Avisio in the wood of Penìa, from the Hotel Villa Rosella over a wooden bridge and on path 605 by the stream to the old Venetian sawmill “La Sia”, and back the same way"
+    },
+    "fassa-pozza-pra-repe": {
+      "name": "Prà Repe, the hidden meadow above Pera",
+      "slug": "pra-repe-pozza-pera-di-fassa",
+      "gloss": "a loop from Pozza di Fassa up the meadows on path 534/B to the panoramic Sora i Pré path, by steep zigzags through the wood to Prà Repe, the hidden meadow above Pera, down on path 543 to Pera and back along the Avisio and the Ruf de Sèn Nicolò"
+    },
+    "tegernsee-riederstein": {
+      "name": "Riederstein chapel and the Galaun from Tegernsee",
+      "slug": "riederstein-galaun-tegernsee",
+      "gloss": "a loop from the Prinzenweg car park in the Alpbachtal in Tegernsee up path 686 and the forest road to the Berggasthaus Galaun, up the Stations of the Cross to the chapel on the Riederstein rock, and steeply down towards Rottach-Egern and back along the Leeberg high path above the lake"
+    },
+    "osttirol-thurn-friedensweg": {
+      "name": "Friedensweg to St. Helena above Thurn",
+      "slug": "themenweg-friedensweg-thurn",
+      "gloss": "a quiet theme path of reflection from Prappernitze in Thurn up forest tracks past 10 stations made by local clubs, school classes and artists to the little church of St. Helena at Oberdrum and its linden, the highest in Tyrol, and back the same way"
     }
   }
 }

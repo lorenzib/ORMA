@@ -2786,6 +2786,24 @@
         }
       }
     },
+    "fassa-campitello-pian": {
+      "highPoint": 1742,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Val di Fassa, A Pian, nel solco della cultura dei Ladini (Outdooractive, periodo consigliato)",
+          "url": "https://www.outdooractive.com/it/r/38063049",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "fassa-ciajeole-malga-roncac": {
       "highPoint": 1324,
       "recommended": {
@@ -2982,6 +3000,44 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/38000950",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "fassa-penia-ega-te-cuna": {
+      "highPoint": 1540,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Val di Fassa, L’ega te cuna (Outdooractive, periodo consigliato)",
+          "url": "https://www.outdooractive.com/it/r/63963436",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "fassa-pozza-pra-repe": {
+      "highPoint": 1575,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "APT Val di Fassa, Alla ricerca del “Prato nascosto” (Outdooractive, periodo consigliato)",
+          "url": "https://www.outdooractive.com/it/r/802245755",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -9095,6 +9151,23 @@
         "highPoint": 1299
       }
     },
+    "osttirol-thurn-friedensweg": {
+      "highPoint": 1317,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Themenweg „Friedensweg“ (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/themenweg-friedensweg",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "osttirol-tristachersee-runde": {
       "highPoint": 868,
       "snow": {
@@ -11014,6 +11087,25 @@
           "label": "Alpenregion Tegernsee Schliersee, Baumgartenschneid vom Alpbachtal (Outdooractive, best season)",
           "url": "https://www.outdooractive.com/de/r/1398883",
           "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "tegernsee-riederstein": {
+      "highPoint": 1197,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Riederstein (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1379455",
+          "accessedAt": "2026-12-10"
         }
       }
     },

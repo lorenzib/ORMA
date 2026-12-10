@@ -2910,6 +2910,21 @@
       }
     },
     {
+      "id": "fassa-campitello-pian",
+      "approvedReviewId": "orma-route-map-fassa-campitello-pian",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-campitello-pian-route-map.jpg",
+        "heroImage": "images/trails/fassa-campitello-pian-route-map.jpg",
+        "imageAlt": "Route map of Pian above Campitello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fassa-ciajeole-malga-roncac",
       "approvedReviewId": "mapillary-fassa-ciajeole-malga-roncac-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -3077,6 +3092,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1815410369676938",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-penia-ega-te-cuna",
+      "approvedReviewId": "orma-route-map-fassa-penia-ega-te-cuna",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-penia-ega-te-cuna-route-map.jpg",
+        "heroImage": "images/trails/fassa-penia-ega-te-cuna-route-map.jpg",
+        "imageAlt": "Route map of L’ega te cuna water trail at Penìa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fassa-pozza-pra-repe",
+      "approvedReviewId": "orma-route-map-fassa-pozza-pra-repe",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-pozza-pra-repe-route-map.jpg",
+        "heroImage": "images/trails/fassa-pozza-pra-repe-route-map.jpg",
+        "imageAlt": "Route map of Prà Repe, the hidden meadow above Pera: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -9716,6 +9761,23 @@
       }
     },
     {
+      "id": "osttirol-thurn-friedensweg",
+      "approvedReviewId": "commons-osttirol-thurn-friedensweg-on-route",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/thurn-friedensweg-linde.jpg",
+        "heroImage": "images/trails/thurn-friedensweg-linde.jpg",
+        "imageAlt": "A huge, tall linden tree in full leaf beside the white wall of a small church with a pointed window, with wooden benches on a grassy terrace",
+        "imageCredit": "The linden beside the church of St. Helena at Oberdrum, the goal of the walk, in June",
+        "imageCreditText": "The linden beside the church of St. Helena at Oberdrum, the goal of the walk, in June by Barbara Brandstätter",
+        "imageCreator": "Barbara Brandstätter",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Linde_bei_der_Helenenkirche_in_Oberdrum.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-tristachersee-runde",
       "approvedReviewId": "commons-osttirol-tristachersee-runde-on-route",
       "approvedAt": "2026-12-04T18:00:00.000Z",
@@ -11667,6 +11729,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wanderung-.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tegernsee-riederstein",
+      "approvedReviewId": "commons-tegernsee-riederstein-on-route",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-riederstein-chapel.jpg",
+        "heroImage": "images/trails/tegernsee-riederstein-chapel.jpg",
+        "imageAlt": "A small white chapel with a pointed spire on top of a steep grey rock pinnacle rising out of a fresh green forest, under a blue sky",
+        "imageCredit": "The Riederstein chapel on its rock, seen from the Berggasthaus Galaun on the walk, in May",
+        "imageCreditText": "The Riederstein chapel on its rock, seen from the Berggasthaus Galaun on the walk, in May by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riedersteinkapelle_vom_Berggasthaus_Riederstein_am_Galaun_aus_2024-05-20.jpg",
         "imageSourceType": "licensed-source"
       }
     },

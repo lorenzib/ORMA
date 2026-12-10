@@ -176,6 +176,7 @@
     'fassa-borgo-dei-patins': "Vigo, borgo dei patins",
     'fassa-borgo-di-tamion': "Alla scoperta del borgo ladino di Tamion",
     'fassa-cammino-dei-pitores': "Il cammino dei pitores",
+    'fassa-campitello-pian': "Pian above Campitello",
     'fassa-ciajeole-malga-roncac': "Passi nella storia: da Ciajeole a Malga Roncac",
     'fassa-da-alba-a-penia': "Da Alba a Penìa",
     'fassa-da-canazei-a-penia': "Da Canazei a Penìa",

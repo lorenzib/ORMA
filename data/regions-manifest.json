@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T16:14:54.388Z",
+  "generatedAt": "2026-12-10T17:36:34.118Z",
   "regions": {
     "dolomites": {
-      "trailCount": 486,
-      "trails": "data/regions/dolomites-trails.js?v=52f000a98a1e",
+      "trailCount": 489,
+      "trails": "data/regions/dolomites-trails.js?v=3abdc2083610",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=70260856381e",
         "seceda": "data/trail-details/seceda.js?v=7dee87d5021b",
@@ -491,6 +491,9 @@
         "dmo-belluno-pian-de-le-femene": "data/trail-details/dmo-belluno-pian-de-le-femene.js?v=e69143418b30",
         "dmo-belluno-anello-monte-pezza": "data/trail-details/dmo-belluno-anello-monte-pezza.js?v=40a136d6af10",
         "dmo-belluno-sentiero-delle-creste": "data/trail-details/dmo-belluno-sentiero-delle-creste.js?v=23dbc7a04daa",
+        "fassa-campitello-pian": "data/trail-details/fassa-campitello-pian.js?v=af4bfada70a2",
+        "fassa-penia-ega-te-cuna": "data/trail-details/fassa-penia-ega-te-cuna.js?v=ac9b1e0e4b0d",
+        "fassa-pozza-pra-repe": "data/trail-details/fassa-pozza-pra-repe.js?v=30ffd6403d60",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=cbf6cab0a015"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -830,8 +833,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 67,
-      "trails": "data/regions/tyrol-trails.js?v=99bba3381df7",
+      "trailCount": 68,
+      "trails": "data/regions/tyrol-trails.js?v=000c89d2957f",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=8669ae6adbd6",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=f33c1a1457ba",
@@ -899,7 +902,8 @@
         "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
         "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb",
         "oetztal-zwoelferkoepfl-issbruecke": "data/trail-details/oetztal-zwoelferkoepfl-issbruecke.js?v=b7c9db941cf8",
-        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a"
+        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a",
+        "osttirol-thurn-friedensweg": "data/trail-details/osttirol-thurn-friedensweg.js?v=d200180eac92"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -907,8 +911,8 @@
       "optional": []
     },
     "bavaria": {
-      "trailCount": 9,
-      "trails": "data/regions/bavaria-trails.js?v=b6b9c959a7a4",
+      "trailCount": 10,
+      "trails": "data/regions/bavaria-trails.js?v=c6084a163ebc",
       "details": {
         "winter-kreuth-schwarzentenn": "data/trail-details/winter-kreuth-schwarzentenn.js?v=cce4d8be758c",
         "spitzingsee-barrierefreier-wanderweg": "data/trail-details/spitzingsee-barrierefreier-wanderweg.js?v=5b491c6e1f04",
@@ -918,7 +922,8 @@
         "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=9a12080db00d",
         "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=99275e52a0b0",
         "aschau-bankerlweg": "data/trail-details/aschau-bankerlweg.js?v=a9115d308bc2",
-        "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=fa954aeb8606"
+        "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=fa954aeb8606",
+        "tegernsee-riederstein": "data/trail-details/tegernsee-riederstein.js?v=8fe492f76885"
       },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
@@ -1494,6 +1499,9 @@
     "dmo-belluno-pian-de-le-femene": "dolomites",
     "dmo-belluno-anello-monte-pezza": "dolomites",
     "dmo-belluno-sentiero-delle-creste": "dolomites",
+    "fassa-campitello-pian": "dolomites",
+    "fassa-penia-ega-te-cuna": "dolomites",
+    "fassa-pozza-pra-repe": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1813,6 +1821,7 @@
     "osttirol-berghaus-aussergschloess": "tyrol",
     "oetztal-zwoelferkoepfl-issbruecke": "tyrol",
     "oetztal-sattele-runde-ochsengarten": "tyrol",
+    "osttirol-thurn-friedensweg": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -1822,6 +1831,7 @@
     "aschau-baernsee-naturerlebnisweg": "bavaria",
     "aschau-bankerlweg": "bavaria",
     "unternogg-hohe-bleick": "bavaria",
+    "tegernsee-riederstein": "bavaria",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2762,6 +2772,11 @@
     "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
     "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
     "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
+    "fassa-campitello-pian": "pian-campitello-di-fassa",
+    "fassa-penia-ega-te-cuna": "ega-te-cuna-penia-canazei",
+    "fassa-pozza-pra-repe": "pra-repe-pozza-pera-di-fassa",
+    "tegernsee-riederstein": "riederstein-galaun-tegernsee",
+    "osttirol-thurn-friedensweg": "themenweg-friedensweg-thurn",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3640,6 +3655,11 @@
     "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
     "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
     "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
+    "pian-campitello-di-fassa": "fassa-campitello-pian",
+    "ega-te-cuna-penia-canazei": "fassa-penia-ega-te-cuna",
+    "pra-repe-pozza-pera-di-fassa": "fassa-pozza-pra-repe",
+    "riederstein-galaun-tegernsee": "tegernsee-riederstein",
+    "themenweg-friedensweg-thurn": "osttirol-thurn-friedensweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

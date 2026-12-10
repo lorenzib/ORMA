@@ -6817,6 +6817,46 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "fassa-campitello-pian": {
+      "url": "https://www.outdooractive.com/it/r/38063049",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "A Pian, nel solco della cultura dei Ladini",
+      "quote": "Distanza 5,4 km · Durata 1:55 h · Salita 289 m · Discesa 288 m · Difficoltà T1 Facile · “Pian profuma di pane caldo e di cultura ladina d’altri tempi.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-penia-ega-te-cuna": {
+      "url": "https://www.outdooractive.com/it/r/63963436",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "L’ega te cuna (Sèn Jan)",
+      "quote": "Distanza 3,2 km · Durata 0:50 h · Salita 61 m · Discesa 61 m · Difficoltà T1 Facile · “L’ega te cuna, in ladino l’acqua nella culla, è un percorso didattico in 13 tappe nel bosco di Penìa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-pozza-pra-repe": {
+      "url": "https://www.outdooractive.com/it/r/802245755",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "Alla ricerca del “Prato nascosto”",
+      "quote": "Distanza 4,6 km · Durata 1:45 h · Salita 253 m · Discesa 253 m · Difficoltà Facile · “Prà Repe, il prato nascosto, in mezzo al bosco, proprio sopra l’abitato di Pera”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "tegernsee-riederstein": {
+      "url": "https://www.outdooractive.com/de/r/1379455",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Riederstein",
+      "quote": "Wanderung · Mittel · Strecke 8,5 km · Dauer 3:15 h · Aufstieg 472 hm · Abstieg 468 hm · Beste Jahreszeit Apr–Okt · “Auch an heißen Tagen zu empfehlen, da der Großteil des Weges durch den Wald führt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "osttirol-thurn-friedensweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/themenweg-friedensweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Themenweg „Friedensweg“",
+      "quote": "Themenweg · Leicht · Gehzeit 2:30 h · Streckenlänge 4,1 km · Aufstieg 260 hm · Abstieg 250 hm · Beste Jahreszeit Mai–September · “Die insgesamt 10 Stationen auf dem Weg zum Helenenkirchlein … laden zum Verweilen und Nachdenken ein.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
     }
   }
 }
