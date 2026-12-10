@@ -669,8 +669,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 871 and 869 with three East Tyrol mountain walks: the Zunigalm
     // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
     // the Gschlösstal.
-    expect(catalogue).toHaveLength(871);
-    expect(currentSiteTrails(catalogue)).toHaveLength(869);
+    // Then 874 and 872 with three walks in the mountains south of Belluno
+    // (the year-round Pian de le Femene loop, the Monte Pezza loop above
+    // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
+    // Visentin).
+    expect(catalogue).toHaveLength(874);
+    expect(currentSiteTrails(catalogue)).toHaveLength(872);
   });
 
   test('requires the artwork the public trail page needs',()=>{

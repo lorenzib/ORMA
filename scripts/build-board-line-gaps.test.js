@@ -33,6 +33,19 @@ describe('a board line with a gap in the OSM paths under it', () => {
     expect(verdict.keep).toBe(true);
   });
 
+  test('the gap is measured along the guide, however many points the guide has', () => {
+    const sparse = guideWithBulge(40, 43);
+    const dense = [];
+    for (let i = 1; i < sparse.length; i += 1) {
+      for (let k = 0; k < 60; k += 1) dense.push([sparse[i - 1][0] + (sparse[i][0] - sparse[i - 1][0]) * k / 60, sparse[i - 1][1] + (sparse[i][1] - sparse[i - 1][1]) * k / 60]);
+    }
+    dense.push(sparse[sparse.length - 1]);
+    const metresOf = guide => matchGuide(buildGraph([path8km()]), guide).gaps.reduce((sum, gap) => sum + gap.metres, 0);
+    expect(metresOf(dense)).toBeGreaterThan(200);          // the bulge is about 300 m of guide off the path
+    expect(metresOf(dense)).toBeLessThan(500);
+    expect(metresOf(sparse)).toBeLessThan(500);
+  });
+
   test('a long gap is still refused, by the 95% check, and the refusal says where the paths stop', async () => {
     const guide = guideWithBulge(30, 50);                   // a quarter of the walk off the path
     const gpx = `<gpx><trk><trkseg>${guide.map(p => `<trkpt lat="${p[0]}" lon="${p[1]}"/>`).join('')}</trkseg></trk></gpx>`;

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dmo-belluno-anello-monte-pezza",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 491,
+    "highestPointM": 1453,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 46.044977,
+    "lng": 12.240909,
+    "label": "Malga Van above Valmorel (free car park)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.045009,
+      "lng": 12.2402354,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0376751,
+      "lng": 12.2462529,
+      "label": "Sorgente Saonera",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.4 km on the ridge to the top is a mountain path (T2): sure-footedness needed, as the board says, so keep your dog close.",
+    "Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them.",
+    "The ridge pastures are open to sun and wind: bring water for your dog on warm days.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Monte Pezza loop from Malga Van": "L’anello del Monte Pezza da Malga Van",
+    "Malga Van above Valmorel (free car park)": "Malga Van sopra Valmorel (parcheggio gratuito)",
+    "About 1.4 km on the ridge to the top is a mountain path (T2): sure-footedness needed, as the board says, so keep your dog close.": "Circa 1,4 km sulla cresta verso la cima è un sentiero di montagna (T2): serve passo sicuro, come dice l’ente turistico, quindi tieni il cane vicino.",
+    "Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them.": "D’estate le mucche pascolano sui prati, sorvegliate da cani da guardiania: tieni il cane al guinzaglio corto, gira largo intorno alla mandria e ai suoi cani e non fermarti vicino.",
+    "The ridge pastures are open to sun and wind: bring water for your dog on warm days.": "I pascoli di cresta sono esposti al sole e al vento: nei giorni caldi porta acqua per il cane."
+  }
+}
