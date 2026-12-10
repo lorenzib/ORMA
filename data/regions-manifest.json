@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T12:27:45.411Z",
+  "generatedAt": "2026-12-08T22:25:22.377Z",
   "regions": {
     "dolomites": {
       "trailCount": 481,
@@ -819,8 +819,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 59,
-      "trails": "data/regions/tyrol-trails.js?v=e63f3403f61c",
+      "trailCount": 62,
+      "trails": "data/regions/tyrol-trails.js?v=c5af8fbb95b1",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -880,7 +880,10 @@
         "heiligenblut-jungfernsprung": "data/trail-details/heiligenblut-jungfernsprung.js?v=ffe8b90d2470",
         "berg-drautal-17-kraeuter-rundweg": "data/trail-details/berg-drautal-17-kraeuter-rundweg.js?v=75a1db915745",
         "osttirol-waldpfad-lavant": "data/trail-details/osttirol-waldpfad-lavant.js?v=c02eea5e3c56",
-        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9"
+        "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9",
+        "osttirol-zunigalm-guggenberg": "data/trail-details/osttirol-zunigalm-guggenberg.js?v=292df379063e",
+        "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
+        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1766,6 +1769,9 @@
     "berg-drautal-17-kraeuter-rundweg": "tyrol",
     "osttirol-waldpfad-lavant": "tyrol",
     "osttirol-karlsbader-huette-normalweg": "tyrol",
+    "osttirol-zunigalm-guggenberg": "tyrol",
+    "osttirol-tessenberger-see": "tyrol",
+    "osttirol-berghaus-aussergschloess": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2696,6 +2702,9 @@
     "cavallina-santa-maria-del-misma-cenate-sopra": "santa-maria-del-misma-sant-ambrogio",
     "pecol-cai-556-rifugio-coldai": "rifugio-coldai-civetta-pecol",
     "misurina-cai-115-rifugio-fonda-savio": "rifugio-fonda-savio-cadini-misurina",
+    "osttirol-zunigalm-guggenberg": "wanderung-zur-zunigalm-1846m",
+    "osttirol-tessenberger-see": "wanderung-tessenberger-see-2124m",
+    "osttirol-berghaus-aussergschloess": "wanderung-zum-berghaus-aussergschloess-1700m",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3555,6 +3564,9 @@
     "santa-maria-del-misma-sant-ambrogio": "cavallina-santa-maria-del-misma-cenate-sopra",
     "rifugio-coldai-civetta-pecol": "pecol-cai-556-rifugio-coldai",
     "rifugio-fonda-savio-cadini-misurina": "misurina-cai-115-rifugio-fonda-savio",
+    "wanderung-zur-zunigalm-1846m": "osttirol-zunigalm-guggenberg",
+    "wanderung-tessenberger-see-2124m": "osttirol-tessenberger-see",
+    "wanderung-zum-berghaus-aussergschloess-1700m": "osttirol-berghaus-aussergschloess",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

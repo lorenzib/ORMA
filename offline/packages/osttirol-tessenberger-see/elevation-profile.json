@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-tessenberger-see",
+  "distanceKm": 13.1,
+  "ascentM": 800,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1343
+    },
+    {
+      "km": 1,
+      "elev": 1505
+    },
+    {
+      "km": 2,
+      "elev": 1594
+    },
+    {
+      "km": 3,
+      "elev": 1734
+    },
+    {
+      "km": 4,
+      "elev": 1836
+    },
+    {
+      "km": 5,
+      "elev": 1942
+    },
+    {
+      "km": 6,
+      "elev": 2076
+    },
+    {
+      "km": 6.5,
+      "elev": 2126
+    },
+    {
+      "km": 6.8,
+      "elev": 2108
+    },
+    {
+      "km": 7.8,
+      "elev": 1979
+    },
+    {
+      "km": 8.8,
+      "elev": 1863
+    },
+    {
+      "km": 9.8,
+      "elev": 1761
+    },
+    {
+      "km": 10.7,
+      "elev": 1633
+    },
+    {
+      "km": 11.8,
+      "elev": 1519
+    },
+    {
+      "km": 12.8,
+      "elev": 1361
+    },
+    {
+      "km": 13.1,
+      "elev": 1343
+    }
+  ]
+}

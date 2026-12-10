@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-berghaus-aussergschloess",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 169,
+    "highestPointM": 1727,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 47.118973,
+    "lng": 12.496951,
+    "label": "Matreier Tauernhaus car park, Gschlösstal"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Gschlöss shuttle and hut vehicles use the track: keep your dog close and step aside for them.",
+    "Cattle graze in the Gschlösstal in summer: keep your dog on a short lead near the herd and give it room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Berghaus Außergschlöß from the Matreier Tauernhaus": "Berghaus Außergschlöß dal Matreier Tauernhaus",
+    "Matreier Tauernhaus car park, Gschlösstal": "Parcheggio del Matreier Tauernhaus, Gschlösstal",
+    "The Gschlöss shuttle and hut vehicles use the track: keep your dog close and step aside for them.": "La navetta della Gschlöss e i mezzi dei rifugi usano la strada: tieni il cane vicino e fatti da parte.",
+    "Cattle graze in the Gschlösstal in summer: keep your dog on a short lead near the herd and give it room.": "D’estate le mucche pascolano nella Gschlösstal: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+  }
+}

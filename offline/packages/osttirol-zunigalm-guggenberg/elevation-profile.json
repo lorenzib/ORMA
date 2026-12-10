@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-zunigalm-guggenberg",
+  "distanceKm": 7.1,
+  "ascentM": 730,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1185
+    },
+    {
+      "km": 0.2,
+      "elev": 1139
+    },
+    {
+      "km": 0.5,
+      "elev": 1187
+    },
+    {
+      "km": 1.1,
+      "elev": 1291
+    },
+    {
+      "km": 1.6,
+      "elev": 1407
+    },
+    {
+      "km": 2.2,
+      "elev": 1532
+    },
+    {
+      "km": 2.7,
+      "elev": 1654
+    },
+    {
+      "km": 3.3,
+      "elev": 1764
+    },
+    {
+      "km": 3.5,
+      "elev": 1840
+    },
+    {
+      "km": 3.7,
+      "elev": 1808
+    },
+    {
+      "km": 4.3,
+      "elev": 1670
+    },
+    {
+      "km": 4.8,
+      "elev": 1550
+    },
+    {
+      "km": 5.3,
+      "elev": 1424
+    },
+    {
+      "km": 5.9,
+      "elev": 1307
+    },
+    {
+      "km": 6.4,
+      "elev": 1241
+    },
+    {
+      "km": 7,
+      "elev": 1139
+    },
+    {
+      "km": 7.1,
+      "elev": 1185
+    }
+  ]
+}
