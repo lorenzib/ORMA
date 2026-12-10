@@ -7,7 +7,7 @@ function source(file){
 }
 
 describe('UX-04 canonical recommendation journey', () => {
-  const html = source('trail.html');
+  const html = require('./test-support/trail-page-source')();
   const controller = source('trail-recommendation.js');
   const generator = source('scripts/generate-trail-pages.js');
 

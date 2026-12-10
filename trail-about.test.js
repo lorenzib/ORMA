@@ -54,7 +54,7 @@ describe('data/trail-about.json', () => {
 });
 
 describe('the trail page draws the two cards', () => {
-  const html = read('trail.html');
+  const html = require('./test-support/trail-page-source')();
   const blueprint = read('trail-blueprint.js');
 
   test('About this walk has a rows list and no boxed Good to know', () => {

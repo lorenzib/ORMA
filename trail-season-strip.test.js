@@ -4,7 +4,7 @@ const path = require('path');
 const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('trail header: out-of-season strip, no trail level (owner, 10 Dec)', () => {
-  const html = read('trail.html');
+  const html = require('./test-support/trail-page-source')();
   const blueprint = read('trail-blueprint.js');
 
   test('the strip is hidden until the walk is out of season, and moves right under the title', () => {

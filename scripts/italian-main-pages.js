@@ -309,6 +309,19 @@ function italianCopy(englishHtml, page, options = {}){
   return html;
 }
 
+// The app trail page, written in Italian once per build for every walk's
+// Italian copy (it/trails/<slug>.html, scripts/generate-trail-pages.js): its
+// labels, footer and the links to pages with an Italian copy. An in-page "#"
+// link points at ITALIAN_TRAIL_URL, which the generator swaps for the walk's
+// own address.
+const ITALIAN_TRAIL_URL = '/it/trails/__ORMA_TRAIL__.html';
+function italianTrailTemplate(englishHtml){
+  let html = keepItalianBlocks(englishHtml);
+  html = outsideCode(html, part =>
+    rewriteAddresses(translateLeftoverText(translateFooter(translateKeys(part))), ITALIAN_TRAIL_URL));
+  return html.replace(/<html lang="en"[^>]*>/, '<html lang="it" data-orma-lang="it">');
+}
+
 function writeItalianMainPages(root = ROOT, options = {}){
   fs.mkdirSync(path.join(root, 'it'), { recursive:true });
   return Object.keys(PAGES).map(page => {
@@ -318,6 +331,6 @@ function writeItalianMainPages(root = ROOT, options = {}){
   });
 }
 
-module.exports = { PAGES, italianCopy, writeItalianMainPages, italianLink };
+module.exports = { PAGES, italianCopy, writeItalianMainPages, italianLink, italianTrailTemplate, ITALIAN_TRAIL_URL };
 
 if(require.main === module) console.log(`Wrote ${writeItalianMainPages().join(', ')}.`);
