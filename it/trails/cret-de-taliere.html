@@ -415,22 +415,19 @@
 
         <div class="tp-people" id="tpPeople">
         <h2 class="tp-h" data-i18n="page.trail.menu.people">Foto e recensioni</h2>
-        <!-- PHOTOS -->
-        <div class="td2-card td2-section td2-community-card" id="td2PhotosCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.trail.addedPhotos">Foto aggiunte</span><span id="td2PhotoCount"></span></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button></div>
-          <div class="trail-photo-strip">
-            <button id="trailPhotosPrev" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--prev" aria-label="Foto precedenti" hidden data-i18n-aria-label="page.trail.previousPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <div id="trailPhotosList" class="trail-photos-list"><div class="empty-state empty-state--compact"><p class="empty-state__title" data-i18n="page.trail.noTrailPhotosYet">Ancora nessuna foto del sentiero</p><p class="empty-state__copy" data-i18n="page.trail.addARecentUsefulView">Aggiungi una vista recente e utile, così altri possono riconoscere il percorso e le condizioni.</p></div></div>
-            <button id="trailPhotosNext" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--next" aria-label="Foto successive" hidden data-i18n-aria-label="page.trail.nextPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-          </div>
-        </div>
-
-        <!-- REVIEWS -->
+        <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
+             line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions"><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
-          <div class="tp-rate">
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
+          <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Accedi per valutare questa passeggiata, scrivere una recensione o aggiungere una foto.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Accedi</button></p>
+          <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">Com’è andata questa passeggiata con il tuo cane?</span>
             <span class="tp-rate-row"><span class="tp-rate-paws" id="tpRatePaws" role="group" aria-label="Il tuo voto" data-i18n-aria-label="page.reviews.yourRating"></span><span class="tp-rate-word" id="tpRateWord" aria-live="polite"></span></span>
+          </div>
+          <div class="trail-photo-strip td2-photos-in-reviews" id="td2PhotosCard">
+            <button id="trailPhotosPrev" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--prev" aria-label="Foto precedenti" hidden data-i18n-aria-label="page.trail.previousPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <div id="trailPhotosList" class="trail-photos-list"></div>
+            <button id="trailPhotosNext" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--next" aria-label="Foto successive" hidden data-i18n-aria-label="page.trail.nextPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
           </div>
           <div id="trailReviewsList" class="trail-reviews-list"><div class="empty-state empty-state--compact"><p class="empty-state__title" data-i18n="page.trail.noReviewsYet">Ancora nessuna recensione</p><p class="empty-state__copy" data-i18n="page.trail.shareHowTheRouteFelt">Racconta com’è stato il percorso per il tuo cane e cosa dovrebbe sapere un altro proprietario.</p></div></div>
         </div>
