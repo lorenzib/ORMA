@@ -71,6 +71,9 @@ module.exports = {
     startLabel, guidance: { mode, start, sequence, switches | steps },
     routeNumbers, shapeNote, elevationText,
     photo: { platform: 'commons' | 'mapillary', file | key, local, src?, creator, licence, licenceUrl, date, distance, credit, alt },
+    // or photo: null with photoWanted: 'what photo is missing' (owner, 10 Dec 2026): the walk is built with its ORMA
+    // route map (line and climb, images/trails/<id>-route-map.jpg, imageSourceType 'orma-route-map') as its picture,
+    // and keeps the Verified seal: 'photo' is left out of its graduation lists until a photo is added
     shade, heat, hazards: [...], exposure?,
     terrainType, shadeDesc, terrainDesc, waterDesc, dogNotes, tips, desc,
     sources: [...], links: [{ label, url }],

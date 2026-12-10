@@ -1,0 +1,7363 @@
+{
+  "about": "Where each walk runs on streets and lanes, km along its line. Built by node scripts/road-stretches.js --write from the offline packages’ OpenStreetMap ways.",
+  "trails": {
+    "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
+      "fp": "357:46.9469,11.7851;46.9477,11.7730;46.9471,11.7396",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        }
+      ]
+    },
+    "ahrntal-sentiero-del-conte-cadipietra": {
+      "fp": "97:46.9942,11.9778;46.9958,11.9868;46.9942,11.9778",
+      "stretches": [
+        {
+          "from": 1.2,
+          "to": 1.5
+        }
+      ]
+    },
+    "ahrntal-sentiero-panoramico-cadipietra": {
+      "fp": "149:46.9940,11.9776;46.9917,11.9613;46.9942,11.9777",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.2,
+          "to": 2.3
+        },
+        {
+          "from": 2.9,
+          "to": 3.2
+        }
+      ]
+    },
+    "alleghe-dolomiti-in-miniatura": {
+      "fp": "268:46.3811,11.9755;46.3799,11.9501;46.3813,11.9756",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 4.9,
+          "to": 5.2
+        }
+      ]
+    },
+    "alpago-natura-candaglia": {
+      "fp": "541:46.0662,12.4171;46.0730,12.4544;46.0662,12.4171",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 12.2,
+          "to": 12.4
+        }
+      ]
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "fp": "354:47.3986,11.9436;47.4025,11.9567;47.3987,11.9434",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1.6,
+          "to": 2.1
+        },
+        {
+          "from": 3.9,
+          "to": 5
+        }
+      ]
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "fp": "556:47.4393,11.8976;47.4238,11.8803;47.4393,11.8977",
+      "stretches": [
+        {
+          "from": 2.2,
+          "to": 5.6
+        },
+        {
+          "from": 5.9,
+          "to": 6.4
+        },
+        {
+          "from": 7,
+          "to": 7.5
+        },
+        {
+          "from": 7.9,
+          "to": 8.2
+        },
+        {
+          "from": 9.8,
+          "to": 10.2
+        }
+      ]
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "fp": "272:47.4597,11.8883;47.4632,11.9073;47.4597,11.8883",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 2.2
+        }
+      ]
+    },
+    "alpe-siusi": {
+      "fp": "71:46.5402,11.6181;46.5342,11.6396;46.5402,11.6181",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.8
+        }
+      ]
+    },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "fp": "277:44.1809,6.6272;44.1839,6.6199;44.1809,6.6272",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3,
+          "to": 3.8
+        }
+      ]
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "fp": "251:44.5250,6.7977;44.5298,6.7973;44.5250,6.7977",
+      "stretches": [
+        {
+          "from": 2.6,
+          "to": 3.2
+        }
+      ]
+    },
+    "altabadia-colfosco-rifugio-puez": {
+      "fp": "1413:46.5544,11.8556;46.5900,11.8294;46.5544,11.8556",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 11.8,
+          "to": 12.3
+        }
+      ]
+    },
+    "altabadia-da-furnacia-a-la-crusc": {
+      "fp": "251:46.6419,11.9226;46.6238,11.9334;46.6144,11.9385",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.7
+        }
+      ]
+    },
+    "altabadia-da-la-val-ai-prati-di-rit": {
+      "fp": "760:46.6575,11.9245;46.6582,11.9600;46.6575,11.9245",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.3,
+          "to": 2
+        },
+        {
+          "from": 6,
+          "to": 13.9
+        }
+      ]
+    },
+    "altabadia-da-pederoa-ai-masi-picedac-aiarei-e-costa-fino-a-pederoa": {
+      "fp": "946:46.6576,11.9090;46.6514,11.8975;46.6576,11.9090",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 5.1
+        },
+        {
+          "from": 12.8,
+          "to": 13.1
+        }
+      ]
+    },
+    "altabadia-da-san-cassiano-al-pralongia-fino-a-corvara": {
+      "fp": "544:46.5561,11.9228;46.5343,11.9066;46.5473,11.8757",
+      "stretches": [
+        {
+          "from": 7.7,
+          "to": 8.7
+        }
+      ]
+    },
+    "altabadia-escursione-corvara-colfosco": {
+      "fp": "332:46.5492,11.8715;46.5542,11.8554;46.5500,11.8709",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.8
+        }
+      ]
+    },
+    "altabadia-escursione-corvara-la-villa": {
+      "fp": "439:46.5489,11.8718;46.5672,11.8894;46.5824,11.9032",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 4.2,
+          "to": 4.5
+        }
+      ]
+    },
+    "altabadia-escursione-da-la-villa-al-lago-lech-da-sompunt": {
+      "fp": "520:46.5827,11.9037;46.6079,11.8932;46.5829,11.9042",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 1.5,
+          "to": 2.6
+        },
+        {
+          "from": 3,
+          "to": 4.3
+        },
+        {
+          "from": 5.6,
+          "to": 6
+        },
+        {
+          "from": 7.3,
+          "to": 7.6
+        }
+      ]
+    },
+    "altabadia-sentiero-degli-artisti-tru-di-artisc": {
+      "fp": "323:46.5832,11.9038;46.5742,11.9261;46.5609,11.9542",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.4,
+          "to": 3.7
+        },
+        {
+          "from": 4.8,
+          "to": 5.1
+        }
+      ]
+    },
+    "altogarda-nasce-formaggio-tombea": {
+      "fp": "189:45.7810,10.6292;45.7901,10.6356;45.7810,10.6292",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 3.3,
+          "to": 3.5
+        }
+      ]
+    },
+    "altogarda-santuario-montecastello": {
+      "fp": "241:45.7417,10.7330;45.7508,10.7364;45.7417,10.7330",
+      "stretches": [
+        {
+          "from": 3,
+          "to": 4.4
+        }
+      ]
+    },
+    "altogarda-valle-cartiere": {
+      "fp": "207:45.6426,10.6090;45.6575,10.6102;45.6426,10.6090",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 3.5,
+          "to": 4.1
+        }
+      ]
+    },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "fp": "596:46.2522,7.5973;46.2394,7.6103;46.2521,7.5974",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "anniviers-grimentz-giro-di-roua": {
+      "fp": "125:46.1805,7.5763;46.1787,7.5743;46.1805,7.5765",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.1
+        }
+      ]
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "fp": "343:46.8627,12.1032;46.8732,12.0991;46.8626,12.1032",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 5.8,
+          "to": 6.7
+        }
+      ]
+    },
+    "aosta-champoluc-cascata-mascognaz": {
+      "fp": "211:45.8314,7.7257;45.8269,7.7271;45.8229,7.7306",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        }
+      ]
+    },
+    "aosta-periasc-antagnod": {
+      "fp": "120:45.8098,7.6956;45.8110,7.6917;45.8123,7.6890",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "aosta-strada-lombarda": {
+      "fp": "224:45.7652,7.8357;45.7812,7.8261;45.7984,7.8243",
+      "stretches": [
+        {
+          "from": 1.5,
+          "to": 2
+        },
+        {
+          "from": 4,
+          "to": 4.3
+        }
+      ]
+    },
+    "arabba-castello-di-andraz-passeggiata-per-famiglie": {
+      "fp": "113:46.5061,11.9973;46.5049,11.9887;46.5061,11.9973",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.4,
+          "to": 2.1
+        }
+      ]
+    },
+    "arco-sentiero-dell-olivo": {
+      "fp": "741:45.9179,10.8838;45.9257,10.8628;45.9180,10.8839",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 5.6,
+          "to": 7.1
+        }
+      ]
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "fp": "285:46.1626,8.7429;46.1709,8.7378;46.1626,8.7429",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.4
+        },
+        {
+          "from": 3.4,
+          "to": 3.6
+        }
+      ]
+    },
+    "bedollo-percorso-multisensoriale": {
+      "fp": "265:46.1616,11.3032;46.1800,11.3241;46.1616,11.3032",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 1.8,
+          "to": 2
+        },
+        {
+          "from": 3.7,
+          "to": 4
+        },
+        {
+          "from": 4.5,
+          "to": 5.8
+        }
+      ]
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "fp": "404:46.7491,13.1458;46.7517,13.1753;46.7491,13.1458",
+      "stretches": [
+        {
+          "from": 1.3,
+          "to": 1.9
+        },
+        {
+          "from": 2.5,
+          "to": 3.2
+        },
+        {
+          "from": 7.2,
+          "to": 8.7
+        }
+      ]
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "fp": "212:46.4451,7.7249;46.4504,7.7479;46.4452,7.7246",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 4,
+          "to": 5.2
+        }
+      ]
+    },
+    "bern-gsteig-chastalet": {
+      "fp": "616:46.3852,7.2674;46.3775,7.2857;46.3853,7.2675",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 2.2,
+          "to": 2.8
+        },
+        {
+          "from": 4.6,
+          "to": 5.4
+        },
+        {
+          "from": 6.3,
+          "to": 6.7
+        }
+      ]
+    },
+    "bern-interlaken-harder-kulm": {
+      "fp": "1295:46.6904,7.8694;46.6975,7.8522;46.6904,7.8694",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.5
+        },
+        {
+          "from": 8.1,
+          "to": 8.4
+        }
+      ]
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "fp": "356:46.6550,7.7749;46.6474,7.7853;46.6550,7.7749",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.4,
+          "to": 4.8
+        }
+      ]
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "fp": "1189:46.6757,7.6358;46.6602,7.5798;46.6757,7.6358",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "from": 3.7,
+          "to": 4.2
+        },
+        {
+          "from": 6.4,
+          "to": 7.9
+        },
+        {
+          "from": 10.1,
+          "to": 10.7
+        },
+        {
+          "from": 12.5,
+          "to": 14.3
+        }
+      ]
+    },
+    "bern-zweisimmen-burgenweg": {
+      "fp": "701:46.5536,7.3745;46.5798,7.3838;46.5537,7.3746",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.5,
+          "to": 2.4
+        },
+        {
+          "from": 5.7,
+          "to": 7.3
+        },
+        {
+          "from": 8.1,
+          "to": 9.3
+        }
+      ]
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "fp": "476:45.8656,10.8068;45.8698,10.8201;45.8657,10.8065",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 4.2,
+          "to": 4.6
+        }
+      ]
+    },
+    "bindesi-rifugio-maranza": {
+      "fp": "372:46.0363,11.1542;46.0280,11.1651;46.0363,11.1542",
+      "stretches": [
+        {
+          "from": 2.8,
+          "to": 3.1
+        }
+      ]
+    },
+    "boniprati-malga-baite": {
+      "fp": "141:45.9364,10.6042;45.9420,10.5926;45.9364,10.6042",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.8
+        },
+        {
+          "from": 4.2,
+          "to": 4.8
+        }
+      ]
+    },
+    "bosentino-castel-vigolo": {
+      "fp": "197:46.0027,11.2252;46.0050,11.2030;46.0027,11.2252",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 1.7,
+          "to": 4.5
+        }
+      ]
+    },
+    "bosentino-madonna-del-feles": {
+      "fp": "205:46.0047,11.2126;46.0068,11.2240;46.0047,11.2126",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.8
+        },
+        {
+          "from": 2.1,
+          "to": 2.4
+        }
+      ]
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "fp": "647:45.8612,9.0088;45.8498,9.0113;45.8612,9.0088",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 3.2,
+          "to": 3.8
+        },
+        {
+          "from": 4.9,
+          "to": 5.5
+        },
+        {
+          "from": 7.9,
+          "to": 8.7
+        }
+      ]
+    },
+    "brembana-monte-molinasco-san-pellegrino": {
+      "fp": "887:45.8446,9.6644;45.8545,9.6416;45.8446,9.6644",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 2.1
+        },
+        {
+          "from": 6.9,
+          "to": 8.1
+        }
+      ]
+    },
+    "brentonico-cazzano": {
+      "fp": "448:45.8176,10.9555;45.8133,10.9640;45.8177,10.9557",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 2.3,
+          "to": 3
+        },
+        {
+          "from": 3.6,
+          "to": 4.2
+        }
+      ]
+    },
+    "brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl": {
+      "fp": "331:46.7961,11.6665;46.7904,11.6594;46.7974,11.6474",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 1.8,
+          "to": 2.4
+        }
+      ]
+    },
+    "camonica-rifugio-bozzi": {
+      "fp": "983:46.2989,10.5490;46.3026,10.5699;46.2989,10.5490",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 12.3,
+          "to": 12.7
+        }
+      ]
+    },
+    "camonica-val-malza": {
+      "fp": "559:46.2976,10.5063;46.3268,10.4733;46.2976,10.5063",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 8.7,
+          "to": 9.5
+        }
+      ]
+    },
+    "campiglio-carisolo-centro-storico": {
+      "fp": "197:46.1690,10.7639;46.1725,10.7466;46.1696,10.7622",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.8
+        },
+        {
+          "from": 1.4,
+          "to": 2
+        },
+        {
+          "from": 2.4,
+          "to": 3.7
+        }
+      ]
+    },
+    "campiglio-condino-san-lorenzo": {
+      "fp": "347:45.8777,10.5940;45.8774,10.5999;45.8777,10.5940",
+      "stretches": [
+        {
+          "from": 2.9,
+          "to": 4.1
+        }
+      ]
+    },
+    "campiglio-lago-ritorto-nel-blu-dipinto-di-blu": {
+      "fp": "294:46.2302,10.8159;46.2150,10.7954;46.2271,10.7899",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.1
+        }
+      ]
+    },
+    "campiglio-trekking-al-lago-di-nambino": {
+      "fp": "150:46.2376,10.8171;46.2416,10.8007;46.2377,10.8171",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 2.7,
+          "to": 2.9
+        }
+      ]
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "fp": "357:46.1351,10.8094;46.1462,10.8062;46.1351,10.8094",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 5.4,
+          "to": 5.8
+        }
+      ]
+    },
+    "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
+      "fp": "632:46.2053,10.7310;46.2156,10.7259;46.2053,10.7310",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 3.1
+        }
+      ]
+    },
+    "campodenno-dercolo-castel-belasi": {
+      "fp": "295:46.2477,11.0489;46.2465,11.0364;46.2477,11.0489",
+      "stretches": [
+        {
+          "from": 3.3,
+          "to": 3.7
+        },
+        {
+          "from": 5.2,
+          "to": 5.7
+        }
+      ]
+    },
+    "cembra-castello-segonzano": {
+      "fp": "342:46.1875,11.2587;46.1902,11.2515;46.1875,11.2587",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 1.4,
+          "to": 3.2
+        },
+        {
+          "from": 4.7,
+          "to": 4.9
+        },
+        {
+          "from": 5.3,
+          "to": 5.8
+        }
+      ]
+    },
+    "cembra-coast-to-coast": {
+      "fp": "609:46.1735,11.2238;46.1758,11.2693;46.1736,11.2236",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 3.8,
+          "to": 5
+        },
+        {
+          "from": 9.3,
+          "to": 9.6
+        },
+        {
+          "from": 12.4,
+          "to": 13.1
+        }
+      ]
+    },
+    "cembra-dos-paion": {
+      "fp": "341:46.1682,11.1571;46.1765,11.1565;46.1682,11.1571",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.7,
+          "to": 1
+        },
+        {
+          "from": 4.9,
+          "to": 5.2
+        },
+        {
+          "from": 5.5,
+          "to": 5.9
+        }
+      ]
+    },
+    "cembra-erbe-della-salute": {
+      "fp": "90:46.2304,11.2971;46.2323,11.3009;46.2306,11.2967",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 1.4,
+          "to": 2
+        }
+      ]
+    },
+    "cembra-giro-masi-grumes": {
+      "fp": "265:46.2214,11.2943;46.2214,11.2705;46.2214,11.2947",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.7,
+          "to": 6.1
+        },
+        {
+          "from": 6.4,
+          "to": 6.8
+        }
+      ]
+    },
+    "cembra-giro-monte-corona": {
+      "fp": "409:46.1681,11.1567;46.1759,11.1511;46.1681,11.1567",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 6.1,
+          "to": 7.1
+        }
+      ]
+    },
+    "cembra-lago-lases-buse-giaz": {
+      "fp": "326:46.1414,11.2182;46.1468,11.2283;46.1415,11.2182",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 2
+        }
+      ]
+    },
+    "cembra-paese-beghei": {
+      "fp": "149:46.1708,11.2472;46.1757,11.2576;46.1709,11.2473",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 2.7,
+          "to": 4
+        }
+      ]
+    },
+    "cembra-pietra-del-futuro": {
+      "fp": "195:46.1459,11.2199;46.1371,11.2234;46.1426,11.2204",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        }
+      ]
+    },
+    "cembra-piz-de-le-agole": {
+      "fp": "477:46.1604,11.1858;46.1808,11.1958;46.1601,11.1860",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 9.8,
+          "to": 10.1
+        }
+      ]
+    },
+    "cembra-san-leonardo-lisignago": {
+      "fp": "236:46.1600,11.1860;46.1589,11.1818;46.1601,11.1861",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 2.4,
+          "to": 4.4
+        }
+      ]
+    },
+    "cembra-vecchi-mestieri-grumes": {
+      "fp": "241:46.2214,11.2943;46.2306,11.2926;46.2214,11.2947",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3.7,
+          "to": 5.1
+        }
+      ]
+    },
+    "como-nesso-budanchen-waterfall": {
+      "fp": "475:45.9177,9.1536;45.9073,9.1679;45.9177,9.1536",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 2.2,
+          "to": 2.8
+        },
+        {
+          "from": 4.9,
+          "to": 6.3
+        }
+      ]
+    },
+    "corio-sentiero-del-redio": {
+      "fp": "688:45.3412,7.5241;45.3494,7.5276;45.3412,7.5241",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 7.8,
+          "to": 8.4
+        }
+      ]
+    },
+    "cortina-malga-ra-stua": {
+      "fp": "307:46.6030,12.1063;46.6221,12.0994;46.6030,12.1063",
+      "stretches": [
+        {
+          "from": 0.5,
+          "to": 0.7
+        },
+        {
+          "from": 3.4,
+          "to": 6.3
+        }
+      ]
+    },
+    "cortina-mortisa-e-le-grotte-di-volpera": {
+      "fp": "363:46.5365,12.1343;46.5196,12.1255;46.5370,12.1340",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 3.1,
+          "to": 4.1
+        },
+        {
+          "from": 5,
+          "to": 6
+        }
+      ]
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "fp": "641:46.2060,6.8736;46.2087,6.8636;46.2061,6.8738",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 3.5
+        }
+      ]
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "fp": "727:46.2371,6.8571;46.2099,6.8201;46.2371,6.8571",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 9.6,
+          "to": 9.8
+        }
+      ]
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "fp": "189:46.0354,12.2337;46.0151,12.2305;46.0354,12.2337",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "fp": "395:46.0933,12.3035;46.0561,12.2821;46.0933,12.3035",
+      "stretches": [
+        {
+          "from": 5.3,
+          "to": 5.7
+        }
+      ]
+    },
+    "eggental-escursione-per-famiglie-dal-lago-di-carezza-alla-malga-stadl": {
+      "fp": "171:46.4103,11.5759;46.4063,11.5618;46.4115,11.5424",
+      "stretches": [
+        {
+          "from": 3.7,
+          "to": 4.2
+        }
+      ]
+    },
+    "eggental-frommer-ochsenhuette": {
+      "fp": "114:46.4439,11.5886;46.4380,11.5898;46.4341,11.5968",
+      "stretches": [
+        {
+          "from": 1.5,
+          "to": 1.7
+        }
+      ]
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "fp": "282:46.4113,11.5752;46.4010,11.5798;46.4111,11.5753",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1
+        }
+      ]
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "fp": "602:46.4311,11.5435;46.4434,11.5515;46.4308,11.5438",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 4.3,
+          "to": 4.6
+        },
+        {
+          "from": 6.1,
+          "to": 6.3
+        }
+      ]
+    },
+    "eisacktal-raas-raiermoos": {
+      "fp": "150:46.7499,11.6601;46.7459,11.6641;46.7499,11.6601",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.9,
+          "to": 2.2
+        }
+      ]
+    },
+    "engadin-chapella-val-susauna": {
+      "fp": "606:46.6337,10.0092;46.6530,9.9445;46.6337,10.0091",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.7
+        },
+        {
+          "from": 9.9,
+          "to": 11.6
+        }
+      ]
+    },
+    "engadin-corvatsch-hahnensee-st-moritz": {
+      "fp": "643:46.4321,9.8242;46.4658,9.8287;46.4839,9.8343",
+      "stretches": [
+        {
+          "from": 9,
+          "to": 9.7
+        },
+        {
+          "from": 10.1,
+          "to": 10.4
+        }
+      ]
+    },
+    "engadin-eulalia-and-gian-plaiv": {
+      "fp": "293:46.6020,9.9598;46.6011,9.9482;46.6057,9.9579",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        }
+      ]
+    },
+    "engadin-nature-trail-la-senda-samedan-smartrail": {
+      "fp": "375:46.5419,9.8769;46.5320,9.8550;46.5419,9.8769",
+      "stretches": [
+        {
+          "from": 5,
+          "to": 6.5
+        }
+      ]
+    },
+    "engadin-sils-chaste-peninsula-sils": {
+      "fp": "454:46.4287,9.7637;46.4266,9.7437;46.4287,9.7637",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 3.5,
+          "to": 4.4
+        }
+      ]
+    },
+    "engadin-surlej-waterfall-lake-silvaplana-surlej": {
+      "fp": "358:46.4599,9.8032;46.4560,9.8166;46.4599,9.8033",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.5,
+          "to": 1.7
+        },
+        {
+          "from": 5.9,
+          "to": 6.1
+        }
+      ]
+    },
+    "faak-burgarena-finkenstein": {
+      "fp": "478:46.5662,13.9084;46.5517,13.8721;46.5662,13.9084",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.5
+        },
+        {
+          "from": 8.3,
+          "to": 9.4
+        },
+        {
+          "from": 10.7,
+          "to": 13.1
+        }
+      ]
+    },
+    "fassa-alpe-di-fuciade": {
+      "fp": "407:46.3785,11.7969;46.3926,11.8277;46.3785,11.7969",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 6.4,
+          "to": 6.9
+        }
+      ]
+    },
+    "fassa-antichi-bagnes": {
+      "fp": "138:46.4303,11.6863;46.4284,11.6931;46.4302,11.6863",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.7
+        },
+        {
+          "from": 2.1,
+          "to": 3
+        }
+      ]
+    },
+    "fassa-borgo-dei-patins": {
+      "fp": "216:46.4201,11.6727;46.4139,11.6717;46.4200,11.6726",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 2.2,
+          "to": 2.5
+        },
+        {
+          "from": 2.8,
+          "to": 3
+        }
+      ]
+    },
+    "fassa-borgo-di-tamion": {
+      "fp": "452:46.3937,11.6663;46.4069,11.6575;46.3937,11.6663",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2.2,
+          "to": 2.5
+        },
+        {
+          "from": 3.8,
+          "to": 4.7
+        }
+      ]
+    },
+    "fassa-cammino-dei-pitores": {
+      "fp": "369:46.4576,11.7011;46.4684,11.7161;46.4576,11.7010",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 3.7,
+          "to": 4.4
+        },
+        {
+          "from": 7.4,
+          "to": 7.6
+        }
+      ]
+    },
+    "fassa-ciajeole-malga-roncac": {
+      "fp": "164:46.3767,11.6598;46.3824,11.6515;46.3767,11.6598",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.9
+        }
+      ]
+    },
+    "fassa-da-alba-a-penia": {
+      "fp": "181:46.4617,11.7830;46.4582,11.8010;46.4617,11.7830",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.7
+        },
+        {
+          "from": 3.1,
+          "to": 4.5
+        }
+      ]
+    },
+    "fassa-da-canazei-a-penia": {
+      "fp": "202:46.4767,11.7710;46.4597,11.7887;46.4747,11.7701",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.4,
+          "to": 4.8
+        }
+      ]
+    },
+    "fassa-dipinti-del-giotto": {
+      "fp": "208:46.4576,11.7011;46.4431,11.6916;46.4576,11.7010",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 1.9,
+          "to": 2.5
+        },
+        {
+          "from": 4.4,
+          "to": 4.7
+        }
+      ]
+    },
+    "fassa-moena-soraga-someda": {
+      "fp": "347:46.3766,11.6602;46.3937,11.6662;46.3766,11.6602",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 2.5,
+          "to": 2.9
+        },
+        {
+          "from": 3.3,
+          "to": 3.7
+        },
+        {
+          "from": 4.9,
+          "to": 6.2
+        }
+      ]
+    },
+    "fassa-molin-de-pezol": {
+      "fp": "148:46.4303,11.6860;46.4359,11.6952;46.4303,11.6862",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 3.1
+        }
+      ]
+    },
+    "fassa-passato-ritrovato": {
+      "fp": "307:46.4766,11.7709;46.4794,11.7482;46.4766,11.7709",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2.1,
+          "to": 2.6
+        },
+        {
+          "from": 3,
+          "to": 3.5
+        },
+        {
+          "from": 4.2,
+          "to": 6.3
+        }
+      ]
+    },
+    "fassa-pastori-erranti": {
+      "fp": "409:46.4201,11.6728;46.4078,11.6590;46.4201,11.6727",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.9
+        },
+        {
+          "from": 2,
+          "to": 2.6
+        },
+        {
+          "from": 6.3,
+          "to": 6.6
+        },
+        {
+          "from": 6.9,
+          "to": 7.1
+        }
+      ]
+    },
+    "fassa-prato-di-sorte": {
+      "fp": "198:46.3766,11.6592;46.3590,11.6430;46.3763,11.6607",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.3,
+          "to": 1.8
+        },
+        {
+          "from": 4.5,
+          "to": 5.4
+        }
+      ]
+    },
+    "fassa-santuario-dei-pellegrini": {
+      "fp": "207:46.4201,11.6728;46.4207,11.6650;46.4201,11.6727",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.8,
+          "to": 2.7
+        }
+      ]
+    },
+    "fassa-sat-canazei-passo-sella": {
+      "fp": "779:46.4763,11.7710;46.5064,11.7571;46.4763,11.7710",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.4
+        },
+        {
+          "from": 12,
+          "to": 12.2
+        }
+      ]
+    },
+    "fassa-sat-vigo-ciampedie": {
+      "fp": "379:46.4203,11.6733;46.4335,11.6643;46.4203,11.6733",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 4.6,
+          "to": 5.5
+        }
+      ]
+    },
+    "fassa-segreti-di-una-volta": {
+      "fp": "401:46.4199,11.6724;46.4419,11.6951;46.4201,11.6725",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 2.9,
+          "to": 3.8
+        },
+        {
+          "from": 5.4,
+          "to": 7.2
+        },
+        {
+          "from": 7.5,
+          "to": 7.9
+        }
+      ]
+    },
+    "fiemme-cascata-di-cavalese-salanzada": {
+      "fp": "321:46.2836,11.4809;46.2723,11.4506;46.2836,11.4809",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1,
+          "to": 2.3
+        },
+        {
+          "from": 7.1,
+          "to": 7.4
+        },
+        {
+          "from": 9.1,
+          "to": 9.9
+        }
+      ]
+    },
+    "fiemme-cavalese-passeggiata-panoramica": {
+      "fp": "137:46.2903,11.4606;46.2867,11.4659;46.2903,11.4606",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1.6,
+          "to": 2
+        },
+        {
+          "from": 2.7,
+          "to": 2.9
+        }
+      ]
+    },
+    "fiemme-giro-cavalese-castello": {
+      "fp": "220:46.2889,11.4550;46.2862,11.4395;46.2890,11.4547",
+      "stretches": [
+        {
+          "from": 1.1,
+          "to": 2
+        },
+        {
+          "from": 2.8,
+          "to": 3.4
+        },
+        {
+          "from": 4.1,
+          "to": 4.6
+        }
+      ]
+    },
+    "fiemme-larici-verso-anterivo": {
+      "fp": "255:46.2762,11.3520;46.2777,11.3665;46.2762,11.3520",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 5.5
+        }
+      ]
+    },
+    "fiemme-masi-comunicanti": {
+      "fp": "351:46.2628,11.3391;46.2644,11.3485;46.2628,11.3391",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 1.5,
+          "to": 2.4
+        },
+        {
+          "from": 4.9,
+          "to": 5.4
+        },
+        {
+          "from": 6.5,
+          "to": 7.2
+        }
+      ]
+    },
+    "fiemme-passeggiata-insolita": {
+      "fp": "159:46.2859,11.4645;46.2909,11.4674;46.2859,11.4645",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 0.9,
+          "to": 2
+        }
+      ]
+    },
+    "fiemme-sentiero-botanico": {
+      "fp": "461:46.2314,11.2988;46.2614,11.3277;46.2314,11.2988",
+      "stretches": [
+        {
+          "from": 5.3,
+          "to": 5.8
+        }
+      ]
+    },
+    "fiemme-varena-spianez": {
+      "fp": "378:46.3039,11.4567;46.2946,11.4849;46.3039,11.4567",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 6.7,
+          "to": 8.5
+        }
+      ]
+    },
+    "fvg-anello-casera-vas-monte-buoi": {
+      "fp": "1068:46.5811,12.7966;46.5964,12.8081;46.5810,12.7967",
+      "stretches": [
+        {
+          "from": 10.8,
+          "to": 11
+        }
+      ]
+    },
+    "fvg-anello-lago-di-verzegnis": {
+      "fp": "190:46.3802,12.9745;46.3776,12.9808;46.3803,12.9746",
+      "stretches": [
+        {
+          "from": 1.5,
+          "to": 1.8
+        }
+      ]
+    },
+    "fvg-col-dei-piais": {
+      "fp": "545:46.2686,12.5128;46.2745,12.5091;46.2686,12.5128",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 0.9
+        },
+        {
+          "from": 3.5,
+          "to": 4.4
+        }
+      ]
+    },
+    "fvg-faggi-secolari-pustot-dordolla": {
+      "fp": "475:46.4674,13.1925;46.4623,13.2035;46.4676,13.1925",
+      "stretches": [
+        {
+          "from": 1.5,
+          "to": 1.8
+        }
+      ]
+    },
+    "fvg-monte-talm-da-piani-di-vas": {
+      "fp": "812:46.5535,12.8168;46.5385,12.8217;46.5535,12.8168",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 10,
+          "to": 10.6
+        }
+      ]
+    },
+    "fvg-raunis-cascate-belepeit": {
+      "fp": "518:46.4084,13.3104;46.4067,13.2911;46.4084,13.3104",
+      "stretches": [
+        {
+          "from": 5.4,
+          "to": 5.8
+        }
+      ]
+    },
+    "fvg-salita-casera-canin": {
+      "fp": "693:46.3320,13.4222;46.3487,13.4192;46.3320,13.4222",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 7,
+          "to": 7.5
+        }
+      ]
+    },
+    "fvg-ta-lipa-pot-corto": {
+      "fp": "394:46.3621,13.3502;46.3678,13.3281;46.3621,13.3502",
+      "stretches": [
+        {
+          "from": 3.4,
+          "to": 3.8
+        }
+      ]
+    },
+    "fvg-venzone-anello-delle-chiesette": {
+      "fp": "160:46.3337,13.1393;46.3295,13.1448;46.3337,13.1394",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.7,
+          "to": 2.5
+        }
+      ]
+    },
+    "gailtal-almkaese-sonnenalpe": {
+      "fp": "638:46.5641,13.2725;46.5613,13.2724;46.5639,13.2733",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 5,
+          "to": 8.1
+        }
+      ]
+    },
+    "gailtal-auernig-hoehenweg": {
+      "fp": "889:46.5607,13.2758;46.5603,13.2970;46.5607,13.2758",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 4.5,
+          "to": 6
+        }
+      ]
+    },
+    "gemona-piana-silans-scluses": {
+      "fp": "491:46.2722,13.1436;46.2529,13.1298;46.2722,13.1436",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.2
+        },
+        {
+          "from": 5.2,
+          "to": 7.7
+        },
+        {
+          "from": 8.1,
+          "to": 8.6
+        }
+      ]
+    },
+    "giro-dei-piani-di-bosentino": {
+      "fp": "634:46.0023,11.2236;46.0127,11.2113;46.0023,11.2236",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 2.1,
+          "to": 2.4
+        },
+        {
+          "from": 4,
+          "to": 4.4
+        },
+        {
+          "from": 10.9,
+          "to": 13.1
+        },
+        {
+          "from": 13.7,
+          "to": 14.7
+        }
+      ]
+    },
+    "giro-del-bulacia": {
+      "fp": "1181:46.5425,11.6177;46.5631,11.6114;46.5425,11.6177",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 7.4,
+          "to": 8.5
+        }
+      ]
+    },
+    "giro-del-tomazol-lanzino": {
+      "fp": "323:45.9485,11.2514;45.9600,11.2670;45.9485,11.2514",
+      "stretches": [
+        {
+          "from": 7.3,
+          "to": 7.7
+        }
+      ]
+    },
+    "giudicarie-san-martino-bosco-scolpito": {
+      "fp": "291:45.9284,10.6358;45.9240,10.6384;45.9298,10.6386",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.9
+        }
+      ]
+    },
+    "giudicarie-san-vigilio-senter-dei-cavai": {
+      "fp": "310:46.0344,10.7289;46.0436,10.7462;46.0344,10.7289",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.9
+        },
+        {
+          "from": 6.7,
+          "to": 7.1
+        }
+      ]
+    },
+    "giudicarie-senter-dei-popi-madonna-del-lares": {
+      "fp": "215:45.9994,10.6957;46.0086,10.7063;46.0213,10.7279",
+      "stretches": [
+        {
+          "from": 3.2,
+          "to": 4
+        }
+      ]
+    },
+    "giudicarie-tione-bolbeno-madonna-del-lares": {
+      "fp": "171:46.0304,10.7253;46.0315,10.7365;46.0210,10.7280",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.7,
+          "to": 2.7
+        }
+      ]
+    },
+    "hall-wattens-baumkirchner-tal": {
+      "fp": "367:47.3115,11.5290;47.2990,11.5561;47.3117,11.5292",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 0.5
+        },
+        {
+          "from": 3.1,
+          "to": 3.4
+        },
+        {
+          "from": 7.8,
+          "to": 8
+        }
+      ]
+    },
+    "hausham-huberspitz-gindelalm": {
+      "fp": "456:47.7457,11.8354;47.7259,11.8072;47.7457,11.8354",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 8.1,
+          "to": 10.1
+        },
+        {
+          "from": 10.6,
+          "to": 11.9
+        }
+      ]
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "fp": "281:46.0850,6.5839;46.0701,6.5858;46.0850,6.5839",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 0.7,
+          "to": 1.4
+        },
+        {
+          "from": 3.3,
+          "to": 4
+        },
+        {
+          "from": 4.5,
+          "to": 4.7
+        }
+      ]
+    },
+    "haute-savoie-chalets-de-doran": {
+      "fp": "649:45.9682,6.6119;45.9689,6.5881;45.9682,6.6119",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 0.9
+        }
+      ]
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "fp": "474:45.7273,6.2995;45.7181,6.3151;45.7273,6.2995",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1.3
+        },
+        {
+          "from": 2.1,
+          "to": 2.6
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 4.8,
+          "to": 5.7
+        },
+        {
+          "from": 7.1,
+          "to": 7.5
+        },
+        {
+          "from": 7.9,
+          "to": 8.9
+        }
+      ]
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "fp": "142:46.0960,6.6757;46.0959,6.6865;46.0960,6.6757",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 0.9
+        },
+        {
+          "from": 1.8,
+          "to": 2
+        }
+      ]
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "fp": "361:44.5446,6.1317;44.5471,6.1324;44.5446,6.1317",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 2.8
+        }
+      ]
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "fp": "806:44.8395,6.4925;44.8463,6.4987;44.8390,6.4927",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 1.3
+        },
+        {
+          "from": 2.7,
+          "to": 3.2
+        },
+        {
+          "from": 7.5,
+          "to": 7.8
+        },
+        {
+          "from": 9.6,
+          "to": 9.9
+        }
+      ]
+    },
+    "hautes-alpes-port-st-pierre": {
+      "fp": "657:44.4783,6.3126;44.4671,6.3240;44.4783,6.3126",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 2.1,
+          "to": 2.4
+        },
+        {
+          "from": 4.2,
+          "to": 4.5
+        }
+      ]
+    },
+    "hautes-alpes-tour-du-bois": {
+      "fp": "632:44.5541,6.1613;44.5456,6.1330;44.5541,6.1612",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 3.1
+        },
+        {
+          "from": 4.4,
+          "to": 4.9
+        },
+        {
+          "from": 8.1,
+          "to": 8.7
+        }
+      ]
+    },
+    "heidiland-sargans-mels-wine-route": {
+      "fp": "551:47.0489,9.4394;47.0558,9.4180;47.0489,9.4394",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 1.5
+        },
+        {
+          "from": 2.5,
+          "to": 4.4
+        },
+        {
+          "from": 5.4,
+          "to": 6.2
+        }
+      ]
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "fp": "562:47.0315,9.4311;47.0243,9.4446;47.0315,9.4311",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1.3,
+          "to": 2
+        },
+        {
+          "from": 2.9,
+          "to": 4.3
+        },
+        {
+          "from": 5.3,
+          "to": 6
+        }
+      ]
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "fp": "545:47.0399,12.8413;47.0552,12.7897;47.0399,12.8413",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 8.8,
+          "to": 10.3
+        }
+      ]
+    },
+    "heiligenblut-jungfernsprung": {
+      "fp": "559:47.0387,12.8446;47.0111,12.8685;47.0387,12.8446",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 1.6
+        },
+        {
+          "from": 2.1,
+          "to": 2.7
+        },
+        {
+          "from": 7.5,
+          "to": 8.2
+        },
+        {
+          "from": 8.6,
+          "to": 9.6
+        }
+      ]
+    },
+    "imagna-la-passata-brumano": {
+      "fp": "941:45.8561,9.4987;45.8382,9.4744;45.8561,9.4987",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.5
+        },
+        {
+          "from": 6.7,
+          "to": 7.1
+        }
+      ]
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "fp": "378:46.7119,7.9639;46.7032,7.9599;46.7116,7.9635",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.7
+        },
+        {
+          "from": 2.9,
+          "to": 3.4
+        },
+        {
+          "from": 4.5,
+          "to": 5
+        }
+      ]
+    },
+    "interlaken-iseltwald-panorama": {
+      "fp": "549:46.7115,7.9645;46.7159,7.9881;46.7115,7.9643",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 6.2,
+          "to": 8.8
+        },
+        {
+          "from": 9.1,
+          "to": 10
+        },
+        {
+          "from": 11.1,
+          "to": 11.4
+        }
+      ]
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "fp": "291:46.7115,7.9643;46.7031,7.9519;46.7115,7.9645",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 2,
+          "to": 2.7
+        },
+        {
+          "from": 4.3,
+          "to": 4.7
+        }
+      ]
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "fp": "471:46.7401,7.7295;46.7443,7.7082;46.7400,7.7291",
+      "stretches": [
+        {
+          "from": 7.7,
+          "to": 7.9
+        }
+      ]
+    },
+    "interlaken-sigriswil-blueme": {
+      "fp": "557:46.7178,7.7091;46.7484,7.7152;46.7178,7.7091",
+      "stretches": [
+        {
+          "from": 0.5,
+          "to": 1.8
+        },
+        {
+          "from": 11,
+          "to": 12.3
+        }
+      ]
+    },
+    "iseo-piramidi-zone": {
+      "fp": "182:45.7529,10.1144;45.7513,10.1073;45.7528,10.1146",
+      "stretches": [
+        {
+          "from": 2.3,
+          "to": 2.7
+        }
+      ]
+    },
+    "iseo-riva-di-solto": {
+      "fp": "322:45.7716,10.0360;45.7850,10.0353;45.7716,10.0360",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 2.9
+        },
+        {
+          "from": 3.5,
+          "to": 4.3
+        },
+        {
+          "from": 6.1,
+          "to": 6.8
+        }
+      ]
+    },
+    "isere-boucle-du-couzon": {
+      "fp": "489:45.3431,5.8148;45.3579,5.8314;45.3431,5.8148",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 4.9,
+          "to": 5.1
+        },
+        {
+          "from": 5.8,
+          "to": 6.3
+        }
+      ]
+    },
+    "isere-de-st-pierre-dentremont-a-corbel": {
+      "fp": "750:45.4152,5.8546;45.4319,5.8280;45.4151,5.8547",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 4.1,
+          "to": 5
+        },
+        {
+          "from": 5.4,
+          "to": 9
+        }
+      ]
+    },
+    "isere-la-vallee-de-la-gresse": {
+      "fp": "482:44.9670,5.6255;44.9716,5.6208;44.9670,5.6255",
+      "stretches": [
+        {
+          "from": 3,
+          "to": 5.6
+        }
+      ]
+    },
+    "isere-le-fort-du-murier": {
+      "fp": "338:45.1710,5.7817;45.1630,5.7854;45.1710,5.7817",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.2,
+          "to": 1.7
+        },
+        {
+          "from": 4,
+          "to": 4.3
+        }
+      ]
+    },
+    "isere-tour-de-chichilianne": {
+      "fp": "164:44.8110,5.5733;44.8195,5.5692;44.8110,5.5733",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1,
+          "to": 1.4
+        },
+        {
+          "from": 3.1,
+          "to": 3.8
+        }
+      ]
+    },
+    "katschberg-herzerlweg": {
+      "fp": "287:47.0581,13.6144;47.0534,13.6015;47.0581,13.6144",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 3.5,
+          "to": 4.1
+        }
+      ]
+    },
+    "kiens-hofern-rundweg": {
+      "fp": "476:46.8216,11.8382;46.8156,11.8415;46.8216,11.8382",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.6
+        },
+        {
+          "from": 2,
+          "to": 2.5
+        },
+        {
+          "from": 3.8,
+          "to": 4.6
+        },
+        {
+          "from": 5.5,
+          "to": 6.1
+        }
+      ]
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "fp": "581:46.8143,11.8033;46.8125,11.8502;46.8143,11.8033",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 3.5,
+          "to": 3.8
+        },
+        {
+          "from": 5.4,
+          "to": 5.6
+        },
+        {
+          "from": 7.9,
+          "to": 9.2
+        }
+      ]
+    },
+    "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
+      "fp": "457:46.7680,12.0170;46.7839,11.9734;46.7958,11.9381",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 4.8
+        },
+        {
+          "from": 7.3,
+          "to": 8.2
+        }
+      ]
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "fp": "125:46.8119,12.0064;46.8051,12.0182;46.8119,12.0064",
+      "stretches": [
+        {
+          "from": 1.3,
+          "to": 1.8
+        }
+      ]
+    },
+    "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina": {
+      "fp": "437:46.6907,11.8500;46.7030,11.8578;46.7147,11.8781",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1,
+          "to": 2.4
+        },
+        {
+          "from": 2.8,
+          "to": 5.5
+        }
+      ]
+    },
+    "kronplatz-passeggiata-leggendaria-sul-kienberg": {
+      "fp": "571:46.7980,11.8390;46.7717,11.8613;46.7980,11.8390",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 1.4,
+          "to": 3.4
+        },
+        {
+          "from": 5.8,
+          "to": 6.1
+        },
+        {
+          "from": 6.9,
+          "to": 7.5
+        },
+        {
+          "from": 11,
+          "to": 11.8
+        }
+      ]
+    },
+    "kronplatz-passeggiata-senza-barriere-brach-pieve-di-marebbe": {
+      "fp": "37:46.7204,11.9088;46.7199,11.9155;46.7190,11.9191",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 0.8
+        }
+      ]
+    },
+    "kronplatz-passeggiata-valdaora-monguelfo": {
+      "fp": "335:46.7583,12.0446;46.7615,12.0802;46.7570,12.1045",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 5.6,
+          "to": 6.1
+        }
+      ]
+    },
+    "kronplatz-san-lorenzo-maria-sares": {
+      "fp": "295:46.7830,11.9024;46.7743,11.8777;46.7657,11.8671",
+      "stretches": [
+        {
+          "from": 0.5,
+          "to": 1.6
+        },
+        {
+          "from": 2.2,
+          "to": 2.6
+        }
+      ]
+    },
+    "kronplatz-sentiero-della-roggia-a-gais-sentieri-degli-elementi": {
+      "fp": "205:46.8376,11.9452;46.8365,11.9603;46.8373,11.9461",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 4,
+          "to": 5.3
+        }
+      ]
+    },
+    "kronplatz-sentiero-tematico-tru-dles-liondes": {
+      "fp": "170:46.6946,11.9319;46.6915,11.9414;46.6946,11.9319",
+      "stretches": [
+        {
+          "from": 2.4,
+          "to": 2.8
+        }
+      ]
+    },
+    "kronplatz-sorafurcia-plan-de-corones": {
+      "fp": "663:46.7480,12.0022;46.7392,11.9583;46.7480,12.0022",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 1.7
+        },
+        {
+          "from": 10,
+          "to": 11.5
+        }
+      ]
+    },
+    "kronplatz-steinmeile": {
+      "fp": "177:46.7707,12.0169;46.7580,12.0191;46.7707,12.0169",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 0.8
+        },
+        {
+          "from": 2.3,
+          "to": 2.5
+        }
+      ]
+    },
+    "kronplatz-sulle-tracce-della-lacerta-prima": {
+      "fp": "178:46.7576,12.0403;46.7520,12.0453;46.7580,12.0401",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.4
+        },
+        {
+          "from": 3.8,
+          "to": 4.3
+        }
+      ]
+    },
+    "kronplatz-talbodenweg-gais": {
+      "fp": "553:46.8380,11.9446;46.8819,11.9471;46.8380,11.9446",
+      "stretches": [
+        {
+          "from": 3.2,
+          "to": 4.2
+        },
+        {
+          "from": 7.5,
+          "to": 8.5
+        }
+      ]
+    },
+    "kronplatz-valdaora-di-sopra-goste": {
+      "fp": "184:46.7579,12.0385;46.7598,12.0531;46.7617,12.0520",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 1.7,
+          "to": 2.5
+        }
+      ]
+    },
+    "kronplatz-valdaora-di-sotto-casola-bagni-di-pervalle": {
+      "fp": "211:46.7677,12.0172;46.7502,12.0148;46.7321,12.0051",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.4
+        },
+        {
+          "from": 3.1,
+          "to": 4.9
+        }
+      ]
+    },
+    "laghi-ameno-anello-azzurro": {
+      "fp": "320:45.7890,8.4395;45.8013,8.4468;45.7890,8.4395",
+      "stretches": [
+        {
+          "from": 2.2,
+          "to": 3
+        },
+        {
+          "from": 3.8,
+          "to": 6.2
+        }
+      ]
+    },
+    "laghi-mergozzo-montorfano": {
+      "fp": "549:45.9600,8.4488;45.9434,8.4672;45.9600,8.4488",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.4
+        },
+        {
+          "from": 2.3,
+          "to": 2.8
+        },
+        {
+          "from": 3.3,
+          "to": 3.7
+        },
+        {
+          "from": 5.7,
+          "to": 5.9
+        }
+      ]
+    },
+    "lanzo-anello-mulino-turcin": {
+      "fp": "744:45.2861,7.4734;45.3051,7.4748;45.2860,7.4733",
+      "stretches": [
+        {
+          "from": 4.4,
+          "to": 6.2
+        },
+        {
+          "from": 6.6,
+          "to": 7
+        },
+        {
+          "from": 7.2,
+          "to": 8.2
+        },
+        {
+          "from": 8.5,
+          "to": 9.3
+        }
+      ]
+    },
+    "lario-alla-ricerca-di-un-panorama-unico": {
+      "fp": "561:45.9569,9.2459;45.9460,9.2316;45.9569,9.2459",
+      "stretches": [
+        {
+          "from": 3.9,
+          "to": 5.3
+        }
+      ]
+    },
+    "lario-anello-ai-piedi-del-monte-oriolo": {
+      "fp": "607:45.8818,9.2679;45.9115,9.2677;45.8818,9.2679",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 2.9,
+          "to": 5.2
+        },
+        {
+          "from": 5.7,
+          "to": 9.3
+        }
+      ]
+    },
+    "lario-asso-funghi-di-terra": {
+      "fp": "707:45.8569,9.2648;45.8575,9.2452;45.8569,9.2648",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 7.4,
+          "to": 8.5
+        }
+      ]
+    },
+    "lario-brunate-e-le-sue-chiese": {
+      "fp": "323:45.8199,9.1021;45.8249,9.1005;45.8201,9.1021",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.5
+        },
+        {
+          "from": 1.8,
+          "to": 2.8
+        }
+      ]
+    },
+    "lario-caslino-sullacqua": {
+      "fp": "440:45.8359,9.2322;45.8309,9.2271;45.8359,9.2322",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.8
+        },
+        {
+          "from": 2.8,
+          "to": 3.9
+        }
+      ]
+    },
+    "lario-eupilio-tra-segrino-e-cornizzolo": {
+      "fp": "442:45.8208,9.2693;45.8236,9.2774;45.8209,9.2693",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2.3,
+          "to": 3
+        },
+        {
+          "from": 3.8,
+          "to": 4.1
+        },
+        {
+          "from": 4.6,
+          "to": 5.3
+        }
+      ]
+    },
+    "lario-il-sentiero-del-viandante": {
+      "fp": "529:46.0134,9.2836;46.0177,9.2903;46.0438,9.3027",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1.2
+        },
+        {
+          "from": 3.3,
+          "to": 3.9
+        }
+      ]
+    },
+    "lario-nel-cuore-del-triangolo-lariano": {
+      "fp": "177:45.8711,9.2264;45.8653,9.2292;45.8589,9.2392",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
+      "fp": "640:45.8238,9.2609;45.8340,9.2472;45.8237,9.2609",
+      "stretches": [
+        {
+          "from": 3.3,
+          "to": 4.9
+        },
+        {
+          "from": 8.3,
+          "to": 10.4
+        }
+      ]
+    },
+    "lavaux-cully-epesses-rivaz": {
+      "fp": "771:46.4875,6.7316;46.4742,6.7845;46.4875,6.7316",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.9
+        },
+        {
+          "from": 4.7,
+          "to": 6.6
+        },
+        {
+          "from": 10.4,
+          "to": 11.2
+        }
+      ]
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "fp": "822:45.6957,9.3967;45.7070,9.3741;45.6957,9.3967",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2.3,
+          "to": 3
+        },
+        {
+          "from": 3.5,
+          "to": 4.4
+        },
+        {
+          "from": 5.4,
+          "to": 6
+        },
+        {
+          "from": 6.3,
+          "to": 6.8
+        },
+        {
+          "from": 7.1,
+          "to": 8.5
+        },
+        {
+          "from": 10.4,
+          "to": 11.3
+        }
+      ]
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "fp": "504:45.7736,9.4097;45.7828,9.3925;45.7736,9.4097",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.6,
+          "to": 5
+        },
+        {
+          "from": 6.5,
+          "to": 7.1
+        },
+        {
+          "from": 7.8,
+          "to": 8.1
+        }
+      ]
+    },
+    "ledro-land-art-pur": {
+      "fp": "92:45.8630,10.7381;45.8616,10.7312;45.8630,10.7381",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 2.5
+        }
+      ]
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "fp": "608:45.8894,10.7294;45.8850,10.7566;45.8894,10.7294",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.6
+        },
+        {
+          "from": 3.2,
+          "to": 4.3
+        },
+        {
+          "from": 6.2,
+          "to": 6.7
+        }
+      ]
+    },
+    "lesachtal-spazierweg-maria-luggau-gailweg": {
+      "fp": "101:46.7049,12.7355;46.7029,12.7402;46.7050,12.7356",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.2,
+          "to": 1.6
+        }
+      ]
+    },
+    "lesachtal-tuffbad": {
+      "fp": "184:46.7234,12.7668;46.7285,12.7610;46.7231,12.7665",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 2.8,
+          "to": 3
+        }
+      ]
+    },
+    "levico-forte-delle-benne": {
+      "fp": "191:46.0139,11.2970;46.0211,11.2804;46.0139,11.2970",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 4.2,
+          "to": 4.8
+        }
+      ]
+    },
+    "levico-rio-maggiore": {
+      "fp": "89:46.0133,11.2974;46.0122,11.2875;46.0133,11.2974",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1.1
+        }
+      ]
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "fp": "617:44.0848,7.8730;44.1086,7.9198;44.0848,7.8730",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.7
+        },
+        {
+          "from": 9.1,
+          "to": 11.7
+        }
+      ]
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "fp": "485:44.0945,9.7502;44.0999,9.7389;44.0945,9.7502",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 2.8
+        },
+        {
+          "from": 3,
+          "to": 3.3
+        }
+      ]
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "fp": "1568:44.2840,9.5578;44.3154,9.5188;44.2840,9.5578",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 13.7,
+          "to": 14.3
+        }
+      ]
+    },
+    "liguria-beigua-foresta-deiva": {
+      "fp": "752:44.4761,8.4774;44.4690,8.4587;44.4761,8.4774",
+      "stretches": [
+        {
+          "from": 1.4,
+          "to": 1.7
+        }
+      ]
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "fp": "1227:44.4679,8.5800;44.4280,8.6184;44.4679,8.5800",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2
+        },
+        {
+          "from": 12.6,
+          "to": 14.6
+        }
+      ]
+    },
+    "liguria-beigua-vara-monte-argentea": {
+      "fp": "653:44.4659,8.6084;44.4396,8.6393;44.4659,8.6084",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 9,
+          "to": 10.1
+        }
+      ]
+    },
+    "liguria-beigua-vara-monte-rama": {
+      "fp": "1537:44.4660,8.6085;44.4280,8.6184;44.4660,8.6085",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.3
+        },
+        {
+          "from": 11.4,
+          "to": 13.7
+        }
+      ]
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "fp": "795:44.1068,9.7285;44.1286,9.7293;44.1068,9.7285",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.9,
+          "to": 2.2
+        },
+        {
+          "from": 5.8,
+          "to": 6.1
+        },
+        {
+          "from": 7.6,
+          "to": 8
+        }
+      ]
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "fp": "320:44.1823,8.4000;44.1861,8.3997;44.1823,8.4001",
+      "stretches": [
+        {
+          "from": 2,
+          "to": 2.3
+        }
+      ]
+    },
+    "liguria-genova-righi-trensasco": {
+      "fp": "519:44.4338,8.9326;44.4627,8.9521;44.4338,8.9326",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 9.9,
+          "to": 10.2
+        }
+      ]
+    },
+    "liguria-masone-forte-geremia": {
+      "fp": "691:44.5044,8.7120;44.4802,8.7066;44.5044,8.7120",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 3.3
+        },
+        {
+          "from": 8,
+          "to": 10.2
+        }
+      ]
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "fp": "1184:44.3356,9.1707;44.3039,9.2095;44.3357,9.1707",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 6.9,
+          "to": 7.2
+        },
+        {
+          "from": 8.3,
+          "to": 8.6
+        },
+        {
+          "from": 13.4,
+          "to": 13.9
+        }
+      ]
+    },
+    "limone-cascata-di-sopino": {
+      "fp": "393:45.8131,10.7937;45.8228,10.8004;45.8131,10.7937",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 2.4
+        }
+      ]
+    },
+    "limone-sentiero-del-sole": {
+      "fp": "1136:45.8142,10.7937;45.8292,10.8211;45.8144,10.7934",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.8,
+          "to": 1.4
+        },
+        {
+          "from": 8.9,
+          "to": 9.5
+        },
+        {
+          "from": 10,
+          "to": 10.2
+        }
+      ]
+    },
+    "luesen-panoramaweg": {
+      "fp": "286:46.7364,11.7696;46.7534,11.7697;46.7364,11.7696",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 3.4,
+          "to": 4.3
+        }
+      ]
+    },
+    "lugano-carona-san-grato-botanico": {
+      "fp": "100:45.9514,8.9332;45.9489,8.9299;45.9514,8.9332",
+      "stretches": [
+        {
+          "from": 1.7,
+          "to": 2
+        }
+      ]
+    },
+    "lugano-melide-carona": {
+      "fp": "279:45.9556,8.9481;45.9574,8.9364;45.9556,8.9481",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.3,
+          "to": 2.3
+        },
+        {
+          "from": 3.3,
+          "to": 3.6
+        }
+      ]
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "fp": "507:46.0099,8.8571;46.0207,8.8633;46.0118,8.8571",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        }
+      ]
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "fp": "914:46.0661,8.9661;46.0577,8.9632;46.0661,8.9661",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 2.3
+        },
+        {
+          "from": 6.5,
+          "to": 6.8
+        },
+        {
+          "from": 7,
+          "to": 8.3
+        },
+        {
+          "from": 10.2,
+          "to": 11.2
+        }
+      ]
+    },
+    "lugnacco-antica-val-di-chy": {
+      "fp": "402:45.4440,7.7782;45.4533,7.7758;45.4438,7.7777",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 3.1,
+          "to": 4
+        },
+        {
+          "from": 6.2,
+          "to": 6.7
+        }
+      ]
+    },
+    "madruzzo-roggia-di-calavino": {
+      "fp": "358:46.0583,10.9811;46.0459,10.9782;46.0583,10.9811",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 1.7,
+          "to": 2.1
+        },
+        {
+          "from": 3.1,
+          "to": 3.8
+        }
+      ]
+    },
+    "malcesine-faigo-san-michele": {
+      "fp": "448:45.7638,10.8099;45.7717,10.8362;45.7654,10.8109",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.4
+        },
+        {
+          "from": 1.9,
+          "to": 2.7
+        },
+        {
+          "from": 4.8,
+          "to": 5.1
+        },
+        {
+          "from": 6.9,
+          "to": 7.8
+        },
+        {
+          "from": 8.2,
+          "to": 9.1
+        }
+      ]
+    },
+    "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
+      "fp": "532:46.7051,11.2222;46.7147,11.2569;46.7275,11.2275",
+      "stretches": [
+        {
+          "from": 5.6,
+          "to": 8.4
+        }
+      ]
+    },
+    "meran-da-oberkirn-a-verdins-passando-per-prenn-e-talle-di-sotto": {
+      "fp": "539:46.7276,11.2274;46.7351,11.2207;46.7169,11.2083",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.2,
+          "to": 1.7
+        },
+        {
+          "from": 4.4,
+          "to": 7.3
+        }
+      ]
+    },
+    "meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg": {
+      "fp": "459:46.6901,11.1872;46.6772,11.1925;46.6901,11.1872",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.6
+        },
+        {
+          "from": 2.2,
+          "to": 2.8
+        },
+        {
+          "from": 3.4,
+          "to": 4
+        },
+        {
+          "from": 5.1,
+          "to": 5.6
+        }
+      ]
+    },
+    "meran-escursione-alla-forst": {
+      "fp": "543:46.6826,11.1219;46.6734,11.1146;46.6826,11.1221",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 2.4
+        },
+        {
+          "from": 3.6,
+          "to": 4.4
+        },
+        {
+          "from": 5.8,
+          "to": 7.9
+        }
+      ]
+    },
+    "meran-escursione-sentiero-del-sole-a-stulles": {
+      "fp": "337:46.8281,11.2003;46.8302,11.1990;46.8281,11.2003",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.9
+        },
+        {
+          "from": 3.4,
+          "to": 5.1
+        }
+      ]
+    },
+    "meran-facile-escursione-da-verano-ad-avelengo": {
+      "fp": "269:46.6081,11.2391;46.6301,11.2487;46.6444,11.2255",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.3,
+          "to": 2
+        },
+        {
+          "from": 4.7,
+          "to": 6.2
+        }
+      ]
+    },
+    "meran-giro-dei-masi-sul-monte-sole": {
+      "fp": "266:46.6585,10.9830;46.6643,10.9716;46.6587,10.9831",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.6
+        }
+      ]
+    },
+    "meran-itinerario-raststeinweg": {
+      "fp": "475:46.6861,11.1899;46.6817,11.2043;46.6861,11.1899",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2
+        },
+        {
+          "from": 2.3,
+          "to": 3.1
+        },
+        {
+          "from": 4.3,
+          "to": 6.6
+        }
+      ]
+    },
+    "meran-sentiero-circolare-rio-lagundo-monte-san-vigilio-rio-lagundo": {
+      "fp": "317:46.6446,11.0760;46.6406,11.0953;46.6446,11.0760",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 6.5,
+          "to": 6.8
+        }
+      ]
+    },
+    "meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell": {
+      "fp": "508:46.6845,11.0461;46.6757,11.0133;46.6588,10.9831",
+      "stretches": [
+        {
+          "from": 1.5,
+          "to": 2.4
+        },
+        {
+          "from": 5.2,
+          "to": 6
+        },
+        {
+          "from": 6.6,
+          "to": 7.4
+        }
+      ]
+    },
+    "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole": {
+      "fp": "423:46.6846,11.0478;46.6753,11.0352;46.6793,11.0650",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.6,
+          "to": 2.2
+        },
+        {
+          "from": 2.5,
+          "to": 2.8
+        }
+      ]
+    },
+    "mezzolombardo-val-del-ri": {
+      "fp": "733:46.2100,11.0908;46.1871,11.0745;46.2100,11.0908",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 8.9,
+          "to": 9.4
+        }
+      ]
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "fp": "336:45.0496,8.2063;45.0641,8.1854;45.0496,8.2063",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 4,
+          "to": 5.2
+        },
+        {
+          "from": 5.8,
+          "to": 6
+        }
+      ]
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "fp": "711:44.6022,8.5639;44.5762,8.5806;44.6022,8.5639",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.8
+        },
+        {
+          "from": 4,
+          "to": 4.3
+        },
+        {
+          "from": 6.7,
+          "to": 7
+        },
+        {
+          "from": 9.2,
+          "to": 11
+        }
+      ]
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "fp": "269:44.8571,8.3179;44.8633,8.3186;44.8572,8.3179",
+      "stretches": [
+        {
+          "from": 2.9,
+          "to": 3.7
+        }
+      ]
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "fp": "362:45.0972,8.3614;45.0907,8.3506;45.0973,8.3599",
+      "stretches": [
+        {
+          "from": 1.1,
+          "to": 1.8
+        },
+        {
+          "from": 3.8,
+          "to": 4.2
+        },
+        {
+          "from": 7.6,
+          "to": 8.2
+        }
+      ]
+    },
+    "monterovere-rio-torto": {
+      "fp": "559:45.9614,11.2974;45.9301,11.3019;45.9614,11.2974",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 1.9
+        },
+        {
+          "from": 7.7,
+          "to": 8.8
+        }
+      ]
+    },
+    "nago-monte-corno": {
+      "fp": "446:45.8787,10.8893;45.8858,10.8951;45.8787,10.8895",
+      "stretches": [
+        {
+          "from": 2.9,
+          "to": 3.3
+        }
+      ]
+    },
+    "nassfeld-ruine-khuenburg": {
+      "fp": "179:46.6313,13.4083;46.6384,13.4211;46.6313,13.4083",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 3,
+          "to": 3.9
+        }
+      ]
+    },
+    "nosellari-lago-di-lavarone": {
+      "fp": "249:45.9296,11.2498;45.9380,11.2516;45.9296,11.2498",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 1.2
+        },
+        {
+          "from": 1.6,
+          "to": 2.1
+        },
+        {
+          "from": 3.2,
+          "to": 3.6
+        }
+      ]
+    },
+    "oetztal-kleblealm-soelden": {
+      "fp": "609:46.9697,11.0110;46.9667,11.0271;46.9697,11.0110",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.5
+        },
+        {
+          "from": 3.1,
+          "to": 7.5
+        },
+        {
+          "from": 9.1,
+          "to": 10.6
+        }
+      ]
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "fp": "795:46.8704,11.0268;46.8473,11.0169;46.8704,11.0268",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.5,
+          "to": 7.9
+        }
+      ]
+    },
+    "oetztal-stallwiesalm-winter": {
+      "fp": "718:46.9695,11.0105;46.9660,11.0237;46.9695,11.0105",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 9.4
+        }
+      ]
+    },
+    "orobie-baita-camplano-colle-zambla": {
+      "fp": "755:45.8871,9.7977;45.9239,9.8243;45.8871,9.7977",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 12.1,
+          "to": 12.6
+        }
+      ]
+    },
+    "osm-11270309": {
+      "fp": "30:46.2376,11.2149;46.2377,11.2167;46.2379,11.2138",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.4
+        }
+      ]
+    },
+    "osm-11764094": {
+      "fp": "214:46.7526,11.6809;46.7580,11.6668;46.7526,11.6809",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 11.4,
+          "to": 12
+        }
+      ]
+    },
+    "osm-11768853": {
+      "fp": "110:46.6696,11.5997;46.6653,11.5848;46.6696,11.5997",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.6,
+          "to": 3.2
+        },
+        {
+          "from": 3.9,
+          "to": 4.2
+        },
+        {
+          "from": 5.6,
+          "to": 6.3
+        }
+      ]
+    },
+    "osm-11775760": {
+      "fp": "68:46.7394,11.6360;46.7434,11.6290;46.7394,11.6360",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 2.8,
+          "to": 3
+        }
+      ]
+    },
+    "osm-11775923": {
+      "fp": "109:46.7418,11.6479;46.7332,11.6577;46.7418,11.6479",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 1.2,
+          "to": 1.6
+        },
+        {
+          "from": 4.3,
+          "to": 4.5
+        },
+        {
+          "from": 5.5,
+          "to": 6.2
+        }
+      ]
+    },
+    "osm-11791915": {
+      "fp": "33:46.7760,11.6419;46.7807,11.6397;46.7760,11.6419",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        }
+      ]
+    },
+    "osm-11795103": {
+      "fp": "323:46.7946,11.6881;46.8061,11.6982;46.7946,11.6924",
+      "stretches": [
+        {
+          "from": 5,
+          "to": 5.3
+        }
+      ]
+    },
+    "osm-11795251": {
+      "fp": "674:46.8168,11.7228;46.8135,11.7700;46.8168,11.7228",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 5.1
+        },
+        {
+          "from": 5.5,
+          "to": 5.8
+        },
+        {
+          "from": 7,
+          "to": 7.4
+        },
+        {
+          "from": 7.7,
+          "to": 8.2
+        },
+        {
+          "from": 9.1,
+          "to": 9.7
+        }
+      ]
+    },
+    "osm-11814834": {
+      "fp": "157:46.5802,11.6227;46.5640,11.6335;46.5802,11.6227",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 2.9,
+          "to": 3.6
+        }
+      ]
+    },
+    "osm-11815025": {
+      "fp": "223:46.6092,11.5641;46.6090,11.5541;46.6092,11.5641",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "osm-11816373": {
+      "fp": "248:46.7712,11.8601;46.7655,11.8558;46.7712,11.8601",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 0.8,
+          "to": 1.1
+        },
+        {
+          "from": 1.6,
+          "to": 1.9
+        },
+        {
+          "from": 2.9,
+          "to": 3.2
+        }
+      ]
+    },
+    "osm-11828233": {
+      "fp": "328:46.8501,11.6216;46.8400,11.6310;46.8501,11.6216",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 2.1
+        },
+        {
+          "from": 2.4,
+          "to": 3.4
+        }
+      ]
+    },
+    "osm-11832013": {
+      "fp": "33:46.7391,11.4395;46.7445,11.4474;46.7391,11.4395",
+      "stretches": [
+        {
+          "from": 1,
+          "to": 2.5
+        }
+      ]
+    },
+    "osm-11833313": {
+      "fp": "48:46.8061,11.8359;46.8018,11.8320;46.8061,11.8359",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.7,
+          "to": 1.4
+        },
+        {
+          "from": 2.2,
+          "to": 3
+        }
+      ]
+    },
+    "osm-11860429": {
+      "fp": "298:46.6575,11.9243;46.6635,11.9296;46.6575,11.9243",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 2.5,
+          "to": 3.2
+        },
+        {
+          "from": 4.2,
+          "to": 5.5
+        }
+      ]
+    },
+    "osm-12047303": {
+      "fp": "41:46.7379,12.1687;46.7338,12.1727;46.7379,12.1687",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2,
+          "to": 2.8
+        }
+      ]
+    },
+    "osm-12121346": {
+      "fp": "118:45.2849,6.3716;45.2849,6.3836;45.2849,6.3716",
+      "stretches": [
+        {
+          "from": 1.6,
+          "to": 2.8
+        }
+      ]
+    },
+    "osm-12121798": {
+      "fp": "106:45.2542,6.4231;45.2494,6.4272;45.2542,6.4231",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "osm-12132169": {
+      "fp": "545:46.7563,12.2417;46.7855,12.2831;46.7563,12.2417",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.1,
+          "to": 2.3
+        },
+        {
+          "from": 25,
+          "to": 26.7
+        }
+      ]
+    },
+    "osm-12150790": {
+      "fp": "55:46.2379,11.2138;46.2363,11.2175;46.2379,11.2138",
+      "stretches": [
+        {
+          "from": 2.4,
+          "to": 2.8
+        }
+      ]
+    },
+    "osm-12164395": {
+      "fp": "383:46.8171,11.7231;46.8384,11.7278;46.8171,11.7231",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 1
+        },
+        {
+          "from": 2.6,
+          "to": 2.9
+        },
+        {
+          "from": 3.3,
+          "to": 4.2
+        },
+        {
+          "from": 5.4,
+          "to": 5.8
+        }
+      ]
+    },
+    "osm-12172440": {
+      "fp": "128:46.8296,11.7769;46.8360,11.7613;46.8296,11.7769",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 2.7,
+          "to": 3.6
+        },
+        {
+          "from": 4.2,
+          "to": 4.5
+        },
+        {
+          "from": 5.9,
+          "to": 6.6
+        }
+      ]
+    },
+    "osm-12173549": {
+      "fp": "73:46.8300,11.7759;46.8399,11.7773;46.8300,11.7759",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1
+        }
+      ]
+    },
+    "osm-12173965": {
+      "fp": "38:46.7572,12.1067;46.7606,12.1138;46.7572,12.1067",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.2,
+          "to": 1.9
+        }
+      ]
+    },
+    "osm-12173984": {
+      "fp": "80:46.7572,12.1067;46.7661,12.1307;46.7572,12.1067",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 5.2,
+          "to": 5.5
+        }
+      ]
+    },
+    "osm-12174210": {
+      "fp": "148:46.7743,11.9383;46.7829,11.9637;46.7743,11.9383",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.5
+        },
+        {
+          "from": 1.9,
+          "to": 2.3
+        },
+        {
+          "from": 4.5,
+          "to": 4.8
+        },
+        {
+          "from": 7.3,
+          "to": 7.5
+        },
+        {
+          "from": 8,
+          "to": 8.9
+        }
+      ]
+    },
+    "osm-12182895": {
+      "fp": "244:46.6251,11.3666;46.6667,11.3667;46.6251,11.3666",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.6,
+          "to": 2.5
+        },
+        {
+          "from": 2.7,
+          "to": 4
+        },
+        {
+          "from": 7.3,
+          "to": 8.5
+        },
+        {
+          "from": 9.8,
+          "to": 11.1
+        },
+        {
+          "from": 11.5,
+          "to": 13.7
+        },
+        {
+          "from": 15.3,
+          "to": 15.6
+        }
+      ]
+    },
+    "osm-12190538": {
+      "fp": "72:46.5925,11.2986;46.5874,11.3102;46.5925,11.2986",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 1.6
+        },
+        {
+          "from": 3.4,
+          "to": 3.8
+        }
+      ]
+    },
+    "osm-12190657": {
+      "fp": "59:46.5898,11.2825;46.5767,11.2779;46.5898,11.2825",
+      "stretches": [
+        {
+          "from": 1.9,
+          "to": 2.5
+        }
+      ]
+    },
+    "osm-12302137": {
+      "fp": "73:46.8587,12.0993;46.8608,12.0968;46.8587,12.0993",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.4
+        },
+        {
+          "from": 3.1,
+          "to": 4.7
+        }
+      ]
+    },
+    "osm-12302182": {
+      "fp": "44:46.8317,12.0887;46.8252,12.0917;46.8317,12.0887",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.2,
+          "to": 2.1
+        }
+      ]
+    },
+    "osm-12302191": {
+      "fp": "124:46.7759,12.0370;46.7969,12.0533;46.7759,12.0370",
+      "stretches": [
+        {
+          "from": 5.9,
+          "to": 6.4
+        },
+        {
+          "from": 7,
+          "to": 7.4
+        },
+        {
+          "from": 8,
+          "to": 8.5
+        }
+      ]
+    },
+    "osm-123162": {
+      "fp": "170:46.4538,11.4622;46.4581,11.4852;46.4538,11.4622",
+      "stretches": [
+        {
+          "from": 1.4,
+          "to": 1.8
+        },
+        {
+          "from": 2.7,
+          "to": 3.6
+        },
+        {
+          "from": 5.2,
+          "to": 7.4
+        }
+      ]
+    },
+    "osm-12363235": {
+      "fp": "278:46.3779,11.2377;46.3672,11.2415;46.3779,11.2377",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 3,
+          "to": 3.5
+        }
+      ]
+    },
+    "osm-12371666": {
+      "fp": "135:46.3442,11.2359;46.3432,11.2393;46.3442,11.2359",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.8
+        }
+      ]
+    },
+    "osm-12371689": {
+      "fp": "160:46.3415,11.2401;46.3451,11.2419;46.3415,11.2401",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 1.3,
+          "to": 1.5
+        }
+      ]
+    },
+    "osm-12731853": {
+      "fp": "77:46.7321,11.6675;46.7428,11.6718;46.7321,11.6675",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "osm-12736753": {
+      "fp": "172:46.6771,11.6311;46.6918,11.6623;46.6771,11.6311",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 3.1,
+          "to": 4.5
+        },
+        {
+          "from": 6,
+          "to": 7.3
+        }
+      ]
+    },
+    "osm-12737724": {
+      "fp": "168:46.6523,11.6204;46.6716,11.6273;46.6523,11.6204",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 4.2,
+          "to": 5.4
+        },
+        {
+          "from": 6.7,
+          "to": 8.7
+        }
+      ]
+    },
+    "osm-12953352": {
+      "fp": "387:46.7170,11.6592;46.7297,11.6667;46.7170,11.6592",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 2.8,
+          "to": 3
+        },
+        {
+          "from": 4.6,
+          "to": 5.4
+        }
+      ]
+    },
+    "osm-13491868": {
+      "fp": "75:46.6551,11.5714;46.6506,11.5710;46.6551,11.5714",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.8,
+          "to": 2.3
+        }
+      ]
+    },
+    "osm-14095296": {
+      "fp": "72:45.7891,5.9490;45.8074,5.9575;45.7891,5.9490",
+      "stretches": [
+        {
+          "from": 3.9,
+          "to": 5
+        }
+      ]
+    },
+    "osm-14375158": {
+      "fp": "150:45.2271,6.4048;45.2152,6.4280;45.2271,6.4048",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 8.6,
+          "to": 9
+        }
+      ]
+    },
+    "osm-14378946": {
+      "fp": "98:45.2271,6.4048;45.2153,6.4158;45.2271,6.4048",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 4.2,
+          "to": 5.3
+        }
+      ]
+    },
+    "osm-14379010": {
+      "fp": "134:45.2271,6.4048;45.2159,6.4270;45.2271,6.4048",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.8,
+          "to": 8.1
+        }
+      ]
+    },
+    "osm-14381570": {
+      "fp": "139:45.2270,6.4047;45.2058,6.4157;45.2270,6.4047",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3.9,
+          "to": 4.8
+        }
+      ]
+    },
+    "osm-14381584": {
+      "fp": "105:45.2270,6.4047;45.2233,6.4194;45.2270,6.4047",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        }
+      ]
+    },
+    "osm-14381930": {
+      "fp": "147:45.2270,6.4047;45.2108,6.4110;45.2270,6.4047",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.3,
+          "to": 8.4
+        }
+      ]
+    },
+    "osm-14864704": {
+      "fp": "147:45.8271,6.2025;45.8121,6.1990;45.8271,6.2023",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 2.4,
+          "to": 2.6
+        },
+        {
+          "from": 6.5,
+          "to": 6.7
+        }
+      ]
+    },
+    "osm-1506470": {
+      "fp": "47:46.6703,11.1616;46.6695,11.1740;46.6608,11.1835",
+      "stretches": [
+        {
+          "from": 1.4,
+          "to": 3
+        }
+      ]
+    },
+    "osm-15321049": {
+      "fp": "216:45.6227,6.7998;45.6102,6.8214;45.6227,6.7998",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.3
+        },
+        {
+          "from": 5.7,
+          "to": 6
+        }
+      ]
+    },
+    "osm-15591346": {
+      "fp": "175:45.5047,6.0514;45.5180,6.0551;45.5047,6.0514",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 9.3,
+          "to": 9.7
+        }
+      ]
+    },
+    "osm-16180587": {
+      "fp": "138:45.9390,6.7115;45.9502,6.7538;45.9390,6.7115",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 8.1,
+          "to": 8.5
+        }
+      ]
+    },
+    "osm-16218739": {
+      "fp": "219:45.5695,6.7435;45.5627,6.7648;45.5695,6.7435",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 0.5
+        },
+        {
+          "from": 9.2,
+          "to": 9.4
+        }
+      ]
+    },
+    "osm-16322228": {
+      "fp": "51:45.5549,5.9786;45.5518,5.9733;45.5549,5.9786",
+      "stretches": [
+        {
+          "from": 2.8,
+          "to": 3.3
+        }
+      ]
+    },
+    "osm-16395076": {
+      "fp": "30:45.5333,6.0552;45.5292,6.0555;45.5333,6.0552",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 1.6,
+          "to": 2
+        }
+      ]
+    },
+    "osm-1671736": {
+      "fp": "161:46.7120,11.2048;46.6912,11.2091;46.6833,11.1986",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.4
+        },
+        {
+          "from": 1.8,
+          "to": 2.3
+        },
+        {
+          "from": 3.3,
+          "to": 4.7
+        },
+        {
+          "from": 5.9,
+          "to": 6.7
+        },
+        {
+          "from": 7.6,
+          "to": 7.9
+        }
+      ]
+    },
+    "osm-18055492": {
+      "fp": "150:45.8533,6.6318;45.8473,6.6763;45.8533,6.6318",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 10.2,
+          "to": 11.6
+        }
+      ]
+    },
+    "osm-19153189": {
+      "fp": "70:45.5720,6.1590;45.5765,6.1677;45.5720,6.1590",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 2,
+          "to": 2.4
+        },
+        {
+          "from": 3.6,
+          "to": 4
+        }
+      ]
+    },
+    "osm-19330972": {
+      "fp": "110:46.2777,11.3673;46.2813,11.3660;46.2777,11.3673",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1.2,
+          "to": 1.7
+        }
+      ]
+    },
+    "osm-19703479": {
+      "fp": "341:46.6053,11.2261;46.6099,11.2316;46.6053,11.2261",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 3.5,
+          "to": 4
+        }
+      ]
+    },
+    "osm-19855818": {
+      "fp": "247:45.4575,6.4412;45.4474,6.4269;45.4575,6.4412",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "osm-19974724": {
+      "fp": "57:46.4108,11.5793;46.4082,11.5753;46.4073,11.5796",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.4
+        }
+      ]
+    },
+    "osm-19974725": {
+      "fp": "77:46.4102,11.5758;46.4051,11.5809;46.4102,11.5758",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 3
+        }
+      ]
+    },
+    "osm-20380913": {
+      "fp": "75:46.6349,10.9731;46.6283,10.9721;46.6349,10.9731",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3.2,
+          "to": 4.8
+        }
+      ]
+    },
+    "osm-2376630": {
+      "fp": "140:46.6888,10.9359;46.6714,10.9572;46.6888,10.9359",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 2.3,
+          "to": 5
+        },
+        {
+          "from": 7.5,
+          "to": 7.8
+        }
+      ]
+    },
+    "osm-3707731": {
+      "fp": "85:46.6527,11.6201;46.6607,11.6394;46.6527,11.6201",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.1
+        }
+      ]
+    },
+    "osm-3885162": {
+      "fp": "324:46.5422,10.9904;46.5282,10.9569;46.5422,10.9904",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 4.7,
+          "to": 5.5
+        }
+      ]
+    },
+    "osm-3982382": {
+      "fp": "435:45.4360,5.7555;45.4496,5.7598;45.4360,5.7555",
+      "stretches": [
+        {
+          "from": 3.5,
+          "to": 3.8
+        },
+        {
+          "from": 4,
+          "to": 4.9
+        }
+      ]
+    },
+    "osm-5479112": {
+      "fp": "428:46.0191,6.9203;46.0378,6.9344;46.0505,6.9415",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 1.4,
+          "to": 1.6
+        },
+        {
+          "from": 2.4,
+          "to": 2.8
+        }
+      ]
+    },
+    "osm-5512443": {
+      "fp": "503:46.6502,11.0057;46.6542,10.9912;46.6503,11.0055",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.7
+        },
+        {
+          "from": 6.7,
+          "to": 8.4
+        }
+      ]
+    },
+    "osm-5597577": {
+      "fp": "82:46.6425,10.9895;46.6302,10.9936;46.6425,10.9895",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 3.9,
+          "to": 4.3
+        }
+      ]
+    },
+    "osm-6244965": {
+      "fp": "735:46.8134,11.8776;46.8071,11.8936;46.8134,11.8776",
+      "stretches": [
+        {
+          "from": 0.9,
+          "to": 1.1
+        },
+        {
+          "from": 3.5,
+          "to": 3.7
+        },
+        {
+          "from": 5.9,
+          "to": 6.3
+        },
+        {
+          "from": 10.5,
+          "to": 12.3
+        }
+      ]
+    },
+    "osm-6250300": {
+      "fp": "85:45.9495,6.7415;45.9488,6.7542;45.9495,6.7415",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 2.8
+        }
+      ]
+    },
+    "osm-6404258": {
+      "fp": "489:46.7576,12.0402;46.7523,12.0707;46.7576,12.0402",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.1
+        },
+        {
+          "from": 6.3,
+          "to": 7.7
+        }
+      ]
+    },
+    "osm-6410700": {
+      "fp": "426:46.7782,12.0500;46.7781,12.0776;46.7782,12.0500",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.8
+        },
+        {
+          "from": 6.2,
+          "to": 7.2
+        }
+      ]
+    },
+    "osm-6601608": {
+      "fp": "82:46.9195,11.9521;46.9195,11.9642;46.9195,11.9521",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 0.9,
+          "to": 1.3
+        },
+        {
+          "from": 5.2,
+          "to": 5.4
+        }
+      ]
+    },
+    "osm-7424683": {
+      "fp": "191:46.6264,11.1384;46.6601,11.1351;46.6800,11.0923",
+      "stretches": [
+        {
+          "from": 4.9,
+          "to": 5.1
+        }
+      ]
+    },
+    "osm-7426648": {
+      "fp": "73:46.6830,11.0954;46.6895,11.1243;46.6915,11.1421",
+      "stretches": [
+        {
+          "from": 2.2,
+          "to": 2.6
+        }
+      ]
+    },
+    "osm-7426666": {
+      "fp": "170:46.7266,11.2027;46.6909,11.1810;46.6645,11.1844",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.5,
+          "to": 8.2
+        }
+      ]
+    },
+    "osm-7446701": {
+      "fp": "569:46.8267,11.2870;46.8256,11.3127;46.8267,11.2870",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.5,
+          "to": 3.5
+        },
+        {
+          "from": 5.1,
+          "to": 5.5
+        }
+      ]
+    },
+    "osm-7546708": {
+      "fp": "87:46.4884,12.4401;46.4956,12.4357;46.4884,12.4401",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 3.4
+        }
+      ]
+    },
+    "osm-7655311": {
+      "fp": "152:46.6832,11.0747;46.6659,11.0392;46.6522,11.0077",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 6.6,
+          "to": 7.4
+        }
+      ]
+    },
+    "osm-8396539": {
+      "fp": "116:46.6803,11.0917;46.6737,11.0669;46.6803,11.0917",
+      "stretches": [
+        {
+          "from": 0.9,
+          "to": 1.8
+        },
+        {
+          "from": 2.6,
+          "to": 4.2
+        },
+        {
+          "from": 5.4,
+          "to": 7.8
+        }
+      ]
+    },
+    "osm-9450411": {
+      "fp": "210:46.6092,11.5641;46.6018,11.6211;46.5736,11.6739",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 3.5,
+          "to": 4.5
+        },
+        {
+          "from": 5.4,
+          "to": 6.4
+        },
+        {
+          "from": 10.1,
+          "to": 11.9
+        }
+      ]
+    },
+    "osm-9492594": {
+      "fp": "131:46.6231,11.5609;46.6052,11.5537;46.6231,11.5609",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.8,
+          "to": 2.2
+        },
+        {
+          "from": 3.8,
+          "to": 4.4
+        },
+        {
+          "from": 6.9,
+          "to": 7.2
+        }
+      ]
+    },
+    "osm-9493733": {
+      "fp": "511:46.6101,11.8937;46.6091,11.8814;46.6101,11.8937",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 5.7,
+          "to": 6.3
+        },
+        {
+          "from": 6.6,
+          "to": 7.5
+        }
+      ]
+    },
+    "osm-9511973": {
+      "fp": "248:46.6103,11.8937;46.6405,11.9228;46.6103,11.8937",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 3.5
+        },
+        {
+          "from": 5.5,
+          "to": 8.4
+        },
+        {
+          "from": 11.4,
+          "to": 12
+        },
+        {
+          "from": 13.2,
+          "to": 14.3
+        }
+      ]
+    },
+    "osm-9511999": {
+      "fp": "553:46.5830,11.9038;46.6124,11.9077;46.5830,11.9038",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1,
+          "to": 4.1
+        },
+        {
+          "from": 4.9,
+          "to": 7.5
+        },
+        {
+          "from": 8.8,
+          "to": 9.1
+        }
+      ]
+    },
+    "osm-9651462": {
+      "fp": "215:46.7829,11.9023;46.7775,11.9210;46.7828,11.9024",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3.8,
+          "to": 4.2
+        }
+      ]
+    },
+    "osm-9675994": {
+      "fp": "89:46.4237,11.4458;46.4258,11.4414;46.4237,11.4458",
+      "stretches": [
+        {
+          "from": 0.9,
+          "to": 1.4
+        }
+      ]
+    },
+    "osttirol-kulturweg-koednitz": {
+      "fp": "101:47.0025,12.6450;47.0008,12.6452;47.0025,12.6450",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.8
+        }
+      ]
+    },
+    "osttirol-rundwanderung-schloss-weissenstein": {
+      "fp": "166:47.0011,12.5386;47.0108,12.5389;47.0011,12.5386",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 2.8,
+          "to": 3.1
+        }
+      ]
+    },
+    "osttirol-spazierweg-kreuzweg": {
+      "fp": "226:47.0015,12.5400;46.9997,12.5473;47.0015,12.5400",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 1,
+          "to": 3
+        }
+      ]
+    },
+    "osttirol-spazierweg-nikolauskirche": {
+      "fp": "295:47.0010,12.5386;46.9888,12.5226;47.0010,12.5387",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.6,
+          "to": 1.1
+        },
+        {
+          "from": 1.8,
+          "to": 3.3
+        },
+        {
+          "from": 3.6,
+          "to": 4.2
+        },
+        {
+          "from": 4.7,
+          "to": 5.8
+        }
+      ]
+    },
+    "osttirol-themenweg-kreuzweg-virgen": {
+      "fp": "245:47.0033,12.4574;47.0072,12.4406;47.0033,12.4574",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.2,
+          "to": 1.7
+        },
+        {
+          "from": 2.4,
+          "to": 2.9
+        }
+      ]
+    },
+    "osttirol-tristachersee-runde": {
+      "fp": "87:46.8073,12.7936;46.8075,12.8011;46.8076,12.7938",
+      "stretches": [
+        {
+          "from": 0.8,
+          "to": 1.1
+        }
+      ]
+    },
+    "osttirol-wassererlebnisweg-st-jakob-i-d": {
+      "fp": "619:46.9149,12.3358;46.9118,12.3054;46.9149,12.3358",
+      "stretches": [
+        {
+          "from": 3.3,
+          "to": 3.6
+        },
+        {
+          "from": 4.9,
+          "to": 5.6
+        },
+        {
+          "from": 6.8,
+          "to": 7.1
+        }
+      ]
+    },
+    "osttirol-weg-der-sinne-virgen": {
+      "fp": "206:47.0033,12.4575;46.9956,12.4620;47.0033,12.4575",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.4
+        },
+        {
+          "from": 3.3,
+          "to": 3.7
+        }
+      ]
+    },
+    "osttirol-zunigalm-guggenberg": {
+      "fp": "531:46.9877,12.5121;46.9731,12.5188;46.9877,12.5121",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 6.9,
+          "to": 7.1
+        }
+      ]
+    },
+    "paganella-giro-del-lago-di-molveno": {
+      "fp": "575:46.1382,10.9583;46.1144,10.9583;46.1383,10.9584",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.3,
+          "to": 1.7
+        },
+        {
+          "from": 9.3,
+          "to": 10.3
+        }
+      ]
+    },
+    "paganella-giro-della-toresela": {
+      "fp": "114:46.2096,11.0906;46.2082,11.0909;46.2096,11.0906",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 0.9,
+          "to": 1.4
+        }
+      ]
+    },
+    "paganella-passeggiata-del-ciclamino": {
+      "fp": "141:46.1424,10.9620;46.1467,10.9512;46.1380,10.9579",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        }
+      ]
+    },
+    "paganella-sette-passi-sette-ville": {
+      "fp": "267:46.0767,10.9091;46.0768,10.9031;46.0767,10.9091",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 3.9
+        }
+      ]
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "fp": "836:46.1295,11.3539;46.1323,11.3922;46.1295,11.3538",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 7.4,
+          "to": 8.5
+        }
+      ]
+    },
+    "piancavallo": {
+      "fp": "240:46.1113,12.5244;46.1066,12.5490;46.1113,12.5244",
+      "stretches": [
+        {
+          "from": 7.2,
+          "to": 7.9
+        }
+      ]
+    },
+    "piedmont-san-mauro-superga": {
+      "fp": "593:45.1021,7.7648;45.0809,7.7667;45.1021,7.7648",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 6.7,
+          "to": 7.7
+        }
+      ]
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "fp": "375:45.1084,7.0186;45.1023,6.9939;45.1084,7.0186",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.5
+        },
+        {
+          "from": 2.4,
+          "to": 3
+        },
+        {
+          "from": 4.9,
+          "to": 5.2
+        }
+      ]
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "fp": "895:45.1233,7.0205;45.1144,7.0345;45.1233,7.0205",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 1.8,
+          "to": 2.6
+        },
+        {
+          "from": 9.3,
+          "to": 10.2
+        },
+        {
+          "from": 11.1,
+          "to": 11.9
+        }
+      ]
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "fp": "364:45.1225,7.0196;45.1145,7.0342;45.1225,7.0196",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.9,
+          "to": 4.3
+        }
+      ]
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "fp": "1019:45.1144,7.0345;45.1201,7.0653;45.1144,7.0345",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 1.3
+        },
+        {
+          "from": 2.6,
+          "to": 2.9
+        },
+        {
+          "from": 4.2,
+          "to": 6
+        },
+        {
+          "from": 7.3,
+          "to": 7.6
+        },
+        {
+          "from": 8.9,
+          "to": 9.8
+        }
+      ]
+    },
+    "pomarolo-savignano": {
+      "fp": "408:45.9266,11.0459;45.9379,11.0562;45.9266,11.0459",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 4.3,
+          "to": 5.3
+        }
+      ]
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "fp": "519:46.2885,10.5227;46.3064,10.5492;46.2885,10.5227",
+      "stretches": [
+        {
+          "from": 5,
+          "to": 5.5
+        },
+        {
+          "from": 8.2,
+          "to": 8.6
+        }
+      ]
+    },
+    "primiero-anello-di-valpiana": {
+      "fp": "313:46.1393,11.8569;46.1321,11.8537;46.1393,11.8569",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "primiero-anello-molaren-via-nova-marine": {
+      "fp": "298:46.1543,11.8067;46.1709,11.8213;46.1543,11.8067",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 2.6,
+          "to": 2.9
+        },
+        {
+          "from": 4.2,
+          "to": 4.6
+        },
+        {
+          "from": 5.2,
+          "to": 5.8
+        }
+      ]
+    },
+    "primiero-anello-poit-cordogne-san-giovanni": {
+      "fp": "336:46.1479,11.8448;46.1373,11.8223;46.1479,11.8454",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 3.5
+        },
+        {
+          "from": 4.2,
+          "to": 5.2
+        }
+      ]
+    },
+    "primiero-fiera-pieve": {
+      "fp": "137:46.1735,11.8273;46.1795,11.8299;46.1735,11.8273",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 2.3
+        }
+      ]
+    },
+    "primiero-la-guana-di-primiero": {
+      "fp": "213:46.1743,11.8290;46.1702,11.8310;46.1743,11.8290",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 3
+        }
+      ]
+    },
+    "primiero-malga-ces": {
+      "fp": "449:46.2620,11.8019;46.2704,11.7729;46.2620,11.8019",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 6.6,
+          "to": 7.7
+        }
+      ]
+    },
+    "primiero-malga-valcigolera": {
+      "fp": "656:46.2621,11.8021;46.2615,11.7611;46.2620,11.8019",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 1.2
+        },
+        {
+          "from": 8,
+          "to": 9.1
+        }
+      ]
+    },
+    "primiero-percorso-verde": {
+      "fp": "72:46.1768,11.8311;46.1801,11.8375;46.1768,11.8311",
+      "stretches": [
+        {
+          "from": 0.5,
+          "to": 1.4
+        }
+      ]
+    },
+    "primiero-ponte-su-funi": {
+      "fp": "449:46.1545,11.8066;46.1553,11.7903;46.1545,11.8066",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.7,
+          "to": 1.6
+        },
+        {
+          "from": 5.1,
+          "to": 5.3
+        },
+        {
+          "from": 5.8,
+          "to": 6.1
+        }
+      ]
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "fp": "929:46.1392,11.8571;46.1465,11.9161;46.1390,11.8573",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 12.4,
+          "to": 13.1
+        }
+      ]
+    },
+    "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
+      "fp": "389:46.2626,11.8029;46.2521,11.8212;46.2626,11.8030",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.4
+        },
+        {
+          "from": 4.9,
+          "to": 5.6
+        }
+      ]
+    },
+    "primiero-siror": {
+      "fp": "179:46.1780,11.8307;46.1903,11.8303;46.1780,11.8307",
+      "stretches": [
+        {
+          "from": 1.2,
+          "to": 2.8
+        }
+      ]
+    },
+    "primiero-tonadico": {
+      "fp": "183:46.1797,11.8306;46.1825,11.8408;46.1788,11.8307",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.3
+        },
+        {
+          "from": 0.7,
+          "to": 3
+        }
+      ]
+    },
+    "primiero-transacqua": {
+      "fp": "116:46.1740,11.8295;46.1761,11.8371;46.1742,11.8296",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1.1
+        },
+        {
+          "from": 1.4,
+          "to": 2.1
+        }
+      ]
+    },
+    "primiero-via-della-frutta-antica": {
+      "fp": "605:46.1748,11.8270;46.1538,11.7843;46.1477,11.7581",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.5,
+          "to": 7.9
+        }
+      ]
+    },
+    "rendena-ciclabile-javre-dare-vigo-pelugo": {
+      "fp": "264:46.0665,10.7131;46.0852,10.7294;46.0662,10.7132",
+      "stretches": [
+        {
+          "from": 1.1,
+          "to": 2.6
+        },
+        {
+          "from": 6.4,
+          "to": 7.2
+        }
+      ]
+    },
+    "rendena-giro-del-belvedere-giustino": {
+      "fp": "83:46.1486,10.7686;46.1552,10.7690;46.1486,10.7686",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.8,
+          "to": 1.4
+        }
+      ]
+    },
+    "riva-bastione-santa-maria-maddalena": {
+      "fp": "522:45.8860,10.8379;45.8864,10.8352;45.8861,10.8378",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 4.4
+        }
+      ]
+    },
+    "riva-monte-brione-forti": {
+      "fp": "419:45.8784,10.8573;45.8922,10.8718;45.8784,10.8573",
+      "stretches": [
+        {
+          "from": 4.3,
+          "to": 6.1
+        }
+      ]
+    },
+    "roero-sentiero-del-gioco": {
+      "fp": "327:44.7901,7.9388;44.7989,7.9455;44.7901,7.9389",
+      "stretches": [
+        {
+          "from": 3.5,
+          "to": 5.1
+        }
+      ]
+    },
+    "rovereto-camminando-nella-pace": {
+      "fp": "99:45.8726,11.0357;45.8746,11.0397;45.8726,11.0357",
+      "stretches": [
+        {
+          "from": 1.3,
+          "to": 1.6
+        }
+      ]
+    },
+    "santa-maddalena": {
+      "fp": "224:46.6412,11.7153;46.6480,11.7177;46.6412,11.7153",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1,
+          "to": 1.6
+        },
+        {
+          "from": 2.2,
+          "to": 3.1
+        }
+      ]
+    },
+    "savoie-boucle-de-la-fullie": {
+      "fp": "424:45.6302,6.1320;45.6390,6.1204;45.6302,6.1320",
+      "stretches": [
+        {
+          "from": 5.7,
+          "to": 7
+        }
+      ]
+    },
+    "savoie-itineraire-poussette-de-belavoine": {
+      "fp": "161:45.7835,6.4987;45.7985,6.5173;45.7836,6.4990",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 4.6
+        }
+      ]
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "fp": "206:45.5720,6.1591;45.5787,6.1631;45.5721,6.1591",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.7,
+          "to": 2.1
+        },
+        {
+          "from": 3.9,
+          "to": 4.3
+        }
+      ]
+    },
+    "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
+      "fp": "433:45.6513,6.5813;45.6414,6.5759;45.6513,6.5813",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 3.7,
+          "to": 4.4
+        }
+      ]
+    },
+    "seeboden-sueduferweg": {
+      "fp": "204:46.8127,13.5092;46.7990,13.5525;46.8126,13.5097",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 0.8,
+          "to": 1.3
+        },
+        {
+          "from": 7.3,
+          "to": 7.7
+        }
+      ]
+    },
+    "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
+      "fp": "673:47.3113,11.1466;47.3290,11.1421;47.3113,11.1466",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 7.6,
+          "to": 8.4
+        },
+        {
+          "from": 12.1,
+          "to": 12.8
+        }
+      ]
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "fp": "606:47.3859,11.2663;47.3748,11.3101;47.3859,11.2663",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 6.6,
+          "to": 8.7
+        }
+      ]
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "fp": "196:47.3703,11.1656;47.3652,11.1506;47.3703,11.1656",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 3,
+          "to": 3.8
+        }
+      ]
+    },
+    "seefeld-rundwanderung-wildmoos-lottenseehuette": {
+      "fp": "386:47.3138,11.1500;47.3269,11.1358;47.3138,11.1500",
+      "stretches": [
+        {
+          "from": 4.2,
+          "to": 5.3
+        }
+      ]
+    },
+    "seefeld-w30-winterwanderung-friedensweg": {
+      "fp": "260:47.3113,11.1466;47.3152,11.1454;47.3113,11.1466",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.2,
+          "to": 1.8
+        },
+        {
+          "from": 3.5,
+          "to": 4.4
+        }
+      ]
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "fp": "503:47.3624,11.1219;47.3822,11.1718;47.3624,11.1219",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 10.5,
+          "to": 10.7
+        }
+      ]
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "fp": "701:47.3289,11.1890;47.2956,11.1939;47.3289,11.1890",
+      "stretches": [
+        {
+          "from": 3,
+          "to": 3.9
+        },
+        {
+          "from": 5.8,
+          "to": 6.8
+        }
+      ]
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "fp": "331:47.3266,11.1808;47.3348,11.1582;47.3266,11.1808",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.9
+        },
+        {
+          "from": 5.6,
+          "to": 6.1
+        }
+      ]
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "fp": "308:47.3011,11.2010;47.3003,11.2135;47.3011,11.2010",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.2
+        },
+        {
+          "from": 4.8,
+          "to": 5
+        }
+      ]
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "fp": "202:47.3113,11.1466;47.3166,11.1427;47.3113,11.1466",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 2.8,
+          "to": 3.4
+        }
+      ]
+    },
+    "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
+      "fp": "769:46.5679,11.5596;46.5788,11.6228;46.5679,11.5596",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 0.8
+        },
+        {
+          "from": 1.8,
+          "to": 3
+        },
+        {
+          "from": 3.5,
+          "to": 3.7
+        },
+        {
+          "from": 4.4,
+          "to": 5.1
+        },
+        {
+          "from": 6.7,
+          "to": 7.4
+        },
+        {
+          "from": 11.6,
+          "to": 13.9
+        }
+      ]
+    },
+    "seiseralm-compatsch-wiedner-eck": {
+      "fp": "614:46.5402,11.6181;46.5381,11.6518;46.5402,11.6181",
+      "stretches": [
+        {
+          "from": 5.1,
+          "to": 6.9
+        }
+      ]
+    },
+    "seiseralm-dal-passo-nigra-al-maso-jocher-e-attraverso-la-forcella-del": {
+      "fp": "553:46.4560,11.5860;46.4496,11.5349;46.4713,11.5726",
+      "stretches": [
+        {
+          "from": 10.7,
+          "to": 11.5
+        }
+      ]
+    },
+    "seiseralm-escursione-da-umes-alla-malga-hofer-e-a-malga-tuff": {
+      "fp": "467:46.5028,11.5186;46.5112,11.5372;46.5028,11.5186",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 7.5,
+          "to": 8.2
+        }
+      ]
+    },
+    "seiseralm-escursione-senza-barriere-all-alpe-di-siusi": {
+      "fp": "142:46.5579,11.6646;46.5559,11.6636;46.5539,11.6625",
+      "stretches": [
+        {
+          "from": 1.1,
+          "to": 1.4
+        }
+      ]
+    },
+    "seiseralm-fie-laghetto-di-fie-siusi": {
+      "fp": "358:46.5187,11.5045;46.5266,11.5279;46.5396,11.5624",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.5
+        },
+        {
+          "from": 0.8,
+          "to": 1.4
+        },
+        {
+          "from": 5.7,
+          "to": 6.3
+        }
+      ]
+    },
+    "seiseralm-miglio-geologico-siusi": {
+      "fp": "74:46.5444,11.5602;46.5450,11.5635;46.5445,11.5602",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.6,
+          "to": 1
+        }
+      ]
+    },
+    "seiseralm-promenadenweg-tiers": {
+      "fp": "252:46.4760,11.5130;46.4747,11.5196;46.4760,11.5130",
+      "stretches": [
+        {
+          "from": 3.3,
+          "to": 3.7
+        }
+      ]
+    },
+    "seiseralm-umser-rundweg": {
+      "fp": "222:46.5130,11.5255;46.5038,11.5198;46.5130,11.5255",
+      "stretches": [
+        {
+          "from": 0.2,
+          "to": 1.1
+        },
+        {
+          "from": 1.9,
+          "to": 2.6
+        }
+      ]
+    },
+    "sentiero-del-trenino": {
+      "fp": "127:46.5752,11.6452;46.5588,11.7141;46.5461,11.7692",
+      "stretches": [
+        {
+          "from": 2,
+          "to": 2.4
+        },
+        {
+          "from": 5.8,
+          "to": 6.3
+        },
+        {
+          "from": 6.7,
+          "to": 7.4
+        },
+        {
+          "from": 9.1,
+          "to": 10.4
+        },
+        {
+          "from": 10.8,
+          "to": 11.7
+        }
+      ]
+    },
+    "sentiero-hans-e-paula-steger": {
+      "fp": "120:46.5424,11.6174;46.5304,11.6466;46.5317,11.6685",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 8.3,
+          "to": 8.7
+        }
+      ]
+    },
+    "settimo-vittone-pergole-castagneti": {
+      "fp": "515:45.5643,7.8184;45.5590,7.8339;45.5647,7.8195",
+      "stretches": [
+        {
+          "from": 0.1,
+          "to": 0.5
+        },
+        {
+          "from": 1,
+          "to": 1.6
+        },
+        {
+          "from": 3.5,
+          "to": 4.4
+        },
+        {
+          "from": 5,
+          "to": 5.3
+        },
+        {
+          "from": 6.3,
+          "to": 6.7
+        }
+      ]
+    },
+    "sierre-miege-bisse-neuf-venthone": {
+      "fp": "599:46.3120,7.5473;46.3222,7.5305;46.3120,7.5472",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 6.2,
+          "to": 8.5
+        }
+      ]
+    },
+    "steinegg-pyramidenrundweg": {
+      "fp": "245:46.4839,11.4713;46.4787,11.4687;46.4839,11.4713",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 2.9
+        },
+        {
+          "from": 3.4,
+          "to": 4.2
+        }
+      ]
+    },
+    "storo-castagneti-di-darzo": {
+      "fp": "395:45.8366,10.5524;45.8519,10.5572;45.8366,10.5524",
+      "stretches": [
+        {
+          "from": 0.7,
+          "to": 1.7
+        },
+        {
+          "from": 3.9,
+          "to": 4.6
+        },
+        {
+          "from": 7.7,
+          "to": 8.4
+        }
+      ]
+    },
+    "surselva-brigels-la-cuorta": {
+      "fp": "250:46.7714,9.0671;46.7760,9.1001;46.7714,9.0671",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "surselva-brigels-lake-loop": {
+      "fp": "179:46.7675,9.0626;46.7724,9.0721;46.7676,9.0625",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 1.8,
+          "to": 2.7
+        }
+      ]
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "fp": "429:46.7714,9.0671;46.7649,9.0256;46.7714,9.0671",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.3
+        },
+        {
+          "from": 7.5,
+          "to": 8.7
+        }
+      ]
+    },
+    "surselva-brigels-survitg": {
+      "fp": "643:46.7688,9.0555;46.7732,9.0621;46.7688,9.0555",
+      "stretches": [
+        {
+          "from": 4.4,
+          "to": 6.9
+        }
+      ]
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "fp": "435:46.7486,9.1024;46.7516,9.1176;46.7486,9.1024",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.8,
+          "to": 3.3
+        },
+        {
+          "from": 3.6,
+          "to": 3.9
+        },
+        {
+          "from": 5.1,
+          "to": 5.8
+        }
+      ]
+    },
+    "surselva-valendas-alix": {
+      "fp": "94:46.7878,9.2827;46.7934,9.2840;46.7878,9.2827",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 1.5,
+          "to": 1.8
+        }
+      ]
+    },
+    "surselva-vella-triel": {
+      "fp": "384:46.7175,9.1731;46.7206,9.1538;46.7174,9.1731",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 2.9,
+          "to": 3.3
+        },
+        {
+          "from": 5.2,
+          "to": 6
+        }
+      ]
+    },
+    "talucco-ecomuseo-carbonaie": {
+      "fp": "515:44.9486,7.2906;44.9665,7.3002;44.9486,7.2906",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "tegernsee-baumgartenschneid": {
+      "fp": "935:47.7126,11.7664;47.7057,11.8088;47.7124,11.7663",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 10.8,
+          "to": 11.2
+        }
+      ]
+    },
+    "tenna-anello-del-colle": {
+      "fp": "195:46.0059,11.2729;46.0112,11.2682;46.0059,11.2729",
+      "stretches": [
+        {
+          "from": 2.2,
+          "to": 2.9
+        }
+      ]
+    },
+    "tenno-lago-di-tenno-canale": {
+      "fp": "336:45.9356,10.8124;45.9317,10.8250;45.9355,10.8124",
+      "stretches": [
+        {
+          "from": 3.5,
+          "to": 3.9
+        }
+      ]
+    },
+    "ton-castel-thun": {
+      "fp": "325:46.2653,11.0878;46.2738,11.0903;46.2653,11.0878",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 4.6,
+          "to": 5.3
+        }
+      ]
+    },
+    "traversella-sentiero-delle-anime": {
+      "fp": "747:45.5104,7.7560;45.5274,7.7165;45.5104,7.7560",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.7
+        },
+        {
+          "from": 9.2,
+          "to": 9.5
+        }
+      ]
+    },
+    "tre-cime": {
+      "fp": "793:46.6122,12.2964;46.6348,12.3114;46.6122,12.2964",
+      "stretches": [
+        {
+          "from": 9.4,
+          "to": 9.8
+        }
+      ]
+    },
+    "trecime-bagni-di-san-candido": {
+      "fp": "169:46.7302,12.2778;46.7234,12.2932;46.7170,12.2946",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "trecime-bellavista-montecosta": {
+      "fp": "430:46.7382,12.1690;46.7471,12.1393;46.7547,12.1243",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 5
+        },
+        {
+          "from": 5.4,
+          "to": 5.7
+        }
+      ]
+    },
+    "trecime-circolare-maistatt": {
+      "fp": "436:46.7391,12.1694;46.7293,12.1834;46.7390,12.1694",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 1.6,
+          "to": 2.6
+        },
+        {
+          "from": 3.5,
+          "to": 4.8
+        }
+      ]
+    },
+    "trecime-dobbiaco-lago-di-dobbiaco": {
+      "fp": "382:46.7285,12.2236;46.6985,12.2202;46.7285,12.2236",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.7
+        },
+        {
+          "from": 6.2,
+          "to": 7.8
+        }
+      ]
+    },
+    "trecime-gasthof-panorama-rifugio-pendio-monte-elmo": {
+      "fp": "127:46.6989,12.3680;46.6972,12.3724;46.6989,12.3680",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.4,
+          "to": 1.9
+        }
+      ]
+    },
+    "trecime-haus-der-berge-rifugio-larice": {
+      "fp": "489:46.6971,12.3567;46.7069,12.3712;46.6971,12.3567",
+      "stretches": [
+        {
+          "from": 1,
+          "to": 1.9
+        },
+        {
+          "from": 5.9,
+          "to": 6.8
+        }
+      ]
+    },
+    "trecime-helmjet-waldruhe-sexten": {
+      "fp": "301:46.7156,12.3639;46.7114,12.3499;46.7028,12.3507",
+      "stretches": [
+        {
+          "from": 3.1,
+          "to": 3.6
+        },
+        {
+          "from": 3.9,
+          "to": 4.7
+        },
+        {
+          "from": 5,
+          "to": 5.3
+        }
+      ]
+    },
+    "trecime-innichen-waldkapelle-sexten": {
+      "fp": "431:46.7308,12.2843;46.7175,12.3196;46.7017,12.3514",
+      "stretches": [
+        {
+          "from": 6.9,
+          "to": 7.6
+        }
+      ]
+    },
+    "trecime-monte-casella-di-fuori": {
+      "fp": "552:46.7040,12.3412;46.6843,12.3449;46.7040,12.3415",
+      "stretches": [
+        {
+          "from": 11.6,
+          "to": 13.2
+        }
+      ]
+    },
+    "trecime-monte-elmo-da-moso": {
+      "fp": "853:46.6912,12.3656;46.7149,12.3872;46.6912,12.3656",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.8,
+          "to": 1.1
+        },
+        {
+          "from": 8.7,
+          "to": 9
+        },
+        {
+          "from": 9.4,
+          "to": 9.8
+        }
+      ]
+    },
+    "trecime-monte-elmo-versciaco": {
+      "fp": "469:46.7163,12.3618;46.7161,12.3388;46.7317,12.3297",
+      "stretches": [
+        {
+          "from": 7.1,
+          "to": 7.5
+        }
+      ]
+    },
+    "trecime-moso-monte-arnese": {
+      "fp": "540:46.6895,12.3662;46.6863,12.4030;46.7008,12.4138",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1,
+          "to": 1.3
+        }
+      ]
+    },
+    "trecime-san-candido-costa-dei-nosellari-dobbiaco": {
+      "fp": "207:46.7310,12.2673;46.7306,12.2413;46.7351,12.2211",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 4.9
+        }
+      ]
+    },
+    "trecime-sentiero-gustav-mahler": {
+      "fp": "310:46.7233,12.2253;46.7294,12.2060;46.7233,12.2253",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 1.3
+        },
+        {
+          "from": 2.3,
+          "to": 4.6
+        }
+      ]
+    },
+    "trecime-sesto-alte-saege-val-campo-di-dentro": {
+      "fp": "847:46.6968,12.3562;46.6747,12.2968;46.6968,12.3562",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 0.9,
+          "to": 2
+        },
+        {
+          "from": 7.8,
+          "to": 8.1
+        },
+        {
+          "from": 10.4,
+          "to": 10.8
+        },
+        {
+          "from": 16.6,
+          "to": 17.6
+        },
+        {
+          "from": 18.3,
+          "to": 18.6
+        }
+      ]
+    },
+    "trecime-sesto-cappella-del-bosco": {
+      "fp": "177:46.7025,12.3504;46.7140,12.3410;46.7025,12.3504",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.9
+        },
+        {
+          "from": 3,
+          "to": 3.9
+        }
+      ]
+    },
+    "trecime-sesto-chiesa-gasthof-panorama": {
+      "fp": "229:46.7025,12.3504;46.6999,12.3660;46.7025,12.3504",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 5.9
+        }
+      ]
+    },
+    "trecime-sesto-san-candido": {
+      "fp": "801:46.6895,12.3668;46.7321,12.2829;46.6895,12.3668",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1.1,
+          "to": 1.5
+        },
+        {
+          "from": 2.2,
+          "to": 3.5
+        },
+        {
+          "from": 9.3,
+          "to": 9.9
+        },
+        {
+          "from": 15.8,
+          "to": 17.1
+        },
+        {
+          "from": 17.8,
+          "to": 18.1
+        },
+        {
+          "from": 18.8,
+          "to": 19.2
+        }
+      ]
+    },
+    "trecime-villabassa-lanaweg": {
+      "fp": "383:46.7388,12.1707;46.7456,12.1822;46.7386,12.1705",
+      "stretches": [
+        {
+          "from": 4,
+          "to": 4.4
+        },
+        {
+          "from": 5,
+          "to": 5.4
+        }
+      ]
+    },
+    "trecime-villabassa-mooskirche": {
+      "fp": "187:46.7382,12.1690;46.7426,12.1562;46.7382,12.1690",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.5
+        }
+      ]
+    },
+    "tremosine-monte-bestone-panorami": {
+      "fp": "208:45.7896,10.7616;45.7981,10.7677;45.7899,10.7617",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 2.9,
+          "to": 3.6
+        }
+      ]
+    },
+    "trento-cadine-sorasas": {
+      "fp": "469:46.0950,11.0721;46.0976,11.0855;46.0950,11.0721",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        }
+      ]
+    },
+    "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
+      "fp": "352:46.7755,10.1524;46.7773,10.1849;46.7735,10.2014",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 4.8
+        }
+      ]
+    },
+    "unterengadin-scuol-ftan": {
+      "fp": "401:46.7937,10.2870;46.7959,10.2755;46.7936,10.2477",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.6,
+          "to": 4.2
+        }
+      ]
+    },
+    "unterengadin-vna-ramosch-via-veglia": {
+      "fp": "114:46.8426,10.3653;46.8374,10.3745;46.8345,10.3824",
+      "stretches": [
+        {
+          "from": 1.8,
+          "to": 2
+        }
+      ]
+    },
+    "unterengadin-vna-sinestra": {
+      "fp": "240:46.8426,10.3653;46.8477,10.3434;46.8512,10.3363",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 3.2,
+          "to": 3.7
+        }
+      ]
+    },
+    "unterengadin-zernez-brail": {
+      "fp": "534:46.6978,10.0903;46.6797,10.0659;46.6561,10.0348",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "unternogg-hohe-bleick": {
+      "fp": "724:47.6467,10.9700;47.6300,10.9079;47.6466,10.9701",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 14.3,
+          "to": 14.5
+        }
+      ]
+    },
+    "val-borbera-monte-giarolo": {
+      "fp": "564:44.7141,9.1226;44.7313,9.1154;44.7141,9.1227",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 11,
+          "to": 11.5
+        }
+      ]
+    },
+    "val-campelle-rifugio-caldenave": {
+      "fp": "380:46.1488,11.5195;46.1347,11.5440;46.1488,11.5198",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 5.2,
+          "to": 5.6
+        }
+      ]
+    },
+    "valchiavenna-ai-laghi-del-baldiscio": {
+      "fp": "425:46.4435,9.3340;46.4333,9.2984;46.4339,9.2682",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "valchiusella-alice-laghi": {
+      "fp": "487:45.4628,7.7923;45.4791,7.7919;45.4623,7.7923",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.8,
+          "to": 1.3
+        },
+        {
+          "from": 5.5,
+          "to": 6.7
+        }
+      ]
+    },
+    "valda-lago-di-valda": {
+      "fp": "492:46.2070,11.2653;46.2168,11.2411;46.2071,11.2645",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 10.7,
+          "to": 11.2
+        }
+      ]
+    },
+    "valdisole-bivacco-malga-baselga": {
+      "fp": "411:46.2956,10.7637;46.2741,10.7612;46.2956,10.7637",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 6.9,
+          "to": 7.3
+        }
+      ]
+    },
+    "valdisole-cogolo-chiesa-di-santa-lucia": {
+      "fp": "182:46.3492,10.6939;46.3301,10.7044;46.3492,10.6939",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 3
+        }
+      ]
+    },
+    "valdisole-fazzon-lago-dei-caprioli": {
+      "fp": "67:46.2979,10.7628;46.2920,10.7672;46.2979,10.7628",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.5
+        }
+      ]
+    },
+    "valdisole-malga-strino": {
+      "fp": "301:46.2762,10.6349;46.2888,10.6182;46.2760,10.6344",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2
+        },
+        {
+          "from": 4.4,
+          "to": 6.3
+        }
+      ]
+    },
+    "valdisole-masi-verniana-bait-de-mezol-malga-saviana": {
+      "fp": "648:46.2797,10.6439;46.2974,10.6758;46.2797,10.6437",
+      "stretches": [
+        {
+          "from": 1.4,
+          "to": 1.8
+        }
+      ]
+    },
+    "valdisole-monclassico-presson-meridiane": {
+      "fp": "91:46.3343,10.8878;46.3344,10.8816;46.3342,10.8873",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.7
+        }
+      ]
+    },
+    "valdisole-ortise-malga-stabli": {
+      "fp": "239:46.3267,10.7839;46.3364,10.7813;46.3267,10.7839",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 2.8
+        },
+        {
+          "from": 4.3,
+          "to": 7.1
+        }
+      ]
+    },
+    "valdisole-passo-tonale-forte-mero": {
+      "fp": "184:46.2675,10.5905;46.2711,10.6084;46.2792,10.6335",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "valdisole-passo-tonale-forte-mero-forte-zaccarana": {
+      "fp": "644:46.2675,10.5905;46.2770,10.6177;46.2675,10.5905",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 8.6,
+          "to": 9.1
+        }
+      ]
+    },
+    "valdisole-percorso-geologico-in-val-di-rabbi": {
+      "fp": "280:46.4171,10.7775;46.4360,10.7656;46.4171,10.7775",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 5.9,
+          "to": 6.1
+        }
+      ]
+    },
+    "valgardena-cudan-dumat": {
+      "fp": "187:46.5779,11.6723;46.5789,11.6533;46.5751,11.6712",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 1.8,
+          "to": 3.5
+        }
+      ]
+    },
+    "valgardena-escursione-al-seeurasas": {
+      "fp": "312:46.5754,11.6719;46.5743,11.6936;46.5790,11.7114",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "valgardena-escursione-al-terrazzo-panoramico-seeurasas": {
+      "fp": "405:46.5665,11.7247;46.5790,11.7112;46.5665,11.7247",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 6.3,
+          "to": 6.6
+        }
+      ]
+    },
+    "valgardena-escursione-da-s-cristina-al-passo-sella": {
+      "fp": "677:46.5580,11.7215;46.5309,11.7420;46.5102,11.7575",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        }
+      ]
+    },
+    "valgardena-escursione-ortisei-passo-sella": {
+      "fp": "734:46.5736,11.6739;46.5509,11.7278;46.5091,11.7560",
+      "stretches": [
+        {
+          "from": 3.2,
+          "to": 4
+        }
+      ]
+    },
+    "valgardena-giro-della-via-crucis": {
+      "fp": "248:46.5596,11.7159;46.5624,11.7271;46.5596,11.7159",
+      "stretches": [
+        {
+          "from": 0.6,
+          "to": 2
+        },
+        {
+          "from": 2.5,
+          "to": 3.3
+        }
+      ]
+    },
+    "valgardena-passeggiata-alla-chiesetta-di-san-giacomo": {
+      "fp": "283:46.5754,11.6716;46.5735,11.6933;46.5754,11.6716",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 5.4,
+          "to": 5.7
+        }
+      ]
+    },
+    "valgardena-passeggiata-da-ortisei-a-s-cristina": {
+      "fp": "439:46.5753,11.6723;46.5606,11.7005;46.5753,11.6724",
+      "stretches": [
+        {
+          "from": 3.2,
+          "to": 6.6
+        }
+      ]
+    },
+    "valgardena-percorso-dei-masi-tradizionali": {
+      "fp": "528:46.5591,11.7165;46.5712,11.7349;46.5591,11.7165",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 4.7,
+          "to": 6.5
+        },
+        {
+          "from": 7,
+          "to": 7.2
+        }
+      ]
+    },
+    "valgardena-raida-dl-luech-giro-del-paese": {
+      "fp": "234:46.5592,11.7173;46.5564,11.7215;46.5592,11.7173",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1,
+          "to": 2.2
+        },
+        {
+          "from": 2.6,
+          "to": 3.3
+        },
+        {
+          "from": 3.7,
+          "to": 3.9
+        }
+      ]
+    },
+    "valgardena-seceda-dal-rifugio-firenze": {
+      "fp": "549:46.5648,11.7364;46.5877,11.7563;46.6004,11.7257",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 3.7
+        }
+      ]
+    },
+    "valgardena-troi-da-la-tambres": {
+      "fp": "157:46.5831,11.6876;46.5810,11.6672;46.5831,11.6876",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 2.7,
+          "to": 3.3
+        }
+      ]
+    },
+    "valgardena-uciei-de-freeines": {
+      "fp": "395:46.5852,11.7453;46.5710,11.7302;46.5648,11.7367",
+      "stretches": [
+        {
+          "from": 4.6,
+          "to": 5.1
+        }
+      ]
+    },
+    "valgardena-val-danna-percorso-kneipp": {
+      "fp": "100:46.5766,11.6750;46.5781,11.6800;46.5802,11.6866",
+      "stretches": [
+        {
+          "from": 0.9,
+          "to": 1.1
+        }
+      ]
+    },
+    "valle-gesso-colletto-della-lausa": {
+      "fp": "778:44.2399,7.4013;44.2480,7.4069;44.2439,7.3995",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "valle-maira-sentiero-dei-ciclamini": {
+      "fp": "730:44.4999,7.1782;44.5031,7.1865;44.4999,7.1782",
+      "stretches": [
+        {
+          "from": 1.2,
+          "to": 1.6
+        },
+        {
+          "from": 7.8,
+          "to": 8.1
+        }
+      ]
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "fp": "384:44.2848,7.6827;44.2695,7.6833;44.2844,7.6824",
+      "stretches": [
+        {
+          "from": 5.1,
+          "to": 6.7
+        }
+      ]
+    },
+    "valley-view": {
+      "fp": "599:46.6422,11.6802;46.6488,11.7148;46.6422,11.6802",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 0.8,
+          "to": 1.3
+        },
+        {
+          "from": 2,
+          "to": 2.4
+        },
+        {
+          "from": 3,
+          "to": 3.2
+        },
+        {
+          "from": 6.1,
+          "to": 6.5
+        }
+      ]
+    },
+    "valposchiavo-alp-grum-cavaglia-via-palu": {
+      "fp": "232:46.3745,10.0310;46.3694,10.0291;46.3644,10.0439",
+      "stretches": [
+        {
+          "from": 2.4,
+          "to": 3.1
+        }
+      ]
+    },
+    "valposchiavo-alp-grum-cavaglia-via-stablini": {
+      "fp": "256:46.3745,10.0311;46.3742,10.0395;46.3641,10.0437",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 3
+        }
+      ]
+    },
+    "valposchiavo-lake-tour": {
+      "fp": "393:46.2910,10.0783;46.2738,10.1011;46.2910,10.0783",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "valsangone-selvaggio-bagagera": {
+      "fp": "464:45.0555,7.3182;45.0721,7.3212;45.0555,7.3182",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 7.8,
+          "to": 9
+        }
+      ]
+    },
+    "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": {
+      "fp": "500:45.9084,8.0496;45.9134,8.0337;45.9088,8.0501",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1
+        }
+      ]
+    },
+    "valsesia-cervatto-madonna-del-balmone": {
+      "fp": "355:45.8830,8.1621;45.8780,8.1464;45.8815,8.1321",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        }
+      ]
+    },
+    "valsesia-gta-tappa-21-campello-monti-rimella": {
+      "fp": "817:45.9358,8.2367;45.9188,8.2196;45.9080,8.1828",
+      "stretches": [
+        {
+          "from": 6.9,
+          "to": 7.4
+        },
+        {
+          "from": 8,
+          "to": 8.7
+        }
+      ]
+    },
+    "valsugana-riserva-fontanazzo-selva": {
+      "fp": "93:46.0114,11.6072;46.0155,11.6061;46.0116,11.6069",
+      "stretches": [
+        {
+          "from": 1.3,
+          "to": 1.9
+        }
+      ]
+    },
+    "valsugana-vezzena-anello-verle": {
+      "fp": "342:45.9575,11.3277;45.9711,11.3238;45.9575,11.3277",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.1
+        },
+        {
+          "from": 5.1,
+          "to": 5.4
+        }
+      ]
+    },
+    "valsusa-bruzolo-anello-chiotetti": {
+      "fp": "754:45.1454,7.1975;45.1556,7.2055;45.1454,7.1975",
+      "stretches": [
+        {
+          "from": 0.3,
+          "to": 1
+        },
+        {
+          "from": 2.2,
+          "to": 2.6
+        },
+        {
+          "from": 4.7,
+          "to": 5.2
+        },
+        {
+          "from": 6,
+          "to": 6.6
+        }
+      ]
+    },
+    "valsusa-chianocco-orrido-chouque": {
+      "fp": "970:45.1482,7.1691;45.1609,7.1757;45.1482,7.1691",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 4.9,
+          "to": 6.5
+        },
+        {
+          "from": 7,
+          "to": 7.3
+        }
+      ]
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "fp": "735:45.1361,7.2915;45.1430,7.3194;45.1361,7.2915",
+      "stretches": [
+        {
+          "from": 2.5,
+          "to": 2.7
+        },
+        {
+          "from": 5.8,
+          "to": 6
+        }
+      ]
+    },
+    "valsusa-foresto-sentiero-ginepri": {
+      "fp": "536:45.1411,7.1162;45.1444,7.0995;45.1411,7.1162",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 3.7,
+          "to": 4.4
+        }
+      ]
+    },
+    "valsusa-giaglione-forte-santa-chiara": {
+      "fp": "765:45.1441,7.0130;45.1501,6.9858;45.1441,7.0130",
+      "stretches": [
+        {
+          "from": 0.4,
+          "to": 0.7
+        },
+        {
+          "from": 7.1,
+          "to": 7.4
+        }
+      ]
+    },
+    "valsusa-giaglione-vigne-mandorli": {
+      "fp": "512:45.1409,7.0125;45.1378,7.0150;45.1409,7.0125",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 2.2,
+          "to": 3.2
+        },
+        {
+          "from": 5.1,
+          "to": 5.5
+        }
+      ]
+    },
+    "valsusa-mattie-alpe-toglie": {
+      "fp": "652:45.1146,7.1135;45.0909,7.1154;45.1144,7.1133",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 3.2,
+          "to": 5.4
+        },
+        {
+          "from": 8,
+          "to": 8.6
+        }
+      ]
+    },
+    "valsusa-mompantero-sentier8": {
+      "fp": "618:45.1485,7.0353;45.1540,7.0436;45.1485,7.0353",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.7
+        },
+        {
+          "from": 3.6,
+          "to": 3.9
+        }
+      ]
+    },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "fp": "673:45.0992,7.3558;45.0973,7.3430;45.0992,7.3558",
+      "stretches": [
+        {
+          "from": 1.9,
+          "to": 2.2
+        },
+        {
+          "from": 2.8,
+          "to": 3.3
+        },
+        {
+          "from": 4,
+          "to": 4.2
+        }
+      ]
+    },
+    "valsusa-venaus-sentiero-gufi-basso": {
+      "fp": "645:45.1513,7.0160;45.1630,7.0042;45.1513,7.0160",
+      "stretches": [
+        {
+          "from": 0.9,
+          "to": 1.3
+        },
+        {
+          "from": 4.7,
+          "to": 5.2
+        }
+      ]
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "fp": "274:45.1183,7.3809;45.1130,7.3725;45.1183,7.3809",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        }
+      ]
+    },
+    "valtellina-troi-da-li-tea": {
+      "fp": "521:46.5031,10.1180;46.5540,10.1246;46.5031,10.1180",
+      "stretches": [
+        {
+          "from": 6.8,
+          "to": 7.1
+        }
+      ]
+    },
+    "veneto-anello-del-muccion": {
+      "fp": "276:45.6620,11.3164;45.6744,11.3208;45.6620,11.3164",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 1.5
+        },
+        {
+          "from": 2.4,
+          "to": 2.8
+        },
+        {
+          "from": 3.5,
+          "to": 3.9
+        },
+        {
+          "from": 5.2,
+          "to": 5.6
+        }
+      ]
+    },
+    "veneto-sentiero-dei-roccoli": {
+      "fp": "230:45.6705,11.3262;45.6620,11.3306;45.6704,11.3261",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 2.6,
+          "to": 2.8
+        }
+      ]
+    },
+    "veneto-sentiero-forte-enna": {
+      "fp": "620:45.7370,11.2834;45.7403,11.2965;45.7370,11.2829",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 8.7,
+          "to": 9.4
+        }
+      ]
+    },
+    "vermenagna-bric-berciassa": {
+      "fp": "555:44.3125,7.4958;44.3154,7.5179;44.3123,7.4959",
+      "stretches": [
+        {
+          "from": 6.5,
+          "to": 7.8
+        }
+      ]
+    },
+    "viamala-lueschersee-glaspass": {
+      "fp": "368:46.6918,9.3595;46.6792,9.3471;46.6918,9.3595",
+      "stretches": [
+        {
+          "from": 3.2,
+          "to": 4.2
+        }
+      ]
+    },
+    "villach-hundsmarhof": {
+      "fp": "303:46.6152,13.7478;46.6045,13.7668;46.6152,13.7478",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 5.1,
+          "to": 5.3
+        }
+      ]
+    },
+    "villnoess-ranui-zannes": {
+      "fp": "201:46.6338,11.7289;46.6343,11.7500;46.6358,11.7657",
+      "stretches": [
+        {
+          "from": 3.1,
+          "to": 3.4
+        }
+      ]
+    },
+    "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles": {
+      "fp": "954:46.7348,10.4356;46.6964,10.5116;46.6908,10.5444",
+      "stretches": [
+        {
+          "from": 12.2,
+          "to": 13
+        },
+        {
+          "from": 16.6,
+          "to": 16.9
+        }
+      ]
+    },
+    "vinschgau-escursione-al-lago-bergsee-da-burgusio": {
+      "fp": "153:46.7111,10.5283;46.7152,10.5272;46.7111,10.5283",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 2,
+          "to": 2.3
+        }
+      ]
+    },
+    "vinschgau-piani-di-annenberg": {
+      "fp": "370:46.6212,10.8667;46.6252,10.8428;46.6212,10.8667",
+      "stretches": [
+        {
+          "from": 4,
+          "to": 4.7
+        }
+      ]
+    },
+    "vinschgau-sentiero-della-roggia-kastanienwaal": {
+      "fp": "106:46.6287,10.7750;46.6316,10.7776;46.6287,10.7750",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 1,
+          "to": 2.1
+        }
+      ]
+    },
+    "vinschgau-sentiero-della-roggia-latschanderwaal-4954": {
+      "fp": "194:46.6177,10.8593;46.6235,10.8707;46.6284,10.9014",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 0.6,
+          "to": 0.9
+        },
+        {
+          "from": 5.2,
+          "to": 5.6
+        }
+      ]
+    },
+    "vinschgau-sentiero-della-roggia-leitenwaal-e-berkwaal": {
+      "fp": "391:46.6639,10.5855;46.6760,10.6048;46.6639,10.5855",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.5
+        },
+        {
+          "from": 6.1,
+          "to": 6.6
+        }
+      ]
+    },
+    "vinschgau-sentiero-della-roggia-schnalswaal": {
+      "fp": "306:46.6284,10.9014;46.6436,10.9377;46.6506,10.9695",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        }
+      ]
+    },
+    "vinschgau-sentiero-della-roggia-stabnerwaal": {
+      "fp": "304:46.6452,10.9655;46.6456,10.9514;46.6350,10.9396",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.3
+        },
+        {
+          "from": 3.2,
+          "to": 4.9
+        }
+      ]
+    },
+    "weissensee-nordic-5-genoesns-bruendl": {
+      "fp": "184:46.7143,13.2942;46.7092,13.2836;46.7143,13.2942",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 3,
+          "to": 3.5
+        }
+      ]
+    },
+    "weissensee-nordic-6-rothns-bichl": {
+      "fp": "282:46.7142,13.2943;46.7126,13.2753;46.7142,13.2943",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 5.4,
+          "to": 5.9
+        }
+      ]
+    },
+    "weissensee-nordic-7-franz-josephs-hoehe": {
+      "fp": "413:46.7129,13.2948;46.7140,13.2561;46.7129,13.2948",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "from": 8.7,
+          "to": 8.9
+        }
+      ]
+    },
+    "weissensee-ortsee-ronacherfels": {
+      "fp": "328:46.7151,13.3227;46.7040,13.3821;46.6996,13.4092",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.6
+        },
+        {
+          "from": 8.1,
+          "to": 8.5
+        }
+      ]
+    },
+    "weissensee-slow-trail": {
+      "fp": "257:46.7097,13.3445;46.7047,13.3904;46.6997,13.4092",
+      "stretches": [
+        {
+          "from": 6.3,
+          "to": 6.6
+        }
+      ]
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "fp": "435:46.4077,11.5915;46.4301,11.5558;46.4077,11.5915",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.8,
+          "to": 1.2
+        },
+        {
+          "from": 2.5,
+          "to": 3.1
+        },
+        {
+          "from": 7.7,
+          "to": 8.3
+        },
+        {
+          "from": 9.6,
+          "to": 10
+        },
+        {
+          "from": 10.5,
+          "to": 10.8
+        }
+      ]
+    },
+    "winter-kreuth-schwarzentenn": {
+      "fp": "613:47.6224,11.7133;47.6462,11.6844;47.6224,11.7133",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 7.6,
+          "to": 7.8
+        }
+      ]
+    },
+    "winter-pozza-canto-acqua": {
+      "fp": "138:46.4303,11.6860;46.4355,11.6948;46.4303,11.6862",
+      "stretches": [
+        {
+          "from": 2.7,
+          "to": 3.1
+        }
+      ]
+    },
+    "winter-steinegg-osservatorio": {
+      "fp": "221:46.4596,11.4805;46.4531,11.4623;46.4596,11.4805",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 4.5
+        }
+      ]
+    },
+    "winter-voels-voelser-weiher": {
+      "fp": "452:46.5186,11.5043;46.5337,11.5231;46.5186,11.5043",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "from": 0.7,
+          "to": 1.3
+        },
+        {
+          "from": 3.1,
+          "to": 4.2
+        },
+        {
+          "from": 5.4,
+          "to": 6.5
+        }
+      ]
+    },
+    "zoldo-bosco-secolare": {
+      "fp": "290:46.3511,12.1728;46.3564,12.1484;46.3511,12.1730",
+      "stretches": [
+        {
+          "from": 0,
+          "to": 0.2
+        },
+        {
+          "from": 2.1,
+          "to": 2.5
+        },
+        {
+          "from": 4.3,
+          "to": 4.6
+        }
+      ]
+    }
+  }
+}

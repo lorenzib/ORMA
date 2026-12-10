@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-sattele-runde-ochsengarten",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 342,
+    "highestPointM": 2025,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 47.231474,
+    "lng": 10.928076,
+    "label": "The Sattele car park above Ochsengarten"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path (T2): sure-footedness needed, keep your dog close.",
+    "Cows and horses graze the Feldringer Böden in summer: keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away.",
+    "Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm": "Il giro del Sattele sopra Ochsengarten, per Marlstein e la Feldringalm",
+    "The Sattele car park above Ochsengarten": "Il parcheggio del Sattele sopra Ochsengarten",
+    "About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path (T2): sure-footedness needed, keep your dog close.": "Circa 2 km della salita alla croce Grünwasl e della traversata delle Feldringer Böden sono un sentiero di montagna (T2): serve passo sicuro, tieni il cane vicino.",
+    "Cows and horses graze the Feldringer Böden in summer: keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away.": "D’estate mucche e cavalli pascolano sulle Feldringer Böden: tieni il cane al guinzaglio corto e lascia spazio alla mandria; se il bestiame minaccia, lascia andare il cane e allontanati.",
+    "Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies.": "Tieni il cane fuori dalle torbiere e dai laghetti delle Feldringer Böden: ci vivono tritoni alpini e libellule."
+  }
+}
