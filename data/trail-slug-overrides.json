@@ -3793,6 +3793,306 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "aosta-la-palud-rifugio-pavillon": {
+      "name": "Rifugio Pavillon from La Palud",
+      "slug": "rifugio-pavillon-from-la-palud",
+      "gloss": "waymarked path 20 from La Palud up across open slopes and pastures past Chapy to Rifugio Pavillon, and back the same way"
+    },
+    "piedmont-grange-mouchecuite-madonna-degli-angeli": {
+      "name": "Madonna degli Angeli from Grange Mouchecuite",
+      "slug": "madonna-degli-angeli-from-grange-mouchecuite",
+      "gloss": "waymarked path 726 from Grange Mouchecuite up across open slopes and pastures past Lago di Rochemolles, Grangia Picreaux and Grangia Adret to Madonna degli Angeli, and back the same way"
+    },
+    "aosta-tirivel-costablinaz-desot": {
+      "name": "Costablinaz Desot from Tirivel",
+      "slug": "costablinaz-desot-from-tirivel",
+      "gloss": "waymarked path 9B from Tirivel up through the woods past Genevrey to Costablinaz Desot, and back the same way"
+    },
+    "aosta-mongnod-col-de-saint-pantaleon": {
+      "name": "Col de Saint-Pantaléon from Mongnod",
+      "slug": "col-de-saint-pantaleon-from-mongnod",
+      "gloss": "waymarked path 13 from Mongnod along through woods and clearings past Fontin and Cappella di Saint-Pantaléon to Col de Saint-Pantaléon, and back the same way"
+    },
+    "aosta-montroz-colonna": {
+      "name": "Colonna from Montroz",
+      "slug": "colonna-from-montroz",
+      "gloss": "waymarked path 9 from Montroz up across open slopes and pastures past Cappella di Montroz and Costa del Pino to Colonna, and back the same way"
+    },
+    "aosta-le-cornu-boussolaz": {
+      "name": "Boussolaz from Le Cornu",
+      "slug": "boussolaz-from-le-cornu",
+      "gloss": "waymarked path 16 from Le Cornu up through the woods to Boussolaz, and back the same way"
+    },
+    "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
+      "name": "Santuario de Notre Dame de Bon Secours from Mandrou",
+      "slug": "santuario-de-notre-dame-de-bon-secours-from-mandrou",
+      "gloss": "waymarked path 5 from Mandrou along through woods and clearings to Santuario de Notre Dame de Bon Secours, and back the same way"
+    },
+    "piedmont-ponte-terribile-cima-del-bosco": {
+      "name": "Cima del Bosco from Ponte Terribile",
+      "slug": "cima-del-bosco-from-ponte-terribile",
+      "gloss": "waymarked path 622 from Ponte Terribile up through the woods to Cima del Bosco, and back the same way"
+    },
+    "piedmont-villaggio-primavera-rifugio-becchi-rossi": {
+      "name": "Rifugio Becchi Rossi from Villaggio Primavera",
+      "slug": "rifugio-becchi-rossi-from-villaggio-primavera",
+      "gloss": "waymarked path P65 from Villaggio Primavera up across open slopes and pastures past Chiesa Parrocchiale di San Giacomo to Rifugio Becchi Rossi, and back the same way"
+    },
+    "piedmont-indiritti-lago-d-envie": {
+      "name": "Lago d'Envie from Indiritti",
+      "slug": "lago-d-envie-from-indiritti",
+      "gloss": "waymarked path 226 from Indiritti up through woods and clearings to Lago d'Envie, and back the same way"
+    },
+    "aosta-gerbore-lago-di-joux": {
+      "name": "Lago di Joux from Gerbore",
+      "slug": "lago-di-joux-from-gerbore",
+      "gloss": "waymarked path 17 from Gerbore up through the woods past Letanaz Desot and Barmaveraz to Lago di Joux, and back the same way"
+    },
+    "piedmont-alpe-paione-passo-di-variola": {
+      "name": "Passo di Variola from Alpe Paione",
+      "slug": "passo-di-variola-from-alpe-paione",
+      "gloss": "waymarked path D99 from Alpe Paione up across open slopes and pastures past Casariola, Alpe Dorca, Alpe Variola di sotto and Alpe Variola to Passo di Variola, and back the same way"
+    },
+    "piedmont-borgata-grangiasse-rifugio-meira-garneri": {
+      "name": "Rifugio Meira Garneri from Borgata Grangiasse",
+      "slug": "rifugio-meira-garneri-from-borgata-grangiasse",
+      "gloss": "waymarked path U37A from Borgata Grangiasse up across open slopes and pastures past Meire di Fiour to Rifugio Meira Garneri, and back the same way"
+    },
+    "aosta-saint-oyen-plan-puitz": {
+      "name": "Plan Puitz from Saint-Oyen",
+      "slug": "plan-puitz-from-saint-oyen",
+      "gloss": "waymarked path 14 from Saint-Oyen up through the woods past Morguénaz, Alpe Barasson and Barasson to Plan Puitz, and back the same way"
+    },
+    "piedmont-serre-shafaou-cappella-di-san-clemente": {
+      "name": "Cappella di San Clemente from Serre Shafaou",
+      "slug": "cappella-di-san-clemente-from-serre-shafaou",
+      "gloss": "waymarked path 804A from Serre Shafaou down through the woods past Grange Soullier and Combes to Cappella di San Clemente, and back the same way"
+    },
+    "aosta-fossaz-cerlogne": {
+      "name": "Cerlogne from Fossaz",
+      "slug": "cerlogne-from-fossaz",
+      "gloss": "waymarked path 26 from Fossaz up through woods and clearings to Cerlogne, and back the same way"
+    },
+    "piedmont-parou-colletto-pourachet": {
+      "name": "Colletto Pourachet from Paròu",
+      "slug": "colletto-pourachet-from-parou",
+      "gloss": "waymarked path 713 from Paròu up through the woods to Colletto Pourachet, and back the same way"
+    },
+    "piedmont-jouvenceaux-tachier": {
+      "name": "Tachier from Jouvenceaux",
+      "slug": "tachier-from-jouvenceaux",
+      "gloss": "waymarked path 734 from Jouvenceaux up through the woods past Cappella di Sant'Antonio abate and Malafosse Alta to Tachier, and back the same way"
+    },
+    "aosta-gimillan-tsavanis": {
+      "name": "Tsavanis from Gimillan",
+      "slug": "tsavanis-from-gimillan",
+      "gloss": "waymarked path 3A from Gimillan along through the woods to Tsavanis, and back the same way"
+    },
+    "piedmont-thures-cima-del-bosco": {
+      "name": "Cima del Bosco from Thures",
+      "slug": "cima-del-bosco-from-thures",
+      "gloss": "waymarked path 621 from Thures up through woods and clearings past Croce Chalvet and Bivacco Mario Perona to Cima del Bosco, and back the same way"
+    },
+    "aosta-le-moulin-cortinaz-superiore": {
+      "name": "Cortinaz Superiore from Le Moulin",
+      "slug": "cortinaz-superiore-from-le-moulin",
+      "gloss": "waymarked path 2 from Le Moulin up across open slopes and pastures past Le Mont-Perron, Cappella Mont-Mené and Le Mont-Mené to Cortinaz Superiore, and back the same way"
+    },
+    "piedmont-bar-cenisio-grangia-d-arpon": {
+      "name": "Grangia d'Arpon from Bar Cenisio",
+      "slug": "grangia-d-arpon-from-bar-cenisio",
+      "gloss": "waymarked path 591 from Bar Cenisio up through woods and clearings past Madonna della Neve and Fondo Bar to Grangia d'Arpon, and back the same way"
+    },
+    "aosta-rognettaz-desot-chapelle-de-saint-grat": {
+      "name": "Chapelle de Saint-Grat from Rognettaz Désot",
+      "slug": "chapelle-de-saint-grat-from-rognettaz-desot",
+      "gloss": "waymarked path 14 from Rognettaz Désot up across open slopes and pastures past Grandalpe and Revera Bassa to Chapelle de Saint-Grat, and back the same way"
+    },
+    "aosta-villair-chateau": {
+      "name": "Château from Villair",
+      "slug": "chateau-from-villair",
+      "gloss": "waymarked path 5A from Villair up across open slopes and pastures to Château, and back the same way"
+    },
+    "aosta-obro-dejelo-rifugio-del-lys": {
+      "name": "Rifugio del Lys from Obrò Dejelò",
+      "slug": "rifugio-del-lys-from-obro-dejelo",
+      "gloss": "waymarked path 7A from Obrò Dejelò up through woods and clearings past Trollecke and Gabiet to Rifugio del Lys, and back the same way"
+    },
+    "aosta-champlong-dessous-proraye": {
+      "name": "Prorayé from Champlong Dessous",
+      "slug": "proraye-from-champlong-dessous",
+      "gloss": "waymarked path 1A from Champlong Dessous up through the woods to Prorayé, and back the same way"
+    },
+    "aosta-la-barmaz-santuario-di-clavalite": {
+      "name": "Santuario di Clavalité from La Barmaz",
+      "slug": "santuario-di-clavalite-from-la-barmaz",
+      "gloss": "waymarked path 31 from La Barmaz up across open slopes and pastures past Cheneil and Colle di Fontana Fredda to Santuario di Clavalité, and back the same way"
+    },
+    "aosta-etroubles-ru-cerisey": {
+      "name": "Ru Cerisey from Étroubles",
+      "slug": "ru-cerisey-from-etroubles",
+      "gloss": "waymarked path 6C from Étroubles along through woods and clearings to Ru Cerisey, and back the same way"
+    },
+    "aosta-ayez-genevrey": {
+      "name": "Genevrey from Ayez",
+      "slug": "genevrey-from-ayez",
+      "gloss": "waymarked path 25A from Ayez up through woods and clearings past Le Martinet and Dayllon to Genevrey, and back the same way"
+    },
+    "aosta-bachod-dessus-rumiod": {
+      "name": "Rumiod from Bachod Dessus",
+      "slug": "rumiod-from-bachod-dessus",
+      "gloss": "waymarked path 12B from Bachod Dessus up through woods and clearings past Bressan, Chantel Dessous and Chantel Dessus to Rumiod, and back the same way"
+    },
+    "piedmont-piano-dei-morti-grangia-d-etiache": {
+      "name": "Grangia d'Etiache from Piano dei Morti",
+      "slug": "grangia-d-etiache-from-piano-dei-morti",
+      "gloss": "waymarked path 727A from Piano dei Morti along across open slopes and pastures to Grangia d'Etiache, and back the same way"
+    },
+    "aosta-buillet-colle-della-croce": {
+      "name": "Colle della Croce from Buillet",
+      "slug": "colle-della-croce-from-buillet",
+      "gloss": "waymarked path 16 from Buillet up through the woods past Plan de Buillet to Colle della Croce, and back the same way"
+    },
+    "aosta-thoules-plan-puitz": {
+      "name": "Plan Puitz from Thoules",
+      "slug": "plan-puitz-from-thoules",
+      "gloss": "waymarked path 13D from Thoules up through the woods to Plan Puitz, and back the same way"
+    },
+    "aosta-epinel-cappella-di-saint-pantaleon": {
+      "name": "Cappella di Saint Pantaleon from Epinel",
+      "slug": "cappella-di-saint-pantaleon-from-epinel",
+      "gloss": "waymarked path 23 from Epinel up through woods and clearings to Cappella di Saint Pantaleon, and back the same way"
+    },
+    "aosta-triatel-oratorio-di-gilliarey": {
+      "name": "Oratorio di Gilliarey from Triatel",
+      "slug": "oratorio-di-gilliarey-from-triatel",
+      "gloss": "waymarked path 7 from Triatel up across open slopes and pastures past Étirol, Chanchevellaz and Belvedere sul Cervino e fondo valle to Oratorio di Gilliarey, and back the same way"
+    },
+    "aosta-barmasc-col-pillonet": {
+      "name": "Col Pillonet from Barmasc",
+      "slug": "col-pillonet-from-barmasc",
+      "gloss": "waymarked path 2A from Barmasc up across open slopes and pastures past Alpe Corneuil to Col Pillonet, and back the same way"
+    },
+    "piedmont-giasset-colle-battaglia": {
+      "name": "Colle Battaglia from Giasset",
+      "slug": "colle-battaglia-from-giasset",
+      "gloss": "waymarked path 221A from Giasset up across open slopes and pastures to Colle Battaglia, and back the same way"
+    },
+    "aosta-faucille-san-grato": {
+      "name": "San Grato from Faucille",
+      "slug": "san-grato-from-faucille",
+      "gloss": "waymarked path 10 from Faucille up through the woods to San Grato, and back the same way"
+    },
+    "piedmont-pian-della-regina-gias-del-piz": {
+      "name": "Gias del Piz from Pian della Regina",
+      "slug": "gias-del-piz-from-pian-della-regina",
+      "gloss": "waymarked path P48 from Pian della Regina up across open slopes and pastures past Bastionata to Gias del Piz, and back the same way"
+    },
+    "aosta-le-creton-nostra-signora-d-oropa": {
+      "name": "Nostra Signora d'Oropa from Le Créton",
+      "slug": "nostra-signora-d-oropa-from-le-creton",
+      "gloss": "waymarked path 19A from Le Créton up across open slopes and pastures past Pallais-Dessous and Prailles-Dessus to Nostra Signora d'Oropa, and back the same way"
+    },
+    "aosta-le-loz-manda-desot": {
+      "name": "Manda Desot from Le Loz",
+      "slug": "manda-desot-from-le-loz",
+      "gloss": "waymarked path 22 from Le Loz up across open slopes and pastures past Lago di Loz to Manda Desot, and back the same way"
+    },
+    "aosta-issologne-arlod": {
+      "name": "Arlod from Issologne",
+      "slug": "arlod-from-issologne",
+      "gloss": "waymarked path 4 from Issologne up across open slopes and pastures past Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy and Clémensod to Arlod, and back the same way"
+    },
+    "aosta-champoluc-san-grato": {
+      "name": "San Grato from Champoluc",
+      "slug": "san-grato-from-champoluc",
+      "gloss": "waymarked path 14D from Champoluc up through the woods past Chiesa di Sant'Anna (chiesa nuova), Cascata di Mascognaz and Caleuc to San Grato, and back the same way"
+    },
+    "aosta-la-servaz-valtournenche": {
+      "name": "Valtournenche from La Servaz",
+      "slug": "valtournenche-from-la-servaz",
+      "gloss": "waymarked path 33 from La Servaz along across open slopes and pastures past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche, and back the same way"
+    },
+    "piedmont-borgata-superiore-grance-chiot": {
+      "name": "Grance Chiot from Borgata Superiore",
+      "slug": "grance-chiot-from-borgata-superiore",
+      "gloss": "waymarked path S42 from Borgata Superiore up across open slopes and pastures past Chiesa di San Giorgio e San Massimo and Colle Intersile sud m.2077 to Grance Chiot, and back the same way"
+    },
+    "aosta-plan-de-la-glaea-gouffre-des-busserailles": {
+      "name": "Gouffre-des-Busserailles from Plan de la Glaea",
+      "slug": "gouffre-des-busserailles-from-plan-de-la-glaea",
+      "gloss": "waymarked path 24 from Plan de la Glaea up across open slopes and pastures to Gouffre-des-Busserailles, and back the same way"
+    },
+    "aosta-soudara-prima-cascata-del-rutor": {
+      "name": "Prima Cascata del Rutor from Soudara",
+      "slug": "prima-cascata-del-rutor-from-soudara",
+      "gloss": "waymarked path 19 from Soudara up through the woods past Seconda Cascata del Rutor to Prima Cascata del Rutor, and back the same way"
+    },
+    "piedmont-colle-bicocca-fonte-nera": {
+      "name": "Fonte Nera from Colle Bicocca",
+      "slug": "fonte-nera-from-colle-bicocca",
+      "gloss": "waymarked path T06 from Colle Bicocca up across open slopes and pastures past Colle della Bicocca and Bivacco Elio Bonfante alle Camoscere to Fonte Nera, and back the same way"
+    },
+    "aosta-les-mondanges-col-de-cussunaz": {
+      "name": "Col de Cussunaz from Les Mondanges",
+      "slug": "col-de-cussunaz-from-les-mondanges",
+      "gloss": "waymarked path 8 from Les Mondanges up across open slopes and pastures past Cappella di Saint Joseph, Benevy and Le Bois to Col de Cussunaz, and back the same way"
+    },
+    "piedmont-chiappera-colle-greguri": {
+      "name": "Colle Greguri from Chiappera",
+      "slug": "colle-greguri-from-chiappera",
+      "gloss": "CAI path T12 from Chiappera up across open slopes and pastures past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri, and back the same way"
+    },
+    "aosta-praz-becca-d-aver": {
+      "name": "Becca d'Aver from Praz",
+      "slug": "becca-d-aver-from-praz",
+      "gloss": "waymarked path 16 from Praz up through the woods to Becca d'Aver, and back the same way"
+    },
+    "piedmont-genzana-colletto-della-battagliola": {
+      "name": "Colletto della Battagliola from Genzana",
+      "slug": "colletto-della-battagliola-from-genzana",
+      "gloss": "waymarked path U54 from Genzana up through the woods past Cappella dei Santi Rocco e Sebastiano and Forest to Colletto della Battagliola, and back the same way"
+    },
+    "aosta-petosan-colle-della-croce": {
+      "name": "Colle della Croce from Petosan",
+      "slug": "colle-della-croce-from-petosan",
+      "gloss": "waymarked path 2A from Petosan up through woods and clearings to Colle della Croce, and back the same way"
+    },
+    "aosta-plante-verconey-dessus": {
+      "name": "Verconey-Dessus from Planté",
+      "slug": "verconey-dessus-from-plante",
+      "gloss": "waymarked path 5 from Planté up across open slopes and pastures past Verconey-Dessous to Verconey-Dessus, and back the same way"
+    },
+    "piedmont-localita-resga-alpe-colmetto": {
+      "name": "Alpe Colmetto from Località Resga",
+      "slug": "alpe-colmetto-from-localita-resga",
+      "gloss": "waymarked path 111A from Località Resga up through the woods past Alpe Schenaccia to Alpe Colmetto, and back the same way"
+    },
+    "aosta-moulin-granges": {
+      "name": "Granges from Moulin",
+      "slug": "granges-from-moulin",
+      "gloss": "waymarked path 1 from Moulin along through the woods to Granges, and back the same way"
+    },
+    "piedmont-soucheres-basses-faussimagna": {
+      "name": "Faussimagna from Soucheres Basses",
+      "slug": "faussimagna-from-soucheres-basses",
+      "gloss": "waymarked path 378B from Soucheres Basses up across open slopes and pastures to Faussimagna, and back the same way"
+    },
+    "piedmont-grange-ciarviera-col-de-mary-colle-del-maurin": {
+      "name": "Col de Mary / Colle del Maurin from Grange Ciarviera",
+      "slug": "col-de-mary-colle-del-maurin-from-grange-ciarviera",
+      "gloss": "waymarked path T13 from Grange Ciarviera up across open slopes and pastures past Grange Collet to Col de Mary / Colle del Maurin, and back the same way"
+    },
+    "aosta-neyron-rifugio-bertone": {
+      "name": "Rifugio Bertone from Neyron",
+      "slug": "rifugio-bertone-from-neyron",
+      "gloss": "waymarked path 31 from Neyron up through woods and clearings past Lechey Desot and Lechey Damon to Rifugio Bertone, and back the same way"
+    },
+    "piedmont-san-michele-tuffald-alpe-matli": {
+      "name": "Alpe Matli from San Michele / Tuffald",
+      "slug": "alpe-matli-from-san-michele-tuffald",
+      "gloss": "waymarked path G29 from San Michele / Tuffald up through the woods past Chiesa di San Michele to Alpe Matli, and back the same way"
     }
   }
 }
