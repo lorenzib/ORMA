@@ -145,6 +145,8 @@ function collect(slug) {
     const more = String(o.more || '');
     const text = `${o.title_it || ''} ${o.title || ''} ${o.desc || ''} ${more.slice(Math.max(0, more.indexOf('Punto più basso')))}`;
     row.flags = FLAGS.filter(([, pattern]) => pattern.test(text)).map(([name]) => name);
+    const gaps = [...log.matchAll(/no OSM path under the guide for about (\d+) m from km ([\d.]+)/g)];
+    if (gaps.length) row.flags.unshift(`line goes round a gap in the map: ${gaps.map(g => `km ${g[2]} (about ${g[1]} m)`).join(', ')}`);
     const fold = /BOARDFOLD (\{.*\})/.exec(log);
     if (fold) {
       const { spurs, overlap } = JSON.parse(fold[1]);

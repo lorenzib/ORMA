@@ -372,13 +372,26 @@ function matchGuide(graph, guide) {
   strayCosts(graph, guide);
   const samples = densify(guide, SAMPLE_M);
   const waypoints = [];
+  const gaps = [];
   let along = 0;
   for (let i = 0; i < samples.length; i += 1) {
     if (i) along += meters(samples[i - 1], samples[i]);
     const node = nearestNode(graph, samples[i], SNAP_M) ?? snapToWay(graph, samples[i], SNAP_M);
-    if (node === null) return { refused: `no OSM path within ${SNAP_M} m of the guide at km ${(along / 1000).toFixed(2)}` };
+    if (node === null) {
+      // No path under this sample. Until 10 Dec 2026 that refused the walk on the spot, and it was
+      // the builder's biggest refusal (115 of 220 in seven pools), though most gaps were a board line
+      // drawn 60 m off a bend or a short stretch OSM lacks. The sample is now left out and the line
+      // goes round on the paths there are; whether that is still the board's walk is for `judge` to
+      // say, by the same 95% and 10% as before. A guide with more off the paths than `judge` can
+      // ever pass is refused by `judge`, and `main` adds where the gaps are.
+      if (!gaps.length || gaps[gaps.length - 1].last !== i - 1) gaps.push({ km: along / 1000, metres: 0, last: i });
+      const gap = gaps[gaps.length - 1];
+      gap.metres += SAMPLE_M; gap.last = i;
+      continue;
+    }
     if (waypoints[waypoints.length - 1]?.node !== node) waypoints.push({ node, sample: samples[i] });
   }
+  if (waypoints.length < 2) return { refused: `no OSM path within ${SNAP_M} m of the guide at km ${(gaps[0] ? gaps[0].km : 0).toFixed(2)}` };
   // In a village the nearest node to a guide point is often on a side street,
   // and routing out to it and back adds a spur longer than any snap: Canazei's
   // streets added 1.1 km to a 6.3 km walk. A waypoint is not needed when the
@@ -436,7 +449,7 @@ function matchGuide(graph, guide) {
     if (key) surfaces[key] = Math.round(((surfaces[key] || 0) + edge.length / 1000) * 100) / 100;
   }
   for (const key of Object.keys(surfaces)) surfaces[key] = Math.round(surfaces[key] * 10) / 10;
-  return { line, ways: wayOrder, surfaces, meters: lineMeters(line) };
+  return { line, ways: wayOrder, surfaces, meters: lineMeters(line), gaps: gaps.map(gap => ({ km: Math.round(gap.km * 100) / 100, metres: gap.metres })) };
 }
 
 /** Whether a drawn line is the operator's walk, and why not when it is not. */
@@ -571,10 +584,15 @@ async function main(options = {}) {
     return { status: 'refused', reasons: [drawn.refused] };
   }
   const verdict = judge(guide.line, drawn.line, args.km);
+  for (const gap of drawn.gaps || []) say(`[board-line]   no OSM path under the guide for about ${gap.metres} m from km ${gap.km.toFixed(2)}: the line goes round on the paths there are.`);
   const loop = meters(drawn.line[0], drawn.line[drawn.line.length - 1]) <= LOOP_CLOSE_M;
   say(`[board-line] ${args.name}: ${verdict.km.toFixed(2)} km on ${drawn.ways.length} OSM ways, ${loop ? 'a loop' : 'point to point'}; `
     + `published ${args.km} km, ${args.ascent} m up, ${args.time} h.`);
   say(`[board-line]   guide on the line ${Math.round(verdict.guideCovered * 100)}%, line on the guide ${Math.round(verdict.lineCovered * 100)}%.`);
+  if (!verdict.keep && (drawn.gaps || []).length) {
+    const metres = drawn.gaps.reduce((sum, gap) => sum + gap.metres, 0);
+    verdict.reasons.push(`no OSM path within ${SNAP_M} m of the guide for about ${metres} m, first at km ${drawn.gaps[0].km.toFixed(2)}`);
+  }
   if (!verdict.keep) {
     for (const reason of verdict.reasons) say(`[board-line]   refused: ${reason}`);
     say('[board-line] Nothing was changed.');
