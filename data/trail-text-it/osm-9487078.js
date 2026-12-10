@@ -8,13 +8,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The ruins of Hauenstein castle in the forest above Seis": "Le rovine di Castel Hauenstein nel bosco sopra Siusi",
   "Seis am Schlern with the valley below": "Siusi allo Sciliar con la valle sotto",
   "A forest loop on route 3 above Seis am Schlern, past the ruins of Hauenstein and Salegg castles, linked with the poet Oswald von Wolkenstein. Not suitable for pushchairs.": "Un anello nel bosco sul sentiero 3 sopra Siusi allo Sciliar, oltre le rovine dei castelli di Hauenstein e Salegg, legato al poeta Oswald von Wolkenstein. Non adatto ai passeggini.",
-  "Road walk-in": "Accesso su strada",
   "Steps and a stream": "Gradini e un torrente",
-  "No water": "Niente acqua",
   "Places to eat": "Dove mangiare",
-  "The approach from the valley station is on the asphalt Salegg road.": "L’accesso dalla stazione a valle è sulla strada asfaltata di Salegg.",
   "Path and gravel track, with steps and a stream crossing.": "Sentiero e sterrato, con gradini e l’attraversamento di un torrente.",
-  "None mapped on the loop: bring some.": "Nessuna fonte segnata sull’anello: portane.",
   "Santner’s and Restaurant Pizzeria Salegg.": "Santner’s e Restaurant Pizzeria Salegg.",
+  "Road walk-in": "Accesso su strada",
+  "No water": "Niente acqua",
+  "The approach from the valley station is on the asphalt Salegg road.": "L’accesso dalla stazione a valle è sulla strada asfaltata di Salegg.",
+  "None mapped on the loop: bring some.": "Nessuna fonte segnata sull’anello: portane.",
   "The Hauenstein castle ruin above Seis": "Il rudere del castello di Hauenstein sopra Siusi"
 });
