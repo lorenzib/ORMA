@@ -25,12 +25,6 @@
       ],
       "highPoint": 2549
     },
-    "ahrntal-raschtl-waterfall": {
-      "regions": [
-        "IT-32-BZ-10"
-      ],
-      "highPoint": 1406
-    },
     "ahrntal-sentiero-del-conte-cadipietra": {
       "regions": [
         "IT-32-BZ-11"
@@ -298,24 +292,6 @@
       ],
       "highPoint": 1105
     },
-    "auronzo-bersaglio": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1110
-    },
-    "auronzo-costa-davante": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1353
-    },
-    "auronzo-larieto": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1331
-    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"
@@ -328,53 +304,11 @@
       ],
       "highPoint": 990
     },
-    "auronzo-piates": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1045
-    },
-    "auronzo-pospiza": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 931
-    },
-    "auronzo-pre-ciaurin-malon-basso": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1354
-    },
     "auronzo-proazei": {
       "regions": [
         "IT-34-BL-03"
       ],
       "highPoint": 922
-    },
-    "auronzo-rivalonga": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1510
-    },
-    "auronzo-ronce-somazea": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1493
-    },
-    "auronzo-stabin": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1322
-    },
-    "auronzo-tabia-da-rin": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1127
     },
     "auronzo-zamberlan": {
       "regions": [
@@ -557,18 +491,6 @@
         "IT-32-BZ-09"
       ],
       "highPoint": 1852
-    },
-    "brixen-pertinger": {
-      "regions": [
-        "IT-32-BZ-10"
-      ],
-      "highPoint": 1884
-    },
-    "brixen-tschiffernaun": {
-      "regions": [
-        "IT-32-BZ-09"
-      ],
-      "highPoint": 2222
     },
     "cadini": {
       "regions": [
@@ -1005,12 +927,6 @@
       ],
       "highPoint": 1578
     },
-    "eggental-malga-laab-loop": {
-      "regions": [
-        "IT-32-BZ-17"
-      ],
-      "highPoint": 1794
-    },
     "eggental-nova-levante-anello-maso-jocher": {
       "regions": [
         "IT-32-BZ-18",
@@ -1413,30 +1329,11 @@
       ],
       "highPoint": 1665
     },
-    "fvg-bellavista": {
-      "regions": [
-        "IT-36-UD-01"
-      ],
-      "highPoint": 1498
-    },
     "fvg-borgo-stavoli-moggio": {
       "regions": [
         "IT-36-UD-02"
       ],
       "highPoint": 570
-    },
-    "fvg-casavento": {
-      "regions": [
-        "IT-36-PN-01"
-      ],
-      "highPoint": 983
-    },
-    "fvg-col-de-post": {
-      "regions": [
-        "IT-36-PN-01",
-        "IT-36-UD-01"
-      ],
-      "highPoint": 1315
     },
     "fvg-col-dei-piais": {
       "regions": [

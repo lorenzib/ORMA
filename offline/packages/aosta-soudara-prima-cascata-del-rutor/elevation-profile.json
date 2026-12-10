@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-soudara-prima-cascata-del-rutor",
+  "distanceKm": 6.5,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1596
+    },
+    {
+      "km": 0.5,
+      "elev": 1647
+    },
+    {
+      "km": 1,
+      "elev": 1701
+    },
+    {
+      "km": 1.5,
+      "elev": 1771
+    },
+    {
+      "km": 2,
+      "elev": 1792
+    },
+    {
+      "km": 2.5,
+      "elev": 1921
+    },
+    {
+      "km": 2.9,
+      "elev": 1980
+    },
+    {
+      "km": 3.1,
+      "elev": 1996
+    },
+    {
+      "km": 3.4,
+      "elev": 1924
+    },
+    {
+      "km": 3.9,
+      "elev": 1951
+    },
+    {
+      "km": 4.4,
+      "elev": 1826
+    },
+    {
+      "km": 4.9,
+      "elev": 1765
+    },
+    {
+      "km": 5.4,
+      "elev": 1767
+    },
+    {
+      "km": 5.8,
+      "elev": 1659
+    },
+    {
+      "km": 6.3,
+      "elev": 1606
+    },
+    {
+      "km": 6.5,
+      "elev": 1596
+    }
+  ]
+}
