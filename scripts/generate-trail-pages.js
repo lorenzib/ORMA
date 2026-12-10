@@ -454,7 +454,7 @@ function displayStartLabel(t, label) {
   return L('Suggested start from map data, {label}. Check current access before travelling.', { label: tr(plainStartLabel(tr(label))) });
 }
 
-const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany' };
+const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany', apennines: 'Apennines, Italy' };
 const REGION_COUNTRY = { savoy: 'FR', tyrol: 'AT', switzerland: 'CH', bavaria: 'DE' };
 
 // REGION_LABEL in the page's language (the browse index stays English).
@@ -471,6 +471,7 @@ function regionLabelText(region) {
     case 'tyrol': return L('Austrian Alps, Austria');
     case 'switzerland': return L('Switzerland');
     case 'bavaria': return L('Bavarian Alps, Germany');
+    case 'apennines': return L('Apennines, Italy');
     default: return L('Dolomites, Italy');
   }
 }
@@ -1598,11 +1599,11 @@ function updateBrowseIndex(entries) {
   const b = html.indexOf(END);
   if (a === -1 || b === -1) return console.warn('Index markers not found in browse-trails.html, skipping.');
 
-  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [] };
+  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [], apennines: [] };
   for (const e of entries) (byRegion[e.region] || byRegion.dolomites).push(e);
   for (const k of Object.keys(byRegion)) byRegion[k].sort((x, y) => x.name.localeCompare(y.name));
 
-  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria']
+  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines']
     .filter((r) => byRegion[r].length)
     .map(
       (r) =>

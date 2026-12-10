@@ -1185,6 +1185,8 @@ window.ORMA_PHRASES_IT = {
   "Germany": "Germania",
   "Bavarian Alps": "Alpi Bavaresi",
   "Bavarian Alps, Germany": "Alpi Bavaresi, Germania",
+  "Apennines": "Appennini",
+  "Apennines, Italy": "Appennini, Italia",
   "TRAIL TALE": "TRAIL TALE",
   "Take care here.": "Fai attenzione qui.",
   "Tap": "Tocca",
