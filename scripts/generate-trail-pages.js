@@ -38,6 +38,7 @@ const routeGuidanceSources = require('../route-guidance-sources.js');
 const ormaIcons = require('../orma-icons.js');
 // The same season sentences the app shows, from data/trail-seasons.json.
 const seasonWords = require('../trail-season-words.js');
+const alongTheWay = require('../trail-along-the-way.js');
 const readerVoice = require('../trail-reader-voice.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -644,9 +645,20 @@ function directionsSection(t) {
  */
 function aboutHtml(t) {
   if (!t.about) return '';
-  const rows = (t.about.rows || []).map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
-    + `<span><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</span></li>`).join('');
-  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}${rows ? `\n  <ul class="sp-about-rows">${rows}</ul>` : ''}`;
+  const li = row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+    + `<span><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</span></li>`;
+  // Owner's Overview option B (10 Dec 2026): the summary, then the dog lines
+  // in walking order with the km of each stretch (trail-along-the-way.js),
+  // then the route's own rows. Snow and ice lines are in "When to go".
+  const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
+  const placed = dogLines.some(row => row.ranges);
+  const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmWords(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
+  const routeRows = (t.about.rows || []).map(li).join('');
+  const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
+  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
+    + section(placed ? 'For your dog, along the way' : 'Important for your dog', dogRows)
+    + section('Route details', routeRows);
 }
 
 function hasWalkSteps(t) {
@@ -904,7 +916,13 @@ function quietHtml(line, sources) {
 
 function seasonHtml(t) {
   const words = seasonWords.describe(t.season, num);
-  if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) return '';
+  if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) {
+    const rows = (t.about && t.about.when) || [];
+    return rows.length ? `<section class="sp-season" id="season">
+    <h2>${L('When to go')}</h2>
+    ${rows.map((row) => `<p><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</p>`).join('\n    ')}
+  </section>` : '';
+  }
   const notes = seasonWords.MONTH_NAMES.map((_, i) => seasonWords.nowNote(t.season, i + 1));
   const warn = seasonWords.MONTH_NAMES.map((_, i) => (seasonWords.outOfSeason(t.season, i + 1) ? 1 : 0));
   const strip = words.strip.length
@@ -920,6 +938,7 @@ function seasonHtml(t) {
   const winterSun = words.winterSun
     ? `<p>${escapeHtml(L('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>`
     : '';
+  const written = ((t.about && t.about.when) || []).map((row) => `<p><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</p>`).join('\n    ');
   const dog = words.dogSeasons.length
     ? `<h3 class="sp-season-dog">${L('For your dog')}</h3>
     ${words.dogSeasons.map((risk) => `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('\n    ')}`
@@ -931,6 +950,7 @@ function seasonHtml(t) {
     ${strip}
     ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : ''}
     ${lifts}
+    ${written}
     ${winter}
     ${winterSun}
     ${dog}
@@ -1538,7 +1558,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-2"></script>
 </body>
 </html>
 `;

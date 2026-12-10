@@ -9,7 +9,13 @@
     "IT-36",
     "IT-25",
     "IT-21",
-    "IT-23"
+    "IT-23",
+    "AT-02",
+    "AT-05",
+    "AT-06",
+    "AT-08",
+    "DE-BY",
+    "CH"
   ],
   "trails": {
     "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
@@ -174,6 +180,24 @@
         "IT-25-BS-02"
       ],
       "highPoint": 182
+    },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 2511
+    },
+    "anniviers-grimentz-giro-di-roua": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 1633
+    },
+    "anniviers-st-luc-chandolin-sentier-historique": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 1871
     },
     "antholz-mittertaler-hoehenweg-loop": {
       "regions": [
@@ -483,6 +507,25 @@
       ],
       "highPoint": 250
     },
+    "aschau-bankerlweg": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 682
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "regions": [
+        "CH-6121"
+      ],
+      "highPoint": 445
+    },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "regions": [
+        "CH-6114"
+      ],
+      "highPoint": 1105
+    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"
@@ -507,11 +550,78 @@
       ],
       "highPoint": 1279
     },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42",
+        "DE-BY-43"
+      ],
+      "highPoint": 1225
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1506
+    },
     "bedollo-percorso-multisensoriale": {
       "regions": [
         "IT-32-TN-15"
       ],
       "highPoint": 1095
+    },
+    "berg-drautal-17-kraeuter-rundweg": {
+      "regions": [
+        "AT-02-09"
+      ],
+      "highPoint": 748
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "regions": [
+        "CH-1224",
+        "CH-1226",
+        "CH-1227"
+      ],
+      "highPoint": 2018
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "regions": [
+        "CH-1232"
+      ],
+      "highPoint": 1749
+    },
+    "bern-gsteig-chastalet": {
+      "regions": [
+        "CH-1222",
+        "CH-1223"
+      ],
+      "highPoint": 1491
+    },
+    "bern-interlaken-harder-kulm": {
+      "regions": [
+        "CH-1213",
+        "CH-1241"
+      ],
+      "highPoint": 1245
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "regions": [
+        "CH-1231"
+      ],
+      "highPoint": 831
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 890
+    },
+    "bern-zweisimmen-burgenweg": {
+      "regions": [
+        "CH-1228"
+      ],
+      "highPoint": 996
     },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "regions": [
@@ -554,6 +664,12 @@
         "IT-32-TN-10"
       ],
       "highPoint": 897
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "regions": [
+        "CH-6132"
+      ],
+      "highPoint": 449
     },
     "brembana-monte-molinasco-san-pellegrino": {
       "regions": [
@@ -869,6 +985,7 @@
     },
     "como-intelvi-rifugio-prabello": {
       "regions": [
+        "CH-6132",
         "IT-25-CO-01",
         "IT-25-LC-01"
       ],
@@ -935,6 +1052,18 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2039
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "regions": [
+        "CH-1312"
+      ],
+      "highPoint": 1703
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "regions": [
+        "CH-1312"
+      ],
+      "highPoint": 1551
     },
     "dmo-belluno-anello-monte-pezza": {
       "regions": [
@@ -1066,12 +1195,86 @@
       ],
       "highPoint": 845
     },
+    "engadin-around-lake-st-moritz": {
+      "regions": [
+        "CH-7114"
+      ],
+      "highPoint": 1802
+    },
+    "engadin-chapella-val-susauna": {
+      "regions": [
+        "CH-7113"
+      ],
+      "highPoint": 1872
+    },
+    "engadin-corvatsch-hahnensee-st-moritz": {
+      "regions": [
+        "CH-7111",
+        "CH-7114"
+      ],
+      "highPoint": 2695
+    },
+    "engadin-corvatsch-murtel-fuorcla-surlej": {
+      "regions": [
+        "CH-7111"
+      ],
+      "highPoint": 2737
+    },
+    "engadin-diavolezza-sass-queder": {
+      "regions": [
+        "CH-7112"
+      ],
+      "highPoint": 3033
+    },
+    "engadin-eulalia-and-gian-plaiv": {
+      "regions": [
+        "CH-7113"
+      ],
+      "highPoint": 1926
+    },
+    "engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej": {
+      "regions": [
+        "CH-7111"
+      ],
+      "highPoint": 2691
+    },
+    "engadin-morteratsch-glacier-route": {
+      "regions": [
+        "CH-7112"
+      ],
+      "highPoint": 2030
+    },
+    "engadin-nature-trail-la-senda-samedan-smartrail": {
+      "regions": [
+        "CH-7114"
+      ],
+      "highPoint": 1983
+    },
+    "engadin-sils-chaste-peninsula-sils": {
+      "regions": [
+        "CH-7111"
+      ],
+      "highPoint": 1829
+    },
+    "engadin-surlej-waterfall-lake-silvaplana-surlej": {
+      "regions": [
+        "CH-7111",
+        "CH-7114"
+      ],
+      "highPoint": 1922
+    },
     "erterle-malga-masi-fravort": {
       "regions": [
         "IT-32-TN-08",
         "IT-32-TN-21"
       ],
       "highPoint": 1981
+    },
+    "faak-burgarena-finkenstein": {
+      "regions": [
+        "AT-02-17"
+      ],
+      "highPoint": 776
     },
     "fassa-alpe-di-fuciade": {
       "regions": [
@@ -1453,12 +1656,16 @@
     },
     "gailtal-almkaese-sonnenalpe": {
       "regions": [
+        "AT-02-15",
+        "AT-02-15-02",
         "IT-36-UD-03"
       ],
       "highPoint": 1713
     },
     "gailtal-auernig-hoehenweg": {
       "regions": [
+        "AT-02-15",
+        "AT-02-15-02",
         "IT-36-UD-03"
       ],
       "highPoint": 1910
@@ -1532,6 +1739,44 @@
       ],
       "highPoint": 838
     },
+    "hausham-huberspitz-gindelalm": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1271
+    },
+    "heidiland-sargans-mels-wine-route": {
+      "regions": [
+        "CH-3222",
+        "CH-3223",
+        "CH-3224"
+      ],
+      "highPoint": 568
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "regions": [
+        "CH-3224"
+      ],
+      "highPoint": 637
+    },
+    "heiligenblut-haritzersteig-bricciuskapelle": {
+      "regions": [
+        "AT-02-01",
+        "AT-02-01-02",
+        "AT-02-01-02-01"
+      ],
+      "highPoint": 1632
+    },
+    "heiligenblut-jungfernsprung": {
+      "regions": [
+        "AT-02-01",
+        "AT-02-01-02",
+        "AT-02-01-02-01",
+        "AT-02-02"
+      ],
+      "highPoint": 1311
+    },
     "imagna-la-passata-brumano": {
       "regions": [
         "IT-25-BG-02"
@@ -1543,6 +1788,43 @@
         "IT-25-BG-02"
       ],
       "highPoint": 706
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 1606
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 815
+    },
+    "interlaken-iseltwald-panorama": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 916
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 707
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1388
+    },
+    "interlaken-sigriswil-blueme": {
+      "regions": [
+        "CH-1212",
+        "CH-1213"
+      ],
+      "highPoint": 1372
     },
     "iseo-colmi": {
       "regions": [
@@ -1561,6 +1843,14 @@
         "IT-25-BG-02"
       ],
       "highPoint": 476
+    },
+    "katschberg-herzerlweg": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-02",
+        "AT-05-03"
+      ],
+      "highPoint": 1854
     },
     "kiens-hofern-rundweg": {
       "regions": [
@@ -1758,6 +2048,7 @@
     },
     "lario-dal-passo-del-giovo-al-rifugio-sommafiume": {
       "regions": [
+        "CH-6122",
         "IT-25-CO-01",
         "IT-25-LC-01"
       ],
@@ -1788,6 +2079,12 @@
       ],
       "highPoint": 657
     },
+    "lavaux-cully-epesses-rivaz": {
+      "regions": [
+        "CH-9111"
+      ],
+      "highPoint": 488
+    },
     "le-quadre-monte-casale": {
       "regions": [
         "IT-32-TN-18"
@@ -1805,6 +2102,19 @@
         "IT-32-TN-18"
       ],
       "highPoint": 851
+    },
+    "lesachtal-spazierweg-maria-luggau-gailweg": {
+      "regions": [
+        "AT-02-10",
+        "AT-02-14"
+      ],
+      "highPoint": 1180
+    },
+    "lesachtal-tuffbad": {
+      "regions": [
+        "AT-02-10"
+      ],
+      "highPoint": 1409
     },
     "levico-forte-delle-benne": {
       "regions": [
@@ -1863,6 +2173,42 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1258
+    },
+    "lugano-carona-san-grato-botanico": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 778
+    },
+    "lugano-melide-carona": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 589
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 648
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 747
+    },
+    "lugano-sentiero-olivo": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 403
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 599
     },
     "madruzzo-roggia-di-calavino": {
       "regions": [
@@ -2031,6 +2377,13 @@
         "IT-32-TN-03"
       ],
       "highPoint": 500
+    },
+    "nassfeld-ruine-khuenburg": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 858
     },
     "nosellari-lago-di-lavarone": {
       "regions": [
@@ -3026,6 +3379,13 @@
       ],
       "highPoint": 1814
     },
+    "pfyn-finges-huegelweg": {
+      "regions": [
+        "CH-4121",
+        "CH-4124"
+      ],
+      "highPoint": 594
+    },
     "piancavallo": {
       "regions": [
         "IT-36-PN-01"
@@ -3433,6 +3793,20 @@
       ],
       "highPoint": 2426
     },
+    "seeboden-sueduferweg": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-02"
+      ],
+      "highPoint": 635
+    },
+    "seeboden-tschiernock-hoehenrundweg": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-01"
+      ],
+      "highPoint": 2093
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "regions": [
         "AT-07-03"
@@ -3598,6 +3972,19 @@
       ],
       "highPoint": 1611
     },
+    "sierre-miege-bisse-neuf-venthone": {
+      "regions": [
+        "CH-4121"
+      ],
+      "highPoint": 1032
+    },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1128
+    },
     "steinegg-pyramidenrundweg": {
       "regions": [
         "IT-32-BZ-17",
@@ -3618,6 +4005,55 @@
       ],
       "highPoint": 654
     },
+    "surselva-brigels-la-cuorta": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1275
+    },
+    "surselva-brigels-lake-loop": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1297
+    },
+    "surselva-brigels-naul": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1368
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1559
+    },
+    "surselva-brigels-survitg": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1517
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1430
+    },
+    "surselva-valendas-alix": {
+      "regions": [
+        "CH-5124",
+        "CH-5214"
+      ],
+      "highPoint": 830
+    },
+    "surselva-vella-triel": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1617
+    },
     "taleggio-avolasio-piani-artavaggio": {
       "regions": [
         "IT-25-BG-02",
@@ -3631,6 +4067,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1095
+    },
+    "tegernsee-baumgartenschneid": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1335
     },
     "tenna-anello-del-colle": {
       "regions": [
@@ -3649,6 +4092,13 @@
         "IT-32-TN-14"
       ],
       "highPoint": 1488
+    },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "regions": [
+        "CH-1212",
+        "CH-1213"
+      ],
+      "highPoint": 798
     },
     "ton-castel-thun": {
       "regions": [
@@ -3888,6 +4338,49 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1704
+    },
+    "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
+      "regions": [
+        "CH-7123"
+      ],
+      "highPoint": 1705
+    },
+    "unterengadin-s-charl-alp-sesvenna-return": {
+      "regions": [
+        "CH-7126"
+      ],
+      "highPoint": 2075
+    },
+    "unterengadin-scuol-ftan": {
+      "regions": [
+        "CH-7123",
+        "CH-7124"
+      ],
+      "highPoint": 1649
+    },
+    "unterengadin-vna-ramosch-via-veglia": {
+      "regions": [
+        "CH-7124"
+      ],
+      "highPoint": 1643
+    },
+    "unterengadin-vna-sinestra": {
+      "regions": [
+        "CH-7124"
+      ],
+      "highPoint": 1658
+    },
+    "unterengadin-zernez-brail": {
+      "regions": [
+        "CH-7123"
+      ],
+      "highPoint": 1729
+    },
+    "unternogg-hohe-bleick": {
+      "regions": [
+        "DE-BY-20"
+      ],
+      "highPoint": 1573
     },
     "val-campelle-rifugio-caldenave": {
       "regions": [
@@ -4260,6 +4753,32 @@
       ],
       "highPoint": 1426
     },
+    "valposchiavo-alp-grum-cavaglia-via-palu": {
+      "regions": [
+        "CH-7221"
+      ],
+      "highPoint": 2092
+    },
+    "valposchiavo-alp-grum-cavaglia-via-stablini": {
+      "regions": [
+        "CH-7221"
+      ],
+      "highPoint": 2092
+    },
+    "valposchiavo-lago-bianco": {
+      "regions": [
+        "CH-7112",
+        "CH-7221"
+      ],
+      "highPoint": 2279
+    },
+    "valposchiavo-lake-tour": {
+      "regions": [
+        "CH-7221",
+        "CH-7222"
+      ],
+      "highPoint": 994
+    },
     "valsangone-selvaggio-bagagera": {
       "regions": [
         "IT-21-TO-02",
@@ -4496,6 +5015,31 @@
       ],
       "highPoint": 2052
     },
+    "viamala-lueschersee-glaspass": {
+      "regions": [
+        "CH-5214",
+        "CH-5222"
+      ],
+      "highPoint": 1938
+    },
+    "villach-hundsmarhof": {
+      "regions": [
+        "AT-02-13"
+      ],
+      "highPoint": 1013
+    },
+    "villach-warmbad-archaeology-trail": {
+      "regions": [
+        "AT-02-13"
+      ],
+      "highPoint": 679
+    },
+    "villach-warmbad-birkenhain": {
+      "regions": [
+        "AT-02-13"
+      ],
+      "highPoint": 552
+    },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "regions": [
         "IT-32-BZ-18",
@@ -4577,6 +5121,74 @@
       ],
       "highPoint": 772
     },
+    "weissensee-nordic-2-urschitz": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-02"
+      ],
+      "highPoint": 1067
+    },
+    "weissensee-nordic-5-genoesns-bruendl": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1017
+    },
+    "weissensee-nordic-6-rothns-bichl": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1025
+    },
+    "weissensee-nordic-7-franz-josephs-hoehe": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1033
+    },
+    "weissensee-nordic-8-naggler-alm": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1346
+    },
+    "weissensee-ortsee-ronacherfels": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01",
+        "AT-02-12-02"
+      ],
+      "highPoint": 1052
+    },
+    "weissensee-slow-trail": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01",
+        "AT-02-12-02"
+      ],
+      "highPoint": 1066
+    },
+    "weissensee-techendorf-tschabitscher-kreuzwirt": {
+      "regions": [
+        "AT-02-11",
+        "AT-02-12",
+        "AT-02-12-01",
+        "AT-02-12-02"
+      ],
+      "highPoint": 1124
+    },
+    "weissensee-wasserleben": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01",
+        "AT-02-12-02"
+      ],
+      "highPoint": 1018
+    },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [
         "IT-32-BZ-17",
@@ -4591,6 +5203,13 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1630
+    },
+    "winter-kreuth-schwarzentenn": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1037
     },
     "winter-maranza-valle-altafossa": {
       "regions": [

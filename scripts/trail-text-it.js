@@ -36,7 +36,7 @@ const FIELDS = [
   'licensedPhotos[].alt', 'liftAccess.notes', 'shadeDescription',
   'routeNumberGuidance.start', 'routeNumberGuidance.sequence', 'routeNumberGuidance.switches',
   'routeNumberGuidance.status', 'routeNumberGuidance.steps[].text', 'decisionPoints[].instruction',
-  'about.summary', 'about.rows[].title', 'about.rows[].text', 'startDetails.place', 'startDetails.lines[].label',
+  'about.summary', 'about.rows[].title', 'about.rows[].text', 'about.dog[].title', 'about.dog[].text', 'about.when[].title', 'about.when[].text', 'startDetails.place', 'startDetails.lines[].label',
   'startDetails.lines[].text', 'signs.text', 'walkSteps[].text',
 ];
 
