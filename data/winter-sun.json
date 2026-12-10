@@ -11,6 +11,11 @@
       "noSunShare": 0.35,
       "points": 20
     },
+    "ahrntal-raschtl-waterfall": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "ahrntal-sentiero-del-conte-cadipietra": {
       "hours": 0,
       "noSunShare": 1,
@@ -246,6 +251,21 @@
       "noSunShare": 1,
       "points": 20
     },
+    "auronzo-bersaglio": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "auronzo-costa-davante": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "auronzo-larieto": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "auronzo-namos": {
       "hours": 3.3,
       "noSunShare": 0.12,
@@ -256,10 +276,45 @@
       "noSunShare": 0,
       "points": 16
     },
+    "auronzo-piates": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "auronzo-pospiza": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "auronzo-pre-ciaurin-malon-basso": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "auronzo-proazei": {
       "hours": 0,
       "noSunShare": 1,
       "points": 9
+    },
+    "auronzo-rivalonga": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "auronzo-ronce-somazea": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "auronzo-stabin": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "auronzo-tabia-da-rin": {
+      "hours": 1.8,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "auronzo-zamberlan": {
       "hours": 5,
@@ -393,6 +448,16 @@
     },
     "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia": {
       "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "brixen-pertinger": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "brixen-tschiffernaun": {
+      "hours": 5,
       "noSunShare": 0,
       "points": 20
     },
@@ -741,6 +806,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "eggental-malga-laab-loop": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "eggental-nova-levante-anello-maso-jocher": {
       "hours": 4.7,
       "noSunShare": 0.05,
@@ -1056,9 +1126,24 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fvg-bellavista": {
+      "hours": 1,
+      "noSunShare": 0.6,
+      "points": 10
+    },
     "fvg-borgo-stavoli-moggio": {
       "hours": 3.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "fvg-casavento": {
+      "hours": 1.2,
+      "noSunShare": 0.5,
+      "points": 12
+    },
+    "fvg-col-de-post": {
+      "hours": 3,
+      "noSunShare": 0.3,
       "points": 20
     },
     "fvg-col-dei-piais": {
@@ -1996,6 +2081,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2095,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -4310,16 +4405,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
