@@ -671,6 +671,21 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "hours": 6.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "hours": 4.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1989,11 +2004,6 @@
     "oetztal-stallwiesalm-winter": {
       "hours": 4.7,
       "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-waalweg-mooserstegle-soelden": {
-      "hours": 3.8,
-      "noSunShare": 0.1,
       "points": 20
     },
     "orobie-baita-camplano-colle-zambla": {
@@ -4298,6 +4308,21 @@
     },
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "hours": 3.8,
       "noSunShare": 0.1,
       "points": 20
     }

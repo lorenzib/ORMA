@@ -1,0 +1,312 @@
+{
+ "publisher": "Tourismusverband Paznaun – Ischgl",
+ "slug": "tourismusverband-paznaun-ischgl",
+ "funnel": {
+  "tours": 19,
+  "outOfScope": 0,
+  "size": 8,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 6,
+  "lineRefusedBy": {
+   "OSM paths do not connect": 2,
+   "a fold the board line does not have": 1,
+   "no OSM path under the board line": 1,
+   "line and board line differ": 2
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 3
+ },
+ "rows": [
+  {
+   "id": "804619114",
+   "title": "Bee nature trail",
+   "url": "https://www.outdooractive.com/it/r/804619114",
+   "step": "size",
+   "why": "0.7 km / 30 m published"
+  },
+  {
+   "id": "802410286",
+   "title": "W.23 Winter circular route to Rotweg Chapel",
+   "url": "https://www.outdooractive.com/it/r/802410286",
+   "step": "line",
+   "why": "oa802410286 is not drawable: the OSM network does not connect the guide between waypoints 16 and 17.",
+   "km": 4.3,
+   "up": 172,
+   "time": "2:00",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "802410299",
+   "title": "W.18 Sentiero invernale Kappl – See",
+   "url": "https://www.outdooractive.com/it/r/802410299",
+   "step": "size",
+   "why": "one way, doubled 17.2 km / 320 m",
+   "km": 17.2,
+   "up": 320,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "806529126",
+   "title": "Silvretta Ferwall March - Silvretta Route",
+   "url": "https://www.outdooractive.com/it/r/806529126",
+   "step": "size",
+   "why": "19.7 km / 767 m published"
+  },
+  {
+   "id": "802410201",
+   "title": "I.2: Sentiero esperienziale Ischgl-Idalp",
+   "url": "https://www.outdooractive.com/it/r/802410201",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 89,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9974126778783958,
+    "km": 7.783403795756856,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 9,
+   "mainRoad": 0,
+   "shade": 42,
+   "t2": 1910,
+   "t3": 0
+  },
+  {
+   "id": "806529122",
+   "title": "Silvretta Ferwall March - Ferwall route",
+   "url": "https://www.outdooractive.com/it/r/806529122",
+   "step": "size",
+   "why": "30.4 km / 1589 m published"
+  },
+  {
+   "id": "806529125",
+   "title": "Silvretta Ferwall March - Marathon Route",
+   "url": "https://www.outdooractive.com/it/r/806529125",
+   "step": "size",
+   "why": "42.5 km / 2006 m published"
+  },
+  {
+   "id": "805291239",
+   "title": "W.01 Winter Long-Distance Hiking Trail &quot;White Expanses&quot;",
+   "url": "https://www.outdooractive.com/it/r/805291239",
+   "step": "size",
+   "why": "12.2 km / 1579 m published"
+  },
+  {
+   "id": "805225829",
+   "title": "Sentiero del cacciatore",
+   "url": "https://www.outdooractive.com/it/r/805225829",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 411,
+   "time": "3:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9977900552486187,
+    "lc": 1,
+    "km": 7.362598561398606,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.46 (89 m), km 3.93 (83 m)",
+    "lift"
+   ],
+   "boardFold": "km 3.46 (89 m), km 3.93 (83 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 14,
+   "t2": 2710,
+   "t3": 0
+  },
+  {
+   "id": "802410146",
+   "title": "K.1 Kappler Berg - Perpat - Althof - Untermühl - Kappl",
+   "url": "https://www.outdooractive.com/it/r/802410146",
+   "step": "held",
+   "why": "90% on lanes",
+   "km": 7,
+   "up": 206,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.949101436632735,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 90,
+   "mainRoad": 0,
+   "shade": 7,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802410213",
+   "title": "G.06 Funivia Alpkogel - Lago Kops - Zeinisjoch - Galtür",
+   "url": "https://www.outdooractive.com/it/r/802410213",
+   "step": "line",
+   "why": "oa802410213 is not drawable: the OSM network does not connect the guide between waypoints 5 and 6.",
+   "km": 10.7,
+   "up": 503,
+   "time": "3:30",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "802410217",
+   "title": "G.01 Menta Alm - Scheibenalm",
+   "url": "https://www.outdooractive.com/it/r/802410217",
+   "step": "line",
+   "why": "the line goes out and comes straight back 3 times mid-walk, at km 3.30 (252 m), km 3.83 (528 m), km 6.52 (2418 m)",
+   "km": 11.1,
+   "up": 257,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9962476547842402,
+    "lc": 0.9595261599210266,
+    "km": 11.984457885446249,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "805406389",
+   "title": "PIUT TEN",
+   "url": "https://www.outdooractive.com/it/r/805406389",
+   "step": "size",
+   "why": "one way, doubled 20.2 km / 411 m",
+   "km": 20.2,
+   "up": 411,
+   "time": "2:49",
+   "oneWay": true
+  },
+  {
+   "id": "802410258",
+   "title": "W.09 Winter hiking trail Galtür – Wirl",
+   "url": "https://www.outdooractive.com/it/r/802410258",
+   "step": "line",
+   "why": "only 78% of the guide is within 25 m of the line; only 80% of the line is within 25 m of the guide; the line is 5.30 km against 4 km published (33% apart); no OSM path within 50 m of the guide for about 1200 m, first at ",
+   "km": 4,
+   "up": 49,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.7833827893175074,
+    "lc": 0.7969094922737306,
+    "km": 5.302372541239544,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "802410207",
+   "title": "I.3: Family hike &quot;Adventure Stage&quot; Schwarzwassersee - Pardatscher See",
+   "url": "https://www.outdooractive.com/it/r/802410207",
+   "step": "drawn",
+   "why": "",
+   "km": 2.1,
+   "up": 61,
+   "time": "0:24",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9951456310679612,
+    "lc": 0.9956521739130435,
+    "km": 2.19973846105738,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.08 (69 m)",
+    "lift"
+   ],
+   "boardFold": "km 2.08 (69 m)",
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 38,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802410250",
+   "title": "W.14 Winter Hiking Trail Ischgl - Ebene",
+   "url": "https://www.outdooractive.com/it/r/802410250",
+   "step": "held",
+   "why": "100% on lanes",
+   "km": 7.4,
+   "up": 142,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.5178783701978595,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 100,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802410300",
+   "title": "W.15 Smuggler Tour",
+   "url": "https://www.outdooractive.com/it/r/802410300",
+   "step": "size",
+   "why": "12.0 km / 1645 m published"
+  },
+  {
+   "id": "802410248",
+   "title": "W.12 Sentiero invernale Ischgl – Mathon",
+   "url": "https://www.outdooractive.com/it/r/802410248",
+   "step": "line",
+   "why": "only 82% of the line is within 25 m of the guide; the line is 12.55 km against 10.2 km published (23% apart)",
+   "km": 10.2,
+   "up": 154,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9523241954707986,
+    "lc": 0.8168744007670182,
+    "km": 12.552835733457064,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "802410289",
+   "title": "W.24 Winter Hiking Trail Middle School – Kappl Village",
+   "url": "https://www.outdooractive.com/it/r/802410289",
+   "step": "line",
+   "why": "only 88% of the line is within 25 m of the guide; the line is 9.83 km against 8 km published (23% apart)",
+   "km": 8,
+   "up": 188,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9608391608391609,
+    "lc": 0.8799593082400814,
+    "km": 9.829269901698023,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  }
+ ]
+}

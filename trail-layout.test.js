@@ -40,10 +40,20 @@ describe('trail page layout D', () => {
     expect(document.querySelector('#trailMapBox .tl-phototile')).not.toBeNull();
   });
 
-  test('one quiet line under the title holds the rating, Verified, risk and season', () => {
+  test('the summary, then out of season, sit right under the title, then the quiet line (owner, 10 Dec)', () => {
     load();
-    const line = document.querySelector('.td2-title-row').nextElementSibling;
-    expect(line.classList.contains('td2-tags')).toBe(true);
+    const gloss = document.querySelector('.td2-title-row').nextElementSibling;
+    expect(gloss.id).toBe('trailNameGloss');
+    expect(gloss.nextElementSibling.className).toBe('tl-more');
+    expect(gloss.nextElementSibling.nextElementSibling.id).toBe('tdSeasonStrip');
+    expect(gloss.nextElementSibling.nextElementSibling.nextElementSibling.classList.contains('td2-tags')).toBe(true);
+    expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags{order:3;');
+    expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags>[hidden]{display:none;}');
+  });
+
+  test('one quiet line under the summary holds the rating, Verified and season', () => {
+    load();
+    const line = document.querySelector('.td2-hero .td2-tags');
     expect(line.firstElementChild.id).toBe('heroRating');
     expect(line.querySelector('#verifiedSeal')).not.toBeNull();
     expect(line.querySelector('#tdRiskLine')).not.toBeNull();
@@ -56,7 +66,7 @@ describe('trail page layout D', () => {
     const gloss = document.getElementById('trailNameGloss');
     const more = gloss.nextElementSibling;
     expect(more.className).toBe('tl-more');
-    expect(css).toContain('.trail-name-gloss{order:2;max-width:none;}');
+    expect(css).toContain('html.tl-d .td2 .td2-hero .trail-name-gloss{max-width:none;margin-top:4px;font-size:16px;line-height:1.4;color:#46564A;}');
     expect(css).toMatch(/max-width:980px[\s\S]*trail-name-gloss:not\(\[hidden\]\):not\(\.tl-open\)\{display:-webkit-box;-webkit-line-clamp:2/);
     more.hidden = false;
     more.click();

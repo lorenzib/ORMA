@@ -1,0 +1,106 @@
+{
+ "publisher": "Lauterbrunnen Tourismus",
+ "slug": "lauterbrunnen-tourismus",
+ "funnel": {
+  "tours": 5,
+  "outOfScope": 0,
+  "size": 2,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 1,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 0
+ },
+ "rows": [
+  {
+   "id": "51019234",
+   "title": "Lauterbrunnen   -  Stechelberg",
+   "url": "https://www.outdooractive.com/it/r/51019234",
+   "step": "held",
+   "why": "1320 m on tertiary or bigger roads",
+   "km": 13.6,
+   "up": 120,
+   "time": "1:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.563658400683378,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 71,
+   "mainRoad": 1320,
+   "shade": 9,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431876",
+   "title": "Stechelberg - Sefinen Valley - Rotstockhütte - Mürren",
+   "url": "https://www.outdooractive.com/it/r/23431876",
+   "step": "size",
+   "why": "14.2 km / 1191 m published"
+  },
+  {
+   "id": "118164954",
+   "title": "Lauterbrunnen - Stechelberg",
+   "url": "https://www.outdooractive.com/it/r/118164954",
+   "step": "held",
+   "why": "660 m on tertiary or bigger roads",
+   "km": 6.8,
+   "up": 134,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.781829200341697,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 71,
+   "mainRoad": 660,
+   "shade": 9,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "51018873",
+   "title": "Percorso a tema Isenfluh / Sulwald",
+   "url": "https://www.outdooractive.com/it/r/51018873",
+   "step": "size",
+   "why": "one way, doubled 22.8 km / 1388 m",
+   "km": 22.8,
+   "up": 1388,
+   "time": "3:53",
+   "oneWay": true
+  },
+  {
+   "id": "60022767",
+   "title": "Stufenstein – a garden in rocky wilderness",
+   "url": "https://www.outdooractive.com/it/r/60022767",
+   "step": "line",
+   "why": "only 70% of the guide is within 25 m of the line; the line is 7.45 km against 6.1 km published (22% apart); no OSM path within 50 m of the guide for about 13800 m, first at km 3.38",
+   "km": 6.1,
+   "up": 700,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.696911196911197,
+    "lc": 0.9846272098385856,
+    "km": 7.451512545749691,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  }
+ ]
+}

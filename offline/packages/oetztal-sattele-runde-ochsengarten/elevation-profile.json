@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-sattele-runde-ochsengarten",
+  "distanceKm": 6.5,
+  "ascentM": 342,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1693
+    },
+    {
+      "km": 0.5,
+      "elev": 1709
+    },
+    {
+      "km": 1,
+      "elev": 1748
+    },
+    {
+      "km": 1.5,
+      "elev": 1753
+    },
+    {
+      "km": 2,
+      "elev": 1795
+    },
+    {
+      "km": 2.5,
+      "elev": 1780
+    },
+    {
+      "km": 2.9,
+      "elev": 1890
+    },
+    {
+      "km": 3.4,
+      "elev": 1966
+    },
+    {
+      "km": 3.6,
+      "elev": 2025
+    },
+    {
+      "km": 3.9,
+      "elev": 2017
+    },
+    {
+      "km": 4.4,
+      "elev": 1964
+    },
+    {
+      "km": 4.9,
+      "elev": 1857
+    },
+    {
+      "km": 5.4,
+      "elev": 1781
+    },
+    {
+      "km": 5.9,
+      "elev": 1728
+    },
+    {
+      "km": 6.4,
+      "elev": 1696
+    },
+    {
+      "km": 6.5,
+      "elev": 1690
+    }
+  ]
+}

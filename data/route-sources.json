@@ -6778,6 +6778,46 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-08T20:00:00.000Z"
     },
+    "dmo-belluno-pian-de-le-femene": {
+      "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene",
+      "publisher": "Fondazione DMO Dolomiti Bellunesi",
+      "name": "Anello di Pian de le Femene",
+      "quote": "“Piacevole percorso ad anello tra boschi e panorami aperti fino a Pian de le Femene” · Lunghezza: 7,13 km · Tempo di percorrenza: 2 ore · Difficoltà: E · Dislivello + e −: 272 · Quota min e max: 910 m – 1169 m · Periodo consigliato: tutto l’anno · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T23:00:00.000Z"
+    },
+    "dmo-belluno-anello-monte-pezza": {
+      "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza",
+      "publisher": "Fondazione DMO Dolomiti Bellunesi",
+      "name": "Anello del Monte Pezza",
+      "quote": "“un itinerario panoramico che conduce alla cima più alta del comune di Limana” · Lunghezza: 7,6 km · Tempo di percorrenza: 3 ore · Difficoltà: E · Dislivello + e −: 491 · Quota min e max: 980 m – 1468 m · Periodo consigliato: estate, autunno · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T23:00:00.000Z"
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "url": "https://www.visitdolomitibellunesi.com/it/pois/sentiero-delle-creste",
+      "publisher": "Fondazione DMO Dolomiti Bellunesi",
+      "name": "Sentiero delle Creste",
+      "quote": "“Il Sentiero delle Creste inizia dall’ampio parcheggio del ristorante “La Casera” (q.1399)” · Lunghezza del percorso: 5,6 km · Dislivello: 416 m · Difficoltà: media · Durata: mezza giornata · Stagione: tutte · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T23:00:00.000Z"
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "url": "https://www.outdooractive.com/de/r/19894752",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Parkplatz Issbrücke -> Zwölferköpfl",
+      "quote": "T2 · Media · Distanza 2,1 km · Durata 2:00 h · Salita 519 m · Discesa 1 m · Punto più alto 2.253 m · Punto più basso 1.731 m · “dalla cima si gode di una meravigliosa vista verso Kühtai e oltre la valle dell’Inn”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "url": "https://www.outdooractive.com/de/r/804275822",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Treasure hunt Ochsengarten Sattele Runde",
+      "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
     "oetztal-waalweg-mooserstegle-soelden": {
       "url": "https://www.outdooractive.com/de/r/19507786",
       "publisher": "Ötztal Tourismus (on Outdooractive)",

@@ -7,7 +7,7 @@ const path = require('path');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('trail page option B', () => {
-  const html = read('trail.html');
+  const html = require('./test-support/trail-page-source')();
   test('has the reasons block under the facts and four photo slots', () => {
     expect(html.indexOf('id="tpReasons"')).toBeGreaterThan(html.indexOf('id="trailFacts"'));
     for(const id of ['tdHeroPhoto2', 'tdHeroPhoto3', 'tdHeroPhoto4', 'tdHeroPhoto5']) {

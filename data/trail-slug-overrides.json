@@ -3769,6 +3769,31 @@
       "slug": "wanderung-zum-berghaus-aussergschloess-1700m",
       "gloss": "from the Matreier Tauernhaus up the track through the forest into the Gschlösstal to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way"
     },
+    "dmo-belluno-pian-de-le-femene": {
+      "name": "From Malga Montegal to Pian de le Femene",
+      "slug": "anello-di-pian-de-le-femene",
+      "gloss": "a loop from Malga Montegal above Limana along the Troi dei Cavai through the fir woods to the Casere Frascon, along the ridge on forest road 2000 to Pian de le Femene and its Resistance museum, and back north on path 2200"
+    },
+    "dmo-belluno-anello-monte-pezza": {
+      "name": "The Monte Pezza loop from Malga Van",
+      "slug": "anello-del-monte-pezza",
+      "gloss": "a loop from Malga Van above Valmorel on forest road 2200 to Malga Pianezze, path 2201 over the Col della Crosetta to Sella Sambuga, up through the wood to the ridge pastures and the top of Monte Pezza, then path 2000 to Malga Cor and path 2202 past the Saonera spring back to Malga Van"
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "name": "The Sentiero delle Creste on the Nevegal to the Col Visentin",
+      "slug": "sentiero-delle-creste-nevegal",
+      "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "name": "From the Issbrücke up the steep path to the Zwölferköpfl",
+      "slug": "zwoelferkoepfl-issbruecke",
+      "gloss": "from the Issbrücke car park on the Kühtai road up the steep path through the forest, past the old Obere Issalm to the Zwölferköpfl junction at the tree line, right on the steep path to the summit cross of the Zwölferköpfl, and back the same way"
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
+      "slug": "sattele-runde-ochsengarten",
+      "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
     "oetztal-waalweg-mooserstegle-soelden": {
       "name": "The Mooserstegle irrigation channel from Sölden into the Windachtal",
       "slug": "waalweg-mooserstegle-soelden",

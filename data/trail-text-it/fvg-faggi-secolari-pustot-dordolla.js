@@ -10,6 +10,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Dordolla village, Val Aupa, the board’s start": "Borgo di Dordolla, Val Aupa, partenza indicata dalla scheda ufficiale",
   "Stone and plastered houses of a small mountain village on a green meadow, a wooden frame hung with coloured flags in front, under a tall pale limestone peak and wooded slopes in sunshine": "Case in pietra e intonacate di un piccolo borgo di montagna su un prato verde, una struttura in legno con bandierine colorate davanti, sotto un'alta cima calcarea chiara e pendii boscosi al sole",
   "Mostly shaded: about two thirds of the loop runs through beech woods, Pustot included; the meadows round Dordolla and Drentus are open.": "Per lo più all'ombra: circa due terzi dell'anello passano nelle faggete, Pustot compreso; i prati intorno a Dordolla e Drentus sono aperti.",
+  "A loop from the hilltop village of Dordolla in the Val Aupa up to the centuries-old beeches of Pustot and back on the valley’s old mule tracks. Best in spring and autumn.": "Un anello dal paese di Dordolla, in cima a un colle della Val Aupa, fino ai faggi secolari di Pustot e ritorno sulle vecchie mulattiere della valle. Ideale in primavera e in autunno.",
+  "On a lead": "Al guinzaglio",
+  "Steep mule tracks": "Mulattiere ripide",
+  "Sheep and cattle": "Pecore e bovini",
+  "Shady": "Ombreggiato",
+  "Ticks": "Zecche",
+  "Or muzzled, in public places: Moggio Udinese rule; 1.5 m at most.": "O con la museruola, nei luoghi pubblici: regola di Moggio Udinese; al massimo 1,5 m.",
+  "Slippery after rain; not advised after heavy rain.": "Scivolose dopo la pioggia; sconsigliate dopo forti piogge.",
+  "On the meadows round Dordolla: keep close.": "Sui prati intorno a Dordolla: tienilo vicino.",
+  "About two thirds of the walk.": "Circa due terzi della passeggiata.",
+  "Check your dog after the walk.": "Controlla il cane dopo la passeggiata.",
   "Blue markers from Dordolla, no route number given: along the old road that linked the villages to the hamlet of Drentus, where the climb starts; a steady ascent to Pustot and its centuries-old beeches; down to Dordolla on the old tracks the valley’s people used to reach their hayfields and summer pastures. A short detour from Dordolla leads to the Spissande waterfall.": "Segnavia blu da Dordolla, senza numero indicato: lungo la vecchia strada che collegava i paesi alla frazione di Drentus, dove inizia la salita; una salita costante fino a Pustot e ai suoi faggi secolari; ridiscendi a Dordolla sulle vecchie tracce che la gente della valle usava per raggiungere i prati da sfalcio e gli alpeggi. Una breve deviazione da Dordolla porta alla cascata di Spissande.",
   "Dordolla below the Creta Grauzaria": "Dordolla sotto la Creta Grauzaria"
 });

@@ -153,6 +153,14 @@ function alreadyKeyed(existing, file) {
   return contentHash(file).startsWith(existing);
 }
 
+// Where a page's relative addresses resolve: its own folder, or its <base href>,
+// which for a root address ("/", the Italian walk pages) is the built site's
+// root rather than the disk's.
+function baseDir(file, baseHref, outDir) {
+  if (!baseHref) return path.dirname(file);
+  return baseHref.startsWith('/') ? path.join(outDir, baseHref.slice(1)) : path.resolve(path.dirname(file), baseHref);
+}
+
 /**
  * Rewrite every local .js/.css reference in one page to carry its file's hash.
  * Paths resolve against the page, so ../styles.css from trails/x.html and
@@ -160,9 +168,9 @@ function alreadyKeyed(existing, file) {
  */
 function stampPage(pageFile, outDir, keys) {
   const html = fs.readFileSync(pageFile, 'utf8');
-  // A <base href> (the one-page trail pilot) moves where relative links point.
+  // A <base href> (every walk's page) moves where relative links point.
   const baseHref = (html.match(/<base\s+href=["']([^"']+)["']/i) || [])[1];
-  const pageDir = baseHref ? path.resolve(path.dirname(pageFile), baseHref) : path.dirname(pageFile);
+  const pageDir = baseDir(pageFile, baseHref, outDir);
   let changed = 0;
   const stamped = html.replace(
     new RegExp(`(src|href)="([^"?#]+\\.(?:${KEYED}))(\\?[^"]*)?"`, 'g'),
@@ -198,7 +206,7 @@ function stampPage(pageFile, outDir, keys) {
 function stampEmbeddedKeys(file, outDir, keys) {
   const source = fs.readFileSync(file, 'utf8');
   const baseHref = /\.html$/.test(file) ? (source.match(/<base\s+href=["']([^"']+)["']/i) || [])[1] : null;
-  const fileDir = baseHref ? path.resolve(path.dirname(file), baseHref) : path.dirname(file);
+  const fileDir = baseDir(file, baseHref, outDir);
   let changed = 0;
   const stamped = source.replace(
     new RegExp(`([\\w./-]+\\.(?:${KEYED}|${REKEYED}))\\?v=([\\w.-]+)`, 'g'),

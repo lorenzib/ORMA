@@ -51,6 +51,9 @@
     ['Misurina', 46.5826, 12.2545, 'Cadore – Misurina', 'dolomites', 'belluno'],
     ['Capanna Trieste / Val Corpassa', 46.3441, 12.0316, 'Agordino – Val Corpassa', 'dolomites', 'belluno'],
     ['Belluno', 46.1420, 12.2167, 'Belluno – Agordino', 'dolomites', 'belluno'],
+    // Valbelluna (DMO Dolomiti Bellunesi batch 1, 8 Dec 2026): OSM place nodes.
+    ['Nevegal', 46.0927, 12.2810, 'Valbelluna – Nevegal', 'dolomites', 'belluno'],
+    ['Valmorel (Limana)', 46.0543, 12.2281, 'Valbelluna – Valmorel', 'dolomites', 'belluno'],
     ['Pieve di Cadore', 46.4276, 12.3730, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Forno di Zoldo / Val di Zoldo', 46.3486, 12.1846, 'Val di Zoldo', 'dolomites', 'belluno'],
     // Bolzano sat in 'Val di Fiemme – Latemar' and Vipiteno in 'Val di Funes –
@@ -369,6 +372,8 @@
     // centres from the OSM place nodes.
     ['Sölden', 46.9686, 11.0076, 'Ötztal – Sölden', 'tyrol', 'imst'],
     ['Obergurgl', 46.8705, 11.0272, 'Ötztal – Obergurgl', 'tyrol', 'imst'],
+    // Ötztal batch 2 (10 Dec 2026): the Kühtai road above Oetz (OSM place node).
+    ['Ochsengarten', 47.2285, 10.9355, 'Ötztal – Ochsengarten (Kühtai road)', 'tyrol', 'imst'],
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],

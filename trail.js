@@ -781,6 +781,7 @@ function nearbyWalkMatch(trail){
 }
 
 function nearbyWalkHref(id){
+  if(window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref) return window.DoloPawsRegionalData.trailHref(id);
   const slug = window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor
     ? window.DoloPawsRegionalData.slugFor(id) : id;
   return `trail.html?id=${encodeURIComponent(slug)}`;
@@ -1756,9 +1757,18 @@ function renderTrail(t){
     const experienceGrid = elevationCard.closest('.trail-experience-grid');
     if(experienceGrid) experienceGrid.classList.toggle('trail-experience-grid--itinerary-only', !hasElevationProfile);
   }
-  document.title = `${trailDisplayName(t)} | ORMA`;
-  document.getElementById('pageTitle').textContent = `${trailDisplayName(t)} | ORMA`;
+  // A walk's own page (trails/<slug>.html) arrives with the title search
+  // shows for it; trail.html?id=… gets one here.
+  const pageTitle = document.getElementById('pageTitle');
+  if(!pageTitle.hasAttribute('data-orma-seo-title')){
+    document.title = `${trailDisplayName(t)} | ORMA`;
+    pageTitle.textContent = `${trailDisplayName(t)} | ORMA`;
+  }
   document.getElementById('trailName').textContent = trailDisplayName(t);
+  // The words the walk's page carried before this script ran (see
+  // fullTrailPage in scripts/generate-trail-pages.js) give way to the page
+  // drawn here.
+  document.querySelectorAll('[data-orma-prefill]').forEach(node => node.remove());
   // What the name means, under the name. 109 of the 162 trails are signed in
   // German, French or Italian; the name stays as the signpost has it, and this
   // says what it means for a reader who does not.

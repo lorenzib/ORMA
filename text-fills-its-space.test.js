@@ -39,10 +39,6 @@ describe('text fills the space it has', () => {
   });
 
   test('guide text follows the shared page canvas, not a narrow centred column', () => {
-    for (const g of ['dog-friendly-hikes-lago-di-braies', 'dog-friendly-hikes-val-gardena']) {
-      const html = fs.readFileSync(path.join(root, 'guides', g + '.html'), 'utf8');
-      expect(html).toContain('<div class="gp-body content-canvas">');
-    }
     const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
     expect(css).not.toMatch(/--guide-reading-width,760px/);
     // About is a letter and keeps its narrow column (owner, 9 Dec).

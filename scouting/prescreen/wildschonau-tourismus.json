@@ -1,0 +1,394 @@
+{
+ "publisher": "Wildschönau Tourismus",
+ "slug": "wildschonau-tourismus",
+ "funnel": {
+  "tours": 19,
+  "outOfScope": 0,
+  "size": 5,
+  "noFigures": 0,
+  "grade": 1,
+  "duplicate": 0,
+  "lineRefused": 1,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 3,
+  "worthReading": 9
+ },
+ "rows": [
+  {
+   "id": "802753791",
+   "title": "Giro Kragenjoch",
+   "url": "https://www.outdooractive.com/it/r/802753791",
+   "step": "drawn",
+   "why": "",
+   "km": 6.8,
+   "up": 504,
+   "time": "2:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9971671388101983,
+    "km": 6.9660919576333775,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.07 (644 m), km 5.11 (102 m)"
+   ],
+   "boardFold": "km 3.07 (644 m), km 5.11 (102 m)",
+   "lanes": 20,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753813",
+   "title": "Sulle tracce del Krautinger",
+   "url": "https://www.outdooractive.com/it/r/802753813",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 76,
+   "time": "0:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.5790795973551384,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753691",
+   "title": "Markbachjoch - Mittermoosen - Niederau",
+   "url": "https://www.outdooractive.com/it/r/802753691",
+   "step": "held",
+   "why": "2320 m on tertiary or bigger roads",
+   "km": 14.4,
+   "up": 647,
+   "time": "2:02",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9977151561309977,
+    "lc": 0.9984313725490196,
+    "km": 14.104032965278384,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 12.49 (102 m)",
+    "lift"
+   ],
+   "boardFold": "km 12.49 (102 m)",
+   "lanes": 8,
+   "mainRoad": 2320,
+   "shade": 46,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753716",
+   "title": "Markbachjoch - Niederau",
+   "url": "https://www.outdooractive.com/it/r/802753716",
+   "step": "size",
+   "why": "one way, doubled 21.0 km / 711 m",
+   "km": 21,
+   "up": 711,
+   "time": "2:40",
+   "oneWay": true
+  },
+  {
+   "id": "802753792",
+   "title": "Giro della Möslalm",
+   "url": "https://www.outdooractive.com/it/r/802753792",
+   "step": "held",
+   "why": "64% on lanes",
+   "km": 9.8,
+   "up": 278,
+   "time": "3:01",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.633594104575154,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 64,
+   "mainRoad": 0,
+   "shade": 38,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753703",
+   "title": "Schönanger-Lämpersberg",
+   "url": "https://www.outdooractive.com/it/r/802753703",
+   "step": "size",
+   "why": "6.0 km / 1082 m published"
+  },
+  {
+   "id": "804413237",
+   "title": "Escursioni invernali sul Sentiero di Francesco",
+   "url": "https://www.outdooractive.com/it/r/804413237",
+   "step": "line",
+   "why": "only 91% of the guide is within 25 m of the line; only 86% of the line is within 25 m of the guide; the line is 3.80 km against 3.4 km published (12% apart); no OSM path within 50 m of the guide for about 800 m, first at",
+   "km": 3.4,
+   "up": 76,
+   "time": "0:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9127272727272727,
+    "lc": 0.8552278820375335,
+    "km": 3.796162490720777,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "802753714",
+   "title": "Sulle tracce del formaggio",
+   "url": "https://www.outdooractive.com/it/r/802753714",
+   "step": "size",
+   "why": "one way, doubled 26.0 km / 921 m",
+   "km": 26,
+   "up": 921,
+   "time": "3:55",
+   "oneWay": true
+  },
+  {
+   "id": "802753810",
+   "title": "Schönanger-Breiteggspitz-Kastensteig",
+   "url": "https://www.outdooractive.com/it/r/802753810",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): cavi d'acciaio",
+   "km": 10.4,
+   "up": 695,
+   "time": "4:13",
+   "oneWay": false
+  },
+  {
+   "id": "802753799",
+   "title": "Auenweg Niederau",
+   "url": "https://www.outdooractive.com/it/r/802753799",
+   "step": "size",
+   "why": "1.0 km / 48 m published"
+  },
+  {
+   "id": "802753738",
+   "title": "Hösljoch / giro Holzalm",
+   "url": "https://www.outdooractive.com/it/r/802753738",
+   "step": "drawn",
+   "why": "",
+   "km": 6.9,
+   "up": 407,
+   "time": "2:36",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9984615384615385,
+    "lc": 1,
+    "km": 6.862825889786484,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 45,
+   "t2": 740,
+   "t3": 0
+  },
+  {
+   "id": "802753712",
+   "title": "Giro del Sonnberg",
+   "url": "https://www.outdooractive.com/it/r/802753712",
+   "step": "drawn",
+   "why": "",
+   "km": 6.5,
+   "up": 186,
+   "time": "2:18",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.51874224382795,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 41,
+   "mainRoad": 0,
+   "shade": 48,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753820",
+   "title": "Camminata invernale Foisching",
+   "url": "https://www.outdooractive.com/it/r/802753820",
+   "step": "drawn",
+   "why": "",
+   "km": 6.6,
+   "up": 254,
+   "time": "1:57",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.620308151574591,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 36,
+   "mainRoad": 0,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753778",
+   "title": "Escursione a Eisstein",
+   "url": "https://www.outdooractive.com/it/r/802753778",
+   "step": "drawn",
+   "why": "",
+   "km": 9.7,
+   "up": 292,
+   "time": "2:53",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9959225280326198,
+    "km": 9.922765183039573,
+    "keep": true
+   },
+   "flags": [
+    "closed"
+   ],
+   "lanes": 45,
+   "mainRoad": 0,
+   "shade": 40,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753762",
+   "title": "Wood path",
+   "url": "https://www.outdooractive.com/it/r/802753762",
+   "step": "size",
+   "why": "0.9 km / 19 m published"
+  },
+  {
+   "id": "802753793",
+   "title": "Markbachjoch Feldalphorn via Halsgatterl ritorno",
+   "url": "https://www.outdooractive.com/it/r/802753793",
+   "step": "drawn",
+   "why": "",
+   "km": 15.4,
+   "up": 651,
+   "time": "5:11",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9966420416386836,
+    "km": 15.32471039217363,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 6.96 (3764 m)",
+    "lift"
+   ],
+   "boardFold": "km 6.96 (3764 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 31,
+   "t2": 10540,
+   "t3": 0
+  },
+  {
+   "id": "802753699",
+   "title": "Colazione in malga presso la Norderbergalm",
+   "url": "https://www.outdooractive.com/it/r/802753699",
+   "step": "drawn",
+   "why": "",
+   "km": 4.3,
+   "up": 106,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.298018715439363,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 5,
+   "t2": 700,
+   "t3": 0
+  },
+  {
+   "id": "802753730",
+   "title": "Sentiero nel bosco e per famiglie Thierbach",
+   "url": "https://www.outdooractive.com/it/r/802753730",
+   "step": "held",
+   "why": "54% on lanes",
+   "km": 3.2,
+   "up": 114,
+   "time": "0:59",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9897610921501706,
+    "lc": 0.9938837920489296,
+    "km": 3.228596216563691,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 54,
+   "mainRoad": 120,
+   "shade": 41,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802753740",
+   "title": "Schatzberg e Joel",
+   "url": "https://www.outdooractive.com/it/r/802753740",
+   "step": "drawn",
+   "why": "",
+   "km": 8.5,
+   "up": 432,
+   "time": "2:54",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9873737373737373,
+    "lc": 0.9863325740318907,
+    "km": 8.874406767753277,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.24 (127 m), km 4.06 (2218 m), km 5.88 (127 m)",
+    "lift"
+   ],
+   "boardFold": "km 2.24 (127 m), km 4.06 (2218 m), km 5.88 (127 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 1,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}

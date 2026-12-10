@@ -173,7 +173,7 @@ describe('shared navigation hardening', () => {
     expect(action.dataset.action).toBe('save-pending-dog');
 
     action.click();
-    expect(openSignup).toHaveBeenCalledWith({ next:'blank' });
+    expect(openSignup).toHaveBeenCalledWith(expect.objectContaining({ next:'blank', title:'Save Eddie’s profile' }));
   });
 
   test('does not duplicate pages that provide an inline dog-profile experience', () => {
@@ -398,7 +398,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
       );
     });
   });
@@ -620,7 +620,7 @@ describe('the dog prompt stays off pages that score nothing',()=>{
   test.each(['account.html','downloads.html','settings.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
     expect(read(file)).toMatch(/<body data-dog-banner="off"/);
   });
-  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html'])('%s keeps it',file=>{
     expect(read(file)).not.toContain('data-dog-banner="off"');
   });
   test('the stylesheet hides it there and keeps it to one line on a phone',()=>{

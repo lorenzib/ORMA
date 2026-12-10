@@ -34,20 +34,22 @@ describe('every licensed trail photo is credited on its page',()=>{
     expect(f.imageAlt.trim().length).toBeGreaterThan(10);
   });
 
-  // A one-page pilot walk is the app page itself, credited by trail.js below.
-  const pilot=new Set(JSON.parse(fs.readFileSync(path.join(root,'data','one-page-pilot.json'),'utf8')).slugs
-    .map(slug=>`${slug}.html`));
-  const pageFor=assetRef=>fs.readdirSync(path.join(root,'trails'))
-    .filter(name=>name.endsWith('.html')&&!pilot.has(name))
-    .find(name=>fs.readFileSync(path.join(root,'trails',name),'utf8').includes(assetRef));
-
+  // A walk's address serves the app page, credited by trail.js below; the
+  // generated words it carries come from the summary page, checked here.
+  const {publishedEntries}=require('./scripts/generate-trail-pages');
+  const summaryPage=require('./test-support/trail-summary-page');
+  let summaries=null;
+  const pageFor=assetRef=>{
+    if(!summaries)summaries=publishedEntries().entries.map(({slug})=>[slug,summaryPage(slug)]);
+    return summaries.find(([,html])=>html.includes(assetRef));
+  };
   // Only 144 of 165 trails have a static page; the rest are served by trail.js,
   // which is covered by its own assertion below.
   test.each(licensed.map(entry=>[entry.id,entry]))('%s renders creator, licence and source wherever it has a page',(id,entry)=>{
     const f=entry.fields;
     const page=pageFor(f.imageIcon);
     if(!page)return;
-    const html=fs.readFileSync(path.join(root,'trails',page),'utf8');
+    const html=page[1];
     const body=html.match(/<div class="sp-photo-credit__body">([\s\S]*?)<\/div>/)?.[1];
     expect(body).toBeDefined();
     expect(body).toContain(escapeHtml(f.imageCreator));
@@ -153,12 +155,14 @@ describe('every override reaches the data the site actually serves',()=>{
   test('the photo under the title loads at once, and at a phone-sized width', () => {
     // A lazy photo under the title stayed a blank box until the reader
     // scrolled, and the Wikimedia original for Lago di Braies is 5,400px.
-    const page = fs.readFileSync(path.join(__dirname, 'trails/lago-di-braies-seeweg-circuit.html'), 'utf8');
+    const summaryPage = require('./test-support/trail-summary-page');
+    const page = summaryPage('lago-di-braies-seeweg-circuit');
     const img = page.match(/<img class="sp-img"[^>]*>/)[0];
     expect(img).not.toContain('loading="lazy"');
     expect(img).toContain('Special:Redirect/file/Lago_di_Braies_South_Tyrol_5.jpg?width=1200');
-    const files = fs.readdirSync(path.join(__dirname, 'trails')).filter(file => file.endsWith('.html'));
-    const lazy = files.filter(file => /<img class="sp-img"[^>]*loading="lazy"/.test(fs.readFileSync(path.join(__dirname, 'trails', file), 'utf8')));
+    const { publishedEntries } = require('./scripts/generate-trail-pages');
+    const lazy = publishedEntries().entries.map(({ slug }) => slug)
+      .filter(slug => /<img class="sp-img"[^>]*loading="lazy"/.test(summaryPage(slug)));
     expect(lazy).toEqual([]);
   });
 });

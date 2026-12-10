@@ -8,7 +8,8 @@
   let items = [];
   let activeFilter = 'all';
 
-  const TYPE_LABELS = { flag:'Hazard', photo:'Photo', review:'Review', placeDog:'Place report' };
+  const TYPE_LABELS = { flag:'Hazard', photo:'Photo', review:'Review', placeDog:'Place report', correction:'Page correction' };
+  const CORRECTION_TOPICS = { start:'The start', signs:'The signs', route:'The directions', rules:'Dog rules', other:'Something else' };
 
   function element(tag, className, text){
     const node = document.createElement(tag);
@@ -41,6 +42,12 @@
       wrap.appendChild(image);
     }
     if(content.caption) wrap.appendChild(element('p', '', content.caption));
+    // A correction to the page: private, never shown. "Accept" means the
+    // walk's data is to be fixed (data/trail-about.json or its record).
+    if(item.type === 'correction'){
+      wrap.appendChild(element('p', '', `Walk: ${content.trailName || item.trailId}`));
+      wrap.appendChild(element('p', '', `About: ${CORRECTION_TOPICS[content.topic] || content.topic}`));
+    }
     if(item.type === 'placeDog'){
       wrap.appendChild(element('p', '', `Place: ${content.placeName || item.targetId}`));
       wrap.appendChild(element('p', '', `Policy: ${content.policy}`));
@@ -81,6 +88,9 @@
       action('visible', 'Keep active · official source', 'official'),
       action('hidden', 'Hide'),
       action('removed', 'Remove'),
+    ];
+    if(item.type === 'correction' && item.status === 'pending') return [
+      action('visible', 'Accept · fix the page'), action('hidden', 'Not needed'), action('removed', 'Remove'),
     ];
     if(item.status === 'pending') return [
       action('visible', 'Publish'), action('hidden', 'Hide'), action('removed', 'Remove'),

@@ -669,10 +669,17 @@ describe('the existing-site verification boundary',()=>{
     // Then 871 and 869 with three East Tyrol mountain walks: the Zunigalm
     // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
     // the Gschlösstal.
-    // Then 872 and 870 with one summer walk from Sölden (the Mooserstegle
+    // Then 874 and 872 with three walks in the mountains south of Belluno
+    // (the year-round Pian de le Femene loop, the Monte Pezza loop above
+    // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
+    // Visentin).
+    // Then 876 and 874 with two summer mountain walks off the Kühtai road
+    // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
+    // by Marlstein and the Feldringalm).
+    // Then 877 and 875 with one summer walk from Sölden (the Mooserstegle
     // irrigation channel in the Windachtal).
-    expect(catalogue).toHaveLength(872);
-    expect(currentSiteTrails(catalogue)).toHaveLength(870);
+    expect(catalogue).toHaveLength(877);
+    expect(currentSiteTrails(catalogue)).toHaveLength(875);
   });
 
   test('requires the artwork the public trail page needs',()=>{

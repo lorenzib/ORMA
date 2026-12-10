@@ -21,6 +21,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const { ITALIAN_COPY_BANNER } = require('./italian-copy-banner');
+const { italianTrailTemplate, ITALIAN_TRAIL_URL } = require('./italian-main-pages');
 const { accessDistanceWords } = require('./start-access-paths');
 const { writeItalianMainPages } = require('./italian-main-pages');
 const evidenceContract = require('../trust/evidence-v1.js');
@@ -72,28 +73,44 @@ function retiredSlugPage(from, to, name, lang = 'en'){
 const BASE_URL = 'https://www.app-orma.com';
 
 // ---------------------------------------------------------------
-// 1a. One trail page (audit finding 1, pilot)
+// 1a. One trail page
 //
-// A walk had two pages: this generated one, which Google finds, with no score,
-// map, Save or Directions; and the app page (trail.html?id=…) with no month
-// grid or road rules. For the walks in data/one-page-pilot.json the Google
-// address now serves the app page itself, carrying this page's title,
-// description, canonical and structured data so search still reads it as
-// the same page. The app page already shows "When to go" and "Good to know".
+// A walk used to have two pages: this generated one, which Google finds, with
+// no score, map, Save or Directions; and the app page (trail.html?id=…), which
+// arrives empty and writes the walk in with scripts. The pilot of 23 Nov sent
+// five walks' Google addresses to the app page; the owner widened it to every
+// walk in both languages on 10 Dec 2026.
+//
+// trails/<slug>.html (and it/trails/<slug>.html) is now the app page itself,
+// carrying the generated page's title, description, canonical, hreflang and
+// structured data, the walk's name in the heading, and the words of the
+// generated page in a block (data-orma-prefill) that trail.js removes once it
+// has drawn the walk. Search reads the walk on its first pass; a visitor sees
+// the name and description at once, and they stay if the scripts never run.
 // ---------------------------------------------------------------
-const ONE_PAGE_PILOT = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'one-page-pilot.json'), 'utf8')).slugs);
+const PREFILL = new Map();
+const APP_TRAIL_PAGE = (lang = 'en') => {
+  const english = fs.readFileSync(path.join(__dirname, '..', 'trail.html'), 'utf8');
+  return lang === 'it' ? italianTrailTemplate(english) : english;
+};
 
-function onePageTrailPage(staticHtml, slug) {
-  const app = fs.readFileSync(path.join(__dirname, '..', 'trail.html'), 'utf8');
+function fullTrailPage(staticHtml, slug, t, lang = 'en', app = APP_TRAIL_PAGE(lang)) {
+  const it = lang === 'it';
+  // The Italian copy is written with root addresses (scripts/italian-main-pages.js),
+  // as the Italian main pages are.
+  const base = it ? '/' : '../';
   const head = staticHtml.match(/<title>[\s\S]*?<meta name="twitter:card"[^>]*>/);
   const ld = staticHtml.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || [];
-  if (!head) throw new Error(`one-page pilot: no SEO head found for ${slug}`);
+  if (!head) throw new Error(`trail page: no SEO head found for ${lang}/${slug}`);
+  const prefill = PREFILL.get(`${lang}:${slug}`);
+  if (prefill == null) throw new Error(`trail page: no words for ${lang}/${slug}`);
+  const name = inLanguage(lang, t.id, () => nm(t));
   const id = JSON.stringify(slug);
-  // The app's files sit one folder up. <base> points every relative URL --
-  // markup, fetches, links the scripts build -- there; the address keeps the
-  // walk's id so the page's scripts find it, and in-page "#" links stay on
-  // this page instead of resolving against the base.
-  const boot = `<base href="../">
+  // The app's files sit one (or, for Italian, two) folders up. <base> points
+  // every relative URL -- markup, fetches, links the scripts build -- there;
+  // the address keeps the walk's id so the page's scripts find it, and in-page
+  // "#" links stay on this page instead of resolving against the base.
+  const boot = `<base href="${base}">
 <script>
 (function(){
   var p = new URLSearchParams(location.search);
@@ -117,14 +134,25 @@ function onePageTrailPage(staticHtml, slug) {
   }, true);
 })();
 </script>`;
-  let html = app.replace(/<meta charset="UTF-8">/i, m => `${m}\n${boot}`);
-  html = html.replace(/<title id="pageTitle">[^<]*<\/title>/, head[0].replace('<title>', '<title id="pageTitle">'));
+  let html = it ? app.split(ITALIAN_TRAIL_URL).join(`/it/trails/${slug}.html`) : app;
+  // Each address keeps the language search indexed it in: the English page
+  // stays English whatever the reader's saved language (the banner below
+  // offers an Italian reader the Italian copy), the Italian copy Italian.
+  if (!it) html = html.replace(/<html lang="en">/, '<html lang="en" data-orma-lang="en">');
+  html = html.replace(/<meta charset="UTF-8">/i, m => `${m}\n${boot}`);
+  html = html.replace(/<title id="pageTitle">[^<]*<\/title>/, head[0].replace('<title>', '<title id="pageTitle" data-orma-seo-title>'));
   html = html.replace('</head>', `${ld.join('\n')}\n</head>`);
-  // What every generated English page carries: the Italian-copy marker and
-  // the scoring version the page was built against.
-  html = html.replace(/<meta charset="UTF-8">/i, m => `${m}\n${ITALIAN_COPY_BANNER}`);
+  // What every generated English page carries: the Italian-copy marker. Both
+  // carry the scoring version the page was built against.
+  if (!it) html = html.replace(/<meta charset="UTF-8">/i, m => `${m}\n${ITALIAN_COPY_BANNER}`);
   html = html.replace(/<body\b([^>]*)>/, (m, attrs) => `<body${attrs} data-scoring-version="${recommendationContract.VERSION}">`);
-  if (!html.includes('<base href="../">') || !html.includes('rel="canonical"')) throw new Error(`one-page pilot: could not build ${slug}`);
+  html = html.replace(/<h1 id="trailName" aria-busy="true">[\s\S]*?<\/h1>/, `<h1 id="trailName" aria-busy="true">${escapeHtml(name)}</h1>`);
+  // The words sit in the About card, where the app writes the walk's own
+  // description; before the scripts run, the card reads as the walk's page.
+  html = html.replace('<p id="matchDescription" style="margin-top:0;"></p>',
+    m => `<div class="orma-prefill" data-orma-prefill>\n${prefill}\n            </div>\n            ${m}`);
+  if (!html.includes(`<base href="${base}">`) || !html.includes('rel="canonical"') || !html.includes('data-orma-prefill')
+    || !html.includes(`>${escapeHtml(name)}</h1>`)) throw new Error(`trail page: could not build ${lang}/${slug}`);
   return html;
 }
 
@@ -628,7 +656,11 @@ function walkStepsSection(t) {
   const guidance = t.routeNumberGuidance && typeof t.routeNumberGuidance === 'object' ? t.routeNumberGuidance : null;
   const stepped = guidance ? routeGuidanceSources.landmarkSteps(guidance) : null;
   let steps = [];
-  if (Array.isArray(t.walkSteps) && t.walkSteps.length) steps = t.walkSteps.map(step => escapeHtml(tr(step)));
+  const written = Array.isArray(t.walkSteps) && t.walkSteps.length
+    ? t.walkSteps.map(step => (typeof step === 'string' ? { text:step } : step))
+    : null;
+  // Named signs are part of the step's sentence (owner's option A, 9 Dec).
+  if (written) steps = written.map(step => escapeHtml(tr(step.text)));
   else if (stepped) steps = stepped.steps.map(step => escapeHtml(tr(step.text)));
   else if (guidance) {
     const given = [['Route', guidance.sequence], ['Turns', guidance.switches]].filter(([, text]) => String(text || '').trim());
@@ -643,14 +675,17 @@ function walkStepsSection(t) {
     ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-route-refs" aria-label="${L('Trail numbers in order')}">${numbers.map((ref, index) =>
       `${index ? '<span class="sp-route-ref-arrow" aria-hidden="true">\u2192</span>' : ''}<span class="sp-route-ref">${escapeHtml(ref)}</span>`).join('')}</span></div>`
     : t.signs
-      ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-sign sp-sign--${escapeHtml(t.signs.kind)}">${escapeHtml(tr(t.signs.text))}</span></div>`
-      : `<p class="sp-signs-gap">${L('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+      // Drawn as it looks only once confirmed; else words in a plain chip.
+      ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-sign${t.signs.confirmed ? ` sp-sign--${escapeHtml(t.signs.kind)}` : ''}">${escapeHtml(tr(t.signs.text))}</span></div>`
+      : written && written.some(step => /\b(?:signs?|signposts?|waymarks?)\b/i.test(step.text))
+        ? ''
+        : `<p class="sp-signs-gap">${L('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
   const place = t.startDetails ? tr(t.startDetails.place) : displayStartLabel(t, (t.startPoint && t.startPoint.label) || '');
   const lines = t.startDetails ? (t.startDetails.lines || []).map(line => `<p class="sp-start-line"><b>${escapeHtml(tr(line.label))}</b> ${escapeHtml(tr(line.text))}</p>`).join('') : '';
-  return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:14px;padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
+  return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:15px;}.sp-sign--waymark{padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding:6px 12px;padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
     <h2>${L('Your walk, step by step')}</h2>
     <ol class="sp-walk"><li><p class="sp-step-k">${escapeHtml(L('Start at {place}', { place }))}</p>${lines}${accessStartLine(t)}</li>
-    <li class="sp-walk-look">${look}</li>${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
+    ${look ? `<li class="sp-walk-look">${look}</li>` : ''}${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
 }
 
 // The audit note is trail-route-refs.js's sentence; the page carries its
@@ -677,9 +712,7 @@ function guidanceLabelText(label) {
 
 // Valley hub guides (add here as new area guides are published)
 const VALLEY_GUIDES = {
-  // ../guides/ from trails/ is guides/, and from it/trails/ the Italian it/guides/.
-  'Val Gardena': { href: '../guides/dog-friendly-hikes-val-gardena.html', get label() { return L('Dog-friendly hikes in Val Gardena'); } },
-  'Alta Pusteria – Tre Cime': { href: '../guides/dog-friendly-hikes-lago-di-braies.html', get label() { return L('Lago di Braies & Tre Cime with a dog'); } },
+  // Val Gardena and Lago di Braies area pages retired 10 Dec 2026 (owner).
 };
 
 // ---------------------------------------------------------------
@@ -1232,6 +1265,14 @@ function renderTrailPage(t, slug, all) {
   const routeHtml = routeSvg(t);
   const elevHtml = elevSvg(t);
   const seasonSection = seasonHtml(t);
+  // The words the full trail page carries before its scripts run (see
+  // fullTrailPage): what the walk is, where to start, how to follow it, water,
+  // huts and notes. The month grid and the route-view switch need this page's
+  // own styles, so they stay out; the app draws both once it loads.
+  PREFILL.set(`${LANG}:${slug}`, [
+    t.about ? aboutHtml(t) : paragraphs(pageDesc),
+    startHtml, directionsHtml, waterHtml, rifugiHtml, tipsHtml,
+  ].filter(Boolean).join('\n'));
   const nearbyHtml = nearbySection(t, slug, all);
 
   return `<!DOCTYPE html>
@@ -1258,7 +1299,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261208-4">
+<link rel="stylesheet" href="${up}styles.css?v=20261210-1">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1496,7 +1537,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261207-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-1"></script>
 </body>
 </html>
 `;
@@ -1567,7 +1608,7 @@ function updateBrowseIndex(entries) {
       (r) =>
         `<p style="font-weight:700;color:var(--ink);break-inside:avoid;">${escapeHtml(REGION_LABEL[r])}</p>\n` +
         byRegion[r]
-          .map((e) => `<a href="trail.html?id=${encodeURIComponent(e.slug || e.id)}" style="display:block;color:inherit;">${escapeHtml(e.name)}</a>`)
+          .map((e) => `<a href="trails/${encodeURIComponent(e.slug || e.id)}.html" style="display:block;color:inherit;">${escapeHtml(e.name)}</a>`)
           .join('\n')
     )
     .join('\n');
@@ -1579,7 +1620,10 @@ function updateBrowseIndex(entries) {
 // ---------------------------------------------------------------
 // 6. Main
 // ---------------------------------------------------------------
-function main() {
+// The published walks with their slugs, and the short list each page uses for
+// its neighbours. main() writes their pages; tests read the words the pages
+// carry through summaryPage() below.
+function publishedEntries() {
   const sourceTrails = loadTrails();
   const slugOverrides = loadSlugOverrides(ROOT);
   const catalog = buildCanonicalCatalog(sourceTrails, { slugOverrides });
@@ -1600,6 +1644,34 @@ function main() {
     throw new Error(`Trail slug overrides are unusable:\n  ${slugProblems.join('\n  ')}`);
   }
   const trails = sourceTrails.filter(trail => publishedIds.has(trail.id));
+  const seen = new Set();
+  const entries = [];
+  for (const t of trails) {
+    const slug = canonicalSlug.get(t.id);
+    if (seen.has(slug)) throw new Error(`Duplicate validated slug: ${slug}`);
+    seen.add(slug);
+    entries.push({ t, slug });
+  }
+  const all = entries.map(({ t, slug }) => ({
+    id: t.id, slug, name: t.name, valley: t.valley, region: t.region,
+    distance: t.distance, safetyLevel: t.safetyLevel,
+  }));
+  return { sourceTrails, slugOverrides, canonicalSlug, catalog, trails, entries, all };
+}
+
+// The generated page a walk's words come from (title, description, the text in
+// the About card), before fullTrailPage puts them into the app page.
+let SUMMARY_CACHE = null;
+function summaryPage(slug, lang = 'en') {
+  if (!SUMMARY_CACHE) SUMMARY_CACHE = publishedEntries();
+  const entry = SUMMARY_CACHE.entries.find(e => e.slug === slug);
+  if (!entry) throw new Error(`summaryPage: no published walk ${slug}`);
+  return trailPage(entry.t, slug, SUMMARY_CACHE.all, lang);
+}
+
+function main() {
+  const { sourceTrails, slugOverrides, canonicalSlug, catalog, trails, entries, all } = publishedEntries();
+  const seen = new Set(entries.map(({ slug }) => slug));
   console.log(
     `Loaded ${sourceTrails.length} trails; ${trails.length} pass publication validation `
     + `and ${catalog.excluded.length} remain drafts.`
@@ -1608,7 +1680,6 @@ function main() {
   if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
   if (!fs.existsSync(IT_OUT_DIR)) fs.mkdirSync(IT_OUT_DIR, { recursive: true });
 
-  const seen = new Set();
   const urls = [
     `${BASE_URL}/`,
     `${BASE_URL}/browse-trails.html`,
@@ -1621,19 +1692,6 @@ function main() {
     ...sitemapGuides().map(page => `${BASE_URL}/${page}`),
   ];
 
-  // Pass 1: assign slugs so every page can link to its neighbours.
-  const entries = [];
-  for (const t of trails) {
-    const slug = canonicalSlug.get(t.id);
-    if (seen.has(slug)) throw new Error(`Duplicate validated slug: ${slug}`);
-    seen.add(slug);
-    entries.push({ t, slug });
-  }
-  const all = entries.map(({ t, slug }) => ({
-    id: t.id, slug, name: t.name, valley: t.valley, region: t.region,
-    distance: t.distance, safetyLevel: t.safetyLevel,
-  }));
-
   // Pass 2: write pages.
   let written = 0;
   const indexEntries = [];
@@ -1643,11 +1701,11 @@ function main() {
     .map(url => url.slice(BASE_URL.length + 1))
     .filter(page => fs.existsSync(path.join(ROOT, IT_DIR, page || 'index.html')))
     .map(page => `${BASE_URL}/${IT_DIR}/${page}`);
+  const appPage = APP_TRAIL_PAGE('en');
+  const appPageIt = APP_TRAIL_PAGE('it');
   for (const { t, slug } of entries) {
-    const englishPage = trailPage(t, slug, all);
-    fs.writeFileSync(path.join(OUT_DIR, `${slug}.html`),
-      ONE_PAGE_PILOT.has(slug) ? onePageTrailPage(englishPage, slug) : englishPage, 'utf8');
-    fs.writeFileSync(path.join(IT_OUT_DIR, `${slug}.html`), trailPage(t, slug, all, 'it'), 'utf8');
+    fs.writeFileSync(path.join(OUT_DIR, `${slug}.html`), fullTrailPage(trailPage(t, slug, all), slug, t, 'en', appPage), 'utf8');
+    fs.writeFileSync(path.join(IT_OUT_DIR, `${slug}.html`), fullTrailPage(trailPage(t, slug, all, 'it'), slug, t, 'it', appPageIt), 'utf8');
     urls.push(`${BASE_URL}/trails/${slug}.html`);
     italianUrls.push(`${BASE_URL}/${IT_DIR}/trails/${slug}.html`);
     indexEntries.push({ id: t.id, slug, name: t.name, region: t.region });
@@ -1709,4 +1767,4 @@ function main() {
 
 if(require.main === module) main();
 
-module.exports = { ONE_PAGE_PILOT, onePageTrailPage, TIER_BADGE, badgeForTrail, directionsSection, displayStartLabel, displayWaterLabel, displayWaterLines, photoHtml, photoCreditHtml, publicAssetUrl, trailPageAssetUrl, trailPage };
+module.exports = { fullTrailPage, publishedEntries, summaryPage, TIER_BADGE, badgeForTrail, directionsSection, displayStartLabel, displayWaterLabel, displayWaterLines, photoHtml, photoCreditHtml, publicAssetUrl, trailPageAssetUrl, trailPage };

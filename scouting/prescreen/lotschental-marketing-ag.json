@@ -1,0 +1,608 @@
+{
+ "publisher": "Lötschental Marketing AG",
+ "slug": "lotschental-marketing-ag",
+ "funnel": {
+  "tours": 32,
+  "outOfScope": 0,
+  "size": 12,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 5,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 2,
+   "a fold the board line does not have": 2,
+   "length differs from the published km": 1
+  },
+  "heldByRoadsOrGrade": 4,
+  "worthReading": 11
+ },
+ "rows": [
+  {
+   "id": "23062556",
+   "title": "Escursione alle suone Visperi",
+   "url": "https://www.outdooractive.com/it/r/23062556",
+   "step": "size",
+   "why": "one way, doubled 16.0 km / 255 m",
+   "km": 16,
+   "up": 255,
+   "time": "1:45",
+   "oneWay": true
+  },
+  {
+   "id": "23027712",
+   "title": "Suone Beitra",
+   "url": "https://www.outdooractive.com/it/r/23027712",
+   "step": "drawn",
+   "why": "",
+   "km": 5.4,
+   "up": 181,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.995475113122172,
+    "lc": 0.976491862567812,
+    "km": 5.857356171460368,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.96 (245 m)"
+   ],
+   "boardFold": "km 2.96 (245 m)",
+   "lanes": 46,
+   "mainRoad": 0,
+   "shade": 20,
+   "t2": 110,
+   "t3": 0
+  },
+  {
+   "id": "22970446",
+   "title": "Variato: percorso circolare intorno a Turtmann",
+   "url": "https://www.outdooractive.com/it/r/22970446",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 95% of the line is within 25 m of the guide; the line is 27.79 km against 14.1 km published (97% apart); no OSM path within 50 m of the guide for about 1800 m, first",
+   "km": 14.1,
+   "up": 737,
+   "time": "5:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9306930693069307,
+    "lc": 0.945379723157501,
+    "km": 27.78673707252425,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23058530",
+   "title": "4 Alps hike",
+   "url": "https://www.outdooractive.com/it/r/23058530",
+   "step": "size",
+   "why": "14.4 km / 842 m published"
+  },
+  {
+   "id": "22980112",
+   "title": "Percorso culturale Ausserberg - Raron",
+   "url": "https://www.outdooractive.com/it/r/22980112",
+   "step": "drawn",
+   "why": "",
+   "km": 9,
+   "up": 330,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.992389965213095,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.09 (303 m), km 5.9 (303 m)",
+    "variant"
+   ],
+   "boardFold": "km 3.09 (303 m), km 5.9 (303 m)",
+   "lanes": 45,
+   "mainRoad": 190,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23027625",
+   "title": "Reblehrpfad-Tärbiner Kulturwäg",
+   "url": "https://www.outdooractive.com/it/r/23027625",
+   "step": "size",
+   "why": "one way, doubled 15.6 km / 785 m",
+   "km": 15.6,
+   "up": 785,
+   "time": "3:15",
+   "oneWay": true
+  },
+  {
+   "id": "22980744",
+   "title": "Percorso ad anello nella valle di Bietsch",
+   "url": "https://www.outdooractive.com/it/r/22980744",
+   "step": "drawn",
+   "why": "",
+   "km": 7.2,
+   "up": 373,
+   "time": "2:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.270038510384205,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 22,
+   "mainRoad": 0,
+   "shade": 5,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "6651230",
+   "title": "Audio route Kippel",
+   "url": "https://www.outdooractive.com/it/r/6651230",
+   "step": "size",
+   "why": "1.0 km / 38 m published"
+  },
+  {
+   "id": "6651827",
+   "title": "Audio route Wiler",
+   "url": "https://www.outdooractive.com/it/r/6651827",
+   "step": "size",
+   "why": "0.6 km / 27 m published"
+  },
+  {
+   "id": "2811495",
+   "title": "Percorso delle leggende della Val Lötschen",
+   "url": "https://www.outdooractive.com/it/r/2811495",
+   "step": "size",
+   "why": "one way, doubled 18.6 km / 467 m",
+   "km": 18.6,
+   "up": 467,
+   "time": "2:40",
+   "oneWay": true
+  },
+  {
+   "id": "23039990",
+   "title": "Percorso delle citazioni di donne",
+   "url": "https://www.outdooractive.com/it/r/23039990",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 435,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.6954415509433165,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes"
+   ],
+   "lanes": 22,
+   "mainRoad": 0,
+   "shade": 59,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23062089",
+   "title": "Attraverso la riserva naturale Pfynwald",
+   "url": "https://www.outdooractive.com/it/r/23062089",
+   "step": "size",
+   "why": "one way, doubled 22.6 km / 218 m",
+   "km": 22.6,
+   "up": 218,
+   "time": "3:01",
+   "oneWay": true
+  },
+  {
+   "id": "23061469",
+   "title": "Ponte del diavolo con Roggendorf Erschmatt",
+   "url": "https://www.outdooractive.com/it/r/23061469",
+   "step": "size",
+   "why": "one way, doubled 16.8 km / 923 m",
+   "km": 16.8,
+   "up": 923,
+   "time": "3:15",
+   "oneWay": true
+  },
+  {
+   "id": "23027814",
+   "title": "Suone Bodmeri e sentiero delle cappelle",
+   "url": "https://www.outdooractive.com/it/r/23027814",
+   "step": "line",
+   "why": "the line goes out and comes straight back 2 times mid-walk, at km 1.51 (58 m), km 1.66 (149 m)",
+   "km": 9.1,
+   "up": 355,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9960681520314548,
+    "lc": 0.9921700223713646,
+    "km": 9.342906670157744,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "22980339",
+   "title": "Adventure hike in the UNESCO World Natural Heritage",
+   "url": "https://www.outdooractive.com/it/r/22980339",
+   "step": "held",
+   "why": "170 m graded T3 or harder in OSM",
+   "km": 3.6,
+   "up": 366,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.6842931499872296,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 10,
+   "mainRoad": 70,
+   "shade": 30,
+   "t2": 760,
+   "t3": 170
+  },
+  {
+   "id": "22984745",
+   "title": "Flora - acqua - fauna: vivere/godere",
+   "url": "https://www.outdooractive.com/it/r/22984745",
+   "step": "size",
+   "why": "one way, doubled 24.8 km / 764 m",
+   "km": 24.8,
+   "up": 764,
+   "time": "4:15",
+   "oneWay": true
+  },
+  {
+   "id": "808107525",
+   "title": "Percorso esperienziale Steg-Hohtenn",
+   "url": "https://www.outdooractive.com/it/r/808107525",
+   "step": "held",
+   "why": "800 m on tertiary or bigger roads",
+   "km": 4.4,
+   "up": 202,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.626227873262262,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.17 (162 m), km 0.38 (383 m), km 0.6 (162 m)"
+   ],
+   "boardFold": "km 0.17 (162 m), km 0.38 (383 m), km 0.6 (162 m)",
+   "lanes": 38,
+   "mainRoad": 800,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23028022",
+   "title": "Sentiero ad alta quota Visperterminen – Gspon",
+   "url": "https://www.outdooractive.com/it/r/23028022",
+   "step": "size",
+   "why": "one way, doubled 17.2 km / 900 m",
+   "km": 17.2,
+   "up": 900,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "23027938",
+   "title": "Percorso panoramico Giw – Gebidum",
+   "url": "https://www.outdooractive.com/it/r/23027938",
+   "step": "drawn",
+   "why": "",
+   "km": 8.6,
+   "up": 480,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9971910112359551,
+    "lc": 0.9751479289940829,
+    "km": 8.67374400719255,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 6090,
+   "t3": 0
+  },
+  {
+   "id": "37124631",
+   "title": "Panoramic winter hiking route Moosalp",
+   "url": "https://www.outdooractive.com/it/r/37124631",
+   "step": "size",
+   "why": "18.4 km / 527 m published"
+  },
+  {
+   "id": "23062268",
+   "title": "Escursione lungo la Suonen Bürchen – Brandalp",
+   "url": "https://www.outdooractive.com/it/r/23062268",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 260,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9942112879884226,
+    "lc": 1,
+    "km": 7.814575362645615,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 4,
+   "mainRoad": 0,
+   "shade": 89,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23061788",
+   "title": "Sentiero panoramico Stand (Moosalp)",
+   "url": "https://www.outdooractive.com/it/r/23061788",
+   "step": "drawn",
+   "why": "",
+   "km": 6.4,
+   "up": 197,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9825242718446602,
+    "lc": 0.9913494809688581,
+    "km": 6.346421294262852,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.66 (155 m)",
+    "line goes round a gap in the map: km 2.52 (about 200 m)",
+    "snowshoes"
+   ],
+   "boardFold": "km 2.66 (155 m)",
+   "lanes": 8,
+   "mainRoad": 0,
+   "shade": 70,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "2811778",
+   "title": "Percorso di riflessione Blatten - Kühmatt",
+   "url": "https://www.outdooractive.com/it/r/2811778",
+   "step": "line",
+   "why": "only 42% of the guide is within 25 m of the line; the line is 2.07 km against 5 km published (59% apart); no OSM path within 50 m of the guide for about 9000 m, first at km 0.00",
+   "km": 5,
+   "up": 107,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.41688654353562005,
+    "lc": 1,
+    "km": 2.0656131731645027,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23026856",
+   "title": "Percorso panoramico di Gspon",
+   "url": "https://www.outdooractive.com/it/r/23026856",
+   "step": "drawn",
+   "why": "",
+   "km": 9.3,
+   "up": 480,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.994750656167979,
+    "lc": 0.9882978723404255,
+    "km": 9.587192153391848,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 6.1 (157 m)",
+    "lift"
+   ],
+   "boardFold": "km 6.1 (157 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 46,
+   "t2": 3040,
+   "t3": 0
+  },
+  {
+   "id": "37232264",
+   "title": "Quiet hike in magnificent mountain scenery",
+   "url": "https://www.outdooractive.com/it/r/37232264",
+   "step": "held",
+   "why": "520 m on tertiary or bigger roads",
+   "km": 10.2,
+   "up": 328,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.878073465840096,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.75 (55 m), km 6.13 (55 m)",
+    "variant"
+   ],
+   "boardFold": "km 3.75 (55 m), km 6.13 (55 m)",
+   "lanes": 55,
+   "mainRoad": 520,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "6650905",
+   "title": "Audiopercorso Ferden",
+   "url": "https://www.outdooractive.com/it/r/6650905",
+   "step": "line",
+   "why": "the line is 2.27 km against 1.5 km published (51% apart)",
+   "km": 1.5,
+   "up": 91,
+   "time": "0:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9504132231404959,
+    "lc": 0.9543859649122807,
+    "km": 2.271961883339083,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "23521924",
+   "title": "Ponte Bhutan nel Parco Naturale Pfyn-Finges",
+   "url": "https://www.outdooractive.com/it/r/23521924",
+   "step": "held",
+   "why": "1030 m on tertiary or bigger roads",
+   "km": 7,
+   "up": 228,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9901800327332242,
+    "km": 7.061686763404417,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.19 (104 m)"
+   ],
+   "boardFold": "km 3.19 (104 m)",
+   "lanes": 16,
+   "mainRoad": 1030,
+   "shade": 57,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23027194",
+   "title": "Escursione ad anello ponte sospeso-Haltsuon",
+   "url": "https://www.outdooractive.com/it/r/23027194",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 86,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.5430679349876257,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 25,
+   "mainRoad": 250,
+   "shade": 27,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23067292",
+   "title": "Percorso dei pianeti Visp",
+   "url": "https://www.outdooractive.com/it/r/23067292",
+   "step": "drawn",
+   "why": "",
+   "km": 14.8,
+   "up": 194,
+   "time": "2:10",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.785971332572048,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 25,
+   "mainRoad": 270,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "805154902",
+   "title": "Schalb - Pletschen - Moosalp",
+   "url": "https://www.outdooractive.com/it/r/805154902",
+   "step": "drawn",
+   "why": "",
+   "km": 10,
+   "up": 249,
+   "time": "1:40",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.933824164825293,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 73,
+   "t2": 1900,
+   "t3": 0
+  },
+  {
+   "id": "804594658",
+   "title": "Alpine Passes route Binn - Saflischpass - Rosswald",
+   "url": "https://www.outdooractive.com/it/r/804594658",
+   "step": "size",
+   "why": "19.8 km / 1273 m published"
+  },
+  {
+   "id": "42791919",
+   "title": "Percorso escursionistico ad anello Tärbiner",
+   "url": "https://www.outdooractive.com/it/r/42791919",
+   "step": "line",
+   "why": "the line goes out and comes straight back 2 times mid-walk, at km 8.12 (346 m), km 8.60 (484 m)",
+   "km": 10.2,
+   "up": 364,
+   "time": "2:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9941060903732809,
+    "km": 10.924971837727318,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  }
+ ]
+}

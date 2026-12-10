@@ -1,0 +1,496 @@
+{
+ "publisher": "VISIT Glarnerland AG",
+ "slug": "visit-glarnerland-ag",
+ "funnel": {
+  "tours": 25,
+  "outOfScope": 0,
+  "size": 8,
+  "noFigures": 0,
+  "grade": 1,
+  "duplicate": 0,
+  "lineRefused": 0,
+  "lineRefusedBy": {},
+  "heldByRoadsOrGrade": 4,
+  "worthReading": 12
+ },
+ "rows": [
+  {
+   "id": "57377652",
+   "title": "Percorso dei fiori a Tschinglen",
+   "url": "https://www.outdooractive.com/it/r/57377652",
+   "step": "drawn",
+   "why": "",
+   "km": 1.8,
+   "up": 100,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 1.777669350293223,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.03 (353 m)",
+    "lift"
+   ],
+   "boardFold": "km 1.03 (353 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 4,
+   "t2": 1780,
+   "t3": 0
+  },
+  {
+   "id": "810829911",
+   "title": "Segnes Trek - Stage 4 in the Glarus region: Segnespass - Martinsmad",
+   "url": "https://www.outdooractive.com/it/r/810829911",
+   "step": "size",
+   "why": "one way, doubled 13.2 km / 1677 m",
+   "km": 13.2,
+   "up": 1677,
+   "time": "3:25",
+   "oneWay": true
+  },
+  {
+   "id": "806371741",
+   "title": "Stage 01 Kärpf trek - from Mettmen via Matzlenstock to the Leglerhütte",
+   "url": "https://www.outdooractive.com/it/r/806371741",
+   "step": "size",
+   "why": "6.1 km / 839 m published"
+  },
+  {
+   "id": "31731310",
+   "title": "Escursione panoramica Braunwald 810",
+   "url": "https://www.outdooractive.com/it/r/31731310",
+   "step": "drawn",
+   "why": "",
+   "km": 9.1,
+   "up": 382,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9971910112359551,
+    "lc": 0.9905982905982906,
+    "km": 9.266258443850047,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 38,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34188048",
+   "title": "Winter circular hike Village - Grotzenbüel - Village",
+   "url": "https://www.outdooractive.com/it/r/34188048",
+   "step": "held",
+   "why": "76% on lanes",
+   "km": 6,
+   "up": 327,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9926062846580407,
+    "lc": 1,
+    "km": 5.836161170411928,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 76,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59873716",
+   "title": "Percorso escursionistico ad anello lago Mettmensee",
+   "url": "https://www.outdooractive.com/it/r/59873716",
+   "step": "drawn",
+   "why": "",
+   "km": 2.5,
+   "up": 61,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.476105042854056,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 33,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802691037",
+   "title": "Escursione circolare Firstboden (Spedizione Tschinglen)",
+   "url": "https://www.outdooractive.com/it/r/802691037",
+   "step": "size",
+   "why": "one way, doubled 13.0 km / 1112 m",
+   "km": 13,
+   "up": 1112,
+   "time": "2:35",
+   "oneWay": true
+  },
+  {
+   "id": "27188810",
+   "title": "Segnes Pass",
+   "url": "https://www.outdooractive.com/it/r/27188810",
+   "step": "size",
+   "why": "17.4 km / 1111 m published"
+  },
+  {
+   "id": "31735422",
+   "title": "Escursione circolare Lago Oberblegi 816",
+   "url": "https://www.outdooractive.com/it/r/31735422",
+   "step": "drawn",
+   "why": "",
+   "km": 8.6,
+   "up": 77,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9985611510791367,
+    "lc": 0.998114985862394,
+    "km": 8.620432952724206,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 5,
+   "mainRoad": 0,
+   "shade": 21,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "31772028",
+   "title": "Camminata estiva Nussbüel 825",
+   "url": "https://www.outdooractive.com/it/r/31772028",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 97,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.6423239289470666,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 36,
+   "mainRoad": 0,
+   "shade": 37,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "38589647",
+   "title": "Sentiero montano Linthal - Braunwald",
+   "url": "https://www.outdooractive.com/it/r/38589647",
+   "step": "drawn",
+   "why": "",
+   "km": 3.2,
+   "up": 594,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.994269340974212,
+    "lc": 1,
+    "km": 3.1477991652445563,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 26,
+   "mainRoad": 0,
+   "shade": 66,
+   "t2": 1200,
+   "t3": 0
+  },
+  {
+   "id": "38469283",
+   "title": "Orenplatte",
+   "url": "https://www.outdooractive.com/it/r/38469283",
+   "step": "drawn",
+   "why": "",
+   "km": 5.9,
+   "up": 209,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.984352773826458,
+    "km": 6.254675181878745,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.99 (117 m)",
+    "lift"
+   ],
+   "boardFold": "km 5.99 (117 m)",
+   "lanes": 24,
+   "mainRoad": 0,
+   "shade": 48,
+   "t2": 3880,
+   "t3": 0
+  },
+  {
+   "id": "32506362",
+   "title": "Passeggiata tra i villaggi Linthal-Schwanden",
+   "url": "https://www.outdooractive.com/it/r/32506362",
+   "step": "held",
+   "why": "500 m on tertiary or bigger roads",
+   "km": 12.4,
+   "up": 33,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.381707370278326,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.61 (142 m), km 4.75 (142 m)",
+    "lift"
+   ],
+   "boardFold": "km 4.61 (142 m), km 4.75 (142 m)",
+   "lanes": 45,
+   "mainRoad": 500,
+   "shade": 7,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "38589206",
+   "title": "Urnerboden - Braunwald",
+   "url": "https://www.outdooractive.com/it/r/38589206",
+   "step": "drawn",
+   "why": "",
+   "km": 8.8,
+   "up": 412,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9986357435197817,
+    "lc": 0.9791449426485923,
+    "km": 8.982627064092291,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 50,
+   "mainRoad": 0,
+   "shade": 20,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "64804348",
+   "title": "Gamperduner Stäfeli",
+   "url": "https://www.outdooractive.com/it/r/64804348",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 390,
+   "time": "1:25",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.565407198876026,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 42,
+   "mainRoad": 0,
+   "shade": 24,
+   "t2": 340,
+   "t3": 0
+  },
+  {
+   "id": "32505768",
+   "title": "Braunwald - Leuggelen - Schwändi",
+   "url": "https://www.outdooractive.com/it/r/32505768",
+   "step": "drawn",
+   "why": "",
+   "km": 13.4,
+   "up": 345,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.999000999000999,
+    "lc": 0.9986859395532195,
+    "km": 13.298593237089364,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 30,
+   "mainRoad": 0,
+   "shade": 32,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34002800",
+   "title": "Day hike Aeugsten Hut - Murg Lakes - Merlen",
+   "url": "https://www.outdooractive.com/it/r/34002800",
+   "step": "size",
+   "why": "13.5 km / 897 m published"
+  },
+  {
+   "id": "800165720",
+   "title": "Tour dei crochi a Braunwald",
+   "url": "https://www.outdooractive.com/it/r/800165720",
+   "step": "held",
+   "why": "77% on lanes",
+   "km": 6,
+   "up": 322,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9979633401221996,
+    "lc": 1,
+    "km": 5.930793231915363,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 77,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "35769394",
+   "title": "Escursione ad anello Schiben Weissenberge",
+   "url": "https://www.outdooractive.com/it/r/35769394",
+   "step": "drawn",
+   "why": "",
+   "km": 9.6,
+   "up": 393,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.605101747847764,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.56 (354 m), km 6.05 (345 m)",
+    "lift"
+   ],
+   "boardFold": "km 3.56 (354 m), km 6.05 (345 m)",
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 9,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "812239316",
+   "title": "Nussbüel: A Nature Experience on an Accessible Trail (825)",
+   "url": "https://www.outdooractive.com/it/r/812239316",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 100,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.642881727365858,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 36,
+   "mainRoad": 0,
+   "shade": 37,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55123480",
+   "title": "Passeggiate nel paese di Braunwald",
+   "url": "https://www.outdooractive.com/it/r/55123480",
+   "step": "held",
+   "why": "99% on lanes",
+   "km": 3.8,
+   "up": 139,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.73451410343034,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 99,
+   "mainRoad": 0,
+   "shade": 8,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806459502",
+   "title": "Accesso alla capanna Martinsmadhütte SAC da Tschinglen",
+   "url": "https://www.outdooractive.com/it/r/806459502",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): attrezzati con caten",
+   "km": 5.8,
+   "up": 566,
+   "time": "1:45",
+   "oneWay": true
+  },
+  {
+   "id": "55474457",
+   "title": "Village - Sports lifts",
+   "url": "https://www.outdooractive.com/it/r/55474457",
+   "step": "size",
+   "why": "1.3 km / 38 m published"
+  },
+  {
+   "id": "50667592",
+   "title": "Audio drama route Elm – Schwanden",
+   "url": "https://www.outdooractive.com/it/r/50667592",
+   "step": "size",
+   "why": "15.6 km / 70 m published"
+  },
+  {
+   "id": "57694696",
+   "title": "Braunwald story walk",
+   "url": "https://www.outdooractive.com/it/r/57694696",
+   "step": "size",
+   "why": "1.4 km / 54 m published"
+  }
+ ]
+}

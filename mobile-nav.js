@@ -174,7 +174,14 @@
       event.preventDefault();
       const next = window.location.pathname.split('/').pop() + window.location.search + window.location.hash;
       if(window.DoloPawsAuthUI && typeof window.DoloPawsAuthUI.openSignup === 'function'){
-        window.DoloPawsAuthUI.openSignup({ next });
+        // Same words as the Trails page's "Keep {name}'s walks" card.
+        const pending = pendingDogProfile();
+        const i18n = window.DoloPawsI18n;
+        window.DoloPawsAuthUI.openSignup({
+          next,
+          title: pending ? copy('mobile.banner.save', 'Save {name}’s profile', { name: pending.name }) : '',
+          hint: i18n && typeof i18n.phrase === 'function' ? i18n.phrase('Free, and takes a few seconds.') : 'Free, and takes a few seconds.',
+        });
         return;
       }
       const account = document.getElementById('accountBtn');
@@ -808,7 +815,7 @@
           // Name on one line, the area under it, as on the homepage menu.
           const a = document.createElement('a');
           a.className = 'nav-dogmenu-item nav-dogmenu-recent';
-          a.href = prefix + 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id)));
+          a.href = prefix + (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(item.id) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id))));
           const name = document.createElement('span');
           name.className = 'nav-dogmenu-recent-name';
           name.textContent = item.name;
@@ -918,7 +925,7 @@
           }
           // i18n first, auth-ui's modal copy calls window.t().
           const script = loadScript('i18n.js?v=20261202-95')
-            .then(() => loadScript('auth-ui.js?v=20261203-31'));
+            .then(() => loadScript('auth-ui.js?v=20261210-1'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
           // the document so ../ prefixes on trail pages work.
