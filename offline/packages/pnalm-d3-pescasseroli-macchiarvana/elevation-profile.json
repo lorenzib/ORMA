@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-d3-pescasseroli-macchiarvana",
+  "distanceKm": 11.9,
+  "ascentM": 324,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1145
+    },
+    {
+      "km": 0.9,
+      "elev": 1135
+    },
+    {
+      "km": 1.9,
+      "elev": 1135
+    },
+    {
+      "km": 2.7,
+      "elev": 1167
+    },
+    {
+      "km": 3.7,
+      "elev": 1279
+    },
+    {
+      "km": 4.5,
+      "elev": 1376
+    },
+    {
+      "km": 5.5,
+      "elev": 1443
+    },
+    {
+      "km": 5.9,
+      "elev": 1465
+    },
+    {
+      "km": 6.2,
+      "elev": 1438
+    },
+    {
+      "km": 7.1,
+      "elev": 1430
+    },
+    {
+      "km": 8,
+      "elev": 1306
+    },
+    {
+      "km": 8.9,
+      "elev": 1201
+    },
+    {
+      "km": 9.8,
+      "elev": 1141
+    },
+    {
+      "km": 10.5,
+      "elev": 1126
+    },
+    {
+      "km": 10.8,
+      "elev": 1131
+    },
+    {
+      "km": 11.7,
+      "elev": 1142
+    },
+    {
+      "km": 11.9,
+      "elev": 1145
+    }
+  ]
+}

@@ -9471,6 +9471,69 @@
         "highPoint": 1623
       }
     },
+    "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+      "highPoint": 1423,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1423
+      }
+    },
+    "pnalm-d3-pescasseroli-macchiarvana": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
+      }
+    },
+    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+      "highPoint": 1462,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1462
+      }
+    },
+    "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
+    "pnalm-s4-il-campo-monna-della-rapanella": {
+      "highPoint": 1834,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1834
+      }
+    },
     "pomarolo-savignano": {
       "highPoint": 507,
       "snow": {

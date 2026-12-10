@@ -248,7 +248,7 @@ const walks = [
   {
     id: 'pnalm-q7-ponte-del-nibbio-valle-lattara',
     code: 'Q7', rel: 16178451, iti: 4252,
-    name: 'From the Ponte del Nibbio up park path Q7 to the Rifugio di Val Lattara',
+    name: 'From the Ponte del Nibbio up park path Q7 to the Valle Lattara',
     slug: 'alvito-ponte-del-nibbio-sentiero-q7-valle-lattara',
     gloss: 'park path Q7 of the Abruzzo, Lazio and Molise National Park, from the Ponte del Nibbio on the road from Pescasseroli to the Val di Comino up a long forest track through the woods of the Lazio side of the park to the Valle Lattara and its shelter, and back the same way',
     pageName: 'Q7 Ponte del Nibbio – Valle Lattara',

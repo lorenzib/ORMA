@@ -6817,6 +6817,46 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "A9 Belvedere – Colli Alti – Valle di Prato Rosso",
+      "quote": "A9 · Belvedere - Colli Alti - Valle di Prato Rosso · Aperto · Tempo di percorrenza: 2 ore · Difficoltà: E - Escursionistico · Lunghezza: 4.191 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d3-pescasseroli-macchiarvana": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D3 Pescasseroli – Macchiarvana",
+      "quote": "D3 · Pescasseroli - Macchiarvana · Aperto · Partenza: Pescasseroli · Arrivo: Macchiarvana · Tempo di percorrenza: 2 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.065 km · Comuni interessati: Pescasseroli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D6 Bellaveduta – Colli Alti",
+      "quote": "D6 · Bellaveduta - Colli Alti · Aperto · Partenza: Bellaveduta · Arrivo: Colli Alti · Tempo di percorrenza: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.827 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-s4-il-campo-monna-della-rapanella": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "S4 Il Campo – I Morroni",
+      "quote": "S4 · Il Campo - I Morroni · Aperto · Partenza: Il Campo · Arrivo: I Morroni · Tempo di percorrenza: 3 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 5.976 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "Q7 Ponte del Nibbio – Valle Lattara",
+      "quote": "Q7 · Ponte del Nibbio - Valle Lattara · Aperto · Partenza: Ponte del Nibbio · Arrivo: Valle Lattara · Tempo di percorrenza: 3 ore 10 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.042 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }

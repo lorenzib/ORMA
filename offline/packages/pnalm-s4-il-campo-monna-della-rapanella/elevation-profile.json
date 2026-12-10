@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-s4-il-campo-monna-della-rapanella",
+  "distanceKm": 10.4,
+  "ascentM": 611,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1204
+    },
+    {
+      "km": 0.8,
+      "elev": 1274
+    },
+    {
+      "km": 1.6,
+      "elev": 1313
+    },
+    {
+      "km": 2.4,
+      "elev": 1367
+    },
+    {
+      "km": 3.2,
+      "elev": 1466
+    },
+    {
+      "km": 4,
+      "elev": 1620
+    },
+    {
+      "km": 4.8,
+      "elev": 1757
+    },
+    {
+      "km": 5.2,
+      "elev": 1834
+    },
+    {
+      "km": 5.4,
+      "elev": 1815
+    },
+    {
+      "km": 6.2,
+      "elev": 1645
+    },
+    {
+      "km": 7,
+      "elev": 1482
+    },
+    {
+      "km": 7.8,
+      "elev": 1398
+    },
+    {
+      "km": 8.6,
+      "elev": 1335
+    },
+    {
+      "km": 9.4,
+      "elev": 1295
+    },
+    {
+      "km": 10.2,
+      "elev": 1215
+    },
+    {
+      "km": 10.4,
+      "elev": 1204
+    }
+  ]
+}

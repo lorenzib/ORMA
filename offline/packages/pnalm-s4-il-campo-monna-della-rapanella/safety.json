@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-s4-il-campo-monna-della-rapanella",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 611,
+    "highestPointM": 1834,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 41.89724,
+    "lng": 13.691425,
+    "label": "The fountain at Il Campo on the road to La Guardia above Lecce nei Marsi, where park path S4 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "A steady climb of about 600 m: the pass is high and open, so turn back in mist or storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Il Campo above Lecce nei Marsi up park path S4 to the Monna della Rapanella pass": "Da Il Campo sopra Lecce nei Marsi al valico della Monna della Rapanella, sentiero S4",
+    "The fountain at Il Campo on the road to La Guardia above Lecce nei Marsi, where park path S4 starts": "La fontanella di Il Campo sulla strada per La Guardia sopra Lecce nei Marsi, dove parte il sentiero S4 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "A steady climb of about 600 m: the pass is high and open, so turn back in mist or storms.": "Una salita costante di circa 600 m: il valico è alto e scoperto, quindi torna indietro con nebbia o temporali."
+  }
+}
