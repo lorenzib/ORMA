@@ -14,6 +14,7 @@
 //
 //   lines     draw each walk's line with build-board-line (skips lines already drawn)
 //   images    copy each photo into images/trails/ (photo.src) and check it is there
+//             (a walk with `photo: null` has no photo yet: see "map picture" below)
 //   promote   promote-osm-trails --region board
 //   seasons   add each walk's entry to data/trail-seasons.json, leaving every other walk's as it is
 //   records   the audit records in trail-audits.js, route sources, slugs, photo overrides, Italian names
@@ -63,6 +64,24 @@ const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json',
 // conflict both sides' lines are kept (git merge-file --union).
 const ADD_ONLY_TEXT = ['scouting/RULES.md', 'regions-config.js'];
 
+// ---------------------------------------------------------------- map picture
+// Owner, 10 December 2026 (scouting/RULES.md, Photo): a walk that passes every
+// check but has no usable photo is built with `photo: null` and a `photoWanted`
+// line saying what photo is missing. Its picture is ORMA's route map of the
+// walk (its line and its climb, drawn by scripts/render-trail-illustrations.js
+// and labelled ROUTE MAP), imageSourceType 'orma-route-map'. It keeps the
+// Verified seal ("keep the Verified seal on map-picture walks"): the photo
+// check is not part of what it is verified for until its photo arrives. It is
+// not an illustration under the 24 October rule, which still holds for drawn
+// or generated pictures (data/trail-illustrations.json).
+const mapPicture = w => w.photo === null;
+const ROUTE_MAP_TYPE = 'orma-route-map';
+const ROUTE_MAP_CREDIT = 'ORMA route map of this walk, drawn from its line and its climb; photo wanted';
+const ROUTE_MAP_CREDIT_IT = 'Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto';
+const routeMapImage = w => `images/trails/${w.id}-route-map.jpg`;
+const routeMapAlt = w => `Route map of ${w.name}: its line and its climb, drawn by ORMA`;
+const routeMapAltIt = w => `Mappa del percorso ${w.itName}: il tracciato e la salita, disegnati da ORMA`;
+
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const longDay = iso => { const d = new Date(`${iso.slice(0, 10)}T12:00:00Z`); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 const q = s => JSON.stringify(s);
@@ -95,6 +114,7 @@ function loadSpec(file) {
     ids.add(w.id);
     if (w.hours !== undefined && typeof w.hours !== 'string') problems.push(`${w.id}: hours is a string, e.g. '4.75' (the tile rounds to 5 minutes)`);
     for (const key of ['km', 'ascent', 'time']) if (w.line && w.line[key] === undefined) problems.push(`${w.id}: line.${key} is missing`);
+    if (w.photo === null && !w.photoWanted) problems.push(`${w.id}: a walk with photo: null needs photoWanted (what photo is missing)`);
     if (w.it) for (const h of w.hazards || []) if (!(w.it.hazards || [])[w.hazards.indexOf(h)]) problems.push(`${w.id}: it.hazards has no Italian for "${h.slice(0, 40)}…"`);
   }
   if (problems.length) throw new Error(`The spec ${file} is not complete:\n  ${problems.join('\n  ')}`);
@@ -206,7 +226,7 @@ async function stepLines(spec, root, log) {
 // ---------------------------------------------------------------- images
 
 function stepImages(spec, root, log) {
-  for (const w of spec.walks) {
+  for (const w of spec.walks.filter(x => !mapPicture(x))) {
     const target = path.join(root, 'images', 'trails', w.photo.local);
     if (w.photo.src) {
       const from = path.resolve(path.dirname(spec.file), w.photo.src);
@@ -259,9 +279,16 @@ function renderRecord(spec, w, t, f) {
   const links = [{ label: s.linkLabel ? s.linkLabel(w) : `${s.name || s.publisher}, ${w.pageName}`, url: w.page }, ...w.links,
     { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/copyright' }];
   const p = w.photo;
-  const photo = `${p.credit} (${p.creator} on ${p.platform === 'mapillary' ? 'Mapillary' : 'Wikimedia Commons'}, ${p.licence}), ${p.date}, ${p.distance} m from the line.`;
+  const photo = mapPicture(w)
+    ? `No photo yet (${w.photoWanted}): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).`
+    : `${p.credit} (${p.creator} on ${p.platform === 'mapillary' ? 'Mapillary' : 'Wikimedia Commons'}, ${p.licence}), ${p.date}, ${p.distance} m from the line.`;
   const header = s.header ? s.header(w) : spec.batch;
   const required = ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'];
+  // A map-picture walk is verified for every check but the photo, which is not
+  // in its list until a photo arrives (trail-trust.js needs the two lists equal).
+  const checks = mapPicture(w) ? required.filter(k => k !== 'photo') : required;
+  const list = a => q(a).replace(/"/g, "'").replace(/,/g, ', ');
+  const graduation = `{ status: 'verified', required: ${list(checks)}, completed: ${list(checks)}, blockers: {} }`;
   const start = t.startPoint;
   return `    '${w.id}': {
       // Hand audit: ${longDay(day)}, verified on arrival (${header}).
@@ -287,7 +314,7 @@ ${w.loop ? '' : `      // One way on the page with no return given: distance is 
         mapPoints: ${q(mapPoints)},
         elevation: ${q(w.elevationText)}
       },
-      graduation: { status: 'verified', required: ${q(required).replace(/"/g, "'").replace(/,/g, ', ')}, completed: ${q(required).replace(/"/g, "'").replace(/,/g, ', ')}, blockers: {} },
+      graduation: ${graduation},
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: ${indent(JSON.stringify(sources, null, 2), 8)},
@@ -337,6 +364,12 @@ function encodeCommons(file) {
 }
 
 function imageEntry(spec, w) {
+  if (mapPicture(w)) {
+    const img = routeMapImage(w);
+    return { id: w.id, approvedReviewId: `orma-route-map-${w.id}`, approvedAt: spec.at, fields: {
+      imageIcon: img, heroImage: img, imageAlt: routeMapAlt(w), imageCredit: ROUTE_MAP_CREDIT, imageCreditText: ROUTE_MAP_CREDIT,
+      imageCreator: 'ORMA', imageLicence: 'ORMA-owned', imageSourceType: ROUTE_MAP_TYPE } };
+  }
   const p = w.photo;
   const img = `images/trails/${p.local}`;
   const mly = p.platform === 'mapillary';
@@ -394,10 +427,22 @@ function stepRecords(spec, root, log) {
   for (const w of spec.walks) upsertSorted(io[ioKey], imageEntry(spec, w));
   if (write(root, IMAGES, `${JSON.stringify(io, null, 2)}\n`)) changed.push(IMAGES);
 
+
   let names = read(root, IT_NAMES);
   for (const w of spec.walks) names = upsertItName(names, w.id, w.itName);
   if (write(root, IT_NAMES, names)) changed.push(IT_NAMES);
   log(`[board-batch] records: ${changed.length ? `wrote ${changed.join(', ')}` : 'nothing to change'}`);
+}
+
+// Draws the map picture of each walk built without a photo, once: a drawing
+// already in images/trails/ is kept, so a second run changes nothing.
+async function stepDraw(spec, root, log) {
+  const todo = spec.walks.filter(w => mapPicture(w) && !fs.existsSync(path.join(root, routeMapImage(w))));
+  if (!todo.length) return;
+  const byId = promotedRecords(root);
+  const { drawCards } = require(path.join(root, 'scripts', 'render-trail-illustrations.js'));
+  await drawCards(todo.map(w => ({ trail: { ...byId[w.id], distance: w.distance, elevation: w.elevation }, file: path.join(root, routeMapImage(w)), label: 'ROUTE MAP' })));
+  log(`[board-batch] drew the map picture of ${todo.map(w => w.id).join(', ')}`);
 }
 
 // ---------------------------------------------------------------- Italian
@@ -412,8 +457,13 @@ function italianDict(spec) {
   for (const w of spec.walks) {
     const x = w.it;
     for (const k of ['gloss', 'desc', 'tips', 'terrainType', 'shadeDesc', 'terrainDesc', 'waterDesc', 'dogNotes', 'startLabel']) put(w.id, w[k], x[k]);
-    put(w.id, w.photo.alt, x.alt);
-    put(w.id, w.photo.credit, x.credit);
+    if (mapPicture(w)) {
+      out[routeMapAlt(w)] = routeMapAltIt(w);
+      out[ROUTE_MAP_CREDIT] = ROUTE_MAP_CREDIT_IT;
+    } else {
+      put(w.id, w.photo.alt, x.alt);
+      put(w.id, w.photo.credit, x.credit);
+    }
     put(w.id, w.guidance.start, x.start);
     put(w.id, w.guidance.sequence, x.sequence);
     put(w.id, w.guidance.switches || (w.guidance.steps && `${w.guidance.steps.join('; ')}.`), x.switches || (x.steps && `${x.steps.join('; ')}.`));
@@ -684,7 +734,7 @@ async function main(argv = process.argv.slice(2), { root = ROOT, log = console.l
     if (step === 'images') stepImages(spec, root, log);
     if (step === 'promote') stepPromote(spec, root, log);
     if (step === 'seasons') stepSeasons(spec, root, log, { keep: seasonKeep });
-    if (step === 'records') stepRecords(spec, root, log);
+    if (step === 'records') { stepRecords(spec, root, log); await stepDraw(spec, root, log); }
     if (step === 'generate') stepGenerate(spec, root, log);
     if (step === 'count') stepCount(spec, root, log);
     if (step === 'checks') stepChecks(spec, root, log);
@@ -698,4 +748,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { REGION_DOG_DEFAULTS, applyDogStandards, GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { ROUTE_MAP_TYPE, REGION_DOG_DEFAULTS, applyDogStandards, GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
