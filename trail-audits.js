@@ -99352,6 +99352,361 @@
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
     },
+    'pnalm-a9-pescasseroli-valle-di-prato-rosso': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 1).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “A9 Belvedere – Colli Alti – Valle di Prato Rosso”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Pescasseroli (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path A9 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 4.191 km, 2 h. Roads: none tertiary or bigger; the walk starts at the end of Via Cessaro, a residential street at the top of Pescasseroli. Ground: forest track about 3.2 km, path about 1.1 km (OSM, one way). The line is OSM hiking route A9 (relation 9630706, operator the park), 4.3 km one way, chained with no gaps; the park’s KMZ track has the same two ends (drawn downhill; the park names the ends Belvedere and Valle di Prato Rosso, OSM names the top Valle Prato Rosso, so the text names neither end beyond the valley). Figures measured by ORMA (EU-DEM 25 m: 1,175 m in Pescasseroli to about 1,425 m; DIN 33466). No other ORMA walk within 300 m except D6 of this batch, which shares about 80 m at the start. Shade 48% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pescasseroli – Valle di Prato Rosso (Abruzzo, Lazio and Molise National Park, upper Sangro valley)",
+      distance: 8.6,
+      elevation: 253,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path A9 runs one way, from Pescasseroli up the Valle di Prato Rosso (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 253 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Pescasseroli, in the upper Sangro valley, at the top of Via Cessaro on the north-eastern edge of the village, where the park’s signs for path A9 begin.",
+        "sequence": "Follow the park’s A9 signs out of the village onto a forest track, which climbs gently through woods and clearings into the Valle di Prato Rosso. The last stretch is a path up to the top of path A9, at about 1,425 m, where the park path ends. Come back the same way.",
+        "switches": "A9 signs at the top of Via Cessaro; the forest track into the Valle di Prato Rosso; the path to the top of A9; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A9 (relation 9630706), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from The top of Via Cessaro in Pescasseroli, where park path A9 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path A9 from Pescasseroli to its top end in the Valle di Prato Rosso, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path A9 one way: 4.3 km from Pescasseroli (about 1,175 m) to its top end in the Valle di Prato Rosso (about 1,425 m), grade E. There and back on the same path: 8.6 km with 253 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path A9 Belvedere – Colli Alti – Valle di Prato Rosso",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path A9 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "About half in woods along the forest track; open in the clearings and on the last stretch.",
+      terrainDescription: "A gentle climb out of Pescasseroli, the main village of the Abruzzo National Park, on a forest track through woods and clearings into the Valle di Prato Rosso, then a short path to the top of the park path, above the upper Sangro valley.",
+      waterDescription: "OSM maps no fountain or spring on the path: bring water for you and your dog from Pescasseroli.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path A9 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at the top of Via Cessaro in Pescasseroli: 4.3 km and about 250 m up to the top of path A9, then the same way back, about 2 h 50 in all, measured by ORMA. An easy first walk in the park.",
+      sourceLinks: [
+        { label: "Park path A9 Belvedere – Colli Alti – Valle di Prato Rosso (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path A9 Belvedere – Colli Alti – Valle di Prato Rosso", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route A9 (relation 9630706), the park path’s line", url: "https://www.openstreetmap.org/relation/9630706" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.810113, lng: 13.793351, label: "The top of Via Cessaro in Pescasseroli, where park path A9 starts" },
+      desc: "Park path A9 from Pescasseroli into the woods of the Valle di Prato Rosso: 8.6 km there and back with 253 m of climb, about 2 h 50."
+    },
+    'pnalm-d3-pescasseroli-macchiarvana': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 1).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “D3 Pescasseroli – Macchiarvana”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Pescasseroli (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path D3 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 6.065 km, 2 h 30. Roads: the walk starts where Via San Donato leaves the SS83 Marsicana on the southern edge of Pescasseroli and crosses no other road; about 1 km of village lanes (Via San Donato, residential, 18% of the walk: hamlet-lanes rule); the rest is forest track (about 2.3 km, OSM grade 2) and path (about 2.7 km). The line is OSM hiking route D3 (relation 9635790, operator the park), 6 km one way, chained with no gaps and drawn from Pescasseroli; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 1,144 m in Pescasseroli to 1,446 m at Macchiarvana; DIN 33466). No overlap with any ORMA walk. Shade 43% on OSM woods. OSM drinking water about 2.5 km from the start. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pescasseroli – Macchiarvana (Abruzzo, Lazio and Molise National Park, upper Sangro valley)",
+      distance: 12,
+      elevation: 324,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path D3 runs one way, from Pescasseroli to Macchiarvana (6 km). ORMA walks it there and back on the same path: 12 km with 324 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the southern edge of Pescasseroli, where Via San Donato leaves the SS83 Marsicana by the campsites, and follow the park’s signs for path D3.",
+        "sequence": "Walk up Via San Donato past the Camping Sant’Andrea and the Campeggio Alto Sangro, then follow the D3 signs onto a forest track that climbs through woods, past a drinking fountain, and on as a path to the open plateau of Macchiarvana at about 1,450 m, where the park path ends. Come back the same way.",
+        "switches": "D3 signs on Via San Donato by the campsites; the forest track into the woods; the drinking fountain; the path up to Macchiarvana; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route D3 (relation 9635790), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Via San Donato on the southern edge of Pescasseroli, where park path D3 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path D3 from Pescasseroli to Macchiarvana, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path D3 one way: 6 km from Pescasseroli (about 1,145 m) to Macchiarvana (about 1,445 m), grade E. There and back on the same path: 12 km with 324 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path D3 Pescasseroli – Macchiarvana",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path D3 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","The first kilometre is on Via San Donato, a village lane by the campsites: keep your dog close for cars"],
+      terrainType: "Village lane, forest track and mountain path",
+      shadeDescription: "Shaded in the woods along the middle of the walk; open on the village lane at the start and on the plateau of Macchiarvana.",
+      terrainDescription: "A steady climb from Pescasseroli, the main village of the Abruzzo National Park, past the campsites of the Sangro valley floor and up a forest track and path through the woods to Macchiarvana, a wide open plateau of pasture under the mountains between Pescasseroli and the Forca d’Acero pass.",
+      waterDescription: "OSM maps a drinking fountain about 2.5 km from the start, in the woods: fill up for your dog there, and bring water for the plateau.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path D3 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start on Via San Donato on the southern edge of Pescasseroli: 6 km and about 300 m up to Macchiarvana, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Park path D3 Pescasseroli – Macchiarvana (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path D3 Pescasseroli – Macchiarvana", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route D3 (relation 9635790), the park path’s line", url: "https://www.openstreetmap.org/relation/9635790" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.801609, lng: 13.789452, label: "Via San Donato on the southern edge of Pescasseroli, where park path D3 starts" },
+      desc: "Park path D3 from Pescasseroli through the woods to the open plateau of Macchiarvana: 12 km there and back with 324 m of climb, about 3 h 50."
+    },
+    'pnalm-d6-pescasseroli-bellaveduta-colli-alti': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 1).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “D6 Bellaveduta – Colli Alti”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Pescasseroli (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path D6 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 6.827 km, 2 h 40. Roads: the walk starts in the centre of Pescasseroli, at the birthplace of Benedetto Croce on Viale Benedetto Croce, with about 175 m of residential streets (3%); none tertiary or bigger. Ground: tracks about 5.3 km (OSM grades 3 and 5 in part), path about 1.3 km (one way). The line is OSM hiking route D6 (relation 9678435, operator the park), 6.8 km one way, chained with no gaps; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 1,158 m in Pescasseroli to 1,422 m, high point 1,460 m; DIN 33466). Shares about 80 m at the start with A9 of this batch; no other ORMA walk within 300 m. Shade 4% on OSM woods: an open walk. No photo that shows the walk (three Commons close-ups of orchids lie on the line): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pescasseroli – Bellaveduta – Colli Alti (Abruzzo, Lazio and Molise National Park, upper Sangro valley)",
+      distance: 13.6,
+      elevation: 344,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path D6 runs one way, from Pescasseroli (Bellaveduta) to the Colli Alti (6.8 km). ORMA walks it there and back on the same path: 13.6 km with 344 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Pescasseroli, by the birthplace of the philosopher Benedetto Croce on Viale Benedetto Croce, and follow the park’s signs for path D6.",
+        "sequence": "Leave the village by its upper streets and follow the D6 signs onto a farm track that climbs across the open meadows of Bellaveduta, with wide views back over Pescasseroli and the Sangro valley. Tracks and, higher up, a path lead on over the grassy slopes to the Colli Alti at about 1,420 m, where the park path ends. Come back the same way.",
+        "switches": "D6 signs by Benedetto Croce’s birthplace; the upper streets of Pescasseroli; the farm track over the meadows of Bellaveduta; the path to the Colli Alti; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route D6 (relation 9678435), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the meadows of Bellaveduta or the Colli Alti: the only Commons files on the line are close-ups of orchids; no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from The birthplace of Benedetto Croce in the centre of Pescasseroli, where park path D6 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 13.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path D6 from Pescasseroli over Bellaveduta to the Colli Alti, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path D6 one way: 6.8 km from Pescasseroli (about 1,160 m) to the Colli Alti (about 1,420 m, high point about 1,460 m), grade E. There and back on the same path: 13.6 km with 344 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path D6 Bellaveduta – Colli Alti",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path D6 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Almost no shade: on warm days start early, and bring plenty of water for your dog"],
+      terrainType: "Farm track, forest track and mountain path",
+      shadeDescription: "Open almost all the way, across meadows and pasture: little shade.",
+      terrainDescription: "A long, open climb from the centre of Pescasseroli over the meadows of Bellaveduta, where orchids flower in late spring, to the grassy rounded tops of the Colli Alti, with views over the upper Sangro valley and the mountains of the Abruzzo National Park.",
+      waterDescription: "OSM maps no fountain or spring on the path: bring water for you and your dog from Pescasseroli.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path D6 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start by Benedetto Croce’s birthplace in the centre of Pescasseroli: 6.8 km and about 340 m up to the Colli Alti, then the same way back, about 4 h 20 in all, measured by ORMA. Best in spring and autumn: the walk is open and hot in summer.",
+      sourceLinks: [
+        { label: "Park path D6 Bellaveduta – Colli Alti (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path D6 Bellaveduta – Colli Alti", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route D6 (relation 9678435), the park path’s line", url: "https://www.openstreetmap.org/relation/9678435" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.810481, lng: 13.791652, label: "The birthplace of Benedetto Croce in the centre of Pescasseroli, where park path D6 starts" },
+      desc: "Park path D6 from Pescasseroli over the open meadows of Bellaveduta to the Colli Alti: 13.6 km there and back with 344 m of climb, about 4 h 20."
+    },
+    'pnalm-s4-il-campo-monna-della-rapanella': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 1).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “S4 Il Campo – I Morroni”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Lecce nei Marsi and Villavallelonga (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path S4 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 5.976 km, 3 h 30. Roads: the walk starts by a drinking fountain on the Strada per la Guardia, a tertiary road above Lecce nei Marsi (25 m on it); no other road. Ground: forest track about 3 km, path about 2.2 km (one way). The line is OSM hiking route S4 (relation 15812217, operator the park), 5.2 km one way, chained with no gaps; it ends at the Valico Monna della Rapanella (1,815 m), about 500 m from where the park’s KMZ track ends (1,790 m); the park page gives 5.976 km, the OSM line is 5.2 km (13% shorter); the OSM line is the one built, with its measured figures. Figures measured by ORMA (EU-DEM 25 m: 1,209 m at Il Campo to 1,815 m; DIN 33466). No overlap with any ORMA walk. Shade 72% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lecce nei Marsi (Il Campo) – Monna della Rapanella (Abruzzo, Lazio and Molise National Park, Marsica)",
+      distance: 10.4,
+      elevation: 611,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path S4 runs one way, from Il Campo towards I Morroni; the walk turns back at the Monna della Rapanella pass (5.2 km). ORMA walks it there and back on the same path: 10.4 km with 611 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Il Campo, by the drinking fountain on the Strada per la Guardia, the road that climbs from Lecce nei Marsi towards La Guardia, and follow the park’s signs for path S4.",
+        "sequence": "Follow the S4 signs onto a forest track that climbs steadily through the woods. Higher up a path goes on past the Nevera di Cusuro, a cave mapped beside the path, and out of the trees to the grassy pass of the Monna della Rapanella at about 1,815 m, below the tops of I Morroni. Come back the same way.",
+        "switches": "S4 signs by the fountain at Il Campo; the forest track through the woods; the path past the Nevera di Cusuro; the pass of the Monna della Rapanella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route S4 (relation 15812217), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from The fountain at Il Campo on the road to La Guardia above Lecce nei Marsi, where park path S4 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path S4 from Il Campo to the Monna della Rapanella pass, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path S4 one way: 5.2 km from Il Campo (about 1,210 m) to the Monna della Rapanella pass (about 1,815 m), grade E. There and back on the same path: 10.4 km with 611 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path S4 Il Campo – I Morroni",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path S4 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 72,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","A steady climb of about 600 m: the pass is high and open, so turn back in mist or storms"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in woods; open on the last stretch to the pass.",
+      terrainDescription: "A steady climb through the woods above Lecce nei Marsi, on the Marsica side of the Abruzzo National Park, past the Nevera di Cusuro cave to a high grassy pass below the ridge of I Morroni, with views over the mountains of the park.",
+      waterDescription: "OSM maps a drinking fountain at the start, at Il Campo, and nothing higher up: fill your dog’s bowl there and carry water.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path S4 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at the fountain at Il Campo, on the road from Lecce nei Marsi to La Guardia: 5.2 km and about 600 m up to the Monna della Rapanella pass, then the same way back, about 4 h 35 in all, measured by ORMA. The woods keep it cool in summer.",
+      sourceLinks: [
+        { label: "Park path S4 Il Campo – I Morroni (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path S4 Il Campo – I Morroni", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route S4 (relation 15812217), the park path’s line", url: "https://www.openstreetmap.org/relation/15812217" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.89724, lng: 13.691425, label: "The fountain at Il Campo on the road to La Guardia above Lecce nei Marsi, where park path S4 starts" },
+      desc: "Park path S4 from Il Campo above Lecce nei Marsi through the woods to the Monna della Rapanella pass: 10.4 km there and back with 611 m of climb, about 4 h 35."
+    },
+    'pnalm-q7-ponte-del-nibbio-valle-lattara': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 1).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “Q7 Ponte del Nibbio – Valle Lattara”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Alvito (Frosinone) (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path Q7 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 6.042 km, 3 h 10. OSM numbers the route 137 (the regional number of park path Q7, relation 16178451, operator the park). Roads: the walk starts at the Ponte del Nibbio on the SR666 di Sora (crossed at the start only, with a roadside parking space by the bridge); no other road. Ground: forest track about 5.7 km, path about 0.6 km (one way). The line is OSM hiking route 137, 6.3 km one way, chained with no gaps and drawn from the bridge; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 1,036 m at the bridge to 1,568 m in the Valle Lattara; DIN 33466). No overlap with any ORMA walk. Shade 27% on OSM woods. OSM: the Rifugio di Val Lattara about 0.5 km before the end. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alvito (Ponte del Nibbio) – Valle Lattara (Abruzzo, Lazio and Molise National Park, Val di Comino)",
+      distance: 12.5,
+      elevation: 563,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path Q7 runs one way, from the Ponte del Nibbio to the Valle Lattara (6.3 km). ORMA walks it there and back on the same path: 12.5 km with 563 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Ponte del Nibbio, the bridge on the SR666 di Sora between Pescasseroli and the Val di Comino, in the commune of Alvito; there is roadside parking by the bridge. The park’s signs for path Q7 leave the road there.",
+        "sequence": "Follow the Q7 signs onto a long forest track that climbs steadily up the side valley, in and out of the woods. Near the top it passes the Rifugio di Val Lattara, a shelter, and crosses the stream of the Valle Lattara, then a short path leads to the head of the valley at about 1,570 m, where the park path ends. Come back the same way.",
+        "switches": "Q7 signs at the Ponte del Nibbio; the forest track up the side valley; the Rifugio di Val Lattara; the stream of the Valle Lattara; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 137 (park path Q7) (relation 16178451), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from The Ponte del Nibbio on the SR666 above Alvito, where park path Q7 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path Q7 (number 137 on some maps) from the Ponte del Nibbio to the Valle Lattara, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path Q7 one way: 6.3 km from the Ponte del Nibbio (about 1,035 m) to the Valle Lattara (about 1,570 m), grade E. There and back on the same path: 12.5 km with 563 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path Q7 Ponte del Nibbio – Valle Lattara",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path Q7 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","The start is on the SR666, a fast main road over the mountains: keep your dog on a short lead by the bridge"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Partly shaded where the track runs through the woods; open in the clearings and at the head of the valley.",
+      terrainDescription: "A long, steady climb on a quiet forest track from the road over the mountains between Pescasseroli and the Val di Comino, on the Lazio side of the Abruzzo National Park, up a wooded side valley to the Valle Lattara, with a mountain shelter near the top.",
+      waterDescription: "The track crosses the stream of the Valle Lattara near the top; OSM maps no fountain. Bring water for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path Q7 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at the Ponte del Nibbio on the SR666: 6.3 km and about 530 m up to the Valle Lattara, then the same way back, about 4 h 35 in all, measured by ORMA. The wide track is easy underfoot all the way.",
+      sourceLinks: [
+        { label: "Park path Q7 Ponte del Nibbio – Valle Lattara (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path Q7 Ponte del Nibbio – Valle Lattara", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 137 (park path Q7) (relation 16178451), the park path’s line", url: "https://www.openstreetmap.org/relation/16178451" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.73596, lng: 13.746074, label: "The Ponte del Nibbio on the SR666 above Alvito, where park path Q7 starts" },
+      desc: "Park path Q7 from the Ponte del Nibbio up a long forest track to the Valle Lattara and its shelter: 12.5 km there and back with 563 m of climb, about 4 h 35."
+    },
     'provence-barre-de-cuers': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 1, Chemins des Parcs, Provence & Côte d’Azur).
       // the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “BELGENTIER - Barre de Cuers”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).

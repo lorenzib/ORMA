@@ -1913,13 +1913,13 @@ function renderTrail(t){
           link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
           return link;
         };
-        if(t.imageCreator && !credit.isIllustration){
+        if(t.imageCreator && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
           creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.isIllustration){
+        if(t.imageLicence && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
@@ -1928,6 +1928,28 @@ function renderTrail(t){
         }
         creditEl.hidden=false;
       }
+      // The picture is the walk's route map or an ORMA drawing, not a photo
+      // (owner, 10 Dec 2026): a small "Photo wanted" chip after its caption,
+      // leading to the walk's own Add a photo card.
+      if(creditEl && creditText && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!credit) creditText.replaceChildren();
+        const wanted=document.createElement('a');
+        wanted.href='#td2PhotosCard';wanted.className='td2-photo-wanted';wanted.textContent=tx('Photo wanted');
+        creditText.appendChild(wanted);
+        creditEl.hidden=false;
+      }
+      // The web page shows the picture as a tile on the map
+      // (trail-layout.js), where the caption is not shown: the chip hangs
+      // under the tile.
+      const tile = document.querySelector('.tl-phototile');
+      const tileNote = tile && tile.querySelector('.tl-photo-wanted');
+      if(tile && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!tileNote){
+          const note=document.createElement('span');
+          note.className='tl-photo-wanted';note.textContent=tx('Photo wanted');
+          tile.appendChild(note);
+        }
+      }else if(tileNote) tileNote.remove();
     }
   }
   document.getElementById('trailMeta').textContent =

@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261210-1">
+<link rel="stylesheet" href="styles.css?v=20261210-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -347,8 +347,11 @@
      is a compact row: photo left, facts right, four to a screen.
      ============================================================ */
   @media(max-width:700px){
-    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
-    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    /* The dog line sits beside the title when it fits whole; otherwise it
+       takes its own row under it instead of leaving a word alone on a
+       second line (10 Dec). It does not shrink, so it never breaks early. */
+    .browse-design-head{flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{flex:0 0 auto;max-width:100%;margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
     #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
@@ -1512,27 +1515,6 @@
 <a href="trails/baernsee-naturerlebnisweg-winter.html" style="display:block;color:inherit;">The Bärnsee nature trail near Aschau im Chiemgau</a>
 <a href="trails/bayrischzeller-hoehenweg.html" style="display:block;color:inherit;">The Bayrischzell high path over the Seeberg and round the Sillberg</a>
 <a href="trails/barrierefreier-wanderweg-um-den-spitzingsee.html" style="display:block;color:inherit;">The level path round the Spitzingsee</a>
-<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Provence &amp; Côte d’Azur, France</p>
-<a href="trails/aiguilles-de-valbelle-loop-from-montrieux-le-jeune.html" style="display:block;color:inherit;">Aiguilles de Valbelle loop from Montrieux-le-Jeune</a>
-<a href="trails/aiguilles-de-valbelle-loop-from-the-abri-de-siou-blanc.html" style="display:block;color:inherit;">Aiguilles de Valbelle loop from the Abri de Siou Blanc</a>
-<a href="trails/baisse-de-vieriou-and-col-de-coursegoules-loop-from-coursegoules.html" style="display:block;color:inherit;">Baisse de Viériou and Col de Coursegoules loop from Coursegoules</a>
-<a href="trails/barre-de-cuers-from-belgentier.html" style="display:block;color:inherit;">Barre de Cuers from Belgentier</a>
-<a href="trails/bois-de-cavaillon-loop-from-gareoult.html" style="display:block;color:inherit;">Bois de Cavaillon loop from Garéoult</a>
-<a href="trails/bois-du-defends-loop-from-sault.html" style="display:block;color:inherit;">Bois du Défends loop from Sault</a>
-<a href="trails/chapelle-saint-michel-from-coursegoules.html" style="display:block;color:inherit;">Chapelle Saint-Michel from Coursegoules</a>
-<a href="trails/chemin-d-engardin-loop-from-la-celle.html" style="display:block;color:inherit;">Chemin d’Engardin loop from La Celle</a>
-<a href="trails/cime-du-cheiron-from-greolieres-les-neiges.html" style="display:block;color:inherit;">Cime du Cheiron from Gréolières-les-Neiges</a>
-<a href="trails/combe-de-curnier-loop-from-bedoin.html" style="display:block;color:inherit;">Combe de Curnier loop from Bédoin</a>
-<a href="trails/defens-des-colettes-loop-from-soleilhas.html" style="display:block;color:inherit;">Défens des Colettes loop from Soleilhas</a>
-<a href="trails/ferme-brulee-loop-from-demandolx.html" style="display:block;color:inherit;">Ferme brûlée loop from Demandolx</a>
-<a href="trails/foret-du-pelenc-loop-from-moissac-bellevue.html" style="display:block;color:inherit;">Forêt du Pélenc loop from Moissac-Bellevue</a>
-<a href="trails/foret-du-pelenc-loop-from-regusse.html" style="display:block;color:inherit;">Forêt du Pélenc loop from Régusse</a>
-<a href="trails/lavender-country-loop-from-aurel.html" style="display:block;color:inherit;">Lavender country loop from Aurel</a>
-<a href="trails/le-fayet-loop-from-comps-sur-artuby.html" style="display:block;color:inherit;">Le Fayet loop from Comps-sur-Artuby</a>
-<a href="trails/mont-vial-from-revest-les-roches.html" style="display:block;color:inherit;">Mont-Vial from Revest-les-Roches</a>
-<a href="trails/sentier-des-muletiers-loop-from-sainte-croix-du-verdon.html" style="display:block;color:inherit;">Sentier des Muletiers loop from Sainte-Croix-du-Verdon</a>
-<a href="trails/sentier-des-pitchouns-loop-from-the-jas-des-melettes.html" style="display:block;color:inherit;">Sentier des Pitchouns loop from the Jas des Melettes</a>
-<a href="trails/sentier-des-sireniens-from-the-col-des-leques.html" style="display:block;color:inherit;">Sentier des Siréniens from the Col des Lèques</a>
 <!-- TRAIL-INDEX-END -->
     </div>
   </details>
@@ -1614,7 +1596,8 @@
 <script src="scoring.js?v=20260815-4"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
-<script src="trail-card-visual.js?v=20260902-1" defer></script>
+<script src="trail-photo-provenance.js?v=20261210-1" defer></script>
+<script src="trail-card-visual.js?v=20261210-1" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>

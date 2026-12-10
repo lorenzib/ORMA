@@ -676,11 +676,14 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    // Then 896 and 894 with the first walks of the new Provence & Côte
+    // Then 881 and 879 with the first Apennines walks, on paths of the
+    // Abruzzo, Lazio and Molise National Park that the park opens to dogs
+    // on a lead.
+    // Then 901 and 899 with the first walks of the new Provence & Côte
     // d’Azur region, from the regional nature parks of the Verdon,
     // Mont-Ventoux, Sainte-Baume and Préalpes d’Azur.
-    expect(catalogue).toHaveLength(896);
-    expect(currentSiteTrails(catalogue)).toHaveLength(894);
+    expect(catalogue).toHaveLength(901);
+    expect(currentSiteTrails(catalogue)).toHaveLength(899);
   });
 
   test('requires the artwork the public trail page needs',()=>{

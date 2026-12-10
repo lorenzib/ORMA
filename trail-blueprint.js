@@ -368,7 +368,7 @@
     };
     grid.innerHTML = picks.map(o => `
       <a class="tcard tcard--small near-card" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(o.id) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}`}" data-near-id="${esc(o.id)}">
-        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}><span class="tcard__verdict near-verdict" hidden></span></span>
+        <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}>${o.imageIcon && window.DoloPawsTrailVisual && window.DoloPawsTrailVisual.photoWanted ? window.DoloPawsTrailVisual.photoWanted(o) : ''}<span class="tcard__verdict near-verdict" hidden></span></span>
         <span class="tcard__body">
           <span class="tcard__name">${esc(trailDisplayName(o))}${nearTick(o)}</span>
           <span class="tcard__meta">${esc(nearMeta(o))}</span>

@@ -924,6 +924,7 @@ window.ORMA_PHRASES_IT = {
   "Photo preparation is unavailable.": "La preparazione della foto non è disponibile.",
   "Photo ready to save with this dog.": "Foto pronta da salvare con questo cane.",
   "Photo removed": "Foto rimossa",
+  "Photo wanted": "Cercasi foto",
   "Photo:": "Foto:",
   "Photo: {creator} · {licence}": "Foto: {creator} · {licence}",
   "Photo: {credit}": "Foto: {credit}",

@@ -3794,6 +3794,31 @@
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
     },
+    "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+      "name": "From Pescasseroli up park path A9 into the Valle di Prato Rosso",
+      "slug": "pescasseroli-sentiero-a9-valle-di-prato-rosso",
+      "gloss": "park path A9 of the Abruzzo, Lazio and Molise National Park, from the upper edge of Pescasseroli up a forest track and path through woods and clearings into the Valle di Prato Rosso to the top of the path, and back the same way"
+    },
+    "pnalm-d3-pescasseroli-macchiarvana": {
+      "name": "From Pescasseroli up park path D3 to the plateau of Macchiarvana",
+      "slug": "pescasseroli-sentiero-d3-macchiarvana",
+      "gloss": "park path D3 of the Abruzzo, Lazio and Molise National Park, from the southern edge of Pescasseroli past the campsites and up a forest track and path through woods to the open plateau of Macchiarvana, and back the same way"
+    },
+    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+      "name": "From Pescasseroli up park path D6 to the meadows of the Colli Alti",
+      "slug": "pescasseroli-sentiero-d6-bellaveduta-colli-alti",
+      "gloss": "park path D6 of the Abruzzo, Lazio and Molise National Park, from the birthplace of Benedetto Croce in Pescasseroli up farm and forest tracks across the open meadows of Bellaveduta to the Colli Alti, and back the same way"
+    },
+    "pnalm-s4-il-campo-monna-della-rapanella": {
+      "name": "From Il Campo above Lecce nei Marsi up park path S4 to the Monna della Rapanella pass",
+      "slug": "lecce-nei-marsi-il-campo-sentiero-s4-monna-della-rapanella",
+      "gloss": "park path S4 of the Abruzzo, Lazio and Molise National Park, from the fountain at Il Campo on the road to La Guardia above Lecce nei Marsi up forest tracks and a path through the woods past the Nevera di Cusuro to the pass of the Monna della Rapanella below I Morroni, and back the same way"
+    },
+    "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+      "name": "From the Ponte del Nibbio up park path Q7 to the Valle Lattara",
+      "slug": "alvito-ponte-del-nibbio-sentiero-q7-valle-lattara",
+      "gloss": "park path Q7 of the Abruzzo, Lazio and Molise National Park, from the Ponte del Nibbio on the road from Pescasseroli to the Val di Comino up a long forest track through the woods of the Lazio side of the park to the Valle Lattara and its shelter, and back the same way"
+    },
     "provence-barre-de-cuers": {
       "name": "Barre de Cuers from Belgentier",
       "slug": "barre-de-cuers-from-belgentier",
