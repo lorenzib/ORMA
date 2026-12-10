@@ -33,6 +33,9 @@ const PARKS = [
   { match: /Porto ?Venere|Portovenere/i, name: 'Parco naturale regionale di Porto Venere', nameIt: 'Parco naturale regionale di Porto Venere',
     source: 'Parco naturale regionale di Porto Venere, Regolamento – Norme di fruizione (DCC 24 of 31 May 2011) art. 8 c. 1: dogs on a lead everywhere in the park ("I cani devono essere condotti al guinzaglio su tutto il territorio del Parco"), and a muzzle on busy streets and steps',
     link: { label: 'Parco di Porto Venere, Regolamento – Norme di fruizione (art. 8: dogs)', url: 'https://www.parconaturaleportovenere.it/wp-content/uploads/2016/08/Regolamento-fruizione.pdf' } },
+  { match: /Alpi Apuane/i, name: 'Parco naturale regionale delle Alpi Apuane', nameIt: 'Parco naturale regionale delle Alpi Apuane',
+    source: 'Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park ("È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco")',
+    link: { label: 'Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)', url: 'https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf' } },
 ];
 
 // Commune rules found online: name → { en, it, source, link }. Filled from the commune research.
