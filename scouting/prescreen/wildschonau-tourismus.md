@@ -32,7 +32,7 @@ Made by `scouting/tools/prescreen.js`. It checks only what a machine can: size, 
 
 ## Refused by the drawing tool
 
-- [Escursioni invernali sul Sentiero di Francesco](https://www.outdooractive.com/it/r/804413237) (3.4 km): oa804413237 is not drawable: no OSM path within 50 m of the guide at km 1.46.
+- [Escursioni invernali sul Sentiero di Francesco](https://www.outdooractive.com/it/r/804413237) (3.4 km): only 91% of the guide is within 25 m of the line; only 86% of the line is within 25 m of the guide; the line is 3.80 km against 3.4 km published (12% apart); no OSM path within 50 m of the guide for about 800 m, first at
 
 ## Dropped before drawing
 

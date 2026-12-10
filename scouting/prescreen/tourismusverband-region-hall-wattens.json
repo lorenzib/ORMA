@@ -1,0 +1,1025 @@
+{
+ "publisher": "Tourismusverband Region Hall-Wattens",
+ "slug": "tourismusverband-region-hall-wattens",
+ "funnel": {
+  "tours": 72,
+  "outOfScope": 0,
+  "size": 39,
+  "noFigures": 0,
+  "grade": 3,
+  "duplicate": 1,
+  "lineRefused": 5,
+  "lineRefusedBy": {
+   "length differs from the published km": 1,
+   "a fold the board line does not have": 1,
+   "line and board line differ": 1,
+   "no OSM path under the board line": 2
+  },
+  "heldByRoadsOrGrade": 8,
+  "worthReading": 16
+ },
+ "rows": [
+  {
+   "id": "8180097",
+   "title": "Along the Speckbacherweg",
+   "url": "https://www.outdooractive.com/it/r/8180097",
+   "step": "size",
+   "why": "17.4 km / 477 m published"
+  },
+  {
+   "id": "811914674",
+   "title": "Hiking Trip to the \"Monument to Snow\"",
+   "url": "https://www.outdooractive.com/it/r/811914674",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 4.9,
+   "up": 675,
+   "time": "2:35",
+   "oneWay": false
+  },
+  {
+   "id": "802174399",
+   "title": "Alla fioritura dei crochi sulla Walderalm",
+   "url": "https://www.outdooractive.com/it/r/802174399",
+   "step": "drawn",
+   "why": "",
+   "km": 9.4,
+   "up": 619,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9922680412371134,
+    "lc": 0.9893048128342246,
+    "km": 9.296497726127011,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 72,
+   "t2": 370,
+   "t3": 0
+  },
+  {
+   "id": "22750933",
+   "title": "Percorso delle baite di Egger",
+   "url": "https://www.outdooractive.com/it/r/22750933",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 6.8,
+   "up": 579,
+   "time": "4:30",
+   "oneWay": false
+  },
+  {
+   "id": "6790302",
+   "title": "Sentiero panoramico tra Hinterhornalm e Walderalm",
+   "url": "https://www.outdooractive.com/it/r/6790302",
+   "step": "drawn",
+   "why": "",
+   "km": 3.6,
+   "up": 243,
+   "time": "1:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9805825242718447,
+    "lc": 0.9685393258426966,
+    "km": 3.6867756210869325,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 28,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "21477093",
+   "title": "Kalkwand circuit – challenging hike in Tirol",
+   "url": "https://www.outdooractive.com/it/r/21477093",
+   "step": "size",
+   "why": "19.6 km / 1194 m published"
+  },
+  {
+   "id": "19385656",
+   "title": "Wildangerspitze",
+   "url": "https://www.outdooractive.com/it/r/19385656",
+   "step": "size",
+   "why": "14.9 km / 1508 m published"
+  },
+  {
+   "id": "19383888",
+   "title": "Kreuzjöchl – an inconspicuous summit in the Karwendel",
+   "url": "https://www.outdooractive.com/it/r/19383888",
+   "step": "size",
+   "why": "15.0 km / 1451 m published"
+  },
+  {
+   "id": "7053806",
+   "title": "Along the Voldertal creek to Steinkasern Alm",
+   "url": "https://www.outdooractive.com/it/r/7053806",
+   "step": "size",
+   "why": "8.7 km / 901 m published"
+  },
+  {
+   "id": "7077755",
+   "title": "Through the Halltal to the gem Issanger",
+   "url": "https://www.outdooractive.com/it/r/7077755",
+   "step": "size",
+   "why": "13.7 km / 897 m published"
+  },
+  {
+   "id": "7079018",
+   "title": "To the Blue Lakes",
+   "url": "https://www.outdooractive.com/it/r/7079018",
+   "step": "size",
+   "why": "16.4 km / 1507 m published"
+  },
+  {
+   "id": "1553454",
+   "title": "From Wattental over the Mölstal to the Lizumer Hut",
+   "url": "https://www.outdooractive.com/it/r/1553454",
+   "step": "size",
+   "why": "19.7 km / 1123 m published"
+  },
+  {
+   "id": "7079124",
+   "title": "Naviser Jöchl moderately difficult hike in Tulfes, Tirol",
+   "url": "https://www.outdooractive.com/it/r/7079124",
+   "step": "size",
+   "why": "29.3 km / 1710 m published"
+  },
+  {
+   "id": "44018113",
+   "title": "Rote Wand - a moderate hike in the Hall-Wattens region",
+   "url": "https://www.outdooractive.com/it/r/44018113",
+   "step": "size",
+   "why": "12.3 km / 980 m published"
+  },
+  {
+   "id": "7174666",
+   "title": "Glungezer &amp; Geier High Path - Due to a complete refurbishment, the Glungezer ...",
+   "url": "https://www.outdooractive.com/it/r/7174666",
+   "step": "size",
+   "why": "15.6 km / 767 m published"
+  },
+  {
+   "id": "1522062",
+   "title": "Through the Halltal to the imposing Bettelwurf",
+   "url": "https://www.outdooractive.com/it/r/1522062",
+   "step": "size",
+   "why": "22.5 km / 2192 m published"
+  },
+  {
+   "id": "6014653",
+   "title": "Gnadenwald - Hinterhornalm - Hundskopf",
+   "url": "https://www.outdooractive.com/it/r/6014653",
+   "step": "size",
+   "why": "4.9 km / 1353 m published"
+  },
+  {
+   "id": "21443261",
+   "title": "Thaurer Zunterkopf - the little neighbor of Bettelwurf",
+   "url": "https://www.outdooractive.com/it/r/21443261",
+   "step": "size",
+   "why": "13.5 km / 1304 m published"
+  },
+  {
+   "id": "7054447",
+   "title": "Il Lizumer Zirbenweg - Zirmweg - verso la baita Lizumer",
+   "url": "https://www.outdooractive.com/it/r/7054447",
+   "step": "drawn",
+   "why": "",
+   "km": 12,
+   "up": 617,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9887179487179487,
+    "lc": 0.9664014146772767,
+    "km": 12.876242997467521,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.46 (294 m), km 6.44 (6438 m), km 12.42 (294 m)"
+   ],
+   "boardFold": "km 0.46 (294 m), km 6.44 (6438 m), km 12.42 (294 m)",
+   "lanes": 12,
+   "mainRoad": 0,
+   "shade": 24,
+   "t2": 5220,
+   "t3": 0
+  },
+  {
+   "id": "6928364",
+   "title": "Dal Schlosshof alla Thaurer Alm",
+   "url": "https://www.outdooractive.com/it/r/6928364",
+   "step": "drawn",
+   "why": "",
+   "km": 7.3,
+   "up": 636,
+   "time": "4:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9970014992503748,
+    "km": 7.078085083181908,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.77 (837 m), km 5.48 (55 m)"
+   ],
+   "boardFold": "km 2.77 (837 m), km 5.48 (55 m)",
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 88,
+   "t2": 2470,
+   "t3": 0
+  },
+  {
+   "id": "46235934",
+   "title": "Lippenkopf difficult hike in Thaur, Tirol",
+   "url": "https://www.outdooractive.com/it/r/46235934",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 5.5,
+   "up": 627,
+   "time": "3:00",
+   "oneWay": false
+  },
+  {
+   "id": "7078043",
+   "title": "Over the Thaurer Alm to the Törl and into the Halltal",
+   "url": "https://www.outdooractive.com/it/r/7078043",
+   "step": "size",
+   "why": "13.5 km / 1179 m published"
+  },
+  {
+   "id": "18428818",
+   "title": "To the scenic Hochmahdkopf",
+   "url": "https://www.outdooractive.com/it/r/18428818",
+   "step": "size",
+   "why": "8.1 km / 963 m published"
+  },
+  {
+   "id": "6009882",
+   "title": "The scenic Zirbenweg - hiking enjoyment at 2000 meters above sea level",
+   "url": "https://www.outdooractive.com/it/r/6009882",
+   "step": "drawn",
+   "why": "",
+   "km": 14.6,
+   "up": 267,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9953596287703016,
+    "lc": 0.9967752337955498,
+    "km": 14.522464782466484,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 12,
+   "t2": 14420,
+   "t3": 0
+  },
+  {
+   "id": "6928286",
+   "title": "sulla Ganalm fino alla Walderalm",
+   "url": "https://www.outdooractive.com/it/r/6928286",
+   "step": "held",
+   "why": "740 m on tertiary or bigger roads",
+   "km": 15.4,
+   "up": 662,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 15.46372348421036,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 11.52 (90 m)"
+   ],
+   "boardFold": "km 11.52 (90 m)",
+   "lanes": 7,
+   "mainRoad": 740,
+   "shade": 64,
+   "t2": 1060,
+   "t3": 0
+  },
+  {
+   "id": "7077887",
+   "title": "Through the Halltal to the Hallerangeralm and to the Hallerangerhaus",
+   "url": "https://www.outdooractive.com/it/r/7077887",
+   "step": "size",
+   "why": "11.7 km / 1344 m published"
+  },
+  {
+   "id": "19469000",
+   "title": "To a small panoramic peak next to the Thaurer Alm: Thaurer Rosskopf",
+   "url": "https://www.outdooractive.com/it/r/19469000",
+   "step": "drawn",
+   "why": "",
+   "km": 9.8,
+   "up": 741,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9957671957671957,
+    "km": 9.847638722179429,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.09 (1576 m)"
+   ],
+   "boardFold": "km 4.09 (1576 m)",
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 79,
+   "t2": 2160,
+   "t3": 0
+  },
+  {
+   "id": "21477226",
+   "title": "The Goethe Way in Tyrol",
+   "url": "https://www.outdooractive.com/it/r/21477226",
+   "step": "size",
+   "why": "15.9 km / 436 m published"
+  },
+  {
+   "id": "54254845",
+   "title": "Over the Thaurer and Vintl Alm",
+   "url": "https://www.outdooractive.com/it/r/54254845",
+   "step": "size",
+   "why": "13.8 km / 1037 m published"
+  },
+  {
+   "id": "8180187",
+   "title": "Da Gandenwald/Kranzach alla Walderalm",
+   "url": "https://www.outdooractive.com/it/r/8180187",
+   "step": "drawn",
+   "why": "",
+   "km": 9.9,
+   "up": 611,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9635678391959799,
+    "lc": 0.9825412221144519,
+    "km": 10.434797160235783,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.36 (83 m), km 2.1 (135 m), km 5.23 (3110 m), km 8.34 (110 m), km 9.06 (83 m)"
+   ],
+   "boardFold": "km 1.36 (83 m), km 2.1 (135 m), km 5.23 (3110 m), km 8.34 (110 m), km 9.06 (83 m)",
+   "lanes": 2,
+   "mainRoad": 30,
+   "shade": 70,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "37649469",
+   "title": "Percorso circolare Voldertal",
+   "url": "https://www.outdooractive.com/it/r/37649469",
+   "step": "size",
+   "why": "one way, doubled 19.2 km / 782 m",
+   "km": 19.2,
+   "up": 782,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "6951083",
+   "title": "Da Rinn tramite la Rinner Alm fino alla Kriegerkapelle",
+   "url": "https://www.outdooractive.com/it/r/6951083",
+   "step": "drawn",
+   "why": "",
+   "km": 11.1,
+   "up": 759,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9910913140311804,
+    "lc": 0.9720034995625547,
+    "km": 11.161716092097539,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 99,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "7175324",
+   "title": "Four summit route along the Glungezer High Trail",
+   "url": "https://www.outdooractive.com/it/r/7175324",
+   "step": "size",
+   "why": "14.6 km / 1077 m published"
+  },
+  {
+   "id": "21902026",
+   "title": "Il storico percorso della salina nella Halltal",
+   "url": "https://www.outdooractive.com/it/r/21902026",
+   "step": "drawn",
+   "why": "",
+   "km": 10.6,
+   "up": 717,
+   "time": "2:20",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9942528735632183,
+    "km": 10.59110953211588,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 4,
+   "mainRoad": 0,
+   "shade": 87,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "7079155",
+   "title": "To the Bettelwurfhütte via the Lafatscherjoch",
+   "url": "https://www.outdooractive.com/it/r/7079155",
+   "step": "size",
+   "why": "18.3 km / 1495 m published"
+  },
+  {
+   "id": "63032305",
+   "title": "Over the Zunterköpfe above Thaur",
+   "url": "https://www.outdooractive.com/it/r/63032305",
+   "step": "size",
+   "why": "11.3 km / 1272 m published"
+  },
+  {
+   "id": "41130802",
+   "title": "Hiking on the Hirzer",
+   "url": "https://www.outdooractive.com/it/r/41130802",
+   "step": "size",
+   "why": "18.0 km / 1368 m published"
+  },
+  {
+   "id": "7174231",
+   "title": "The Wilde Bande path",
+   "url": "https://www.outdooractive.com/it/r/7174231",
+   "step": "size",
+   "why": "18.7 km / 1953 m published"
+  },
+  {
+   "id": "1548532",
+   "title": "All'Alpengasthof St. Magdalena nella valle di Hall",
+   "url": "https://www.outdooractive.com/it/r/1548532",
+   "step": "drawn",
+   "why": "",
+   "km": 7.2,
+   "up": 516,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.122980829449918,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 5,
+   "mainRoad": 0,
+   "shade": 91,
+   "t2": 4510,
+   "t3": 0
+  },
+  {
+   "id": "1509901",
+   "title": "Through the Viggartal to the Glungezer",
+   "url": "https://www.outdooractive.com/it/r/1509901",
+   "step": "size",
+   "why": "10.6 km / 1634 m published"
+  },
+  {
+   "id": "45557263",
+   "title": "A challenging hike to the Hippoldspitze in the Tux Pre-Alps",
+   "url": "https://www.outdooractive.com/it/r/45557263",
+   "step": "size",
+   "why": "13.7 km / 1221 m published"
+  },
+  {
+   "id": "805831543",
+   "title": "Escursione alla malga Außermelang",
+   "url": "https://www.outdooractive.com/it/r/805831543",
+   "step": "line",
+   "why": "the line is 8.87 km against 7.8 km published (14% apart)",
+   "km": 7.8,
+   "up": 473,
+   "time": "2:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9940740740740741,
+    "lc": 0.9524405506883604,
+    "km": 8.874075739080956,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "18372598",
+   "title": "Up to the Largoz",
+   "url": "https://www.outdooractive.com/it/r/18372598",
+   "step": "size",
+   "why": "6.9 km / 853 m published"
+  },
+  {
+   "id": "6951258",
+   "title": "Kleinvolderberg - Volderwildbad",
+   "url": "https://www.outdooractive.com/it/r/6951258",
+   "step": "held",
+   "why": "74% on lanes",
+   "km": 11.5,
+   "up": 553,
+   "time": "3:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.477429084699004,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 74,
+   "mainRoad": 80,
+   "shade": 43,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "17928223",
+   "title": "In the footsteps of Emperor Franz I to the Kaisersäule",
+   "url": "https://www.outdooractive.com/it/r/17928223",
+   "step": "size",
+   "why": "11.0 km / 884 m published"
+  },
+  {
+   "id": "2810132",
+   "title": "Karwendel route - From St. Martin Gnadenwald Monastery via the Hinterhornalm ...",
+   "url": "https://www.outdooractive.com/it/r/2810132",
+   "step": "line",
+   "why": "the line goes out and comes straight back 4 times mid-walk, at km 1.18 (77 m), km 1.72 (121 m), km 10.06 (108 m), km 10.57 (57 m)",
+   "km": 11.2,
+   "up": 807,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9628415300546448,
+    "lc": 0.9603960396039604,
+    "km": 11.728270780742461,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "6031578",
+   "title": "Il percorso storico ad anello",
+   "url": "https://www.outdooractive.com/it/r/6031578",
+   "step": "held",
+   "why": "600 m on tertiary or bigger roads",
+   "km": 7.7,
+   "up": 183,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.658946609054998,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 39,
+   "mainRoad": 600,
+   "shade": 37,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "7174096",
+   "title": "Speckkarspitze difficult hike in the Halltal, Tirol",
+   "url": "https://www.outdooractive.com/it/r/7174096",
+   "step": "size",
+   "why": "21.5 km / 2055 m published"
+  },
+  {
+   "id": "45505575",
+   "title": "Naviser Sonnenspitze",
+   "url": "https://www.outdooractive.com/it/r/45505575",
+   "step": "size",
+   "why": "22.9 km / 1516 m published"
+  },
+  {
+   "id": "6856970",
+   "title": "Percorso ad anello di Lavierenbad",
+   "url": "https://www.outdooractive.com/it/r/6856970",
+   "step": "held",
+   "why": "410 m on tertiary or bigger roads",
+   "km": 8.1,
+   "up": 213,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.074832632393761,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 46,
+   "mainRoad": 410,
+   "shade": 31,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23940310",
+   "title": "Easy hike to the water wheel in Tulfes, Tirol",
+   "url": "https://www.outdooractive.com/it/r/23940310",
+   "step": "line",
+   "why": "only 82% of the guide is within 25 m of the line; only 85% of the line is within 25 m of the guide",
+   "km": 2.6,
+   "up": 86,
+   "time": "0:47",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8207547169811321,
+    "lc": 0.8540145985401459,
+    "km": 2.499877322315106,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "46671535",
+   "title": "Schwarzbrunn nella valle di Volder",
+   "url": "https://www.outdooractive.com/it/r/46671535",
+   "step": "line",
+   "why": "only 83% of the guide is within 25 m of the line; only 79% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 13200 m, first at km 4.52",
+   "km": 11.8,
+   "up": 517,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8257173219978746,
+    "lc": 0.791907514450867,
+    "km": 12.892410783097858,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "1530060",
+   "title": "Percorso vario lungo il sentiero Adolf-Pichler",
+   "url": "https://www.outdooractive.com/it/r/1530060",
+   "step": "size",
+   "why": "one way, doubled 22.4 km / 588 m",
+   "km": 22.4,
+   "up": 588,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "21897049",
+   "title": "Piepmatzweg facile escursione a Wattens, Tirol",
+   "url": "https://www.outdooractive.com/it/r/21897049",
+   "step": "drawn",
+   "why": "",
+   "km": 4.2,
+   "up": 301,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.07097044485607,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 10,
+   "mainRoad": 250,
+   "shade": 64,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "45518436",
+   "title": "Moderate hike to the Walderjoch in St. Michael, Tirol",
+   "url": "https://www.outdooractive.com/it/r/45518436",
+   "step": "drawn",
+   "why": "",
+   "km": 12.8,
+   "up": 741,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.954864593781344,
+    "lc": 0.9634809634809635,
+    "km": 13.547370135025588,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.44 (83 m), km 2.18 (135 m), km 5.24 (81 m), km 6.8 (4596 m), km 8.36 (81 m), km 11.39 (110 m), km 12.11 (83 m)"
+   ],
+   "boardFold": "km 1.44 (83 m), km 2.18 (135 m), km 5.24 (81 m), km 6.8 (4596 m), km 8.36 (81 m), km 11.39 (110 m), km 12.11 (83 m)",
+   "lanes": 1,
+   "mainRoad": 160,
+   "shade": 65,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "46667475",
+   "title": "To the idyllic Mölssee",
+   "url": "https://www.outdooractive.com/it/r/46667475",
+   "step": "size",
+   "why": "16.6 km / 1019 m published"
+  },
+  {
+   "id": "45504863",
+   "title": "Viggarspitze – a moderately difficult hike in Tulfes, Tyrol",
+   "url": "https://www.outdooractive.com/it/r/45504863",
+   "step": "size",
+   "why": "16.1 km / 427 m published"
+  },
+  {
+   "id": "45518670",
+   "title": "Through the Halltal to the Lafatscherjoch",
+   "url": "https://www.outdooractive.com/it/r/45518670",
+   "step": "size",
+   "why": "17.5 km / 1365 m published"
+  },
+  {
+   "id": "805421964",
+   "title": "Milser Skulpturenweg",
+   "url": "https://www.outdooractive.com/it/r/805421964",
+   "step": "dedupe",
+   "why": "71% on main",
+   "km": 2.1,
+   "up": 20,
+   "time": "0:30",
+   "oneWay": false
+  },
+  {
+   "id": "6951641",
+   "title": "From Volderwildbad to the Largozalm",
+   "url": "https://www.outdooractive.com/it/r/6951641",
+   "step": "size",
+   "why": "8.2 km / 822 m published"
+  },
+  {
+   "id": "800289541",
+   "title": "Zwugl - percorso al Glungezer",
+   "url": "https://www.outdooractive.com/it/r/800289541",
+   "step": "line",
+   "why": "only 89% of the guide is within 25 m of the line; only 88% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 200 m, first at km 1.08",
+   "km": 1.8,
+   "up": 76,
+   "time": "0:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8875739644970414,
+    "lc": 0.8762376237623762,
+    "km": 1.9089657860548812,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "22674429",
+   "title": "Winter hiking trail on the historic circular route in Volders",
+   "url": "https://www.outdooractive.com/it/r/22674429",
+   "step": "held",
+   "why": "900 m on tertiary or bigger roads",
+   "km": 7.9,
+   "up": 232,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.793224242393007,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 35,
+   "mainRoad": 900,
+   "shade": 40,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "6789979",
+   "title": "Il giro Runstboden nella valle di Hall",
+   "url": "https://www.outdooractive.com/it/r/6789979",
+   "step": "drawn",
+   "why": "",
+   "km": 4.6,
+   "up": 186,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.587169145456977,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 24,
+   "mainRoad": 0,
+   "shade": 79,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23677911",
+   "title": "Tree trail easy hike in Gnadenwald, Tirol",
+   "url": "https://www.outdooractive.com/it/r/23677911",
+   "step": "drawn",
+   "why": "",
+   "km": 4.4,
+   "up": 128,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.291641115312099,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 7,
+   "mainRoad": 60,
+   "shade": 91,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "6031307",
+   "title": "Percorso di riflessione Absam - Gnadenwald",
+   "url": "https://www.outdooractive.com/it/r/6031307",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 146,
+   "time": "1:05",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.457990318540936,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 11,
+   "mainRoad": 0,
+   "shade": 90,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "20782100",
+   "title": "Teufelsmühle easy hike in Tulfes, Tirol",
+   "url": "https://www.outdooractive.com/it/r/20782100",
+   "step": "held",
+   "why": "600 m on tertiary or bigger roads",
+   "km": 12.3,
+   "up": 325,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.192154305443289,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 17,
+   "mainRoad": 600,
+   "shade": 46,
+   "t2": 230,
+   "t3": 0
+  },
+  {
+   "id": "2808170",
+   "title": "Winter hiking trail Tulfes - Poltental",
+   "url": "https://www.outdooractive.com/it/r/2808170",
+   "step": "held",
+   "why": "750 m on tertiary or bigger roads",
+   "km": 5.8,
+   "up": 188,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.833920528574453,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 26,
+   "mainRoad": 750,
+   "shade": 22,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802174467",
+   "title": "Giro della Poltental in primavera",
+   "url": "https://www.outdooractive.com/it/r/802174467",
+   "step": "held",
+   "why": "440 m on tertiary or bigger roads",
+   "km": 5.8,
+   "up": 203,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.768107439602832,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 29,
+   "mainRoad": 440,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "21476946",
+   "title": "Lizumer Reib'n circular route",
+   "url": "https://www.outdooractive.com/it/r/21476946",
+   "step": "size",
+   "why": "10.7 km / 928 m published"
+  },
+  {
+   "id": "21345500",
+   "title": "Four-Alpine Pastures Hike - Alpine Path 1600 along the Patscherkofel and ...",
+   "url": "https://www.outdooractive.com/it/r/21345500",
+   "step": "size",
+   "why": "one way, doubled 20.8 km / 907 m",
+   "km": 20.8,
+   "up": 907,
+   "time": "3:10",
+   "oneWay": true
+  },
+  {
+   "id": "37283498",
+   "title": "Romedius Pilgrim Trail – moderate hike in Thaur, Tirol",
+   "url": "https://www.outdooractive.com/it/r/37283498",
+   "step": "size",
+   "why": "23.9 km / 1049 m published"
+  },
+  {
+   "id": "21472093",
+   "title": "Sentiero invernale percorso di riflessione",
+   "url": "https://www.outdooractive.com/it/r/21472093",
+   "step": "drawn",
+   "why": "",
+   "km": 7,
+   "up": 139,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.87248068580347,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 4,
+   "mainRoad": 0,
+   "shade": 94,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}

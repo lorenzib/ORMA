@@ -1,0 +1,358 @@
+{
+ "publisher": "Tourismusverband Krimml - Ferienregion Nationalpark Hohe Tauern",
+ "slug": "tourismusverband-krimml-ferienregion-nationalpark-hohe-tauern",
+ "funnel": {
+  "tours": 25,
+  "outOfScope": 0,
+  "size": 14,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 7,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 4,
+   "line and board line differ": 3
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 2
+ },
+ "rows": [
+  {
+   "id": "18428822",
+   "title": "Seekar Lake",
+   "url": "https://www.outdooractive.com/it/r/18428822",
+   "step": "size",
+   "why": "5.5 km / 1156 m published"
+  },
+  {
+   "id": "18373860",
+   "title": "Zittauer Hut",
+   "url": "https://www.outdooractive.com/it/r/18373860",
+   "step": "size",
+   "why": "6.8 km / 910 m published"
+  },
+  {
+   "id": "18417101",
+   "title": "Lago artificiale Durlaßboden (percorso ad anello)",
+   "url": "https://www.outdooractive.com/it/r/18417101",
+   "step": "line",
+   "why": "only 85% of the guide is within 25 m of the line; only 82% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 1400 m, first at km 2.05",
+   "km": 10.6,
+   "up": 241,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8543046357615894,
+    "lc": 0.8242677824267782,
+    "km": 11.132382063681638,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "18632720",
+   "title": "Leitenkammersteig",
+   "url": "https://www.outdooractive.com/it/r/18632720",
+   "step": "size",
+   "why": "one way, doubled 18.0 km / 1130 m",
+   "km": 18,
+   "up": 1130,
+   "time": "4:00",
+   "oneWay": true
+  },
+  {
+   "id": "18280062",
+   "title": "Percorso delle cascate di Krimml - sentiero panoramico",
+   "url": "https://www.outdooractive.com/it/r/18280062",
+   "step": "size",
+   "why": "one way, doubled 11.4 km / 1006 m",
+   "km": 11.4,
+   "up": 1006,
+   "time": "2:30",
+   "oneWay": true
+  },
+  {
+   "id": "18430348",
+   "title": "Samalpe - Plattenkogel",
+   "url": "https://www.outdooractive.com/it/r/18430348",
+   "step": "size",
+   "why": "12.4 km / 990 m published"
+  },
+  {
+   "id": "38588944",
+   "title": "Three Countries Route on the Tauern main ridge",
+   "url": "https://www.outdooractive.com/it/r/38588944",
+   "step": "size",
+   "why": "47.3 km / 3863 m published"
+  },
+  {
+   "id": "18331259",
+   "title": "Krimmler Tauernhaus - Rifugio Richter",
+   "url": "https://www.outdooractive.com/it/r/18331259",
+   "step": "held",
+   "why": "140 m graded T3 or harder in OSM",
+   "km": 13.2,
+   "up": 743,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.994979079497908,
+    "lc": 0.9848828420256992,
+    "km": 13.573972228998288,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 16,
+   "t2": 1780,
+   "t3": 140
+  },
+  {
+   "id": "18295449",
+   "title": "Krimmler Tauernhaus - Warnsdorfer Hut - Gamsspitzl",
+   "url": "https://www.outdooractive.com/it/r/18295449",
+   "step": "size",
+   "why": "10.4 km / 1257 m published"
+  },
+  {
+   "id": "18417322",
+   "title": "Zittauer Hut - Richter Hut - Krimmler Tauernhaus",
+   "url": "https://www.outdooractive.com/it/r/18417322",
+   "step": "size",
+   "why": "19.3 km / 1066 m published"
+  },
+  {
+   "id": "18398588",
+   "title": "Krimmler Tauern (crossing)",
+   "url": "https://www.outdooractive.com/it/r/18398588",
+   "step": "size",
+   "why": "18.4 km / 1002 m published"
+  },
+  {
+   "id": "18294413",
+   "title": "Krimmler Tauernhaus",
+   "url": "https://www.outdooractive.com/it/r/18294413",
+   "step": "size",
+   "why": "one way, doubled 20.6 km / 607 m",
+   "km": 20.6,
+   "up": 607,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "18503175",
+   "title": "Plattenkogel (percorso ad anello)",
+   "url": "https://www.outdooractive.com/it/r/18503175",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 92% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 400 m, first at km 0.18",
+   "km": 7.6,
+   "up": 399,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9322834645669291,
+    "lc": 0.9166666666666666,
+    "km": 8.252798572137971,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "36732659",
+   "title": "Hiking in the tri-border area",
+   "url": "https://www.outdooractive.com/it/r/36732659",
+   "step": "size",
+   "why": "45.8 km / 3674 m published"
+  },
+  {
+   "id": "18398632",
+   "title": "Krimmler Tauernhaus - Birnlücke - Krimmler Tauern (circular route)",
+   "url": "https://www.outdooractive.com/it/r/18398632",
+   "step": "size",
+   "why": "24.2 km / 1459 m published"
+  },
+  {
+   "id": "57575883",
+   "title": "Duxeralm - Plattenkogel",
+   "url": "https://www.outdooractive.com/it/r/57575883",
+   "step": "line",
+   "why": "only 84% of the guide is within 25 m of the line; only 73% of the line is within 25 m of the guide; the line is 7.30 km against 6 km published (22% apart); no OSM path within 50 m of the guide for about 4000 m, first at ",
+   "km": 6,
+   "up": 350,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8362235067437379,
+    "lc": 0.7297709923664122,
+    "km": 7.30287259725539,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "35096605",
+   "title": "Percorso panorama invernale Hochkrimml",
+   "url": "https://www.outdooractive.com/it/r/35096605",
+   "step": "line",
+   "why": "only 55% of the guide is within 25 m of the line; only 54% of the line is within 25 m of the guide; the line is 5.85 km against 5.2 km published (13% apart)",
+   "km": 5.2,
+   "up": 40,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.5524079320113314,
+    "lc": 0.5442043222003929,
+    "km": 5.850118875094462,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "31527098",
+   "title": "Wildkarsee",
+   "url": "https://www.outdooractive.com/it/r/31527098",
+   "step": "size",
+   "why": "6.1 km / 1086 m published"
+  },
+  {
+   "id": "35119157",
+   "title": "Percorso panoramico Krimml",
+   "url": "https://www.outdooractive.com/it/r/35119157",
+   "step": "drawn",
+   "why": "",
+   "km": 5.8,
+   "up": 143,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9905123339658444,
+    "lc": 1,
+    "km": 5.583250645677996,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.23 (481 m)",
+    "winter path",
+    "closed"
+   ],
+   "boardFold": "km 1.23 (481 m)",
+   "lanes": 34,
+   "mainRoad": 80,
+   "shade": 42,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "18726368",
+   "title": "Binderberg",
+   "url": "https://www.outdooractive.com/it/r/18726368",
+   "step": "line",
+   "why": "only 85% of the guide is within 25 m of the line; only 86% of the line is within 25 m of the guide; the line is 6.68 km against 6 km published (11% apart); no OSM path within 50 m of the guide for about 400 m, first at k",
+   "km": 6,
+   "up": 564,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.8547486033519553,
+    "lc": 0.8597063621533442,
+    "km": 6.684218384040491,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "801048307",
+   "title": "Percorso panoramico Krimml",
+   "url": "https://www.outdooractive.com/it/r/801048307",
+   "step": "drawn",
+   "why": "",
+   "km": 8,
+   "up": 200,
+   "time": "1:15",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.732931132832863,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 26,
+   "mainRoad": 0,
+   "shade": 52,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "35121171",
+   "title": "Percorso invernale Durlassboden - Finkau",
+   "url": "https://www.outdooractive.com/it/r/35121171",
+   "step": "held",
+   "why": "63% on lanes",
+   "km": 11,
+   "up": 104,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.026353343691609,
+    "keep": true
+   },
+   "flags": [
+    "winter path"
+   ],
+   "lanes": 63,
+   "mainRoad": 0,
+   "shade": 37,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "35119494",
+   "title": "Percorso Achenwald Krimml",
+   "url": "https://www.outdooractive.com/it/r/35119494",
+   "step": "line",
+   "why": "only 64% of the line is within 25 m of the guide; the line is 17.17 km against 7.2 km published (139% apart)",
+   "km": 7.2,
+   "up": 150,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.96964586846543,
+    "lc": 0.6374558303886926,
+    "km": 17.174234090439782,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "35342144",
+   "title": "Winter hiking trail Nothdorf - Falkenstein",
+   "url": "https://www.outdooractive.com/it/r/35342144",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 88% of the line is within 25 m of the guide; the line is 8.52 km against 5.4 km published (58% apart)",
+   "km": 5.4,
+   "up": 185,
+   "time": "1:05",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9395248380129589,
+    "lc": 0.8776371308016878,
+    "km": 8.51802751569095,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "804822273",
+   "title": "Krimml via Tauernhaus to Warnsdorferhütte",
+   "url": "https://www.outdooractive.com/it/r/804822273",
+   "step": "size",
+   "why": "19.2 km / 1268 m published"
+  }
+ ]
+}

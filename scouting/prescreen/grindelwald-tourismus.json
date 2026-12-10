@@ -1,0 +1,573 @@
+{
+ "publisher": "Grindelwald Tourismus",
+ "slug": "grindelwald-tourismus",
+ "funnel": {
+  "tours": 29,
+  "outOfScope": 0,
+  "size": 10,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 3,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 2,
+   "a fold the board line does not have": 1
+  },
+  "heldByRoadsOrGrade": 7,
+  "worthReading": 9
+ },
+ "rows": [
+  {
+   "id": "804657579",
+   "title": "Photo Trail",
+   "url": "https://www.outdooractive.com/it/r/804657579",
+   "step": "held",
+   "why": "1680 m on tertiary or bigger roads",
+   "km": 4.5,
+   "up": 185,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9925925925925926,
+    "lc": 1,
+    "km": 4.487375135750041,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 43,
+   "mainRoad": 1680,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55876193",
+   "title": "Grindelwald - Gletscherschlucht - Grindelwald Nr. 100",
+   "url": "https://www.outdooractive.com/it/r/55876193",
+   "step": "held",
+   "why": "680 m on tertiary or bigger roads",
+   "km": 4.8,
+   "up": 131,
+   "time": "1:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.79283791896023,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 51,
+   "mainRoad": 680,
+   "shade": 27,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431800",
+   "title": "First - Bachalpsee - Faulhorn - Bussalp (No. 50)",
+   "url": "https://www.outdooractive.com/it/r/23431800",
+   "step": "drawn",
+   "why": "",
+   "km": 10.1,
+   "up": 558,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.138769273353056,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.84 (711 m)",
+    "lift",
+    "winter path",
+    "variant",
+    "closed"
+   ],
+   "boardFold": "km 5.84 (711 m)",
+   "lanes": 5,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 6180,
+   "t3": 0
+  },
+  {
+   "id": "55878811",
+   "title": "Grindelwald - Weidli - Abbachfall - Weidli No. 104",
+   "url": "https://www.outdooractive.com/it/r/55878811",
+   "step": "held",
+   "why": "97% on lanes",
+   "km": 5.6,
+   "up": 236,
+   "time": "0:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.543494228950795,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 97,
+   "mainRoad": 60,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431832",
+   "title": "Schynige Platte - Männdlenen - Faulhorn - First No. 62",
+   "url": "https://www.outdooractive.com/it/r/23431832",
+   "step": "size",
+   "why": "16.0 km / 835 m published"
+  },
+  {
+   "id": "55786908",
+   "title": "First - Bachalpsee - First n. 1",
+   "url": "https://www.outdooractive.com/it/r/55786908",
+   "step": "drawn",
+   "why": "",
+   "km": 5.8,
+   "up": 202,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.853671683331687,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 960,
+   "t3": 0
+  },
+  {
+   "id": "23431803",
+   "title": "Männlichen - Kleine Scheidegg (Nr. 63)",
+   "url": "https://www.outdooractive.com/it/r/23431803",
+   "step": "line",
+   "why": "only 69% of the guide is within 25 m of the line; only 65% of the line is within 25 m of the guide; the line is 7.76 km against 6 km published (29% apart); no OSM path within 50 m of the guide for about 5400 m, first at ",
+   "km": 6,
+   "up": 224,
+   "time": "2:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6929460580912863,
+    "lc": 0.6533018867924528,
+    "km": 7.762701937759766,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "34078324",
+   "title": "Bussalp - Rasthysi - Bort (n. 56)",
+   "url": "https://www.outdooractive.com/it/r/34078324",
+   "step": "drawn",
+   "why": "",
+   "km": 6.8,
+   "up": 141,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9911347517730497,
+    "lc": 0.9713375796178344,
+    "km": 6.91985743440207,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 12,
+   "mainRoad": 0,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60734857",
+   "title": "Grindelwald - Halten - Pfingstegg - Sulz - Grindelwald",
+   "url": "https://www.outdooractive.com/it/r/60734857",
+   "step": "held",
+   "why": "700 m on tertiary or bigger roads",
+   "km": 4.9,
+   "up": 480,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.89441517826858,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 31,
+   "mainRoad": 700,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431780",
+   "title": "First - Bachalpsee - Faulhorn - Bussalp Nr. 2",
+   "url": "https://www.outdooractive.com/it/r/23431780",
+   "step": "drawn",
+   "why": "",
+   "km": 10,
+   "up": 548,
+   "time": "3:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.945125912661352,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.7 (677 m)",
+    "variant"
+   ],
+   "boardFold": "km 5.7 (677 m)",
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 6200,
+   "t3": 0
+  },
+  {
+   "id": "56875805",
+   "title": "Jungfrau Eiger Run, Eigergletscher - Kleine Scheidegg (No. 68)",
+   "url": "https://www.outdooractive.com/it/r/56875805",
+   "step": "drawn",
+   "why": "",
+   "km": 2.4,
+   "up": 0,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.458590383523885,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 5,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34187693",
+   "title": "Winter hiking trail First - Waldspitz - Bort (No. 51)",
+   "url": "https://www.outdooractive.com/it/r/34187693",
+   "step": "line",
+   "why": "only 91% of the guide is within 25 m of the line; only 76% of the line is within 25 m of the guide; the line is 14.08 km against 8.7 km published (62% apart); no OSM path within 50 m of the guide for about 800 m, first a",
+   "km": 8.7,
+   "up": 157,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9081920903954802,
+    "lc": 0.7615120274914089,
+    "km": 14.083008538226897,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "55799184",
+   "title": "Pfingstegg - Schreckhornhut - Pfingstegg no. 28",
+   "url": "https://www.outdooractive.com/it/r/55799184",
+   "step": "size",
+   "why": "16.4 km / 1318 m published"
+  },
+  {
+   "id": "55877614",
+   "title": "Bort - Grindelwald Nr. 103",
+   "url": "https://www.outdooractive.com/it/r/55877614",
+   "step": "held",
+   "why": "2630 m on tertiary or bigger roads",
+   "km": 12.2,
+   "up": 526,
+   "time": "1:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.238753860486527,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 68,
+   "mainRoad": 2630,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23431816",
+   "title": "Lauchbühl - Glecksteinhütte - Lauchbühl No. 77",
+   "url": "https://www.outdooractive.com/it/r/23431816",
+   "step": "size",
+   "why": "9.2 km / 916 m published"
+  },
+  {
+   "id": "23431789",
+   "title": "Bussalp - Bort Nr. 13",
+   "url": "https://www.outdooractive.com/it/r/23431789",
+   "step": "drawn",
+   "why": "",
+   "km": 13.8,
+   "up": 466,
+   "time": "1:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.68967192159782,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 11,
+   "mainRoad": 0,
+   "shade": 4,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "34187686",
+   "title": "First - Schreckfeld - Bort (Nr. 53 &amp; 55)",
+   "url": "https://www.outdooractive.com/it/r/34187686",
+   "step": "line",
+   "why": "the line goes out and comes straight back once mid-walk, at km 2.65 (261 m)",
+   "km": 5.3,
+   "up": 0,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9976851851851852,
+    "lc": 0.9782312925170068,
+    "km": 5.452987494803197,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "55800608",
+   "title": "First - Schwarzhorn - First No. 18",
+   "url": "https://www.outdooractive.com/it/r/55800608",
+   "step": "size",
+   "why": "9.8 km / 941 m published"
+  },
+  {
+   "id": "55788106",
+   "title": "Waldspitz - Bort n. 19",
+   "url": "https://www.outdooractive.com/it/r/55788106",
+   "step": "drawn",
+   "why": "",
+   "km": 6.8,
+   "up": 339,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.684668913663259,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 14,
+   "mainRoad": 0,
+   "shade": 37,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802681660",
+   "title": "Where are you, little Challifloh?",
+   "url": "https://www.outdooractive.com/it/r/802681660",
+   "step": "size",
+   "why": "1.4 km / 26 m published"
+  },
+  {
+   "id": "55876295",
+   "title": "Grindelwald - Terrace path - Grindelwald No. 101",
+   "url": "https://www.outdooractive.com/it/r/55876295",
+   "step": "held",
+   "why": "1840 m on tertiary or bigger roads",
+   "km": 6.2,
+   "up": 133,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.2887038362422585,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.35 (87 m)",
+    "variant"
+   ],
+   "boardFold": "km 2.35 (87 m)",
+   "lanes": 62,
+   "mainRoad": 1840,
+   "shade": 1,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "55797758",
+   "title": "Waldspitz - Spillmatten - Feld - Bussalp Nr. 10",
+   "url": "https://www.outdooractive.com/it/r/55797758",
+   "step": "size",
+   "why": "one way, doubled 13.4 km / 888 m",
+   "km": 13.4,
+   "up": 888,
+   "time": "2:40",
+   "oneWay": true
+  },
+  {
+   "id": "55878794",
+   "title": "Giro del villaggio Grindelwald n. 102",
+   "url": "https://www.outdooractive.com/it/r/55878794",
+   "step": "held",
+   "why": "670 m on tertiary or bigger roads",
+   "km": 3.9,
+   "up": 94,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.8795436896568267,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 61,
+   "mainRoad": 670,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60743868",
+   "title": "Burglauenen – Sengg – Zweilütschinen",
+   "url": "https://www.outdooractive.com/it/r/60743868",
+   "step": "size",
+   "why": "12.5 km / 880 m published"
+  },
+  {
+   "id": "23431826",
+   "title": "First - Bachalpsee - Hagelsee - Wart - Grosse Scheidegg No. 5",
+   "url": "https://www.outdooractive.com/it/r/23431826",
+   "step": "size",
+   "why": "14.1 km / 823 m published"
+  },
+  {
+   "id": "23431791",
+   "title": "«Eiger Trail» Eigergletscher - Alpiglen Nr. 36",
+   "url": "https://www.outdooractive.com/it/r/23431791",
+   "step": "size",
+   "why": "one way, doubled 12.2 km / 857 m",
+   "km": 12.2,
+   "up": 857,
+   "time": "2:00",
+   "oneWay": true
+  },
+  {
+   "id": "23431829",
+   "title": "Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14",
+   "url": "https://www.outdooractive.com/it/r/23431829",
+   "step": "drawn",
+   "why": "",
+   "km": 12.8,
+   "up": 779,
+   "time": "1:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.637353679362024,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.06 (104 m), km 9.57 (104 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 3.06 (104 m), km 9.57 (104 m)",
+   "lanes": 25,
+   "mainRoad": 150,
+   "shade": 8,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "46201316",
+   "title": "«Romantikweg» Männlichen - Alpiglen Nr. 35",
+   "url": "https://www.outdooractive.com/it/r/46201316",
+   "step": "drawn",
+   "why": "",
+   "km": 14.6,
+   "up": 608,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.625123385600041,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59609796",
+   "title": "Schwarzwaldalp - Grande Scheidegg - Bort",
+   "url": "https://www.outdooractive.com/it/r/59609796",
+   "step": "size",
+   "why": "one way, doubled 19.4 km / 1350 m",
+   "km": 19.4,
+   "up": 1350,
+   "time": "3:40",
+   "oneWay": true
+  }
+ ]
+}
