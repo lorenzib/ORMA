@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "gailtal-auernig-hoehenweg",
   "name": "Auernig ridge walk, Nassfeld",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:34.794Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:19.737Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 585786,
+  "packageBytes": 585884,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55471,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.9,
     "ascentM": 441,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Auernig ridge walk, Nassfeld stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "2a24a779c7f5af0a4621297b0c25968f72d69bd19c06e5e73026a5b630da5fe0"
+      "bytes": 938,
+      "sha256": "3b368dc7bc3a205f129c1786fd69981c8a1d1e7a6f10ac3e2d27362d39dd494c"
     },
     {
       "role": "safety",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "plazze-di-tret-giro-del-lago",
   "name": "Lago di Tret from Plazze di Tret, round the lake",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T17:11:30.481Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:42.579Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 255574,
+  "packageBytes": 255623,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.47917,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.7,
     "ascentM": 400,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lago di Tret from Plazze di Tret, round the lake routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50731,
-      "sha256": "86871e7fff305ad531c64a959ffb60885a27aa44e35d920d84ba8dfb85a9a6bc"
+      "sha256": "1f9c7029e929706fe8bca3a66063c77db1167c396629dc73b6dc6d618758eda8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Tret from Plazze di Tret, round the lake stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "550a554f59f068f2fe4a4de28f4ef870b8fde4551f81d0608430736d5d5bac06"
+      "bytes": 943,
+      "sha256": "49049452364093c4f122f70b7c443c4773564fd8167a54f2f454ff6aa5e56210"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Tret from Plazze di Tret, round the lake safety information",
       "url": "safety.json",
       "bytes": 1360,
-      "sha256": "9cffea0482ea2e967cf0f84886999bd08c6ade99aadb13db1ab883c63872b381"
+      "sha256": "c630d7b18ba835bbadc219b93921a5d3e564d0b79dc706c71498636392417dd5"
     }
   ]
 }

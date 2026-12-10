@@ -51,7 +51,7 @@
       .orma-pop__why{margin-left:auto;font-size:14px;color:#59695D;text-align:right}
       .orma-pop__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;border:1.5px solid #2E4034;background:#fff;color:#2E4034;font:600 15px/1.2 'Inter',sans-serif;cursor:pointer;white-space:nowrap}
       .orma-pop__btn .orma-icon{width:18px;height:18px}
-      .orma-pop__btn--primary{background:#2E4034;color:#fff}
+      .orma-pop__btn--primary{background:#3D5445;color:#fff}
       .orma-pop__btn--primary:hover{background:#243329}
       .orma-pop__btn--primary[disabled]{background:#B9C0B6;border-color:#B9C0B6;cursor:default}
       .orma-pop__btn--small{min-height:40px;padding:0 14px;font-size:14px}
@@ -82,7 +82,7 @@
       .orma-pop__seg{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid #DEDDD0;border-radius:10px;overflow:hidden;background:#fff}
       .orma-pop__seg button{min-height:44px;padding:0 6px;border:0;border-left:1.5px solid #DEDDD0;background:none;color:#2E4034;font:500 15px/1.15 'Inter',sans-serif;cursor:pointer}
       .orma-pop__seg button:first-child{border-left:0}
-      .orma-pop__seg button[aria-pressed="true"]{background:#2E4034;color:#fff;font-weight:600}
+      .orma-pop__seg button[aria-pressed="true"]{background:#3D5445;color:#fff;font-weight:600}
       .orma-pop__chips{display:flex;flex-wrap:wrap;gap:8px}
       .orma-pop__chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid #DEDDD0;border-radius:999px;background:#fff;color:#2E4034;font:500 14px/1.2 'Inter',sans-serif;cursor:pointer}
       .orma-pop__chip[hidden]{display:none}

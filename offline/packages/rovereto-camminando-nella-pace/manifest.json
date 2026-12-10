@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "rovereto-camminando-nella-pace",
   "name": "Camminando nella Pace, Castel Dante to the Campana dei Caduti",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:37:40.450Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:12.159Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 546734,
+  "packageBytes": 546782,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86901,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 14,
     "distanceKm": 1.6,
     "ascentM": 83,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Camminando nella Pace, Castel Dante to the Campana dei Caduti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101940,
-      "sha256": "34a441d40bb0c87bcc3e332f14cc6a01fa8904c8779a9ed342ca236104f7e675"
+      "sha256": "431820e8599f7d821aa1d12e91c2cc387e2d3459cbcfc43191c9921d2f4edd18"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Camminando nella Pace, Castel Dante to the Campana dei Caduti stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 782,
-      "sha256": "c8ec0fabc5f399bb66eb28fb63b428e07236bac4d670fb539e3f174689234d16"
+      "bytes": 830,
+      "sha256": "df590122b5becbecd14ed32cc64150216715f45e2cbdce8e8dd54343008f41ad"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Camminando nella Pace, Castel Dante to the Campana dei Caduti safety information",
       "url": "safety.json",
       "bytes": 2255,
-      "sha256": "81b71de7018b47f766c82c1db07265ea39c1cb944e152bdcbad090c1426c520d"
+      "sha256": "cd53b9b6ddd38d88e8390445dfb72d9ea43a633dd3ac29a328461969823cd682"
     }
   ]
 }

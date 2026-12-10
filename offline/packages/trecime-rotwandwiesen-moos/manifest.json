@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-rotwandwiesen-moos",
   "name": "Rotwandwiesen – Moos",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.713Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:09.830Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427530,
+  "packageBytes": 427770,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65833,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5.1,
     "ascentM": 1,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rotwandwiesen – Moos OSM offline map",
       "url": "map.svg",
-      "bytes": 198297,
-      "sha256": "1aeda7050e824a0d46f4250e4a6638d208c1db3652edc9cedffd8cab3350d6b9"
+      "bytes": 198490,
+      "sha256": "21394e8bcfd717106b1b8fca5df5dcb8a830ca52da0080db013cf55c0f5a2d0b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rotwandwiesen – Moos routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89287,
-      "sha256": "413b18669360fad678d74d38b6b5d1f488e0b688c0fdeda4f274e8f2fc67fbff"
+      "sha256": "4c87377273b6b08bb961e92db9a389b991bee9161fb7b7e1fc42c5952e34fca2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rotwandwiesen – Moos stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 837,
-      "sha256": "163f0c5044c9c9a1894226c54a5ce27070fdd1bc985c9330e54b7f0e133a4c5b"
+      "bytes": 884,
+      "sha256": "949a1ff4323f414679e14f134656d86f1c225d5c576ecc1888d730e633550e81"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rotwandwiesen – Moos safety information",
       "url": "safety.json",
       "bytes": 2089,
-      "sha256": "096d98fd2a6c3c5a5698851ee97bf0d7274f5c080124381c560cdd599a327399"
+      "sha256": "3b7f2f16ba71d82b6c33dad9e261dfb6dd0c71c5e12eb2c21c335c74b201c6ed"
     }
   ]
 }

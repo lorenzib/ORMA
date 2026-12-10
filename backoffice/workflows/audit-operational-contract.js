@@ -407,10 +407,13 @@ async function auditOperationalContract(root=path.resolve(__dirname,'../..'),opt
     &&blueprint.includes('window.DoloPawsTrailRouteRefs')
     // The same labels, chosen on the same condition.
     &&pageGenerator.includes("guidance.mode === 'landmarks'")
-    &&blueprint.includes("verifiedRouteGuidance.mode === 'landmarks'")
+    // (Since 9 Dec the app draws one step-by-step card with no line labels;
+    // its steps come from the same helper.)
+    &&blueprint.includes('sources.landmarkSteps(guidance)')
     // And the signage caveat printed by both, when there is one.
     &&pageGenerator.includes("String(guidance.status || '').trim()")
-    &&blueprint.includes("String(trailWords(verifiedRouteGuidance.status) || '').trim()")
+    &&blueprint.includes("['Status', guidance.status]")
+    &&blueprint.includes('if (guidanceStatus && !guidanceSteps)')
     &&standard.includes('The directions reach the page, not only the app'),
     'The four directions a verification establishes render on the crawlable page as well as in the app, under one heading with one set of labels, the same waymark numbers from the same module, and three sentences or none; both print the signage caveat when the record carries one, which the app had been dropping so that a card stated a number sequence as though the signs were confirmed');
 

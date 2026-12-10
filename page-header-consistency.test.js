@@ -47,7 +47,7 @@ describe('primary section page headers', () => {
     // restore normal wrapping so the complete sentence remains readable.
     expect(css).toMatch(/\.section-page-subtitle\s*\{[^}]*white-space:nowrap;[^}]*text-wrap:nowrap;/s);
     expect(css).toMatch(/@media\(max-width:760px\)/);
-    expect(css).toMatch(/\.section-page-subtitle\s*\{[^}]*white-space:normal;[^}]*text-wrap:pretty;/s);
+    expect(css).toMatch(/\.section-page-subtitle\s*\{[^}]*white-space:normal;\s*\}/s);
     expect(css).not.toMatch(/\.section-page-subtitle\s*\{[^}]*text-overflow:ellipsis;/s);
     expect(css).toMatch(/\.section-page-head h1\s*\{[^}]*font-size:var\(--text-title\);/s);
   });

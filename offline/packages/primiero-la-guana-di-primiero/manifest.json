@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-la-guana-di-primiero",
   "name": "La Guana di Primiero",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.491Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:38.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 853157,
+  "packageBytes": 853444,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16336,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3,
     "ascentM": 47,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La Guana di Primiero OSM offline map",
       "url": "map.svg",
-      "bytes": 579347,
-      "sha256": "3c705300c6bcc1f1d937607436851513297086ad615a5446c902cf878871b899"
+      "bytes": 579540,
+      "sha256": "9e9231cf8d72062df1e10a769507c408f059621f76d2869cfba9ab3b0575b59f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "La Guana di Primiero routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 134417,
-      "sha256": "beb0c4daab04856375343bbefa7bae4622a66182af6f4c843875e2d41f2541c6"
+      "sha256": "0d4c36322ad5ff5241b199d5959bc82c6de18b945405f970755fdd367013980e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La Guana di Primiero stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 827,
-      "sha256": "a22f8ac98a2a0312697016f59dec74bc14dcefc9ec7fe2adeb7a1a6c7de0a738"
+      "bytes": 921,
+      "sha256": "a764b254c6f32f25c014b117eab034777a01f46646aad13f2b3df45f5977e7f5"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Guana di Primiero safety information",
       "url": "safety.json",
       "bytes": 2419,
-      "sha256": "db5711aa6cd097ba55079513e42d4c13a081e54abcad7dd7a9434c7ceb8f8963"
+      "sha256": "2469e3c8a0ea69a33006f83463b01b20160f280a5c6c23f65931169ff23133e9"
     }
   ]
 }

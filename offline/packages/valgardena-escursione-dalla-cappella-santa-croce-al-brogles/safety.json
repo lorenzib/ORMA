@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-dalla-cappella-santa-croce-al-brogles",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 13,
     "ascentM": 422,
-    "highestPointM": 2249,
+    "highestPointM": 2262,
     "expectedDuration": "3 h 50 min",
     "difficulty": "Hard",
     "shadePercent": 0
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

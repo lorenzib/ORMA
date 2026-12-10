@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "san-martin-vi-goma",
   "name": "From Vì to the Göma pass",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:24:55.035Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:51:41.109Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 274878,
+  "packageBytes": 274927,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64568,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 5.5,
     "ascentM": 473,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Vì to the Göma pass routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 44285,
-      "sha256": "5783f807ed89a7f7aedb699c672bb3e58278b110d4d52fa6ed9466c38c23b9e8"
+      "sha256": "832c57889913522b3eae153ec706ba45550c44f83aeb896436d8a84a67bb32a2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Vì to the Göma pass stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "5fb02cbe727ab88c748841641d0d257e45b9236fe56f19665998bd7eb790d330"
+      "bytes": 929,
+      "sha256": "80c498393169d0b0351227ab21bd1023f577f3b3e56dc6446cce878e2153b957"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Vì to the Göma pass safety information",
       "url": "safety.json",
       "bytes": 2528,
-      "sha256": "5020f0c01537ea37cf54c9dd50a23d89663d0857d1705367ee4d4dcb29d85b25"
+      "sha256": "0bd98f566b7a903bbfe21205be519f0a20ab8370f5a484c182f01dd15abf3dee"
     }
   ]
 }

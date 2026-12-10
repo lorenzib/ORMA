@@ -10,7 +10,7 @@
     .water{fill:#acd4df;stroke:#70a9ba;stroke-width:4}.parking{fill:#deddd8;stroke:#aaa9a4;stroke-width:2}.building{fill:#c8b9aa;stroke:#9c8878;stroke-width:2}
     .stream{fill:none;stroke:#72b3c5;stroke-width:4;stroke-linecap:round}.road-casing{fill:none;stroke:#fff;stroke-width:22;stroke-linecap:round;stroke-linejoin:round}.road{fill:none;stroke:#d9b982;stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
     .service-casing{stroke-width:13}.service{stroke:#e6d8ba;stroke-width:8}.track{fill:none;stroke:#c9ae80;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.footpath{fill:none;stroke:#8c7458;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.steps{stroke:#5e4a38;stroke-width:4.5}.barrier{fill:none;stroke:#9a9a94;stroke-width:1.5}
-    .route-casing{fill:none;stroke:#fff;stroke-width:18;stroke-linecap:round;stroke-linejoin:round;filter:url(#route-shadow)}.route{fill:none;stroke:#b84931;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+    .route-casing{fill:none;stroke:#fff;stroke-width:18;stroke-linecap:round;stroke-linejoin:round;filter:url(#route-shadow)}.route{fill:none;stroke:#b84931;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.access-casing{fill:none;stroke:#fff;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.access{fill:none;stroke:#4D554E;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
     .feature-label{font:700 23px Arial,sans-serif;fill:#294239;text-anchor:middle;paint-order:stroke;stroke:#f5f2e9;stroke-width:6;stroke-linejoin:round}.parking-label{font-size:16px}
     .poi circle,.poi rect{fill:#fff;stroke:#294239;stroke-width:4}.poi text{font:800 16px Arial,sans-serif;fill:#294239;text-anchor:middle}.water-point circle{fill:#3e7a91}.water-point path{fill:#fff}.utility text{font-size:10px}.viewpoint circle:first-child{fill:#fff}.viewpoint circle:last-child{fill:#294239;stroke:none}
     .map-text{font-family:Arial,sans-serif;fill:#294239}.small{font-size:16px}.attribution{font-size:15px;fill:#fff}.north{font-size:20px;font-weight:800}.scale{font-size:14px;font-weight:700}
@@ -23,10 +23,12 @@
   <g id="barriers"></g>
   <g id="labels"><g class="poi water-point" transform="translate(306.0 297.2)"><circle r="13"/><path d="M-3-7C5-1 6 4 0 9-6 4-5-1-3-7Z"/></g><g class="poi water-point" transform="translate(892.2 404.8)"><circle r="13"/><path d="M-3-7C5-1 6 4 0 9-6 4-5-1-3-7Z"/></g></g>
   
+  
   <path class="route-casing" d="M302.4 302.0 L309.9 308.7 L319.7 316.3 L336.4 330.6 L345.1 335.6 L358.3 341.5 L390.6 351.6 L410.2 356.6 L436.7 363.4 L475.3 368.4 L495.4 370.1 L508.7 370.1 L529.4 369.3 L551.9 367.6 L580.1 365.0 L610.7 360.0 L642.9 350.7 L669.4 344.0 L685.5 339.0 L697.1 336.4 L707.4 334.8 L715.5 333.9 L722.4 335.6 L733.9 344.0 L762.7 358.3 L792.1 375.1 L811.7 381.9 L839.9 390.3 L860.7 395.3 L864.7 396.2 L879.1 397.0 L888.3 397.0 L894.1 398.7 L897.0 400.4 L897.6 402.9 L897.0 407.9 L894.7 418.0"/><path class="route" d="M302.4 302.0 L309.9 308.7 L319.7 316.3 L336.4 330.6 L345.1 335.6 L358.3 341.5 L390.6 351.6 L410.2 356.6 L436.7 363.4 L475.3 368.4 L495.4 370.1 L508.7 370.1 L529.4 369.3 L551.9 367.6 L580.1 365.0 L610.7 360.0 L642.9 350.7 L669.4 344.0 L685.5 339.0 L697.1 336.4 L707.4 334.8 L715.5 333.9 L722.4 335.6 L733.9 344.0 L762.7 358.3 L792.1 375.1 L811.7 381.9 L839.9 390.3 L860.7 395.3 L864.7 396.2 L879.1 397.0 L888.3 397.0 L894.1 398.7 L897.0 400.4 L897.6 402.9 L897.0 407.9 L894.7 418.0"/>
   <g transform="translate(302.4 302.0)"><circle r="22" fill="#294239" stroke="#fff" stroke-width="6"/><path d="M0-11 7 7 0 3-7 7Z" fill="#fff"/></g>
   <g class="map-text" transform="translate(1125 82)" text-anchor="middle"><path d="M0-45 16 8 0-2-16 8Z" fill="#294239"/><text class="north" y="34">N</text></g>
   <g class="map-text" transform="translate(55 640)"><path d="M0 0H188.7M0-8V8M188.7-8V8" fill="none" stroke="#294239" stroke-width="5"/><text class="scale" x="94.4" y="27" text-anchor="middle">250 m</text></g>
+  
   <rect x="670" y="664" width="510" height="42" rx="10" fill="#294239" opacity=".94"/>
   <text class="map-text attribution" x="1160" y="691" text-anchor="end">© OpenStreetMap contributors · ODbL</text>
 </svg>

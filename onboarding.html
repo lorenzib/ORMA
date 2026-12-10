@@ -6,25 +6,25 @@
 <title>Welcome to ORMA</title>
 <meta name="description" content="Every trail scored for your dog, a one-minute tour of how ORMA works.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-3">
+<link rel="stylesheet" href="styles.css?v=20261208-4">
 <style>
   /* Onboarding, OnboardingScreen.jsx: full-height ink flow, image with
      scrim on top, dashes + copy + Back/Next below. */
   html,body{height:100%;}
-  body{background:var(--ink);}
+  body{background:var(--forest,#3D5445);}
   .ob{min-height:100dvh;display:flex;flex-direction:column;}
   .ob-visual{position:relative;flex:1;min-height:420px;overflow:hidden;}
   .ob-visual > #obImage{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;}
   .ob-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,64,52,.2),rgba(46,64,52,.92));}
   .ob-brand{position:absolute;top:20px;left:20px;display:inline-flex;align-items:center;gap:9px;font:600 16px 'Bricolage Grotesque',sans-serif;color:#fff;}
-  .ob-brand img{width:26px;height:26px;border-radius:7px;}
+  .ob-brand img{width:26px;height:26px;border-radius:7px;filter:drop-shadow(0 1px 2px rgba(16,26,20,.42));}
   .ob-skip{position:absolute;top:20px;right:20px;border:none;background:rgba(255,255,255,.14);color:#fff;font:700 12.5px 'Inter',sans-serif;padding:8px 14px;border-radius:999px;cursor:pointer;text-decoration:none;}
   .ob-skip:hover{background:rgba(255,255,255,.24);color:#fff;}
   .ob-body{max-width:460px;width:100%;margin:0 auto;padding:36px 24px 44px;text-align:center;box-sizing:border-box;}
@@ -51,7 +51,7 @@
   <div class="ob-visual">
     <img id="obImage" src="images/lago-di-braies.webp" alt="">
     <div class="ob-scrim"></div>
-    <span class="ob-brand"><img src="logo.svg?v=5" alt="">ORMA</span>
+    <span class="ob-brand"><img src="logo.svg?v=6" alt="">ORMA</span>
     <a class="ob-skip" href="/" data-i18n="page.onboarding.skip">Skip</a>
   </div>
   <div class="ob-body">

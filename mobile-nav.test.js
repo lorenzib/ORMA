@@ -5,7 +5,7 @@ const mobileNav = fs.readFileSync(path.join(__dirname, 'mobile-nav.js'), 'utf8')
 
 describe('shared navigation hardening', () => {
   test('loads the shared send-to-phone behavior on public pages', () => {
-    expect(mobileNav).toContain("new URL('device-handoff.js?v=20260901-1',navigationScript.src)");
+    expect(mobileNav).toContain("new URL('device-handoff.js?v=20261208-2',navigationScript.src)");
   });
 
   beforeEach(() => {
@@ -600,14 +600,27 @@ describe('menu wording written after translation', () => {
   });
 });
 
-// Audit 2: the dog prompt shows only where something is scored.
+// 9 Dec 2026: on Collections the top bar read tabbarMode ahead of its
+// declaration, threw, and the rest of this file never ran there.
+describe('the top bar never reads tabbarMode before it exists',()=>{
+  test('it is declared ahead of the first renderHeader() call',()=>{
+    const src=require('fs').readFileSync(require('path').join(__dirname,'mobile-nav.js'),'utf8');
+    const declared=src.indexOf('let tabbarMode = false;');
+    const firstRender=src.indexOf("renderHeader(!!summary, summary && summary.name ? String(summary.name) : '');");
+    expect(declared).toBeGreaterThan(-1);
+    expect(firstRender).toBeGreaterThan(declared);
+  });
+});
+
+// Audit 2: the dog prompt shows only where something is scored, and on
+// My walks and Dog safety, where the owner asked for it on 8 and 9 Dec 2026.
 describe('the dog prompt stays off pages that score nothing',()=>{
   const fs=require('fs'); const path=require('path');
   const read=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
-  test.each(['account.html','downloads.html','journal.html','settings.html','safety-guide.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
+  test.each(['account.html','downloads.html','settings.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
     expect(read(file)).toMatch(/<body data-dog-banner="off"/);
   });
-  test.each(['index.html','browse-trails.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
     expect(read(file)).not.toContain('data-dog-banner="off"');
   });
   test('the stylesheet hides it there and keeps it to one line on a phone',()=>{

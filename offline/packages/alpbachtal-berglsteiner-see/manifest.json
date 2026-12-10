@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "alpbachtal-berglsteiner-see",
   "name": "Up to the Berglsteiner See",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T13:49:14.981Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:31.984Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 374013,
@@ -217,7 +217,7 @@
       "label": "Up to the Berglsteiner See routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 82112,
-      "sha256": "447e3c383ed5d2736b9c38939644d8d9554e691d818764fe128d49b2cc5ced14"
+      "sha256": "cdf712abebd76912d9879bdb5aa34cd98790488297e3f9f2c0de0fd277533bd2"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Up to the Berglsteiner See stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 876,
-      "sha256": "89862cfd8df84bb1fbd5cbc70524cc1ac17c5caceff642f00db4ae165ed7b77f"
+      "sha256": "e14fc7c127c7e25c408f7212e6f26afcff938c0b80c08fbd1810dde7715e7a62"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Up to the Berglsteiner See safety information",
       "url": "safety.json",
       "bytes": 2057,
-      "sha256": "afad3a64ecd8ab3a8393deeeb15c8031c54f543c2f8c9e89e3bbe3661fd57531"
+      "sha256": "8f6c867c00f473cc31c9b46a43e5275ce6c43c2e35a7bc0e5d680817c4b5c251"
     }
   ]
 }

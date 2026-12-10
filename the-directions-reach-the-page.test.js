@@ -98,7 +98,7 @@ describe('the directions reach the crawlable page',()=>{
     const none=trails.filter(trail=>!hasDirections(trail));
     // The count falls as directions are written (96 on 3 November 2026);
     // the floor only keeps the sample from being empty.
-    expect(none.length).toBeGreaterThan(50);
+    expect(none.length).toBeGreaterThan(40);
     expect(none.map(directionsSection).filter(Boolean)).toEqual([]);
   });
 
@@ -206,24 +206,30 @@ describe('the directions reach the crawlable page',()=>{
 
 describe('the page and the app describe the route the same way',()=>{
   const page=read('scripts/generate-trail-pages.js');
-  const blueprint=read('trail-blueprint.js');
+  // The app's card heading lives in trail.html (data-i18n), its lines in the blueprint.
+  const blueprint=read('trail-blueprint.js')+read('trail.html');
 
   // Two renderers of one card. The labels are the thing a reader matches
   // between a phone and a browser tab, so they are the thing that must not
   // drift; the page was written from the blueprint and nothing kept them so.
-  test('both use the same heading and the same four labels',()=>{
-    for(const label of ['How to follow this route','Start','Trail numbers',
-      'Trail numbers and route','Where to switch','Route','Key turns']){
-      const names=source=>source.includes(`'${label}'`)
-        ||source.includes(`<h2>${label}</h2>`)
-        ||source.includes(`<b>${label}:</b>`);
-      expect({label,page:names(page),app:names(blueprint)}).toEqual({label,page:true,app:true});
+  // Since 9 Dec (owner's layout B) the app draws one card in walking order --
+  // the start, what to look for, the turns -- with no line labels. The page
+  // draws the same card for a walk written for it (data/trail-about.json) and
+  // keeps the labelled section for the others until they are written.
+  test('both draw the step-by-step card with the same words',()=>{
+    for(const words of ['Your walk, step by step','Start at {place}','Look for',
+      'We haven’t recorded the signs on this walk yet. Follow the line on the map.']){
+      expect({words,page:page.includes(`'${words}'`),app:blueprint.includes(`'${words}'`)||blueprint.includes(`>${words}<`)})
+        .toEqual({words,page:true,app:true});
     }
   });
 
-  test('both choose the landmark labels on the same condition',()=>{
+  test('the page keeps its labels for a walk not yet written for the card',()=>{
+    for(const label of ['How to follow this route','Start','Trail numbers',
+      'Trail numbers and route','Where to switch','Route','Key turns']){
+      expect({label,page:page.includes(`'${label}'`)}).toEqual({label,page:true});
+    }
     expect(page).toContain("guidance.mode === 'landmarks'");
-    expect(blueprint).toContain("verifiedRouteGuidance.mode === 'landmarks'");
   });
 
   test('both draw the steps from the one shared helper',()=>{
@@ -235,7 +241,8 @@ describe('the page and the app describe the route the same way',()=>{
 
   test('both print the signage caveat only when there is one',()=>{
     expect(page).toContain("String(guidance.status || '').trim()");
-    expect(blueprint).toContain("String(trailWords(verifiedRouteGuidance.status) || '').trim()");
+    expect(blueprint).toContain("['Status', guidance.status]");
+    expect(blueprint).toContain('if (guidanceStatus && !guidanceSteps)');
   });
 });
 
@@ -252,7 +259,7 @@ describe('the published pages carry what the record established',()=>{
       const file=path.join(ROOT,'trails',`${slugs[trail.id]}.html`);
       if(!fs.existsSync(file))continue;
       const html=fs.readFileSync(file,'utf8');
-      const shows=html.includes('How to follow this route');
+      const shows=html.includes('How to follow this route')||html.includes('Your walk, step by step');
       if(hasDirections(trail)!==shows)missing.push(`${trail.id}: record ${
         hasDirections(trail)?'has':'has no'} directions, page ${shows?'shows':'does not show'} them`);
     }
@@ -299,11 +306,10 @@ describe('a walk without numbers shows the route audit\'s directions',()=>{
 
   test('the app prints the same sentence and note',()=>{
     const blueprint=read('trail-blueprint.js');
-    expect(blueprint).toContain('window.DoloPawsTrailRouteRefs.writtenDirections(t)');
-    // In the reader's language: the sentence is one of the trail's own words (data/trail-text-it).
-    expect(blueprint).toContain("<b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text");
-    expect(blueprint).toContain(`tx('${routeRefs.AUDIT_DIRECTIONS_NOTE.replace(/'/g,"\\'")}')`);
-    expect(blueprint).toContain(': auditDirections.written ? auditDirectionsMarkup : noRouteNumbers;');
+    expect(blueprint).toContain('routeRefsApi.writtenDirections(t)');
+    // In the reader's language: the sentence is one of the trail's own words
+    // (data/trail-text-it), printed as the walk's step (layout B, 9 Dec).
+    expect(blueprint).toContain('steps = [esc(withoutNoNumber(trailWords(auditDirections.text)))];');
   });
 
   test('the board-walk bar counts the printed sentence as shown',()=>{

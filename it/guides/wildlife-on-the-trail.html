@@ -6,7 +6,7 @@
 <title>Animali selvatici sul sentiero: come evitare che il cane li insegua | ORMA</title>
 <meta name="description" content="Perché un cane che insegue marmotte, camosci o galliformi in cova è un problema nelle Dolomiti, quando la fauna è più a rischio, cosa fare con un capriolo o un orso e cosa dice la legge in Alto Adige.">
 <link rel="canonical" href="https://www.app-orma.com/it/guides/wildlife-on-the-trail.html">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Animali selvatici sul sentiero">
 <meta property="og:description" content="Marmotte, camosci e uccelli che nidificano: come evitare che il cane li insegua.">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261207-3">
+<link rel="stylesheet" href="../../styles.css?v=20261208-4">
 <link rel="stylesheet" href="../../guides/guide-scan-cards.css?v=20260825-1">
 <style>
   /* Same reading pattern as the heat guide: three "what are you seeing?"
@@ -60,8 +60,84 @@
   .rules-list strong{color:var(--ink);font-size:.88rem;line-height:1.4;}
   .rules-list span{color:var(--ink-soft);font-size:.8rem;line-height:1.5;}
   @media(max-width:620px){.rules-list li{grid-template-columns:1fr;gap:4px;}}
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;width:1%;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td{vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--paper-line);}
+  body.safety-guide-article main .winter-layout .water-card .gp-table tr:last-child td{border-bottom:0;}
+  @media (max-width:640px){
+    body.safety-guide-article main .winter-layout .water-card .gp-table td{display:block;width:auto;padding:0;border:0;white-space:normal;}
+    body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{padding-top:10px;}
+    body.safety-guide-article main .winter-layout .water-card .gp-table td:last-child{padding-bottom:10px;border-bottom:1px solid var(--paper-line);}
+    .wildlife-sign{grid-template-columns:96px minmax(0,1fr)!important;}
+    .wildlife-sign img{width:96px!important;}
+  }
+  .wildlife-sign{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--paper-line);}
+  .wildlife-sign img{width:150px;height:auto;border-radius:10px;}
+  body.safety-guide-article main .wildlife-sign h3{margin:0 0 4px!important;font-size:15px!important;}
+  body.safety-guide-article main .wildlife-sign p,body.safety-guide-article main .wildlife-note{margin:0!important;color:var(--ink-soft)!important;font-size:14px!important;}
+  body.safety-guide-article main .wildlife-note{margin-top:10px!important;}
+
+  .wl-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .wl-side{position:sticky;top:88px;display:grid;gap:14px;}
+  .safety-guide-article .wl-side .guide-quick.guide-quick--side{margin:0;}
+  body.safety-guide-article main .wl-layout h2.wl-title{margin:0 0 12px!important;font-size:24px!important;line-height:1.2!important;}
+  body.safety-guide-article main .wl-layout h2.wl-title--all{margin-top:24px!important;}
+  .wl-seasons{display:grid;gap:12px;}
+  .wl-season,.wl-card{background:#FFFFFF;border:1px solid var(--paper-line);border-radius:16px;box-shadow:0 1px 3px rgba(38,64,47,.06);padding:18px 22px;}
+  .wl-season{display:flex;gap:16px;align-items:flex-start;}
+  .wl-season.is-now{border:2px solid var(--ink);}
+  .wl-ic{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:7px;border-radius:50%;background:#F3F1EA;}
+  .wl-season .wl-ic{width:52px;height:52px;}
+  .wl-ic svg{display:block;width:100%;height:100%;}
+  .wl-kick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--safety-safe);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;}
+  .wl-badge{padding:2px 7px;border-radius:999px;font-size:10px;letter-spacing:.08em;}
+  .wl-badge--now{background:#F2E3B8;color:var(--ink);}
+  .wl-badge--most{background:var(--ink);color:#FFFFFF;}
+  body.safety-guide-article main .wl-layout .wl-season h3,body.safety-guide-article main .wl-layout .wl-card h3{margin:6px 0 4px!important;font-size:21px!important;line-height:1.25!important;}
+  body.safety-guide-article main .wl-layout .wl-main p,body.safety-guide-article main .wl-layout .wl-sign p{margin:0!important;font-size:15px!important;line-height:1.5!important;color:var(--ink-soft)!important;}
+  body.safety-guide-article main .wl-layout p strong{color:var(--ink);}
+  .wl-all{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .wl-card__head{display:flex;gap:12px;align-items:center;margin-bottom:8px;}
+  .wl-card--warm{border-left:5px solid var(--safety-caution);}
+  .wl-card--warm .wl-kick{color:var(--safety-caution);}
+  body.safety-guide-article main .wl-layout .wl-card h3{font-size:18px!important;}
+  .wl-big{margin:4px 0 6px;font:800 30px/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);}
+  .wl-sign{margin:0;}
+  .wl-sign img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:10px;}
+  body.safety-guide-article main .wl-layout .wl-card.wl-sign h3{font-size:16px!important;margin-top:0!important;}
+  body.safety-guide-article main .wl-sign p{font-size:13.5px!important;}
+  @media (max-width:900px){
+    .wl-layout{grid-template-columns:minmax(0,1fr);}
+    .wl-side{position:static;}
+    .wl-all{grid-template-columns:minmax(0,1fr);}
+  }
+  @media (max-width:900px){ .wl-sign{display:flex;gap:14px;align-items:center;} .wl-sign img{width:110px!important;margin:0!important;flex:none;} }
+  @media (max-width:640px){ .wl-season{flex-direction:column;gap:8px;} .wl-season .wl-ic{width:44px;height:44px;} }
 </style>
-<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261207-1">
+<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261209-1">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -112,78 +188,39 @@
   <div class="scan-meta"><strong>Guida da 3 min</strong></div>
 </div>
 
-<main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Tieni il cane al guinzaglio nei boschi, nei prati e sopra il limite degli alberi. Anche un cane che torna al richiamo può scattare quando sente una traccia.</li><li>Primavera e inizio estate sono il periodo più delicato: i piccoli di capriolo si nascondono nell’erba e i galliformi nidificano a terra.</li><li>In Alto Adige lasciar vagare un cane in una riserva di caccia è vietato dalla legge.</li></ul>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeWhyTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Perché conta</span>
-      <h2 id="wildlifeWhyTitle">Un inseguimento costa più di quanto sembri</h2>
-      <p>Gli animali alpini vivono con riserve di energia limitate. Ogni volta che scappano da un cane, ne consumano una parte.</p>
+<main class="gp-body scan-shell water-guide-body content-canvas" id="mainContent">
+  <div class="wl-layout">
+    <div class="wl-main">
+      <h2 class="wl-title" id="wildlifeSeasonTitle">Cosa fare in questo periodo</h2>
+      <div class="wl-seasons">
+        <article class="wl-season" data-months="12,1,2,3" id="season-winter">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#A9D3E3" transform="translate(1.8 1.8)"/><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.8 4.6L12 6.6l2.2-2M9.8 19.4L12 17.4l2.2 2M4.6 11.6l2.8-.9-.7-2.9M19.4 12.4l-2.8.9.7 2.9M6.7 16.2l.7-2.9-2.8-.9M17.3 7.8l-.7 2.9 2.8.9" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Inverno · dic – mar<span class="wl-badge wl-badge--now" hidden>Ora</span></span><h3>Resta sul sentiero</h3><p>Camosci e cervi nella neve consumano fino a 60 volte l’energia per fuggire, e inseguimenti ripetuti possono ucciderli. Stai lontano dai margini del bosco e dalle chiazze senza neve.</p></div>
+        </article>
+        <article class="wl-season" data-months="4,5,6,7" id="season-spring">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M9.7 5.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M13.3 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M9.7 12.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M6.1000000000000005 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M12 14.7V21M12 18.5c2-2.2 4-2.4 5.2-1.8" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Primavera – inizio estate · apr – lug<span class="wl-badge wl-badge--now" hidden>Ora</span><span class="wl-badge wl-badge--most">Periodo più delicato</span></span><h3>Guinzaglio, e lascia stare i piccoli</h3><p>I piccoli di capriolo si nascondono nell’erba a maggio e giugno, e i galliformi nidificano a terra. Un piccolo non è abbandonato: non toccarlo e prosegui. Se sembra ferito, avvisa l’agente venatorio.</p></div>
+        </article>
+        <article class="wl-season" data-months="8,9,10,11" id="season-summer">
+          <span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><span class="wl-kick">Estate – autunno · ago – nov<span class="wl-badge wl-badge--now" hidden>Ora</span></span><h3>Guinzaglio nei prati delle marmotte</h3><p>Le marmotte accumulano grasso per l’inverno. Ogni minuto passato a nascondersi da un cane è un minuto tolto al cibo.</p></div>
+        </article>
+      </div>
+      <h2 class="wl-title wl-title--all" id="wildlifeAllTitle">Tutto l’anno</h2>
+      <div class="wl-all">
+        <section class="wl-card wl-card--warm" aria-labelledby="wildlifeBearTitle"><div class="wl-card__head"><span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" fill="#C9D3CF" transform="translate(1.8 1.8)"/><path d="M2 20L6 9l2.5 4L12 4l3.5 9L18 8l4 12Z" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wl-kick">Zona orsi · Trentino</span></div><h3 id="wildlifeBearTitle">Tieni il cane al guinzaglio</h3><p>Un cane libero può trovare un orso e tornare da te con l’orso dietro. <strong>Se vedi un orso:</strong> resta calmo, allontanati lentamente, non correre e non seguirlo mai. Poi chiama il 112.</p></section>
+        <section class="wl-card" aria-labelledby="wildlifeLawTitle"><div class="wl-card__head"><span class="wl-ic"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4h14v9H5Z" fill="#F1E3B8" transform="translate(1.8 1.8)"/><path d="M5 4h14v9H5ZM12 13v8M9 21h6M8 7.3h8M8 9.9h5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wl-kick">La legge · Alto Adige</span></div><h3 id="wildlifeLawTitle">Non lasciar vagare il cane in una riserva di caccia</h3><div class="wl-big">100 – 1.048 €</div><p>Sanzioni per la prima volta e in caso di recidiva. Lontano dai centri abitati, gli agenti venatori possono abbattere un cane vagante che mette in pericolo la fauna o il bestiame al pascolo. Sono esclusi i cani da caccia, da pastore, da soccorso e guida al lavoro.</p></section>
+      </div>
     </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Inverno e fine inverno</span>
-        <h3>Camosci e cervi nella neve</h3>
-        <p>Fuggire nella neve richiede fino a 60 volte l’energia di un movimento normale. Se inseguiti più volte, gli animali possono morire di sfinimento.</p>
-      </article>
-      <article class="hs-observation hs-observation--emergency">
-        <span class="hs-observation-label">Primavera e inizio estate</span>
-        <h3>Piccoli di capriolo e galliformi in cova</h3>
-        <p>Molti piccoli nascono tra maggio e giugno e si nascondono a terra. Anche gallo cedrone, fagiano di monte e pernice bianca nidificano a terra, e una femmina disturbata può abbandonare la covata.</p>
-      </article>
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Estate e autunno</span>
-        <h3>Marmotte prima del letargo</h3>
-        <p>Le marmotte hanno solo poche settimane per accumulare grasso. Il tempo passato a nascondersi dai cani è tempo tolto al cibo, e i piccoli rischiano di non superare l’inverno.</p>
-      </article>
+    <div class="wl-side">
+      <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+        <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+        <ul><li>Guinzaglio nei boschi, nei prati e sopra il limite degli alberi. Il richiamo non basta quando sente una traccia.</li><li>Primavera e inizio estate sono il periodo più delicato: piccoli di capriolo e nidi a terra.</li><li>In Alto Adige lasciar vagare un cane in una riserva di caccia è vietato dalla legge.</li></ul>
+      </aside>
+      <figure class="wl-card wl-sign"><img src="../../images/editorial/safety-library/wildlife-hunters-lead-sign-v1.jpg" alt="Un cartello giallo dei cacciatori su un albero, con una persona che porta un cane al guinzaglio e la scritta “Achtung, Attenzione, Attention”, che chiede di tenere i cani al guinzaglio in tedesco, italiano e inglese." width="650" height="521" loading="lazy" decoding="async"><figcaption><h3>Cerca questo cartello</h3><p>“Habitat delicato di animali selvatici. I cani devono essere condotti al guinzaglio.” Un cartello dei cacciatori in Carinzia, in Austria.</p></figcaption></figure>
     </div>
-    <figure class="guardian-sign">
-      <img src="../../images/editorial/safety-library/wildlife-hunters-lead-sign-v1.jpg" alt="Un cartello giallo dei cacciatori su un albero, con una persona che porta un cane al guinzaglio e la scritta “Achtung, Attenzione, Attention”, che chiede di tenere i cani al guinzaglio in tedesco, italiano e inglese." width="650" height="521" loading="lazy" decoding="async">
-      <figcaption>
-        <h3>Cosa dice il cartello</h3>
-        <p>Un cartello dei cacciatori su un sentiero in Carinzia, in Austria, in tedesco, italiano e inglese.</p>
-        <ol>
-          <li>Ti trovi in un delicato habitat di animali selvatici.</li>
-          <li>I cani devono essere condotti al guinzaglio.</li>
-          <li>Grazie, dai cacciatori della zona.</li>
-        </ol>
-      </figcaption>
-    </figure>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeDoTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Sul sentiero</span>
-      <h2 id="wildlifeDoTitle">Cosa fare</h2>
-      <p>Ogni cane ha l’istinto della caccia. Mettilo in conto invece di sperare nel richiamo.</p>
-    </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Guinzaglio dove c’è fauna</strong><span>Boschi, margini del bosco, prati con le marmotte e sopra il limite degli alberi. Il guinzaglio è l’unico modo sicuro per fermare un inseguimento prima che inizi.</span></div>
-      <div class="hs-action"><strong>Resta sul sentiero</strong><span>D’inverno stai lontano dai margini del bosco e dalle chiazze senza neve, dove gli animali si radunano per nutrirsi e riposare.</span></div>
-      <div class="hs-action"><strong>Un piccolo di capriolo? Prosegui</strong><span>Non toccarlo: la madre di solito è vicina e reagisce agli odori estranei. Se sembra davvero ferito, avvisa l’agente venatorio della zona.</span></div>
-    </div>
-    <div class="scan-alert">
-      <strong>Zona orsi: tieni il cane vicino</strong>
-      <p>In Trentino vivono orsi bruni. Un cane libero può trovare un orso e tornare da te con l’orso dietro, quindi tienilo al guinzaglio. Se vedi un orso, resta calmo e allontanati lentamente. Non correre e non seguirlo mai. Poi chiama il 112.</p>
-    </div>
-  </section>
-
-  <section class="hs-section" aria-labelledby="wildlifeLawTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">La legge</span>
-      <h2 id="wildlifeLawTitle">In Alto Adige</h2>
-      <p>La legge provinciale sulla caccia tutela la fauna dai cani. I cani da caccia, da pastore, da soccorso e guida al lavoro sono esclusi.</p>
-    </div>
-    <ul class="rules-list">
-      <li><strong>In una riserva di caccia</strong><span>Cani solo sotto la massima sorveglianza. È vietato lasciarli vagare.</span></li>
-      <li><strong>Sanzioni</strong><span>100 € la prima volta, da 292 a 1.048 € in caso di recidiva.</span></li>
-      <li><strong>Cani vaganti</strong><span>Lontano dai centri abitati, agenti venatori e forestali provinciali possono abbattere un cane vagante che mette in pericolo la fauna o il bestiame al pascolo.</span></li>
-    </ul>
-  </section>
+  </div>
+  <script>(function(){var m=new Date().getMonth()+1;document.querySelectorAll('.wl-season').forEach(function(c){if(c.dataset.months.split(',').map(Number).indexOf(m)>-1){c.classList.add('is-now');var b=c.querySelector('.wl-badge--now');if(b)b.hidden=false;}});})();</script>
 
   <nav class="safety-continue" aria-label="Continua nelle guide di sicurezza">
     <a class="safety-continue__previous" href="livestock-guard-dogs.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Guida precedente</span><strong>Cani da guardiania</strong></a>
@@ -203,7 +240,7 @@
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="../../logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="../../logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">La guida ai sentieri personalizzata per i cani e i loro umani, perché ogni impronta lasciata in montagna sia sicura.</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">Scarica l’app</div>

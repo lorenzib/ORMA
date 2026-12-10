@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-lac-des-beraudes",
   "name": "Lac des Béraudes from Laval",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T10:55:58.061Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:02.583Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 400460,
+  "packageBytes": 388045,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.05315,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2099,
-    "edgeCount": 2102,
-    "trailNodeCount": 591,
+    "nodeCount": 1826,
+    "edgeCount": 1827,
+    "trailNodeCount": 589,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.4,
     "ascentM": 475,
     "source": "ORMA route profile",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Lac des Béraudes from Laval routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 97077,
-      "sha256": "47944e60442f2d597633dcfa440e61026977b6d0060e8e3671390a8c772dd709"
+      "bytes": 84560,
+      "sha256": "7955b6a220a5aaa7fe446fe839085c45387ecfc73c28c0280224029edc1ba3b1"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lac des Béraudes from Laval stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "c2c773aad303ce6d0cb0b9ebc0b644881b98825aeeb5c7778a5ee42d6625e356"
+      "bytes": 989,
+      "sha256": "05d93959260783d03513f069080a9da821f6eaca41e52252dcf7d364aa6a1b48"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac des Béraudes from Laval safety information",
       "url": "safety.json",
       "bytes": 2842,
-      "sha256": "843ce05472582f933668dc2f2f11f3c206498c17761e4c1f4fca72a1cab28ec3"
+      "sha256": "ac54c1459c9ca0b0e550e96e81327e5b48d102adaaed527a0ae0ef0593f5b51b"
     }
   ]
 }

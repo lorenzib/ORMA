@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-hameaux-de-vallouise",
   "name": "The hamlets of Vallouise and Pelvoux",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T11:23:07.932Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:02.303Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1433560,
+  "packageBytes": 1433656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.82702,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.9,
     "ascentM": 351,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The hamlets of Vallouise and Pelvoux routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 424813,
-      "sha256": "f514076b7c74a3791bb8a56051e1269c3d2f15d507f9b495990ffc09046651d5"
+      "sha256": "e90c80589273a909f00d9be7358c9077c44a9b9729039421d8e873fba9a024ec"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The hamlets of Vallouise and Pelvoux stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "8ed39103dd0d599136dfc5725836d776221adccd899555938bb7633a8d2334f9"
+      "bytes": 996,
+      "sha256": "b8e800dd1c734c80294e4fc7a074e170886fefdb905732361e2d01aef0eb4370"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The hamlets of Vallouise and Pelvoux safety information",
       "url": "safety.json",
       "bytes": 2777,
-      "sha256": "396bfb06dd5b11f7f5a9999e23d70dddd9157d9d2df3cf9c92ef6e5540c76aac"
+      "sha256": "daaca05365b390676627ac4bdacba764ba7489c5c99d39d0f6aec9e9bcbdda3e"
     }
   ]
 }

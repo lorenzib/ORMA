@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "engadin-nature-trail-la-senda-samedan-smartrail",
   "name": "La Senda nature trail, Samedan",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.823Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:34.305Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 808943,
+  "packageBytes": 809737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.52159,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.5,
     "ascentM": 227,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La Senda nature trail, Samedan OSM offline map",
       "url": "map.svg",
-      "bytes": 450528,
-      "sha256": "466ada580262b4f5b1566df6a03715115048f113d7ac5b1c9a17f15843a9f220"
+      "bytes": 451220,
+      "sha256": "11c9c0e8c5cd35796675cfef716d1c423d00215d82dac000aadfb1d5442674dd"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "La Senda nature trail, Samedan routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 208611,
-      "sha256": "c4de2e86bdfb29015eeeb4480e56e8aee77a2df40180345fb7b346ba94db6ea8"
+      "sha256": "25c66da43d5d29afef7e9723d7d9fbd2cd84e6049962277adb0faadf67fbabcc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La Senda nature trail, Samedan stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 903,
-      "sha256": "69ebd6645701b0f69920adb4320cabdd7686d1c37139b29152f0cac9c8708590"
+      "bytes": 1005,
+      "sha256": "166e352be41f51c86bb3740bd750fb67754f7e141cc40660f4afa5c9dff11f27"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La Senda nature trail, Samedan safety information",
       "url": "safety.json",
       "bytes": 2108,
-      "sha256": "574197d4e07381f63f1d88a69d5f3febe233fef63c224f86478a9b2691bb8492"
+      "sha256": "b78c2c1671f313f907b0f5ad772d2d820e1816ba736f35784e3176f175f070e8"
     }
   ]
 }

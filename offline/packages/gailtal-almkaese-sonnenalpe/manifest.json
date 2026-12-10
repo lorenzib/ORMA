@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "gailtal-almkaese-sonnenalpe",
   "name": "Alpine cheese walk, Sonnenalpe Nassfeld",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:40.192Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:17.065Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 700594,
+  "packageBytes": 700596,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55609,
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Alpine cheese walk, Sonnenalpe Nassfeld stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "7f3b7c402705f3ec7cfa2371fb26b7e1206ca1671df8ee70f976b50a14082d15"
+      "bytes": 893,
+      "sha256": "c5ac48af1de9eef9cd25d11f462ad259cab4a17eb546f1e640b6f1d467340ef6"
     },
     {
       "role": "safety",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tret-lago-di-tret-anello",
   "name": "Lago di Tret loop from Tret",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T17:11:29.302Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:42.413Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374665,
+  "packageBytes": 374714,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.47456,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 9.6,
     "ascentM": 440,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lago di Tret loop from Tret routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 96055,
-      "sha256": "8d1d8925705bcec48ec4f8f90721a2dfd40a1bab92b8b0503dc358b23d1e87c0"
+      "sha256": "9bd9d69bbc0c56804953af0ede022888d4f2166a28066e381ad3dd4d1596bcf8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Tret loop from Tret stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "ff47adad4e9ea8ffcaaad94e80f5e4f1ca1aeca983a9cf8510649e84f0421c8a"
+      "bytes": 935,
+      "sha256": "08f325f3a2052da65258665350b77def56c097741cd36b139d88489907cc3695"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Tret loop from Tret safety information",
       "url": "safety.json",
       "bytes": 1380,
-      "sha256": "1ddb3dec01da073a216789b19635e752fef6478a85388cb383cc9e5e2a1b9153"
+      "sha256": "7170a1c571f4c1ca489c4bee5a2e735b64ffcb3220cae0e4b6079bcdfdcaabbc"
     }
   ]
 }

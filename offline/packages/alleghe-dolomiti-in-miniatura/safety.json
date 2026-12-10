@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "alleghe-dolomiti-in-miniatura",
-  "generatedAt": "2026-11-16T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.2,
     "ascentM": 385,
-    "highestPointM": 1385,
+    "highestPointM": 1387,
     "expectedDuration": "2 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 82
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-16",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

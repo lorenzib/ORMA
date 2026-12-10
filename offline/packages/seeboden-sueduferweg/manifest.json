@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seeboden-sueduferweg",
   "name": "Along the south shore of the Millstätter See from Seeboden",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T22:14:52.323Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:27.320Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 561953,
+  "packageBytes": 562049,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.79443,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.7,
     "ascentM": 91,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Along the south shore of the Millstätter See from Seeboden routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 127397,
-      "sha256": "6cef26ad2541102e1eee0ab19cf876e314551f172fa2826113c504ad0e8a9ea7"
+      "sha256": "457fb987543ce9e8d418da71bed734b0f4cd91ca20980ed5ca73398bd32c23b2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Along the south shore of the Millstätter See from Seeboden stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 866,
-      "sha256": "9bc6a792e1101052c94ddf9ae694ccabd1378d2ca0a9007903e2ce88cdd66ce5"
+      "bytes": 962,
+      "sha256": "57ca46c1edaf3c218003b60d725508a05134596aac5abdae572c6aa822253e7b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Along the south shore of the Millstätter See from Seeboden safety information",
       "url": "safety.json",
       "bytes": 2846,
-      "sha256": "bff20bc3df5c00f72f9cc65755d3bb89a291cba5c80681df831d90d16c76b1a7"
+      "sha256": "593ffa2ad2e827664e8f90f51d7d3f4830ffbcc8ec64ac92d87c68dd1c17c299"
     }
   ]
 }

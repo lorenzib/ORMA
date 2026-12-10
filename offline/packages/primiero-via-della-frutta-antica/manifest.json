@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-via-della-frutta-antica",
   "name": "La via della frutta antica",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.579Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:43.407Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 2074584,
+  "packageBytes": 2072047,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14398,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 12582,
-    "edgeCount": 12798,
+    "nodeCount": 12553,
+    "edgeCount": 12766,
     "trailNodeCount": 659,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.9,
     "ascentM": 321,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "La via della frutta antica OSM offline map",
       "url": "map.svg",
-      "bytes": 1270729,
-      "sha256": "c09b5bb7fa2e4c77160595f25cf56fb6f0364d3a39fe1486875492fee4d73a88"
+      "bytes": 1269699,
+      "sha256": "9e82953a74f3c38f888e17dc9e67f29b2478b7a4725d6de62ce6219eccee33ec"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "La via della frutta antica routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 637518,
-      "sha256": "efab5f8706b32a7df0173beb6c4d52c782b5fe1ecf6d0299fd549852c8ed360b"
+      "bytes": 635916,
+      "sha256": "91c25ca91a9143a05da2eeb4565fc96c349b9739c784d6177fc96522ae102f74"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "La via della frutta antica stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 883,
-      "sha256": "bcc5c22fde56f3806c2fe972919237d7956e041fd4d35865c9e0582d66cf09f1"
+      "bytes": 978,
+      "sha256": "e1f8686e61f498ebf973dc1b27fe7f266d82d4a33a167f38e08d55be232b8cd8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "La via della frutta antica safety information",
       "url": "safety.json",
       "bytes": 2740,
-      "sha256": "8a20ac820918fab201781fc99fcf1dbc03af60896cd6a3d1238201531183f71c"
+      "sha256": "c3108ac422549b1d70fc08d334893fa957221b8834bc1ea76f8b6da3b85c7f0f"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-wassererlebnisweg-st-jakob-i-d",
   "name": "Water trail, St. Jakob in Defereggen",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:34.220Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:15.569Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1099758,
+  "packageBytes": 1099803,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.90033,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.5,
     "ascentM": 41,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "Water trail, St. Jakob in Defereggen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "7f4359dc186b67ccb68d84c1f3bece8813208b50d116dc35174d0e5e93668ce1"
+      "bytes": 947,
+      "sha256": "221bef0c31c27810c3bc1ee5271cce6d31a871f0618d7c8fde2de29c7f443341"
     },
     {
       "role": "safety",

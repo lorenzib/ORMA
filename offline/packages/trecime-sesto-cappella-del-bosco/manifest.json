@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sesto-cappella-del-bosco",
   "name": "Sexten – Waldkapelle",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.730Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:01.802Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 390500,
+  "packageBytes": 390742,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69895,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.9,
     "ascentM": 209,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sexten – Waldkapelle OSM offline map",
       "url": "map.svg",
-      "bytes": 181839,
-      "sha256": "037ed78d5a6b1594c8e8f8fabfa3408d840f8d6eb5eed262f2be2a85ce058f9c"
+      "bytes": 182032,
+      "sha256": "93dd55a32279a5cc35401c62fe4dc1066e378432da85974587587e8410664b0f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sexten – Waldkapelle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 71930,
-      "sha256": "5c70ab5b1b9bb654b7c4844a38d615b90a3967072ad7b38bc7dfcf1e18a5f45f"
+      "sha256": "0ed045bbf8720fe7c3822861446d91c84ddc0a81b3ee615b02773bbb44d82180"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sexten – Waldkapelle stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 847,
-      "sha256": "1b0404859d49c2debaac1975c8d6a9ffab4fc57be932754b72340357725174c1"
+      "bytes": 896,
+      "sha256": "58a547ae6941b4ce1827449f8c316a8c083b3d0a0dbe7f644d77b8f453d96e8e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sexten – Waldkapelle safety information",
       "url": "safety.json",
       "bytes": 2152,
-      "sha256": "e3bb871e082fc3d3126282b64167b268ad07b55a0a1e816a43fde3fea5c56e5e"
+      "sha256": "b32042ad1bf26285381aba4e058f3a2f4de82db9e580ff2786d55a7b00930d4c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-lacs-long-et-rond",
   "name": "Lac Long and Lac Rond loop from Laval",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:26:15.346Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:03.394Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587085,
+  "packageBytes": 575444,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.05576,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4559,
-    "edgeCount": 4576,
+    "nodeCount": 4303,
+    "edgeCount": 4320,
     "trailNodeCount": 1145,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 8.6,
     "ascentM": 443,
     "source": "ORMA route profile",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Lac Long and Lac Rond loop from Laval routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 212661,
-      "sha256": "b8533f07828c750fc6e5522edfc90672e0ecdc8e6dfa06a49623a7b55b47cef0"
+      "bytes": 200971,
+      "sha256": "ae2d3f1a612a96d65b2d7029bfaa34b4ce534e1c225a17587f60b272a39a85f4"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lac Long and Lac Rond loop from Laval stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 894,
-      "sha256": "c4416276c89ce57454a44f43ccba03ecfd5a19ae14d97bbeb6005868e943e907"
+      "bytes": 943,
+      "sha256": "42f349bd7b6d8e74b92b4f5055494da72ad0a184f31e6d929de02e4416ba3a29"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac Long and Lac Rond loop from Laval safety information",
       "url": "safety.json",
       "bytes": 2997,
-      "sha256": "298d2d8f770d531d10132959729aa582252de5b6abda80f16bdfd779d2c74c9c"
+      "sha256": "e07d8ef1e7738312506a8c72d44b1077742578e6fd06a8c251a4c89c9e2b5464"
     }
   ]
 }

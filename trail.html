@@ -22,10 +22,10 @@
   }, { once:true });
 </script>
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261203-3">
+<link rel="stylesheet" href="styles.css?v=20261208-4">
 <link rel="stylesheet" href="trail-mobile.css?v=20261201-1">
 <link rel="stylesheet" href="trail-layout.css?v=20261207-1">
-<link rel="stylesheet" href="pre-hike-readiness.css?v=20260815-4">
+<link rel="stylesheet" href="pre-hike-readiness.css?v=20261208-2">
 <style>
 /* ---- Companion reference tokens, trail detail (design-handoff fidelity) ---- */
 body{background:var(--bg);font-family:'Inter',system-ui,sans-serif;color:var(--ink);}
@@ -45,8 +45,8 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 #trailName{margin:0;font:500 42px/1.03 'Bricolage Grotesque',sans-serif;color:#1b1f19;}
 /* What the name means, for a reader who does not speak the language the walk is
    signed in. Quieter than the title on purpose: the name is what is on the post. */
-.trail-name-gloss{margin:6px 0 0;font:400 16px/1.45 'Inter',sans-serif;color:#5c6055;max-width:60ch;}
-.trail-hero-verdict{margin:12px 0 0;font-size:15px;color:#5c6055;max-width:60ch;line-height:1.55;font-family:'Inter',sans-serif;}
+.trail-name-gloss{margin:6px 0 0;font:400 16px/1.45 'Inter',sans-serif;color:#5c6055;}
+.trail-hero-verdict{margin:12px 0 0;font-size:15px;color:#5c6055;line-height:1.55;font-family:'Inter',sans-serif;}
 .th-facts{display:flex;flex-wrap:wrap;gap:20px 30px;margin-top:22px;}
 .th-facts .f b{display:block;font:500 19px 'Bricolage Grotesque',sans-serif;color:#1b1f19;}
 .th-facts .f span{display:block;font:400 11px 'Inter',sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a8d80;margin-top:3px;}
@@ -60,7 +60,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .td-match-label .k{font:700 10px 'Inter',sans-serif;letter-spacing:.1em;color:#8a8d80;}
 .td-match-label .b{font-size:12px;color:#767a6d;margin-top:3px;}
 .td-btn-col{display:flex;flex-direction:column;gap:8px;width:200px;position:relative;}
-.td-btn-dark{font:700 14px 'Inter',sans-serif;background:var(--ink);color:#fff;border:none;padding:12px;border-radius:11px;cursor:pointer;text-align:center;text-decoration:none;display:block;}
+.td-btn-dark{font:700 14px 'Inter',sans-serif;background:var(--forest,#3D5445);color:#fff;border:none;padding:12px;border-radius:11px;cursor:pointer;text-align:center;text-decoration:none;display:block;}
 .td-btn-half{flex:1;font:600 13.5px 'Inter',sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--paper-line);padding:11px;border-radius:11px;cursor:pointer;}
 .td-log-link{display:block;padding:6px 4px 0;color:var(--accent);font:700 12.5px 'Inter',sans-serif;text-align:center;text-decoration:none;}
 .td-log-link:hover{text-decoration:underline;}
@@ -75,7 +75,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 /* Map hero */
 .trail-map-box{position:relative;height:396px;border-radius:20px;overflow:hidden;border:1px solid rgba(27,31,25,.1);margin-top:24px;background:linear-gradient(160deg,#d9e4cf 0%,#c7d6bb 45%,#e7ead9 100%);}
 #trailDetailMap{width:100%;height:100%;}
-.mobile-map-load{display:none;position:absolute;inset:50% auto auto 50%;z-index:9;transform:translate(-50%,-50%);min-width:190px;min-height:46px;padding:11px 18px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:#2E4034;color:#fff;box-shadow:0 8px 24px rgba(23,42,28,.25);font:750 13px/1.2 'Inter',system-ui,sans-serif;cursor:pointer;}
+.mobile-map-load{display:none;position:absolute;inset:50% auto auto 50%;z-index:9;transform:translate(-50%,-50%);min-width:190px;min-height:46px;padding:11px 18px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:#3D5445;color:#fff;box-shadow:0 8px 24px rgba(23,42,28,.25);font:750 13px/1.2 'Inter',system-ui,sans-serif;cursor:pointer;}
 /* Keep custom controls in a dedicated bottom-right stack. */
 .map-expand-btn{position:absolute;right:16px;bottom:52px;z-index:7;min-height:36px;font:600 12px 'Inter',sans-serif;background:var(--card);border:1px solid var(--paper-line);padding:7px 13px;border-radius:9px;box-shadow:0 2px 6px rgba(0,0,0,.15);cursor:pointer;color:var(--ink);}
 .trail-map-box .map-btn--terrain{right:16px;bottom:96px;z-index:7;}
@@ -95,7 +95,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-nearest-directions-steps li+li{margin-top:4px;}
 .map-loop-open{position:absolute;top:12px;left:88px;z-index:8;min-height:36px;padding:7px 12px;border:0;border-radius:9px;background:rgba(255,255,255,.95);color:#2E4034;box-shadow:0 2px 8px rgba(23,42,28,.16);font:700 11.5px/1.2 'Inter',sans-serif;cursor:pointer;}
 .map-loop-open[hidden]{display:none;}
-.map-loop-open[aria-pressed="true"]{background:#2E4034;color:#fff;}
+.map-loop-open[aria-pressed="true"]{background:#3D5445;color:#fff;}
 .map-loop-composer{position:absolute;left:12px;right:12px;bottom:12px;z-index:10;padding:13px 14px;border:1px solid rgba(46,64,52,.14);border-radius:16px;background:rgba(255,253,248,.98);box-shadow:0 8px 28px rgba(23,42,28,.24);color:#2E4034;backdrop-filter:blur(10px);}
 .map-loop-composer[hidden]{display:none;}
 .map-loop-head,.map-loop-summary,.map-loop-actions{display:flex;align-items:center;}
@@ -111,12 +111,12 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-loop-point button{width:22px;height:22px;border:0;border-radius:50%;background:#F0EDE4;color:#536159;cursor:pointer;}
 .map-loop-actions{gap:7px;flex-wrap:wrap;}
 .map-loop-action{min-height:36px;padding:8px 11px;border:1px solid #D8D4C8;border-radius:10px;background:#fff;color:#2E4034;font:700 11.5px/1.2 'Inter',sans-serif;cursor:pointer;}
-.map-loop-action--primary{margin-left:auto;border-color:#2E4034;background:#2E4034;color:#fff;}
+.map-loop-action--primary{margin-left:auto;border-color:#2E4034;background:#3D5445;color:#fff;}
 .map-loop-action:disabled{cursor:not-allowed;opacity:.45;}
 .map-loop-composer[data-state="closed"] .map-loop-action--primary{background:#E5E1D7;color:#68756D;border-color:#E5E1D7;}
 .trail-map-box.loop-composer-active .td-layer-switch,.trail-map-box.loop-composer-active .mobile-map-hike-slot,.trail-map-box.loop-composer-active .map-nearest-directions,.trail-map-box.loop-composer-active .map-nearest-directions-panel{display:none!important;}
 .map-access-marker{display:grid;place-items:center;width:28px;height:28px;border:3px solid #fff;border-radius:50%;background:#3E7A91;box-shadow:0 3px 10px rgba(23,42,28,.32);color:#fff;font:800 12px/1 'Inter',sans-serif;}
-.map-access-marker--you{width:20px;height:20px;background:#2E4034;font-size:0;}
+.map-access-marker--you{width:20px;height:20px;background:#3D5445;font-size:0;}
 .trail-map-box.hike-status-visible .map-nearest-directions,.trail-map-box.hike-status-visible .map-nearest-directions-panel{display:none;}
 .legend-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;}
 
@@ -149,6 +149,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
    directions underneath were the quieter of them. Same setting as the rest of
    the card now. */
 #matchDescription{font-size:14px;line-height:1.65;color:#3A473C;margin:0;font-family:'Inter',sans-serif;}
+#td2GoodToKnow{font-size:14px;line-height:1.65;color:#3A473C;font-family:'Inter',sans-serif;}
 .trail-data-details{margin-top:22px;font-size:12px;color:#8a8d80;}
 .trail-data-details summary{cursor:pointer;}
 
@@ -316,7 +317,7 @@ body{background:#EFECE2;}
 .td2-hero-credit[hidden]{display:none;}
 .td2-hero-credit summary{width:28px;height:28px;margin-left:auto;display:grid;place-items:center;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(35,53,42,.82);color:#fff;font:800 12px/1 'Inter',sans-serif;cursor:pointer;list-style:none;box-shadow:0 2px 8px rgba(12,27,18,.22);}
 .td2-hero-credit summary::-webkit-details-marker{display:none;}
-.td2-hero-credit summary:hover,.td2-hero-credit summary:focus-visible{background:#2E4034;border-color:#fff;}
+.td2-hero-credit summary:hover,.td2-hero-credit summary:focus-visible{background:#3D5445;border-color:#fff;}
 .td2-hero-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
 .td2-hero-credit-text{display:block;width:max-content;max-width:min(620px,calc(100vw - 36px));margin:7px 0 0 auto;padding:7px 10px;border-radius:8px;background:rgba(35,53,42,.9);}
 .td2-hero-credit a{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);text-underline-offset:2px;}
@@ -375,7 +376,7 @@ body{background:#EFECE2;}
 /* Terrain / Satellite layer switch (map, bottom-left per prototype) */
 .td-layer-switch{position:absolute;bottom:14px;left:14px;z-index:6;display:flex;gap:8px;}
 .td-layer-switch button{padding:7px 13px;border-radius:9px;border:none;font-size:11.5px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;background:rgba(255,255,255,.94);color:var(--ink);box-shadow:0 2px 8px rgba(23,42,28,.12);}
-.td-layer-switch button.on{background:var(--ink);color:#fff;}
+.td-layer-switch button.on{background:var(--forest,#3D5445);color:#fff;}
 
 /* --- map card --- */
 .td2-mapcard{overflow:hidden;margin-top:18px;padding:0;}
@@ -754,7 +755,7 @@ body{background:#EFECE2;}
 .recommendation-points .recommendation-how{margin-top:8px;}
 .recommendation-points summary{cursor:pointer;width:max-content;max-width:100%;color:#3E7A91;font:700 12px 'Inter',sans-serif;}
 .recommendation-points summary:hover{text-decoration:underline;}
-.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;max-width:260px;}
+.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;}
 .recommendation-points li{display:flex;justify-content:space-between;gap:12px;color:#3E4A40;font:500 12.5px/1.5 'Inter',sans-serif;}
 .recommendation-points-rest small{display:block;color:#6B7A6E;font-size:11.5px;font-weight:500;}
 .recommendation-points-value{font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
@@ -782,7 +783,7 @@ body{background:#EFECE2;}
 .recommendation-more{margin:9px 0 0;font:600 11.5px/1.45 'Inter',sans-serif;}
 .recommendation-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px;padding-top:15px;border-top:1px solid #E5E2D8;}
 .recommendation-actions button{min-height:42px;padding:9px 14px;border:1.5px solid #CFCFC4;border-radius:10px;background:#fff;color:#2E4034;font:800 12px 'Inter',sans-serif;cursor:pointer;}
-.recommendation-actions button:first-child{background:#2E4034;border-color:#2E4034;color:#fff;}
+.recommendation-actions button:first-child{background:#3D5445;border-color:#2E4034;color:#fff;}
 .recommendation-actions button:disabled{cursor:not-allowed;opacity:.5;}
 @media(max-width:650px){
   .recommendation-decision{padding:17px 15px;}
@@ -862,7 +863,7 @@ body{background:#EFECE2;}
 .td2-hero-veil{z-index:-1;background:linear-gradient(90deg,rgba(24,39,29,.94) 0%,rgba(24,39,29,.78) 48%,rgba(24,39,29,.56) 100%);}
 .td2-hero-in{width:calc(100% - (2 * var(--trail-detail-gutter)));max-width:calc(var(--trail-detail-wrap) - (2 * var(--trail-detail-gutter)));box-sizing:border-box;padding:26px 0 30px;}
 .td2-hero-copy{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(340px,.85fr);grid-template-areas:"tags weather" "title weather" "facts weather" "actions weather";column-gap:20px;row-gap:13px;align-items:start;margin-top:30px;max-width:100%;}
-.td2-hero #trailName{grid-area:title;max-width:760px;margin:0;font-size:clamp(36px,4.4vw,54px);line-height:1;letter-spacing:-.035em;}
+.td2-hero #trailName{grid-area:title;max-width:none;margin:0;font-size:clamp(36px,4.4vw,54px);line-height:1;letter-spacing:-.035em;}
 .td2-hero .td2-tags{grid-area:tags;margin:0;}
 /* What the name means sits right under the name, in the hero's light ink.
    The page's base rule is dark grey for a light page, which nearly vanished
@@ -990,7 +991,7 @@ body{background:#EFECE2;}
 .td2 .map-nearby-btn{position:absolute;top:12px;left:96px;z-index:6;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:none;border-radius:9px;font:700 11.5px 'Inter',sans-serif;color:#2E4034;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(23,42,28,.16);cursor:pointer;white-space:nowrap;}
 .td2 .map-nearby-btn[hidden]{display:none;}
 .td2 .map-nearby-btn::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--brand-green,#66997A);box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(46,64,52,.25);}
-.td2 .map-nearby-btn[aria-pressed="true"]{background:#2E4034;color:#fff;}
+.td2 .map-nearby-btn[aria-pressed="true"]{background:#3D5445;color:#fff;}
 .td2 .map-nearby-btn[aria-pressed="true"]::before{display:none;}
 .td2 .trail-map-box.map-fs .map-nearby-btn{top:max(12px,env(safe-area-inset-top));}
 /* Walks nearby: the neighbours pinned on the map, one line each. */
@@ -1001,7 +1002,7 @@ body{background:#EFECE2;}
 .td2-nearby-walks-filter{display:flex;gap:8px;margin:4px 0 8px;}
 .td2-nearby-walks-filter[hidden]{display:none;}
 .td2-nearby-walks-filter button{font:700 12.5px 'Inter',sans-serif;color:#2E4034;background:#fff;border:1px solid #D8D2C4;border-radius:999px;padding:7px 14px;min-height:36px;cursor:pointer;}
-.td2-nearby-walks-filter button[aria-pressed="true"]{background:#2E4034;border-color:#2E4034;color:#fff;}
+.td2-nearby-walks-filter button[aria-pressed="true"]{background:#3D5445;border-color:#2E4034;color:#fff;}
 .td2-nearby-walks-note{margin:0 0 4px;font-size:12.5px;color:#6B7A6E;}
 .td2-nearby-walks-note[hidden]{display:none;}
 .td2-nearby-walks-all{display:inline-block;margin:8px 0 6px;font-size:13px;font-weight:600;}
@@ -1053,7 +1054,33 @@ body{background:#EFECE2;}
 .td2-about-getting .td2-maps-link{display:inline-flex;margin-top:10px;}
 .td2-story .trail-photos-list{grid-template-columns:repeat(3,minmax(0,1fr));}
 .td2-story>.td2-card,.td2-logistics>.td2-card,.td2-map-stack>.td2-card{scroll-margin-top:88px;}
-.td2-good-to-know{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#F5F2E8;color:#2E4034;font-size:14px;line-height:1.5;}
+.td2-good-to-know{margin:10px 0 0;font-size:14px;line-height:1.65;color:#3A473C;font-family:'Inter',sans-serif;}
+/* About this walk + Your walk, step by step (owner's layout B, 9 Dec 2026).
+   Print icons sit bare at the score-reasons size, as elsewhere on the page. */
+.tp-about-rows{list-style:none;margin:12px 0 0;padding:0;}
+.tp-about-rows li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #EFEDE4;font-size:15px;line-height:1.45;color:#56665A;}
+.tp-about-rows li b{color:#2E4034;margin-right:4px;}
+.tp-about-rows .orma-icon{width:28px;height:28px;flex:none;}
+.tp-walk{list-style:none;counter-reset:tpstep;margin:6px 0 0;padding:0;display:grid;gap:12px;}
+.tp-step{counter-increment:tpstep;position:relative;padding-left:36px;font-size:15px;line-height:1.5;}
+.tp-step::before{content:counter(tpstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}
+.tp-step--look,.tp-step--note{counter-increment:none;}
+.tp-step--look::before,.tp-step--note::before{content:none;}
+.tp-step--note{color:#56665A;font-size:14px;}
+.tp-step-k{margin:0 0 8px;font-weight:800;font-size:16px;color:#2E4034;}
+.tp-start{display:flex;gap:16px;align-items:flex-start;}
+.tp-start-outline{flex:none;width:132px;height:96px;border-radius:12px;background:#E7EEE3;}
+.tp-start-copy{min-width:0;}
+.tp-start-line{margin:0 0 4px;color:#56665A;}
+.tp-start-line b{display:inline-block;min-width:44px;margin-right:6px;font-size:13px;color:#56665A;}
+.tp-start-maps .td2-maps-link:not([hidden]){display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 16px;border-radius:10px;background:#3D5445;color:#fff;font-weight:700;font-size:15px;text-decoration:none;}
+.tp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}
+.tp-look-k{font-size:13px;font-weight:700;color:#56665A;}
+.tp-sign{display:inline-block;font-weight:800;font-size:14px;}
+.tp-sign--board{padding:6px 26px 6px 12px;border-radius:3px 0 0 3px;background:#F6CF6B;color:#2A2A1C;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}
+.tp-sign--waymark,.tp-sign--landmark{padding:6px 12px;border-radius:10px;background:#EAF3F6;color:#2E4034;}
+.tp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;font-size:15px;}
+@media (max-width:600px){.tp-start{flex-direction:column;gap:10px;}}
 .td2-when p{margin:6px 0;font-size:14px;line-height:1.5;color:#2E4034;}
 .td2-when .sp-src{font-size:12.5px;color:#657369;}
 .td2-when .sp-src a{color:#3E7A91;}
@@ -1289,7 +1316,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-verdict-text{font-weight:400;}
   .td2-verdict-why{color:#3E7A91;font-weight:600;text-decoration:none;}
   .td2-route-switch button{border-color:#C9C4B4;color:#24302A;}
-  .td2-route-switch button.is-on{background:#2E4034;color:#fff;border-color:#2E4034;}
+  .td2-route-switch button.is-on{background:#3D5445;color:#fff;border-color:#2E4034;}
   .td2-route-switch-note{color:#5D6A61;}
   .td2-hero .td2-stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;white-space:normal;padding:10px 0;border:1px solid #DDD8C9;border-radius:12px;background:#FFFDF7;}
   .td2-hero .td2-stat .f{display:flex;flex-direction:column;align-items:center;gap:2px;padding:0 4px;color:#24302A;text-align:center;}
@@ -1301,7 +1328,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-hero .td2-actrow>#heroStartHike,.td2-hero .td2-actrow>#tdSaveForSeason{order:1;grid-column:auto;}
   .td2-hero .td2-actrow>#getDirectionsBtn{order:2;}
   .td2-hero .td2-actrow>#tdMoreActions{order:3;}
-  .td2-hero .td2-actrow>.td2-btn-p{background:#2E4034;color:#fff;font-size:15px;}
+  .td2-hero .td2-actrow>.td2-btn-p{background:#3D5445;color:#fff;font-size:15px;}
   .td2-hero .td2-actrow>.td2-btn-p:hover{background:#24332A;}
   .td2-hero .td2-actrow>.td2-btn-s{border-color:#2E4034;color:#2E4034;font-size:15px;}
   .td2-hero .td2-actrow>.td2-btn-s:hover{background:#E8EEE6;}
@@ -1403,7 +1430,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .td2-back{font:500 14px/1.4 'Inter',sans-serif;color:#3E7A91;}
   .td2 .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:10px;max-width:none;}
   .td2 .td2-title-row{order:1;}
-  .td2 .td2-hero #trailName{max-width:none;color:var(--tp-ink);font:700 32px/1.12 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-wrap:balance;}
+  .td2 .td2-hero #trailName{max-width:none;color:var(--tp-ink);font:700 32px/1.12 'Bricolage Grotesque',sans-serif;letter-spacing:0;}
   .td2 .td2-hero .trail-name-gloss{order:2;margin:4px 0 0;color:var(--tp-soft);font-size:16px;}
   .td2 .td2-hero .td2-tags{order:3;margin:12px 0 0;gap:8px;}
   .td2 .td2-hero #heroVerdict,.td2 .td2-hero #tdRiskLine,.td2 .td2-warnings-pointer{display:none;}
@@ -1469,11 +1496,8 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 #td2Hazards{padding:18px 20px;}
   .td2 #tpRoute{order:40;}
   .td2 #td2ParkingCard{order:41;}
-  .td2 #td2GettingAroundCard{order:42;margin-top:12px;}
-  .td2 #td2ParkingCard,.td2 #td2GettingAroundCard{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
-  .td2 #td2ParkingCard>.td2-kick,.td2 #td2GettingAroundCard>.td2-kick{display:none;}
-  .td2 #td2ParkingCard .td2-park .t,.td2 #td2GettingAroundCard .td2-park .t{color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
-  .td2 #td2ParkingCard .td2-park .s,.td2 #td2GettingAroundCard .td2-park .s{font-size:16px;line-height:1.55;}
+  .td2 #td2ParkingCard{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 #td2ParkingCard>.td2-kick{display:block;margin:0 0 12px;color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 #td2WhenCard{order:50;padding:0;border:0;background:none;}
   .td2 #td2WhenBody{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
   .td2 .td2-when .sp-months{max-width:none;gap:6px;}
@@ -1524,14 +1548,14 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-side-actions .td2-hero-actions{display:block;margin:0;padding:0;max-width:none;}
   .td2 .tp-side-actions .td2-actrow{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:8px;width:100%;max-width:none;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-p,.td2 .tp-side-actions .td2-actrow>.td2-btn-s{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 16px;border-radius:10px;font:600 15px/1.2 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
-  .td2 .tp-side-actions .td2-actrow>.td2-btn-p{grid-column:1 / -1;border:1.5px solid #2E4034;background:#2E4034;color:#fff;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p{grid-column:1 / -1;border:1.5px solid #2E4034;background:#3D5445;color:#fff;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-p:hover{background:#243329;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-p[hidden]{display:none;}
   .td2 .tp-side-actions .td2-actrow>#heroStartHike.recording{border-color:#9C3A25;background:#9C3A25;}
   html.td-out-of-season:not(.orma-app) .td2 .tp-side-actions .td2-actrow>#heroStartHike{display:none;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-s{border:1.5px solid #2E4034;background:#fff;color:#2E4034;}
   .td2 .tp-side-actions .td2-save-icon,.td2 .tp-side-actions .td2-more>.td2-more-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;box-sizing:border-box;margin:0;padding:0;border:1.5px solid var(--tp-line);border-radius:10px;background:#fff;color:#2E4034;cursor:pointer;}
-  .td2 .tp-side-actions .td2-save-icon[aria-pressed="true"]{border-color:#2E4034;background:#2E4034;color:#fff;}
+  .td2 .tp-side-actions .td2-save-icon[aria-pressed="true"]{border-color:#2E4034;background:#3D5445;color:#fff;}
   .td2 .tp-side-actions .td2-more-menu{top:auto;bottom:calc(100% + 6px);left:auto;right:0;min-width:250px;}
   .td2 .tp-side-actions .td2-more-menu .td2-more-item{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;min-height:44px;box-sizing:border-box;padding:10px 12px;border:0;border-radius:8px;background:none;color:#2E4034;font:500 15px/1.2 'Inter',sans-serif;text-align:left;text-decoration:none;cursor:pointer;}
   .td2 .tp-side-actions .td2-more-menu .td2-more-item:hover{background:#EFEADD;}
@@ -1625,7 +1649,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .recommendation-decision--caution .recommendation-score{color:#8A5A16;}
   .td2 .recommendation-decision--stop .recommendation-score{color:#9C3A25;}
   .td2 .tp-side-actions .td2-actrow{grid-template-columns:minmax(0,1fr) 44px;}
-  .td2 .tp-side-actions .td2-actrow>#getDirectionsBtn{order:-1;grid-column:1 / -1;min-height:52px;border-color:#2E4034;background:#2E4034;color:#fff;font-size:16px;}
+  .td2 .tp-side-actions .td2-actrow>#getDirectionsBtn{order:-1;grid-column:1 / -1;min-height:52px;border-color:#2E4034;background:#3D5445;color:#fff;font-size:16px;}
   .td2 .tp-side-actions .td2-actrow>#getDirectionsBtn:hover{background:#243329;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-p{grid-column:1;background:#fff;color:#2E4034;}
   .td2 .tp-side-actions .td2-actrow>.td2-btn-p:hover{background:#EFEADD;}
@@ -1641,7 +1665,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
+  <a class="brand" href="/"><img src="logo.svg?v=6" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="browse-trails.html#collections" data-i18n="account.nav.collections">Collections</a>
@@ -1906,21 +1930,18 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
              up here where it helps choose a trail; the technical data
              footnote lives at the very end of the page. -->
         <div class="td2-card td2-section td2-about" id="td2AboutCard">
-          <div class="td2-kick" id="tpAbout" style="margin-bottom:14px;" data-i18n="trail.aboutTitle">About this trail</div>
+          <div class="td2-kick" id="tpAbout" style="margin-bottom:14px;" data-i18n="trail.aboutWalk">About this walk</div>
           <div class="tp-body">
             <p id="matchDescription" style="margin-top:0;"></p>
+            <ul id="td2AboutRows" class="tp-about-rows" hidden></ul>
             <p id="td2GoodToKnow" class="td2-good-to-know" hidden></p>
           </div>
           <h2 class="tp-h" id="tpRoute" data-i18n="qa.accessTitle">Getting there</h2>
           <section class="td2-about-getting" id="td2ParkingCard" aria-labelledby="td2GettingThereHeading">
-            <div class="td2-kick" id="td2GettingThereHeading"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span data-i18n="qa.accessTitle">Getting there</span></div>
-            <div class="td2-parking-grid" id="td2ParkingGrid"></div>
-            <a id="td2MapsLink" class="td2-maps-link" href="#" target="_blank" rel="noopener" hidden data-i18n="page.trail.directionsToTheRecommendedStart">Directions to the recommended start →</a>
+            <div class="td2-kick" id="td2GettingThereHeading" data-i18n="page.trail.walkStepByStep">Your walk, step by step</div>
+            <ol class="tp-walk" id="td2ParkingGrid"></ol>
+            <a id="td2MapsLink" class="td2-maps-link" href="#" target="_blank" rel="noopener" hidden data-i18n="page.trail.directionsToTheStart">Directions to the start</a>
             <span id="td2MapsStatus" class="parking-directions-status" role="status" aria-live="polite"></span>
-          </section>
-          <section class="td2-about-around" id="td2GettingAroundCard" aria-labelledby="td2GettingAroundHeading">
-            <div class="td2-kick" id="td2GettingAroundHeading"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 4 7-9"></path><path d="M15 7h5v5"></path></svg><span data-i18n="trail.gettingAround">Getting around</span></div>
-            <div class="td2-parking-grid" id="td2GettingAroundGrid"></div>
           </section>
           <!-- Kept hidden for visitors whose browser still has the previous
                trail.js cached; that version writes here before building the
@@ -2013,7 +2034,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">The personalised trail guide for dogs and their humans: what each walk asks of your dog, so you can choose well.</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">Get the app</div>
@@ -2073,7 +2094,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   </div>
 </footer>
 
-<script src="device-handoff.js?v=20260904-1"></script>
+<script src="device-handoff.js?v=20261208-2"></script>
 <script src="mobile-nav.js?v=20261207-1"></script>
 <script src="i18n.js?v=20261207-3"></script>
 <script src="trail-layout.js?v=20261205-1"></script>
@@ -2089,7 +2110,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
       var firebase = document.createElement('script');
       firebase.type = 'module';
       firebase.async = true;
-      firebase.src = 'firebase-init.js?v=20261107-1';
+      firebase.src = 'firebase-init.js?v=20261209-1';
       document.head.appendChild(firebase);
     }
     function scheduleTrailFirebase(){
@@ -2164,6 +2185,6 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 </script>
 <script src="orma-icons.js?v=20261204-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
-<script src="trail-app.bundle.js?v=20261207-2" defer></script>
+<script src="trail-app.bundle.js?v=20261208-1" defer></script>
 </body>
 </html>

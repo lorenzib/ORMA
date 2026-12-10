@@ -85,7 +85,7 @@ describe("each trail's own words", () => {
     const guided = { ...shown, routeNumberGuidance: { start: 'a', sequence: 'b', switches: 'c' } };
     expect(trailText.sentencesOf(guided)).not.toContain(sentence);
     // The app wraps it for translation too.
-    expect(read('trail-blueprint.js')).toContain('esc(trailWords(auditDirections.text');
+    expect(read('trail-blueprint.js')).toContain('esc(withoutNoNumber(trailWords(auditDirections.text');
   });
 
   test('no file is left for a trail that is no longer in the catalogue', () => {

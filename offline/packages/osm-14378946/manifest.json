@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osm-14378946",
   "name": "Lac de Pramol",
-  "version": "2026.11.21-beta.8",
-  "generatedAt": "2026-11-21T22:46:49.252Z",
+  "version": "2026.12.09-beta.9",
+  "generatedAt": "2026-12-09T04:47:32.982Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 452412,
+  "packageBytes": 452701,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.20923,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.3,
     "ascentM": 181,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lac de Pramol OSM offline map",
       "url": "map.svg",
-      "bytes": 179420,
-      "sha256": "a96eb514022dbbfa4c1a2c332a648257c9fe577d060f404de1ae7ae5012f3e04"
+      "bytes": 179613,
+      "sha256": "8cf2994630c357792fe8a553f211991edc7ae5abf890665aa1ab78b9c57fa7a5"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lac de Pramol routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 141406,
-      "sha256": "235d25cf266200f4a05e58bf3a056106a990f6073bdb27ac3c8a3eadcc91aa3d"
+      "sha256": "76a8118c09d8897a244236ba81e7392ae06ee513c217d0324b40673223fb26dd"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lac de Pramol stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 829,
-      "sha256": "a0d49d9569f271db0880a337fa992c18b5e619b3518c6c5996acab2bd46f2e05"
+      "bytes": 925,
+      "sha256": "0abd972a171bca955dd8dd89669d641b9703416e7d106f4a829f63371884c2cd"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lac de Pramol safety information",
       "url": "safety.json",
       "bytes": 2533,
-      "sha256": "0913e29b3b0b932a79bec0c4e8a73d20c9bca77f0011499695db17da15cdcc79"
+      "sha256": "02f640db9be3eba4bd12487dc051935f2d62d8c090e47675bcf3c42b9b53d4d9"
     }
   ]
 }

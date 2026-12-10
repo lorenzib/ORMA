@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "anniviers-grimentz-giro-di-roua",
   "name": "The Roua round in Grimentz",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T22:06:33.825Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:27.102Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 510374,
+  "packageBytes": 510423,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17333,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.1,
     "ascentM": 34,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The Roua round in Grimentz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 105369,
-      "sha256": "2b8070407521899c81b0f8714782146eb4cd9127c69ce03aef1dded52d7d052a"
+      "sha256": "880bdfa2915ac59626221e8090baff0c2ef0230955a416d0d70cae613ce22efe"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Roua round in Grimentz stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 845,
-      "sha256": "9b7e0e7130aba1c1f25ca65db3b2ad10743cc826d98d1c49b3b842617ac256e2"
+      "bytes": 894,
+      "sha256": "335c668f68b81e474e6ce6fd7e5436db443295a53de4595782b5ca9a175c0072"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Roua round in Grimentz safety information",
       "url": "safety.json",
       "bytes": 2319,
-      "sha256": "a044a68300e944352a1c49d77c424efc9c098475d20e7f41e094a2c223ba3ad2"
+      "sha256": "b28ffa60e6071a9f0c4f24a9f5aadd06f392902219116a35fd3b1043410f9371"
     }
   ]
 }

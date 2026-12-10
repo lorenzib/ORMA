@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-haus-der-berge-rifugio-larice",
   "name": "Haus der Berge – Lärchenhütte",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.688Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:01.692Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 474209,
+  "packageBytes": 474498,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69348,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.8,
     "ascentM": 538,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Haus der Berge – Lärchenhütte OSM offline map",
       "url": "map.svg",
-      "bytes": 216449,
-      "sha256": "bd13444bfcff8bbbc1c869c8bbb1d0641371c8aa3680ceba2c47fdd3170e8ad3"
+      "bytes": 216642,
+      "sha256": "67e0f053963eefc528a07b68b5260c4dc7f2e6b00d5ca516843cf3b01519a976"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Haus der Berge – Lärchenhütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100043,
-      "sha256": "0fb234225f4eb7590fae81fd3d148c0848cd7b8c82e82000053cf30f322d8547"
+      "sha256": "ae0ffa78e622beab64810927cd9f47609ea701753f711fbff262b8fbf7d63f1a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Haus der Berge – Lärchenhütte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "54e195eab1da74b23b9ac501cccbf34f90867f9fde3a97f5e8ad9b06dd1afb76"
+      "bytes": 997,
+      "sha256": "d2d9f5622167288e101518b1e269d8878984f9aaee270b86275f51856edef29e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Haus der Berge – Lärchenhütte safety information",
       "url": "safety.json",
       "bytes": 1991,
-      "sha256": "79c137adb7f64438d06323a32611538b02fea4da290008c8d5cccb763374b47a"
+      "sha256": "6abd3e426ec3c6a5b69aba425a9674a6d7cf3308b4d9af2848ab255a18eddda5"
     }
   ]
 }

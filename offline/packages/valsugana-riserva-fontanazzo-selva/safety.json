@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsugana-riserva-fontanazzo-selva",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 1.9,
     "ascentM": 23,
-    "highestPointM": 266,
+    "highestPointM": 270,
     "expectedDuration": "1 h 5 min",
     "difficulty": "Easy",
     "shadePercent": 38
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

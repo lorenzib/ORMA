@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-circuit-pedestre-alpage-des-cloutons",
   "name": "Alpage des Cloutons loop from Saint-Honoré 1500",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.962Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:38.843Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 476219,
+  "packageBytes": 477824,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.96871,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3597,
-    "edgeCount": 3648,
+    "nodeCount": 3618,
+    "edgeCount": 3671,
     "trailNodeCount": 688,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 10.2,
     "ascentM": 635,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Alpage des Cloutons loop from Saint-Honoré 1500 OSM offline map",
       "url": "map.svg",
-      "bytes": 138264,
-      "sha256": "be59af4fe57a671b8710f2a29010842e365bcb414d5b225d644f8507ce8c95ee"
+      "bytes": 138728,
+      "sha256": "2319976c402909796ddd6f835bf780d1968aee24f41c8ab6f0105cd87a77c218"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Alpage des Cloutons loop from Saint-Honoré 1500 routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 170039,
-      "sha256": "6ed79512ceb901a7560557170bb505dba8fd6e09b83d704be11a068d73d80b7b"
+      "bytes": 171081,
+      "sha256": "910402542ac6e069cf26bd9364177e688400894bf6b5aaa9cb68429de0c788f3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Alpage des Cloutons loop from Saint-Honoré 1500 stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 909,
-      "sha256": "ba1d8414a77c9834be9c31e7ae639b8525a7a58cf35025f8f2846ff60f44c6dd"
+      "bytes": 1008,
+      "sha256": "80fef818fcb3809a269db03518d933c4afb0c25f48879ed6f1fd55c9a68dde32"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alpage des Cloutons loop from Saint-Honoré 1500 safety information",
       "url": "safety.json",
       "bytes": 2383,
-      "sha256": "646498e84639566a2635557ca33b6c8c7b0d54064d875027a049312b760b33f6"
+      "sha256": "b639e1599d97cac5b9d3d056e3e0b202b9f1dc5fd7140efc1b3064a876f3f199"
     }
   ]
 }

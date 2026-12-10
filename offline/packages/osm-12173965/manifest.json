@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "osm-12173965",
   "name": "Kleine Schlossrunde",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.194Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:22.956Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 521134,
@@ -225,7 +225,7 @@
       "label": "Kleine Schlossrunde stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 826,
-      "sha256": "ce82695396a061bde29c30814900365826b25ca168fc894c04ed9596f446fefb"
+      "sha256": "6a4af7c6c261a2ff4c89e990efaa36072021be8fcbb62984a593ae76841b97e7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Kleine Schlossrunde safety information",
       "url": "safety.json",
       "bytes": 2278,
-      "sha256": "c78ccde71a008b24164d5d943d9693ca7f283eb21e3119fa952640bfe4e42610"
+      "sha256": "429a90a9732c4540549cf8043a4b47e7248d8222d6e85eff2f99751daf1361cd"
     }
   ]
 }

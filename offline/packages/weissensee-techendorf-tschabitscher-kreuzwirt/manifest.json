@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "weissensee-techendorf-tschabitscher-kreuzwirt",
   "name": "Techendorf to the Kreuzwirt, Weissensee",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.029Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:18.904Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 971439,
+  "packageBytes": 971666,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.71228,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 6.5,
     "ascentM": 177,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Techendorf to the Kreuzwirt, Weissensee OSM offline map",
       "url": "map.svg",
-      "bytes": 532674,
-      "sha256": "d2027b0e193d943d30e5de75a10c8febffe0439f0a8b77854d9096ba2db3fc24"
+      "bytes": 532852,
+      "sha256": "a73140e6eb2bcbb5dbdcd565be9045450c15d948550d478b8f9e544c70baf17e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Techendorf to the Kreuzwirt, Weissensee routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 288364,
-      "sha256": "c66dbd2357acb5c37d26c984ef7edb127fbe18c8ffa48a8ff7312b362df1909c"
+      "sha256": "f8f01ed1de62e18c251eae2eaf459236f2efcac8104f975a0956f0045a8025a3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Techendorf to the Kreuzwirt, Weissensee stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 846,
-      "sha256": "4a8ab5fa03fa4a1afcfbeeaf7e62902de7d82caef7c64a61916f07c6306837d4"
+      "bytes": 895,
+      "sha256": "5227d72910aab44c9e7eb6d4f8c07a3a43b554f7cd418643baaccfe410e5db48"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Techendorf to the Kreuzwirt, Weissensee safety information",
       "url": "safety.json",
       "bytes": 2807,
-      "sha256": "0de310eb0b6b48b90f2cc2192c7d4aba2776d1736ed79e280e90f3b9f8709645"
+      "sha256": "0165e39ae61a76348b22b30fded336708f8c116e30d56be1756c06bf0829793b"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-anello-dei-tre-rifugi",
-  "generatedAt": "2026-11-09T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 14.5,
     "ascentM": 813,
-    "highestPointM": 2324,
+    "highestPointM": 2333,
     "expectedDuration": "5 h",
     "difficulty": "Hard",
     "shadePercent": 13
@@ -80,7 +80,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-09",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

@@ -4,29 +4,32 @@ const fs = require('fs');
 const path = require('path');
 
 const html = fs.readFileSync(path.join(__dirname, 'guides', 'dogs-on-cable-cars.html'), 'utf8');
+const italian = fs.readFileSync(path.join(__dirname, 'it', 'guides', 'dogs-on-cable-cars.html'), 'utf8');
 
-describe('cable-car guide compact alignment', () => {
+describe('cable-car guide: three short cards by importance (owner 9 Dec)', () => {
   beforeEach(() => {
     document.documentElement.innerHTML = html;
   });
 
-  test('keeps the muzzle-practice title on one line', () => {
-    const css = document.querySelector('style').textContent;
-    expect(document.querySelector('#muzzle-practice-title').textContent).toBe('Make the muzzle mean treats');
-    expect(css).toMatch(/\.cg-muzzle-practice h2\{[^}]*white-space:nowrap/);
-    expect(css).toMatch(/\.cg-muzzle-practice h2\{[^}]*font-size:clamp\(\.92rem,4\.6vw,1\.25rem\)/);
+  test('decision first, then getting ready, then chairlifts', () => {
+    expect(Array.from(document.querySelectorAll('.water-card h2')).map(h => h.textContent)).toEqual([
+      'Is today a gondola day?',
+      'Get ready at home',
+      'Open chairlifts are different',
+    ]);
+    expect(document.querySelectorAll('.water-card__icon svg')).toHaveLength(3);
+    expect(Array.from(document.querySelectorAll('.cc-fit b')).map(b => b.textContent)).toEqual(['Go', 'Plan carefully', 'Take another route']);
+    expect(document.querySelector('.cc-never strong').textContent).toBe('Never force a frightened dog into the cabin.');
+    expect(Array.from(document.querySelectorAll('.lv-steps b')).map(b => b.textContent)).toEqual(['Muzzle = treats', 'Visit first', 'Easiest ride']);
   });
 
-  test('aligns every step number with its heading row', () => {
-    const css = document.querySelector('style').textContent;
-    const steps = [...document.querySelectorAll('.cg-step')];
-    expect(steps.map(step => step.querySelector('h3').textContent)).toEqual([
-      'Rehearse at home',
-      'Visit without boarding',
-      'Take the easiest ride',
-    ]);
-    expect(css).toMatch(/\.cg-step\{[^}]*grid-template-columns:25px minmax\(0,1fr\)/);
-    expect(css).toMatch(/\.cg-step b\{[^}]*grid-row:1/);
-    expect(css).toMatch(/\.cg-step h3\{[^}]*grid-row:1/);
+  test('keeps the #chairlifts anchor that trail pages link to, and the side summary', () => {
+    expect(document.getElementById('chairlifts').querySelector('h2').textContent).toBe('Open chairlifts are different');
+    expect(document.getElementById('chairlifts').textContent).toContain('8 kg or less');
+    expect(document.querySelectorAll('.guide-quick.guide-quick--side li')).toHaveLength(3);
+    expect(document.querySelector('.cg-shell .winter-layout')).not.toBeNull();
+    expect(italian).toContain('id="chairlifts"');
+    expect(italian).toContain('guide-quick guide-quick--side');
+    expect(italian).toContain('Oggi è una giornata da cabinovia?');
   });
 });

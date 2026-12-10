@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere",
   "name": "Val Pelouse crest path and Perrière refuge",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.608Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.244Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 469838,
+  "packageBytes": 470129,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.40418,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 368,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Val Pelouse crest path and Perrière refuge OSM offline map",
       "url": "map.svg",
-      "bytes": 150664,
-      "sha256": "98f8e7db985ea0ba1f1323dee07746d985746296628bb61059c655f62be4dc3c"
+      "bytes": 150857,
+      "sha256": "c60c6972e1468337877ccf7c367d49e3f63ab7f46fe2eeb4a5f2f6de8c97f14e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Val Pelouse crest path and Perrière refuge routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 132692,
-      "sha256": "d942120f4e990a560d3105402c3a3816c4f2c3f4f503bf8fc2ca806088afba1c"
+      "sha256": "db1b6f21441c641c2bda38d7d86d1874ea8735d125ad4b9256025577cf792cac"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Val Pelouse crest path and Perrière refuge stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 926,
-      "sha256": "b9bf13fe3aa5aed94b6212a5bdc6da326e8fb7ea5e5750242a8ef358bf3b3df6"
+      "bytes": 1024,
+      "sha256": "426488d44f069e75f69a6cadadabb9e1225ac5f81e038fd35341b0e7869c9760"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Val Pelouse crest path and Perrière refuge safety information",
       "url": "safety.json",
       "bytes": 3142,
-      "sha256": "f0e22739bba9d1388e348db6ea5dd786d8704259f7bd2f1392212accd3d987d0"
+      "sha256": "dae6f6647d370cd4e67b2721ba73c00a26b76d5eb361840573573fd56d0fca3d"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "fvg-faggi-secolari-pustot-dordolla",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-10-28T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.9,
     "ascentM": 395,
-    "highestPointM": 938,
+    "highestPointM": 957,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 68
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-10-28",
       "licence": "ODbL"
     }
   ],

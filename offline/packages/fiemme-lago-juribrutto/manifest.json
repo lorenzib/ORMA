@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fiemme-lago-juribrutto",
   "name": "Lago di Juribrutto from Malga Vallazza",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.897Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.206Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436330,
+  "packageBytes": 436621,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32705,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.3,
     "ascentM": 470,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago di Juribrutto from Malga Vallazza OSM offline map",
       "url": "map.svg",
-      "bytes": 201069,
-      "sha256": "814d8c37b5c7dd5c849e013bf09b0737201f3e2f1621a32b2786a19e64fac393"
+      "bytes": 201262,
+      "sha256": "556601c1ef3a722cb1890cfde43a08e825dabc4334a2c7e988d2d80c9c6877d4"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago di Juribrutto from Malga Vallazza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56639,
-      "sha256": "b0d0cda37c79e1d44cedb9de08d775066e24d1d2a6c2ef0d21035af82f6c5e28"
+      "sha256": "5ac16b34f65b56018b98fb98ea75d595a2ade9fd85bdbff1737bc3ec9bad999a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Juribrutto from Malga Vallazza stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 837,
-      "sha256": "a51b3966566c3a91aac2d814f004355948a7b01e29eb1930284baf5a268db8c6"
+      "bytes": 935,
+      "sha256": "56c36971e1fc033f308ab82b3d7669ac2bf4d73e14a5afc28d8f430461302688"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Juribrutto from Malga Vallazza safety information",
       "url": "safety.json",
       "bytes": 2187,
-      "sha256": "796ebb6eba6952db7561e4da6929774053af7f97f05c2a66e38bad457e739ff0"
+      "sha256": "643a540f54ea0b44900b433a3d9e22af3d5129712368fa22bb16034f8ec5cc2b"
     }
   ]
 }

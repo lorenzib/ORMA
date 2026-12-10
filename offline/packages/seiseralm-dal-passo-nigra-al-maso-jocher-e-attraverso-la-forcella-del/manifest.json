@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-dal-passo-nigra-al-maso-jocher-e-attraverso-la-forcella-del",
   "name": "Passo Nigra to Tiers by the Jocher farm",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.619Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:48:24.619Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1175741,
+  "packageBytes": 1176032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43766,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 13.7,
     "ascentM": 431,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Nigra to Tiers by the Jocher farm OSM offline map",
       "url": "map.svg",
-      "bytes": 633702,
-      "sha256": "39fa994b6c1a93763b9e444057890e11d4588fba22072d79cc4861cf600fc5b9"
+      "bytes": 633895,
+      "sha256": "5e81a44e7394ec39e659090f3f26db49b66a052c9a3d4cdae9b1439eb503412a"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Nigra to Tiers by the Jocher farm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 379028,
-      "sha256": "f48e4123375d5c0a35c176491a9cad9debd3c1b4b5f5653e90ec8ff98d8abc81"
+      "sha256": "7e42c66bd8de0febb77d7616fe1c09c83c517126445757f13f98c1d0abc12857"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Nigra to Tiers by the Jocher farm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 938,
-      "sha256": "07e6924e687004ae7107c937afc6e70cd883f38b0cb714a0e02887933308b894"
+      "bytes": 1036,
+      "sha256": "36223dfc9ad7e77ef9f38d53597c37b2067f27b7dfbe938bdfbaa62154f7156e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Nigra to Tiers by the Jocher farm safety information",
       "url": "safety.json",
       "bytes": 2823,
-      "sha256": "0b22b6c8d722fb805a5b375e10c60db13edf2656fc6ed64b36aa5c3c13465524"
+      "sha256": "88000d461ddd11f439ecc664287555c1338b6d288ea7088a1b1d476804af31f8"
     }
   ]
 }

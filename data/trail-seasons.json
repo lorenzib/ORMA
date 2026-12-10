@@ -1135,6 +1135,38 @@
         "highPoint": 1577
       }
     },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "highPoint": 2428,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2428
+      }
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "highPoint": 2415,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2415
+      }
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "highPoint": 2122,
       "recommended": {
@@ -2965,6 +2997,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2164
+      }
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "highPoint": 2221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2221
       }
     },
     "fassa-sat-san-pellegrino-passo-valles": {
@@ -6145,6 +6193,56 @@
         "highPoint": 2524
       }
     },
+    "oetztal-kleblealm-soelden": {
+      "highPoint": 1995,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Kleble Alm (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/7200780",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "highPoint": 2265,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Schönwieshütte - Obergurgl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/6842731",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-stallwiesalm-winter": {
+      "highPoint": 1913,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/23693614",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "orobie-baita-camplano-colle-zambla": {
       "highPoint": 1720,
       "recommended": {
@@ -6739,20 +6837,6 @@
         "highPoint": 1269
       }
     },
-    "osm-12121548": {
-      "highPoint": 1788,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1788
-      }
-    },
     "osm-12121798": {
       "highPoint": 781,
       "snow": {
@@ -7208,18 +7292,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 938
-      }
-    },
-    "osm-14058492": {
-      "highPoint": 689,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 689
       }
     },
     "osm-14058632": {
@@ -13092,6 +13164,18 @@
         }
       }
     },
+    "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+      "highPoint": 910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 910
+      }
+    },
     "valsusa-venaus-sentiero-gufi-basso": {
       "highPoint": 877,
       "recommended": {
@@ -13212,6 +13296,39 @@
         "highPoint": 1775
       }
     },
+    "valtellina-alpe-federia": {
+      "highPoint": 2219,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Cheseira da Fedaria (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804595705",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-lach-da-la-forcola": {
+      "highPoint": 2660,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, I lach da la Forcola (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804596601",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "valtellina-passo-di-campagneda": {
       "highPoint": 2595,
       "recommended": {
@@ -13242,6 +13359,76 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/804596740",
           "accessedAt": "2026-11-07"
+        }
+      }
+    },
+    "valtellina-rifugio-cassana-val-federia": {
+      "highPoint": 2619,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Rifugio da Casciana (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804596585",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-troi-da-li-tea": {
+      "highPoint": 2075,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Troi da li Tea (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804596178",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "highPoint": 1921,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Foliage Autunnale: Val di Rezzalo (Outdooractive): recommends September to November; June to August added on the owner’s call of 8 December 2026",
+          "url": "https://www.outdooractive.com/it/r/809249743",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "highPoint": 1993,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Valtellina Outdoor, Foliage autunnale: Val Zebrù (Outdooractive): recommends September to November; June to August added on the owner’s call of 8 December 2026",
+          "url": "https://www.outdooractive.com/it/r/809249860",
+          "accessedAt": "2026-12-08"
         }
       }
     },

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele",
   "name": "Kastelruth bear-trap loop",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.613Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:48:25.467Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1085728,
+  "packageBytes": 1086861,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56039,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 5697,
-    "edgeCount": 5711,
+    "nodeCount": 5709,
+    "edgeCount": 5723,
     "trailNodeCount": 819,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 14,
     "ascentM": 567,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Kastelruth bear-trap loop OSM offline map",
       "url": "map.svg",
-      "bytes": 624386,
-      "sha256": "da36c53551eab9bdf5f1d177a63e09b40341094ef8694c19b4fb91d34dd65773"
+      "bytes": 624844,
+      "sha256": "31a26fb3b31812195625ae34e047cd8f06c3421b1b27cade7b0a3ea94d4c955f"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Kastelruth bear-trap loop routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 282968,
-      "sha256": "a73c22b79d7e847cc455ea52605684a746ccca613c2e931f9f23d1f2209eb900"
+      "bytes": 283547,
+      "sha256": "43ba662c37f35108a66088674c2ea021eb9f97c431182dd9bf50903bddc9d7dc"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Kastelruth bear-trap loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 922,
-      "sha256": "3a251b24382bb8f73c0afd0244b044bbb8b8ffcb49c9eff7f9da27e95961188c"
+      "bytes": 1018,
+      "sha256": "0db23655e4b2e2d3dc257678347008f84837e9de713a9ccc45b6bc9c274edfd7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Kastelruth bear-trap loop safety information",
       "url": "safety.json",
       "bytes": 3610,
-      "sha256": "df200ae0a42c50dad3a90b48263722fff15b709d6e10499afa4caf4cccad26b7"
+      "sha256": "0716cc0e681178e2e7543654a9740280f63c95dd2176c7fbfae21793efefa0b2"
     }
   ]
 }

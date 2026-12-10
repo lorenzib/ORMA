@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "giro-dei-piani-di-bosentino",
   "name": "The Piani di Bosentino loop",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T13:19:46.225Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:25.032Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 928001,
+  "packageBytes": 928283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99801,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4375,
-    "edgeCount": 4451,
+    "nodeCount": 4376,
+    "edgeCount": 4454,
     "trailNodeCount": 710,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "The Piani di Bosentino loop OSM offline map",
       "url": "map.svg",
-      "bytes": 533941,
-      "sha256": "68f62a36e07411753bbb303660b18c4998e992493b6380a712887273b77dfa73"
+      "bytes": 534127,
+      "sha256": "ec4b5fb8d43d2a9bbd7516cd53fe0966a6d5a1848ce0234433d37dd4c745a722"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "The Piani di Bosentino loop routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 224331,
-      "sha256": "8138518b8c33ca78decd9762078b664f7b658017f69d40d7907fc6cf24c3028c"
+      "bytes": 224429,
+      "sha256": "cec73a882a8e36676fad3050a7ae067c21158f1ff613e1d35c5350d66bb150e0"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The Piani di Bosentino loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "cc09a4a8c61874441e3da8163c8845a0f71c51442b44b8f416dac3a015027fca"
+      "bytes": 884,
+      "sha256": "6268a679f0a77785231be968ebe2f19cc29f9ff732351e18c8fcd9a432aa4fae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The Piani di Bosentino loop safety information",
       "url": "safety.json",
       "bytes": 4136,
-      "sha256": "ddaef8c5ad996a415a97d4424ad2ee32fe4c4555258bcca76f21b9158d92d042"
+      "sha256": "696c2de01dc61f1d7f1798377d550d45246b4ffb18865373d4a469a55bec8dbd"
     }
   ]
 }

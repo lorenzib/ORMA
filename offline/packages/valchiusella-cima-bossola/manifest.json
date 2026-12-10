@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valchiusella-cima-bossola",
   "name": "Cima Bossola, Valchiusella",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.769Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:56.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282623,
+  "packageBytes": 282721,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.47742,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 5.1,
     "ascentM": 415,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Cima Bossola, Valchiusella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59912,
-      "sha256": "bee562f539032304b96a8720c5a61ab762e6f848fcdce314c6a2968ed9308a3d"
+      "sha256": "1cdffee33c29e6fd7f210adac262ee8b603b084360ebf3bb9330d619b3e450ec"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cima Bossola, Valchiusella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 840,
-      "sha256": "fe2700475646504fe302d1c949328250ebca7d668d7f1f579471229827956269"
+      "bytes": 938,
+      "sha256": "b9be57422921b2f4bc27ff57d60fdaf7fbb9b1a3f2a0a65850204250917f9837"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima Bossola, Valchiusella safety information",
       "url": "safety.json",
       "bytes": 2387,
-      "sha256": "2391b49c9fa00a6c5e35654d458fa461775dc0416e2a5295b13123e4c703cc22"
+      "sha256": "cffdf6b25888bd95e7d0a1bb1cf8f0bb715eda7b6d55a719f557a5047a0657b8"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zur-haemmermoosalm",
   "name": "To the Hämmermoosalm",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T22:37:32.546Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:24.720Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 285360,
+  "packageBytes": 285407,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.36107,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4,
     "ascentM": 180,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "To the Hämmermoosalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45108,
-      "sha256": "eb576c9eb7d7be014f491e5bb378f0caea88fb1219ac3d150b2c901ee0797473"
+      "sha256": "08b3d22a80638a476578cc1834d0594dc80fc00b37092d34867983cdd1703f92"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "To the Hämmermoosalm stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 896,
-      "sha256": "d97140a3711c08fde0e294e284adf3f1509d3331f4698ff96afbc3d54d09e252"
+      "bytes": 943,
+      "sha256": "4e9b608dd7d762e25b36ed9cccab97e821ab7e48ab09b8ad7cc289113f04a077"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "To the Hämmermoosalm safety information",
       "url": "safety.json",
       "bytes": 2066,
-      "sha256": "feecf1ebd8776365ae9ff0b71f02dc90951c69e454a5c91c29795d3592915443"
+      "sha256": "717b3c3ef1e78874701e6de461778cf8251787523629d039144b8083fa4425e6"
     }
   ]
 }

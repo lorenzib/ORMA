@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "riva-bastione-santa-maria-maddalena",
   "name": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T12:36:47.384Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:11.961Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1909057,
+  "packageBytes": 1909201,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88138,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 4.4,
     "ascentM": 215,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 377145,
-      "sha256": "33dcb527412bcb58148efa5ee466d4a0df9234394ae08f4671d238e23a409956"
+      "sha256": "d0e188b180d08cb029918b55a33fd49f9bfbbfc44c668887a8782a805f087c99"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 826,
-      "sha256": "2a7719d8802acaa4edfacf0025d1ad499d8adf199fe4de83b02d43d3c393450a"
+      "bytes": 970,
+      "sha256": "4ae3c6edd5b80e828f171eeb8b4579b23cfdad00d9ea2e3cc666f6bfa3ce7cbe"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo safety information",
       "url": "safety.json",
       "bytes": 4234,
-      "sha256": "b992de22a0cf938db6e612c779cee54f330d1aed8602c0612c5c347cdff8f564"
+      "sha256": "0bf21275443706897a58ce06b238e29aff3a958883670c2ee752dbf6b51a272c"
     }
   ]
 }

@@ -648,11 +648,29 @@ describe('the existing-site verification boundary',()=>{
     // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Coldai under the Civetta from Pecol and the
     // Rifugio Fonda Savio in the Cadini di Misurina.
-    // Then 860 and 858 with three East Tyrol mountain walks: the Zunigalm
+    // Then 861 and 859 with four Livigno walks from Valtellina Outdoor: the
+    // Forcola lakes, the Rifugio Cassana and the Alpe Federia in Val
+    // Federia, and the Troi da li Tea above the village.
+    // Then 862 and 860 with a Piedmont walk on a CAI waymarked path: the
+    // old mule track from Sant’Ambrogio di Torino to the Sacra di San
+    // Michele.
+    // Then 864 and 862 with two valley walks in the Stelvio National Park
+    // from Valtellina Outdoor: the Val Zebrù to the Baite Campo and the Val
+    // di Rezzalo to the plain of San Bernardo.
+    // Then 867 and 865 with three walks from the SAT path register: Passo
+    // Alplaner and Sella di Zoccolo in the Val di Bresimo, and the Rifugio
+    // Paolina and the Hirzelweg from the Passo Costalunga.
+    // Then 870 and 868 with three walks from Sölden and Obergurgl in the
+    // Ötztal (the winter forest road to the Stallwiesalm, the stone-pine
+    // forest to the Schönwieshütte, and the old alpine path to the
+    // Kleblealm).
+    // Then 868 and 866 with Herrnsteig and the Tour de l'Armélaz removed
+    // (owner, 9 December 2026: half on lanes; exposed and over the climb cap).
+    // Then 871 and 869 with three East Tyrol mountain walks: the Zunigalm
     // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
     // the Gschlösstal.
-    expect(catalogue).toHaveLength(860);
-    expect(currentSiteTrails(catalogue)).toHaveLength(858);
+    expect(catalogue).toHaveLength(871);
+    expect(currentSiteTrails(catalogue)).toHaveLength(869);
   });
 
   test('requires the artwork the public trail page needs',()=>{

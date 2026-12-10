@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsesia-cervatto-madonna-del-balmone",
   "name": "Cervatto to the Madonna del Balmone",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.895Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:36.614Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 431203,
+  "packageBytes": 431445,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87177,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.3,
     "ascentM": 350,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cervatto to the Madonna del Balmone OSM offline map",
       "url": "map.svg",
-      "bytes": 192930,
-      "sha256": "0e2ee43c8ce8954d94a50156ca6d9172f30e155449d4b98aa347c2fe4a4e8498"
+      "bytes": 193123,
+      "sha256": "d77fa238e19db3b9b59471c45fcf8912c3e0e3f24c11fa37354a33c697b3a9be"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cervatto to the Madonna del Balmone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90047,
-      "sha256": "a03a7b934ad2a654814f33157f65ba612aec5834df654a878be58cd029c5d14b"
+      "sha256": "6d8d2853aeba8cc8df550ab523a8fdb15606d693efdd1eebdd25faae0ab581d3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cervatto to the Madonna del Balmone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 847,
-      "sha256": "2dcb9eadc7d00ca7182223ccabdb9777ee16226eaedf00416039228c79359d67"
+      "bytes": 896,
+      "sha256": "6933f93c8572bb2f410370777dc21ddbbf65eb8fe8a6eaa39eed06a826b984df"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cervatto to the Madonna del Balmone safety information",
       "url": "safety.json",
       "bytes": 1930,
-      "sha256": "c5ec302004b1ee92db91858ee51d6fc0e0b256bab579cca8365c7a1ee9295b3b"
+      "sha256": "0500426cfe1aebb1e6a2e8f3fab6ad055fe7a9a93bac3f8a1ad4986226b4d517"
     }
   ]
 }

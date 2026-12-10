@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altogarda-nasce-formaggio-tombea",
   "name": "Cima Rest, where Tombea cheese is made",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.580Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:54.074Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 279184,
+  "packageBytes": 279233,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77743,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.5,
     "ascentM": 139,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Cima Rest, where Tombea cheese is made routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 28848,
-      "sha256": "8d4b4d7d5a4343206db341d833d2cd85dbb1b086f28406c065c886335325cbc3"
+      "sha256": "207fe449bf14c5bb790cba23c870298b1bbdf7ffaa0bc01630839fd57024e3ce"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cima Rest, where Tombea cheese is made stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 849,
-      "sha256": "6e2ea6dad2860738d18d43d0b6ef47ddbec67a6151c9c53ac254ed3fe6988b28"
+      "bytes": 898,
+      "sha256": "136dde62626309bede6fefaebba626a5f54e6a74b356caa332a0298557e4c5f9"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima Rest, where Tombea cheese is made safety information",
       "url": "safety.json",
       "bytes": 2395,
-      "sha256": "e8bb9cac7511f780f23b3dcf6f218acc2afbed22b3196a6bb89a5b5a42f8549d"
+      "sha256": "d8d82650dd3550e62a5719d40c91d991e244b44f3c4fd212993894115d7c3f4a"
     }
   ]
 }

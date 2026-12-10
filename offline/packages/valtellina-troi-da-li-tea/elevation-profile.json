@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-troi-da-li-tea",
+  "distanceKm": 13.9,
+  "ascentM": 339,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1879
+    },
+    {
+      "km": 1.1,
+      "elev": 1941
+    },
+    {
+      "km": 2.1,
+      "elev": 2028
+    },
+    {
+      "km": 3.2,
+      "elev": 2072
+    },
+    {
+      "km": 4.2,
+      "elev": 2066
+    },
+    {
+      "km": 5.3,
+      "elev": 1992
+    },
+    {
+      "km": 6.3,
+      "elev": 1928
+    },
+    {
+      "km": 6.8,
+      "elev": 1865
+    },
+    {
+      "km": 7.2,
+      "elev": 1901
+    },
+    {
+      "km": 8.2,
+      "elev": 2006
+    },
+    {
+      "km": 9.3,
+      "elev": 2042
+    },
+    {
+      "km": 10.2,
+      "elev": 2075
+    },
+    {
+      "km": 10.3,
+      "elev": 2034
+    },
+    {
+      "km": 11.4,
+      "elev": 2011
+    },
+    {
+      "km": 12.5,
+      "elev": 1945
+    },
+    {
+      "km": 13.5,
+      "elev": 1898
+    },
+    {
+      "km": 13.9,
+      "elev": 1879
+    }
+  ]
+}

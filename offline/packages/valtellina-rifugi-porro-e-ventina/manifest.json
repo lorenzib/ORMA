@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valtellina-rifugi-porro-e-ventina",
   "name": "Chiareggio to the Porro and Ventina huts",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.932Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:33.042Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 329970,
+  "packageBytes": 330212,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29213,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.1,
     "ascentM": 372,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chiareggio to the Porro and Ventina huts OSM offline map",
       "url": "map.svg",
-      "bytes": 120523,
-      "sha256": "df8ebf825195b9cf90ad875ae07946683018afa3723899da85c9fe632c0fb7f3"
+      "bytes": 120716,
+      "sha256": "150037b429ebacb6fdbefbb6db397ae0e6042e3f50079f887858154507354905"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Chiareggio to the Porro and Ventina huts routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76007,
-      "sha256": "71be38b1775099f02ff68debfd4f615dc55c5220c0658706aa71557b918030a0"
+      "sha256": "3fc9edf8eb7e18e2f7ded55e9d84548acc183db5e5e8c7906eb2101c909eec5a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chiareggio to the Porro and Ventina huts stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 848,
-      "sha256": "078b91c782d77e15e9181dbf191e2056ef399717f7997de6491e12836a2b9b64"
+      "bytes": 897,
+      "sha256": "09a1cbac211d858409677bf4ac186347e8e6e8fc29c553301017c17b75f09de2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chiareggio to the Porro and Ventina huts safety information",
       "url": "safety.json",
       "bytes": 2107,
-      "sha256": "63c29d02f96a2cb6525e651d23552359a44e4f5d29ad29ef9cbdda1cfe0ed1a9"
+      "sha256": "5bfa0d244be946efe4b68beb0d9e81b8ffae474b259d6a7f6fab748a425c6f94"
     }
   ]
 }

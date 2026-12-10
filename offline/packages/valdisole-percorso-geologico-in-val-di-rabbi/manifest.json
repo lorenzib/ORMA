@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-percorso-geologico-in-val-di-rabbi",
   "name": "Geology trail in the Val di Rabbi",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.799Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.630Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 301060,
+  "packageBytes": 301300,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41339,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.1,
     "ascentM": 430,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Geology trail in the Val di Rabbi OSM offline map",
       "url": "map.svg",
-      "bytes": 92338,
-      "sha256": "dfbe2b5ead923c4a9c2bc76249f72b7d977cc7a73aba94fd1a73cd514c0e74cc"
+      "bytes": 92531,
+      "sha256": "34b40ca014ce9fd675b6b9b8ab5d428d177008224a5da31c7993e1bab910aa64"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Geology trail in the Val di Rabbi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 62650,
-      "sha256": "5c36bc6c76fc4af2e82be1b4f53878f181a370a880ffc9b72b15136da7a7fe11"
+      "sha256": "8b8f249d46f94b98393f995d1188e79eb738f11a27d516113d284999011ecb93"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Geology trail in the Val di Rabbi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 908,
-      "sha256": "e8d9bb76fdb3b1dacf93be284b8157298f54663b3d39bb64e98e42f1c59328bc"
+      "bytes": 955,
+      "sha256": "b1a7239d9b5eb649cf2b61e7bc0b1d48dd01c9cb1fe24b36a7b034599d74696b"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Geology trail in the Val di Rabbi safety information",
       "url": "safety.json",
       "bytes": 4447,
-      "sha256": "5c61b426a41fe3169fd67be2bffdfdb61c4a9e6b64d829fe30f5ee51fdf6b66e"
+      "sha256": "a12ed07615f1c0296f10fa3670d7340c12f938963da41e58a39f25a91211b7aa"
     }
   ]
 }

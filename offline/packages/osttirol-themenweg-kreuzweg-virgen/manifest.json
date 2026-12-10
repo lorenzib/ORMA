@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-themenweg-kreuzweg-virgen",
   "name": "Kreuzweg to Maria Schnee, Virgen",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.452Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:14.882Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 781026,
+  "packageBytes": 781219,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.99924,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Kreuzweg to Maria Schnee, Virgen OSM offline map",
       "url": "map.svg",
-      "bytes": 495228,
-      "sha256": "5ea08d79008e2eae43f8c5721a1e3a0ac82467ad250462259fbc57932a25a263"
+      "bytes": 495421,
+      "sha256": "c38c675071ad43b1652b60a0696be25cdd0cc18fcc8204ddc2b325f128982261"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Kreuzweg to Maria Schnee, Virgen routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 144419,
-      "sha256": "54a2eb573bf1c664172b4845f3bd3eb4a2495395bb7b00af27b52c47ee3309fb"
+      "sha256": "cc0fb024d794e54c73eb530c00ada55ab9e6fb1ad2825e14413d8830c7fe00a8"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Kreuzweg to Maria Schnee, Virgen stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 849,
-      "sha256": "8d536b082cec963fdf6bd08bacfb8209c2fdce0761b8382f2371002e42b38b7d"
+      "sha256": "2be9779da2f31c57c4a0d1a7a58c6e9d79fb006b685288f64cf13db916d9905e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Kreuzweg to Maria Schnee, Virgen safety information",
       "url": "safety.json",
       "bytes": 2226,
-      "sha256": "91be858a65c753032d90787a4944e81989c76d6d38ba182defd3c77779075f27"
+      "sha256": "13976cbbe8f6c463d0de1f31d8d52c9d026023a4f44a9fa2f60bb3d2be01d80b"
     }
   ]
 }

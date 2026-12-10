@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-castello-di-botestagno",
   "name": "Castello di Botestagno",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.700Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:39.107Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 241200,
+  "packageBytes": 241393,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.59354,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Castello di Botestagno OSM offline map",
       "url": "map.svg",
-      "bytes": 82081,
-      "sha256": "b64c514adf46868e4c9a2a81a8faeba5de07f2e6c9401048e86b8dae20fd1de7"
+      "bytes": 82274,
+      "sha256": "bfcc64b6fd8d982ddbe86c86fcaed584e5980766d0dcfcda033b5c4e4af319a9"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Castello di Botestagno routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 25564,
-      "sha256": "40d20fc9c2218d92a331255f5761085d615b802541cc1274cfe67a3e752191bf"
+      "sha256": "0d5ab14de41f07efbcb71e80ccdeb0c2d8ceb7aad00a7e05d0665ec68888d531"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Castello di Botestagno stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 844,
-      "sha256": "44eef5b315316c1ff12cae90e83b334dc913a820205af428b35e2b8bd088cca6"
+      "sha256": "639c68913de1fd813f847d18476c97e2c2f70f413d91d0758fbfdb0aa8b3e970"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Castello di Botestagno safety information",
       "url": "safety.json",
       "bytes": 1771,
-      "sha256": "9263b4aabb76b5a254feedb20875169b327b649f2c87d256a68ce6a53bc88a9c"
+      "sha256": "d9477fd79cae339e0bc766dc5bed2b3b2a39eb90a56d287181fdda6429ba5cd4"
     }
   ]
 }

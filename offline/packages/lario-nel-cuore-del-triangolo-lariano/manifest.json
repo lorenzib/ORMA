@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-nel-cuore-del-triangolo-lariano",
   "name": "Campoè to Cassina Enco",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.045Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:36.887Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 491977,
+  "packageBytes": 513308,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85534,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1978,
-    "edgeCount": 2010,
+    "nodeCount": 2048,
+    "edgeCount": 2084,
     "trailNodeCount": 209,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.1,
     "ascentM": 133,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Campoè to Cassina Enco OSM offline map",
       "url": "map.svg",
-      "bytes": 261163,
-      "sha256": "a2b05ec22e92b5ed18ccbc048d7b939dbd87afd60d8a72ba6c7aac494c55927c"
+      "bytes": 278932,
+      "sha256": "e4d5d720f328236abcdc3a2a318cb95bd13133db6c512f030069d9f26bb4aedd"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Campoè to Cassina Enco routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 94135,
-      "sha256": "e6796824550a0edf154d860d6eebc964c29220610a4c986b0395898d0de46f8a"
+      "bytes": 97601,
+      "sha256": "3a1716cd9f85603b9b042b56fe3a5afee357e928dd0fc9e2dc1236007c8ffe56"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Campoè to Cassina Enco stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "118c4e8d62e2346743912cea0e380591d3731c5809cc042462bacf3d58214757"
+      "bytes": 982,
+      "sha256": "899c5eb62183ccddce710c4bbc7caba8e50e1c14eef34687ad7e4d09bc1ef1ae"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Campoè to Cassina Enco safety information",
       "url": "safety.json",
       "bytes": 2257,
-      "sha256": "6b0c8c413728606e74766391e26dda0daaf6661276e6e1eb8dbb738a443ca21b"
+      "sha256": "7e0c559655d719e2be39b147950374ffe0538617c5d9e8a35b769cafe08d2520"
     }
   ]
 }

@@ -6,7 +6,7 @@
 <title>Caldo e idratazione: sicurezza del cane | ORMA</title>
 <meta name="description" content="Una guida breve su caldo e idratazione del cane sul sentiero: cosa controllare prima di partire, i primi segni dello stress da calore e come rinfrescarlo.">
 <link rel="canonical" href="https://www.app-orma.com/it/guides/heat-overheating.html">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Il caldo e il tuo cane: idratazione e sicurezza">
 <meta property="og:description" content="Riconosci i primi segni dello stress da calore e sappi cosa fare se il tuo cane si surriscalda sul sentiero.">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261207-3">
+<link rel="stylesheet" href="../../styles.css?v=20261208-4">
 <style>
   :root{--hs-paper:var(--bg);--hs-card:var(--card);--hs-ink:var(--ink);--hs-soft:var(--ink-soft);--hs-line:var(--paper-line);--hs-blue:var(--safety-info);--hs-green:var(--safety-safe);--hs-green-soft:var(--safety-safe-soft);--hs-amber:var(--safety-caution);--hs-amber-soft:var(--safety-caution-soft);--hs-red:var(--safety-stop);--hs-red-soft:var(--safety-stop-soft);}
   body{background:var(--hs-paper);}
@@ -74,8 +74,48 @@
     .hs-checks,.hs-observations,.hs-actions{grid-template-columns:1fr;}
     .hs-section-head p{margin-top:6px;}
   }
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  .gp-body>.winter-layout{margin-top:24px;}
+  .cc-fit{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px;}
+  .cc-fit li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;padding:10px 12px;border-radius:12px;background:#F7F5EF;}
+  .cc-fit li b{color:var(--ink);}
+  .cc-fit li.cc-warn{background:#FBF3E4;}
+  .cc-fit li.cc-no{background:#F6EDE3;}
+  .lv-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0;list-style:none;counter-reset:lv;}
+  .lv-steps li{position:relative;padding:12px 12px 12px 44px;border-radius:12px;background:#F7F5EF;counter-increment:lv;}
+  .lv-steps li::before{content:counter(lv);position:absolute;left:12px;top:12px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;font-weight:800;}
+  .lv-steps b{display:block;margin-bottom:2px;}
+  body.safety-guide-article main .water-card h3.ht-cool{margin:18px 0 4px!important;padding-top:14px;border-top:1px solid var(--paper-line);font-size:18px!important;}
+  .ht-note{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--paper-line);}
+  .water-card .hs-checks{margin-top:10px;}
+  .water-card .hs-check{align-items:center;}
+  @media(max-width:700px){.lv-steps{grid-template-columns:1fr;}.cc-fit li{grid-template-columns:1fr;gap:2px;}}
 </style>
-<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261207-1">
+<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261209-1">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/guides/heat-overheating.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/guides/heat-overheating.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/guides/heat-overheating.html">
@@ -105,65 +145,30 @@
 </div>
 
 <main class="gp-body content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
-    <ul><li>Parti solo con ombra o una via breve per tornare, acqua a sufficienza, un’ora fresca e un cane che sta bene.</li><li>Se ansima forte, rallenta o cerca l’ombra, fermati. Vai all’ombra e inizia a rinfrescarlo.</li><li>Debolezza, gengive di colore strano, confusione o collasso sono un’emergenza. Rinfrescalo subito e chiama ora un veterinario.</li><li>I cani brachicefali, in sovrappeso, a pelo folto, molto giovani, anziani, poco allenati o non in salute si surriscaldano prima, quindi torna indietro prima. Non coprire mai un cane surriscaldato con un asciugamano bagnato. Può trattenere il calore.</li></ul>
-  </section>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--wide water-card--signs" aria-labelledby="symptomCheckTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0" fill="#F6CF6B" transform="translate(1.8 1.8)"/><path d="M7.8 12a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Prima di tutto</span></div>
+        <h2 id="symptomCheckTitle">Surriscaldato? Fermati e rinfrescalo</h2>
+        <ul class="cc-fit ht-signs"><li class="cc-warn"><b>Ansima forte, rallenta, cerca l’ombra</b><span>Fermati. Ombra e rinfrescalo. Non migliora in pochi minuti? Chiama un veterinario.</span></li><li class="cc-no"><b>Debole, barcolla, gengive strane o collasso</b><span>Emergenza: rinfrescalo subito e chiama un veterinario.</span></li></ul>
+        <h3 class="ht-cool" id="coolFirstTitle">Come rinfrescare il cane</h3>
+        <p>La temperatura sale ancora dopo che si è fermato: agisci subito.</p>
+        <ol class="lv-steps"><li><b>Ombra</b>Fermati. Via dal terreno caldo.</li><li><b>Bagnalo</b>Acqua fresca sul corpo. Mai un asciugamano bagnato sopra.</li><li><b>Veterinario</b>Chiama e vai, rinfrescandolo per strada.</li></ol>
+      </section>
 
-
-  <section class="hs-overview" aria-label="Preparazione al caldo">
-    <div class="hs-readiness" aria-labelledby="startCheckTitle">
-      <span class="hs-kicker">Prima di partire</span>
-      <h2 id="startCheckTitle">Oggi fa abbastanza fresco?</h2>
-      <p>Il cane si rinfresca soprattutto ansimando, e camminare produce altro calore. Spunta tutti e quattro i punti.</p>
-      <div class="hs-checks">
-        <label class="hs-check"><input type="checkbox" data-heat-check><span>Buona ombra sul percorso, o una via breve per tornare.</span></label>
-        <label class="hs-check"><input type="checkbox" data-heat-check><span>Acqua a sufficienza per il cane e per me.</span></label>
-        <label class="hs-check"><input type="checkbox" data-heat-check><span>Evitiamo le ore più calde ed esposte.</span></label>
-        <label class="hs-check"><input type="checkbox" data-heat-check><span>Il mio cane respira, cammina e si comporta come sempre.</span></label>
-      </div>
-      <p class="hs-status" id="heatChecklistStatus" role="status" aria-live="polite" data-state="caution">0 su 4 spuntati. Sistema i punti che mancano prima di partire.</p>
+      <section class="water-card water-card--wide" aria-labelledby="startCheckTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Prima di partire</span></div>
+        <h2 id="startCheckTitle">Oggi fa abbastanza fresco?</h2>
+        <div class="hs-checks"><label class="hs-check"><input type="checkbox" data-heat-check><span>Ombra, o una via breve per tornare</span></label><label class="hs-check"><input type="checkbox" data-heat-check><span>Acqua per tutti e due</span></label><label class="hs-check"><input type="checkbox" data-heat-check><span>Ore fresche, non mezzogiorno</span></label><label class="hs-check"><input type="checkbox" data-heat-check><span>Il cane si comporta come sempre</span></label></div>
+        <p class="hs-status" id="heatChecklistStatus" role="status" aria-live="polite" data-state="caution">0 su 4 spuntati. Prima sistema questi punti.</p>
+        <p class="ht-note"><strong>I cani brachicefali, pesanti, a pelo folto, giovani o anziani</strong> si surriscaldano prima: torna indietro prima.</p>
+      </section>
     </div>
-
-  </section>
-
-  <section class="hs-section" aria-labelledby="symptomCheckTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Osserva il tuo cane</span>
-      <h2 id="symptomCheckTitle">I segnali da osservare</h2>
-      <p>Confronta il cane con il suo modo abituale di respirare, muoversi e comportarsi.</p>
-    </div>
-    <div class="hs-observations">
-      <article class="hs-observation hs-observation--normal">
-        <span class="hs-observation-label">Normale</span>
-        <h3>Respira e si muove normalmente</h3>
-        <p>Continua a guardarlo. Fai delle pause e torna indietro al primo cambiamento nel respiro, nel passo o nel comportamento.</p>
-      </article>
-      <article class="hs-observation hs-observation--early">
-        <span class="hs-observation-label">Primi segni di stress da calore</span>
-        <h3>Ansima forte, rallenta o cerca l'ombra</h3>
-        <p>Ferma subito lo sforzo. Vai all’ombra, inizia a rinfrescarlo e non andare avanti. Se non torna in fretta alla normalità, chiama con urgenza un veterinario.</p>
-      </article>
-      <article class="hs-observation hs-observation--emergency">
-        <span class="hs-observation-label">Emergenza</span>
-        <h3>Debolezza, gengive anomale, confusione o collasso</h3>
-        <p>Inizia subito a rinfrescarlo e chiama ora un veterinario. Non aspettare di vedere se si riprende.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="hs-section" aria-labelledby="coolFirstTitle">
-    <div class="hs-section-head">
-      <span class="hs-kicker">Se succede</span>
-      <h2 id="coolFirstTitle">Come rinfrescare il cane</h2>
-      <p>La temperatura del cane può salire ancora dopo che si è fermato. Rinfrescalo subito, poi vai da un veterinario.</p>
-    </div>
-    <div class="hs-actions">
-      <div class="hs-action"><strong>Fermati all’ombra</strong><span>Smetti di camminare. Lascia il terreno caldo e vai all’ombra. Non tirare dritto fino alla prossima sosta.</span></div>
-      <div class="hs-action"><strong>Bagnalo</strong><span>Versagli sul corpo acqua fresca o fredda di rubinetto, non su naso e bocca. Fai circolare l’aria. Offrigli da bere, ma non forzarlo mai.</span></div>
-      <div class="hs-action"><strong>Chiama il veterinario e vai</strong><span>Chiama subito un veterinario. Viaggia in un’auto fresca e ventilata e, se puoi, continua a rinfrescarlo per strada.</span></div>
-    </div>
-  </section>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
+      <ul><li>Cammina nelle ore fresche, con ombra e acqua.</li><li>Ansima forte o rallenta: fermati, ombra, rinfrescalo.</li><li>Debole, gengive strane o collasso: rinfrescalo e chiama un veterinario.</li></ul>
+    </aside>
+  </div>
 
   <nav class="safety-continue" aria-label="Continua nelle Guide di sicurezza">
     <a class="safety-continue__previous" href="dogs-on-cable-cars.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Guida precedente</span><strong>In funivia con il tuo cane</strong></a>
@@ -182,7 +187,7 @@
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="../../logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="../../logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">La guida ai sentieri personalizzata per i cani e i loro umani, perché ogni impronta lasciata in montagna sia un'impronta sicura.</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">Scarica l'app</div>
@@ -254,8 +259,8 @@
     const ready = completed === checks.length;
     checklistStatus.dataset.state = ready ? 'ready' : 'caution';
     checklistStatus.textContent = ready
-      ? '4 su 4 spuntati. Parti con calma e continua a controllare il cane.'
-      : `${completed} su 4 spuntati. Sistema i punti che mancano prima di partire.`;
+      ? '4 su 4 spuntati. Parti con calma e continua a controllarlo.'
+      : `${completed} su 4 spuntati. Prima sistema questi punti.`;
   };
   checks.forEach(check => check.addEventListener('change', updateChecklist));
 

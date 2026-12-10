@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "surselva-brigels-survitg",
   "name": "Survitg history path from Brigels",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T11:37:31.091Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:30.101Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 577891,
+  "packageBytes": 577987,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.76522,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.3,
     "ascentM": 375,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Survitg history path from Brigels routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142974,
-      "sha256": "c0c326dd5ed657ade4539f7657c5a1047a620fc94c05f41244d8e1b4a2c76d8a"
+      "sha256": "c9803b69fa0eb473f86dca0143a3dd2fb13251880e3c025a80d483fa33209767"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Survitg history path from Brigels stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 892,
-      "sha256": "a6704345d4f812afb39dc7fb47a409341d48ea0e1e6677156b6f23ad8521a653"
+      "bytes": 988,
+      "sha256": "702f412e09b1bdc927f008abcfd267dd27c275407ad8d24d82f34f5bf525f990"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Survitg history path from Brigels safety information",
       "url": "safety.json",
       "bytes": 2182,
-      "sha256": "be92b5fb69a1ab5bd38c80e075f489179b1a4edfd985390ee66ab9e7fc1d114c"
+      "sha256": "15d78fc1a932b7cfdcdf0d0e777af879edf3222cc4d985a168a11f0aa0ff2d16"
     }
   ]
 }

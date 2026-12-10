@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-anello-molaren-via-nova-marine",
   "name": "Anello Molaren - Via Nova - Marine",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.483Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:38.600Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 913000,
+  "packageBytes": 912605,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15056,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3874,
-    "edgeCount": 3974,
+    "nodeCount": 3865,
+    "edgeCount": 3963,
     "trailNodeCount": 414,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.8,
     "ascentM": 176,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Anello Molaren - Via Nova - Marine OSM offline map",
       "url": "map.svg",
-      "bytes": 568006,
-      "sha256": "b62d181fbab73775c9fa6b616fb418b4c369deaeed72889d72100eec34ef695f"
+      "bytes": 568040,
+      "sha256": "5344b6230a97836fc0de8a9242f6a3baf7fc87589da6a1cf02072f705ce44791"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Anello Molaren - Via Nova - Marine routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 199521,
-      "sha256": "39b434cf665e16555056785c60fe28cb9d2ae7aa8f19935038b0a572e855d575"
+      "bytes": 198996,
+      "sha256": "1be4d0eb74b98387fd6f98cd5b06bd266422a0a8abd3c95a7c2bc5a1725d0bad"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Anello Molaren - Via Nova - Marine stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 888,
-      "sha256": "2819b4f312ae8d696d5a3e4b6b5d557c638ba35bf8c00a0ccdea07891fc36fee"
+      "bytes": 984,
+      "sha256": "60e0639d7a4f1b121c86343555c84173e7a91614cabbac5faf0aa5c39ab5538a"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Anello Molaren - Via Nova - Marine safety information",
       "url": "safety.json",
       "bytes": 2650,
-      "sha256": "fe2ffdda0fcc156a5733c231e1b93d422cd4831beed89f8ae59f6203f60bf212"
+      "sha256": "322162fd3702d0923bcc4665703e3b722ef267dd6f185263ef7be1a8643b8b7e"
     }
   ]
 }

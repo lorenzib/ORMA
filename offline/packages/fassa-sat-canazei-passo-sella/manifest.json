@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-sat-canazei-passo-sella",
   "name": "Passo Sella and Rifugio Valentini from Canazei",
-  "version": "2026.12.07-beta.2",
-  "generatedAt": "2026-12-07T10:22:47.625Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:57:02.736Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 792993,
+  "packageBytes": 793224,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.47269,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 12.4,
     "ascentM": 742,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Sella and Rifugio Valentini from Canazei OSM offline map",
       "url": "map.svg",
-      "bytes": 359214,
-      "sha256": "03a64641bfc0ed3d7c86f5d704ce11902834db27c8e8fb0d398bd29e29c255bb"
+      "bytes": 359396,
+      "sha256": "e80bfa88354d7742f47c9a41515889beb14a0494e95743cb33c94d44627c61fe"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Sella and Rifugio Valentini from Canazei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 254796,
-      "sha256": "0c3214f9a1bec741d628e4f9854efa5cd8b31a535aae80e70c47d1c7930d9b41"
+      "sha256": "a4b3cf4221ae8fbbde3717ed298734c655b9c5d3f8760bc2b2b522374b78c061"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Sella and Rifugio Valentini from Canazei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "187573abd9449c33d16536d096ab6a4c44daefc31fcd42ddd9f9f187e7eaf988"
+      "bytes": 949,
+      "sha256": "e9b6ece0b326fcc4bb89757b1ecf8f36ea6cfdef42ac7fe996524daa3dde0a8f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Sella and Rifugio Valentini from Canazei safety information",
       "url": "safety.json",
       "bytes": 3539,
-      "sha256": "d9a9e678d0c3148677f96d954a5e4aa466b9d2d9aab826c263ffc148d8b26dc5"
+      "sha256": "0ca57e35d41aae7f76605f62a2da4cb536134ff2a0bed6d3cc24ef1360b2c5c3"
     }
   ]
 }

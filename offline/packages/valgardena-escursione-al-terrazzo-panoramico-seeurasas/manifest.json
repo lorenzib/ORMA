@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-escursione-al-terrazzo-panoramico-seeurasas",
   "name": "Sëurasas",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.814Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.870Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 324063,
+  "packageBytes": 324311,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.56259,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.6,
     "ascentM": 449,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sëurasas OSM offline map",
       "url": "map.svg",
-      "bytes": 109658,
-      "sha256": "643f9f3ea9856b55d6c9c95762f101c24aa52e08326a5edeee4e8beec9e0657c"
+      "bytes": 109851,
+      "sha256": "4453296e83639439c5352c9ed897008297655f838cdbf3f4245d420b9581431f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sëurasas routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 62288,
-      "sha256": "d12acc80ce1ff127f24cbbba9d6a4f1ca84cb7e1b5288f22d93b956a1cc6393c"
+      "sha256": "b449d1629d086b75e039bff2002d0bc664885f369b5412146119601d9bba9503"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sëurasas stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 908,
-      "sha256": "9352fb89a23adff827fc19abf4d4bff688e440c32f01bdd56422b01852f3a586"
+      "bytes": 963,
+      "sha256": "1036d427c5b8352ca94b822cae4e624f247561241fcb44688061f22c097e81f7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sëurasas safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "f7839806a77efeb3c829417d7b4518060536e3a6c48b26d99d0140bf4be4e35b"
+      "sha256": "efdc45cf350008b74f03219c13539288bdbdca3677b7dc850a847af49a8c3d1d"
     }
   ]
 }

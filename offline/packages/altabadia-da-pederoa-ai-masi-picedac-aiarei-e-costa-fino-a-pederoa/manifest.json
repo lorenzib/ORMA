@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "altabadia-da-pederoa-ai-masi-picedac-aiarei-e-costa-fino-a-pederoa",
   "name": "Pederoa – Picedac – Costa",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.556Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:48.863Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1121632,
+  "packageBytes": 1121874,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.61897,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 13.5,
     "ascentM": 407,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pederoa – Picedac – Costa OSM offline map",
       "url": "map.svg",
-      "bytes": 531542,
-      "sha256": "ac29c55f9f570f9eadca0b7409d82db47b7e3ead53a94a3e44d3951b5d8acabe"
+      "bytes": 531735,
+      "sha256": "7ebfd00e2ace95213b340611ee9fb9f794f78d283307fdb52d9fa4b22569296b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pederoa – Picedac – Costa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 401315,
-      "sha256": "eda32febaca2e7806f0d5617a3d38c41170d0a34a552c7f82d311445305aea9d"
+      "sha256": "52b676206b9cc323327a0c2c42a98e366bbf9d6fa5045ad081dda39e37573201"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pederoa – Picedac – Costa stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 936,
-      "sha256": "f47f7cf8cfe1dc368045e2874c3ef26c950c8f2eb90bd5ca0bf5df631db438c5"
+      "bytes": 985,
+      "sha256": "e457c3635e7cfe0f5924123029d8a4039ed8706db606c497394593999cd91a5e"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pederoa – Picedac – Costa safety information",
       "url": "safety.json",
       "bytes": 1978,
-      "sha256": "62cb47ce73c3f1a81785c5a1080ec30e9c620907ff3a13db11db467b42ca75b2"
+      "sha256": "de69a7021ea0b21f51000e17f2e7a7d8449e5706e48dd1475dc8d7ccaaeb74cf"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-vallee-de-la-gresse",
   "name": "Gresse valley loop from Miribel-Lanchâtre",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.967Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:38.966Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 430444,
+  "packageBytes": 430733,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.96145,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 6.2,
     "ascentM": 286,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Gresse valley loop from Miribel-Lanchâtre OSM offline map",
       "url": "map.svg",
-      "bytes": 172792,
-      "sha256": "ab75617f57e0d00b9b616a7a6a95ef9cf834304f9ae6a4c0fa8257f43e664e33"
+      "bytes": 172985,
+      "sha256": "1ed4db8ac88e7b429490d0aefd6599ddc2461c30dc065e4ac2b5c40e1c2e9a4d"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Gresse valley loop from Miribel-Lanchâtre routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100841,
-      "sha256": "fb9ced9a91d8cee4b542d202aedab2603a7cd986e9ed5d3a1740b849b45d15ed"
+      "sha256": "5046859f8b382a2ad92c76e0a135a340c64d755ce469e4a17837068098d1db2a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Gresse valley loop from Miribel-Lanchâtre stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 829,
-      "sha256": "0cf3bf54f50902ff62754ca80c1a20095b61e87b37fc0a8544677c298bcabb36"
+      "bytes": 925,
+      "sha256": "88e912cf37df4af8a8a5f57997bb6bb2ef993fbccb5e23844897f6ee107ce7d7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Gresse valley loop from Miribel-Lanchâtre safety information",
       "url": "safety.json",
       "bytes": 2084,
-      "sha256": "d502f3b48a0467b2169bd70a8e645c8eb6c617fffc58dd4c5b96b9657e061af9"
+      "sha256": "f454906da976acd336d58c3684a6560d8c2f33314b704ddaf02ddad5591046ad"
     }
   ]
 }

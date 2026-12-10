@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valposchiavo-lago-bianco",
   "name": "Lago Bianco loop from Ospizio Bernina",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.880Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.846Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 334328,
+  "packageBytes": 334619,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.38798,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 8,
     "ascentM": 55,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago Bianco loop from Ospizio Bernina OSM offline map",
       "url": "map.svg",
-      "bytes": 98728,
-      "sha256": "26fac07b7d8f2b935e61671c43ecb1e0cf5b306e88994f99a3282a8c350a4c35"
+      "bytes": 98921,
+      "sha256": "d52cd3d6b6388f4064460999ebf2c02d8786659b465401fd3c0965b1be5d8505"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lago Bianco loop from Ospizio Bernina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74388,
-      "sha256": "773c8c80995076b677555ac69557dff924cb2261987dcbab413e07c6f66e1118"
+      "sha256": "050eef4b1e5fcc3dd5f92c1aad094b2ff0f0c626c2f7ef87891c2d6c5d962f35"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago Bianco loop from Ospizio Bernina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 883,
-      "sha256": "2626648dc6462cc5996476b72049b321386040ac885d64a4a9d19f90d255bb28"
+      "bytes": 981,
+      "sha256": "73387e7ce9955d6a6ca5e5c13cc0a2e68a235dd29aeea4cb9bc89b96c86a87fa"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago Bianco loop from Ospizio Bernina safety information",
       "url": "safety.json",
       "bytes": 2076,
-      "sha256": "8b2de4278b11256413aae67fb04fbd312e50f6cda5a347cd8fd28859744d8bbb"
+      "sha256": "31fc7348f774a25aefeff53159270d48b73d781d9b4dfbaf25fbffeae3231757"
     }
   ]
 }

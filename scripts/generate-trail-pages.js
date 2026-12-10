@@ -34,6 +34,7 @@ const { loadSlugOverrides, allRetiredSlugs, validateSlugOverrides } = require('.
 const routeRefs = require('../trail-route-refs.js');
 const routeReturn = require('../route-return.js');
 const routeGuidanceSources = require('../route-guidance-sources.js');
+const ormaIcons = require('../orma-icons.js');
 // The same season sentences the app shows, from data/trail-seasons.json.
 const seasonWords = require('../trail-season-words.js');
 const readerVoice = require('../trail-reader-voice.js');
@@ -605,6 +606,53 @@ function directionsSection(t) {
     : `<p><b>${escapeHtml(guidanceLabelText(label))}:</b> ${escapeHtml(text)}</p>`).join('\n    ')}${steps}`;
 }
 
+/**
+ * About this walk and Your walk, step by step (owner's layout B, 9 Dec 2026),
+ * for a walk written for that layout (data/trail-about.json). The app page
+ * (trail-blueprint.js) draws the same two cards for every walk; a walk not in
+ * the file keeps its description and the sections below on this page until it
+ * is written.
+ */
+function aboutHtml(t) {
+  if (!t.about) return '';
+  const rows = (t.about.rows || []).map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+    + `<span><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</span></li>`).join('');
+  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}${rows ? `\n  <ul class="sp-about-rows">${rows}</ul>` : ''}`;
+}
+
+function hasWalkSteps(t) {
+  return Boolean(t && (t.startDetails || (Array.isArray(t.walkSteps) && t.walkSteps.length) || t.signs));
+}
+
+function walkStepsSection(t) {
+  const guidance = t.routeNumberGuidance && typeof t.routeNumberGuidance === 'object' ? t.routeNumberGuidance : null;
+  const stepped = guidance ? routeGuidanceSources.landmarkSteps(guidance) : null;
+  let steps = [];
+  if (Array.isArray(t.walkSteps) && t.walkSteps.length) steps = t.walkSteps.map(step => escapeHtml(tr(step)));
+  else if (stepped) steps = stepped.steps.map(step => escapeHtml(tr(step.text)));
+  else if (guidance) {
+    const given = [['Route', guidance.sequence], ['Turns', guidance.switches]].filter(([, text]) => String(text || '').trim());
+    const split = routeGuidanceSources.splitSources(given);
+    steps = split.lines.map(([, text], index) => escapeHtml(trStripped(given[index][1], text)));
+  } else {
+    const written = routeRefs.writtenDirections(t);
+    if (written.written) steps = [escapeHtml(tr(written.text))];
+  }
+  const numbers = routeRefs.forTrail(t);
+  const look = numbers.length
+    ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-route-refs" aria-label="${L('Trail numbers in order')}">${numbers.map((ref, index) =>
+      `${index ? '<span class="sp-route-ref-arrow" aria-hidden="true">\u2192</span>' : ''}<span class="sp-route-ref">${escapeHtml(ref)}</span>`).join('')}</span></div>`
+    : t.signs
+      ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-sign sp-sign--${escapeHtml(t.signs.kind)}">${escapeHtml(tr(t.signs.text))}</span></div>`
+      : `<p class="sp-signs-gap">${L('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+  const place = t.startDetails ? tr(t.startDetails.place) : displayStartLabel(t, (t.startPoint && t.startPoint.label) || '');
+  const lines = t.startDetails ? (t.startDetails.lines || []).map(line => `<p class="sp-start-line"><b>${escapeHtml(tr(line.label))}</b> ${escapeHtml(tr(line.text))}</p>`).join('') : '';
+  return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:14px;padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
+    <h2>${L('Your walk, step by step')}</h2>
+    <ol class="sp-walk"><li><p class="sp-step-k">${escapeHtml(L('Start at {place}', { place }))}</p>${lines}${accessStartLine(t)}</li>
+    <li class="sp-walk-look">${look}</li>${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
+}
+
 // The audit note is trail-route-refs.js's sentence; the page carries its
 // Italian while the sentence is the one translated.
 function auditDirectionsNote() {
@@ -1122,13 +1170,13 @@ function renderTrailPage(t, slug, all) {
           .join('')}</ul>`
       : '';
 
-  const tipsHtml = t.tips || !verified
+  const tipsHtml = !t.about && (t.tips || !verified)
     ? `<h2>${L('Good to know')}</h2>
     <p>${verified ? escapeHtml(readerVoice.clean(tr(t.tips), LANG)) : L('Use the live forecast, check local access information and be ready for changing mountain conditions.')}</p>`
     : '';
 
   const startHtml =
-    t.startPoint && t.startPoint.label
+    !hasWalkSteps(t) && t.startPoint && t.startPoint.label
       ? `<h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M7 21V4" stroke="#2E4034" stroke-width="2" stroke-linecap="round"></path><path d="M7 5h10l-2.4 3.5L17 12H7z" fill="#E24B4A"></path></svg> ${L('Where to start')}</h2>
     <p>${escapeHtml(displayStartLabel(t, t.startPoint.label))}</p>${accessStartLine(t)}`
       : '';
@@ -1180,7 +1228,7 @@ function renderTrailPage(t, slug, all) {
   };
 
   const glanceHtml = !verified ? atAGlance(t) : '';
-  const directionsHtml = directionsSection(t);
+  const directionsHtml = hasWalkSteps(t) ? walkStepsSection(t) : directionsSection(t);
   const routeHtml = routeSvg(t);
   const elevHtml = elevSvg(t);
   const seasonSection = seasonHtml(t);
@@ -1197,7 +1245,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="alternate" hreflang="en" href="${englishUrl}">
 <link rel="alternate" hreflang="it" href="${italianUrl}">
 <link rel="alternate" hreflang="x-default" href="${englishUrl}">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <meta property="og:type" content="article">${it ? '\n<meta property="og:locale" content="it_IT">' : ''}
 <meta property="og:title" content="${escapeHtml(title)}">
 <meta property="og:description" content="${escapeHtml(desc)}">
@@ -1210,7 +1258,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261207-3">
+<link rel="stylesheet" href="${up}styles.css?v=20261208-4">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1227,7 +1275,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-view-btn{display:inline-block;font-size:13px;font-weight:700;padding:7px 14px;border:1px solid #9AA79C;color:#2E4034;cursor:pointer;}
   .sp-view-btn:first-of-type{border-radius:999px 0 0 999px;}
   .sp-view-btn + .sp-view-input + .sp-view-btn{border-left:none;border-radius:0 999px 999px 0;}
-  .sp-view-input:checked + .sp-view-btn{background:#2E4034;border-color:#2E4034;color:#fff;}
+  .sp-view-input:checked + .sp-view-btn{background:#3D5445;border-color:#2E4034;color:#fff;}
   .sp-view-input:focus-visible + .sp-view-btn{outline:2px solid #2C5C34;outline-offset:2px;}
   #spViewOneWay:not(:checked) ~ .sp-facts--one-way,#spViewOneWay:not(:checked) ~ .sp-view-note--one-way,
   #spViewBack:not(:checked) ~ .sp-facts--back,#spViewBack:not(:checked) ~ .sp-view-note--back{display:none;}
@@ -1280,7 +1328,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
-  .sp-cta{display:inline-block;margin:26px 0;padding:12px 22px;background:#2E4034;color:#fff;border-radius:10px;font-weight:600;text-decoration:none;}
+  .sp-cta{display:inline-block;margin:26px 0;padding:12px 22px;background:#3D5445;color:#fff;border-radius:10px;font-weight:600;text-decoration:none;}
   .sp-img{max-width:100%;width:480px;max-height:300px;object-fit:cover;border-radius:12px;margin:6px 0 14px;display:block;}
   .sp-route{max-width:100%;width:640px;display:block;margin:6px 0 14px;}
   .sp-elev{margin:14px 0;}
@@ -1301,7 +1349,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
 <body data-scoring-version="${recommendationContract.VERSION}">
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="${up}logo.svg?v=3" alt="${L('ORMA logo')}">ORMA</a>
+  <a class="brand" href="/"><img src="${up}logo.svg?v=4" alt="${L('ORMA logo')}">ORMA</a>
   <div class="links">
     <a href="${sitePageHref('browse-trails.html')}" class="active">${L('Trails')}</a>
     <a href="${sitePageHref('browse-trails.html')}#collections">${L('Collections')}</a>
@@ -1325,7 +1373,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
   ${openChairlift ? `<p class="sp-lift-warning">${L('<strong>This route depends on an open chairlift{lift}.</strong> A dog that is not used to one can panic and fall, which can be fatal. ORMA recommends it only for a dog of 8 kg or under that rides calmly held on a lap, harnessed and on a lead; for every other dog it is graded as not recommended.', { lift: t.liftAccess.name ? ` (${escapeHtml(t.liftAccess.name)})` : '' })}</p>` : ''}
   ${t.imageIcon ? `<figure class="sp-photo">${photoHtml(t)}${photoCreditHtml(t)}</figure>` : routeHtml}
   ${!t.imageIcon && t.imagePlaceholder ? `<p class="sp-src" style="display:flex;align-items:center;gap:8px;margin:-6px 0 14px;"><img src="${up}logo.svg" alt="" width="22" height="22" style="flex:none;"> ${L('We\'re working on adding photos of this trail.')}</p>` : ''}
-  ${paragraphs(pageDesc)}
+  ${t.about ? aboutHtml(t) : paragraphs(pageDesc)}
 
   ${facts}
 
@@ -1386,7 +1434,7 @@ ${reviewRecord}
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="${up}logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="${up}logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">${L('The personalised trail guide for dogs and their humans: what each walk asks of your dog, so you can choose well.')}</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">${L('Get the app')}</div>

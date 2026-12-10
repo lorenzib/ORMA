@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "unterengadin-scuol-ftan",
   "name": "Scuol to Ftan",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.756Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:39.972Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1015567,
+  "packageBytes": 1015384,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.78495,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 8638,
-    "edgeCount": 8756,
+    "nodeCount": 8624,
+    "edgeCount": 8741,
     "trailNodeCount": 512,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.3,
     "ascentM": 366,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Scuol to Ftan OSM offline map",
       "url": "map.svg",
-      "bytes": 440263,
-      "sha256": "1d6cde22ddbbf284325833131e7e0b53bfa0b6d24c0da1cdc01ee5b0b1e7d464"
+      "bytes": 440704,
+      "sha256": "f8d752f54a452b760f10c3a7a8886af62622b87f6d208109647fffbc7df2c1d4"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Scuol to Ftan routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 423583,
-      "sha256": "a5b8b62624a00bba2bfa990574e568007c592a10bf94fa0c1c2697e5aad72008"
+      "bytes": 422861,
+      "sha256": "65f4247897888925bb2b2abc61b052a5aef9675ec66bc6eea2929c185ba06664"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Scuol to Ftan stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "eec83f17c07b9f48db14be06ce553275d6b204c415b35969cf96acbc88c8d487"
+      "bytes": 983,
+      "sha256": "ddb1344b552e9a310e36231a99b34bae87350d4eb275f8b58ca16bf1553847de"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Scuol to Ftan safety information",
       "url": "safety.json",
       "bytes": 1963,
-      "sha256": "a7c9e61cb67121522509045c26936bbc9bd1f229e277fa292294418fc7cd18aa"
+      "sha256": "278c1bee3e705b60e81c4bdcce6580db6b48e8b9a57be72f1cd87b465848a315"
     }
   ]
 }

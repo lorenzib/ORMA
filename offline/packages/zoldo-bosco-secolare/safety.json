@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "zoldo-bosco-secolare",
-  "generatedAt": "2026-11-09T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.5,
     "ascentM": 176,
-    "highestPointM": 1116,
+    "highestPointM": 1117,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 64
@@ -44,7 +44,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-09",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],
