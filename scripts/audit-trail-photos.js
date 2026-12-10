@@ -43,13 +43,15 @@ function sourceHost(trail){
 function standingOf(trail){
   if (!String(trail.imageIcon || '').trim()) return 'no-picture';
   if (NOT_A_PHOTOGRAPH.includes(String(trail.imageSourceType || ''))) return 'illustration';
+  // Owner, 10 Dec 2026: a walk with no photo yet shows its ORMA route map, and a photo is wanted.
+  if (String(trail.imageSourceType || '') === 'orma-route-map') return 'route-map';
   const licensed = String(trail.imageLicence || '').trim() && String(trail.imageCreator || '').trim();
   if (!licensed) return 'terms-not-established';
   return existingImageFields(trail) ? 'established' : 'established-but-not-published';
 }
 
 function auditTrailPhotos(trails){
-  const groups = { established:[], 'established-but-not-published':[], illustration:[],
+  const groups = { established:[], 'established-but-not-published':[], illustration:[], 'route-map':[],
     'terms-not-established':[], 'no-picture':[] };
   for (const trail of trails) groups[standingOf(trail)].push(trail);
   return groups;
@@ -71,6 +73,7 @@ function main(root = path.resolve(__dirname, '..')){
   show('established', 'carry a photograph with its creator and licence recorded');
   show('established-but-not-published', 'have the terms but are short of a hero image or alt text');
   show('illustration', 'show an ORMA illustration, which is not a photograph of the walk');
+  show('route-map', 'show their ORMA route map until a photo is added (photo wanted)');
   show('terms-not-established', 'show a picture whose terms nobody has recorded');
   console.log(`\n[photos] ${groups['no-picture'].length} trails show no picture at all.`);
   if (groups['terms-not-established'].length){
