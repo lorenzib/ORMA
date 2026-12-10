@@ -6817,6 +6817,142 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "auronzo-piates": {
+      "url": "https://www.outdooractive.com/it/r/812144726",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "10 - Piates",
+      "quote": "T1 · Facile · Distanza 1,4 km · Durata 0:35 h · Salita 104 m · Discesa 126 m · Punto più alto 1.021 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-larieto": {
+      "url": "https://www.outdooractive.com/it/r/812537460",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "12 - Larieto",
+      "quote": "T2 · Media · Distanza 2,6 km · Durata 1:20 h · Salita 396 m · Discesa 0 m · Punto più alto Località “Larieto”, 1.291 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-rivalonga": {
+      "url": "https://www.outdooractive.com/it/r/812564038",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "13 - Rivalonga",
+      "quote": "T2 · Media · Distanza 3,7 km · Durata 2:00 h · Salita 620 m · Discesa 2 m · Punto più alto 1.483 m · “Per il ritorno è possibile percorrere lo stesso sentiero a ritroso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-ronce-somazea": {
+      "url": "https://www.outdooractive.com/it/r/812573082",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "14 - Ronce-Somazea",
+      "quote": "T2 · Media · Distanza 4,4 km · Durata 2:10 h · Salita 623 m · Discesa 5 m · Punto più alto 1.484 m · “Per il ritorno al punto di partenza è possibile percorre il sentiero n.° 13”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-pre-ciaurin-malon-basso": {
+      "url": "https://www.outdooractive.com/it/r/812329743",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "21 – Pre Ciaurin-Malon Basso",
+      "quote": "T2 · Media · Distanza 5,9 km · Durata 2:25 h · Salita 396 m · Discesa 396 m · Punto più alto 1.362 m · “Per il ritorno è possibile seguire lo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-tabia-da-rin": {
+      "url": "https://www.outdooractive.com/it/r/812630341",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "21a - Tabià da Rin",
+      "quote": "T1 · Facile · Distanza 2,8 km · Durata 1:00 h · Salita 171 m · Discesa 35 m · Punto più alto 1.135 m · “Per tornare al punto di partenza è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-stabin": {
+      "url": "https://www.outdooractive.com/it/r/812748617",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "26a - Stabin",
+      "quote": "T1 · Facile · Distanza 5,2 km · Durata 1:45 h · Salita 284 m · Discesa 284 m · Punto più alto 1.290 m · “Per il ritorno è necessario seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-pospiza": {
+      "url": "https://www.outdooractive.com/it/r/812535810",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "7a - Pospiza",
+      "quote": "T1 · Facile · Distanza 1 km · Durata 0:20 h · Salita 28 m · Discesa 27 m · Punto più alto 916 m · “Itinerario facile e adatto a tutti che collega le località di Ambata e Pospiza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-bersaglio": {
+      "url": "https://www.outdooractive.com/it/r/812112072",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "8 - Bersaglio",
+      "quote": "T1 · Facile · Distanza 2,2 km · Durata 0:50 h · Salita 130 m · Discesa 154 m · Punto più alto 1.048 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "brixen-tschiffernaun": {
+      "url": "https://www.outdooractive.com/it/r/802415365",
+      "publisher": "Tourismusverein Gitschberg Jochtal (on Outdooractive)",
+      "name": "Escursione alla malga Tschiffernaun",
+      "quote": "Media · Distanza 2,7 km · Durata 1:35 h · Salita 504 m · Discesa 0 m · Punto più alto 2.213 m · “Il ritorno avviene lungo lo stesso percorso fino al parcheggio della Malga Fane”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "brixen-pertinger": {
+      "url": "https://www.outdooractive.com/it/r/56213705",
+      "publisher": "Tourismusverein Gitschberg Jochtal (on Outdooractive)",
+      "name": "Sasso del Diavolo e malga Pertinger a Terento",
+      "quote": "Facile · Distanza 2,6 km · Durata 1:01 h · Salita 281 m · Discesa 0 m · Punto più alto 1.865 m · “Per il ritorno segui lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-costa-davante": {
+      "url": "https://www.outdooractive.com/it/r/812911161",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "5 - Costa Davante",
+      "quote": "T2 · Media · Distanza 5 km · Durata 2:30 h · Salita 502 m · Discesa 502 m · Punto più alto 1.346 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ahrntal-raschtl-waterfall": {
+      "url": "https://www.outdooractive.com/it/r/811381172",
+      "publisher": "Tourismusverein Sand in Taufers (the Sand in Taufers tourist board, on Outdooractive)",
+      "name": "Escursione alla cascata di Raschtl",
+      "quote": "Facile · Distanza 5,4 km · Durata 1:39 h · Salita 239 m · Discesa 2 m · Punto più alto 1.379 m · Periodo consigliato: mag–ott",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "eggental-malga-laab-loop": {
+      "url": "https://www.outdooractive.com/it/r/810283383",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione alla malga Laab e alla malga Monte San Pietro",
+      "quote": "Facile · Distanza 7,4 km · Durata 2:14 h · Salita 267 m · Discesa 268 m · Punto più alto 1.787 m · “Questa tranquilla escursione si snoda attraverso boschi e prati”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-bellavista": {
+      "url": "https://www.outdooractive.com/it/r/13977378",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada",
+      "quote": "Facile · Distanza 1 km · Durata 0:40 h · Salita 175 m · Discesa 10 m · Punto più alto 1.517 m · Ore: salita 0,30-0,40 discesa 0,20-0,30 totale 0,50-1,10",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-casavento": {
+      "url": "https://www.outdooractive.com/it/r/805560537",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Casera Casavento sulle orme del Dinosauro",
+      "quote": "Facile · Distanza 1,4 km · Durata 0:20 h · Salita 41 m · Discesa 6 m · Punto più alto 948 m · “Verificare strada di accesso a Pian de Cea (Claut) quando è aperta e percorribile”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-col-de-post": {
+      "url": "https://www.outdooractive.com/it/r/805560627",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Anello di Col de Post dal Rifugio Pussa",
+      "quote": "Media · Distanza 6,5 km · Durata 2:40 h · Salita 410 m · Discesa 411 m · Punto più alto 1.284 m · “attenzione che in alcuni punti è piuttosto stretta”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }

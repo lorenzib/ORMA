@@ -99351,6 +99351,1152 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'auronzo-piates': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “10 - Piates”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 10 one way from the Pais quarter to the Tarin quarter of Villagrande (1.4 km, 104 m up, 126 m down, 0:35 h) and offers the same path back, path 10a or the village streets; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 2.8 km with 230 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 1 h 30). Roads: none; 0.8 km of the 2.8 km is the asphalt forest track of CAI 125 (OSM track, grade 1), the rest gravel track and path. The CAI 125 stretch is shared with path 8 to the Bersaglio, also in this batch (29% of this walk); no other ORMA walk on the line. OSM sac_scale none; T1 on the page. Between 896 m and 1,021 m; the board recommends May to October. No photo on the walk (the nearest are village street and church photos about 215 m away): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villagrande (Pais) – Piates – Villagrande (Tarin), Auronzo di Cadore",
+      distance: 2.8,
+      elevation: 230,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 10 one way, from the Pais quarter to the Tarin quarter of Villagrande (1.4 km, 104 m up, 126 m down, 0:35 h), and offers the same way back among others. ORMA walks it there and back on the same path: 2.8 km with 230 m of climb. The time, about 1 h 30, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the end of Via Aiarnola in the Pais quarter of Villagrande (Auronzo di Cadore), the start the board publishes.",
+        "sequence": "Take the asphalt road that climbs towards Monte Aiarnola (CAI path 125). After a steep climb, turn right onto path 10. It soon reaches the junction with path 11a; stay on path 10, through woods and open patches left by the Vaia storm, and after a steep descent you reach the Tarin quarter of Villagrande. Come back the same way, on path 10 and the CAI 125 road.",
+        "switches": "The CAI 125 road up from Via Aiarnola; right onto path 10; straight on at the junction with path 11a; steeply down to the Tarin quarter; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 10 - Piates (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812144726",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 10 to Piates above Villagrande, on the path or of its view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from The end of Via Aiarnola in the Pais quarter of Villagrande, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "CAI path 125 from the end of Via Aiarnola, then path 10 past the junction with path 11a down to the Tarin quarter of Villagrande, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.4 km, 104 m up and 126 m down, 0:35 h, T1, between 896 m and 1,021 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 2.8 km, 230 m up and down; about 1 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “10 - Piates” (Outdooractive tour 812144726, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Both ends of path 10 are steep, the descent to the Tarin quarter especially: take it slowly with an older dog, and carefully on the way back","The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there"],
+      terrainType: "Asphalt forest road, then woodland path",
+      shadeDescription: "Mostly shaded: mixed spruce and Scots pine wood with hazel, opened up in places since the Vaia storm.",
+      terrainDescription: "A short walk on the lower slopes of Monte Aiarnola above Auronzo, from one quarter of Villagrande to another, through spruce and Scots pine woods with a rich hazel undergrowth. Since the Vaia storm of 2018 the fallen trees have opened views over Auronzo, the Marmarole, Monte Agudo and Monte Tudaio. Butterflies are common in the shady undergrowth.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Villagrande has fountains and cafés at both ends. Bring water for your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the end of Via Aiarnola in Villagrande: 1.4 km to the Tarin quarter as the board lists it, 2.8 km there and back with 230 m of climb, about an hour and a half by ORMA’s estimate. From May to October.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 10 - Piates (Outdooractive)", url: "https://www.outdooractive.com/it/r/812144726" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.555341, lng: 12.43478, label: "The end of Via Aiarnola in the Pais quarter of Villagrande, the published start" },
+      desc: "A short forest path above Auronzo from the Pais quarter of Villagrande past the Piates clearings to the Tarin quarter, with views of the Marmarole, and back the same way: 2.8 km, 230 m of climb, about 1 h 30."
+    },
+    'auronzo-larieto': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “12 - Larieto”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 12 one way from the Tarin quarter of Villagrande to Larieto (2.6 km, 396 m up, 1:20 h, T2) and offers the same path back or longer returns on paths 28, 13 and 12a; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 5.2 km with 396 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 2 h 45). Roads: none (10 m of service way at the start); track 2.1 km and path 1.8 km. OSM sac_scale hiking (T1) on 1.8 km, untagged elsewhere; the page grades it T2, so it carries a caution line. Between 896 m and 1,291 m; the board recommends May to October. No photo on the walk (only Santa Giustina church photos, all 199 m or more away): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villagrande (Tarin) – Col da Ruoia – Sgorgola – Larieto, Auronzo di Cadore",
+      distance: 5.2,
+      elevation: 396,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 12 one way, from the Tarin quarter of Villagrande to Larieto (2.6 km, 396 m up, 1:20 h), and offers the same way back among longer returns. ORMA walks it there and back on the same path: 5.2 km with 396 m of climb. The time, about 2 h 45, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the end of Via Tarin in the Tarin quarter of Villagrande (Auronzo di Cadore), the start the board publishes.",
+        "sequence": "At the end of Via Tarin go right onto path 12 and follow its white and green waymarks along the valley floor past old haybarns, then up through the woods to Col da Ruoia and straight on to Sgorgola. There leave path 12a on your right and stay on path 12 through a fine beech wood to the meadow of Larieto, with its restored haybarn (now a private hut). Come back the same way.",
+        "switches": "Path 12 from the end of Via Tarin; straight on past Col da Ruoia to Sgorgola; path 12a off to the right, stay on 12 to Larieto; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 12 - Larieto (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812537460",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 12 from Villagrande up to Larieto, on the path or of the Larieto meadow): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The end of Via Tarin in Villagrande, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 12 from the end of Via Tarin via Col da Ruoia and Sgorgola (leaving path 12a on the right) to Larieto, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.6 km, 396 m up and 0 m down, 1:20 h, T2, between 896 m (Tarin) and 1,291 m (Larieto) (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 5.2 km, 396 m up and down; about 2 h 45 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “12 - Larieto” (Outdooractive tour 812537460, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 79,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The page grades path 12 T2 (a mountain path): the climb through the woods to Sgorgola is steady and the path narrow in places, so wear proper shoes and come down carefully with your dog","Larieto has a private hut and the valley floor has haybarns on mown meadows: keep your dog on the path and out of the hay"],
+      terrainType: "Valley-floor track, then woodland mountain path",
+      shadeDescription: "Mostly shaded: spruce woods and a fine beech wood on the climb; the valley floor and the Larieto meadow are open.",
+      terrainDescription: "A steady climb from the Tarin quarter of Auronzo, first along the valley floor past old haybarns that recall the bond between the mountain and its people, then up through the woods to Sgorgola and a fine beech wood, to the meadow of Larieto at about 1,300 m. The views reach Monte Tudaio and the Spalti di Toro.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Villagrande has fountains at the start. Carry water for you and your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the end of Via Tarin in Villagrande: 2.6 km up to Larieto as the board lists it, 5.2 km there and back with 396 m of climb, about 2 h 45 by ORMA’s estimate. From May to October; on a hot day go early, the valley floor is open.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 12 - Larieto (Outdooractive)", url: "https://www.outdooractive.com/it/r/812537460" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.553109, lng: 12.444122, label: "The end of Via Tarin in Villagrande, the published start" },
+      desc: "A woodland climb from Villagrande in Auronzo past old haybarns and through a beech wood to the meadow of Larieto, with views of Monte Tudaio, and back the same way: 5.2 km, 396 m of climb, about 2 h 45."
+    },
+    'auronzo-rivalonga': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “13 - Rivalonga”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 13 one way from the old slaughterhouse in the De Filippo quarter of Villapiccola to the junction with path 14 below Passo Sant’Antonio (3.7 km, 620 m up, 2 m down, 2:00 h, T2) and offers the same path back or path 14 as a loop; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 7.4 km with 622 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 4 h 10). Roads: no tertiary or bigger road; Via della Grotta and village lanes (residential) about 0.5 km of 7.4 km, 7%; gravel forest road about 4.3 km; mountain path 1.1 km. The line turns on path 13 at the pass and does not walk the SP532. OSM sac_scale mountain_hiking (T2) on 1.1 km (the steep path by the Salon torrent): caution line. Between 863 m and 1,483 m; the board recommends May to October. No photo of any kind found on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villapiccola (De Filippo) – Val Ostera – Ciavasadia – Passo Sant’Antonio, Auronzo di Cadore",
+      distance: 7.4,
+      elevation: 622,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 13 one way, from Villapiccola up the Val Ostera to Passo Sant’Antonio (3.7 km, 620 m up, 2:00 h), and offers the same way back or path 14. ORMA walks it there and back on the same path: 7.4 km with 622 m of climb. The time, about 4 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the old public slaughterhouse (ex macello pubblico) in the De Filippo quarter of Villapiccola (Auronzo di Cadore), the start the board publishes.",
+        "sequence": "Walk towards the grotto of Our Lady of Lourdes. There follow the gravel road beside the Rio Ostera up the Val Ostera, leave path 12a on your left and go on to the junction with path 28. Leave the easy gravel road here and climb a steep mountain path beside the Salon torrent, slippery in places, to the clearings of Ciavasadia with their old haybarns. Back on an easy gravel road, go on to the junction with path 14 and follow the signs to Passo Sant’Antonio. Come back the same way.",
+        "switches": "Towards the Lourdes grotto, then the gravel road up the Val Ostera; path 12a off to the left; at path 28 leave the road for the steep path by the Salon torrent; gravel road from Ciavasadia to the junction with path 14 and on to Passo Sant’Antonio; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 13 - Rivalonga (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812564038",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 13 in the Val Ostera above Villapiccola, on the path or of the Ciavasadia clearings): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The old public slaughterhouse in the De Filippo quarter of Villapiccola, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 13 from the De Filippo quarter of Villapiccola up the Val Ostera (past paths 12a and 28) and the steep path by the Salon torrent to Ciavasadia and the junction with path 14, then on to Passo Sant’Antonio, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.6 (OSM nodes 8794245433).",
+        elevation: "Official one way: 3.7 km, 620 m up and 2 m down, 2:00 h, T2, between 863 m (De Filippo) and 1,483 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 7.4 km, 622 m up and down; about 4 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “13 - Rivalonga” (Outdooractive tour 812564038, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km is a T2 mountain path: the steep climb beside the Salon torrent is slippery in places from the water, so wear proper shoes and come down slowly with your dog","The gravel road in the Val Ostera is used by forestry vehicles: keep your dog close if one comes","Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there"],
+      terrainType: "Gravel forest road, then steep mountain path and track",
+      shadeDescription: "Mostly shaded: spruce and beech woods along the stream; the clearings of Ciavasadia and the pass are open.",
+      terrainDescription: "A long climb up the Val Ostera, a narrow stream valley above Auronzo, first on a gravel road beside the Rio Ostera through damp spruce and beech woods, then on a steep path by the Salon torrent to the clearings of Ciavasadia with their old haybarns, where larch takes over above 1,400 m, and on to Passo Sant’Antonio.",
+      waterDescription: "The Rio Ostera and the Salon torrent run beside the path for much of the climb; the page names a ferruginous spring near the start, and no drinking fountain is mapped on the line (OSM). Carry water for you and your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the old slaughterhouse in Villapiccola: 3.7 km up to Passo Sant’Antonio as the board lists it, 7.4 km there and back with 622 m of climb, about 4 h 10 by ORMA’s estimate. From May to October; take care on the steep path by the torrent after rain.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 13 - Rivalonga (Outdooractive)", url: "https://www.outdooractive.com/it/r/812564038" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.547802, lng: 12.454238, label: "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start" },
+      desc: "A long woodland climb from Villapiccola in Auronzo up the Val Ostera beside its stream and a steep path to the haybarn clearings of Ciavasadia and Passo Sant’Antonio, and back the same way: 7.4 km, 622 m of climb, about 4 h 10."
+    },
+    'auronzo-ronce-somazea': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “14 - Ronce-Somazea”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 14 one way from the old slaughterhouse in the De Filippo quarter of Villapiccola to Passo Sant’Antonio (4.4 km, 623 m up, 5 m down, 2:10 h, T2) and suggests path 13 down as another way back; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 8.8 km with 628 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 4 h 20). Roads: no tertiary or bigger road; village lanes in De Filippo (Via della Grotta and residential) about 0.4 km of 8.8 km, 5%; forest track 5.7 km; path 2.7 km. The line turns on path 14 at the pass and does not walk the SP532. OSM sac_scale mountain_hiking (T2) on 2.7 km (the steep, slippery climb to the junction with path 14a): caution line. Between 861 m and 1,484 m; the board recommends May to October. No photo on the walk (only village street photos about 92 m off and car frames): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villapiccola (De Filippo) – Ronce – Somazea – Prà Gran – Passo Sant’Antonio, Auronzo di Cadore",
+      distance: 8.8,
+      elevation: 628,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 14 one way, from Villapiccola to Passo Sant’Antonio (4.4 km, 623 m up, 2:10 h), and suggests path 13 as another way back. ORMA walks it there and back on the same path: 8.8 km with 628 m of climb. The time, about 4 h 20, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the old public slaughterhouse (ex macello pubblico) in the De Filippo quarter of Villapiccola (Auronzo di Cadore), the start the board publishes.",
+        "sequence": "Go right into the De Filippo quarter and, keeping left, follow the asphalt lane to the start of path 14. A wide track climbs into the woods, through a tunnel of hazels, getting steeper. Past the turn for path 14b the climb is very steep and slippery in places as far as the junction with path 14a. From there stay on path 14, climbing gently through larch and spruce woods and hay meadows to Ronce and Somazea, then through the woods to the wide pasture of Prà Gran and on to Passo Sant’Antonio. Come back the same way.",
+        "switches": "Right into De Filippo and left along the lane to path 14; up the track past the turn for 14b; steeply to the junction with 14a; stay on 14 by Ronce, Somazea and Prà Gran to Passo Sant’Antonio; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 14 - Ronce-Somazea (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812573082",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 14 in the woods and meadows between Ronce and Somazea above Villapiccola): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from The old public slaughterhouse in the De Filippo quarter of Villapiccola, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 14 from the De Filippo quarter of Villapiccola past the turns for paths 14b and 14a, by Ronce, Somazea and Prà Gran to Passo Sant’Antonio, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 0.8, km 1.7 (OSM nodes 9689245371, 9582790051, 8783646571).",
+        elevation: "Official one way: 4.4 km, 623 m up and 5 m down, 2:10 h, T2, between 861 m (De Filippo) and 1,484 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 8.8 km, 628 m up and down; about 4 h 20 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “14 - Ronce-Somazea” (Outdooractive tour 812573082, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.7 km is a T2 mountain path: between the turns for paths 14b and 14a the climb is very steep and slippery in places, so wear proper shoes and come down slowly with your dog","The hay meadows at Ronce, Somazea and Prà Gran may be mown or grazed in summer: keep your dog on the path","Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there"],
+      terrainType: "Village lane and forest track, then steep mountain path and meadow path",
+      shadeDescription: "Mostly shaded: hazel, spruce, larch and beech woods; the meadows of Ronce, Somazea and Prà Gran are short open stretches.",
+      terrainDescription: "A long climb from Villapiccola above Auronzo, first gently through a tunnel of hazels in a mixed spruce and beech wood, then very steeply to the junction with path 14a. Above it the slope eases, the woods thin and larches appear, with views of Monte Tudaio and the Cridola, past the old hay meadows of Ronce and Somazea to the wide pasture of Prà Gran and Passo Sant’Antonio.",
+      waterDescription: "No drinking water is mapped on the line (OSM), and the path stays away from streams after the start. Carry plenty of water for you and your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the old slaughterhouse in Villapiccola: 4.4 km up to Passo Sant’Antonio as the board lists it, 8.8 km there and back with 628 m of climb, about 4 h 20 by ORMA’s estimate. From May to October; the steep stretch is slippery after rain.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 14 - Ronce-Somazea (Outdooractive)", url: "https://www.outdooractive.com/it/r/812573082" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.547802, lng: 12.454238, label: "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start" },
+      desc: "A long climb from Villapiccola in Auronzo through hazel and beech woods and steeply up to the old hay meadows of Ronce and Somazea and the pasture of Prà Gran below Passo Sant’Antonio, and back the same way: 8.8 km, 628 m of climb, about 4 h 20."
+    },
+    'auronzo-pre-ciaurin-malon-basso': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “21 – Pre Ciaurin-Malon Basso”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The board’s own line and figures already go to Malon Basso and back the same way (5.9 km, 396 m up and down, 2:25 h); the page says the way back is the same path and adds only an optional onward climb to the Rifugio Monte Agudo for fit walkers (not drawn). Roads: none; 8 m of asphalt at the ford, then gravel forest road all the way (OSM track 5.9 km). The first 1.1 km, to the junction with path 21a, is shared with path 21a to the Tabià da Rin, also in this batch (37% of this walk); no other ORMA walk on the line. OSM sac_scale none; the page grades it T2 for the steep forest road, so it carries a caution line. Between 967 m and 1,362 m; the board recommends May to October. No photo within 300 m (two Panoramax frames 124 m off do not open): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val da Rin – Pre Ciaurin – Malon Basso, Auronzo di Cadore",
+      distance: 5.9,
+      elevation: 396,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as the Consorzio Turistico Tre Cime Dolomiti draws it: up from Pre Ciaurin to Malon Basso and back down (5.9 km, 396 m up and down, 2:25 h).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Pre Ciaurin on the asphalt road up the Val da Rin above Auronzo, where path 21 fords the Rio da Rin, the start the board publishes. Buses stop at Rio Muri, at the mouth of the valley.",
+        "sequence": "Ford the Rio da Rin and follow the gravel road of path 21 through the woods to the junction with path 21a. Keep left on path 21 towards Malon Basso: the forest road climbs steeply through spruce and silver fir, past a pure spruce stand with a carpet of moss, then runs level through the woods to Malon Basso (1,361 m). Come back the same way.",
+        "switches": "Across the ford onto path 21; left at the junction with path 21a; up the steep forest road to Malon Basso; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 21 – Pre Ciaurin-Malon Basso (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812329743",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the forest road of path 21 from Pre Ciaurin to Malon Basso in the Val da Rin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 5.9 km there and back from the ford of the Rio da Rin at Pre Ciaurin to Malon Basso, as the Consorzio Turistico Tre Cime Dolomiti publishes it on Outdooractive (396 m up and down, 2:25 h, T2), coming back the same way; the stored line is drawn on the OSM ways along the board’s own line, out and back, 5.9 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Path 21 from the ford at Pre Ciaurin, keeping left at the junction with path 21a, up the forest road to Malon Basso, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.9 km there and back, 396 m up and down, 2:25 h, T2, between 967 m and 1,362 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “21 – Pre Ciaurin-Malon Basso” (Outdooractive tour 812329743, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it","The page grades the walk T2 for the steep forest road above the junction with path 21a: take the climb steadily and the descent slowly with your dog","The forest road is used by forestry vehicles: keep your dog close if one comes"],
+      terrainType: "Gravel forest road",
+      shadeDescription: "Mostly shaded: spruce and silver fir woods, with some beech, nearly all the way.",
+      terrainDescription: "A forest road in the quiet Val da Rin above Auronzo. After the ford it climbs, steeply at times, through mixed spruce and silver fir woods, with a few beeches higher up and a pure spruce stand carpeted with moss, then runs level through the woods to Malon Basso, with glimpses of the Marmarole and the Croda dei Toni.",
+      waterDescription: "The Rio da Rin at the start is the only water near the line; no fountain is mapped (OSM). Carry water for you and your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the ford at Pre Ciaurin in the Val da Rin: 5.9 km there and back with 396 m of climb, 2 h 25 as the board lists it. From May to October; fit walkers can go on from Malon Basso to the Rifugio Monte Agudo on CAI path 271.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 21 – Pre Ciaurin-Malon Basso (Outdooractive)", url: "https://www.outdooractive.com/it/r/812329743" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.556556, lng: 12.38851, label: "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start" },
+      desc: "A shady forest road in the Val da Rin above Auronzo, from the ford at Pre Ciaurin up through spruce and fir woods to Malon Basso, with glimpses of the Marmarole, and back the same way: 5.9 km, 396 m of climb, 2 h 25."
+    },
+    'auronzo-tabia-da-rin': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “21a - Tabià da Rin”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 21a one way from the ford at Pre Ciaurin to the ford at Piaza del gobo (2.8 km, 171 m up, 35 m down, 1:00 h, T1) and offers the same path back or the asphalt valley road; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 5.6 km with 206 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 1 h 55). Roads: none; gravel forest road 4.2 km, path 1.2 km. The first 1.1 km (to the junction of paths 21 and 21a) is shared with path 21 to Malon Basso, also in this batch (about 40% of this walk). OSM sac_scale mountain_hiking (T2) on the 1.2 km path past the haybarns: caution line. Between 967 m and 1,135 m; the board recommends May to October. No photo on the walk (two Panoramax frames 124 m off do not open): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val da Rin – Pre Ciaurin – Rin dei Prade – Tabià da Rin – Piaza del gobo, Auronzo di Cadore",
+      distance: 5.6,
+      elevation: 206,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 21a one way, from the ford at Pre Ciaurin to the ford at Piaza del gobo (2.8 km, 171 m up, 35 m down, 1:00 h), and offers the same way back. ORMA walks it there and back on the same path: 5.6 km with 206 m of climb. The time, about 1 h 55, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Pre Ciaurin on the asphalt road up the Val da Rin above Auronzo, where path 21 fords the Rio da Rin, the start the board publishes. Buses stop at Rio Muri, at the mouth of the valley.",
+        "sequence": "Ford the Rio da Rin and follow path 21 to the junction with path 21a. Leave path 21, which climbs to Malon Basso, and go straight on along path 21a, level through the woods beside a pure spruce stand, to the meadows of Rin dei Prade. There the wide gravel road becomes a narrow path through spruce, fir and beech woods to the haybarns of the Tabià da Rin, with a fine view of the Marmarole. Across the meadows, path 21a joins the gravel road down from the Val de Poorse, which soon reaches the ford and picnic area at Piaza del gobo. Come back the same way.",
+        "switches": "Across the ford onto path 21; straight on along path 21a at the junction; the path from Rin dei Prade to the Tabià da Rin; the gravel road down to Piaza del gobo; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 21a - Tabià da Rin (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812630341",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 21a at the Tabià da Rin haybarns or of their view to the Marmarole): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 21 from the ford at Pre Ciaurin to the junction with path 21a, then path 21a by Rin dei Prade and the Tabià da Rin to the ford at Piaza del gobo, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.3, km 2.4, km 2.7 (OSM nodes 9863841213, 9863841216, 9853256706).",
+        elevation: "Official one way: 2.8 km, 171 m up and 35 m down, 1:00 h, T1, between 967 m and 1,135 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 5.6 km, 206 m up and down; about 1 h 55 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “21a - Tabià da Rin” (Outdooractive tour 812630341, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it","About 1.2 km past the haybarns is a narrow T2 path: wear proper shoes and keep your dog close","The Tabià da Rin are private haybarns on mown meadows: keep your dog on the path"],
+      terrainType: "Gravel forest road, then narrow woodland path",
+      shadeDescription: "Mostly shaded: spruce, fir and beech woods; the meadows of Rin dei Prade and the Tabià da Rin are open.",
+      terrainDescription: "An easy, almost level walk in the Val da Rin above Auronzo. A forest road leads through mixed spruce and silver fir woods beside a pure spruce stand carpeted with moss to the meadows of Rin dei Prade, then a narrow path runs through woods full of willow gentian, monkshood, raspberries and bellflowers to the old haybarns of the Tabià da Rin, facing the Marmarole, and down to a picnic area by the stream.",
+      waterDescription: "The Rio da Rin is at both fords and the picnic area at Piaza del gobo; no drinking fountain is mapped (OSM). Bring water for your dog on the forest road.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the ford at Pre Ciaurin in the Val da Rin: 2.8 km to the picnic area at Piaza del gobo as the board lists it, 5.6 km there and back with 206 m of climb, about 1 h 55 by ORMA’s estimate. From May to October; the picnic area by the stream is the halfway stop.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 21a - Tabià da Rin (Outdooractive)", url: "https://www.outdooractive.com/it/r/812630341" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.556556, lng: 12.38851, label: "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start" },
+      desc: "An easy woodland walk in the Val da Rin above Auronzo, from the ford at Pre Ciaurin past the meadows of Rin dei Prade to the old haybarns of the Tabià da Rin, facing the Marmarole, and the picnic area at Piaza del gobo, and back the same way: 5.6 km, 206 m of climb, about 1 h 55."
+    },
+    'auronzo-stabin': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “26a - Stabin”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The board’s own line and figures already go to Stabin and back the same way (5.2 km, 284 m up and down, 1:45 h; “Per il ritorno è necessario seguire lo stesso percorso dell’andata”). Roads: none; the start is about 20 m from the SR48 at Somprade, not walked. The old road up to Stabin is closed to traffic and mapped in OSM as a forest track: 2.3 km of it is asphalt (OSM track, grade 1), 2.8 km gravel; no lanes. OSM sac_scale none; T1. Between 1,007 m and 1,290 m; the board recommends May to October. No photo on the walk (only car and dashcam frames on the SR48 at the start): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Somprade – Pian de le Breute – Cantier Maria – Stabin, Auronzo di Cadore",
+      distance: 5.2,
+      elevation: 284,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as the Consorzio Turistico Tre Cime Dolomiti draws it: up from Somprade to Stabin and back down (5.2 km, 284 m up and down, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Somprade on the SR48 west of Auronzo, where the gravel road to Stabin leaves the main road, the start the board publishes.",
+        "sequence": "Follow the gravel road, which soon joins the old asphalt road up to Stabin. It climbs in a series of hairpins through mixed spruce, silver fir and beech woods, past memorial crosses, to Pian de le Breute and then Cantier Maria. There keep left on a road, partly gravel and partly asphalt, that runs almost level past private mountain huts and soon reaches Stabin, with its fenced reservoir below the Croda alta di Somprade. Come back the same way.",
+        "switches": "The gravel road from Somprade onto the old asphalt road; up the hairpins to Pian de le Breute and Cantier Maria; left on the level road past the huts to Stabin; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 26a - Stabin (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812748617",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the old forest road from Somprade to Stabin, or of the view from Stabin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 5.2 km there and back from Somprade to Stabin, as the Consorzio Turistico Tre Cime Dolomiti publishes it on Outdooractive (284 m up and down, 1:45 h, T1), coming back the same way; the stored line is drawn on the OSM ways along the board’s own line, out and back, 5.1 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Path 26a: from Somprade up the old forest road by Pian de le Breute and Cantier Maria, then left on the level road to Stabin, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.2 km there and back, 284 m up and down, 1:45 h, T1, between 1,007 m and 1,290 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “26a - Stabin” (Outdooractive tour 812748617, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start is beside the SR48 at Somprade: keep your dog on a short lead until you are on the forest road","The reservoir at Stabin is fenced concrete: keep your dog away from the fence and out of the water","The old road is used by owners of the huts and forestry vehicles: keep your dog close if one comes"],
+      terrainType: "Old forest road, part asphalt and part gravel",
+      shadeDescription: "Shaded almost all the way, in spruce, fir and beech woods; the clearing at the reservoir is open.",
+      terrainDescription: "An easy climb on an old forest road above Somprade, an area long tied to the people of Auronzo for spring grazing and timber, and still worked for wood. Hairpins climb through mixed woods past memorial crosses, then a level road leads past mountain huts to Stabin, whose fenced reservoir faces the Croda alta di Somprade, with views of the Croda dei Toni and the Popera group.",
+      waterDescription: "No drinking water is mapped on the line (OSM); the reservoir is fenced. Carry water for you and your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Somprade on the SR48: 5.2 km there and back with 284 m of climb, 1 h 45 as the board lists it. From May to October; the slope gets sun even on cold days, so it is pleasant early and late in the season.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 26a - Stabin (Outdooractive)", url: "https://www.outdooractive.com/it/r/812748617" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.555715, lng: 12.338757, label: "Somprade, at the foot of the forest road to Stabin, the published start" },
+      desc: "An easy old forest road from Somprade above Auronzo up through mixed woods to the Stabin reservoir below the Croda alta di Somprade, with views of the Croda dei Toni, and back the same way: 5.2 km, 284 m of climb, 1 h 45."
+    },
+    'auronzo-pospiza': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “7a - Pospiza”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 7a one way from Ambata to Pospiza (1 km, 28 m up, 27 m down, 0:20 h, T1) and suggests going on by path 7b to the Regina Pacis shrine; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 2 km with 55 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 35 min). The page warns that a large landslide has closed paths 7 and CAI 123 towards Ambata from the Regina Pacis shrine; that is beyond Pospiza and off this walk, which uses only a few metres of CAI 123 at Ambata. Roads: none; grassy track 1.3 km and path 0.6 km. OSM sac_scale mountain_hiking (T2) on about 0.6 km of the 1.9 km drawn (the narrow path at the Pospiza end), T1 on the page: caution line. Between 888 m and 916 m; the board recommends May to October. No photo on the walk (the best, a Commons photo of the CAI 123 track, is 214 m past the line): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Reane (Ambata) – Pospiza, Auronzo di Cadore",
+      distance: 2,
+      elevation: 55,
+      hours: '0.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 7a one way, from Ambata to Pospiza (1 km, 28 m up, 27 m down, 0:20 h). ORMA walks it there and back on the same path: 2 km with 55 m of climb. The time, about 35 minutes, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "In Reane (Auronzo di Cadore), walk to the end of Via Ambata, where the path starts, the start the board publishes.",
+        "sequence": "Follow CAI path 123 (towards the Bivacco Gera) for a few metres, then turn left onto path 7a. It runs almost level along the edge of the wood, first among hazels and then beside mixed spruce and Scots pine, to Pospiza. Come back the same way.",
+        "switches": "A few metres on CAI path 123 from the end of Via Ambata; left onto path 7a along the edge of the wood to Pospiza; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 7a - Pospiza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812535810",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 7a between Ambata and Pospiza above Reane, on the path or of its view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from The start of the path at the end of Via Ambata in Reane, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "A few metres of CAI path 123 from Ambata, then path 7a to Pospiza, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1 km, 28 m up and 27 m down, 0:20 h, T1, between 888 m and 916 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 2 km, 55 m up and down; about 35 minutes measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “7a - Pospiza” (Outdooractive tour 812535810, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board warns that a landslide has closed paths 7 and CAI 123 between the Regina Pacis shrine and Ambata: do not go on beyond Pospiza towards the shrine, and come back the way you came","Via Ambata to the start is a village street: keep your dog on a short lead there","OSM marks about 0.6 km of the narrow path near Pospiza as a T2 mountain path: wear proper shoes and keep your dog close"],
+      terrainType: "Grassy track and narrow woodland-edge path",
+      shadeDescription: "Partly shaded: the path runs along the edge of the wood, among hazels and beside spruce and Scots pine, with open views.",
+      terrainDescription: "An easy, almost level path for everyone, linking Ambata and Pospiza above Reane. It starts among hazels and runs along the edge of a mixed spruce and Scots pine wood, with views over Pause, Monte Tudaio, the Tre Cime di Lavaredo and Monte Agudo.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Reane has fountains and cafés. Bring water for your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the end of Via Ambata in Reane: 1 km to Pospiza as the board lists it, 2 km there and back with hardly any climb, about 35 minutes by ORMA’s estimate. From May to October; a gentle walk for an older dog or a short evening outing.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 7a - Pospiza (Outdooractive)", url: "https://www.outdooractive.com/it/r/812535810" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.562293, lng: 12.421327, label: "The start of the path at the end of Via Ambata in Reane, the published start" },
+      desc: "A short, almost level path above Reane in Auronzo, from Ambata along the edge of the wood to Pospiza, with views of Monte Tudaio and the Tre Cime di Lavaredo, and back the same way: 2 km, 55 m of climb, about 35 minutes."
+    },
+    'auronzo-bersaglio': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “8 - Bersaglio”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives path 8 one way from the Pais quarter of Villagrande to the fork for Foleto and Reane (2.2 km, 130 m up, 154 m down, 0:50 h, T1) and offers the same path back, path 8b or the Auronzo–Misurina cycle path; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 4.4 km with 284 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 2 h 15). Roads: none; the first stretch is the asphalt forest track of CAI 125 (OSM track), shared with path 10 to Piates (also in this batch; 29% of that walk), then path; no other ORMA walk on the line. OSM sac_scale none; T1. Between 893 m and 1,048 m; the board recommends May to October. No photo on the walk (the nearest is a hotel-balcony view 231 m off): built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villagrande (Pais) – Bersaglio – Foleto/Reane fork, Auronzo di Cadore",
+      distance: 4.4,
+      elevation: 284,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes path 8 one way, from the Pais quarter of Villagrande to the fork for Foleto and Reane (2.2 km, 130 m up, 154 m down, 0:50 h), and offers the same way back among others. ORMA walks it there and back on the same path: 4.4 km with 284 m of climb. The time, about 2 h 15, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the end of Via Aiarnola in the Pais quarter of Villagrande (Auronzo di Cadore), the start the board publishes.",
+        "sequence": "Take the asphalt road that climbs towards Monte Aiarnola (CAI path 125). After a steep climb, turn left onto path 8. It soon crosses a bridge and reaches the junction with path 8a; stay on path 8, through spruce and Scots pine woods with open views of the Marmarole, Monte Agudo and the Tre Cime, and after a steep descent you reach a fork (left to Foleto, right to Reane). Turn round there and come back the same way.",
+        "switches": "The CAI 125 road up from Via Aiarnola; left onto path 8; over the bridge and straight on at the junction with path 8a; steeply down to the fork for Foleto and Reane; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 8 - Bersaglio (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812112072",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 8 to the Bersaglio above Villagrande, on the path or of its view to the Dolomites): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from The end of Via Aiarnola in the Pais quarter of Villagrande, as the Consorzio Turistico Tre Cime Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "CAI path 125 from the end of Via Aiarnola, then path 8 over the bridge and past the junction with path 8a down to the fork for Foleto and Reane, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 130 m up and 154 m down, 0:50 h, T1, between 893 m and 1,048 m (Consorzio Turistico Tre Cime Dolomiti, Outdooractive). There and back on the same path: 4.4 km, 284 m up and down; about 2 h 15 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “8 - Bersaglio” (Outdooractive tour 812112072, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The CAI 125 road at the start and the descent to the fork are steep: take them slowly with an older dog, and carefully on the way back","The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there"],
+      terrainType: "Asphalt forest road, then woodland path",
+      shadeDescription: "Mostly shaded: spruce and Scots pine woods, with a few open stretches and views.",
+      terrainDescription: "A walk on the lower slopes of Monte Aiarnola above Auronzo that alternates woodland with open views of the Marmarole, Monte Agudo and the Tre Cime di Lavaredo. The wood is spruce, long favoured for its timber, and Scots pine, a pioneer tree with orange bark that grows even on poor, rocky soil.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Villagrande has fountains and cafés at the start. Bring water for your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the end of Via Aiarnola in Villagrande: 2.2 km to the fork above Reane as the board lists it, 4.4 km there and back with 284 m of climb, about 2 h 15 by ORMA’s estimate. From May to October.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 8 - Bersaglio (Outdooractive)", url: "https://www.outdooractive.com/it/r/812112072" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.555393, lng: 12.434812, label: "The end of Via Aiarnola in the Pais quarter of Villagrande, the published start" },
+      desc: "A forest path above Auronzo from the Pais quarter of Villagrande past the Bersaglio, with open views of the Marmarole and the Tre Cime di Lavaredo, to the fork above Reane, and back the same way: 4.4 km, 284 m of climb, about 2 h 15."
+    },
+    'brixen-tschiffernaun': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Gitschberg Jochtal tourist board on Outdooractive: “Escursione alla malga Tschiffernaun”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Mühlbach / Rio di Pusteria (Verordnung GR Nr. 4, 01.03.2010, Art. 4 and 8: lead of at most 1.5 m on all public land, muzzle carried; no dogs on meadows in the growing season). Protected areas (Province of Bolzano WFS): no park, Natura 2000 site, biotope or natural monument; about 1% of the line touches the Fane landscape-protection zone (Landschaftsschutzgebiet), which has no dog rule. The page gives the walk one way from the Fane Alm car park to the Tschiffernaun Alm (2.7 km, 504 m up, 1:35 h, Media) and says the return is on the same path; ORMA walks it there and back (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 5.4 km with 504 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 3 h 10). Roads: about 100 m of asphalt service road at the car park, no public road; track 1.8 km and path 3.5 km (mostly over grass). OSM sac_scale mountain_hiking (T2) on about 0.56 km of the 5.4 km drawn, untagged elsewhere: caution line. No overlap with any ORMA walk (the Brixner Hütte walk from the Fane Alm goes up the valley the other way). Between 1,712 m and 2,213 m; the board recommends June to October. No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fane Alm car park – Stin Alm – Tschiffernaun Alm, Vals (Mühlbach / Rio di Pusteria)",
+      distance: 5.4,
+      elevation: 504,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Gitschberg Jochtal tourist board publishes the walk one way, from the Fane Alm car park to the Tschiffernaun Alm (2.7 km, 504 m up, 1:35 h), and says the return is on the same path. ORMA walks it there and back: 5.4 km with 504 m of climb. The time, about 3 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the paid Fane Alm car park at the head of the Valser Tal above Vals (Mühlbach), the start the board publishes; when it is full, a shuttle runs from the Berg am Boden car park lower down.",
+        "sequence": "Follow the forest road towards the Fane Alm. There turn right onto the alpine road and follow path 15A to the Tschiffernaun Alm. The path first climbs through dense wood; from the Stin Alm it opens onto wide alpine pastures with views of the surrounding peaks. The Tschiffernaun Alm is the end of the walk. Come back the same way to the Fane Alm car park.",
+        "switches": "The forest road from the car park towards the Fane Alm; right onto the alpine road and path 15A; through the wood to the Stin Alm and across the pastures to the Tschiffernaun Alm; back the same way.",
+        "sources": [
+          {
+            "label": "Gitschberg Jochtal tourist board, Escursione alla malga Tschiffernaun (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/802415365",
+            "authority": "Tourismusverein Gitschberg Jochtal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 15A between the Stin Alm and the Tschiffernaun Alm above the Fane Alm, on the path or of the pastures): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The Fane Alm car park above Vals, as the Gitschberg Jochtal tourist board on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The forest road from the Fane Alm car park towards the Fane Alm, then path 15A by the Stin Alm to the Tschiffernaun Alm, as the Gitschberg Jochtal tourist board describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 504 m up and 0 m down, 1:35 h, Media, between 1,712 m and 2,213 m (Gitschberg Jochtal tourist board, Outdooractive). There and back on the same path: 5.4 km, 504 m up and down; about 3 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Gitschberg Jochtal tourist board, “Escursione alla malga Tschiffernaun” (Outdooractive tour 802415365, with figures, directions and line)",
+          "Gemeinde Mühlbach / Comune di Rio di Pusteria, Verordnung über die Haltung von Hunden (Gemeinderat Nr. 4, 01.03.2010), Art. 4 and 8: a lead of at most 1.5 m on all public land, in the village and outside it, and a muzzle carried; no dogs on meadows in the growing season or on playgrounds",
+          "Province of Bolzano, landscape plan layers (WFS, 10 December 2026): no park, Natura 2000 site, biotope or natural monument on the line; it touches the Fane landscape-protection zone (about 1%), which has no dog rule",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cattle graze the pastures around the Stin and Tschiffernaun Alms in summer: keep your dog on a short lead near the herds and go round them calmly","The forest road from the car park to the Fane Alm is busy with walkers and farm vehicles in summer: keep your dog close there","OSM marks about 0.6 km of the path towards the Tschiffernaun Alm as a T2 mountain path: wear proper shoes and keep your dog close"],
+      terrainType: "Forest road, then mountain path over alpine pastures",
+      shadeDescription: "Mostly open: a short stretch of wood above the Fane Alm, then open alpine pastures from the Stin Alm.",
+      terrainDescription: "A climb from the Fane Alm, the old hamlet of alpine huts at the head of the Valser Tal, to the Tschiffernaun Alm. Path 15A first climbs through dense wood; beyond the Stin Alm it crosses wide alpine pastures with open views of the surrounding peaks.",
+      waterDescription: "Streams cross the pastures, but bring water for your dog; the huts at the Fane Alm and the Tschiffernaun Alm serve drinks in season.",
+      dogNotes: "Mühlbach requires a lead of at most 1.5 m on all public land, in the village and outside it, and a muzzle carried; no dogs on meadows in the growing season or on playgrounds.",
+      tips: "Park at the Fane Alm car park above Vals (paid; a shuttle from Berg am Boden when it is full): 2.7 km up to the Tschiffernaun Alm as the board lists it, 5.4 km there and back with 504 m of climb, about 3 h 10 by ORMA’s estimate. From June to October; check the hut’s opening times before you go.",
+      sourceLinks: [
+        { label: "Gitschberg Jochtal tourist board, Escursione alla malga Tschiffernaun (Outdooractive)", url: "https://www.outdooractive.com/it/r/802415365" },
+        { label: "Mühlbach, dog regulation", url: "https://www.gemeinde.muehlbach.bz.it/de/Verwaltung/Dokumente/Verordnung_-_Haltung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.880059, lng: 11.621338, label: "The Fane Alm car park above Vals, the published start" },
+      desc: "A mountain walk from the Fane Alm car park above Vals through the wood and across alpine pastures to the Tschiffernaun Alm, with views of the surrounding peaks, and back the same way: 5.4 km, 504 m of climb, about 3 h 10."
+    },
+    'brixen-pertinger': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Gitschberg Jochtal tourist board on Outdooractive: “Sasso del Diavolo e malga Pertinger a Terento”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Terenten / Terento (Verordnung GR Nr. 8/R/2008, Art. 3 and 5, and the lead notice of 26 Feb 2026: lead on busy paths, car parks, meadows and woods; no dogs on farmland). Protected areas (Province of Bolzano WFS): no park, Natura 2000 site, biotope, natural monument or landscape-protection zone on the line. The page gives the walk one way from the Schneeberg car park to the Pertinger Alm (2.6 km, 281 m up, 1:01 h, Facile) and says the return is on the same path; ORMA walks it there and back (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 5.2 km with 281 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 2 h 10). Roads: about 180 m of Via Schneeberg (OSM unclassified) at the car park, no tertiary or bigger road; forest track 4.2 km and path 0.7 km. OSM sac_scale none; Facile on the page. No overlap with any ORMA walk. Between 1,584 m and 1,865 m; the board lists every month, so the season comes from the snow estimate. Shade estimated from the page (the route runs through the wood; OSM forest data incomplete here). No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schneeberg car park – Devil’s Stone – Pertinger Alm, Terenten / Terento",
+      distance: 5.2,
+      elevation: 281,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Gitschberg Jochtal tourist board publishes the walk one way, from the Schneeberg car park to the Pertinger Alm (2.6 km, 281 m up, 1:01 h), and says the return is on the same path. ORMA walks it there and back: 5.2 km with 281 m of climb. The time, about 2 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Schneeberg car park above Terenten (Terento), the start the board publishes: from Terenten follow the road on and turn off towards Schneeberg.",
+        "sequence": "Follow the forest road of path 5 towards the Pertinger Alm. About halfway, a path branches off to the left through the wood to the Devil’s Stone. Go on through the wood to the Pertinger Alm, open to visitors, with a wide view over the Pustertal. Come back the same way to the Schneeberg car park.",
+        "switches": "Path 5 on the forest road from the Schneeberg car park; left halfway onto the woodland path past the Devil’s Stone; on through the wood to the Pertinger Alm; back the same way.",
+        "sources": [
+          {
+            "label": "Gitschberg Jochtal tourist board, Sasso del Diavolo e malga Pertinger a Terento (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/56213705",
+            "authority": "Tourismusverein Gitschberg Jochtal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Devil’s Stone in the wood above Terenten, or of path 5 to the Pertinger Alm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The Schneeberg car park above Terenten, as the Gitschberg Jochtal tourist board on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 5 from the Schneeberg car park, with the woodland path past the Devil’s Stone, to the Pertinger Alm, as the Gitschberg Jochtal tourist board describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.2, km 2.5 (OSM nodes 2992082333, 2992085233).",
+        elevation: "Official one way: 2.6 km, 281 m up and 0 m down, 1:01 h, Facile, between 1,584 m and 1,865 m (Gitschberg Jochtal tourist board, Outdooractive). There and back on the same path: 5.2 km, 281 m up and down; about 2 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Gitschberg Jochtal tourist board, “Sasso del Diavolo e malga Pertinger a Terento” (Outdooractive tour 56213705, with figures, directions and line)",
+          "Gemeinde Terenten, Verordnung über die Haltung von Hunden und anderen Tieren (Gemeinderat Nr. 8/R/2008), Art. 3 and 5, and the council’s lead notice of 26 Feb 2026: no dogs roaming free, a lead on busy paths and car parks and, since the 2026 notice, on meadows and in woods too; no dogs on farmland",
+          "Province of Bolzano, landscape plan layers (WFS, 10 December 2026): no park, Natura 2000 site, biotope, natural monument or landscape-protection zone on the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Terenten asks for dogs on a lead on meadows and in woods as well as on busy paths, and allows no dogs on farmland: keep your dog on the lead the whole way","The forest road of path 5 is shared with farm vehicles going up to the Alm: keep your dog close there"],
+      terrainType: "Forest road and woodland path",
+      shadeDescription: "Mostly shaded: the forest road and the path past the Devil’s Stone run through the wood; the Pertinger Alm at the top is open.",
+      terrainDescription: "An easy walk in the wood above Terenten that combines nature, tradition and a hut. Halfway up, a path through the trees leads to the Devil’s Stone: the legend says the devil, furious with the farmers of Mühlwald, meant to roll it down from the Mutenock into the valley, but had to drop it and vanish when dawn came and the prayer bell rang. The Pertinger Alm at the top has a wide view over the Pustertal.",
+      waterDescription: "No water is described on the route; bring water for your dog. The Pertinger Alm serves food and drink when it is open (check its opening times).",
+      dogNotes: "Terenten does not allow dogs to roam free and, since its notice of 26 February 2026, asks for a lead on meadows and in woods as well as on busy paths and car parks; no dogs on farmland.",
+      tips: "Start at the Schneeberg car park above Terenten: 2.6 km to the Pertinger Alm as the board lists it, 5.2 km there and back with 281 m of climb, about 2 h 10 by ORMA’s estimate. Check the hut’s opening times before you go.",
+      sourceLinks: [
+        { label: "Gitschberg Jochtal tourist board, Sasso del Diavolo e malga Pertinger a Terento (Outdooractive)", url: "https://www.outdooractive.com/it/r/56213705" },
+        { label: "Terenten, dog regulation", url: "https://www.gemeinde.terenten.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden_und_anderen_Tieren" },
+        { label: "Terenten, lead notice (26 Feb 2026)", url: "https://www.gemeinde.terenten.bz.it/de/Neuigkeiten/News/Aufruf_zur_Einhaltung_der_Leinenpflicht" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.835005, lng: 11.807481, label: "The Schneeberg car park above Terenten, the published start" },
+      desc: "An easy walk in the wood above Terenten past the Devil’s Stone to the Pertinger Alm, with a wide view over the Pustertal, and back the same way: 5.2 km, 281 m of climb, about 2 h 10."
+    },
+    'auronzo-costa-davante': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Consorzio Turistico Tre Cime Dolomiti on Outdooractive: “5 - Costa Davante”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Auronzo di Cadore (no dog rule found online: national rule). Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule. The page gives the walk from the Ponte Malon to Malon Basso and back as 5 km, 502 m up and down, 2:30 h, T2, and offers the same path back or CAI 271 down to the Ponte Malon; its line goes up and back on the same path, and ORMA walks it so (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path), on the board’s own figures. Roads: about 115 m of Via Navarre (OSM residential) to the Ponte Malon; track 2.8 km (the last part is the gravel road up the ski runs to Malon Basso) and path 2 km. OSM sac_scale mountain_hiking (T2) on the 2 km of path 5, T2 on the page: caution line. Between 844 m and 1,346 m; the board recommends May to October. Malon Basso is also the end of path 21 from Pre Ciaurin (in this batch), but the two lines share no path. No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte Malon – Costa Davante – Malon Basso, Auronzo di Cadore",
+      distance: 5,
+      elevation: 502,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes the walk from the Ponte Malon to Malon Basso and back on the same path: 5 km with 502 m up and down, 2:30 h, its own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Park in the large car park beside the SR48 (towards Misurina) at the foot of Monte Agudo in Auronzo, walk along Via Navarre to the Ponte Malon over the Ansiei, the start the board publishes; the Dolomiti Bus stops at the car park.",
+        "sequence": "From the Ponte Malon take CAI path 271 towards Monte Agudo. Just past an old haybarn, with a fine view of the Tre Cime and the Croda dei Toni, turn left onto path 5. It climbs steeply through spruce and Scots pine, then fir and beech, to about 1,200 m, where it levels out and widens through the wood until it rejoins CAI path 271. Follow the gravel road up the ski runs to Malon Basso. Come back the same way.",
+        "switches": "CAI path 271 from the Ponte Malon; left onto path 5 just past the old haybarn; steeply up to about 1,200 m and level through the wood back to CAI 271; the gravel road up to Malon Basso; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Tre Cime Dolomiti, 5 - Costa Davante (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812911161",
+            "authority": "Consorzio Turistico Tre Cime Dolomiti",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 5 on the Costa Davante or of the view from the old haybarn on CAI 271 above the Ponte Malon): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 5 km there and back from the Ponte Malon to Malon Basso by path 5 on the Costa Davante, as the Consorzio Turistico Tre Cime Dolomiti publishes it on Outdooractive (502 m up and down, 2:30 h, T2), coming back the same way; the stored line is drawn on the OSM ways along the board’s own line, out and back, 5 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "CAI path 271 from the Ponte Malon, path 5 by the Costa Davante and CAI 271 again to Malon Basso, as the Consorzio Turistico Tre Cime Dolomiti describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5 km, 502 m up and 502 m down, 2:30 h, T2, between 844 m and 1,346 m (Malon Basso), up and back on the same path (Consorzio Turistico Tre Cime Dolomiti, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Tre Cime Dolomiti, “5 - Costa Davante” (Outdooractive tour 812911161, with figures, directions and line)",
+          "No dog rule found online for the Comune di Auronzo di Cadore (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Natura 2000 not checked (EEA service down on 10 December 2026); in the Veneto Alps any site’s conservation measures (DGR 786/2016 Allegato A, Art. 99) only restate the national dog rule",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Path 5 is a narrow T2 path that climbs steeply to about 1,200 m: wear proper shoes, keep your dog close, and take the way down carefully","Via Navarre to the Ponte Malon is a town street: keep your dog on a short lead there"],
+      terrainType: "Steep woodland path and gravel road",
+      shadeDescription: "Partly shaded: path 5 climbs through spruce, Scots pine, fir and beech; the gravel road up the ski runs to Malon Basso is open.",
+      terrainDescription: "A steep climb through a changing forest above Auronzo. From the old haybarn on CAI 271, with its view of the Tre Cime and the Croda dei Toni, the narrow path 5 climbs through spruce and Scots pine; higher up the pine gives way to fir and beech, with small groups of larch in the clearings. Above 1,200 m it levels out through spruce and fir, and a gravel road leads up the ski runs to the meadow of Malon Basso.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Auronzo has fountains and cafés by the start. Bring water for your dog.",
+      dogNotes: "Auronzo has no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Park at the car park beside the SR48 at the foot of Monte Agudo and walk to the Ponte Malon: 5 km there and back to Malon Basso with 502 m of climb, 2 h 30 as the board lists it. From May to October; fit legs can go on along CAI 271 to Monte Agudo, as the board suggests.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Tre Cime Dolomiti, 5 - Costa Davante (Outdooractive)", url: "https://www.outdooractive.com/it/r/812911161" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.552074, lng: 12.430809, label: "The Ponte Malon over the Ansiei in Auronzo, the published start" },
+      desc: "A steep woodland climb from the Ponte Malon in Auronzo by path 5 on the Costa Davante to the meadow of Malon Basso, with views of the Tre Cime, and back the same way: 5 km, 502 m of climb, 2 h 30."
+    },
+    'ahrntal-raschtl-waterfall': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Sand in Taufers tourist board on Outdooractive: “Escursione alla cascata di Raschtl”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Mühlwald / Selva dei Molini (no dog regulation found online: national rule). Protected areas (Province of Bolzano WFS): no park, Natura 2000 site, biotope, natural monument or landscape-protection zone on the line. The page gives the walk one way from the Lago di Selva dei Molini to the Raschtl waterfall (5.4 km, 239 m up, 2 m down, 1:39 h, Facile) with no return; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 10.8 km with 241 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 3 h 30). Roads: about 220 m of OSM service way, no public road; forest and farm tracks 9.9 km (about 0.9 km of them asphalt) and path 0.7 km. OSM sac_scale hiking (T1) on 1.5 km, untagged elsewhere. No overlap with any ORMA walk. Between 1,140 m and 1,379 m; the board recommends May to October. Shade estimated from the page (valley floor, forest road and woodland path; OSM forest data incomplete here). No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Selva dei Molini (Meggima) – Goschta Säge – Raschtl waterfall, Mühlwald / Selva dei Molini",
+      distance: 10.8,
+      elevation: 241,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Sand in Taufers tourist board publishes the walk one way, from the Lago di Selva dei Molini to the Raschtl waterfall (5.4 km, 239 m up, 2 m down, 1:39 h), with no return given. ORMA walks it there and back on the same path: 10.8 km with 241 m of climb. The time, about 3 h 30, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lago di Selva dei Molini (Meggima), just before the village of Mühlwald / Selva dei Molini, 9 km up the side valley from Mühlen in Taufers; park by the road at the lake. Bus 451 from Sand in Taufers stops at the lake (about 15 minutes).",
+        "sequence": "From the lake walk into the valley towards the Goschta Säge (an old sawmill). From there follow the yellow signs “R-Raschtl-Wasserfälle”. Shortly after, turn left onto a forest road and follow it until a sign on the right leads onto a narrow, gently climbing path through the wood. From there it is not far to the Raschtl waterfall. Come back the same way.",
+        "switches": "Into the valley from the lake towards the Goschta Säge; the yellow signs “R-Raschtl-Wasserfälle”; left onto the forest road; right onto the narrow woodland path to the falls; back the same way.",
+        "sources": [
+          {
+            "label": "Sand in Taufers tourist board, Escursione alla cascata di Raschtl (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/811381172",
+            "authority": "Tourismusverein Sand in Taufers",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the Raschtl waterfall or of the forest path to it above Mühlwald): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from The Lago di Selva dei Molini (Meggima), as the Sand in Taufers tourist board on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lago di Selva dei Molini into the valley towards the Goschta Säge, then the yellow signs “R-Raschtl-Wasserfälle” on a forest road and a narrow woodland path to the Raschtl waterfall, as the Sand in Taufers tourist board describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.4 (OSM nodes 7919277599).",
+        elevation: "Official one way: 5.4 km, 239 m up and 2 m down, 1:39 h, Facile, between 1,140 m and 1,379 m (Sand in Taufers tourist board, Outdooractive). There and back on the same path: 10.8 km, 241 m up and down; about 3 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Sand in Taufers tourist board, “Escursione alla cascata di Raschtl” (Outdooractive tour 811381172, with figures, directions and line)",
+          "Gemeinde Mühlwald / Comune di Selva dei Molini: no dog regulation of its own found online (the commune’s site lists none), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano, landscape plan layers (WFS, 10 December 2026): no park, Natura 2000 site, biotope, natural monument or landscape-protection zone on the line",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on the lead at the waterfall: the rocks are wet and slippery and the water below the falls is fast","The forest road is used by forestry vehicles: keep your dog close there"],
+      terrainType: "Valley path, forest road and narrow woodland path",
+      shadeDescription: "Half in shade: the valley floor near the lake is open, the forest road and the path to the falls run through the wood, and the spray of the waterfall cools the air.",
+      terrainDescription: "An easy walk in the quiet Mühlwald valley, a side valley of the Tauferer Ahrntal. From the little lake below the village it follows the valley floor and a forest road into the wood, then a narrow path climbs gently to the Raschtl waterfall, hidden in the forest, where the water falls over several rock steps and raises a fine spray that glitters on sunny days and cools the air.",
+      waterDescription: "The lake and the streams of the valley are close to the path, and the waterfall is at the turning point; there is a drinking fountain at the playground in Mühlwald village. Keep your dog out of the fast water below the falls.",
+      dogNotes: "Mühlwald has no dog regulation of its own online, so the national rule applies: a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Start at the Lago di Selva dei Molini: 5.4 km to the Raschtl waterfall as the board lists it, 10.8 km there and back with 241 m of climb, about 3 h 30 by ORMA’s estimate. From May to October; best on a sunny day, when the spray of the falls glitters.",
+      sourceLinks: [
+        { label: "Sand in Taufers tourist board, Escursione alla cascata di Raschtl (Outdooractive)", url: "https://www.outdooractive.com/it/r/811381172" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.891454, lng: 11.870886, label: "The Lago di Selva dei Molini (Meggima), the published start" },
+      desc: "An easy walk from the Lago di Selva dei Molini into the Mühlwald valley and up through the wood to the Raschtl waterfall, falling over rock steps in the forest, and back the same way: 10.8 km, 241 m of climb, about 3 h 30."
+    },
+    'eggental-malga-laab-loop': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione alla malga Laab e alla malga Monte San Pietro”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Deutschnofen / Nova Ponente (about three quarters of the line; Ratsbeschluss Nr. 6, 01.02.2010, Art. 4 and 8) and Aldein / Aldino (the stretch by the Petersberger Leger; dog regulation of 2010: lead of at most 1.5 m on all public ground, muzzle carried, no dogs on farmed meadows in the growing season). Protected areas (Province of Bolzano WFS): no park, Natura 2000 site, biotope or natural monument; about 75% of the line is in the Laabberg landscape-protection zone (Landschaftsschutzgebiet), which has no dog rule. The page gives a loop of 7.4 km, 267 m up and 268 m down, 2:14 h, Facile, on paths 1 and 2; ORMA uses the board’s figures. Roads: none; forest track 4.3 km and path 3 km. OSM sac_scale none. No overlap with any ORMA walk (the Petersberger Leger walk from Pietralba reaches the same hut from the other side). Between 1,530 m and 1,787 m; the board recommends April to November. Shade estimated from the page (woods and meadows; OSM forest data incomplete here). No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Deutschnofen / Nova Ponente – Laab Alm – Petersberger Leger Alm – Neuhütt Alm",
+      distance: 7.4,
+      elevation: 267,
+      hours: '2.23',
+      routeShape: 'loop',
+      routeShapeNote: "Eggental – Val d’Ega publishes the walk as a loop: 7.4 km with 267 m of climb, 2:14 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park by the Bar Arche, Deutschnofen (Nova Ponente), the start the board publishes; buses 181 and 184 stop at Nova Ponente, Bar Luisa.",
+        "sequence": "Take path 1 across meadows and through woods; in about an hour you reach the Laab Alm, with food and a playground. Go on to the Petersberger Leger Alm (Malga Monte San Pietro). For the way back follow path 2 to the Neuhütt Alm (Malga Capanna Nuova), then path 1 again back to the start.",
+        "switches": "Path 1 to the Laab Alm; on to the Petersberger Leger Alm; path 2 to the Neuhütt Alm; path 1 back to the start.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione alla malga Laab e alla malga Monte San Pietro (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810283383",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Laab Alm or of paths 1 and 2 through the woods and meadows above Deutschnofen): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.4 km from The car park by the Bar Arche, Deutschnofen, as Eggental – Val d’Ega on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 1 to the Laab Alm and on to the Petersberger Leger Alm, path 2 to the Neuhütt Alm, then path 1 back to the start, as Eggental – Val d’Ega describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 5.4 (OSM nodes 10610467114).",
+        elevation: "Official: 7.4 km, 267 m up and 268 m down, 2:14 h, Facile, between 1,530 m and 1,787 m (Eggental – Val d’Ega, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione alla malga Laab e alla malga Monte San Pietro” (Outdooractive tour 810283383, with figures, directions and line)",
+          "Gemeinde Deutschnofen / Comune di Nova Ponente, Verordnung über die Haltung und Führung von Hunden (Ratsbeschluss Nr. 6, 01.02.2010), Art. 4: a lead of at most 1.5 m in built-up areas and places open to the public, and a muzzle carried; Art. 8: no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, or on farmed land such as meadows and fields",
+          "Gemeinde Aldein / Comune di Aldino, Haltung und Führung von Hunden (dog regulation, 2010): a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs on farmed meadows during the growing season",
+          "Province of Bolzano, landscape plan layers (WFS, 10 December 2026): no park, Natura 2000 site, biotope or natural monument on the line; about 75% of it is in the Laabberg landscape-protection zone, which has no dog rule",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle may graze around the Alms in summer: keep your dog on a short lead near the herds and go round them calmly","Deutschnofen and Aldein allow no dogs on farmed meadows: keep your dog on the path where it crosses the meadows","Mountain bikers use the forest tracks to the Alms: keep your dog close"],
+      terrainType: "Forest tracks and paths through woods and meadows",
+      shadeDescription: "Half in shade: the paths alternate between woods and open meadows and Alm pastures.",
+      terrainDescription: "A quiet loop through woods and meadows on the high ground above Deutschnofen, linking two Alm huts that invite you to stop: the Laab Alm, with a playground, and the Petersberger Leger Alm. The way back goes by the Neuhütt Alm.",
+      waterDescription: "No water is described on the route; bring water for your dog. The Laab Alm, the Petersberger Leger Alm and the Neuhütt Alm serve food and drink when open.",
+      dogNotes: "Deutschnofen and Aldein require a lead of at most 1.5 m on public ground and a muzzle carried, and allow no dogs on farmed meadows.",
+      tips: "Start at the car park by the Bar Arche: a 7.4 km loop with 267 m of climb, 2 h 15 as the board lists it. From April to November; check the huts’ opening times before you go.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione alla malga Laab e alla malga Monte San Pietro (Outdooractive)", url: "https://www.outdooractive.com/it/r/810283383" },
+        { label: "Gemeinde Deutschnofen, Verordnung über die Haltung und Führung von Hunden (2010)", url: "https://www.gemeinde.deutschnofen.bz.it/system/web/GetDocument.ashx?fileId=1001871" },
+        { label: "Aldein, Haltung und Führung von Hunden (dog regulation, 2010)", url: "https://www.gemeinde.aldein.bz.it/de/Verwaltung/Dokumente/Haltung_und_Fuehrung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.388443, lng: 11.436192, label: "The car park by the Bar Arche, Deutschnofen, the published start" },
+      desc: "A quiet loop through woods and meadows above Deutschnofen to the Laab Alm and the Petersberger Leger Alm, back by the Neuhütt Alm: 7.4 km, 267 m of climb, 2 h 15."
+    },
+    'fvg-bellavista': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // PromoTurismoFVG on Outdooractive: “09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Sappada (Regolamento di Polizia Rurale, DCC 12/2015, Art. 12-bis: lead, muzzle where needed, bags; FVG LR 20/2012 art. 21). Protected areas (FVG SITI_PROT WFS, lon,lat): the whole line is in ZPS IT3230089 Dolomiti del Cadore e del Comelico, coded to the Veneto, whose 2016 alpine measures (DGR 786/2016, Art. 99) only restate the national dog ordinance; no park, reserve or biotope. The sheet (Giovanni Borella, CAI Sappada) gives the walk one way from Cima Sappada to the Colle Bellavista (1 km, 175 m up, 10 m down, 0:40 h, T) and times the return too (0:50–1:10 in all), offering the same way back or the next itinerary; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 2 km with 185 m up and down, the sheet’s total time. Roads: none on the drawn line (the start is the edge of Cima Sappada on the road to the Val Sesis); gravel forest road all the way (OSM track 2 km). OSM sac_scale none; T on the sheet. No overlap with any ORMA walk (the Siera Longrone walk starts nearby but climbs the other side of the valley). Between 1,342 m and 1,517 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cima Sappada – Colle Bellavista, Sappada",
+      distance: 2,
+      elevation: 185,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "PromoTurismoFVG publishes the walk one way, from Cima Sappada to the Colle Bellavista (1 km, 175 m up, 10 m down, 0:40 h), and its sheet times the way back too. ORMA walks it there and back on the same path: 2 km with 185 m up and down, 50 minutes to 1 h 10 in all, as the sheet gives.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start from the little square of Cima Sappada, the start the board publishes, and leave the village following the signs for the Val Sesis, the Sorgenti del Piave and the Rifugio Calvi.",
+        "sequence": "About a hundred metres after the last house, a sign on a fir on the right marks the start of the forest road. It climbs the dense wood on the north side of the hill, first in a few bends and then in a long, steep diagonal. Past this first climb, a gentler traverse westwards leads to the statue of the Virgin and the hut on the top. Follow the track on the left to the viewing terrace above the valley; it is worth it. Come back the same way.",
+        "switches": "Out of Cima Sappada on the road for the Val Sesis; right onto the forest road at the sign on a fir; up through the wood to the statue of the Virgin and the hut; left along the track to the viewing terrace; back the same way.",
+        "sources": [
+          {
+            "label": "PromoTurismoFVG, 09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/13977378",
+            "authority": "PromoTurismoFVG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the view from the Colle Bellavista terrace over Sappada, or of the forest road up to it from Cima Sappada): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from The little square of Cima Sappada, as PromoTurismoFVG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The forest road from Cima Sappada up the Colle Bellavista to the statue of the Virgin and the viewing terrace, as PromoTurismoFVG publishes it (sheet by Giovanni Borella, CAI Sappada), and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1 km, 175 m up and 10 m down, 0:40 h, highest point 1,517 m, lowest 1,342 m (PromoTurismoFVG, sheet by Giovanni Borella, CAI Sappada, grade T). The sheet times it at 0:30–0:40 up and 0:20–0:30 down, 0:50–1:10 in all. There and back on the same path: 2 km, 185 m up and 185 m down."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "PromoTurismoFVG, “09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada” (Outdooractive tour 13977378, with figures, directions and line)",
+          "Comune di Sappada, Regolamento di Polizia Rurale (council resolution 12 of 30 April 2015), Art. 12-bis: dogs on a lead, with a muzzle where they could cause danger, damage or disturbance; bags carried; Regione Friuli Venezia Giulia, LR 20/2012 art. 21, and the national rule: a lead of at most 1.5 m on public ground",
+          "Regione FVG, protected sites (SITI_PROT WFS, 10 December 2026): the line is in ZPS IT3230089 Dolomiti del Cadore e del Comelico, whose Veneto alpine measures (DGR 786/2016, Art. 99) only restate the national dog ordinance; no park, reserve or biotope",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The long diagonal of the forest road is steep: take it slowly with an older dog, and carefully on the way down","The viewing terrace drops steeply to the valley: keep your dog on a short lead at its edge","The first stretch leaves Cima Sappada on the road for the Val Sesis: keep your dog on a short lead until the forest road"],
+      terrainType: "Wide forest road through the wood",
+      shadeDescription: "Shaded all the way: the forest road climbs through the dense wood on the north side of the hill; only the terrace at the top is open.",
+      terrainDescription: "A short, easy walk to one of the best viewpoints in Sappada, for anyone who wants a fine view without an early start or much training. A wide forest road, a little monotonous, climbs the dense wood on the north side of the hill to the statue of the Virgin and a hut; from the terrace just beyond, the view takes in the whole Valle del Sole, the Siera, Creta Forata and Cimon groups and the unbroken spruce forest of the Longrone.",
+      waterDescription: "No water is described on the walk; bring water for your dog. Cima Sappada has fountains and cafés at the start.",
+      dogNotes: "Sappada requires dogs on a lead, with a muzzle where they could cause danger, damage or disturbance, and bags carried (Polizia Rurale regulation, Art. 12-bis); the regional and national rules add a lead of at most 1.5 m on public ground.",
+      tips: "Start in Cima Sappada: 1 km up to the Colle Bellavista as the sheet lists it, 2 km there and back with 185 m of climb, 50 minutes to 1 h 10 in all. Don’t miss the track on the left to the viewing terrace.",
+      sourceLinks: [
+        { label: "PromoTurismoFVG, 09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada (Outdooractive)", url: "https://www.outdooractive.com/it/r/13977378" },
+        { label: "Regione FVG, protected sites (SITI_PROT WFS)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.572747, lng: 12.727548, label: "The little square of Cima Sappada, the published start" },
+      desc: "A short climb from Cima Sappada through the wood to the Colle Bellavista, with one of the best views over Sappada and the Longrone forest, and back the same way: 2 km, 185 m of climb, about 1 hour."
+    },
+    'fvg-casavento': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // PromoTurismoFVG on Outdooractive: “Casera Casavento sulle orme del Dinosauro”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Claut (no dog rule of its own found online: national rule and FVG LR 20/2012 art. 21). Protected areas (FVG SITI_PROT WFS, lon,lat): the whole line is in the Parco naturale regionale delle Dolomiti Friulane and in the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban, and the walk keeps the dog on the lead throughout. The page gives the walk one way from Pian de Cea to the dinosaur footprints (1.4 km, 41 m up, 6 m down, 0:20 h, Facile), keeping Casera Casavento for the way back; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 2.8 km with 47 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 50 min). Roads: none; gravel forest road all the way (OSM track 2.7 km). OSM sac_scale none. The board advises checking that the access road to Pian de Cea is open. No overlap with any ORMA walk. Between 908 m and 948 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian de Cea – Casera Casavento – dinosaur footprints, Claut",
+      distance: 2.8,
+      elevation: 47,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "PromoTurismoFVG publishes the walk one way, from Pian de Cea to the dinosaur footprints by Casera Casavento (1.4 km, 41 m up, 6 m down, 0:20 h), keeping the casera for the way back. ORMA walks it there and back on the same path: 2.8 km with 47 m of climb. The time, about 50 minutes, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the car at Pian de Cea above Claut, the start PromoTurismoFVG publishes. Check before you go that the access road to Pian de Cea is open.",
+        "sequence": "Go down to the ford across the Grave da Giere. Beyond the ford climb the gravel road on the right and at the first fork keep left. Follow the tree-lined road out of the wood to the junction for the Landre Scur; straight on, Casera Casavento (947 m) is a few minutes away. Before the bend to the casera, the sign for the Orme di Dinosauro points ahead: follow the gravel road to the large information panel and the crossing of the Ciol de Ciasavent, crossed on boulders, with a waterfall on the right. Beyond the stream a second panel looks onto the great tilted boulder with the two footprints. Come back the same way, stopping at the casera.",
+        "switches": "Down to the ford over the Grave da Giere; right up the gravel road and left at the first fork; straight on at the Landre Scur junction; ahead on the gravel road to the dinosaur footprints across the Ciol de Ciasavent; back the same way past Casera Casavento.",
+        "sources": [
+          {
+            "label": "PromoTurismoFVG, Casera Casavento sulle orme del Dinosauro (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805560537",
+            "authority": "PromoTurismoFVG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the dinosaur-footprint boulder by the Ciol de Ciasavent or of the forest road to Casera Casavento above Claut): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from The car park at Pian de Cea above Claut, as PromoTurismoFVG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Pian de Cea across the ford over the Grave da Giere, the forest road to Casera Casavento and on to the dinosaur footprints across the Ciol de Ciasavent, as PromoTurismoFVG describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.4 km, 41 m up and 6 m down, 0:20 h, Facile, between 908 m and 948 m (PromoTurismoFVG, Outdooractive). There and back on the same path: 2.8 km, 47 m up and down; about 50 minutes measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "PromoTurismoFVG, “Casera Casavento sulle orme del Dinosauro” (Outdooractive tour 805560537, with figures, directions and line)",
+          "Comune di Claut publishes no dog rule (none among its regulations; the Val Settimana tourism rules have no dog clause), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public",
+          "Regione FVG, protected sites (SITI_PROT WFS, 10 December 2026): the line is in the Parco naturale regionale delle Dolomiti Friulane and the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts with a ford across the gravel bed of the Grave da Giere, and the Ciol de Ciasavent is crossed on boulders: after heavy rain the water can be high, so turn back if the crossings are not easy, and keep your dog on the lead there","The access road to Pian de Cea is not always open: check it before you go, as the board advises"],
+      terrainType: "Gravel forest road, with a ford and a stream crossing on boulders",
+      shadeDescription: "Partly shaded: the forest road is tree-lined and runs through the wood; the gravel bed of the Grave da Giere and the clearing at Casera Casavento are open.",
+      terrainDescription: "A short family walk in the Valcellina above Claut. A ford leads across the wide gravel bed of the Grave da Giere, then a tree-lined forest road leads out of the wood to Casera Casavento. Just beyond, across the Ciol de Ciasavent with a waterfall beside the crossing, a great tilted boulder carries two dinosaur footprints, explained on information panels.",
+      waterDescription: "The Grave da Giere and the Ciol de Ciasavent are on the walk, with a waterfall at the crossing; Casera Casavento serves food and drink in its season (check its opening times). Keep your dog out of fast water after rain.",
+      dogNotes: "Claut publishes no dog rule of its own, so the national and regional rules apply: a lead of at most 1.5 m in places open to the public and a muzzle carried. The walk is inside the Friulian Dolomites Natural Park, whose rules ask for dogs on a lead in its strictly protected zones: keep your dog on the lead throughout.",
+      tips: "Leave the car at Pian de Cea (check that the access road is open): 1.4 km to the dinosaur footprints as the board lists it, 2.8 km there and back with hardly any climb, about 50 minutes by ORMA’s estimate. Time it with lunch at Casera Casavento, as the board suggests, and check the casera’s opening times.",
+      sourceLinks: [
+        { label: "PromoTurismoFVG, Casera Casavento sulle orme del Dinosauro (Outdooractive)", url: "https://www.outdooractive.com/it/r/805560537" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, protected sites (SITI_PROT WFS)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.272154, lng: 12.590183, label: "The car park at Pian de Cea above Claut, the published start" },
+      desc: "A short walk above Claut across the Grave da Giere and along a forest road to Casera Casavento and the dinosaur footprints by the Ciol de Ciasavent waterfall, and back the same way: 2.8 km, 47 m of climb, about 50 minutes."
+    },
+    'fvg-col-de-post': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // PromoTurismoFVG on Outdooractive: “Anello di Col de Post dal Rifugio Pussa”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Claut (no dog rule of its own found online: national rule and FVG LR 20/2012 art. 21). Protected areas (FVG SITI_PROT WFS, lon,lat): the whole line is in the Parco naturale regionale delle Dolomiti Friulane and in the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban, and the walk keeps the dog on the lead throughout. The page gives a loop of 6.5 km, 410 m up and 411 m down, 2:40 h, Media, on paths 364 and 366a and the mule track from Casera Col de Post; ORMA uses the board’s figures. Roads: about 1 km of the paved Val Settimana road back to the Rifugio Pussa (OSM unclassified, a quiet lane: 16% of the walk), no tertiary or bigger road; path 5.1 km. OSM sac_scale not set on the paths; Media on the page, with a steep climb of about 100 m above the Ciol de Tome and a narrow traverse: caution line. No overlap with any ORMA walk. Between 906 m and 1,284 m; the board recommends the opening season of the Rifugio Pussa and lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Rifugio Pussa – Casera Col de Post, Val Settimana, Claut",
+      distance: 6.5,
+      elevation: 410,
+      hours: '2.67',
+      routeShape: 'loop',
+      routeShapeNote: "PromoTurismoFVG publishes the walk as a loop: 6.5 km with 410 m of climb, 2:40 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Rifugio Pussa in the Val Settimana above Claut, the start PromoTurismoFVG publishes.",
+        "sequence": "Facing the hut, take path 364, which climbs the slope behind it on the right. Climb through the wood to a fork and go down left on path 366a to cross the Stuèt stream. On the far bank the path climbs to the fork for the Fageron de Stuet: keep left and climb. Cross the deep gully of the Ciol de Tome; then comes the hardest part, a very steep climb of about a hundred metres through the wood, before the path levels out across the wooded slope (narrow in places). Suddenly the long green hollow of Casera Col de Post (1,249 m) opens up. With your back to the casera, white-and-red wooden poles lead to the start of the descent: follow the fine mule track down without turning off to the Val Settimana road, and turn left along it back to the Rifugio Pussa.",
+        "switches": "Path 364 behind the Rifugio Pussa; left down on path 366a across the Stuèt; left at the Fageron de Stuet fork; across the Ciol de Tome and steeply up, then the narrow traverse to Casera Col de Post; the white-and-red poles to the mule track down; left on the Val Settimana road back to the hut.",
+        "sources": [
+          {
+            "label": "PromoTurismoFVG, Anello di Col de Post dal Rifugio Pussa (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805560627",
+            "authority": "PromoTurismoFVG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the green hollow of Casera Col de Post or of the mule track down to the Val Settimana): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from The Rifugio Pussa in the Val Settimana, as PromoTurismoFVG on Outdooractive publishes it; the stored line is drawn on 11 OSM ways along the published line, 6.5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 364 from the Rifugio Pussa, path 366a across the Stuèt and on past the Ciol de Tome to Casera Col de Post, then the mule track down to the Val Settimana road and back to the hut, as PromoTurismoFVG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km, 410 m up and 411 m down, 2:40 h, Media, between 906 m and 1,284 m (PromoTurismoFVG, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "PromoTurismoFVG, “Anello di Col de Post dal Rifugio Pussa” (Outdooractive tour 805560627, with figures, directions and line)",
+          "Comune di Claut publishes no dog rule (none among its regulations; the Val Settimana tourism rules have no dog clause), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public",
+          "Regione FVG, protected sites (SITI_PROT WFS, 10 December 2026): the line is in the Parco naturale regionale delle Dolomiti Friulane and the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Above the Ciol de Tome the path climbs very steeply for about 100 m of height, and the traverse after it is narrow in places on a wooded slope: keep your dog on a short lead and take it slowly","The Stuèt stream is crossed on the path: after heavy rain the water can be high, so turn back if the crossing is not easy","The last kilometre is on the paved Val Settimana road, used by cars going up to the hut: keep your dog on a short lead there"],
+      terrainType: "Woodland mountain paths and mule track, with a short stretch of quiet road",
+      shadeDescription: "Shaded almost all the way through the woods of the Val Settimana; the hollow of Casera Col de Post and the road back to the hut are open.",
+      terrainDescription: "A loop through the deep woods of the Val Settimana, in the Friulian Dolomites. The paths cross the Stuèt stream and the deep gully of the Ciol de Tome, climb steeply through the trees and traverse a wooded slope until the long, bright green hollow of Casera Col de Post suddenly opens up. A fine old mule track leads back down to the valley.",
+      waterDescription: "The Stuèt stream is crossed on the way up; bring water for your dog. The Rifugio Pussa serves food and drink in its season (check its opening times).",
+      dogNotes: "Claut publishes no dog rule of its own, so the national and regional rules apply: a lead of at most 1.5 m in places open to the public and a muzzle carried. The walk is inside the Friulian Dolomites Natural Park, whose rules ask for dogs on a lead in its strictly protected zones: keep your dog on the lead throughout.",
+      tips: "Start at the Rifugio Pussa in the Val Settimana: a 6.5 km loop with 410 m of climb, 2 h 40 as the board lists it. Go in the hut’s opening season, as the board suggests, and check its opening times.",
+      sourceLinks: [
+        { label: "PromoTurismoFVG, Anello di Col de Post dal Rifugio Pussa (Outdooractive)", url: "https://www.outdooractive.com/it/r/805560627" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, protected sites (SITI_PROT WFS)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.34528, lng: 12.595056, label: "The Rifugio Pussa in the Val Settimana, the published start" },
+      desc: "A woodland loop in the Val Settimana above Claut from the Rifugio Pussa across the Stuèt and the Ciol de Tome to the green hollow of Casera Col de Post, and down an old mule track: 6.5 km, 410 m of climb, 2 h 40."
     }
   };
 

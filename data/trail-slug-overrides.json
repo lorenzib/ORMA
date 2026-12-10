@@ -3793,6 +3793,91 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "auronzo-piates": {
+      "name": "Path 10 to Piates above Auronzo",
+      "slug": "auronzo-path-10-piates",
+      "gloss": "a short forest path on the slopes of Monte Aiarnola above Auronzo, from the Pais quarter of Villagrande up the track of CAI path 125 and along path 10 past the Piates clearings to the Tarin quarter, with views of the Marmarole and Monte Tudaio, and back the same way"
+    },
+    "auronzo-larieto": {
+      "name": "Path 12 to Larieto above Auronzo",
+      "slug": "auronzo-path-12-larieto",
+      "gloss": "a climb from the Tarin quarter of Villagrande past old haybarns and up through the woods of Col da Ruoia and Sgorgola and a fine beech wood to the meadow of Larieto at about 1,300 m, with views of Monte Tudaio and the Spalti di Toro, and back the same way"
+    },
+    "auronzo-rivalonga": {
+      "name": "Path 13 up the Val Ostera to Passo Sant’Antonio",
+      "slug": "auronzo-path-13-rivalonga-val-ostera",
+      "gloss": "a climb from the De Filippo quarter of Villapiccola up the Val Ostera beside its stream, through spruce and beech woods and up a steep mountain path by the Salon torrent to the haybarn clearings of Ciavasadia and on to Passo Sant’Antonio, and back the same way"
+    },
+    "auronzo-ronce-somazea": {
+      "name": "Path 14 by Ronce and Somazea to Passo Sant’Antonio",
+      "slug": "auronzo-path-14-ronce-somazea",
+      "gloss": "a climb from the De Filippo quarter of Villapiccola through a tunnel of hazels and up a steep forest path, then gently past the old hay meadows of Ronce and Somazea and the wide pasture of Prà Gran to Passo Sant’Antonio, with views of Monte Tudaio and the Cridola, and back the same way"
+    },
+    "auronzo-pre-ciaurin-malon-basso": {
+      "name": "Path 21 from Pre Ciaurin to Malon Basso",
+      "slug": "auronzo-path-21-pre-ciaurin-malon-basso",
+      "gloss": "a forest road in the Val da Rin above Auronzo, from the ford of the Rio da Rin at Pre Ciaurin up through spruce and silver fir woods past a pure spruce stand carpeted with moss to Malon Basso at 1,361 m, with glimpses of the Marmarole and the Croda dei Toni, and back the same way"
+    },
+    "auronzo-tabia-da-rin": {
+      "name": "Path 21a to the Tabià da Rin",
+      "slug": "auronzo-path-21a-tabia-da-rin",
+      "gloss": "a level walk in the Val da Rin above Auronzo, from the ford at Pre Ciaurin along path 21 and path 21a through spruce, fir and beech woods to the meadows of Rin dei Prade and the old haybarns of the Tabià da Rin, with a fine view of the Marmarole, to the picnic area at the Piaza del gobo ford, and back the same way"
+    },
+    "auronzo-stabin": {
+      "name": "Path 26a from Somprade to Stabin",
+      "slug": "auronzo-path-26a-somprade-stabin",
+      "gloss": "an old forest road from Somprade above Auronzo, up hairpins through spruce, fir and beech woods past memorial crosses to Pian de le Breute and Cantier Maria, then level past mountain huts to the Stabin reservoir below the Croda alta di Somprade, with views of the Croda dei Toni and the Popera, and back the same way"
+    },
+    "auronzo-pospiza": {
+      "name": "Path 7a from Ambata to Pospiza",
+      "slug": "auronzo-path-7a-ambata-pospiza",
+      "gloss": "a short, almost level path above Reane in Auronzo, from Ambata a few metres up CAI path 123 and then along the edge of the wood through hazels, spruce and Scots pine to Pospiza, with glimpses of Pause, Monte Tudaio, the Tre Cime di Lavaredo and Monte Agudo, and back the same way"
+    },
+    "auronzo-bersaglio": {
+      "name": "Path 8 to the Bersaglio above Auronzo",
+      "slug": "auronzo-path-8-bersaglio",
+      "gloss": "a forest path on the slopes of Monte Aiarnola above Auronzo, from the Pais quarter of Villagrande up the track of CAI path 125, then along path 8 over a bridge and past the Bersaglio, with open views of the Marmarole, Monte Agudo and the Tre Cime di Lavaredo, down to the fork for Foleto and Reane, and back the same way"
+    },
+    "brixen-tschiffernaun": {
+      "name": "From the Fane Alm car park to the Tschiffernaun Alm",
+      "slug": "vals-fane-alm-tschiffernaun-alm",
+      "gloss": "a mountain walk above Vals in the Valser Tal, from the Fane Alm car park up the forest road and path 15A through dense wood to the Stin Alm and then across wide alpine pastures with views of the surrounding peaks to the Tschiffernaun Alm, and back the same way"
+    },
+    "brixen-pertinger": {
+      "name": "Devil’s Stone and Pertinger Alm above Terenten",
+      "slug": "terenten-devils-stone-pertinger-alm",
+      "gloss": "a woodland walk above Terenten, from the Schneeberg car park along the forest road of path 5 and a path through the wood past the Devil’s Stone, a boulder the devil is said to have dropped at dawn, to the Pertinger Alm with its wide view over the Pustertal, and back the same way"
+    },
+    "auronzo-costa-davante": {
+      "name": "Path 5 by the Costa Davante to Malon Basso",
+      "slug": "auronzo-path-5-costa-davante-malon-basso",
+      "gloss": "a steep woodland climb above Auronzo, from the Ponte Malon up CAI path 271 past an old haybarn with a view of the Tre Cime and the Croda dei Toni, then up path 5 through spruce, Scots pine, fir and beech to a level stretch in the wood, then on along CAI 271 and its gravel road to Malon Basso, and back the same way"
+    },
+    "ahrntal-raschtl-waterfall": {
+      "name": "To the Raschtl waterfall above Mühlwald",
+      "slug": "muehlwald-raschtl-waterfall",
+      "gloss": "a walk from the Lago di Selva dei Molini (Mühlwald) into the valley towards the Goschta Säge, then up a forest road and a narrow woodland path to the Raschtl waterfall, which drops over several rock steps in the middle of the wood, and back the same way"
+    },
+    "eggental-malga-laab-loop": {
+      "name": "Laab Alm and Petersberger Leger Alm loop",
+      "slug": "deutschnofen-laab-alm-petersberger-leger-loop",
+      "gloss": "a quiet loop through woods and meadows above Deutschnofen (Nova Ponente), along path 1 to the Laab Alm with its playground, on to the Petersberger Leger Alm, and back on path 2 by the Neuhütt Alm and path 1 again to the start"
+    },
+    "fvg-bellavista": {
+      "name": "Colle Bellavista from Cima Sappada",
+      "slug": "sappada-colle-bellavista-cima-sappada",
+      "gloss": "a short climb from Cima Sappada up a forest road through the dense wood on the north side of the Colle Bellavista to the statue of the Virgin and the hut on top, and a few steps further to a terrace above the valley with one of the best views in Sappada, over the Valle del Sole, the Siera, Creta Forata and Cimon groups and the Longrone forest, and back the same way"
+    },
+    "fvg-casavento": {
+      "name": "Casera Casavento and the dinosaur footprints",
+      "slug": "claut-casera-casavento-dinosaur-footprints",
+      "gloss": "a short walk above Claut in the Friulian Dolomites, from Pian de Cea across the ford over the Grave da Giere and along a tree-lined forest road to Casera Casavento, then on to the Ciol de Ciasavent, crossed on boulders beside a waterfall, where a great tilted boulder carries two dinosaur footprints, and back the same way"
+    },
+    "fvg-col-de-post": {
+      "name": "Col de Post loop from the Rifugio Pussa",
+      "slug": "claut-col-de-post-loop-rifugio-pussa",
+      "gloss": "a woodland loop in the Val Settimana above Claut, in the Friulian Dolomites, from the Rifugio Pussa up path 364, across the Stuèt stream on path 366a, up past the deep gully of the Ciol de Tome and along a narrow traverse on the wooded slope to the long green hollow of Casera Col de Post, then down a fine old mule track to the Val Settimana road and back to the hut"
     }
   }
 }

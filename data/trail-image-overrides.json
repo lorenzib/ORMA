@@ -20,6 +20,21 @@
       }
     },
     {
+      "id": "ahrntal-raschtl-waterfall",
+      "approvedReviewId": "orma-route-map-ahrntal-raschtl-waterfall",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ahrntal-raschtl-waterfall-route-map.jpg",
+        "heroImage": "images/trails/ahrntal-raschtl-waterfall-route-map.jpg",
+        "imageAlt": "Route map of To the Raschtl waterfall above Mühlwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "ahrntal-sentiero-del-conte-cadipietra",
       "approvedReviewId": "commons-ahrntal-sentiero-del-conte-cadipietra-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -819,6 +834,51 @@
       }
     },
     {
+      "id": "auronzo-bersaglio",
+      "approvedReviewId": "orma-route-map-auronzo-bersaglio",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-bersaglio-route-map.jpg",
+        "heroImage": "images/trails/auronzo-bersaglio-route-map.jpg",
+        "imageAlt": "Route map of Path 8 to the Bersaglio above Auronzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-costa-davante",
+      "approvedReviewId": "orma-route-map-auronzo-costa-davante",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-costa-davante-route-map.jpg",
+        "heroImage": "images/trails/auronzo-costa-davante-route-map.jpg",
+        "imageAlt": "Route map of Path 5 by the Costa Davante to Malon Basso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-larieto",
+      "approvedReviewId": "orma-route-map-auronzo-larieto",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-larieto-route-map.jpg",
+        "heroImage": "images/trails/auronzo-larieto-route-map.jpg",
+        "imageAlt": "Route map of Path 12 to Larieto above Auronzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "auronzo-namos",
       "approvedReviewId": "commons-auronzo-namos-on-route",
       "approvedAt": "2026-11-16T12:00:00.000Z",
@@ -853,6 +913,51 @@
       }
     },
     {
+      "id": "auronzo-piates",
+      "approvedReviewId": "orma-route-map-auronzo-piates",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-piates-route-map.jpg",
+        "heroImage": "images/trails/auronzo-piates-route-map.jpg",
+        "imageAlt": "Route map of Path 10 to Piates above Auronzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-pospiza",
+      "approvedReviewId": "orma-route-map-auronzo-pospiza",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-pospiza-route-map.jpg",
+        "heroImage": "images/trails/auronzo-pospiza-route-map.jpg",
+        "imageAlt": "Route map of Path 7a from Ambata to Pospiza: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-pre-ciaurin-malon-basso",
+      "approvedReviewId": "orma-route-map-auronzo-pre-ciaurin-malon-basso",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-pre-ciaurin-malon-basso-route-map.jpg",
+        "heroImage": "images/trails/auronzo-pre-ciaurin-malon-basso-route-map.jpg",
+        "imageAlt": "Route map of Path 21 from Pre Ciaurin to Malon Basso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "auronzo-proazei",
       "approvedReviewId": "commons-auronzo-proazei-on-route",
       "approvedAt": "2026-11-12T21:00:00.000Z",
@@ -867,6 +972,66 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auronzo_transacqua_bridge_2.JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "auronzo-rivalonga",
+      "approvedReviewId": "orma-route-map-auronzo-rivalonga",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-rivalonga-route-map.jpg",
+        "heroImage": "images/trails/auronzo-rivalonga-route-map.jpg",
+        "imageAlt": "Route map of Path 13 up the Val Ostera to Passo Sant’Antonio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-ronce-somazea",
+      "approvedReviewId": "orma-route-map-auronzo-ronce-somazea",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-ronce-somazea-route-map.jpg",
+        "heroImage": "images/trails/auronzo-ronce-somazea-route-map.jpg",
+        "imageAlt": "Route map of Path 14 by Ronce and Somazea to Passo Sant’Antonio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-stabin",
+      "approvedReviewId": "orma-route-map-auronzo-stabin",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-stabin-route-map.jpg",
+        "heroImage": "images/trails/auronzo-stabin-route-map.jpg",
+        "imageAlt": "Route map of Path 26a from Somprade to Stabin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "auronzo-tabia-da-rin",
+      "approvedReviewId": "orma-route-map-auronzo-tabia-da-rin",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/auronzo-tabia-da-rin-route-map.jpg",
+        "heroImage": "images/trails/auronzo-tabia-da-rin-route-map.jpg",
+        "imageAlt": "Route map of Path 21a to the Tabià da Rin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -1360,6 +1525,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=314151183401026",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "brixen-pertinger",
+      "approvedReviewId": "orma-route-map-brixen-pertinger",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brixen-pertinger-route-map.jpg",
+        "heroImage": "images/trails/brixen-pertinger-route-map.jpg",
+        "imageAlt": "Route map of Devil’s Stone and Pertinger Alm above Terenten: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "brixen-tschiffernaun",
+      "approvedReviewId": "orma-route-map-brixen-tschiffernaun",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brixen-tschiffernaun-route-map.jpg",
+        "heroImage": "images/trails/brixen-tschiffernaun-route-map.jpg",
+        "imageAlt": "Route map of From the Fane Alm car park to the Tschiffernaun Alm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -2519,6 +2714,21 @@
       }
     },
     {
+      "id": "eggental-malga-laab-loop",
+      "approvedReviewId": "orma-route-map-eggental-malga-laab-loop",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-malga-laab-loop-route-map.jpg",
+        "heroImage": "images/trails/eggental-malga-laab-loop-route-map.jpg",
+        "imageAlt": "Route map of Laab Alm and Petersberger Leger Alm loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "eggental-nova-levante-anello-maso-jocher",
       "approvedReviewId": "commons-eggental-nova-levante-anello-maso-jocher-on-route",
       "approvedAt": "2026-12-03T18:30:00.000Z",
@@ -3607,6 +3817,21 @@
       }
     },
     {
+      "id": "fvg-bellavista",
+      "approvedReviewId": "orma-route-map-fvg-bellavista",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fvg-bellavista-route-map.jpg",
+        "heroImage": "images/trails/fvg-bellavista-route-map.jpg",
+        "imageAlt": "Route map of Colle Bellavista from Cima Sappada: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fvg-borgo-stavoli-moggio",
       "approvedReviewId": "commons-fvg-borgo-stavoli-moggio-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -3621,6 +3846,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stavoli_2008_1004_07.JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fvg-casavento",
+      "approvedReviewId": "orma-route-map-fvg-casavento",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fvg-casavento-route-map.jpg",
+        "heroImage": "images/trails/fvg-casavento-route-map.jpg",
+        "imageAlt": "Route map of Casera Casavento and the dinosaur footprints: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fvg-col-de-post",
+      "approvedReviewId": "orma-route-map-fvg-col-de-post",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fvg-col-de-post-route-map.jpg",
+        "heroImage": "images/trails/fvg-col-de-post-route-map.jpg",
+        "imageAlt": "Route map of Col de Post loop from the Rifugio Pussa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

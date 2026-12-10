@@ -27,6 +27,24 @@
         }
       }
     },
+    "ahrntal-raschtl-waterfall": {
+      "highPoint": 1406,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Sand in Taufers tourist board, Escursione alla cascata di Raschtl (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/811381172",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "ahrntal-sentiero-del-conte-cadipietra": {
       "highPoint": 1082,
       "recommended": {
@@ -762,6 +780,114 @@
         }
       }
     },
+    "auronzo-bersaglio": {
+      "highPoint": 1110,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 8 - Bersaglio (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812112072",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-costa-davante": {
+      "highPoint": 1353,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 5 - Costa Davante (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812911161",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-larieto": {
+      "highPoint": 1331,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 12 - Larieto (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812537460",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-piates": {
+      "highPoint": 1045,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 10 - Piates (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812144726",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-pospiza": {
+      "highPoint": 931,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 7a - Pospiza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812535810",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-pre-ciaurin-malon-basso": {
+      "highPoint": 1354,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 21 – Pre Ciaurin-Malon Basso (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812329743",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "auronzo-proazei": {
       "highPoint": 922,
       "recommended": {
@@ -777,6 +903,78 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/812510469",
           "accessedAt": "2026-11-12"
+        }
+      }
+    },
+    "auronzo-rivalonga": {
+      "highPoint": 1510,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 13 - Rivalonga (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812564038",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-ronce-somazea": {
+      "highPoint": 1493,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 14 - Ronce-Somazea (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812573082",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-stabin": {
+      "highPoint": 1322,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 26a - Stabin (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812748617",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "auronzo-tabia-da-rin": {
+      "highPoint": 1127,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Turistico Tre Cime Dolomiti, 21a - Tabià da Rin (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812630341",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -1243,6 +1441,38 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/802415362",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "brixen-pertinger": {
+      "highPoint": 1884,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1884
+      }
+    },
+    "brixen-tschiffernaun": {
+      "highPoint": 2222,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Gitschberg Jochtal tourist board, Escursione alla malga Tschiffernaun (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/802415365",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -2296,6 +2526,26 @@
         ],
         "likelihood": "possible",
         "highPoint": 1578
+      }
+    },
+    "eggental-malga-laab-loop": {
+      "highPoint": 1794,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione alla malga Laab e alla malga Monte San Pietro (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810283383",
+          "accessedAt": "2026-12-10"
+        }
       }
     },
     "eggental-nova-levante-anello-maso-jocher": {
@@ -3504,6 +3754,18 @@
         "highPoint": 1665
       }
     },
+    "fvg-bellavista": {
+      "highPoint": 1498,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1498
+      }
+    },
     "fvg-borgo-stavoli-moggio": {
       "highPoint": 570,
       "recommended": {
@@ -3526,6 +3788,30 @@
           "url": "https://www.outdooractive.com/it/route/escursione/friuli-venezia-giulia/il-borgo-isolato-di-stavoli-di-moggio/810696096/",
           "accessedAt": "2026-11-07"
         }
+      }
+    },
+    "fvg-casavento": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
+      }
+    },
+    "fvg-col-de-post": {
+      "highPoint": 1315,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1315
       }
     },
     "fvg-col-dei-piais": {
