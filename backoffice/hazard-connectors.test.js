@@ -239,10 +239,10 @@ describe('the registry', () => {
     }
   });
 
-  test('the two weather feeds are unchanged and unseasonal', () => {
+  test('the weather feeds are one per country and unseasonal', () => {
     const weather=CONNECTORS.filter(connector=>connector.kind==='weather-feed');
     expect(weather.map(connector=>connector.key))
-      .toEqual(['meteoalarm-italy','meteoalarm-france']);
+      .toEqual(['meteoalarm-italy','meteoalarm-france','meteoalarm-austria','meteoalarm-germany']);
     expect(weather.every(connector=>!connector.season)).toBe(true);
     expect(weather[0].urls()[0]).toMatch(/meteoalarm-legacy-atom-italy$/);
   });

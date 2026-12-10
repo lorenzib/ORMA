@@ -134,8 +134,10 @@
 
   // ---- 3. Four cards switched by a menu ----
   var TABS = [
-    ['dog', 'page.trail.tab.dog', 'Your dog'],
-    ['route', 'page.trail.tab.route', 'Route'],
+    // Owner's option B (10 Dec 2026): the walk in short and what matters
+    // for the dog first; the ground in detail second.
+    ['dog', 'page.trail.tab.overview', 'Overview'],
+    ['route', 'page.trail.tab.routeDetails', 'Route details', 'page.trail.tab.route', 'Route'],
     ['when', 'page.trail.tab.when', 'When'],
     ['rev', 'page.trail.tab.reviews', 'Reviews']
   ];
@@ -156,8 +158,24 @@
     b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
     b.tabIndex = i === 0 ? 0 : -1;
     b.dataset.tab = tab[0];
-    b.setAttribute('data-i18n', tab[1]);
-    b.textContent = tr(tab[1], tab[2]);
+    if (tab[3]) {
+      // A short label on phones, where "Route details" would wrap (10 Dec 2026).
+      var full = document.createElement('span');
+      full.className = 'tl-tab-full';
+      full.setAttribute('data-i18n', tab[1]);
+      full.textContent = tr(tab[1], tab[2]);
+      var short = document.createElement('span');
+      short.className = 'tl-tab-short';
+      short.setAttribute('aria-hidden', 'true');
+      short.setAttribute('data-i18n', tab[3]);
+      short.textContent = tr(tab[3], tab[4]);
+      b.setAttribute('aria-label', full.textContent);
+      b.appendChild(full);
+      b.appendChild(short);
+    } else {
+      b.setAttribute('data-i18n', tab[1]);
+      b.textContent = tr(tab[1], tab[2]);
+    }
     bar.appendChild(b);
     var p = document.createElement('div');
     p.id = 'tlPanel-' + tab[0];
@@ -214,7 +232,7 @@
     foldRows();
     safety.addEventListener('click', function (e) {
       var row = e.target.closest('.safety-row.tl-fold');
-      if (!row || e.target.closest('a')) return;
+      if (!row || e.target.closest('a, .tp-km')) return;
       var open = row.classList.toggle('tl-open');
       var btn = row.querySelector('.tl-fold-btn');
       if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -223,8 +241,8 @@
 
   var put = function (panel, el) { if (el) panels[panel].appendChild(el); };
   put('dog', $('td2SafetyCard'));
-  put('route', $('td2AboutCard'));
   put('route', $('tdElevationPanel'));
+  put('route', $('td2AboutCard'));
   put('when', $('td2WhenCard'));
   // Today's weather: trail-mobile.js puts it in this slot on phones and in
   // the side column on wide screens.
