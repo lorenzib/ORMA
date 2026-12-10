@@ -583,7 +583,15 @@ function stepGenerate(spec, root, log) {
   fs.writeFileSync(dict, JSON.stringify(italianDict(spec), null, 1));
   run(root, process.execPath, ['scripts/trail-text-it.js', '--apply', dict]);
   fs.unlinkSync(dict);
-  for (const w of spec.walks) run(root, process.execPath, ['scripts/build-offline-packages.js', `--trail=${w.id}`], { quiet: true });
+  // ORMA_OFFLINE_OPTIONAL=1: when every Overpass mirror refuses this machine, a walk
+  // without its offline package still ships; the scheduled offline workflow builds it.
+  const offlineOptional = process.env.ORMA_OFFLINE_OPTIONAL === '1';
+  const missing = [];
+  for (const w of spec.walks) {
+    const res = run(root, process.execPath, ['scripts/build-offline-packages.js', `--trail=${w.id}`], { quiet: true, allowFail: offlineOptional });
+    if (!res.ok) missing.push(w.id);
+  }
+  if (missing.length) log(`[board-batch] generate: ${missing.length} offline package(s) left for the scheduled offline workflow: ${missing.join(', ')}`);
   run(root, 'npm', ['run', '-s', 'generate:artifacts'], { env: offline, quiet: true });
   run(root, 'npm', ['run', '-s', 'build:trail-page-bundle'], { quiet: true });
   run(root, 'npm', ['run', '-s', 'build:avalanche-regions'], { quiet: true });
