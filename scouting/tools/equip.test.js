@@ -13,7 +13,7 @@ const path = require('path');
 function equipWords(texts) {
   const code = 'import sys,json\nsys.path.insert(0,sys.argv[1])\nfrom equip import equip_words\n'
     + 'print(json.dumps([equip_words(t) for t in json.load(sys.stdin)]))';
-  const out = execFileSync('python3', ['-c', code, __dirname], { input: JSON.stringify(texts) });
+  const out = execFileSync('python3', ['-B', '-c', code, __dirname], { input: JSON.stringify(texts) });
   return JSON.parse(out.toString());
 }
 

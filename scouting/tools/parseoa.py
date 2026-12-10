@@ -1,5 +1,5 @@
 import re,sys,html,json,math,os
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode=True; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from equip import equip_words
 S=sys.argv[1]
 import os; os.makedirs(S+'/guides',exist_ok=True)
