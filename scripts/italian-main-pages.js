@@ -217,7 +217,7 @@ function italianTrailIndex(html, italianNames){
   const b = html.indexOf(END);
   if(a < 0 || b < 0) return html;
   const block = html.slice(a, b)
-    .replace(/<a href="trail\.html\?id=([^"]+)"([^>]*)>([^<]*)<\/a>/g, (whole, slug, rest, name) => {
+    .replace(/<a href="trails\/([^"]+)\.html"([^>]*)>([^<]*)<\/a>/g, (whole, slug, rest, name) => {
       const italianName = italianNames && italianNames.get(decodeURIComponent(slug));
       return `<a href="/it/trails/${slug}.html"${rest}>${italianName ? escapeAttribute(italianName).replace(/&quot;/g, '"') : name}</a>`;
     });

@@ -265,6 +265,7 @@
 
   function trailHref(id){
     var regional = global.DoloPawsRegionalData;
+    if (regional && regional.trailHref) return regional.trailHref(id, { from: 'journal.html' }).replace(/&/g, '&amp;');
     var slug = regional && regional.slugFor ? regional.slugFor(id) : id;
     return 'trail.html?id=' + encodeURIComponent(slug) + '&amp;from=journal.html';
   }

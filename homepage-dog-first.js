@@ -74,6 +74,30 @@
     if (age) pick('hpDfAge', age);
   }
 
+  // A guest can take their dog off this device (owner, 10 Dec 2026: a dog
+  // removed here kept coming back, because clearing the name box saved
+  // nothing). The link forgets the device dog and any sign-up draft of it,
+  // then the homepage asks the question again with an empty box.
+  if (existing && !box.hidden) {
+    var anon = [t('hp.wizard.yourDogCap', 'Your dog'), 'Your dog', 'Il tuo cane'].indexOf(existing.name) !== -1;
+    var remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'hp-df-remove';
+    remove.id = 'hpDfRemove';
+    remove.textContent = anon ? t('hp.df.remove.anon', 'Remove your dog') : t('hp.df.remove', 'Remove {name}', { name: existing.name });
+    remove.addEventListener('click', function () {
+      var ctx = window.DoloPawsGuestContext;
+      try {
+        if (ctx && typeof ctx.clearDogDraft === 'function') ctx.clearDogDraft(localStorage, { removeLocalDraft: true });
+        localStorage.removeItem(KEY);
+        localStorage.removeItem('dolopaws-dog-draft');
+      } catch (err) {}
+      existing = null;
+      window.location.replace(window.location.pathname.indexOf('/it/') === 0 ? '/it/' : '/');
+    });
+    nameStep.appendChild(remove);
+  }
+
   nameStep.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = nameInput.value.trim().slice(0, 40);
@@ -90,7 +114,7 @@
     var age = picked('hpDfAge') || 'adult';
     // Keep what the full wizard or an earlier visit said about the dog
     // (energy, heat, steep ground); only name, size and age come from here.
-    var base = existing || {};
+    var base = existing && existing.name === (name || existing.name) ? existing : {};
     var profile = {
       name: name || t('hp.wizard.yourDogCap', 'Your dog'),
       breed: base.breed || '',

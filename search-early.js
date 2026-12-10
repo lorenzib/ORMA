@@ -87,6 +87,7 @@
     // The slug comes with the list; once the walk manifest is in, its slugFor
     // has the final word, as every other trail link on the site.
     var regional = window.DoloPawsRegionalData;
+    if (regional && regional.trailHref) return regional.trailHref({ id: w.id, slug: w.slug });
     var slug = regional && regional.slugFor ? regional.slugFor({ id: w.id, slug: w.slug }) : w.slug;
     return 'trail.html?id=' + encodeURIComponent(slug);
   }

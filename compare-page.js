@@ -160,7 +160,7 @@
     html += entries.map(entry =>
       `<div class="compare-cell compare-head"><div class="compare-area">${esc(entry.area)}</div>` +
       `<h2>${esc(entry.name)}</h2><div class="compare-actions">` +
-      `<a class="btn btn--primary compare-open" href="trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(entry.id) : (entry.id)))}&from=${encodeURIComponent(compareReturn)}">${tx('Open')}</a>` +
+      `<a class="btn btn--primary compare-open" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(entry.id, { from: compareReturn }) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(entry.id) : (entry.id)))}&from=${encodeURIComponent(compareReturn)}`}">${tx('Open')}</a>` +
       `<button type="button" class="btn compare-remove" data-remove-id="${esc(entry.id)}">${tx('Remove')}</button>` +
       '</div></div>'
     ).join('');
