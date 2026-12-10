@@ -139,3 +139,14 @@ describe('a failing child is named', () => {
     await expect(train.main(['--resume'], { log: () => {} })).rejects.toThrow(/--prs=<n,n>, or --update=<PR>/);
   });
 });
+
+describe('withAllFiles', () => {
+  const { withAllFiles } = require('./merge-train');
+  test('a PR under 100 files is left as GitHub gave it', () => {
+    const pr = { number: 1, files: [{ path: 'scouting/batches/a.js' }] };
+    expect(withAllFiles(pr)).toBe(pr);
+  });
+  test('a missing PR passes through', () => {
+    expect(withAllFiles(null)).toBe(null);
+  });
+});
