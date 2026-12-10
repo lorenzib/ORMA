@@ -185,7 +185,7 @@
       const row = el('a', 'app-you-walk');
       const regional = window.DoloPawsRegionalData;
       row.href = entry.trailId
-        ? `/trail.html?id=${encodeURIComponent(regional && regional.slugFor ? regional.slugFor(entry.trailId) : entry.trailId)}`
+        ? (regional && regional.trailHref ? '/' + regional.trailHref(entry.trailId) : `/trail.html?id=${encodeURIComponent(regional && regional.slugFor ? regional.slugFor(entry.trailId) : entry.trailId)}`)
         : '/journal.html';
       const mark = el('span', 'app-you-walkicon');
       mark.appendChild(icon(ROUTE, 22));

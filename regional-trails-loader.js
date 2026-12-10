@@ -67,15 +67,30 @@
     return (manifest.trailSlug && manifest.trailSlug[String(id)]) || String(id);
   }
 
-  // Every in-app link to a trail should read as its title. Falls back to the id
-  // when a trail is not in the manifest, which keeps a link working rather than
-  // emitting an empty one.
+  // Every link to a trail is its own page, trails/<slug>.html, the address
+  // search knows (it/trails/ for an Italian reader). Two keep the app page,
+  // trail.html?id=<slug>: a walk with no page (manifest.noPage, a draft or held
+  // walk) and every link inside the iPhone app, which ships no walk pages.
+  // Falls back to the id when a trail is not in the manifest, which keeps a
+  // link working rather than emitting an empty one.
+  var noPage = new Set(manifest.noPage || []);
+  function hasPage(trailOrId) {
+    var id = resolveTrailId(trailOrId && trailOrId.id ? trailOrId.id : trailOrId);
+    var root = document.documentElement;
+    return !!(manifest.trailSlug && manifest.trailSlug[String(id)]) && !noPage.has(String(id))
+      && !(root && root.classList && root.classList.contains('orma-app'));
+  }
   function trailHref(trailOrId, extra) {
-    var href = 'trail.html?id=' + encodeURIComponent(slugFor(trailOrId));
+    var slug = encodeURIComponent(slugFor(trailOrId));
+    var href = hasPage(trailOrId)
+      ? (document.documentElement && document.documentElement.lang === 'it' ? 'it/trails/' : 'trails/') + slug + '.html'
+      : 'trail.html?id=' + slug;
     if (!extra) return href;
+    var first = href.indexOf('?') < 0;
     Object.keys(extra).forEach(function (key) {
       if (extra[key] === undefined || extra[key] === null || extra[key] === '') return;
-      href += '&' + encodeURIComponent(key) + '=' + encodeURIComponent(extra[key]);
+      href += (first ? '?' : '&') + encodeURIComponent(key) + '=' + encodeURIComponent(extra[key]);
+      first = false;
     });
     return href;
   }
