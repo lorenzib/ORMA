@@ -2855,6 +2855,11 @@
   const requestedNext = new URLSearchParams(window.location.search).get('next');
   let activeReturnTarget = safeReturnTarget(requestedNext);
   let returnFocus = null;
+  // A sign-up asked for in the middle of something (save a dog's profile, a
+  // walk, a review) opens as a pop-up over the page: a card on computers, a
+  // sheet from the bottom on phones (owner, 10 Dec 2026). The header's
+  // Log in stays the full page with the slim bar.
+  let popup = false;
   const focusableSelector = 'button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 
   function resultMessage(result){
@@ -3104,6 +3109,13 @@
     setMode(mode);
     returnFocus = document.activeElement && document.activeElement !== document.body
       ? document.activeElement : accountBtn;
+    modal.classList.toggle('auth-modal--popup', popup);
+    const card = modal.querySelector('.modal');
+    const bar = modal.querySelector('.auth-bar');
+    if(closeBtn && card && bar){
+      if(popup) card.insertBefore(closeBtn, card.firstChild);
+      else bar.appendChild(closeBtn);
+    }
     modal.hidden = false;
     document.body.classList.add('auth-modal-open');
     setTimeout(() => emailInput.focus(), 0);
@@ -3178,7 +3190,7 @@
     if(emailStartBtn) emailStartBtn.hidden = !quick;
   }
 
-  if(accountBtn) accountBtn.addEventListener('click', () => { signupWords = null; emailFormOpen = false; openModal(); });
+  if(accountBtn) accountBtn.addEventListener('click', () => { signupWords = null; emailFormOpen = false; popup = false; openModal(); });
 
   // Everything below only exists on pages that include the auth modal
   // (index, browse). Wiring it unguarded crashed this whole script on the
@@ -3187,7 +3199,8 @@
   if(modal){
 
   closeBtn.addEventListener('click', closeModal);
-  // The dialog is a full page now: a click beside the card is not a way out.
+  // The full page has no outside; the pop-up closes on a click beside it.
+  modal.addEventListener('click', (e) => { if(popup && e.target === modal) closeModal(); });
   modal.addEventListener('keydown', (e) => {
     if(e.key === 'Escape'){
       e.preventDefault();
@@ -3344,6 +3357,7 @@
         ? { title: options.title || '', hint: options.hint || '', quick: options.quick !== false }
         : null;
       emailFormOpen = false;
+      popup = !(options && options.popup === false);
       setMode('signup');
       openModal();
     },
@@ -3351,6 +3365,7 @@
       if(options && options.next) activeReturnTarget = safeReturnTarget(options.next);
       signupWords = null;
       emailFormOpen = false;
+      popup = !!(options && options.popup);
       setMode('login');
       openModal();
     },
