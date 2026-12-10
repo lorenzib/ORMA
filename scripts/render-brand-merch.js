@@ -6,8 +6,11 @@
  *
  * Writes images/brand/merch/:
  *   - lettering on its own, ORMA and the tagline, in brand dark green and cream;
- *   - the original logo tile beside or above the lettering;
- *   - the logo tile and the paw cut out of it, at 4096 px.
+ *   - the logo tile beside or above the lettering.
+ *
+ * The tile on its own at 4096 px (orma-logo-4096.png) comes from
+ * scripts/build-app-icons.py. orma-paw-4096.png is the cut-out that script
+ * draws the logo from: it is a source file, and nothing here rewrites it.
  *
  * Lettering is outlined, so a printer or embroiderer needs no fonts. The fonts
  * are fixed-weight copies of the site's variable fonts (images/brand/fonts),
@@ -15,8 +18,7 @@
  *   fonttools varLib.instancer BricolageGrotesque.ttf wght=700 opsz=96 wdth=100
  *   fonttools varLib.instancer Inter.ttf wght=600 opsz=32
  *
- * The logo itself is the 512px JPEG inside logo.svg, so it is embedded, not
- * traced: tracing it lost the fine contour lines and was worse than enlarging.
+ * The logo itself is the 1024px picture inside logo.svg, embedded as it is.
  *
  * Usage: node scripts/render-brand-merch.js
  */
@@ -42,7 +44,7 @@ const embedded = logo.match(/href="(data:image\/[a-z]+;base64,[^"]+)"/);
 if (!embedded) throw new Error('logo.svg no longer embeds a raster image; update this script.');
 const LOGO = embedded[1];
 
-// The tile clipped inside the JPEG's own rounded edge, which shows as a light rim when enlarged.
+// The tile clipped a little inside the picture's edge.
 const TILE_INSET = 20, TILE_SIZE = 472, TILE_RADIUS = 96;
 const tile = (x, y, size) => {
   const k = size / TILE_SIZE;
@@ -140,81 +142,12 @@ async function renderPieces(page) {
   }
 }
 
-// The tile alone at 4096 px, and the paw cut out of it with the green removed.
-// Runs in the page: canvas does the enlarging and the pixel work.
-async function renderLogoAndPaw(page) {
-  await page.setContent('<canvas id="c"></canvas>');
-  const { logoPng, pawPng } = await page.evaluate(async (src, inset, size, radius) => {
-    const img = new Image(); img.src = src; await img.decode();
-    const N = 4096, k = N / size;
-    const c = document.getElementById('c'); c.width = c.height = N;
-    const g = c.getContext('2d'); g.imageSmoothingQuality = 'high';
-
-    g.save(); g.beginPath(); g.roundRect(0, 0, N, N, radius * k); g.clip();
-    g.drawImage(img, -inset * k, -inset * k, 512 * k, 512 * k); g.restore();
-    const logoPng = c.toDataURL('image/png');
-
-    // Only pixels well inside the tile may survive: its soft edge would otherwise read as a line.
-    const m = document.createElement('canvas'); m.width = m.height = N;
-    const mg = m.getContext('2d'); mg.fillStyle = '#fff';
-    mg.beginPath(); mg.roundRect(10 * k, 10 * k, N - 20 * k, N - 20 * k, (radius - 10) * k); mg.fill();
-    const keep = mg.getImageData(0, 0, N, N).data;
-    // Paint outside it dark so the background fill below takes it too.
-    g.fillStyle = '#000'; g.beginPath(); g.rect(0, 0, N, N);
-    g.roundRect(10 * k, 10 * k, N - 20 * k, N - 20 * k, (radius - 10) * k); g.fill('evenodd');
-    const im = g.getImageData(0, 0, N, N), d = im.data;
-    const lum = i => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
-
-    // Background: every dark pixel reachable from the edge. The pad's own contour lines are
-    // enclosed by its cream outline, so they are never reached.
-    const LO = 95, HI = 150, bg = new Uint8Array(N * N), stack = [];
-    for (let i = 0; i < N; i++) stack.push(i, (N - 1) * N + i, i * N, i * N + N - 1);
-    while (stack.length) {
-      const p = stack.pop();
-      if (bg[p] || lum(p * 4) >= LO) continue;
-      bg[p] = 1;
-      const x = p % N;
-      if (x > 0) stack.push(p - 1);
-      if (x < N - 1) stack.push(p + 1);
-      if (p >= N) stack.push(p - N);
-      if (p < N * (N - 1)) stack.push(p + N);
-    }
-    // The contour lines between the toes and the pad are drawn on the background, darker than
-    // the green. Keep them as dark strokes whose opacity follows how much darker they are.
-    const sample = [];
-    for (let p = 0; p < N * N; p += 97) if (bg[p] && keep[p * 4 + 3] === 255) sample.push(lum(p * 4));
-    sample.sort((a, b) => a - b);
-    const green = sample[Math.floor(sample.length * 0.5)], ink = sample[Math.floor(sample.length * 0.01)];
-    let minX = N, minY = N, maxX = 0, maxY = 0;
-    for (let p = 0; p < N * N; p++) {
-      const i = p * 4, x = p % N, y = (p / N) | 0;
-      if (bg[p]) {
-        let a = keep[i + 3] === 255 ? (green - lum(i)) / (green - ink) : 0;
-        a = Math.min(1, Math.max(0, (a - 0.3) / 0.7)); // ignore JPEG grain in the flat green
-        d[i] = 0x1E; d[i + 1] = 0x26; d[i + 2] = 0x21; d[i + 3] = Math.round(255 * a);
-      } else if ((x > 0 && bg[p - 1]) || (x < N - 1 && bg[p + 1]) || (y > 0 && bg[p - N]) || (y < N - 1 && bg[p + N])) {
-        d[i + 3] = Math.round(255 * Math.min(1, Math.max(0, (lum(i) - LO) / (HI - LO))));
-      }
-      if (d[i + 3] > 40) { minX = Math.min(minX, x); maxX = Math.max(maxX, x); minY = Math.min(minY, y); maxY = Math.max(maxY, y); }
-    }
-    g.putImageData(im, 0, 0);
-    const pad = 48, w = maxX - minX + 1 + 2 * pad, h = maxY - minY + 1 + 2 * pad;
-    const o = document.createElement('canvas'); o.width = w; o.height = h;
-    o.getContext('2d').drawImage(c, minX - pad, minY - pad, w, h, 0, 0, w, h);
-    return { logoPng, pawPng: o.toDataURL('image/png') };
-  }, LOGO, TILE_INSET, TILE_SIZE, TILE_RADIUS);
-  fs.writeFileSync(path.join(OUT, 'orma-logo-4096.png'), Buffer.from(logoPng.split(',')[1], 'base64'));
-  fs.writeFileSync(path.join(OUT, 'orma-paw-4096.png'), Buffer.from(pawPng.split(',')[1], 'base64'));
-  console.log('wrote images/brand/merch/orma-logo-4096.png and orma-paw-4096.png');
-}
-
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await (await loadPuppeteer()).launch();
   try {
     const page = await browser.newPage();
     await renderPieces(page);
-    await renderLogoAndPaw(page);
   } finally {
     await browser.close();
   }

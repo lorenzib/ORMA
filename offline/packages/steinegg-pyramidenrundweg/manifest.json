@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "steinegg-pyramidenrundweg",
   "name": "Pyramidenrundweg, Steinegg",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.652Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:48.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607873,
+  "packageBytes": 608112,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.47476,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.2,
     "ascentM": 174,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pyramidenrundweg, Steinegg OSM offline map",
       "url": "map.svg",
-      "bytes": 411090,
-      "sha256": "88b434b2fd111cb400947a0f433e54500be11cf107a61185ff6529270ef4a8ad"
+      "bytes": 411283,
+      "sha256": "b070c5dc9705a7d451d7fd5bc9d22dcb94e61c7eea66d27c0f1032a65dcbff41"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Pyramidenrundweg, Steinegg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 55190,
-      "sha256": "b14170a211dcbfcd05998a220bf755deef7899df8c1a2b5e01a2b2314097b544"
+      "sha256": "71c5a64d475b9d496db3fb3e83d2f7d41c2243245b37e7c1a9ff8ea52b3b216e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Pyramidenrundweg, Steinegg stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 826,
-      "sha256": "14f1865a3ade8f7f854a43fa728c70e3c3b092a5e2d6504aab8e5f64996345ca"
+      "bytes": 872,
+      "sha256": "9357da6e8ff7285a533d9890211cfce66f3624f95d61c76efb116308805f06e6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Pyramidenrundweg, Steinegg safety information",
       "url": "safety.json",
       "bytes": 2446,
-      "sha256": "201af672a42dfd425f547161e6b7259d097afdb7bd34eb1a76eb1fb5c935bf80"
+      "sha256": "c3fbd6974720436c4e909b231bad2aba4ffe1f42de04a3c6ea03f0afa37c06ce"
     }
   ]
 }

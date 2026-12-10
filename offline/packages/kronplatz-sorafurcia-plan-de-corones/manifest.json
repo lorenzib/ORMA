@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-sorafurcia-plan-de-corones",
   "name": "Sorafurcia to Plan de Corones",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.005Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:46.617Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 831837,
+  "packageBytes": 832079,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.73209,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.8,
     "ascentM": 917,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sorafurcia to Plan de Corones OSM offline map",
       "url": "map.svg",
-      "bytes": 428986,
-      "sha256": "27608e3ff3af76113485081e8fbded9f863f9ef4e1aa2ae6295333e2220ac90f"
+      "bytes": 429179,
+      "sha256": "015c7e1643a044e0cae3e9d0ab100f7f779d3ea935b48213ab0c31e708ff0d1c"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sorafurcia to Plan de Corones routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 232453,
-      "sha256": "6e1f5dc6dbbc6a652b3a9209314aaf6e19020daad7e655cb936bf1a5e6e413b5"
+      "sha256": "fd967e7d52e62a74b540196f669fc96efcdfadc0cf85888444149a8a9aeea2e8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sorafurcia to Plan de Corones stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "948fba7991b57eefdf493033817c9cba9f116127a59ca4ce9d7b9def951c7208"
+      "bytes": 953,
+      "sha256": "8e9ee3f2cea2267ce44bf70261fb223fffbb0b6db7459d6fc32084d2d555021d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sorafurcia to Plan de Corones safety information",
       "url": "safety.json",
       "bytes": 2842,
-      "sha256": "9c92f4c2bb0f2094f72e4285172e8b95339b25324c7063bcb0e62e61bf81aeef"
+      "sha256": "135ffcad8dd8f0aeb46ff73255380f841c2aa16ea73fa64c26beab17ed10e5b7"
     }
   ]
 }

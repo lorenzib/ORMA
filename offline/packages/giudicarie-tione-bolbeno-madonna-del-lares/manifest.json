@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "giudicarie-tione-bolbeno-madonna-del-lares",
   "name": "Tione – Bolbeno – Madonna del Lares",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.949Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:54.550Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 969250,
+  "packageBytes": 969443,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01737,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Tione – Bolbeno – Madonna del Lares OSM offline map",
       "url": "map.svg",
-      "bytes": 754737,
-      "sha256": "e17c35313a996213642d1b67ad6159e081d70739316bf6ae88a1862d89bdd5e8"
+      "bytes": 754930,
+      "sha256": "7f6db6bc656d04c6345b010489f50d5dad921b52226cdfd20fd19c8d0f3e7ae8"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Tione – Bolbeno – Madonna del Lares routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77055,
-      "sha256": "35b89d7de111c0d4ddd53b51c3df6a81b313d4cf4b9839a6c44ad2f2a93e1a3c"
+      "sha256": "fdf0fcccc4cbc26ee344826104324bd2e7cb8bd0b8252a8f45e0dc7db698fd0e"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Tione – Bolbeno – Madonna del Lares stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 889,
-      "sha256": "5107d0675d026a51f2438848d9daf5281fd6a244c1410ed9023784d390b185c6"
+      "sha256": "b0aaa133959870da8ac3de0249980f57f83e96d22a595daf946c514794581ff6"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Tione – Bolbeno – Madonna del Lares safety information",
       "url": "safety.json",
       "bytes": 3238,
-      "sha256": "e0f05d6baf3730cce43b765547c4f0449fd8e881d70bbcd482d0d415a3a0fc31"
+      "sha256": "ebe3641443d895f9c2ca239977cfd099b4b05f8664b165c8960ee554899cca6c"
     }
   ]
 }

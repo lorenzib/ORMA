@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-prato-di-sorte",
   "name": "Prato di Sorte",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.875Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:34.872Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 616641,
+  "packageBytes": 616832,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.35471,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Prato di Sorte OSM offline map",
       "url": "map.svg",
-      "bytes": 380162,
-      "sha256": "04ad9818b935e0e22de43c5ec625333ae10e4c803c61b46a57f879b4b3cc09d4"
+      "bytes": 380355,
+      "sha256": "a4a967c65ce3579e271bec8d1b6aa12f3728d871b3a8896188db21d2b549086b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Prato di Sorte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 98174,
-      "sha256": "9dad5a02e40b37a6d5570041b0b4ce1e60c8bcdcf7c8a84f59a1159e266f859b"
+      "sha256": "a80a4bd8ce6ba8d8ad3300213af890dddc217bd605c84e8010ea666914c1ba34"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Prato di Sorte stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "3131db7b99737aa361b2d5274ce0dacb7f882c22b9ddce4041f0fec459607a7b"
+      "bytes": 883,
+      "sha256": "03522cb769c020bafe6746bdd6cbaa9092ed7aee303ae08b34bfb92f183cd1c0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Prato di Sorte safety information",
       "url": "safety.json",
       "bytes": 2304,
-      "sha256": "0fdbfcef5ca8dee1429919f42cdb03452ba2c887667127ec484b227ff6e7af68"
+      "sha256": "be0e5c5ca734749aaad62fb99be2328c6fd7f8d5bad5b87e9fe02d26d34f4fe3"
     }
   ]
 }

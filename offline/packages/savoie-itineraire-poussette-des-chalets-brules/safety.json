@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "savoie-itineraire-poussette-des-chalets-brules",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

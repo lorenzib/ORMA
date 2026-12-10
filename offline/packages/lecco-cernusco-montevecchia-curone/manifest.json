@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lecco-cernusco-montevecchia-curone",
   "name": "Montevecchia hills loop from Cernusco station",
-  "version": "2026.11.30-beta.1",
-  "generatedAt": "2026-11-30T14:27:56.978Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:06.991Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1176248,
+  "packageBytes": 1176294,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69059,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.3,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Montevecchia hills loop from Cernusco station routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 342999,
-      "sha256": "c3c0b84de7bae03bdda8bae469a7ce9750ada98781506236a67b24e408de5201"
+      "sha256": "189ce8135cc579ce8e064ba9a9ee5ad1e329f2994f1e716592ec6239a9707057"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Montevecchia hills loop from Cernusco station stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "77d51263f3575b8a00c39cf1b7f4370972d12e5b4b3fdcfc16b3fbec9428bfae"
+      "bytes": 933,
+      "sha256": "05e4d9cf5bde701b9d447f927e24bd78894b16ac42cc55499e15ca8b576205f3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Montevecchia hills loop from Cernusco station safety information",
       "url": "safety.json",
       "bytes": 2453,
-      "sha256": "94b49cad46f861a732f3ba95ab544617bc8d3feb470128ef2dd8eb504c776438"
+      "sha256": "0e985467c7b2f8e59eb095f22c4008fe6a6a0e2ccf2ed687a8eb0410febdd823"
     }
   ]
 }

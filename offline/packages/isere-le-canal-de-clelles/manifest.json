@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-canal-de-clelles",
   "name": "Clelles canal loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.969Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:39.398Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 410339,
+  "packageBytes": 410628,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.81945,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.8,
     "ascentM": 92,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Clelles canal loop OSM offline map",
       "url": "map.svg",
-      "bytes": 207680,
-      "sha256": "be8b7b610e5cb705ecaff159e391664e137e28b127434463bd1aaa1df715aae2"
+      "bytes": 207873,
+      "sha256": "40cd46b8cb743869b590e5f04c41021385377154b594429edd936348eedf7a56"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Clelles canal loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 67825,
-      "sha256": "ce274c02429b710c3c67ab717d362437f9d17b0fe28e0b90603d07cb3554cda8"
+      "sha256": "8755ffdc2748b19e3803adf6ec45a897f199ad45be9e4b03030e5a0c45552bf8"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Clelles canal loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 873,
-      "sha256": "c9f3a37db21ed8f7589404b00939986f5f26b8cf27d01f13935fcc6e80770419"
+      "bytes": 969,
+      "sha256": "6bcb7a6ab580080cdb3fb594b96e05f762379b2129a182119b2bc953059221b3"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Clelles canal loop safety information",
       "url": "safety.json",
       "bytes": 1976,
-      "sha256": "f6a55ffe80a0feb762fcb0980733ca70bf15b3c30bd19a705f538007801b47d0"
+      "sha256": "2ef4067ce8bdebf9527b0b1b4f0ee6916399996a4e03c9e514192d74bd8c0917"
     }
   ]
 }

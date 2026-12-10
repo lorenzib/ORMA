@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "eggental-passo-nigra-baita-messnerjoch",
   "name": "Passo Nigra to the Baita Messnerjoch",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.749Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:41.801Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 471805,
+  "packageBytes": 472096,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44353,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.9,
     "ascentM": 242,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo Nigra to the Baita Messnerjoch OSM offline map",
       "url": "map.svg",
-      "bytes": 275559,
-      "sha256": "793d45446cd18570a1950256d5d03dcf9e7f3391494e99cef21f5e9eda6c72e0"
+      "bytes": 275752,
+      "sha256": "885d002b6700baa28476639a711cf5ae06d4f97e74ececda8fb72c0096c52ce3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Passo Nigra to the Baita Messnerjoch routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59982,
-      "sha256": "aaf2bcc288c5b842fe5c43954167823f3c221705a2192d4444dcd59dfc8efcf0"
+      "sha256": "981a0f00faa1e5b1acf3830356ab4237cc56b8d8e2f90a9c7b85cc7aa70f1578"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Passo Nigra to the Baita Messnerjoch stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 902,
-      "sha256": "162d0bab970297aa9bb119c5c6bdd41f40db7d36b60ac14bbd0493c2b32f5967"
+      "bytes": 1000,
+      "sha256": "1e8e3984d8d5a4c03196f6c9d21f669476ce496330ff9e0d818fa3527d54d7ed"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Passo Nigra to the Baita Messnerjoch safety information",
       "url": "safety.json",
       "bytes": 1828,
-      "sha256": "dcae44c8b0b8cb1ed8393db4bbe34a012f34f6f43835c45679ce7e0687a6a1a1"
+      "sha256": "aeefe9132d0f4f596ba17eed14fc02c679baf6f42f2edee1c68550986d015b7a"
     }
   ]
 }

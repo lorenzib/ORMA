@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valtellina-val-di-rezzalo-san-bernardo",
+  "distanceKm": 6.1,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1571
+    },
+    {
+      "km": 0.5,
+      "elev": 1603
+    },
+    {
+      "km": 0.9,
+      "elev": 1660
+    },
+    {
+      "km": 1.4,
+      "elev": 1743
+    },
+    {
+      "km": 1.9,
+      "elev": 1815
+    },
+    {
+      "km": 2.4,
+      "elev": 1844
+    },
+    {
+      "km": 2.7,
+      "elev": 1921
+    },
+    {
+      "km": 2.8,
+      "elev": 1915
+    },
+    {
+      "km": 3.2,
+      "elev": 1896
+    },
+    {
+      "km": 3.7,
+      "elev": 1892
+    },
+    {
+      "km": 4.1,
+      "elev": 1815
+    },
+    {
+      "km": 4.6,
+      "elev": 1764
+    },
+    {
+      "km": 5,
+      "elev": 1715
+    },
+    {
+      "km": 5.5,
+      "elev": 1615
+    },
+    {
+      "km": 5.9,
+      "elev": 1543
+    },
+    {
+      "km": 6,
+      "elev": 1519
+    },
+    {
+      "km": 6.1,
+      "elev": 1571
+    }
+  ]
+}

@@ -339,6 +339,18 @@
       ],
       "highPoint": 1577
     },
+    "bresimo-sat-bordolona-passo-alplaner": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 2428
+    },
+    "bresimo-sat-preghena-sella-di-zoccolo": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 2415
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
         "IT-32-BZ-08",
@@ -943,6 +955,14 @@
         "IT-32-TN-16"
       ],
       "highPoint": 2164
+    },
+    "fassa-sat-passo-costalunga-paolina-hirzelweg": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02",
+        "IT-32-TN-09"
+      ],
+      "highPoint": 2221
     },
     "fassa-sat-san-pellegrino-passo-valles": {
       "regions": [
@@ -1791,6 +1811,24 @@
       ],
       "highPoint": 2524
     },
+    "oetztal-kleblealm-soelden": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1995
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "regions": [
+        "AT-07-21"
+      ],
+      "highPoint": 2265
+    },
+    "oetztal-stallwiesalm-winter": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1913
+    },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [
         "IT-25-BG-01",
@@ -2189,13 +2227,6 @@
         "IT-34-BL-05"
       ],
       "highPoint": 938
-    },
-    "osm-14058492": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-01"
-      ],
-      "highPoint": 689
     },
     "osm-14058632": {
       "regions": [
@@ -4000,6 +4031,18 @@
         "IT-25-SO-03"
       ],
       "highPoint": 2075
+    },
+    "valtellina-val-di-rezzalo-san-bernardo": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1921
+    },
+    "valtellina-val-zebru-baite-campo": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1993
     },
     "veneto-archeovia-campetto-cima-marana": {
       "regions": [

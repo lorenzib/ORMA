@@ -671,6 +671,21 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "hours": 6.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "hours": 4.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1976,6 +1991,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-kleblealm-soelden": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-stallwiesalm-winter": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -2166,11 +2196,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "osm-12121548": {
-      "hours": 5.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "osm-12121798": {
       "hours": 4.9,
       "noSunShare": 0,
@@ -2330,11 +2355,6 @@
       "hours": 5.8,
       "noSunShare": 0,
       "points": 20
-    },
-    "osm-14058492": {
-      "hours": 5,
-      "noSunShare": 0,
-      "points": 11
     },
     "osm-14058632": {
       "hours": 4.8,

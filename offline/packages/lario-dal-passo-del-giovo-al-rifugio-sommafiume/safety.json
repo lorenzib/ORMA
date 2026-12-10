@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "lario-dal-passo-del-giovo-al-rifugio-sommafiume",
-  "generatedAt": "2026-11-04T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 5.1,
     "ascentM": 168,
-    "highestPointM": 1834,
+    "highestPointM": 1835,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Moderate",
     "shadePercent": 0
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-04",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

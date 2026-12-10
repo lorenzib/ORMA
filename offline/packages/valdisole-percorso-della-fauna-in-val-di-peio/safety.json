@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valdisole-percorso-della-fauna-in-val-di-peio",
-  "generatedAt": "2026-11-11T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 12.9,
     "ascentM": 799,
-    "highestPointM": 2456,
+    "highestPointM": 2459,
     "expectedDuration": "5 h",
     "difficulty": "Hard",
     "shadePercent": 53
@@ -73,7 +73,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-11",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

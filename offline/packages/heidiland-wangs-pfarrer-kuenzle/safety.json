@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "heidiland-wangs-pfarrer-kuenzle",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6,
     "ascentM": 167,
-    "highestPointM": 637,
+    "highestPointM": 643,
     "expectedDuration": "1 h 50 min",
     "difficulty": "Moderate",
     "shadePercent": 12
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-fazzon-lago-dei-caprioli",
   "name": "Rifugio Fazzon – Lago dei Caprioli",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.777Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.058Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 186650,
+  "packageBytes": 186892,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28843,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 13,
+    "pointCount": 14,
     "distanceKm": 1.5,
     "ascentM": 62,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Fazzon – Lago dei Caprioli OSM offline map",
       "url": "map.svg",
-      "bytes": 31090,
-      "sha256": "d571342ea70d6923f1083ff826283f061f75791ddda9475f75f2fc1dd9b32616"
+      "bytes": 31283,
+      "sha256": "e6b565b1a4b2537fd5b43b3534b80688f791f63681f0ed62639a13895e7a6118"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Rifugio Fazzon – Lago dei Caprioli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 26788,
-      "sha256": "d7862e173b580747f2f36661bc0f7fbeae06e54b2fb1a103e453321b6a2e4c0d"
+      "sha256": "c7c1579bdcb18520b42871d349184097f2af9ea05952f4b7615c967e68500c82"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rifugio Fazzon – Lago dei Caprioli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 799,
-      "sha256": "7e563db2d01d884859cb84974ee0328b24ef2c25ecd72c12f98b604f482777cc"
+      "bytes": 848,
+      "sha256": "57bb5b891bea3e73109e83111fcc5abcb8742449ef1d4813c96eab477a35db10"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Fazzon – Lago dei Caprioli safety information",
       "url": "safety.json",
       "bytes": 1703,
-      "sha256": "9c8f6f45c589324b2dc6022d5002580af627af37b1dd0c4aaa8c41ff43f3ca70"
+      "sha256": "eac786bf18ab6042ecc5254c8fb8d5db9f18eb88f783fba0b72f0c8bb44dfdda"
     }
   ]
 }

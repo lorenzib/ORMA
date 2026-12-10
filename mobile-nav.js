@@ -13,7 +13,7 @@
   const navigationScript=document.currentScript;
   if(!window.ORMADeviceHandoff&&navigationScript&&navigationScript.src&&!document.querySelector('script[data-orma-device-handoff]')){
     const handoffScript=document.createElement('script');
-    handoffScript.src=new URL('device-handoff.js?v=20260901-1',navigationScript.src).href;
+    handoffScript.src=new URL('device-handoff.js?v=20261208-2',navigationScript.src).href;
     handoffScript.defer=true;
     handoffScript.dataset.ormaDeviceHandoff='true';
     document.head.appendChild(handoffScript);
@@ -961,6 +961,10 @@
       extras.forEach(el => linksEl.appendChild(el));
     }
 
+    // Declared before the first renderHeader(): activeKey() reads it on the
+    // Collections page, and reading it ahead of its declaration threw there
+    // and stopped the rest of this file (found 9 Dec 2026).
+    let tabbarMode = false;
     const summary = authSummary();
     renderHeader(!!summary, summary && summary.name ? String(summary.name) : '');
 
@@ -995,7 +999,6 @@
     // iPhone app uses the same bar (owner, 6 Dec: the app matches the
     // website); there Trails opens the app's map and list, and recording a
     // walk keeps the whole screen for its own controls.
-    let tabbarMode = false;
     function installTabbar(){
       if(document.querySelector('.site-tabbar')) return;
       tabbarMode = true;

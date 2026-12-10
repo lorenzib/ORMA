@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valda-lago-di-valda",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 11.4,
     "ascentM": 650,
-    "highestPointM": 1412,
+    "highestPointM": 1421,
     "expectedDuration": "4 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 55
@@ -72,7 +72,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

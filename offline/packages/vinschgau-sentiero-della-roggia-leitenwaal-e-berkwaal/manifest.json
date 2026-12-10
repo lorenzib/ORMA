@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-sentiero-della-roggia-leitenwaal-e-berkwaal",
   "name": "Leitenwaal and Berkwaal, Schluderns",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.981Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:28.064Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 615919,
+  "packageBytes": 615887,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.65854,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3576,
-    "edgeCount": 3626,
+    "nodeCount": 3572,
+    "edgeCount": 3622,
     "trailNodeCount": 444,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.7,
     "ascentM": 290,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Leitenwaal and Berkwaal, Schluderns OSM offline map",
       "url": "map.svg",
-      "bytes": 284638,
-      "sha256": "ace41785ee817a85c4f97bb6cf5d85b3c1fab9875862bdc718afa85277ab437f"
+      "bytes": 284719,
+      "sha256": "776cbc1e1b2a0aa95e23f7ec243420f27f15b9129fd2e9719ed650890fe1dd35"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Leitenwaal and Berkwaal, Schluderns routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 179459,
-      "sha256": "391afe026802d4b681fbc60049a5caaa9fd176dc489f04084c546a0db8223df8"
+      "bytes": 179257,
+      "sha256": "5a9cec9f679dd6ef0de78eecd7820efe90b9906624587885c0f8af53ea493852"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Leitenwaal and Berkwaal, Schluderns stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 911,
-      "sha256": "7f2bb8e9a8d4c500a013a1d8472a567b2862d3996c468001a07105c5222c032e"
+      "bytes": 1000,
+      "sha256": "a34e47c41ad1274dd59961e8ab92d898b98ea83dd58859ed14babf56a7b91425"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Leitenwaal and Berkwaal, Schluderns safety information",
       "url": "safety.json",
       "bytes": 2674,
-      "sha256": "ea9258befb57b0497180cd63a20f5c3fc475b22d8b9f91e271ce82960731715c"
+      "sha256": "786e14d8862457fb6b802df1b839f5db41cccb8b10114925736a7289a33bbab8"
     }
   ]
 }

@@ -735,18 +735,29 @@
     window.addEventListener('orma-route-view-changed', paintPersonalMatch);
 
     // Trail description inside the white box
+    // About this walk (owner's layout B, 9 Dec 2026): a short summary, then
+    // a few labelled rows with ORMA print icons, set bare like the dog
+    // cautions. A walk written for the layout (data/trail-about.json) shows
+    // its summary and rows; any other walk shows its description and its
+    // notes as plain text, no boxed "Good to know".
     const descEl = $('matchDescription');
-    if (descEl && t.desc) {
-      descEl.textContent = cardCopy(readerWords(t.desc));
-    }
-
-    // "Good to know" and "When to go" used to be on the Google page only:
-    // the summer road booking, parking rules, the months a board publishes,
-    // cows on the pastures. One trail page carries all of it (audit finding 1).
+    const aboutRows = $('td2AboutRows');
     const tipsEl = $('td2GoodToKnow');
-    if (tipsEl && t.tips && t.curated !== false) {
-      tipsEl.innerHTML = `<b>${esc(tx('Good to know'))}</b> ${esc(readerWords(t.tips))}`;
-      tipsEl.hidden = false;
+    if (t.about && (t.about.summary || (t.about.rows || []).length)) {
+      if (descEl) descEl.textContent = cardCopy(trailWords(t.about.summary || ''));
+      if (aboutRows && window.ORMAIcons) {
+        aboutRows.innerHTML = (t.about.rows || []).map(row => `<li>${window.ORMAIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+          + `<span><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</span></li>`).join('');
+        aboutRows.hidden = !aboutRows.children.length;
+      }
+    } else {
+      if (descEl && t.desc) descEl.textContent = cardCopy(readerWords(t.desc));
+      // The notes that used to sit in the "Good to know" box: the summer road
+      // booking, parking rules, cows on the pastures (audit finding 1).
+      if (tipsEl && t.tips && t.curated !== false) {
+        tipsEl.textContent = readerWords(t.tips);
+        tipsEl.hidden = false;
+      }
     }
     const whenCard = $('td2WhenCard');
     const whenHtml = whenToGoHtml(t);
@@ -921,185 +932,172 @@
     // them again on the same event, and only to rows that lack one.
   }
 
-  /* ---- Getting there + getting around, keep travel to the trailhead
-     separate from the numbered waymarks used once the walk begins. ----- */
-  (function parking() {
-    const card = $('td2ParkingCard'), grid = $('td2ParkingGrid'), maps = $('td2MapsLink');
-    const aroundCard = $('td2GettingAroundCard'), aroundGrid = $('td2GettingAroundGrid');
-    if (!card || !grid || !aroundCard || !aroundGrid) return;
+  /* ---- Your walk, step by step: the start, the signs to look for and the
+     turns, in walking order, in one card (owner's layout B, 9 Dec 2026).
+     It replaced the separate "Where to start" and "How to follow this
+     route" cards, which a reader had to match up with each other. ----- */
+  (function walkSteps() {
+    const card = $('td2ParkingCard'), list = $('td2ParkingGrid'), maps = $('td2MapsLink');
+    if (!card || !list) return;
     const sp = t.startPoint || {};
     const lat = typeof sp.lat === 'number' ? sp.lat : t.lat;
     const lng = typeof sp.lng === 'number' ? sp.lng : t.lng;
-    const pin = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2E4034" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>';
-    const routeRefs = window.DoloPawsTrailRouteRefs
-      ? window.DoloPawsTrailRouteRefs.forTrail(t)
-      : [];
+    const routeRefsApi = window.DoloPawsTrailRouteRefs;
+    const routeRefs = routeRefsApi ? routeRefsApi.forTrail(t) : [];
     const startLabel = cardCopy(trailWords(sp.label) || t.valley || t.area || tx('the marked trailhead'))
-      // `Start here, Lift station Vinouve` -- the comma is part of the prefix,
-      // and leaving it printed "Head to , Lift station Vinouve". trail-trust
-      // strips the same prefix with `/^Start here\s*[,—-]\s*/i`; this copy of
-      // the rule did not list the comma at all.
+      // `Start here, Lift station Vinouve` -- the comma is part of the prefix.
       .replace(/^Start here\s*[,.:;—–-]*\s*/i, '')
       // The label may already be Italian (trailWords above).
       .replace(/^(?:Parti da qui|Partenza qui)\s*[,.:;—–-]*\s*/i, '');
     const routeSequence = routeRefs.join(' → ');
     const hasSectionOnlyRefs = Array.isArray(t.routeRefSegments) && t.routeRefSegments.length > 0;
-    const routeSwitches = window.DoloPawsTrailRouteRefs
-      ? window.DoloPawsTrailRouteRefs.switchesForTrail(t)
-      : [];
-    const verifiedRouteGuidance = t.routeNumberGuidance && typeof t.routeNumberGuidance === 'object'
+    const routeSwitches = routeRefsApi ? routeRefsApi.switchesForTrail(t) : [];
+    const guidance = t.routeNumberGuidance && typeof t.routeNumberGuidance === 'object'
       ? t.routeNumberGuidance
       : null;
-    const guidanceIsLandmarkLed = verifiedRouteGuidance && verifiedRouteGuidance.mode === 'landmarks';
-    const routeBadges = routeRefs.length
-      ? `<div class="td2-route-ref-list" aria-label="${tx('Trail numbers in order')}">${routeRefs.map((ref, index) =>
-          `${index ? '<span class="td2-route-ref-arrow" aria-hidden="true">→</span>' : ''}<span class="td2-route-ref">${esc(ref)}</span>`
-        ).join('')}</div>`
-      : '';
-    const switchGuidance = routeSwitches.length
-      ? `<ol class="td2-route-switch-list">
-          <li>${tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) })}</li>
-          ${routeSwitches.map(item => {
-            const atKm = item.km == null ? tx('At the junction') : tx('At approximately km {km}', { km: esc(item.km.toFixed(1).replace(/\.0$/, '')) });
-            const nearby = (Array.isArray(t.rifugi) ? t.rifugi : []).find(place =>
-              Number.isFinite(Number(place && place.km)) && item.km != null && Math.abs(Number(place.km) - item.km) <= 0.15);
-            const switchVars = { at: atKm, from: esc(item.from), to: esc(item.to) };
-            return `<li>${nearby
-              ? tx('{at}, near {place}, switch from trail <b>{from}</b> to trail <b>{to}</b>.', { ...switchVars, place: esc(nearby.name) })
-              : tx('{at}, switch from trail <b>{from}</b> to trail <b>{to}</b>.', switchVars)}</li>`;
-          }).join('')}
-          <li>${tx('Stay on trail <b>{trail}</b> for the final section to the route finish.', { trail: esc(routeSwitches[routeSwitches.length - 1].to) })}</li>
-        </ol>`
-      : '';
-    const auditDirections = window.DoloPawsTrailRouteRefs
-      ? window.DoloPawsTrailRouteRefs.writtenDirections(t)
-      : { written:false };
-    // Same sentence as DoloPawsTrailRouteRefs.AUDIT_DIRECTIONS_NOTE, written out so it can be translated.
-    const auditDirectionsMarkup = `<div class="s"><p><b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text || ''))}</p><p class="td2-route-source">${esc(window.DoloPawsTrailRouteRefs ? tx('Follow the line on the map and the local signs.') : '')}</p></div>`;
-    const noRouteNumbers = '<div class="s"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route. Follow the ORMA line on the map and local destination signs.') + '</p></div>';
-    // The guidance labels are compared and passed on in English; they are
-    // translated only where they are printed.
-    const labelText = label => {
-      switch (label) {
-        case 'Start': return tx('Start');
-        case 'Trail numbers': return tx('Trail numbers');
-        case 'Trail numbers and route': return tx('Trail numbers and route');
-        case 'Route': return tx('Route');
-        case 'Where to switch': return tx('Where to switch');
-        case 'Key turns': return tx('Key turns');
-        case 'How to follow this route': return tx('How to follow this route');
-        case 'Trail numbers and switches': return tx('Trail numbers and switches');
-        case 'Following the route': return tx('Following the route');
-        case 'Recommended starting point': return tx('Recommended starting point');
-        case 'Where to start': return tx('Where to start');
-        default: return label;
-      }
-    };
-    // The status sentence says whether ORMA confirmed how the numbers appear on
-    // local signs -- what a reader standing at a junction needs. It was being
-    // dropped, so the card stated a number sequence as though the signage were
-    // settled. Printed when the record carries one: the five walks published
-    // before the pipeline wrote that field have none.
-    const guidanceStatus = verifiedRouteGuidance && String(trailWords(verifiedRouteGuidance.status) || '').trim();
-    // Most start sentences already begin "Start at …", and a "Start:" label in
-    // front of them read "Start: Start at …". The sentence's own first word
-    // takes the bold instead; a sentence that begins otherwise keeps the label.
-    const startLine = sentence => {
-      const text = String(sentence || '').trim();
-      return /^Start\b/.test(text) ? `<b>Start</b>${esc(text.slice(5))}` : `<b>${tx('Start:')}</b> ${esc(text)}`;
-    };
-    // Each value ends with where it came from; the card says that once, under
-    // the lines, instead of after every one of them (route-guidance-sources.js).
-    // A walk with no numbers, turn by turn: the steps take the place of the
-    // Route and Key turns lines, each tagged with the source it rests on.
-    const guidanceSteps = verifiedRouteGuidance && window.DoloPawsRouteGuidanceSources
-      ? window.DoloPawsRouteGuidanceSources.landmarkSteps(verifiedRouteGuidance)
-      : null;
-    // The source sentences are found by their English. A line shown in Italian
-    // keeps its source inside the sentence, so no separate note is printed.
+    const sources = window.DoloPawsRouteGuidanceSources;
+    // A walk with no numbers, turn by turn: each step links quietly to the
+    // source it rests on (4 Dec).
+    const guidanceSteps = guidance && sources ? sources.landmarkSteps(guidance) : null;
+    // Each value ends with where it came from; the card says that once. A
+    // line shown in Italian keeps its source inside the sentence.
     const splitOrItalian = lines => {
       const italian = lines.map(([label, text]) => [label, trailWords(text)]);
       return italian.some((line, index) => line[1] !== lines[index][1])
-        ? { lines: italian, note: '' }
+        ? { lines: italian }
         : window.DoloPawsRouteGuidanceSources.splitSources(lines);
     };
-    const guidanceSplit = verifiedRouteGuidance && window.DoloPawsRouteGuidanceSources
+    const guidanceLines = guidance && sources
       ? splitOrItalian([
-        ['Start', verifiedRouteGuidance.start],
-        ...(guidanceStatus && !guidanceSteps ? [['Trail numbers', guidanceStatus]] : []),
-        ...(guidanceSteps ? [] : [
-          [guidanceIsLandmarkLed ? 'Route' : 'Trail numbers and route', verifiedRouteGuidance.sequence],
-          [guidanceIsLandmarkLed ? 'Key turns' : 'Where to switch', verifiedRouteGuidance.switches],
-        ]),
-      ])
-      : null;
-    const guidanceLines = guidanceSplit ? guidanceSplit.lines : [];
-    const stepsMarkup = guidanceSteps
-      // Each step links quietly to the source it rests on (4 Dec): no tags
-      // after the steps and no "Directions: …, checked …" line under them.
-      ? `<ol class="td2-route-steps">${guidanceSteps.steps.map(step => `<li>${step.source
+        ['Start', guidance.start],
+        ['Status', guidance.status],
+        ['Route', guidance.sequence],
+        ['Turns', guidance.switches],
+      ].filter(([, text]) => String(text || '').trim())).lines
+      : [];
+    const guidanceLine = label => (guidanceLines.find(line => line[0] === label) || [])[1] || '';
+    const auditDirections = routeRefsApi ? routeRefsApi.writtenDirections(t) : { written: false };
+    // "No number: follow the …" -- the card says what to follow; the absence
+    // of a number is what the "Look for" line already shows.
+    const withoutNoNumber = text => String(text || '')
+      .replace(/^No (?:route |path |trail )?numbers?\s*[:,.]\s*/i, '')
+      .replace(/^Nessun numero(?: di (?:sentiero|percorso))?\s*[:,.]\s*/i, '')
+      .replace(/^./, first => first.toUpperCase());
+
+    // The turns, from the most specific record the walk has.
+    let steps = [];
+    if (Array.isArray(t.walkSteps) && t.walkSteps.length) {
+      steps = t.walkSteps.map(step => esc(trailWords(step)));
+    } else if (guidanceSteps) {
+      steps = guidanceSteps.steps.map(step => step.source
         ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
-        : esc(trailWords(step.text))}</li>`).join('')}</ol>`
-      : '';
-    const routeRefMarkup = verifiedRouteGuidance && guidanceSplit
-      ? `${routeBadges}<div class="s">${guidanceSteps ? `<p class="td2-route-badge">${esc(guidanceSteps.badge)}</p>` : ''}${
-        guidanceLines.filter(([label]) => !(label === 'Start' && guidanceSteps
-          && window.DoloPawsRouteGuidanceSources.startRepeatsFirstStep(verifiedRouteGuidance.start, guidanceSteps))).map(([label, text]) => label === 'Start'
-        ? `<p>${startLine(text)}</p>`
-        : `<p><b>${esc(labelText(label))}:</b> ${esc(text)}</p>`).join('')}${stepsMarkup}</div>`
-      : routeRefs.length
-      ? `${routeBadges}${switchGuidance || `<div class="s">${hasSectionOnlyRefs
-          ? (routeRefs.length === 1
-            ? tx('Trail {refs} is marked only on the verified section shown on the map. Follow the ORMA line on the map for the full route and confirm destination names at junctions.', { refs: esc(routeSequence) })
-            : tx('Trails {refs} are marked only on the verified sections shown on the map. Follow the ORMA line on the map for the full route and confirm destination names at junctions.', { refs: esc(routeSequence) }))
-          : routeRefs.length === 1
-            ? tx('Follow trail <b>{trail}</b> for the whole walk. No change to another numbered trail is recorded in the current route source; confirm destination names at junctions.', { trail: esc(routeRefs[0]) })
-            : routeRefs.length > 2
-              ? tx('This hike uses trails {refs}, but the exact numbered switch points are still awaiting verification. Follow the ORMA line on the map and local destination signs; do not rely on the number sequence alone.', { refs: esc(routeSequence) })
-              : tx('This hike uses trails {refs}, but the exact numbered switch point is still awaiting verification. Follow the ORMA line on the map and local destination signs; do not rely on the number sequence alone.', { refs: esc(routeSequence) })}</div>`}`
-      // Nothing sourced to say about following this route. This card used to
-      // fall back to the first paragraph of t.desc, which "About this trail"
-      // prints in full a few centimetres above: on 76 of 109 Dolomites trails
-      // the visitor read the same sentence twice on one card. A route with no
-      // recorded numbers says so, and says it once -- unless the route audit
-      // wrote directions a walker can follow, which it prints as they stand.
-      : auditDirections.written ? auditDirectionsMarkup : noRouteNumbers;
-    const routeCard = {
-      ic:'',
-      t:verifiedRouteGuidance || (!routeRefs.length && auditDirections.written) ? 'How to follow this route' : (routeSwitches.length ? 'Trail numbers and switches' : (routeRefs.length ? 'Trail numbers' : 'Following the route')),
-      s:routeRefMarkup,
-      routeRefs:true,
-    };
-    const renderCards = cards => cards.map(c => `<div class="td2-park${c.routeRefs ? ' td2-route-refs' : ''}"><span class="ic">${c.ic}</span><div><div class="t">${esc(labelText(c.t))}</div>${c.routeRefs ? c.s : `<div class="s">${c.s}</div>`}</div></div>`).join('');
-    aroundGrid.innerHTML = routeRefMarkup ? renderCards([routeCard]) : '';
-    aroundCard.hidden = !routeRefMarkup;
-    if (typeof lat !== 'number' || typeof lng !== 'number') {
-      grid.innerHTML = renderCards([{
-        ic:pin,
-        t:'Recommended starting point',
-        s:tx('Trailhead directions are not yet available for this route.'),
-      }]);
-      if (maps) maps.hidden = true;
-      card.hidden = false;
-      return;
+        : esc(trailWords(step.text)));
+    } else if (guidance) {
+      steps = [guidanceLine('Route'), guidanceLine('Turns')].filter(Boolean).map(esc);
+    } else if (routeSwitches.length) {
+      steps = [
+        tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) }),
+        ...routeSwitches.map(item => {
+          const atKm = item.km == null ? tx('At the junction') : tx('At approximately km {km}', { km: esc(item.km.toFixed(1).replace(/\.0$/, '')) });
+          const nearby = (Array.isArray(t.rifugi) ? t.rifugi : []).find(place =>
+            Number.isFinite(Number(place && place.km)) && item.km != null && Math.abs(Number(place.km) - item.km) <= 0.15);
+          const switchVars = { at: atKm, from: esc(item.from), to: esc(item.to) };
+          return nearby
+            ? tx('{at}, near {place}, switch from trail <b>{from}</b> to trail <b>{to}</b>.', { ...switchVars, place: esc(nearby.name) })
+            : tx('{at}, switch from trail <b>{from}</b> to trail <b>{to}</b>.', switchVars);
+        }),
+        tx('Stay on trail <b>{trail}</b> for the final section to the route finish.', { trail: esc(routeSwitches[routeSwitches.length - 1].to) }),
+      ];
+    } else if (routeRefs.length) {
+      steps = [hasSectionOnlyRefs
+        ? (routeRefs.length === 1
+          ? tx('Trail {refs} is marked only on the verified section shown on the map. Follow the ORMA line on the map for the full route and confirm destination names at junctions.', { refs: esc(routeSequence) })
+          : tx('Trails {refs} are marked only on the verified sections shown on the map. Follow the ORMA line on the map for the full route and confirm destination names at junctions.', { refs: esc(routeSequence) }))
+        : routeRefs.length === 1
+          ? tx('Follow trail <b>{trail}</b> for the whole walk. No change to another numbered trail is recorded in the current route source; confirm destination names at junctions.', { trail: esc(routeRefs[0]) })
+          : tx('This hike uses trails {refs}, but the exact numbered switch points are still awaiting verification. Follow the ORMA line on the map and local destination signs; do not rely on the number sequence alone.', { refs: esc(routeSequence) })];
+    } else if (auditDirections.written) {
+      // Never the description: "About this walk" prints it just above.
+      steps = [esc(withoutNoNumber(trailWords(auditDirections.text)))];
     }
+
+    // What to look for on the ground: the trail numbers, the walk's own
+    // sign or landmark, or -- when neither is recorded and the steps name no
+    // signs themselves -- a plain note that they are not recorded yet.
+    const stepText = steps.join(' ');
+    const SIGN_WORDS = /waymark|signpost|\bsigns?\b|marked|marking|blaze|segnavia|segnaletica|cartell|segnal|balis|indicazion/i;
+    let look = '';
+    if (routeRefs.length) {
+      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="td2-route-ref-list" aria-label="${tx('Trail numbers in order')}">${routeRefs.map((ref, index) =>
+        `${index ? '<span class="td2-route-ref-arrow" aria-hidden="true">→</span>' : ''}<span class="td2-route-ref">${esc(ref)}</span>`).join('')}</span></div>`;
+    } else if (t.signs && t.signs.text) {
+      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${esc(t.signs.kind)}">${esc(trailWords(t.signs.text))}</span></div>`;
+    } else if (!SIGN_WORDS.test(stepText)) {
+      look = `<p class="tp-signs-gap">${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+    }
+
+    // Step one: where to begin. The walk's own place when written for this
+    // card; else the guidance's start sentence, written for a walker; else
+    // the start label, its first part as the place.
+    const labelParts = startLabel.split(/;\s+/);
+    const guidanceStart = guidanceLine('Start');
+    const useGuidanceStart = !t.startDetails && guidanceStart
+      && !(guidanceSteps && sources.startRepeatsFirstStep(guidance.start, guidanceSteps));
+    // "by the former Albergo Cristallo" reads "Start at by the …": a label that
+    // opens with its own preposition is printed after "Start:" instead.
+    const placeHeading = place => (/^(?:by|at|on|in|from|near|beside|behind|opposite|above|below|presso|vicino|accanto|davanti|dietro|di fronte|sopra|sotto|da|dal|dalla|al|alla|sul|sulla)\b/i.test(place)
+      ? tx('Start: {place}', { place: place.replace(/^./, first => first.toUpperCase()) })
+      : tx('Start at {place}', { place }));
+    const heading = t.startDetails && t.startDetails.place
+      ? placeHeading(cardCopy(trailWords(t.startDetails.place)))
+      : useGuidanceStart ? tx('Start') : placeHeading(labelParts[0]);
+    const startLines = t.startDetails
+      ? (t.startDetails.lines || []).map(line => `<p class="tp-start-line"><b>${esc(trailWords(line.label))}</b> ${esc(trailWords(line.text))}</p>`)
+      : useGuidanceStart
+        ? [`<p class="tp-start-line">${esc(guidanceStart)}</p>`]
+        : labelParts.slice(1).map(part => `<p class="tp-start-line">${esc(part)}</p>`);
     // The walk-in, when the owner asked for it to be named here
     // (data/start-access-paths.json, overCap): how far and how far up.
     const access = t.accessPath;
-    const accessLine = access && access.startLine && Number.isFinite(access.lengthM) && Number.isFinite(access.climbM)
-      ? ' ' + tx('From the start it’s about {distance} on foot and {climb} m up to the walk. This is not included in the walk’s figures.', {
+    if (access && access.startLine && Number.isFinite(access.lengthM) && Number.isFinite(access.climbM)) {
+      startLines.push(`<p class="tp-start-line">${esc(tx('From the start it’s about {distance} on foot and {climb} m up to the walk. This is not included in the walk’s figures.', {
         distance: access.lengthM >= 1000 ? `${num(Math.round(access.lengthM / 100) / 10)} km` : `${Math.round(access.lengthM / 10) * 10} m`,
         climb: Math.round(access.climbM / 10) * 10,
-      })
-      : '';
-    const cards = [{
-      ic:pin,
-      t:'Where to start',
-      s:esc(startLabel) + esc(accessLine),
-    }];
-    grid.innerHTML = renderCards(cards);
-    if (maps) maps.hidden = false;
-    wireTrailheadDirections(maps, $('td2MapsStatus'));
+      }))}</p>`);
+    }
+    const hasStartPoint = typeof lat === 'number' && typeof lng === 'number';
+    if (!hasStartPoint) startLines.push(`<p class="tp-start-line">${tx('Trailhead directions are not yet available for this route.')}</p>`);
+    // The walk's own line, small, with the start marked: where step one is
+    // on the loop, before the reader opens the map.
+    const outline = (() => {
+      const line = (Array.isArray(t.path) ? t.path : []).filter(point => Array.isArray(point) && Number.isFinite(point[0]) && Number.isFinite(point[1]));
+      if (line.length < 2 || !hasStartPoint) return '';
+      const W = 132, H = 96, pad = 12;
+      const k = Math.cos(line[0][0] * Math.PI / 180);
+      const lats = line.map(point => point[0]).concat(lat), lngs = line.map(point => point[1]).concat(lng);
+      const x0 = Math.min(...lngs), x1 = Math.max(...lngs), y0 = Math.min(...lats), y1 = Math.max(...lats);
+      const scale = Math.min((W - 2 * pad) / Math.max((x1 - x0) * k, 1e-9), (H - 2 * pad) / Math.max(y1 - y0, 1e-9));
+      const ox = pad + ((W - 2 * pad) - (x1 - x0) * k * scale) / 2, oy = pad + ((H - 2 * pad) - (y1 - y0) * scale) / 2;
+      const X = v => (ox + (v - x0) * k * scale).toFixed(1), Y = v => (oy + (y1 - v) * scale).toFixed(1);
+      const step = Math.max(1, Math.floor(line.length / 160));
+      const d = line.filter((point, index) => index % step === 0 || index === line.length - 1)
+        .map((point, index) => `${index ? 'L' : 'M'}${X(point[1])} ${Y(point[0])}`).join('');
+      return `<svg class="tp-start-outline" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false"><path d="${d}" fill="none" stroke="#C0563A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${X(lng)}" cy="${Y(lat)}" r="6.5" fill="#fff" stroke="#2E4034" stroke-width="2"/></svg>`;
+    })();
+
+    list.innerHTML = `<li class="tp-step tp-step--start"><p class="tp-step-k">${esc(heading)}</p>`
+      + `<div class="tp-start">${outline}<div class="tp-start-copy">${startLines.join('')}<span class="tp-start-maps"></span></div></div></li>`
+      + (look ? `<li class="tp-step tp-step--look">${look}</li>` : '')
+      + steps.map(step => `<li class="tp-step">${step}</li>`).join('');
+    const guidanceStatus = guidanceLine('Status');
+    if (guidanceStatus && !guidanceSteps) list.insertAdjacentHTML('beforeend', `<li class="tp-step tp-step--note">${esc(guidanceStatus)}</li>`);
+    // The directions button sits inside step one, under the place it leads to.
+    const slot = list.querySelector('.tp-start-maps');
+    if (maps && slot) slot.appendChild(maps);
+    const status = $('td2MapsStatus');
+    if (status && slot) slot.appendChild(status);
+    if (maps) maps.hidden = !hasStartPoint;
+    if (hasStartPoint) wireTrailheadDirections(maps, status);
     card.hidden = false;
   })();
 

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-talbodenweg-gais",
   "name": "Valley-floor path from Gais towards Mühlen",
-  "version": "2026.12.03-beta.3",
-  "generatedAt": "2026-12-03T18:11:57.177Z",
+  "version": "2026.12.09-beta.4",
+  "generatedAt": "2026-12-09T04:51:38.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1127740,
+  "packageBytes": 1127788,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.83433,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 11.7,
     "ascentM": 282,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Valley-floor path from Gais towards Mühlen routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 323496,
-      "sha256": "a9b565a326018e666c7f782355257e6f04c7eae2efda800cd252f354026ce6f0"
+      "sha256": "d9f19cdd540fa394e4abdcf3066c72516892bb5148b44eb40e8217a1dde64b99"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Valley-floor path from Gais towards Mühlen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 879,
-      "sha256": "212e7ff8eaba3d634e6457ddc12c20a830de219d65b8e6c75cf7570f2f091b05"
+      "bytes": 927,
+      "sha256": "b883c115583ec32c2b973ce5b75d8ddff6f14036081dad59ab44f3564713ed2c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Valley-floor path from Gais towards Mühlen safety information",
       "url": "safety.json",
       "bytes": 2180,
-      "sha256": "63aecbcd34f4edf7440652806438dc4572f58f92a953f6e9cffa466f145206e7"
+      "sha256": "c498a1fb06b2f238b7febf773f3c3ca3a111e240a2b27affd56fa5516c0d9ca5"
     }
   ]
 }

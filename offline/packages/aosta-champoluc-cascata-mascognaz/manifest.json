@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-champoluc-cascata-mascognaz",
   "name": "Champoluc – Mascognaz waterfall",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.589Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:00.138Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427608,
+  "packageBytes": 427801,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81932,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Champoluc – Mascognaz waterfall OSM offline map",
       "url": "map.svg",
-      "bytes": 214251,
-      "sha256": "84f9f51281e24abf512ba576eaa38a52f9eec8ae05329ee3794f18490c386488"
+      "bytes": 214444,
+      "sha256": "b39fbd5ee3e5abb7550874c67aa5682fda226c5d2239595d8dde584d51d903d4"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Champoluc – Mascognaz waterfall routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74475,
-      "sha256": "32100b5cc65ba13497745eb36dae34f38da307c39293d457133a755e29858a62"
+      "sha256": "14b758bb31deffcc56e18cc77f6195e9ee9f6b39be8abce2472d78ae248f7c60"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Champoluc – Mascognaz waterfall stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 897,
-      "sha256": "bf36c0daa2d8d65a9b573fcf5d5db3d016e4ce7df722bab2f6a0bcab64779d39"
+      "sha256": "a29d4e155bcc1de3be14b1256842bb19a6d53b231cfd1c736821cc4922078934"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Champoluc – Mascognaz waterfall safety information",
       "url": "safety.json",
       "bytes": 2151,
-      "sha256": "e8282d591d9d72e0b4c5602b30f52662c83adddbde49fd017a9f422b46f94c05"
+      "sha256": "9af114c0925bcca004cf612c0947ee9d2daefe7510698e42b368a7e1666e4104"
     }
   ]
 }

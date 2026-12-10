@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "nosellari-lago-di-lavarone",
   "name": "From Nosellari to the Lago di Lavarone",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T12:23:15.163Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:26.626Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 528498,
+  "packageBytes": 528596,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92573,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.4,
     "ascentM": 114,
     "source": "ORMA route profile",
@@ -201,7 +201,7 @@
       "label": "From Nosellari to the Lago di Lavarone OSM offline map",
       "url": "map.svg",
       "bytes": 321335,
-      "sha256": "3231b1660fc916979c711236709666020d544a97fc141daeb6f8b1c3147cdb0b"
+      "sha256": "f12a5e71e1834e1d82285a5441d66f11ee2d7638bac658649ca1356f3da282c6"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "From Nosellari to the Lago di Lavarone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65279,
-      "sha256": "3fad535574649b0d83929dc53c6672ab91cc696073ce8351b978dececc7225aa"
+      "sha256": "c8c4bcd65efbe27b3c7a7123c9ed409f48253221ed169bcb046348230ccf594b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Nosellari to the Lago di Lavarone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 835,
-      "sha256": "a7416abe28591e4db6a84287ee4a868e95265aef7f7cba7cbaedb0eb420d668d"
+      "bytes": 933,
+      "sha256": "fcde5483ca4fa2450e4d64823ee300d51c2ac422c144a6778ce6473205a74404"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Nosellari to the Lago di Lavarone safety information",
       "url": "safety.json",
       "bytes": 2432,
-      "sha256": "40a6ccd190c6085bd615c15cf52ae31798d188b7e260bc0e485c924047d344e9"
+      "sha256": "2b63ca25c4ce410c2591917f62b4cd02359295e39b1e9da0dc0d6c6eacc2b538"
     }
   ]
 }

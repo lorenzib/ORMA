@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zum-hochleithenkopf",
   "name": "From Seefeld past the Wildsee to the Hochleithenkopf",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T11:41:04.377Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:21.309Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1532297,
+  "packageBytes": 1532740,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.29199,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 10993,
-    "edgeCount": 11184,
+    "nodeCount": 10994,
+    "edgeCount": 11185,
     "trailNodeCount": 430,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.8,
     "ascentM": 230,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "From Seefeld past the Wildsee to the Hochleithenkopf OSM offline map",
       "url": "map.svg",
-      "bytes": 808095,
-      "sha256": "af97893ddcf91ba6341609d6c27298a0fd9d6b5aa2d5d72807409ef4ff9b2a77"
+      "bytes": 808385,
+      "sha256": "20b01df7d386c729aa000478192081c6203b279d687c3d544d0e87444b260f51"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "From Seefeld past the Wildsee to the Hochleithenkopf routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 551652,
-      "sha256": "2d535acb1a1f71aabe759c9f8522057112a513d063a34ff80b90bc691b677ba6"
+      "bytes": 551709,
+      "sha256": "3a9a2c030ae119f02d5b93922adcf1d7cba4a40b8dcc84bca102072cf83b4001"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Seefeld past the Wildsee to the Hochleithenkopf stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 901,
-      "sha256": "0662ae83bb4186e85f49896081ccd3b33ee0dcac23a75784cc97b42e380e5df9"
+      "bytes": 997,
+      "sha256": "bd81e279325dd419db34171a292999a55b2b931ee7cd72423083425ff41f205f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Seefeld past the Wildsee to the Hochleithenkopf safety information",
       "url": "safety.json",
       "bytes": 2381,
-      "sha256": "3e6704bded5ef6bad193ba725ee3e05b88a7042c4554a3d30b2d91004d0e64b5"
+      "sha256": "91d596575342a008f91226cc7de317bfd39d8bffd9bd6009ac3fe5a0a5fe0327"
     }
   ]
 }

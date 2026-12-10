@@ -2707,7 +2707,7 @@ function renderTrail(t){
             return `<div style="font:700 14px 'Bricolage Grotesque',sans-serif;color:#2E4034;">${escapeNearbyHtml(trailDisplayName(trail))}</div>` +
               `<div style="font:600 11.5px 'Inter',sans-serif;color:#6B7A6E;margin-top:3px;">${escapeNearbyHtml(facts)}</div>` +
               (match ? `<div style="font:700 12px 'Inter',sans-serif;color:${match.colour};margin-top:5px;"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${match.colour};margin-right:6px;"></span>${escapeNearbyHtml(nearbyMatchText(match))}</div>` : '') +
-              `<a href="${nearbyWalkHref(trail.id)}" style="display:inline-block;margin-top:9px;font:700 12.5px 'Inter',sans-serif;color:#fff;background:#2E4034;padding:8px 14px;border-radius:9px;text-decoration:none;">${tx('Open this trail')} →</a>`;
+              `<a href="${nearbyWalkHref(trail.id)}" style="display:inline-block;margin-top:9px;font:700 12.5px 'Inter',sans-serif;color:#fff;background:#3D5445;padding:8px 14px;border-radius:9px;text-decoration:none;">${tx('Open this trail')} →</a>`;
           };
           // Show one neighbour: its line, its card at its start, and (from the
           // list under the map) a view that holds both walks.

@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/browse-trails.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/browse-trails.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/browse-trails.html">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-3">
+<link rel="stylesheet" href="styles.css?v=20261208-4">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -153,7 +153,6 @@
   /* Explore workspace: the list and map are two views of the same filtered
      catalogue. The map is a working discovery surface, not a decoration. */
   .browse-design-head{padding-bottom:4px;}
-  .browse-design-head .sub{max-width:720px;}
   .browse-search-group{display:flex;align-items:center;gap:3px;min-width:0;height:42px;box-sizing:border-box;padding:3px;border:1.5px solid var(--paper-line);border-radius:var(--radius-pill);background:#fff;}
   .browse-search-group:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(62,122,145,.1);}
   .browse-search-group .browse-search-shell{width:100%;max-width:none;min-width:0;min-height:34px;margin:0;padding:0 10px;border:0;background:transparent;}
@@ -267,9 +266,6 @@
   #trailCountHeading{margin:0;}
   .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
   .browse-dogline .orma-icon{width:26px;height:26px;}
-  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
-  .browse-dogline a:hover{text-decoration:underline;}
-  .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
   /* The bar, its divider, the map and the list keep the same left and
      right edges as the title row (5 Dec: they used to bleed into the
@@ -398,6 +394,45 @@
     .browse-list-pane .tcard--tall .browse-card-save{top:4px;right:4px;left:auto;width:40px;height:40px;background:none;box-shadow:none;}
     .browse-list-pane .tcard--tall .browse-card-save[aria-pressed="true"]{background:none;color:var(--safety-stop,#B5473A);}
   }
+
+  /* ============================================================
+     Tablets and computers (owner, compact-cards mock-up, 9 Dec):
+     the same compact row as the signed-in Trails screen. Photo
+     left with the Save heart on it; beside it the verdict, name,
+     place, one facts line and one Watch / Why line; season tags
+     and Compare on the last line. About five walks a screen.
+     ============================================================ */
+  @media(min-width:701px){
+    .browse-list-pane .simple-grid{grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:10px;}
+    .browse-list-pane .tcard--tall{display:grid;grid-template-columns:120px minmax(0,1fr);grid-template-rows:1fr auto;column-gap:14px;padding:10px;border-radius:14px;overflow:visible;}
+    .browse-list-pane .tcard--tall .tcard__photo{grid-column:1;grid-row:1 / span 2;align-self:stretch;width:120px;height:auto;min-height:104px;aspect-ratio:auto;border-radius:10px;}
+    .browse-list-pane .tcard--tall .tcard__body{grid-column:2;grid-row:1;gap:3px;padding:2px 0 0;}
+    /* Verdict as a coloured line with a dot, not a filled pill. */
+    .browse-list-pane .tcard--tall .tcard__verdict{min-height:0;padding:0;gap:6px;background:none;font:600 13px/1.3 'Inter',sans-serif;color:var(--safety-safe,#2E7D4F);}
+    .browse-list-pane .tcard--tall .tcard__verdict svg{display:none;}
+    .browse-list-pane .tcard--tall .tcard__verdict::before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:currentColor;}
+    .browse-list-pane .tcard--tall .tcard__verdict--good{background:none;color:#8A5300;}
+    .browse-list-pane .tcard--tall .tcard__verdict--check{background:none;color:var(--safety-stop,#9C3A25);}
+    .browse-list-pane .tcard--tall .tcard__name{font-size:17px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:wrap;}
+    .browse-list-pane .tcard--tall .tcard__place{margin-top:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .browse-list-pane .tcard--tall .tcard__facts{gap:2px 6px;font-size:14px;}
+    .browse-list-pane .tcard--tall .tcard__facts .orma-icon{display:none;}
+    .browse-list-pane .tcard--tall .tcard__facts>span+span::before{content:"·";margin-right:6px;color:var(--ink-soft);}
+    /* One line: the Watch (amber) or the Why, full text on the trail. */
+    .browse-list-pane .tcard--tall .tcard__why{margin-top:0;gap:0;font-size:13px;}
+    .browse-list-pane .tcard--tall .tcard__why .orma-icon{display:none;}
+    .browse-list-pane .tcard--tall .tcard__why p{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    /* The hidden "Watch:" label leaves a space before the sentence. */
+    .browse-list-pane .tcard--tall .tcard__watch p{color:#8A5300;text-indent:-.28em;}
+    .browse-list-pane .tcard--tall .tcard__foot{grid-column:2;grid-row:2;padding:4px 0 0;border-top:0;}
+    .browse-list-pane .tcard--tall .browse-season--best{display:none;}
+    .browse-list-pane .tcard--tall .browse-card-compare{min-height:28px;padding:2px 8px;margin-right:-8px;}
+    /* Save: a round heart on the photo's top-right corner. */
+    .browse-list-pane .tcard--tall .browse-card-save{top:16px;left:96px;right:auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18);}
+    .browse-list-pane .tcard--tall .browse-card-save .orma-icon{width:16px;height:16px;}
+    .browse-list-pane .tcard--tall .browse-card-save[aria-pressed="true"]{background:#fff;color:var(--safety-stop,#B5473A);}
+    .browse-list-pane .tcard--tall:hover{border-color:var(--ink);}
+  }
 </style>
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
@@ -405,7 +440,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
+  <a class="brand" href="/"><img src="logo.svg?v=6" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -415,11 +450,12 @@
   </div>
 </div>
 
-<!-- Title row: the page name and, on the same line, whose dog the scores
-     are for. Guests get the way to add theirs; members never see that link. -->
+<!-- Title row: the page name and, for a member, whose dog the scores are
+     for. A guest gets the site's "Add your dog" banner under the top bar
+     instead (owner, 8 Dec 2026), so this line stays hidden for them. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Trails</h1>
-  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile data-save-banner-when-pending><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a></span></p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" hidden><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -734,7 +770,6 @@
 <a href="trail.html?id=haus-der-berge-laerchenhuette" style="display:block;color:inherit;">Haus der Berge – Lärchenhütte</a>
 <a href="trail.html?id=helm-vierschach" style="display:block;color:inherit;">Helm – Vierschach</a>
 <a href="trail.html?id=helm-waldruhe-sexten" style="display:block;color:inherit;">Helm – Waldruhe – Sexten</a>
-<a href="trail.html?id=herrnsteig" style="display:block;color:inherit;">Herrnsteig</a>
 <a href="trail.html?id=hinzlweg" style="display:block;color:inherit;">Hinzlweg</a>
 <a href="trail.html?id=hirzer-alms-loop-klammeben" style="display:block;color:inherit;">Hirzer alms loop from Klammeben</a>
 <a href="trail.html?id=historic-ortisei" style="display:block;color:inherit;">Historic Ortisei</a>
@@ -865,6 +900,7 @@
 <a href="trail.html?id=passeggiata-gourmet-cortina" style="display:block;color:inherit;">Passeggiata gourmet</a>
 <a href="trail.html?id=rio-gambis-cavalese" style="display:block;color:inherit;">Passeggiata insolita lungo il Rio Gambis</a>
 <a href="trail.html?id=ciajeole-malga-roncac-moena" style="display:block;color:inherit;">Passi nella storia: da Ciajeole a Malga Roncac</a>
+<a href="trail.html?id=passo-alplaner-malga-bordolona" style="display:block;color:inherit;">Passo Alplaner from Malga Bordolona (Val di Bresimo)</a>
 <a href="trail.html?id=cimabanche-forcella-lerosa" style="display:block;color:inherit;">Passo Cimabanche to Forcella Lerosa</a>
 <a href="trail.html?id=passo-cinque-croci-val-campelle" style="display:block;color:inherit;">Passo Cinque Croci from Ponte Conseria</a>
 <a href="trail.html?id=costalunga-to-lake-carezza" style="display:block;color:inherit;">Passo Costalunga to Lake Carezza</a>
@@ -912,6 +948,7 @@
 <a href="trail.html?id=rifugio-fonda-savio-cadini-misurina" style="display:block;color:inherit;">Rifugio Fonda Savio in the Cadini di Misurina</a>
 <a href="trail.html?id=rifugio-graffer-groste-vallesinella" style="display:block;color:inherit;">Rifugio Graffer (Grostè) from Vallesinella</a>
 <a href="trail.html?id=rifugio-maranza-bindesi-trento" style="display:block;color:inherit;">Rifugio Maranza from the Rifugio Bindesi</a>
+<a href="trail.html?id=rifugio-paolina-hirzelweg-passo-costalunga" style="display:block;color:inherit;">Rifugio Paolina and the Hirzelweg from Passo Costalunga</a>
 <a href="trail.html?id=rifugio-segantini-loop" style="display:block;color:inherit;">Rifugio Segantini loop</a>
 <a href="trail.html?id=sesvenna-hut-to-malles" style="display:block;color:inherit;">Rifugio Sesvenna to Mals</a>
 <a href="trail.html?id=rifugio-sette-selle-palu-del-fersina" style="display:block;color:inherit;">Rifugio Sette Selle from Palù del Fersina</a>
@@ -966,6 +1003,7 @@
 <a href="trail.html?id=seerundweg" style="display:block;color:inherit;">Seerundweg</a>
 <a href="trail.html?id=seerundweg-antholzer-see" style="display:block;color:inherit;">Seerundweg Antholzer See</a>
 <a href="trail.html?id=seeweg-val-d-ultimo" style="display:block;color:inherit;">Seeweg, Val d'Ultimo</a>
+<a href="trail.html?id=sella-di-zoccolo-malga-preghena" style="display:block;color:inherit;">Sella di Zoccolo from Malga Preghena (Val di Bresimo)</a>
 <a href="trail.html?id=selva-way-of-the-cross" style="display:block;color:inherit;">Selva Way of the Cross</a>
 <a href="trail.html?id=senter-dei-popi-madonna-del-lares" style="display:block;color:inherit;">Senter dei Popi – Madonna del Lares</a>
 <a href="trail.html?id=sentiero-botanico-grauno-capriana" style="display:block;color:inherit;">Sentiero botanico naturalistico</a>
@@ -1131,7 +1169,6 @@
 <a href="trail.html?id=le-mont-d-arbois-mont-joux" style="display:block;color:inherit;">Le Mont d'Arbois - Mont Joux</a>
 <a href="trail.html?id=le-mont-jovet" style="display:block;color:inherit;">Le Mont Jovet</a>
 <a href="trail.html?id=le-terroir-de-serpoliere" style="display:block;color:inherit;">Le terroir de Serpolière</a>
-<a href="trail.html?id=le-tour-de-l-armelaz" style="display:block;color:inherit;">Le tour de l'Armélaz</a>
 <a href="trail.html?id=le-tour-des-hameaux-de-montandre-champessuit-et-grenis" style="display:block;color:inherit;">Le tour des hameaux de Montandré, Champessuit et Grenis</a>
 <a href="trail.html?id=les-charmes-de-seythenex-loop" style="display:block;color:inherit;">Les Charmes de Seythenex loop</a>
 <a href="trail.html?id=les-marais-d-albens" style="display:block;color:inherit;">Les Marais d'Albens</a>
@@ -1224,6 +1261,8 @@
 <a href="trail.html?id=santuario-di-montecastello-tignale" style="display:block;color:inherit;">Tignale to the Montecastello sanctuary</a>
 <a href="trail.html?id=troi-da-li-tea-livigno" style="display:block;color:inherit;">Troi da li Tea, the path of the tee above Livigno</a>
 <a href="trail.html?id=val-brandet-sant-antonio-corteno-golgi" style="display:block;color:inherit;">Val Brandet from Sant’Antonio</a>
+<a href="trail.html?id=val-di-rezzalo-san-bernardo-fontanaccia" style="display:block;color:inherit;">Val di Rezzalo to the plain of San Bernardo</a>
+<a href="trail.html?id=val-zebru-baite-campo-niblogo" style="display:block;color:inherit;">Val Zebrù to the Baite Campo from Niblogo</a>
 <a href="trail.html?id=valle-delle-cartiere-toscolano-maderno" style="display:block;color:inherit;">Valle delle Cartiere, the paper-mill valley</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Friuli Venezia Giulia, Italy</p>
 <a href="trail.html?id=anello-casera-vas-monte-buoi" style="display:block;color:inherit;">Anello Casera Vas - Casera Monte Buoi</a>
@@ -1347,8 +1386,10 @@
 <a href="trail.html?id=burgarena-finkenstein" style="display:block;color:inherit;">From Faak round the Kanzianiberg to the Finkenstein castle ruins</a>
 <a href="trail.html?id=hundsmarhof" style="display:block;color:inherit;">From Heiligengeist to the Hundsmarhof</a>
 <a href="trail.html?id=rundwanderung-aussichtsplattform-brunschkopf-moesern" style="display:block;color:inherit;">From Mösern round the Brunschkopf to its viewing platform</a>
+<a href="trail.html?id=schoenwieshuette-obergurgl" style="display:block;color:inherit;">From Obergurgl through the stone-pine forest to the Schönwieshütte</a>
 <a href="trail.html?id=w18-winterwanderung-schlagweg-rauthgatter-wildmoos" style="display:block;color:inherit;">From Ostbach through the Muggenmoos to the Wildmoosalm</a>
 <a href="trail.html?id=wanderung-zum-hochleithenkopf" style="display:block;color:inherit;">From Seefeld past the Wildsee to the Hochleithenkopf</a>
+<a href="trail.html?id=kleblealm-soelden" style="display:block;color:inherit;">From Sölden up the old alpine path to the Kleblealm</a>
 <a href="trail.html?id=rundwanderung-wildmoos-lottenseehuette" style="display:block;color:inherit;">From the Möserer See over the Wildmoos to the Lottenseehütte</a>
 <a href="trail.html?id=gailweg-maria-luggau" style="display:block;color:inherit;">Gail river walk, Maria Luggau</a>
 <a href="trail.html?id=genoesns-bruendl-loop-weissensee" style="display:block;color:inherit;">Genösn’s Bründl loop, Weissensee</a>
@@ -1387,6 +1428,7 @@
 <a href="trail.html?id=zum-obernbergersee" style="display:block;color:inherit;">To the Obernberger See</a>
 <a href="trail.html?id=tuffbad-loop-lesachtal" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
 <a href="trail.html?id=umbal-falls-nature-walk" style="display:block;color:inherit;">Umbal Falls nature walk</a>
+<a href="trail.html?id=stallwiesalm-winter-walk-soelden" style="display:block;color:inherit;">Up the winter forest road from Sölden to the Stallwiesalm</a>
 <a href="trail.html?id=berglsteiner-see-leichter-lernen-wanderweg" style="display:block;color:inherit;">Up to the Berglsteiner See</a>
 <a href="trail.html?id=ruine-khuenburg-rw-n15" style="display:block;color:inherit;">Up to the Khünburg ruins above the Pressegger See</a>
 <a href="trail.html?id=wanderung-zur-wildmoosalm" style="display:block;color:inherit;">Up to the Wildmoosalm from Seefeld</a>
@@ -1476,7 +1518,7 @@
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">The personalised trail guide for dogs and their humans: what each walk asks of your dog, so you can choose well.</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">Get the app</div>
@@ -1547,13 +1589,13 @@
 <script src="scoring-conditions.js?v=1"></script>
 <script src="route-return.js?v=20261201-10"></script>
 <script src="scoring.js?v=20260815-4"></script>
-<script type="module" src="firebase-init.js?v=20261107-1"></script>
+<script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>
-<script src="guest-context.js?v=20261030-1" defer></script>
+<script src="guest-context.js?v=20261208-2" defer></script>
 <script src="auth-ui.js?v=20261204-21" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
 <script src="trail-season-words.js?v=20261201-64" defer></script>
@@ -1573,15 +1615,10 @@
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
   window.addEventListener('DOMContentLoaded', () => {
-    // Guest bar mirrors the homepage: members never see it.
-    const guestBar = document.getElementById('browseGuestBar');
-    function syncGuestBar(){
-      let authed = false;
-      try { authed = !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){}
-      if(guestBar) guestBar.hidden = authed;
+    // Signed in or not, as the top bar knows it: the dog line is for members.
+    function signedIn(){
+      try { return !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){ return false; }
     }
-    syncGuestBar();
-    window.addEventListener('dolopaws-auth-changed', syncGuestBar);
 
     const list = document.getElementById('simpleTrailsList');
     if(!list || typeof trails === 'undefined') return;
@@ -1993,9 +2030,8 @@
     function activeDogProfile(){
       const profiles = {
         medium: { name:'Medium dog', fitness:'moderate', conditions:[], weightBand:'15-20' },
-        rufus: { name:'Rufus', fitness:'moderate', conditions:['heat'], weightBand:'30-40' },
-        bella: { name:'Bella', fitness:'low', conditions:[], weightBand:'5-10' },
-        milo: { name:'Milo', fitness:'high', conditions:[], weightBand:'15-20' },
+        small: { name:'Small dog', fitness:'moderate', conditions:[], weightBand:'5-10' },
+        large: { name:'Large dog', fitness:'moderate', conditions:[], weightBand:'30-40' },
       };
       let dogProfile = profiles[dogValue] || profiles.medium;
       if(dogValue === 'custom') dogProfile = deviceDogProfile() || dogProfile;
@@ -2010,6 +2046,8 @@
     function scoredSubjectName(){
       const dog = dogValue === 'custom' ? deviceDogProfile() : null;
       if(dog && dog.name) return dog.name;
+      if(dogValue === 'small') return bt('hp.preset.small.subject', 'a small dog');
+      if(dogValue === 'large') return bt('hp.preset.large.subject', 'a large dog');
       return window.t ? window.t('recommendation.subject.guest') : 'a medium dog';
     }
 
@@ -2369,20 +2407,13 @@
     function syncFiltersChip(){
       renderChipMenus();
       const dogLine = document.getElementById('browseDogLineText');
-      const addDog = document.getElementById('browseAddDog');
-      const named = guestDog();
       const dogLineRow = document.getElementById('browseDogLine');
-      // A guest who named their dog gets the site's "Save {name}'s profile"
-      // banner instead of a size line (owner, 7 Dec 2026): the heading
-      // already says whose walks these are.
-      if(dogLineRow) dogLineRow.hidden = !!named;
-      if(named){
-        if(dogLine) dogLine.textContent = '';
-      } else {
-        if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
-        // Back to this view, filters and all, once the dog is added.
-        if(addDog){ addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget()); addDog.textContent = bt('hp.guest.addDog', 'Add your dog'); }
-      }
+      // A guest gets the site's banner under the top bar: "Add your dog", or
+      // "Save {name}'s profile" once they have named one (owner, 7 and 8 Dec
+      // 2026). The line beside the title is the member's.
+      const member = signedIn();
+      if(dogLineRow) dogLineRow.hidden = !member;
+      if(dogLine) dogLine.textContent = member ? bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() }) : '';
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -2994,6 +3025,8 @@
     }
     window.addEventListener('dolopaws-auth-ready', loadSavedTrails, { once:true });
     window.addEventListener('dolopaws-auth-changed', loadSavedTrails);
+    // The member's dog line follows the account as the top bar learns of it.
+    window.addEventListener('dolopaws-profile-summary-changed', syncFiltersChip);
     renderPage('replace');
     // Arriving with a search in the address ("See all for alassio", a shared
     // link): fetch the towns and the Italian names now rather than on a key.

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alleghe-dolomiti-in-miniatura",
   "name": "Dolomites in Miniature, San Tomaso Agordino",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.528Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:47.037Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 351688,
+  "packageBytes": 351932,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37256,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 5.2,
     "ascentM": 385,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Dolomites in Miniature, San Tomaso Agordino OSM offline map",
       "url": "map.svg",
-      "bytes": 161222,
-      "sha256": "b965f8572fc1e5c33e5c9dfe322b2caeeeee35d37777101ca540e441f1abe50c"
+      "bytes": 161415,
+      "sha256": "d25de90cc6aa529e316485ee03e82ba40398cd39e9f5de7eb06d95d82d33036f"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Dolomites in Miniature, San Tomaso Agordino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47481,
-      "sha256": "19b8803f5329bc1268627149594631e8d2487dc4c8131f07689c4ab0cf7ec643"
+      "sha256": "819af386b2baede68314f6b79ab593e9c342246d47dbd298f77e5194756924d3"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Dolomites in Miniature, San Tomaso Agordino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "b639b3194ed23b3573761796a9f0134fc957703f4cc98c4c4fb327500ef61deb"
+      "bytes": 893,
+      "sha256": "2a3fb39a5a0dd11c62d82b7bd5aff7cc3d20e4aa43df1b67d400a72434d2b014"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Dolomites in Miniature, San Tomaso Agordino safety information",
       "url": "safety.json",
       "bytes": 2256,
-      "sha256": "5454708276ddc2ffafa753cadb172df5294bc0504b3808cce561c60bb5ebc395"
+      "sha256": "fc1da70b2f7ad84f03e3befeb906965ea9f68cd0ee03359b8aa923c4feb52f57"
     }
   ]
 }

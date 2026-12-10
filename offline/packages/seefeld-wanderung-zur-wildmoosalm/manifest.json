@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zur-wildmoosalm",
   "name": "Up to the Wildmoosalm from Seefeld",
-  "version": "2026.12.03-beta.3",
-  "generatedAt": "2026-12-03T18:07:00.030Z",
+  "version": "2026.12.09-beta.4",
+  "generatedAt": "2026-12-09T04:50:39.173Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 646937,
+  "packageBytes": 647477,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.32221,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3397,
-    "edgeCount": 3450,
-    "trailNodeCount": 226,
+    "nodeCount": 3398,
+    "edgeCount": 3451,
+    "trailNodeCount": 227,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.5,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Up to the Wildmoosalm from Seefeld OSM offline map",
       "url": "map.svg",
-      "bytes": 331317,
-      "sha256": "2940d47166d6952398e3f6332eb1f0170a2d010fffd6203ad4c9f00d5a45a33d"
+      "bytes": 331749,
+      "sha256": "9d9ff9b563d6184ae244e0d2e9562832d53beea12a37437402c1010b7cc9e8a0"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Up to the Wildmoosalm from Seefeld routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 168576,
-      "sha256": "c32209a2678ed6265605f9aea0271cc7a45775637fd8c115942dd80956349260"
+      "bytes": 168635,
+      "sha256": "bcd1941c2f6c6ccf6560622e82ccd69010bbf17b309f823653c6c08f59389370"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Up to the Wildmoosalm from Seefeld stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "f4fbe7423f76aa3399e0c7a36b588d62d36384c81306abc69f812c8b79619225"
+      "bytes": 942,
+      "sha256": "0d410615031c6308f7edaf82d0a0f661ce75d3c8a1bf625336de0636f1918237"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Up to the Wildmoosalm from Seefeld safety information",
       "url": "safety.json",
       "bytes": 1983,
-      "sha256": "f63375a26a9659daea4c23993697f1d39034793b25ee5f78eb0b7fd8e4faf701"
+      "sha256": "79ce8eae3b0795be53ab430c0b5db8719055ec5c3b37301c8e4d10f5b14bb903"
     }
   ]
 }

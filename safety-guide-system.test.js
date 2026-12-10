@@ -27,7 +27,7 @@ describe('shared Safety Library guide visual system', () => {
 
     const stylesheets = [...document.querySelectorAll('link[rel="stylesheet"]')];
     expect(document.body.classList.contains('safety-guide-article')).toBe(true);
-    expect(stylesheets.at(-1).getAttribute('href')).toBe('safety-guide-system.css?v=20261207-1');
+    expect(stylesheets.at(-1).getAttribute('href')).toBe('safety-guide-system.css?v=20261209-1');
     expect(document.querySelectorAll('.safety-continue')).toHaveLength(1);
     expect(document.querySelectorAll('.safety-sources')).toHaveLength(1);
     expect(document.querySelector('.safety-photo-header .safety-topic').textContent).toMatch(/^Dog safety \/ /);
@@ -42,9 +42,9 @@ describe('shared Safety Library guide visual system', () => {
     expect(systemCss).toContain('.safety-guide-article .safety-photo-header.section-page-head');
     expect(systemCss).toMatch(/\.safety-photo-header\.section-page-head h1\{[^}]*max-width:min\(760px,54vw\);[^}]*white-space:normal/s);
     expect(systemCss).toMatch(/\.section-page-subtitle[^}]*max-width:min\(700px,51vw\);[^}]*white-space:normal/s);
-    expect(systemCss).toMatch(/@media\(max-width:760px\)[\s\S]*\.safety-photo-header\.section-page-head\{[^}]*min-height:430px/s);
+    expect(systemCss).toMatch(/@media\(max-width:760px\)[\s\S]*\.safety-photo-header\.section-page-head\{[^}]*min-height:260px/s);
     expect(systemCss).toContain('.safety-continue__previous,.safety-continue__next');
-    expect(systemCss).toContain('background:var(--ink)');
+    expect(systemCss).toContain('background:var(--forest,#3D5445)');
     expect(systemCss).not.toContain('.safety-continue__find');
     expect(systemCss).toMatch(/\.safety-guide-article \.safety-back-link\{[^}]*background:transparent;[^}]*color:#BCE0EE!important/s);
     expect(systemCss).toMatch(/\.safety-guide-article \.safety-back-link\{[^}]*position:absolute!important;[^}]*top:clamp\(22px,3vw,36px\);[^}]*left:max\(/s);
@@ -79,7 +79,7 @@ describe('shared Safety Library guide visual system', () => {
     expect(document.querySelector('.safety-photo-header .safety-back-link')).not.toBeNull();
     expect(document.querySelector('.safety-photo-header__image').getAttribute('src')).toContain('dog-hydration-lake-unbranded-v1.jpg');
     expect(document.querySelector('main').classList.contains('water-guide-body')).toBe(true);
-    expect(document.querySelectorAll('.water-card')).toHaveLength(3);
+    expect(document.querySelectorAll('.water-card')).toHaveLength(2);
     expect(document.querySelectorAll('.water-card--info')).toHaveLength(1);
     expect(document.querySelectorAll('.water-card--caution')).toHaveLength(1);
     expect(document.querySelectorAll('.water-card--safe')).toHaveLength(0);

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-anello-malga-confin-ungarina",
   "name": "L'anello di malga Confin e malga Ungarina",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T04:50:39.538Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:48:16.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 417120,
+  "packageBytes": 417216,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.337,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 4.7,
     "ascentM": 401,
     "source": "ORMA route profile",
@@ -224,8 +224,8 @@
       "required": true,
       "label": "L'anello di malga Confin e malga Ungarina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 898,
-      "sha256": "e1849e77a89e0ab67dd7f66403a29229b0767e4d7bebde3062d720c5982a0568"
+      "bytes": 994,
+      "sha256": "0cd6c1bb92fb1157ba02ebf6e7b59d552cde61714a677e12bbc782e78a2eb553"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "L'anello di malga Confin e malga Ungarina safety information",
       "url": "safety.json",
       "bytes": 1955,
-      "sha256": "c046274f711990066e50404c4ddbc1c8c4cd6cf79cb7e2843b3ecfee628b6b60"
+      "sha256": "48433b4e8747c5ac8dc7564409d640f36d5e037cb98f4ab8cb7e4554eb5ff67a"
     }
   ]
 }

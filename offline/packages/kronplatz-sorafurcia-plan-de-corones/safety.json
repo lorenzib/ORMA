@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "kronplatz-sorafurcia-plan-de-corones",
-  "generatedAt": "2026-11-12T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 11.8,
     "ascentM": 917,
-    "highestPointM": 2256,
+    "highestPointM": 2272,
     "expectedDuration": "6 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 50
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-12",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

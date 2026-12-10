@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsugana-vezzena-anello-verle",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.3,
     "ascentM": 108,
-    "highestPointM": 1491,
+    "highestPointM": 1495,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Easy",
     "shadePercent": 40
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

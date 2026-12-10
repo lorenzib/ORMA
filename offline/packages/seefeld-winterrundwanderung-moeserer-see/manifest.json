@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "seefeld-winterrundwanderung-moeserer-see",
   "name": "Round the Möserer See from Mösern",
-  "version": "2026.12.03-beta.3",
-  "generatedAt": "2026-12-03T17:53:06.001Z",
+  "version": "2026.12.09-beta.4",
+  "generatedAt": "2026-12-09T04:50:36.878Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325682,
@@ -217,7 +217,7 @@
       "label": "Round the Möserer See from Mösern routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50080,
-      "sha256": "8cf160dc68cdcff05d6a0868afab196be67b0c03f52002334cd818ebfa18965a"
+      "sha256": "1473ebebbe99399d9b9beac0baff8863c54ca901c037f764d83f7e23c2169702"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Round the Möserer See from Mösern stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 905,
-      "sha256": "c966b510f4c6aa0ae35d701f09157c8c4ebee78a2855cb0fbbb44dd1ffeb0804"
+      "sha256": "6c44bcf71a4280168f1e1465eee6ae6cad8c235d7db87fce94cdc2468d6b6bd7"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Round the Möserer See from Mösern safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "7530af46fac7bdb8ab3e234d8f421aa8528caacd93eb6e32ed2814a1b4f51716"
+      "sha256": "739d1f09a8d317bb6efd7ec92ea98792b0fa0599f2e8ace3215d40e5d42e7372"
     }
   ]
 }

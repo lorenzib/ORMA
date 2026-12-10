@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "rendena-ciclabile-javre-dare-vigo-pelugo",
   "name": "Javrè – Pelugo cycle path loop",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.583Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.709Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1058775,
+  "packageBytes": 1059012,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.05735,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.2,
     "ascentM": 79,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Javrè – Pelugo cycle path loop OSM offline map",
       "url": "map.svg",
-      "bytes": 670385,
-      "sha256": "714413c6e15d1c86d9df37285d373d222919010bab89c5890ea138cab4ae89b8"
+      "bytes": 670578,
+      "sha256": "5f344f8548a01a9feda186ca631aa87bc75d9ef4f9952768b259106a0bd77671"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Javrè – Pelugo cycle path loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 244928,
-      "sha256": "72b75bd65ffbea15b65f6ea362f93354b04d2a892cc4df7823476d84eec16ad4"
+      "sha256": "d0afbf4d2b1bd3f2b3638ad5cd951bcf77bb795198b6ae2b8be99274c1f3f485"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Javrè – Pelugo cycle path loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "ebd60dad79659d053c36fbdfd50be97a7a518e75504d7f7ebe955cb591ff0f28"
+      "bytes": 934,
+      "sha256": "4ab54540c5ec267450ea4602ce17f1b8c66216623fd5a8b090182be224915d0d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Javrè – Pelugo cycle path loop safety information",
       "url": "safety.json",
       "bytes": 2925,
-      "sha256": "65acdb2e3433342b3c10f46fdb66e3f02099a9d3058ef72b8a9692b982360d48"
+      "sha256": "2d93a9762707d30afd8f2586d356a838cbb5a59d011fac4649e1e7ef291dce25"
     }
   ]
 }

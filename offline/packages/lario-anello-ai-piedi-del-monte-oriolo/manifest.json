@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lario-anello-ai-piedi-del-monte-oriolo",
   "name": "Lasnigo, Barni and the Crezzo lake",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.025Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:59.357Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 943959,
+  "packageBytes": 943976,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87789,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 9.3,
     "ascentM": 580,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lasnigo, Barni and the Crezzo lake OSM offline map",
       "url": "map.svg",
-      "bytes": 552202,
-      "sha256": "ec8bb707b21dcfef847466a5dc3372c1ab6ed672dd150b13af920f8e0c2161ae"
+      "bytes": 552123,
+      "sha256": "4adb734cd351d0ba5c88ca6df79aaa1e90a4683391cf63ab285741f4626f59fc"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Lasnigo, Barni and the Crezzo lake routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 226321,
-      "sha256": "76a5c3705d39b07c2681ab8da9f20a28a9b5b2356e447132cb0218104d7ee979"
+      "sha256": "dcb8ffe53ea50555d637ab90617827d33ca6719cb5dcd2fb4e86143233c15d3e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lasnigo, Barni and the Crezzo lake stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "98a428d7a3a61f7ac7b2072978c5a66592ee0da616811e36774c9e2c0b686ec3"
+      "bytes": 983,
+      "sha256": "b4e6fbbc42dbeb217cf6199cbf58226f2366b11b291d404f26f4db4539e7d961"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lasnigo, Barni and the Crezzo lake safety information",
       "url": "safety.json",
       "bytes": 2279,
-      "sha256": "dff569dd69ad354cb7f87e64a1c75bbcca95d5f24fc46d6d749a1de610d4ce3b"
+      "sha256": "9009d93216af7dcec486420694f7cfd226b989f3002fd350c9df0b792b0be627"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "kiens-murmeltierweg-gruensee",
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 10.01,
     "ascentM": 703,
-    "highestPointM": 2192,
+    "highestPointM": 2254,
     "expectedDuration": "3 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 63
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-03",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fvg-sappada-rifugio-siera-longrone",
   "name": "Cima Sappada to Rifugio Siera through the Longrone forest",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:48.931Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:48.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 246354,
+  "packageBytes": 246645,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55229,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 4.5,
     "ascentM": 364,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cima Sappada to Rifugio Siera through the Longrone forest OSM offline map",
       "url": "map.svg",
-      "bytes": 64807,
-      "sha256": "96b8432ee537c8c6ed9cc3411a6aaccab80b378e5c2cf85c3fccfd7e5419faf0"
+      "bytes": 65000,
+      "sha256": "f4005ce6775895a63615e75de756386ee09f3ad5b2d958ba9680b43ecd951ced"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cima Sappada to Rifugio Siera through the Longrone forest routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35789,
-      "sha256": "1ea8aaa2c08fdd2dc8114331f26408489b1d6d4469c33718c7d133519496f87d"
+      "sha256": "76ceab27e4aad66157bb394a90aa712ecd16491c6b0809c7c5f0dc82a2395685"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cima Sappada to Rifugio Siera through the Longrone forest stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 849,
-      "sha256": "ed51630eda681f87c08538a3473db953fe22993408a65c7f7a5bc281cc1942a3"
+      "bytes": 947,
+      "sha256": "ff010e0af8894e1301bc6e038840c2fc22eee3ab0519470abfc17f5fca68bcbf"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cima Sappada to Rifugio Siera through the Longrone forest safety information",
       "url": "safety.json",
       "bytes": 2481,
-      "sha256": "c71e7fd95c054167820fd155e1ed479a0cb5c44b5b3cfff6daf1d087e79c3081"
+      "sha256": "9fa61d213413a3621638151b52a7c08817ed46792a3fca2a3d96f310717c1bcd"
     }
   ]
 }

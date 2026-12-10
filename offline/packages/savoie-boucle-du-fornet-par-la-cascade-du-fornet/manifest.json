@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-boucle-du-fornet-par-la-cascade-du-fornet",
   "name": "Fornet waterfall loop from Le Fornet",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.598Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:37.079Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277017,
+  "packageBytes": 277308,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.44209,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.7,
     "ascentM": 204,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Fornet waterfall loop from Le Fornet OSM offline map",
       "url": "map.svg",
-      "bytes": 84665,
-      "sha256": "3aab15a938a5b9288c821d05e42d353ae0f5a072254e53619630652901405c52"
+      "bytes": 84858,
+      "sha256": "f31c163e7b9d93f927c0213cb35fddf8e861b82da0a5e91760ae9860ffc659e1"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Fornet waterfall loop from Le Fornet routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49938,
-      "sha256": "efeff3918dcffda8048903f84ef30dab3cce53a005db0b1939ea7baa9e40b6a3"
+      "sha256": "f39990a355d521f5b671e5ed2df2f5ec608e0c6a638a97984aeefabd4677a45a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Fornet waterfall loop from Le Fornet stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 863,
-      "sha256": "8b64720a187e606c9157605bf43d3f74815b72c0cce10a6735e6f85f34a77f50"
+      "bytes": 961,
+      "sha256": "a82e72fb4bdb80195c6ea9ee4d17a7479da33506408f97dab378f55d5df19449"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Fornet waterfall loop from Le Fornet safety information",
       "url": "safety.json",
       "bytes": 2583,
-      "sha256": "cae5a02683c93c0af2725633b182cc4d0bbd84beed69fe06e047764a82991231"
+      "sha256": "022ee7918a84ae49d5ba7bc7defce8112d371c28c0fd395e6ed185035431dcf9"
     }
   ]
 }

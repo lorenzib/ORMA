@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-weg-der-sinne-virgen",
   "name": "Weg der Sinne, Virgen",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.454Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:14.573Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 849393,
+  "packageBytes": 849635,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.99135,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 3.7,
     "ascentM": 149,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Weg der Sinne, Virgen OSM offline map",
       "url": "map.svg",
-      "bytes": 573669,
-      "sha256": "3c94c32f717a3bf27c67d4868d33f14dccb8016cac3e577b33bafb653cb4ebf5"
+      "bytes": 573862,
+      "sha256": "992b47194d89d7c368e551d1bf185629762cbd92153c00e86a471ecef1b3f068"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Weg der Sinne, Virgen routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 137092,
-      "sha256": "39c5f3bfd83b1ec7dce29868bd1c4110ec1f614da0d1c621c130801ea385c12a"
+      "sha256": "9db6c21192eef411dbf0e7f78a2d62467b0b4cb40c6b4eebad42759c877dd070"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Weg der Sinne, Virgen stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "2bd553af530e444a87c026621e3066fb4f46179ff2f3588384c14e646e476e41"
+      "bytes": 893,
+      "sha256": "cef464496f9dc9a5f8a886b431d81da3c00c13e4807e28cb43f2b90ee1243f99"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Weg der Sinne, Virgen safety information",
       "url": "safety.json",
       "bytes": 2112,
-      "sha256": "6b48facb2e562f43b5e884e93b438f6d9fcda4fd360d08e3ab6a19d819140ff7"
+      "sha256": "3ee9f27423955716014002af76cd38beee0aead6fb000d1017b4eac7c1bb79f6"
     }
   ]
 }

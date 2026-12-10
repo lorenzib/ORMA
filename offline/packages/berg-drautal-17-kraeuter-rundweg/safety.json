@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "berg-drautal-17-kraeuter-rundweg",
-  "generatedAt": "2026-12-07T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.7,
     "ascentM": 246,
-    "highestPointM": 748,
+    "highestPointM": 779,
     "expectedDuration": "3 h",
     "difficulty": "Moderate",
     "shadePercent": 37
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-07",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

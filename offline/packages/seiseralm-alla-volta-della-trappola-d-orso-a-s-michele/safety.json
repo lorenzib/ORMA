@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-07T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 14,
     "ascentM": 567,
-    "highestPointM": 1476,
+    "highestPointM": 1489,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
     "shadePercent": 44
@@ -87,7 +87,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-07",
       "licence": "ODbL"
     }
   ],

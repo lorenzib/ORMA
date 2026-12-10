@@ -76,7 +76,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).not.toContain("'hp.mission.title'");
     expect(controller).toContain("t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom)");
     expect(read('index.html')).toContain('<span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>');
-    expect(read('browse-trails.html')).toContain('data-i18n="hp.guest.addDog">Add your dog</a>');
+    // Trails asks through the site's shared banner since 8 Dec 2026 (mobile-nav.js).
+    expect(read('mobile-nav.js')).toContain("copy('hp.guest.addDog', 'Add your dog')");
     expect(dictionary).toContain("'browse.scoredFor': 'Punteggi per {name}'");
   });
 
@@ -89,7 +90,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).toContain("'hp.sug.topFor': 'Migliori abbinamenti per {name}'");
     const html = read('index.html');
     expect(html).toContain('data-i18n-ph="hp.search.ph"');
-    expect(html).toContain('<span id="hpDogLabel" data-i18n="hp.preset.medium.name">Medium dog</span>');
+    // The hidden "Preview as" dog picker is gone (owner, 9 Dec 2026).
+    expect(html).not.toContain('id="hpDogPill"');
     expect(html).toContain('<span data-i18n="hp.filters.button">Filter trails</span>');
     expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search</button>');
     // The label is the season ("This autumn"), set by homepage-search.js from seasonal-chips.js.
@@ -139,7 +141,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(compare).toContain("const dogParam = params.get('dog') || (deviceDogProfile() ? 'custom' : 'medium');");
     expect(compare).toContain("if(dog === 'custom') return deviceDogProfile() || profiles.medium;");
     expect(compare).toContain('dog:dogParam,');
-    expect(read('compare.html')).toContain('compare-page.js?v=20261207-1');
+    expect(read('compare.html')).toContain('compare-page.js?v=20261208-1');
   });
 
   test('the collections map colours for the device dog when nobody is signed in', () => {
@@ -151,8 +153,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261206-3');
-    expect(html).toContain('guest-context.js?v=20261030-1');
-    expect(read('browse-trails.html')).toContain('guest-context.js?v=20261030-1');
+    expect(html).toContain('homepage-search.js?v=20261206-4');
+    expect(html).toContain('guest-context.js?v=20261208-2');
+    expect(read('browse-trails.html')).toContain('guest-context.js?v=20261208-2');
   });
 });

@@ -27,7 +27,7 @@
   function rows(){
     const named = activeProfile && activeProfile.name && !activeProfile.general;
     return [
-      ['match', named ? tx('Match for {name}', { name:activeProfile.name }) : tx('Match for a medium dog')],
+      ['match', named ? tx('Match for {name}', { name:activeProfile.name }) : (activeProfile && activeProfile.matchLabel) || tx('Match for a medium dog')],
       ['reasons',tx('Reasons & cautions')],
       ['distance',tx('Distance')],
       ['elevation',tx('Climb')],
@@ -62,17 +62,24 @@
       // dog, but the heading says no dog was added, like the trail page's
       // "General view".
       medium:{ name:tx('Medium dog'), general:true, fitness:'moderate', conditions:[], weightBand:'15-20' },
-      rufus:{ name:'Rufus', fitness:'moderate', conditions:['heat'], weightBand:'30-40' },
-      bella:{ name:'Bella', fitness:'low', conditions:[], weightBand:'5-10' },
-      milo:{ name:'Milo', fitness:'high', conditions:[], weightBand:'15-20' },
+      // Plain sizes, no made-up dogs (owner, 9 Dec 2026).
+      small:{ name:tx('Small dog'), general:true, matchLabel:tx('Match for a small dog'), fitness:'moderate', conditions:[], weightBand:'5-10' },
+      large:{ name:tx('Large dog'), general:true, matchLabel:tx('Match for a large dog'), fitness:'moderate', conditions:[], weightBand:'30-40' },
     };
     if(dog === 'custom') return deviceDogProfile() || profiles.medium;
     return profiles[dog] || profiles.medium;
   }
 
+  // The Back link comes from the ?from= parameter. Never hand that string on
+  // as it is: keep only a link to the browse page, rebuilt from a fixed path
+  // and its re-encoded filters (any #fragment is dropped).
   function safeReturn(value){
-    return typeof value === 'string' && /^browse-trails\.html(?:\?[^#]*)?(?:#.*)?$/.test(value)
-      ? value : 'browse-trails.html';
+    const page = 'browse-trails.html';
+    if(typeof value !== 'string' || !/^browse-trails\.html(?:\?[^#]*)?(?:#.*)?$/.test(value)) return page;
+    const filters = new URLSearchParams(value.slice(page.length).split('#')[0].replace(/^\?/, ''));
+    const pairs = [];
+    filters.forEach((v, k) => pairs.push(encodeURIComponent(k) + '=' + encodeURIComponent(v)));
+    return pairs.length ? page + '?' + pairs.join('&') : page;
   }
 
   function currentHref(){

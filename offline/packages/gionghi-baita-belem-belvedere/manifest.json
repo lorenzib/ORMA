@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "gionghi-baita-belem-belvedere",
   "name": "From Gionghi through the Belém woods to the Belvedere",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T13:12:37.591Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:52:24.092Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 676630,
+  "packageBytes": 676677,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93742,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6.4,
     "ascentM": 255,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "From Gionghi through the Belém woods to the Belvedere routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 150744,
-      "sha256": "f026ca0f31dc8cbb3f577b71009b4d37b9a87726f69b5ac93aaf1a0f77b1c2bb"
+      "sha256": "1741d863897b37a5d28e855786988d05720a842c7e02d575c16933f3f4c4c04f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Gionghi through the Belém woods to the Belvedere stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "57b817acf0c9974999239e295fc63ca3e31e80f9ec9d62449772ed806353a96f"
+      "bytes": 940,
+      "sha256": "5dd3d7fad3d036a5baf209135c08e113db32a9ba2ee1a82f30067027c626e030"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Gionghi through the Belém woods to the Belvedere safety information",
       "url": "safety.json",
       "bytes": 2619,
-      "sha256": "0de198bfd7e41bde487cd3b8e25aaa5260184dbf49bac534e43656438cb76795"
+      "sha256": "9fc4a23c162aec5905d6316dc75851049361b60581478ce11989d657b150ebf2"
     }
   ]
 }

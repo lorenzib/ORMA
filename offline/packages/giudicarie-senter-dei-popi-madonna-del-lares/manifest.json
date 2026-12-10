@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "giudicarie-senter-dei-popi-madonna-del-lares",
   "name": "Senter dei Popi – Madonna del Lares",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.947Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:02.501Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1409973,
+  "packageBytes": 1410214,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99585,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.2,
     "ascentM": 93,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Senter dei Popi – Madonna del Lares OSM offline map",
       "url": "map.svg",
-      "bytes": 1049571,
-      "sha256": "90ebff0f5ecf147ed3fc851fc011edbb23ac898f11b138f616ac3e2c54c50693"
+      "bytes": 1049764,
+      "sha256": "9c8afbbf32e3cf50f054911e61cec81bc3817a49821f19e1a827f8a17c4b66ed"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Senter dei Popi – Madonna del Lares routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 220255,
-      "sha256": "575529d4bfdb195384beab9e4d67f05fb0478b472531bbc5760e6e062e684615"
+      "sha256": "62784cad1ab6a13441122f4877c7877a696581be0498b8ec90bd61b2033f8f9d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Senter dei Popi – Madonna del Lares stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "419f263d36a1ed174edccf09a763a97210e5016849cc7f5d18aed3da5706c63e"
+      "bytes": 892,
+      "sha256": "e24ebb64d2f0e9500b5f42448248fa06d1695174ddcf10316f7c672e97732700"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Senter dei Popi – Madonna del Lares safety information",
       "url": "safety.json",
       "bytes": 2995,
-      "sha256": "b355758e3385bcd6217f4d45b5cc366bde61fab1a01f05a0532a61d412452d9e"
+      "sha256": "e6ad4a496d9cc05c45d3ea6dc2a3f5debdd31783005e536185a6b93eb32d41fd"
     }
   ]
 }

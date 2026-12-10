@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "veneto-sentiero-dei-roccoli",
   "name": "Roccoli Path from the Mucciòn",
-  "version": "2026.11.21-beta.2",
-  "generatedAt": "2026-11-21T22:46:49.939Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:48:55.140Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 449406,
@@ -225,7 +225,7 @@
       "label": "Roccoli Path from the Mucciòn stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 829,
-      "sha256": "44de19b5105a45be73086d4e7460b0f0fd6af5f3b4537935f6c7bf308c53e9a5"
+      "sha256": "1851d4028c8cdd4fc6133930a58d4b1bdb8f64d2132d7b6770a750ee34bfe97d"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Roccoli Path from the Mucciòn safety information",
       "url": "safety.json",
       "bytes": 2491,
-      "sha256": "f80f8b8e6c20b09a387d91b0bdf4ffbc53a32267ce891c6fbcc39b9d93015184"
+      "sha256": "5aba49b6c92420588cec7f9b8ab6b8b108431094d9844b71319e875e65af9f90"
     }
   ]
 }

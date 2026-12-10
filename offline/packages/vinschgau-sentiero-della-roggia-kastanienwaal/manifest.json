@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-sentiero-della-roggia-kastanienwaal",
   "name": "Kastanienwaal, Schlanders",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.974Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:27.428Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 546961,
+  "packageBytes": 547200,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.62388,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 2.2,
     "ascentM": 70,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Kastanienwaal, Schlanders OSM offline map",
       "url": "map.svg",
-      "bytes": 302236,
-      "sha256": "c51786c7f72f94aa83493e219f7266975a249e9137b7c157208269d8dac615be"
+      "bytes": 302429,
+      "sha256": "4d02e7e3aef9384b1e2cb7c4ae2c23178026d86050fd8ea7a010bcd1569de528"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Kastanienwaal, Schlanders routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 111910,
-      "sha256": "b0a3fb2512977adfc3013a05aaf7fa551953b3a4a4d14611248e1de68161abec"
+      "bytes": 111908,
+      "sha256": "f3415561c440d1af5272879aa48e2d9910a755c1ff0a4e3082210b8567ed0bb2"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Kastanienwaal, Schlanders stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 843,
-      "sha256": "2fb3052231286acb7043b69f39af9fea1947acde31453babb1fc875b08947f8d"
+      "bytes": 891,
+      "sha256": "449979b6bf334051191286012fe80b13812f8e72bcbff0d3f95dd9aef125e924"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Kastanienwaal, Schlanders safety information",
       "url": "safety.json",
       "bytes": 3058,
-      "sha256": "878d550a97f72701f4e4dfe4dd917a7e412f9565d2a0ad9eeb5d8261bcf684b4"
+      "sha256": "e74b52a978992902144516530fb66914c92cd9a41f21bc54ec12dc8bce474be5"
     }
   ]
 }

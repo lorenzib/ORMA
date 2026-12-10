@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "primiero-malga-ces",
   "name": "San Martino di Castrozza - Malga Ces",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:49.502Z",
+  "version": "2026.12.09-beta.7",
+  "generatedAt": "2026-12-09T04:47:40.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 693885,
+  "packageBytes": 694123,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25342,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.7,
     "ascentM": 218,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Martino di Castrozza - Malga Ces OSM offline map",
       "url": "map.svg",
-      "bytes": 385637,
-      "sha256": "5f25ca4b3f5b36130aab1008f49558c34ea6dcc62de7a7763f3781f3951d7f38"
+      "bytes": 385830,
+      "sha256": "2ea24374531c1dde47149b0aa4e2e0a03be63f9603dddd40d700935fb557280b"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Martino di Castrozza - Malga Ces routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 153252,
-      "sha256": "70229871bc890b67dd516bb8a2de2295048d49eab4b6a87a07c251b0ec6ad1f5"
+      "sha256": "62fbd256e4c28840893cec7f94b77c5358bd74b12e5d34207ead8f3fbc67272e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Martino di Castrozza - Malga Ces stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 884,
-      "sha256": "377cf56e79fd695b41d6c938e404ed79af7b7f9a793ee151db723ce79cb6fc30"
+      "bytes": 929,
+      "sha256": "4fb98de9700ad840e733c2ba38648202990b6a9425103f747920be204c139549"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Martino di Castrozza - Malga Ces safety information",
       "url": "safety.json",
       "bytes": 1961,
-      "sha256": "bdc4a7209491c3f2cb1199afeb667ad41492e27381715c362f9a1f7028335c2e"
+      "sha256": "95fce8ca9334da3433b712ec39cc48c77ba6c6c45fb87d72729d37a8e72e4633"
     }
   ]
 }

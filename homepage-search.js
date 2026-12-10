@@ -39,18 +39,17 @@
   // ---- Preset "preview as" dogs, expressed as REAL profile objects so
   //      scoreTrail/effectiveOverrides read them with zero translation. ----
   var PRESETS = {
-    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', 'Guest default'), badge: '', badgeIcon: true,
+    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', '10–25 kg'), badge: '', badgeIcon: true,
               chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
               profile: { name: 'Medium dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '15-20' } },
-    rufus:  { key: 'rufus', name: 'Rufus', sub: t('hp.preset.rufus.sub', 'Large · heat-sensitive'), badge: 'R',
-              chipBg: 'var(--accent)', chipColor: '#fff',
-              profile: { name: 'Rufus', breed: '', fitness: 'moderate', conditions: ['heat'], weightBand: '30-40' } },
-    bella:  { key: 'bella', name: 'Bella', sub: t('hp.preset.bella.sub', 'Small · takes it easy'), badge: 'B',
-              chipBg: '#8A5A16', chipColor: '#fff',
-              profile: { name: 'Bella', breed: '', fitness: 'low', conditions: [], weightBand: '5-10' } },
-    milo:   { key: 'milo', name: 'Milo', sub: t('hp.preset.milo.sub', 'High energy'), badge: 'M',
-              chipBg: 'var(--success)', chipColor: '#fff',
-              profile: { name: 'Milo', breed: '', fitness: 'high', conditions: [], weightBand: '15-20' } },
+    // Plain sizes, not made-up dogs (owner, 9 Dec 2026), here and in the
+    // shared dog key that browse and compare read.
+    small:  { key: 'small', name: t('hp.preset.small.name', 'Small dog'), sub: t('hp.preset.small.sub', 'Up to 10 kg'), badge: '', badgeIcon: true,
+              chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
+              profile: { name: 'Small dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '5-10' } },
+    large:  { key: 'large', name: t('hp.preset.large.name', 'Large dog'), sub: t('hp.preset.large.sub', 'Over 25 kg'), badge: '', badgeIcon: true,
+              chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
+              profile: { name: 'Large dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '30-40' } },
   };
 
   var state = {
@@ -92,11 +91,6 @@
   // ---- element refs ----
   var el = {
     search: document.getElementById('hpSearch'),
-    dogPill: document.getElementById('hpDogPill'),
-    dogLabel: document.getElementById('hpDogLabel'),
-    dogEmoji: document.querySelector('.hp-dog-emoji'),
-    dogMenu: document.getElementById('hpDogMenu'),
-    dogOptions: document.getElementById('hpDogOptions'),
     filtersBtn: document.getElementById('hpFiltersBtn'),
     filtersBadge: document.getElementById('hpFiltersBadge'),
     filtersPanel: document.getElementById('hpFiltersPanel'),
@@ -431,23 +425,6 @@
   }
 
   // ---- renderers ----
-  function renderDogPill() {
-    var m = dogMeta();
-    el.dogLabel.textContent = m.name;
-  }
-
-  function renderDogMenu() {
-    var keys = state.custom ? ['custom', 'medium', 'rufus', 'bella', 'milo'] : ['medium', 'rufus', 'bella', 'milo'];
-    el.dogOptions.innerHTML = keys.map(function (k) {
-      var m = k === 'custom' ? state.custom.meta : PRESETS[k];
-      var check = k === state.dog ? '<span class="hp-menu-check">✓</span>' : '';
-      return '<button type="button" class="hp-menu-item" data-dog="' + k + '">' +
-        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
-        '<span style="flex:1"><span class="hp-mi-name">' + esc(m.name) + '</span><span class="hp-mi-sub">' + esc(m.sub) + '</span></span>' +
-        check + '</button>';
-    }).join('');
-  }
-
   function segHtml(opts, cur, kind) {
     return opts.map(function (o) {
       var sel = String(cur) === String(o.v) ? ' sel' : '';
@@ -694,7 +671,7 @@
   // the page is used. An idea with none of these falls back to its
   // best-matching walk's photograph.
   var IDEA_COVERS = {
-    'below-snow': ['osm-14058492', 'osm-15791408', 'osm-11774783', 'osm-12150790'],
+    'below-snow': ['osm-15791408', 'osm-11774783', 'osm-12150790'],
     lakes: ['paganella-giro-del-lago-di-molveno', 'cembra-lago-santo', 'osm-12363235', 'lago-carezza', 'osm-19974724'],
     u5: ['osm-2179746', 'osm-11774783', 'osm-12150790', 'osm-3202880'],
     soft: ['paganella-andalo-tana-ermellino', 'osm-12150790', 'osm-11774783', 'cembra-lago-lases-buse-giaz'],
@@ -815,7 +792,8 @@
   // any water on the way. A switch scores the same walk for another dog.
   var routeDog = '';
   function routeDogs() {
-    return state.custom ? ['custom', 'medium', 'bella', 'rufus', 'milo'] : ['medium', 'bella', 'rufus', 'milo'];
+    // The guest's own dog (kept on the device) first, then plain sizes.
+    return state.custom ? ['custom', 'small', 'medium', 'large'] : ['small', 'medium', 'large'];
   }
   function routeDogName(key) {
     if (key === 'custom' && state.custom) return state.custom.meta.name;
@@ -823,6 +801,8 @@
   }
   // In a sentence: "for a medium dog", "for Bella".
   function routeDogSubject(key) {
+    if (key === 'small') return tx('a small dog');
+    if (key === 'large') return tx('a large dog');
     return key === 'medium' ? tr('recommendation.subject.guest', 'a medium dog') : routeDogName(key);
   }
   function withDog(key, work) {
@@ -1071,7 +1051,8 @@
     return walk;
   }
   function previewHtml(walks) {
-    var key = routeDog && routeDogs().indexOf(routeDog) !== -1 ? routeDog : state.dog;
+    var key = routeDog && routeDogs().indexOf(routeDog) !== -1 ? routeDog
+      : routeDogs().indexOf(state.dog) !== -1 ? state.dog : 'medium';
     // The same walk for every dog, so the switch compares like with like:
     // the walk of the week's collection whose score differs most between the
     // dogs, so switching shows something (an easy walk suits every dog).
@@ -1090,15 +1071,25 @@
     var pct = typeof walk.verdict.score === 'number' && isFinite(walk.verdict.score) ? Math.round(walk.verdict.score) + '%' : '';
     var dogBtn = function (k) {
       var on = k === key;
-      var sub = k === 'custom' ? '' : (PRESETS[k] || {}).sub || '';
+      var sub = k === 'custom' ? (state.custom && state.custom.meta.sub) || '' : (PRESETS[k] || {}).sub || '';
       return '<button type="button" class="hp-route-dog" data-action="route-dog" data-dog="' + esc(k) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
         esc(routeDogName(k)) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</button>';
     };
     // The chosen dog first, then the others under a plain prompt, so it is
     // clear the other chips are there to try.
     var others = routeDogs().filter(function (k) { return k !== key; });
+    var onlySizes = others.every(function (k) { return k !== 'custom'; });
+    // A guest with no dog is asked to add one; a guest whose dog lives only
+    // on this device is asked to save it (owner, 9 Dec 2026). The homepage
+    // is the signed-out one, so a device dog is never saved yet.
+    var ask = state.custom
+      ? '<button type="button" class="hp-route-dog hp-route-add" data-action="route-add-dog">' +
+          esc(tx('Save {name}’s profile', { name: state.custom.meta.name })) + '<small>' + esc(tx('Free account')) + '</small></button>'
+      : '<button type="button" class="hp-route-dog hp-route-add" data-action="route-add-dog">' +
+          esc(tx('+ Add your dog')) + '<small>' + esc(tx('Scores tuned to them')) + '</small></button>';
     var dogs = '<span>' + esc(tx('Scored for')) + '</span>' + dogBtn(key) +
-      (others.length ? '<span class="hp-route-try">' + esc(tx('Try another dog:')) + '</span>' + others.map(dogBtn).join('') : '');
+      (others.length ? '<span class="hp-route-try">' + esc(tx(onlySizes ? 'Try another size:' : 'Try another dog:')) + '</span>' + others.map(dogBtn).join('') : '') +
+      ask;
     var rows = walk.rows.map(function (r) {
       var ok = r.tone === 'ok';
       return '<li class="hp-fit hp-fit--' + (ok ? 'ok' : 'cost') + '"><b>' + esc(r.topic) + '</b>' +
@@ -1173,8 +1164,8 @@
   function closeMenus() { state.menu = null; syncMenus(); }
 
   function syncMenus() {
-    var map = { dog: el.dogMenu, filters: el.filtersPanel };
-    var btns = { dog: el.dogPill, filters: el.filtersBtn };
+    var map = { filters: el.filtersPanel };
+    var btns = { filters: el.filtersBtn };
     Object.keys(map).forEach(function (k) {
       var open = state.menu === k;
       map[k].hidden = !open;
@@ -1193,8 +1184,6 @@
   }
 
   function renderAll() {
-    renderDogPill();
-    renderDogMenu();
     renderFiltersPanel();
     renderFiltersButton();
     renderGuestBar();
@@ -1439,6 +1428,7 @@
       meta: customMeta(profile.name, state.wiz.size, state.wiz.energy, state.wiz.heat),
     };
     state.dog = 'custom';
+    routeDog = '';
     // Reset the browse view to the personalised collection.
     state.searched = false; state.focused = false; state.query = '';
     resetFilters();
@@ -1487,13 +1477,7 @@
     });
     el.searchBtn.addEventListener('click', runSearch);
 
-    el.dogPill.addEventListener('click', function () { state.menu = state.menu === 'dog' ? null : 'dog'; state.focused = false; syncMenus(); renderSuggest(); });
     el.filtersBtn.addEventListener('click', function () { state.menu = state.menu === 'filters' ? null : 'filters'; state.focused = false; syncMenus(); renderSuggest(); if (state.menu === 'filters') renderFiltersPanel(); });
-
-    el.dogOptions.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-dog]'); if (!b) return;
-      state.dog = b.getAttribute('data-dog'); closeMenus(); renderAll();
-    });
 
     el.filtersPanel.addEventListener('click', function (e) {
       var seg = e.target.closest('[data-seg]');
@@ -1557,6 +1541,12 @@
         }
         return;
       }
+      if (a === 'route-add-dog') {
+        e.preventDefault();
+        if (state.custom && window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup();
+        else if (!state.custom) openWizard();
+        return;
+      }
       if (a === 'ideas-prev' || a === 'ideas-next') {
         var rail = document.getElementById('hpIdeasRail');
         if (rail) rail.scrollBy({ left: (a === 'ideas-next' ? 1 : -1) * rail.clientWidth * 0.8, behavior: 'smooth' });
@@ -1570,16 +1560,6 @@
       } else if (a === 'reset') {
         resetFilters();
         renderFiltersPanel(); renderFiltersButton(); renderContent();
-      } else if (a === 'edit-dog') {
-        e.preventDefault();
-        state.menu = 'dog';
-        state.focused = false;
-        syncMenus();
-        renderSuggest();
-        window.requestAnimationFrame(function () {
-          el.dogPill.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          el.dogPill.focus({ preventScroll: true });
-        });
       } else if (a === 'create-dog-profile') {
         e.preventDefault();
         if (state.dog === 'custom' && window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup();

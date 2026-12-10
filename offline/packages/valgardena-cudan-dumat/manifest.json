@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-cudan-dumat",
   "name": "Cudan to Dumat above Ortisei",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.805Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:38.118Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 667808,
+  "packageBytes": 668099,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.5713,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 16,
     "distanceKm": 3.5,
     "ascentM": 110,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cudan to Dumat above Ortisei OSM offline map",
       "url": "map.svg",
-      "bytes": 346865,
-      "sha256": "420c5ded06fcc21c499829a50730585d5187ca877a7825a8158f743ee3124b9d"
+      "bytes": 347058,
+      "sha256": "d10f3e01a528e1ba5411ad41c9483d49f383510733f06b3467be0071df5867a3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Cudan to Dumat above Ortisei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 182270,
-      "sha256": "3272187d8a0fd64c510fce66fadb206f995d9b96a028bd303e014269dac5d8c9"
+      "sha256": "461c0aceac7b00c000a28e42235f7314b8d85c13f515c7ef972a44d0980b674d"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cudan to Dumat above Ortisei stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 839,
-      "sha256": "4d2ae44ad4505991a800d826e4a715a433a1b36ea767bc8bca8a493e3b51049a"
+      "bytes": 937,
+      "sha256": "8b23f312b12042cbc2605eeeb46d9871f37e933f5edd98e310f13e0c0cc2eb88"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Cudan to Dumat above Ortisei safety information",
       "url": "safety.json",
       "bytes": 3454,
-      "sha256": "3c0c5b34f47f9373fb44690570046d5463d8473345e1e7c526f27bdcaf91182f"
+      "sha256": "e1f53cc2c050347c5584b9ec86cc9d5ec27d83154c1f8d9d2fc2cbfeed1cbff4"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "meran-sentiero-circolare-rio-lagundo-monte-san-vigilio-rio-lagundo",
   "name": "Terrainkur path 1, Aschbach to St. Vigil",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.095Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:35.786Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 342935,
+  "packageBytes": 343226,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.63189,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 6.8,
     "ascentM": 440,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Terrainkur path 1, Aschbach to St. Vigil OSM offline map",
       "url": "map.svg",
-      "bytes": 88385,
-      "sha256": "8db0007478bbeaa360e45e9f5f080eef04d01ba18a9c66a5da3dfbf59da5f548"
+      "bytes": 88578,
+      "sha256": "60cf2501c57100c12d0dc1d8c501b17f012b87388f180e1962a0da70c0bae540"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Terrainkur path 1, Aschbach to St. Vigil routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 107241,
-      "sha256": "40ffca0868981212ad64521eb1f552ad134a844189497f4f39c9789c1d874287"
+      "sha256": "32ddf546e4a1c3a9961af0bea395632bef0f89303bcba022fe06eb254f96c42e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Terrainkur path 1, Aschbach to St. Vigil stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 930,
-      "sha256": "ba304ac16b5e6cb7734fb78d5ce37bd93375afd405d2b46a795c03a889d55d7e"
+      "bytes": 1028,
+      "sha256": "6a341190e8a39006a8f5d24761ad3d10d8c8a381ed846f754518898adcb5623f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Terrainkur path 1, Aschbach to St. Vigil safety information",
       "url": "safety.json",
       "bytes": 3132,
-      "sha256": "b105794873a9c15d3c0817573004ab6b8a62330f4f4d677e5d1edb0ec4b63fad"
+      "sha256": "4d2a409353b9885dd0d720fd968e2937cd84e01764f6bb05545abdbdbb5b361e"
     }
   ]
 }

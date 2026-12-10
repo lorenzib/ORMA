@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-monte-elmo-versciaco",
   "name": "Helm – Vierschach",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.707Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:58.190Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 611560,
+  "packageBytes": 610923,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70964,
@@ -28,14 +28,14 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3210,
-    "edgeCount": 3242,
+    "nodeCount": 3192,
+    "edgeCount": 3227,
     "trailNodeCount": 510,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 7.6,
     "ascentM": 61,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Helm – Vierschach OSM offline map",
       "url": "map.svg",
-      "bytes": 296804,
-      "sha256": "e55c9977fa6cf8656cfb299f138eade99f203aa1f9333b63371460dac305058d"
+      "bytes": 296929,
+      "sha256": "11f3a6242be1faffba17474a55616f5171fc3129a8f5ba0d4fc84bf5db017b31"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Helm – Vierschach routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 157689,
-      "sha256": "37ca3f12f19d88f9854c70add7024ff42d5d2f5cf72916ba672a26ebd242f2a2"
+      "bytes": 156878,
+      "sha256": "38de7c3d5d7cf01db1938190feb1761874d0636037a87885ece4c980499d9bcf"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Helm – Vierschach stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 891,
-      "sha256": "328acdeea34d831924ebf1431ed2c6df30549ef54cab2c0331af24ad58f4f523"
+      "bytes": 940,
+      "sha256": "c8c0936a560713c0b0f8e40ba961ee3dff6c42da25498e72e52e23e1596e3af1"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Helm – Vierschach safety information",
       "url": "safety.json",
       "bytes": 2674,
-      "sha256": "48a1ef73a114c553b53e02aa2e06b0dee7805cb31ac57703247f75c627193f14"
+      "sha256": "e87f1698ea35a4dabd3bd059c0af56f60dc8bbe67911af4979f2dd7985b6056f"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "winter-steinegg-osservatorio",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.5,
     "ascentM": 45,
-    "highestPointM": 1320,
+    "highestPointM": 1326,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Easy",
     "shadePercent": 15
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-04",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

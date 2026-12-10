@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-finale-balcone-sul-mare",
   "name": "Balcone sul Mare above Varigotti",
-  "version": "2026.12.02-beta.2",
-  "generatedAt": "2026-12-02T13:41:03.372Z",
+  "version": "2026.12.09-beta.3",
+  "generatedAt": "2026-12-09T04:49:28.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 377435,
@@ -217,7 +217,7 @@
       "label": "Balcone sul Mare above Varigotti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85928,
-      "sha256": "2f44328dce2f1e49c8f2a3f9c601e243c138c6ceeb6487be1b7f57d0e2d41aa2"
+      "sha256": "e569975e39ed5ec1f8696212b1c667e676c5a88ef02413eeb83e79da71566dd3"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Balcone sul Mare above Varigotti stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 826,
-      "sha256": "c7e2ca3a87cdb42546cc5067b097bf4ffa7ce99b75136ca56860c4d09c36f1b0"
+      "sha256": "f73582e3175ad083884a30c2e1cbf59081e660507974aeedb2236fff7f9d0899"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Balcone sul Mare above Varigotti safety information",
       "url": "safety.json",
       "bytes": 2314,
-      "sha256": "a7ed82ef58d522b43ce080a06e8cfe625efdc2e174a1ef42dbf71cca0f355c85"
+      "sha256": "d14a02acdd1ae6c09009fa57b362d261bbaaedd17ee79e8db97055fa6d263fe1"
     }
   ]
 }

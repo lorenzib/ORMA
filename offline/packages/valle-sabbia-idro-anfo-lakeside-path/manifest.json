@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valle-sabbia-idro-anfo-lakeside-path",
   "name": "The lakeside path from Idro to the Rocca d’Anfo",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:10:26.786Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:50:41.540Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1699272,
+  "packageBytes": 1699368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73468,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 11.1,
     "ascentM": 41,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The lakeside path from Idro to the Rocca d’Anfo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 388440,
-      "sha256": "dabc6f7f3cbb01cb3a7679aa3b3d00e27bc1231f3046261bdced250a4bbe9581"
+      "sha256": "bb8c5aac3878de5063834afd1691fa26d46fcfc40dd44833696a286b7f07e2fb"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The lakeside path from Idro to the Rocca d’Anfo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "7710c07fe663c9a6be7f8d2d89057663f024fa0edf7259c1f825a05069300bbe"
+      "bytes": 982,
+      "sha256": "0fd7479dfd4dd1eb94decc876f0e49193bdc87990ddae80769143585de446fdf"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The lakeside path from Idro to the Rocca d’Anfo safety information",
       "url": "safety.json",
       "bytes": 2505,
-      "sha256": "caeef366b6fe19b706daa2025ee25b0f59e90c45cda0f455a1908e6f58b81d5d"
+      "sha256": "1d877b0ac6d959f74c2012ae67cb4779676e11257ce4fae7484010fdb6d3c2d6"
     }
   ]
 }

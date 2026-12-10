@@ -6,7 +6,7 @@
 <title>Conosci la corporatura del tuo cane: avvertenze per gruppo di razze in escursione | ORMA</title>
 <meta name="description" content="Lo stesso sentiero può essere facile per un cane e rischioso per un altro. A cosa fare attenzione in montagna con cani brachicefali, giganti, a zampe corte, da pastore e levrieri.">
 <link rel="canonical" href="https://www.app-orma.com/it/guides/breed-group-caveats.html">
-<meta name="theme-color" content="#2E4034">
+<meta name="theme-color" content="#3D5445">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Conosci la corporatura del tuo cane: avvertenze per gruppo di razze in escursione">
 <meta property="og:description" content="Lo stesso sentiero può essere facile per un cane e rischioso per un altro. Di solito dipende dalla corporatura, non dall’allenamento.">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261207-3">
+<link rel="stylesheet" href="../../styles.css?v=20261208-4">
 <link rel="stylesheet" href="../../guides/guide-scan-cards.css?v=20260825-1">
 <style>
   html{scroll-behavior:smooth;}
@@ -124,8 +124,29 @@
     .breed-guide-card.is-enhanced h2{font-size:.88rem;}
     .breed-guide-card.is-enhanced .scan-examples{font-size:.59rem!important;}
   }
+  /* 8 Dec redesign: cards on the cream page, summary in a blue side box */
+  .safety-guide-article .breed-check-experience{grid-template-columns:minmax(0,1fr) 280px;column-gap:22px;row-gap:18px;align-items:start;padding:0;border:0;background:transparent;box-shadow:none;}
+  .breed-check-experience>*{grid-column:1;}
+  .safety-guide-article .breed-check-experience>.guide-quick{grid-column:2;grid-row:1 / span 3;position:sticky;top:88px;margin:0;padding:22px 24px 24px;background:#DCEBF2;border:1px solid #B9D5E2;}
+  body.safety-guide-article main .breed-check-experience>.guide-quick .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;margin:0!important;}
+  body.safety-guide-article main .breed-check-experience>.guide-quick li{color:#1F3A4A!important;}
+  .breed-check-experience>.guide-quick ul{gap:10px!important;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#FFFFFF;}
+  .guide-quick__icon svg,.water-card__icon svg{display:block;width:100%;height:100%;}
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  body.safety-guide-article main .breed-emergency{background:#FFFFFF!important;border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;border-radius:16px;padding:22px 24px!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .breed-emergency .breed-emergency__kicker{color:var(--safety-safe)!important;font-size:16px!important;font-weight:800;letter-spacing:.08em;text-transform:uppercase;}
+  body.safety-guide-article main .breed-emergency strong{display:block;color:var(--ink)!important;font-size:1.25rem!important;margin-bottom:6px;}
+  body.safety-guide-article main .breed-emergency p{color:var(--ink-soft)!important;}
+  .safety-guide-article .breed-check-experience .breed-finder{background:#FFFFFF;}
+  @media (max-width:900px){
+    .safety-guide-article .breed-check-experience{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .breed-check-experience>.guide-quick{grid-column:1;grid-row:auto;order:99;position:static;}
+  }
 </style>
-<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261207-1">
+<link rel="stylesheet" href="../../guides/safety-guide-system.css?v=20261209-1">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/guides/breed-group-caveats.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/guides/breed-group-caveats.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/guides/breed-group-caveats.html">
@@ -155,17 +176,18 @@
 <main class="scan-shell content-canvas" id="mainContent">
   <div class="breed-check-experience">
   <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2>
+    <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 secondi</h2></div>
     <ul><li>Scrivi la razza qui sotto per vedere solo le schede che la riguardano.</li><li>Se vale più di una scheda, segui il consiglio più prudente.</li><li>Come respira, si muove e si comporta oggi il tuo cane conta più della razza.</li></ul>
   </section>
 
   <aside class="scan-alert breed-emergency">
-    <strong>Interrompi l’uscita e chiedi aiuto al veterinario</strong>
-    <p>Collasso, gengive blu o grigie, fatica a respirare, conati ripetuti a vuoto con la pancia gonfia, dolore improvviso alla schiena, debolezza o un’andatura nuova e traballante non sono particolarità di razza. Sono un’urgenza.</p>
+    <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM12 8.5v7M8.5 12h7" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="breed-emergency__kicker">Ogni razza</span></div>
+    <strong>Quando fermarti e chiamare il veterinario</strong>
+    <p>Collasso, gengive blu o grigie, fatica a respirare, conati con la pancia gonfia, dolore improvviso alla schiena o un’andatura nuova e traballante. Non sono particolarità di razza: interrompi la camminata e chiedi aiuto.</p>
   </aside>
 
   <section class="breed-finder" data-breed-finder aria-labelledby="breedFinderTitle">
-    <div class="breed-finder__head"><h2 id="breedFinderTitle">Le schede per il tuo cane</h2><p>Scrivi la razza o tocca quello che sai. Le schede che non c’entrano spariscono.</p></div>
+    <div class="breed-finder__head"><h2 id="breedFinderTitle">Le schede per il tuo cane</h2><p>Scrivi la razza o tocca quello che sai.</p></div>
     <div class="breed-finder__search">
       <label for="breedFinderInput">Razza</label>
       <input id="breedFinderInput" type="search" list="breedFinderList" autocomplete="off" placeholder="es. Bovaro del Bernese, Bassotto (nomi in inglese)" data-breed-input>
@@ -185,13 +207,13 @@
 
   <section class="scan-section" aria-labelledby="breedCardsTitle">
     <div class="scan-section-head">
-      <div><span class="scan-kicker">Per caratteristica</span><h2 id="breedCardsTitle">Le schede</h2><p class="breed-card-instruction"><strong>Se vale più di una scheda, segui la più prudente.</strong> Apri una scheda per leggere i consigli.</p></div>
+      <div><span class="scan-kicker">Per caratteristica</span><h2 id="breedCardsTitle">Le schede</h2><p class="breed-card-instruction"><strong>Se vale più di una scheda, segui la più prudente.</strong></p></div>
     </div>
     <div class="scan-grid breed-guide-grid" data-breed-grid>
       <article class="scan-card breed-guide-card" id="flat-faced" data-breed-trait="airway">
         <img class="breed-card-image" src="../../images/editorial/breed-photos/airway.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Respiro e caldo</span><h2>Muso piatto o corto</h2>
-        <p class="scan-examples">Carlino, Bulldog francese o inglese, Boston Terrier, Boxer, Shih Tzu, Pechinese, Chin giapponese, Griffone di Bruxelles, Dogue de Bordeaux</p>
+        <p class="scan-examples">Carlino, Bulldog francese o inglese, Boston Terrier, Boxer, Shih Tzu</p>
         <div class="scan-rule"><strong>Scegli</strong> giri brevi, freschi e all’ombra, con acqua e una via d’uscita rapida.</div>
         <ul class="scan-list"><li>Un respiro rumoroso o affannoso a riposo o con poco sforzo non è normale.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>I Cavalier e alcuni incroci hanno il muso più corto di quanto sembri. Il sovrappeso o una malattia respiratoria aumentano il rischio.</p></details>
@@ -201,7 +223,7 @@
       <article class="scan-card breed-guide-card" id="dense-coated" data-breed-trait="dense">
         <img class="breed-card-image" src="../../images/editorial/breed-photos/dense.jpg" alt="" width="360" height="360" loading="lazy" decoding="async">
         <span class="scan-card-label">Mantello e caldo</span><h2>Mantello fitto o doppio</h2>
-        <p class="scan-examples">Chow Chow, Husky, Malamute, Akita, Samoiedo, Keeshond, Terranova, Bovaro del Bernese, Spitz tedesco</p>
+        <p class="scan-examples">Husky, Malamute, Samoiedo, Chow Chow, Terranova, Bovaro del Bernese</p>
         <div class="scan-rule"><strong>Esci</strong> nelle ore più fresche, con ombra lungo il percorso.</div>
         <ul class="scan-list"><li>Reggere bene il freddo non vuol dire reggere il caldo. Fermati al primo cambio di passo o di respiro.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Mantelli scuri, sovrappeso e cani non abituati al caldo chiedono ancora più attenzione.</p></details>
@@ -211,27 +233,27 @@
       <article class="scan-card breed-guide-card" id="giant-heavy" data-breed-trait="giant">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/giant.jpg" alt="" width="480" height="320" style="object-position:center 45%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Articolazioni e soccorso</span><h2>Grande, gigante o pesante</h2>
-        <p class="scan-examples">Alano, San Bernardo, Terranova, Bovaro del Bernese, Leonberger, Mastiff, Rottweiler, grandi cani da guardiania</p>
+        <p class="scan-examples">Alano, San Bernardo, Terranova, Leonberger, Mastiff</p>
         <div class="scan-rule"><strong>Scegli</strong> discese dolci e un percorso dove puoi farti aiutare se non riesci a portare il cane in braccio.</div>
         <ul class="scan-list"><li>Torna indietro se il passo si accorcia, se è rigido, se si rifiuta o cambia andatura. In discesa si può notare prima che in piano.</li></ul>
-        <details class="breed-edge"><summary>Da sapere</summary><p>I cuccioli di taglia grande e i cani con artrosi o operati alle articolazioni hanno bisogno di un piano di attività del veterinario.</p></details>
+        <details class="breed-edge"><summary>Da sapere</summary><p>I cuccioli di taglia grande e i cani con artrosi hanno bisogno di un piano di attività del veterinario.</p></details>
         <p class="breed-photo-credit">Foto: Bovaro del Bernese, FriendlyToaster, CC BY 4.0 (<a href="https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="deep-chested" data-breed-trait="deep">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/deep.jpg" alt="" width="300" height="300" loading="lazy" decoding="async">
         <span class="scan-card-label">Torsione gastrica (GDV)</span><h2>Torace profondo</h2>
-        <p class="scan-examples">Alano, Weimaraner, Setter irlandese o Gordon, Barboncino grande, Dobermann, Pastore tedesco, San Bernardo</p>
+        <p class="scan-examples">Alano, Weimaraner, Setter, Barboncino grande, Dobermann, Pastore tedesco</p>
         <div class="scan-rule"><strong>Sappi</strong> dov’è il pronto soccorso veterinario più vicino e segui i consigli del tuo veterinario sui pasti.</div>
         <ul class="scan-list"><li>Conati ripetuti a vuoto, bava, agitazione o pancia che si gonfia sono un’emergenza.</li><li>Prima di uscite in zone isolate, parla con il veterinario del rischio di dilatazione-torsione gastrica (GDV) e della gastropessi preventiva.</li></ul>
-        <details class="breed-edge"><summary>Da sapere</summary><p>Qualsiasi razza può avere una dilatazione o una torsione gastrica. L’età, un parente stretto con GDV e la taglia grande o gigante possono aumentare il rischio.</p></details>
+        <details class="breed-edge"><summary>Da sapere</summary><p>Qualsiasi razza può avere una dilatazione o una torsione gastrica (GDV).</p></details>
         <p class="breed-photo-credit">Foto: Weimaraner, Rufus46, CC BY-SA 3.0, ritagliata (<a href="https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="long-backed" data-breed-trait="spine">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/spine.jpg" alt="" width="480" height="355" loading="lazy" decoding="async">
         <span class="scan-card-label">Schiena e salti</span><h2>Schiena lunga o zampe corte</h2>
-        <p class="scan-examples">Bassotto, Corgi, Basset Hound, Pechinese, Beagle, Lhasa Apso, Shih Tzu e altri cani condrodistrofici</p>
+        <p class="scan-examples">Bassotto, Corgi, Basset Hound, Beagle, Shih Tzu</p>
         <div class="scan-rule"><strong>Scegli</strong> terreno regolare, con pochi salti, cenge o gradini alti.</div>
         <ul class="scan-list"><li>Fermati se ha dolore a schiena o collo, tremori, debolezza, zampe posteriori che si incrociano o un’andatura nuova e traballante.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Dopo un precedente episodio di ernia del disco, il piano di attività lo decide il veterinario.</p></details>
@@ -241,7 +263,7 @@
       <article class="scan-card breed-guide-card" id="small-toy" data-breed-trait="small">
         <img class="breed-card-image" src="../../images/editorial/breed-photos/small.jpg" alt="" width="480" height="320" style="object-position:center 40%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Passo e freddo</span><h2>Taglia piccola o toy</h2>
-        <p class="scan-examples">Chihuahua, Yorkshire Terrier, Maltese, Papillon, Barboncino toy, Volpino di Pomerania, Pinscher nano e piccoli meticci</p>
+        <p class="scan-examples">Chihuahua, Yorkshire Terrier, Maltese, Barboncino toy, Volpino di Pomerania</p>
         <div class="scan-rule"><strong>Fai</strong> giri brevi con soste al riparo e porta un trasportino sicuro.</div>
         <ul class="scan-list"><li>Vento, pioggia e freddo sfiancano in fretta un cane piccolo, soprattutto quando si ferma.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Non contare di portarlo in braccio su un terreno che non è sicuro per te.</p></details>
@@ -251,7 +273,7 @@
       <article class="scan-card breed-guide-card" id="thin-coated" data-breed-trait="thin">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/thin.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Freddo, sole e pelle</span><h2>Mantello sottile, corto, assente o chiaro</h2>
-        <p class="scan-examples">Greyhound, Whippet, Piccolo levriero italiano, Vizsla, Pointer, Dalmata, Cane nudo cinese, Xoloitzcuintli; cani con tartufo rosa o pelle chiara</p>
+        <p class="scan-examples">Greyhound, Whippet, Vizsla, Dalmata, Cane nudo cinese; pelle chiara o rosa</p>
         <div class="scan-rule"><strong>Porta</strong> uno strato caldo e asciutto, e prevedi l’ombra sui percorsi esposti al sole.</div>
         <ul class="scan-list"><li>Torna indietro se trema, alza le zampe, si raccoglie o non vuole camminare.</li><li>Chiedi al veterinario una protezione solare sicura per cani per le zone con poco pelo o chiare.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Il calcare tagliente e la boscaglia possono ferire una pelle sottile.</p></details>
@@ -261,17 +283,17 @@
       <article class="scan-card breed-guide-card" id="high-drive" data-breed-trait="drive">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/drive.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Energia e ritmo</span><h2>Forte motivazione da lavoro o sportiva</h2>
-        <p class="scan-examples">Border Collie, Pastore australiano, Cattle Dog, Pastore belga Malinois, Spaniel da lavoro, Retriever, Pointer e Setter</p>
+        <p class="scan-examples">Border Collie, Pastore australiano, Malinois, Spaniel e Retriever da lavoro</p>
         <div class="scan-rule"><strong>Prevedi</strong> pause all’ombra prima che sembri stanco.</div>
         <ul class="scan-list"><li>Mettigli il guinzaglio prima del bestiame. Con il caldo, ferma rincorse, riporti o giri ripetuti.</li></ul>
-        <details class="breed-edge"><summary>Da sapere</summary><p>Un cane entusiasta può dimenticarsi di dosare le forze e surriscaldarsi pur restando carico. Guarda coordinazione e recupero.</p></details>
+        <details class="breed-edge"><summary>Da sapere</summary><p>Un cane entusiasta si surriscalda pur restando carico. Guarda come recupera.</p></details>
         <p class="breed-photo-credit">Foto: Border Collie, Hans-Jörg Hellwig, CC BY-SA 3.0, ritagliata (<a href="https://commons.wikimedia.org/wiki/File:Wet_border_collie_running_through_the_grass.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="hunting-scent" data-breed-trait="prey">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/prey.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Richiamo e fauna</span><h2>Forte istinto olfattivo o predatorio</h2>
-        <p class="scan-examples">Beagle, Bloodhound e segugi; Terrier; Pointer e Setter; levrieri; razze nordiche e primitive; molti meticci</p>
+        <p class="scan-examples">Beagle e segugi, Terrier, levrieri, razze nordiche</p>
         <div class="scan-rule"><strong>Usa</strong> guinzaglio o lunghina vicino a fauna selvatica, bestiame, dirupi o strade.</div>
         <ul class="scan-list"><li>Non provare a lasciarlo libero per la prima volta su un terreno a rischio.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Un buon richiamo a casa può non reggere vicino a marmotte, cervi o bestiame. Le regole locali sul guinzaglio vengono sempre prima.</p></details>
@@ -281,7 +303,7 @@
       <article class="scan-card breed-guide-card" id="guardian-farm" data-breed-trait="guardian">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/guardian.jpg" alt="" width="480" height="320" style="object-position:22% 55%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Spazio e guardia</span><h2>Istinto di guardia o territoriale</h2>
-        <p class="scan-examples">Pastore maremmano abruzzese, Cane da montagna dei Pirenei, Kuvasz, Kangal, Pastore dell’Anatolia, Mastino tibetano, Hovawart e meticci di tipo guardiano</p>
+        <p class="scan-examples">Pastore maremmano abruzzese, Cane da montagna dei Pirenei, Kangal, Mastino tibetano e meticci da guardiania</p>
         <div class="scan-rule"><strong>Scegli</strong> sentieri aperti, con spazio per tenerti a distanza da cani, persone e bestiame.</div>
         <ul class="scan-list"><li>Non avvicinarti mai a un cane da guardiania al lavoro né agli animali che protegge.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Se il tuo cane si immobilizza, blocca il passaggio o abbaia quando qualcuno si avvicina, evita le strettoie e torna indietro per tempo.</p></details>
@@ -291,19 +313,19 @@
       <article class="scan-card breed-guide-card" id="collapse-airway" data-breed-trait="collapse">
         <img class="breed-card-image" src="../../images/editorial/breed-photos/collapse.jpg" alt="" width="480" height="313" loading="lazy" decoding="async">
         <span class="scan-card-label">Storia clinica</span><h2>Ha già avuto collassi o respiro rumoroso</h2>
-        <p class="scan-examples">Il collasso indotto dall’esercizio è noto nei Labrador e in alcune razze affini. Anche i Border Collie e le razze da pastore affini possono collassare dopo lo sforzo. La paralisi laringea è più frequente nei cani grandi anziani, soprattutto nei Labrador.</p>
+        <p class="scan-examples">Labrador (collasso indotto dall’esercizio), Border Collie, cani grandi anziani (paralisi laringea)</p>
         <div class="scan-rule"><strong>Prima di partire,</strong> fatti dare dal veterinario una diagnosi e un limite. Non “mettere alla prova” il cane su un sentiero isolato.</div>
-        <ul class="scan-list"><li>Caldo, eccitazione e sforzo intenso possono peggiorare questi disturbi. Collasso, disorientamento, barcollamento, gengive blu o fatica a respirare richiedono aiuto urgente.</li></ul>
-        <details class="breed-edge"><summary>Da sapere</summary><p>In un cane grande anziano, un abbaio cambiato, un respiro rauco, tosse, conati o una nuova intolleranza al caldo richiedono una visita prima della prossima escursione.</p></details>
+        <ul class="scan-list"><li>Caldo, eccitazione e sforzo intenso peggiorano questi disturbi. Collasso, barcollamento, gengive blu o fatica a respirare richiedono aiuto urgente.</li></ul>
+        <details class="breed-edge"><summary>Da sapere</summary><p>In un cane grande anziano, un abbaio cambiato o un respiro rauco richiedono una visita prima della prossima escursione.</p></details>
         <p class="breed-photo-credit">Foto: Labrador Retriever, IDS.photos from Tiverton, UK, CC BY-SA 2.0 (<a href="https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
 
       <article class="scan-card breed-guide-card" id="long-coated" data-breed-trait="coat">
         <img class="breed-card-image" src="../../images/editorial/breed-photos/coat.jpg" alt="" width="480" height="480" loading="lazy" decoding="async">
         <span class="scan-card-label">Forasacchi</span><h2>Pelo lungo, frange o orecchie pendenti</h2>
-        <p class="scan-examples">Spaniel, Setter, Retriever a pelo lungo, Barboncini e mantelli tipo doodle, Bearded Collie, Briard, segugi dalle orecchie lunghe</p>
+        <p class="scan-examples">Spaniel, Setter, Barboncini e doodle, Bearded Collie, segugi dalle orecchie lunghe</p>
         <div class="scan-rule"><strong>Dopo erba alta o boscaglia,</strong> controlla orecchie, occhi, ascelle, inguine e tra le dita.</div>
-        <ul class="scan-list"><li>I forasacchi, con le loro spighette uncinate, possono entrare in pelle, orecchie, occhi, naso o zampe. Vai presto dal veterinario se starnutisce di continuo, scuote la testa, ha male a un occhio o si lecca una zampa.</li></ul>
+        <ul class="scan-list"><li>I forasacchi entrano in orecchie, occhi, naso e zampe. Vai dal veterinario se starnutisce di continuo, scuote la testa o si lecca una zampa.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Anche i cani a pelo corto possono inalarli o calpestarli.</p></details>
         <p class="breed-photo-credit">Foto: Cocker Spaniel Inglese, Kokeri com, CC BY-SA 4.0, ritagliata (<a href="https://commons.wikimedia.org/wiki/File:Bella_belogradchik.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</p>
       </article>
@@ -311,7 +333,7 @@
       <article class="scan-card breed-guide-card" id="individual-needs" data-breed-trait="individual">
         <img class="breed-card-image breed-card-image--full" src="../../images/editorial/breed-photos/individual.jpg" alt="" width="480" height="339" style="object-position:center 35%;" loading="lazy" decoding="async">
         <span class="scan-card-label">Ogni razza</span><h2>Giovane, anziano o con limiti di salute</h2>
-        <p class="scan-examples">Cuccioli; cani anziani; cani in sovrappeso o poco allenati; gravidanza; malattia o intervento recente; malattie cardiache, polmonari, neurologiche, articolari o metaboliche; differenze sensoriali o motorie</p>
+        <p class="scan-examples">Cuccioli, cani anziani, cani in sovrappeso, malattia o intervento recente, problemi di salute di lunga durata</p>
         <div class="scan-rule"><strong>Scegli</strong> una distanza approvata dal veterinario, su terreno semplice, e controlla spesso come sta.</div>
         <ul class="scan-list"><li>Una buona giornata, i farmaci o un intervento non vogliono dire che sia pronto per un giro più lungo.</li></ul>
         <details class="breed-edge"><summary>Da sapere</summary><p>Anche cani ciechi, sordi o con tre zampe possono camminare bene in montagna, con il percorso e la gestione giusti.</p></details>
@@ -336,7 +358,7 @@
 <footer class="site-footer hp-footer">
   <div class="hp-footer-grid">
     <div>
-      <div class="hp-footer-brand"><img src="../../logo.svg?v=5" alt=""><span>ORMA</span></div>
+      <div class="hp-footer-brand"><img src="../../logo.svg?v=6" alt=""><span>ORMA</span></div>
       <p class="hp-footer-blurb">La guida ai sentieri personalizzata per i cani e i loro umani, perché ogni impronta lasciata in montagna sia sicura.</p>
       <div class="hp-footer-get">
         <div class="hp-footer-h">Scarica l’app</div>

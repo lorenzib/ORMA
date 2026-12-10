@@ -32,7 +32,6 @@
   html.orma-app body:has(#returningCustomerHomepage) .site-footer,
   html.orma-app body:has(#returningCustomerHomepage) #liToolbar .li-search{display:none !important;}
 }
-html.app-plain body:has(#savedTrailsPane) .dog-profile-banner,
 html.app-plain body:has(#savedTrailsPane) .wrap,
 html.app-plain body:has(#savedTrailsPane) .ep-mfooter,
 html.app-plain body:has(#savedTrailsPane) .site-footer,
@@ -167,7 +166,7 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2-actrow>#getDirectionsBtn,
   html.orma-app body .td2-actrow>#heroStartHike{position:fixed;z-index:55;bottom:calc(var(--app-tab) + 10px);height:44px;min-height:44px;box-sizing:border-box;border-radius:12px;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;}
   html.orma-app body .td2-actrow>#getDirectionsBtn{left:16px;width:calc(42% - 20px);padding:0 10px;background:#FFFFFF;color:#2E4034;border:1px solid #DEDDD0;}
-  html.orma-app body .td2-actrow>#heroStartHike{right:16px;width:calc(58% - 20px);padding:0 12px;background:#2E4034;color:#FFFFFF;border:0;}
+  html.orma-app body .td2-actrow>#heroStartHike{right:16px;width:calc(58% - 20px);padding:0 12px;background:#3D5445;color:#FFFFFF;border:0;}
   html.orma-app body .td2-actrow>#heroStartHike[hidden]{display:none;}
   html.orma-app body .td2-actrow>#heroStartHike.recording{background:#9C3A25;}
 
@@ -257,9 +256,9 @@ html.orma-app body.app-you-hub .site-footer{display:none !important;}
 
 /* The Saved tab: app-saved.js draws .app-saved at the top of saved.html
    opened plainly, and body.app-saved-hub hides the website page under it.
-   Good today first, then Not today with the reason, then your drawn routes. */
+   Good today first, then Not today with the reason, then your drawn routes.
+   The "Add your dog" banner stays above it for a guest (owner, 8 Dec 2026). */
 html.orma-app body.app-saved-hub{background:#F5F2E8;}
-html.orma-app body.app-saved-hub .dog-profile-banner,
 html.orma-app body.app-saved-hub .wrap,
 html.orma-app body.app-saved-hub .ep-mfooter,
 html.orma-app body.app-saved-hub .site-footer{display:none !important;}
@@ -293,7 +292,7 @@ html.orma-app body.app-saved-hub .site-footer{display:none !important;}
 .app-saved-empty{margin-top:18px;padding:22px 18px;border:1px solid #DEDDD0;border-radius:16px;background:#fff;text-align:center;}
 .app-saved-empty-title{margin:0;font:700 18px 'Bricolage Grotesque',sans-serif;}
 .app-saved-empty-copy{margin:6px 0 14px;font:400 14px/1.45 'Inter',sans-serif;color:#59695D;}
-.app-saved-btn{display:inline-block;padding:11px 22px;border:0;border-radius:12px;background:#2E4034;color:#F5F2E8;
+.app-saved-btn{display:inline-block;padding:11px 22px;border:0;border-radius:12px;background:#3D5445;color:#F5F2E8;
   font:700 14.5px 'Inter',sans-serif;text-decoration:none;}
 
 /* Explore. app-explore.js puts Layers and Terrain side by side at the top-left
@@ -359,7 +358,7 @@ html.orma-app body.app-walk-done-open #jnAfterOverlay{display:none !important;}
 .app-walk-done-question{margin:0 0 10px;font-size:16px;font-weight:600;}
 .app-walk-done-answers{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;}
 .app-walk-done-answer{flex:1 1 28%;min-height:44px;padding:8px 10px;border:1px solid #DEDDD0;border-radius:999px;background:#FFFFFF;color:#2E4034;font:600 14.5px 'Inter',-apple-system,sans-serif;}
-.app-walk-done-answer.is-on{border-color:#2E4034;background:#2E4034;color:#FFFFFF;}
+.app-walk-done-answer.is-on{border-color:#2E4034;background:#3D5445;color:#FFFFFF;}
 .app-walk-done-private{margin:0 0 16px;font-size:12.5px;color:#59695D;}
 .app-walk-done-details{margin:0 0 16px;}
 .app-walk-done-q{display:block;margin:12px 0 6px;font-size:14px;font-weight:600;}
@@ -374,7 +373,7 @@ html.orma-app body.app-walk-done-open #jnAfterOverlay{display:none !important;}
 .app-walk-done-status{min-height:1em;margin:10px 0 0;font-size:13px;color:#A23B1E;}
 .app-walk-done-foot{flex:0 0 auto;display:flex;gap:10px;padding:12px 20px calc(16px + env(safe-area-inset-bottom,0px));border-top:1px solid #DEDDD0;background:#F5F2E8;}
 .app-walk-done-btn{flex:1;min-height:50px;padding:12px;border:1px solid #DEDDD0;border-radius:14px;background:#FFFFFF;color:#2E4034;font:600 15px 'Inter',-apple-system,sans-serif;}
-.app-walk-done-btn.is-main{flex:1.6;border-color:#2E4034;background:#2E4034;color:#FFFFFF;font-weight:700;}
+.app-walk-done-btn.is-main{flex:1.6;border-color:#2E4034;background:#3D5445;color:#FFFFFF;font-weight:700;}
 /* The first launch (app-welcome.js): one dark screen over Explore and the
    tab bar, then a light "Tell us about your dog" screen. Shown once. */
 html.orma-app body.app-welcome-open{overflow:hidden;}
@@ -406,13 +405,13 @@ html.orma-app body.app-welcome-open{overflow:hidden;}
 .app-welcome-input:focus{outline:2px solid #7FB3C8;outline-offset:1px;}
 .app-welcome-chips{display:flex;gap:8px;}
 .app-welcome-chip{flex:1;min-height:46px;border:1px solid #DEDDD0;border-radius:999px;background:#FFFFFF;color:#2E4034;font:600 15px 'Inter',-apple-system,sans-serif;cursor:pointer;}
-.app-welcome-chip.is-on{border-color:#2E4034;background:#2E4034;color:#FFFFFF;}
+.app-welcome-chip.is-on{border-color:#2E4034;background:#3D5445;color:#FFFFFF;}
 .app-welcome-foot{flex:0 0 auto;padding:12px 24px calc(20px + env(safe-area-inset-bottom,0px));text-align:center;}
-.app-welcome.is-light .app-welcome-btn.is-main{border-color:#2E4034;background:#2E4034;color:#FFFFFF;}
+.app-welcome.is-light .app-welcome-btn.is-main{border-color:#2E4034;background:#3D5445;color:#FFFFFF;}
 .app-welcome.is-light .app-welcome-small{color:#59695D;}
 
 /* Add from Apple Health on the journal (app-health.js). */
-.app-health-btn{border-color:#2E4034;background:#2E4034;color:#FFFFFF;}
+.app-health-btn{border-color:#2E4034;background:#3D5445;color:#FFFFFF;}
 .app-health-btn:hover{background:#3B5243;}
 .app-health h2{margin:0;font-size:20px;}
 .app-health-sub{margin:6px 0 14px;font-size:14px;line-height:1.45;color:#59695D;}
@@ -468,7 +467,7 @@ html.orma-app body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{
   padding:10px 16px calc(18px + env(safe-area-inset-bottom,0px));border-radius:18px 18px 0 0;background:#F5F2E8;box-shadow:0 -10px 30px rgba(24,39,29,.2);}
 .app-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;}
 .app-sheet-title{margin:0;font:700 20px 'Bricolage Grotesque',sans-serif;color:#2E4034;}
-.app-sheet-done{min-height:36px;padding:0 16px;border:0;border-radius:10px;background:#2E4034;color:#fff;font:600 13px 'Inter',sans-serif;cursor:pointer;}
+.app-sheet-done{min-height:36px;padding:0 16px;border:0;border-radius:10px;background:#3D5445;color:#fff;font:600 13px 'Inter',sans-serif;cursor:pointer;}
 .app-sheet-sub{margin:0 0 12px;font:400 13px/1.4 'Inter',sans-serif;color:#59695D;}
 .app-sheet .li-area-pickers,
 .app-sheet .browse-area-controls{display:flex !important;flex-direction:column;align-items:stretch;gap:10px;width:100%;}

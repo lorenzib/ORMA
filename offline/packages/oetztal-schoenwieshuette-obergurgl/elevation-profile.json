@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-schoenwieshuette-obergurgl",
+  "distanceKm": 7.9,
+  "ascentM": 387,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1909
+    },
+    {
+      "km": 0.6,
+      "elev": 1892
+    },
+    {
+      "km": 1.2,
+      "elev": 1930
+    },
+    {
+      "km": 1.8,
+      "elev": 1956
+    },
+    {
+      "km": 2.4,
+      "elev": 2055
+    },
+    {
+      "km": 3,
+      "elev": 2165
+    },
+    {
+      "km": 3.6,
+      "elev": 2234
+    },
+    {
+      "km": 3.9,
+      "elev": 2265
+    },
+    {
+      "km": 4.1,
+      "elev": 2255
+    },
+    {
+      "km": 4.7,
+      "elev": 2194
+    },
+    {
+      "km": 5.3,
+      "elev": 2089
+    },
+    {
+      "km": 5.9,
+      "elev": 1971
+    },
+    {
+      "km": 6.5,
+      "elev": 1927
+    },
+    {
+      "km": 7.1,
+      "elev": 1895
+    },
+    {
+      "km": 7.4,
+      "elev": 1889
+    },
+    {
+      "km": 7.7,
+      "elev": 1894
+    },
+    {
+      "km": 7.9,
+      "elev": 1909
+    }
+  ]
+}

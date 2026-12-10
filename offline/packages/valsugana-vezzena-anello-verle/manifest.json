@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsugana-vezzena-anello-verle",
   "name": "The malghe loop around the Verle hill on the Vezzena plateau",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T15:00:30.036Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:46.626Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 475919,
+  "packageBytes": 476068,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95388,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.4,
     "ascentM": 108,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "The malghe loop around the Verle hill on the Vezzena plateau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50355,
-      "sha256": "ec363be936b3e1c216665c2f67e770448270bf5c6a6226b4777b1978a0b0f9f5"
+      "sha256": "08b9f6d67ea80fee2a52fb46956a835e27b4f3e05a9a30c62160532f4d89cc18"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "The malghe loop around the Verle hill on the Vezzena plateau stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 845,
-      "sha256": "82a8833d43df3527f01fb30fd565aa423a800e2088fbc0455d10e271b04dba10"
+      "bytes": 994,
+      "sha256": "f9a60f6a31294a0aa205f547e34935cd87c2641a08aae7bab843ce818aacbba0"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "The malghe loop around the Verle hill on the Vezzena plateau safety information",
       "url": "safety.json",
       "bytes": 2355,
-      "sha256": "d7a7ed08747a89ecbbc72efb4af3c7e380957dcda9a95e535e5ce854482b53a3"
+      "sha256": "81f4f023cb37f4410191f7e66438da4aad181e045680c506cdfa8b24e249998f"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo",
-  "generatedAt": "2026-11-03T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 6,
     "ascentM": 500,
-    "highestPointM": 1805,
+    "highestPointM": 1840,
     "expectedDuration": "3 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 48
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-03",
+      "downloadedAt": "2026-12-08",
       "licence": "ODbL"
     }
   ],

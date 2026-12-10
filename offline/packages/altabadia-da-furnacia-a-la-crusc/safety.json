@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "altabadia-da-furnacia-a-la-crusc",
-  "generatedAt": "2026-11-02T00:00:00Z",
+  "generatedAt": "2026-10-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 4.2,
     "ascentM": 324,
-    "highestPointM": 2038,
+    "highestPointM": 2043,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 39
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-02",
+      "downloadedAt": "2026-10-27",
       "licence": "ODbL"
     }
   ],

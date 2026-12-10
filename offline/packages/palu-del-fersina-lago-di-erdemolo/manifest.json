@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "palu-del-fersina-lago-di-erdemolo",
   "name": "Lago di Erdemolo from Palù del Fersina",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:53:31.968Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:48.710Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 615091,
+  "packageBytes": 615140,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10698,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 6,
     "ascentM": 524,
     "source": "ORMA route profile",
@@ -217,15 +217,15 @@
       "label": "Lago di Erdemolo from Palù del Fersina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 134069,
-      "sha256": "5bc677f942e44ef2f78cc8d0c10126d18d851d68baeb6a5d0f328bbddfb4c375"
+      "sha256": "c639842d413cc443bb53942e3f6347c411b99c91cf99b6f2d722ecd893299c89"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lago di Erdemolo from Palù del Fersina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "5f2e1128a01d1e04216da435bddd5094da66cf622146b7475fc70a882ed9b8d1"
+      "bytes": 942,
+      "sha256": "dacb6f370a874c918fb55995f1599689cb204c454c37034ccd2c9306b9d6b0bb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lago di Erdemolo from Palù del Fersina safety information",
       "url": "safety.json",
       "bytes": 2393,
-      "sha256": "39577381a91c5c35fa42672cad9e6867cc753146509248463b05338e1311ed43"
+      "sha256": "f29276f0143f0db937ddb1cfe262f6a2cefdb9ce2791c95c9e2affcde0a63fa5"
     }
   ]
 }

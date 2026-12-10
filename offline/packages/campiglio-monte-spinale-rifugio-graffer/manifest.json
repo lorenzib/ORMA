@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "campiglio-monte-spinale-rifugio-graffer",
   "name": "Monte Spinale – Rifugio Graffer",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.648Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:11.778Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 537275,
+  "packageBytes": 537566,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21065,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 7.4,
     "ascentM": 300,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monte Spinale – Rifugio Graffer OSM offline map",
       "url": "map.svg",
-      "bytes": 290094,
-      "sha256": "a4c160eddeb5c2b0afe2bdec1b61fd5ddd5b5e8a3f5c687e2efa8c4cd690dab0"
+      "bytes": 290287,
+      "sha256": "5af23183398d839b3469bfd4112bae0854d5e340456ad1caf12458efe49b3398"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Monte Spinale – Rifugio Graffer routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97224,
-      "sha256": "252689a211fb622f368edd7b13da56b97b8860d8e8febf7ddda96313aca55ab7"
+      "sha256": "9455276222af4a2cadf195e3a88ab9b5d3d2e3f480af7fb9ab8825241d0caf1f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Monte Spinale – Rifugio Graffer stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 905,
-      "sha256": "45e5a31bbe0a755e4c61a16f47858b89249330b6c766a4f552acd75b74b80215"
+      "bytes": 1003,
+      "sha256": "f405032525b8b1d027600d7a1903bc842d5dad82dfb958c5213a63ab30e54f12"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Spinale – Rifugio Graffer safety information",
       "url": "safety.json",
       "bytes": 1965,
-      "sha256": "1fe3c2af90e5653021689a3f462487aa0d116091ace31871efd15daea7760c5d"
+      "sha256": "edf6073c6e7cdb9984fdd084bbd2042918565cd7b7f1ed97e8874e48940a4b84"
     }
   ]
 }

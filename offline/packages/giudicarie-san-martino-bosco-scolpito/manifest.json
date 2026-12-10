@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "giudicarie-san-martino-bosco-scolpito",
   "name": "San Martino – Bosco Scolpito",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:48.940Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:55.010Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 934866,
+  "packageBytes": 935065,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91558,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Martino – Bosco Scolpito OSM offline map",
       "url": "map.svg",
-      "bytes": 723457,
-      "sha256": "ad09dd02f04f9647beef3e72868e5c6741114e646b5d65ab0931cb743fc53096"
+      "bytes": 723650,
+      "sha256": "64e8ec444a145a4612f57d283b73abf68e5cbc1196687d61fb33ceb3df228a11"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "San Martino – Bosco Scolpito routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66789,
-      "sha256": "8bc0b7e25a0be702d0611bcb78f00f20d9db35ce6cd99f6f85ded77412b00e59"
+      "sha256": "f109405ba15ae9c866da11dd08b3e3de53a8f9bd31515846315ac2997b15ab37"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "San Martino – Bosco Scolpito stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 880,
-      "sha256": "5b3338d122927fedbf67780e41b88e937cb5efd351c1358657a99a22cf016b40"
+      "bytes": 886,
+      "sha256": "171cd4af645cf64d93bbb7159500a20b96734c8396763fe20b2f2698d97596ea"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "San Martino – Bosco Scolpito safety information",
       "url": "safety.json",
       "bytes": 2288,
-      "sha256": "643a84c4b0a96c4dc920879c275abe56062184debb678b972327b32d901431a2"
+      "sha256": "be3249932b7071fca042d1e02fb110026389f57e781b56bc7a72b700289721bc"
     }
   ]
 }

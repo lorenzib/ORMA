@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina",
   "name": "Antermoia to Rina",
-  "version": "2026.11.21-beta.5",
-  "generatedAt": "2026-11-21T22:46:48.984Z",
+  "version": "2026.12.09-beta.6",
+  "generatedAt": "2026-12-09T04:48:20.919Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1175585,
+  "packageBytes": 1175876,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.68709,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 5.5,
     "ascentM": 143,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Antermoia to Rina OSM offline map",
       "url": "map.svg",
-      "bytes": 793204,
-      "sha256": "7c881b237efad85b77742972fecead5e456a7eff7bcfcd1de3b24abf6dcf904e"
+      "bytes": 793397,
+      "sha256": "4d1ca753e7d7f3044548f2138dfddf52185a84e1a1d7dc311cf89ac4b7403c5e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Antermoia to Rina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 228064,
-      "sha256": "1eee45851e5b741c9f60d5435139d11928f4b23c2dedb7b663d213db9a6a8870"
+      "sha256": "f178acc0854d769216668680274ed3b9742028d4b78d8fedf49e29e98a37040c"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Antermoia to Rina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 925,
-      "sha256": "8cb5c19844aa73fe3592be5d1fa84620dbb02f670954471db8a25097b94a9144"
+      "bytes": 1023,
+      "sha256": "438f0f9ac0bd1a98462b786ffa454b8d37577b5eaa6611cd495c3ea6db033fe2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Antermoia to Rina safety information",
       "url": "safety.json",
       "bytes": 2055,
-      "sha256": "6bf39f6085853082f4372baa9b7d6a763f06d9c9d53e4f77fc4bb36682717c4d"
+      "sha256": "fd5a77941f08071abf59c297a24ce513400448579052dcc9d7975ee52031662d"
     }
   ]
 }

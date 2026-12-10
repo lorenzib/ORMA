@@ -127,6 +127,8 @@ describe('SEC-01 Firestore configuration contract', () => {
     expect(rules).toContain("data.keys().hasOnly(['name', 'phone', 'email', 'emName', 'emPhone'])");
     expect(rules).toContain('function validDogs(data)');
     expect(rules).toContain("'favorites', 'dog', 'dogs', 'activeDogId'");
+    // Removing a heart must remove the key: a deep merge would keep it.
+    expect(client).toMatch(/async function setFavorites[\s\S]*?\{ favorites: favoritesObj \}, \{ mergeFields: \["favorites"\] \}/);
     expect(rules).toContain('data.size() <= 5');
     expect(rules).toContain('data.size() <= 25');
     expect(rules).toContain("data.fitness in ['low', 'moderate', 'high']");

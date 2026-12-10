@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valdisole-peio-paese-lago-covel",
   "name": "Peio Paese to Lago Covel",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.795Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:45.564Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396815,
+  "packageBytes": 397006,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.358,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Peio Paese to Lago Covel OSM offline map",
       "url": "map.svg",
-      "bytes": 179209,
-      "sha256": "3830de4c954a499f4b944ac9cb0738deda040c197829989de2631c0b5002471d"
+      "bytes": 179402,
+      "sha256": "0bb4773540ffa2f9d44c11806d2bfcb1f6e3512c023e9ad8e38d0762d9b83ea0"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Peio Paese to Lago Covel routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74764,
-      "sha256": "180c124c36979c35847d5a3fd96426b82dfba6ec85b115b265a3cb7b1ee3ad54"
+      "sha256": "fb08e52c21cb79d37608b4a240c80bd3205513a96dcb93514d44bf2986f1f10f"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Peio Paese to Lago Covel stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "aadc47962c8a2f6aac69612bb0c384691f516d4b1a0752d75dfdc6b9b5296b2b"
+      "bytes": 891,
+      "sha256": "e8c903db24ad2e535a670f16ceb15ac22504513b82a1d27583bb79fe16ae5d33"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Peio Paese to Lago Covel safety information",
       "url": "safety.json",
       "bytes": 2873,
-      "sha256": "2c22fdb61e565fb50b71e74f62d5852827174b5f178ce566a495f2654ee99131"
+      "sha256": "9ec61ec8524d64ebc0bd1c6f02f4d5b35449d888c54ac6e74dcbc8754fbb78de"
     }
   ]
 }

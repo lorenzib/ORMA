@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ascona-locarno-arcegno-energy-places",
   "name": "Energy places of Arcegno",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T18:12:14.344Z",
+  "version": "2026.12.09-beta.2",
+  "generatedAt": "2026-12-09T04:49:36.916Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 369516,
+  "packageBytes": 369518,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15897,
@@ -217,15 +217,15 @@
       "label": "Energy places of Arcegno routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81586,
-      "sha256": "bd535b8e4cec4f749d81075b7d57e1bba5b908d7f38fa4457fbc3ca56b3a7769"
+      "sha256": "37da6b298763cb7bc92f84bd4b15a2f8f83540524f3dea90670cbcb08c73a814"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Energy places of Arcegno stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "1a508f1aa86dbbc5df58adc66a2377368985a4fab8770936c72c33c8d4957114"
+      "bytes": 887,
+      "sha256": "235def4e701ce6ff4172509349b566ac0752015edca9c64e5596cd8a73b57bf8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Energy places of Arcegno safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "76a3aa113372215d635912671731d66fc19409fd0945dcb30741a6d0ea456821"
+      "sha256": "c55eb29454b69b2bcc5c36fb9209db91e7f80dcea81886b137ad594442d35746"
     }
   ]
 }

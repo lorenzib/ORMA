@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-sentiero-della-roggia-stabnerwaal",
   "name": "Stabnerwaal, Staben to Tschars",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.989Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:27.856Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 835165,
+  "packageBytes": 835406,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.63137,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 15,
     "distanceKm": 4.9,
     "ascentM": 160,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Stabnerwaal, Staben to Tschars OSM offline map",
       "url": "map.svg",
-      "bytes": 474036,
-      "sha256": "db81a42536251190f68bf13b78fafee9be5be20fe1ac5197e4f1f2c49357eb16"
+      "bytes": 474229,
+      "sha256": "793aa39f14bb9de0e4a374534cbffbd51fa30de70285ea6da89fed92b74d20e3"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Stabnerwaal, Staben to Tschars routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 215285,
-      "sha256": "96bee8ec7df75d59715cb463523a81ddb616b0e530587b4ea10ef139bede7456"
+      "sha256": "4b5b01c46f068161705a040fd1b975087ffa5f782ce5a0b53e00ecefb7563498"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Stabnerwaal, Staben to Tschars stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 844,
-      "sha256": "3d33e1912b2e4ad6794df4ca91d3af6ed249cc5d4486a635edfd9ec4d557e12b"
+      "bytes": 892,
+      "sha256": "fed0055c3013737fec7890c64489740873e5aa1b18de5073782ca3adce1dc1fa"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Stabnerwaal, Staben to Tschars safety information",
       "url": "safety.json",
       "bytes": 2657,
-      "sha256": "73dab2465447e825d75248ec6c2d4ad218d3c880ceca869c3dd35efd0d00c35d"
+      "sha256": "3bb700cec3b16dacdc02ea4f8c7edb36f50eadfbbb0934c653b4af838b6a108b"
     }
   ]
 }

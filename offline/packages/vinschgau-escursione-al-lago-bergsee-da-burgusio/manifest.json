@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vinschgau-escursione-al-lago-bergsee-da-burgusio",
   "name": "Lake Bergsee from Burgeis",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.967Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:27.525Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 370615,
+  "packageBytes": 370797,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.70752,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 2.3,
     "ascentM": 146,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lake Bergsee from Burgeis OSM offline map",
       "url": "map.svg",
-      "bytes": 177341,
-      "sha256": "7b6612347133b4dcddddf80898d53d9e65c381c8aa2be5329ef95f0b54339ef4"
+      "bytes": 177486,
+      "sha256": "c98a660335df6d48820ab706c6994810e399d94805e53e51c2bb81cf448f8fed"
     },
     {
       "role": "route",
@@ -216,16 +216,16 @@
       "required": true,
       "label": "Lake Bergsee from Burgeis routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 58223,
-      "sha256": "ee98ef76a8d007d1a1b9b074cb409adfc47e07b27ad78d15de8136095ee98e56"
+      "bytes": 58213,
+      "sha256": "d9a84419dd3bc770dd3ff7aa605a51a4b2a86089e733ed65c70c34dd8e593e67"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Lake Bergsee from Burgeis stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 912,
-      "sha256": "2ff94c05b00c3426987666db2a1c6322b24d33f2da4baee44c61505cc5c73479"
+      "bytes": 959,
+      "sha256": "0e448e45a66d31008f96e9805b32c736fc9f9ac84d013d70f271b77e478802cb"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Lake Bergsee from Burgeis safety information",
       "url": "safety.json",
       "bytes": 2027,
-      "sha256": "04e57b659ecc3dc5530ac30868d9edce27b82b83964f7f15d91248d4d1e4a0ac"
+      "sha256": "02fa88e93b1d5ff6301295a14f1c551f57dfd8725c5ba1516222c5527bfd1559"
     }
   ]
 }

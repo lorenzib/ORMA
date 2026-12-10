@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "hausham-huberspitz-gindelalm",
-  "generatedAt": "2026-12-05T00:00:00Z",
+  "generatedAt": "2026-12-09T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 12,
     "ascentM": 503,
-    "highestPointM": 1271,
+    "highestPointM": 1278,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
     "shadePercent": 57
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-05",
+      "downloadedAt": "2026-12-09",
       "licence": "ODbL"
     }
   ],

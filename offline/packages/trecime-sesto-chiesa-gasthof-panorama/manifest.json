@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "trecime-sesto-chiesa-gasthof-panorama",
   "name": "Sexten – Gasthof Panorama",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.732Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:48:01.546Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 423452,
+  "packageBytes": 423792,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69588,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
+    "pointCount": 17,
     "distanceKm": 5.9,
     "ascentM": 248,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sexten – Gasthof Panorama OSM offline map",
       "url": "map.svg",
-      "bytes": 209853,
-      "sha256": "3d3a1827ecc35f391f239365eec8afdf5b91565ffc6d2547beedda9994c5bba3"
+      "bytes": 210046,
+      "sha256": "d1b297e8f018465c37d2c63fc3d78e6e9866b397827deaa35604a77897e89092"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Sexten – Gasthof Panorama routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 73583,
-      "sha256": "1de07c2232394fab8bfa05b7ef054b04b28410978215fa5cacf75e52a712d184"
+      "sha256": "2518343bf1b09a0f50125e009c848c570f471efc3f99efe779ccea6e2fa4df68"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sexten – Gasthof Panorama stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 852,
-      "sha256": "3fb6329dac5c48b9375de7d1db1735788161e22b006dc0abf2577b298aa65ec3"
+      "bytes": 999,
+      "sha256": "ba48087c4c6834d783d76fa8ee2ebd77647c69f396fb8cd3cc11679551fc82ee"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Sexten – Gasthof Panorama safety information",
       "url": "safety.json",
       "bytes": 1913,
-      "sha256": "b07ddfd7209704a719a63f848e510d1080d0961c701f4dc23e59f9dc3f5acae1"
+      "sha256": "00818477f77decfef09636deb665d8cfb8fa3e125d7db4cd0f8c76678efc782f"
     }
   ]
 }

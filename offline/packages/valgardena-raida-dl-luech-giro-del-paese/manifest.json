@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-raida-dl-luech-giro-del-paese",
   "name": "Raida dl luech",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:49.848Z",
+  "version": "2026.12.09-beta.5",
+  "generatedAt": "2026-12-09T04:47:56.390Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 597041,
+  "packageBytes": 597332,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55188,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 17,
     "distanceKm": 3.9,
     "ascentM": 151,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Raida dl luech OSM offline map",
       "url": "map.svg",
-      "bytes": 302080,
-      "sha256": "f7f720d3274cddf11e6775acac5e6d1a6f39ac8f65fcea980336c5784a4d2727"
+      "bytes": 302273,
+      "sha256": "fd0eaf38cd4d74f32a2cdf2d0f6334737d4a2435463ccc91ec62a4c746c5bf3e"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Raida dl luech routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 152778,
-      "sha256": "f2e3d6434208b56c34593e63df9c6e55c548432059930b7ca255e3d0f7da7fd3"
+      "sha256": "f37bbf24f552ee9f4ed710d720b5a494fcc6985461ab3f4497205df6c50983ac"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Raida dl luech stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 904,
-      "sha256": "1ff2e9e05be0c2dc77f2ca18ec220c5c1344fe5e933146c8bb237aa12837e453"
+      "bytes": 1002,
+      "sha256": "c0dd52a7aa21be64d1a34afe93b860d10c672108c49e1e2dee66884653055157"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Raida dl luech safety information",
       "url": "safety.json",
       "bytes": 3693,
-      "sha256": "8a28ad67964af9bca4665eabc76174cff7a9ca851e0801644e6aa68ca6305bd9"
+      "sha256": "e7ea364a4d7e38f67f22f0c1053b4e43cb784ff09c74c1c1d4e563f00dab25f3"
     }
   ]
 }
