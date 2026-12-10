@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T09:57:04.515Z",
+  "generatedAt": "2026-12-10T11:41:52.433Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
@@ -827,8 +827,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 62,
-      "trails": "data/regions/tyrol-trails.js?v=481c04d6a59a",
+      "trailCount": 65,
+      "trails": "data/regions/tyrol-trails.js?v=69dc5cc9a303",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=8669ae6adbd6",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=f33c1a1457ba",
@@ -848,9 +848,9 @@
         "weissensee-nordic-7-franz-josephs-hoehe": "data/trail-details/weissensee-nordic-7-franz-josephs-hoehe.js?v=55b7f30eda20",
         "weissensee-slow-trail": "data/trail-details/weissensee-slow-trail.js?v=c8e7fddd3c52",
         "weissensee-wasserleben": "data/trail-details/weissensee-wasserleben.js?v=4c9a51b8bc34",
-        "weissensee-nordic-2-urschitz": "data/trail-details/weissensee-nordic-2-urschitz.js?v=e60d25f9d8ca",
-        "weissensee-nordic-8-naggler-alm": "data/trail-details/weissensee-nordic-8-naggler-alm.js?v=d6fb1759cdfb",
-        "weissensee-techendorf-tschabitscher-kreuzwirt": "data/trail-details/weissensee-techendorf-tschabitscher-kreuzwirt.js?v=7312b44d0624",
+        "weissensee-nordic-2-urschitz": "data/trail-details/weissensee-nordic-2-urschitz.js?v=b092097b072c",
+        "weissensee-nordic-8-naggler-alm": "data/trail-details/weissensee-nordic-8-naggler-alm.js?v=90f3af1b14b2",
+        "weissensee-techendorf-tschabitscher-kreuzwirt": "data/trail-details/weissensee-techendorf-tschabitscher-kreuzwirt.js?v=dfad0565d934",
         "weissensee-ortsee-ronacherfels": "data/trail-details/weissensee-ortsee-ronacherfels.js?v=24e8a4ea4ca1",
         "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=4677cca32e50",
         "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=662aa64d1b7e",
@@ -891,7 +891,10 @@
         "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=4cb41e756669",
         "oetztal-stallwiesalm-winter": "data/trail-details/oetztal-stallwiesalm-winter.js?v=532840ea3a1f",
         "oetztal-schoenwieshuette-obergurgl": "data/trail-details/oetztal-schoenwieshuette-obergurgl.js?v=cec7d6d0c946",
-        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=8bcf24cc1ad7"
+        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=8bcf24cc1ad7",
+        "osttirol-zunigalm-guggenberg": "data/trail-details/osttirol-zunigalm-guggenberg.js?v=292df379063e",
+        "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
+        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
