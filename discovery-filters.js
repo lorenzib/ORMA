@@ -13,7 +13,7 @@
   // filter can no longer read "not Italy" as France.
   const COUNTRY_REGIONS = {
     italy: { regions: ITALIAN_REGIONS, code: 'it' },
-    france: { regions: ['savoy', 'frenchalps'], code: 'fr' },
+    france: { regions: ['savoy', 'frenchalps', 'provence'], code: 'fr' },
     austria: { regions: ['tyrol'], code: 'at' },
     switzerland: { regions: ['switzerland'], code: 'ch' },
     germany: { regions: ['bavaria'], code: 'de' },
@@ -303,6 +303,7 @@
         : state.region === 'veneto' ? tr('filters.chip.veneto', 'Veneto region')
         : state.region === 'liguria' ? tr('filters.chip.liguria', 'Liguria region')
         : state.region === 'frenchalps' ? tr('filters.chip.frenchalps', 'French Alps region')
+        : state.region === 'provence' ? tr('filters.chip.provence', 'Provence & Côte d’Azur region')
         : state.region === 'switzerland' ? tr('filters.chip.swissRegion', 'Switzerland region')
         : tr('filters.chip.savoy', 'Savoy region'),
       valley: state.valley,

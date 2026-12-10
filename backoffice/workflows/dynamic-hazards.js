@@ -159,6 +159,7 @@ function parseAtomFeed(xml, source = {}){
 const FRENCH_ALPS_DEPARTMENT = Object.freeze({
   isere:'Isère', drome:'Drôme', 'hautes-alpes':'Hautes-Alpes',
   'alpes-de-haute-provence':'Alpes-de-Haute-Provence', 'alpes-maritimes':'Alpes-Maritimes',
+  var:'Var', vaucluse:'Vaucluse', 'bouches-du-rhone':'Bouches-du-Rhône',
 });
 
 function trailWarningArea(trail){
@@ -166,7 +167,7 @@ function trailWarningArea(trail){
   if(trail.region === 'savoy') return trail.province === 'haute-savoie' ? 'Haute-Savoie' : 'Savoie';
   if(trail.region === 'aosta') return 'Valle d\'Aosta';
   if(trail.region === 'piedmont') return 'Piemonte';
-  if(trail.region === 'frenchalps') return FRENCH_ALPS_DEPARTMENT[trail.province] || null;
+  if(trail.region === 'frenchalps' || trail.region === 'provence') return FRENCH_ALPS_DEPARTMENT[trail.province] || null;
   if(/friuli|carnia|tarvis/.test(text)) return 'Friuli-Venezia Giulia';
   if(trail.region === 'veneto' || trail.province === 'belluno') return 'Veneto';
   if(trail.region === 'liguria') return 'Liguria';
@@ -279,6 +280,9 @@ function alertAppliesToTrail(alert, trail){
     'Hautes-Alpes': /hautes[- ]alpes|provence[- ]alpes[- ]c[oô]te/,
     'Alpes-de-Haute-Provence': /alpes[- ]de[- ]haute[- ]provence|provence[- ]alpes[- ]c[oô]te/,
     'Alpes-Maritimes': /alpes[- ]maritimes|provence[- ]alpes[- ]c[oô]te/,
+    Var: /(^|\W)var(\W|$)|provence[- ]alpes[- ]c[oô]te/,
+    Vaucluse: /vaucluse|provence[- ]alpes[- ]c[oô]te/,
+    'Bouches-du-Rhône': /bouches[- ]du[- ]rh[oô]ne|provence[- ]alpes[- ]c[oô]te/,
   };
   return alternatives[target]?.test(area) || false;
 }

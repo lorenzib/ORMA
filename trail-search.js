@@ -124,6 +124,8 @@
     ['genova hills', 'colline di genova', 'genoa hills'],
     ['bavaria', 'baviera', 'bayern'],
     ['bavarian alps', 'alpi bavaresi', 'bayerische alpen'],
+    ['provence', 'provenza'],
+    ['cote d azur', 'costa azzurra', 'french riviera', 'riviera francese'],
   ];
 
   function fold(value){

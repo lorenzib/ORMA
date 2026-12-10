@@ -270,7 +270,7 @@ const LI_LOCATION_LABEL_ALIASES = Object.freeze({
 // The whole catalogue, for the ?all=1 link only. A walk is planned in one
 // place, so the page itself never opens on the Dolomites and Savoy mixed.
 const LI_ALL_TRAILS_CONTEXT = Object.freeze({ kind:'area', country:'all', region:'all', valley:'all', label:'All ORMA trails', transient:true });
-const LI_REGION_LABELS = Object.freeze({ dolomites:'The Dolomites', savoy:'Savoy', frenchalps:'French Alps', lombardy:'Lombardy', friuli:'Friuli Venezia Giulia', aosta:'Valle d’Aosta', piedmont:'Piedmont', veneto:'Veneto', liguria:'Liguria', tyrol:'Austrian Alps', switzerland:'Switzerland', bavaria:'Bavarian Alps' });
+const LI_REGION_LABELS = Object.freeze({ dolomites:'The Dolomites', savoy:'Savoy', frenchalps:'French Alps', lombardy:'Lombardy', friuli:'Friuli Venezia Giulia', aosta:'Valle d’Aosta', piedmont:'Piedmont', veneto:'Veneto', liguria:'Liguria', tyrol:'Austrian Alps', switzerland:'Switzerland', bavaria:'Bavarian Alps', provence:'Provence & Côte d’Azur' });
 // The last trails opened, kept by trail.js in this browser only, for the
 // dog menu's shortlist.
 const LI_RECENT_TRAILS_KEY = 'orma-recent-trails-v1';
@@ -321,7 +321,7 @@ function liShownPlaceLabel(label){
     'Lombardy':tx('Lombardy'), 'Austrian Alps':tx('Austrian Alps'),
     'Italy':tx('Italy'), 'France':tx('France'), 'Austria':tx('Austria'),
     'Switzerland':tx('Switzerland'), 'French Alps':tx('French Alps'), 'Piedmont':tx('Piedmont'),
-    'Germany':tx('Germany'), 'Bavarian Alps':tx('Bavarian Alps'),
+    'Germany':tx('Germany'), 'Bavarian Alps':tx('Bavarian Alps'), 'Provence & Côte d’Azur':tx('Provence & Côte d’Azur'),
   };
   // A valley written in English ("Lake Como") has its Italian in the phrase list.
   return Object.prototype.hasOwnProperty.call(own, value) ? own[value] : tx(value);
