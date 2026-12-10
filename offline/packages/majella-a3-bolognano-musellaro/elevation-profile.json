@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "majella-a3-bolognano-musellaro",
+  "distanceKm": 5.1,
+  "ascentM": 90,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 317
+    },
+    {
+      "km": 0.4,
+      "elev": 364
+    },
+    {
+      "km": 0.8,
+      "elev": 384
+    },
+    {
+      "km": 1.2,
+      "elev": 393
+    },
+    {
+      "km": 1.6,
+      "elev": 403
+    },
+    {
+      "km": 1.9,
+      "elev": 385
+    },
+    {
+      "km": 2.3,
+      "elev": 392
+    },
+    {
+      "km": 2.7,
+      "elev": 392
+    },
+    {
+      "km": 3.1,
+      "elev": 386
+    },
+    {
+      "km": 3.5,
+      "elev": 400
+    },
+    {
+      "km": 3.7,
+      "elev": 404
+    },
+    {
+      "km": 3.9,
+      "elev": 393
+    },
+    {
+      "km": 4.2,
+      "elev": 377
+    },
+    {
+      "km": 4.7,
+      "elev": 368
+    },
+    {
+      "km": 5.1,
+      "elev": 321
+    }
+  ]
+}

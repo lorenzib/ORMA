@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-i4-civitella-alfedena-sorgente-iannanghera",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 146,
+    "highestPointM": 1270,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 41.764456,
+    "lng": 13.942504,
+    "label": "Via Nazionale on the edge of Civitella Alfedena, where park path I4 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Stay on path I4 at the spring: the paths on up the Valle Iannanghera are not all open to dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Civitella Alfedena to the Sorgente Iannanghera on park path I4": "Da Civitella Alfedena alla Sorgente Iannanghera, sentiero I4",
+    "Via Nazionale on the edge of Civitella Alfedena, where park path I4 starts": "Via Nazionale al margine di Civitella Alfedena, dove parte il sentiero I4 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Stay on path I4 at the spring: the paths on up the Valle Iannanghera are not all open to dogs.": "Alla sorgente resta sul sentiero I4: non tutti i sentieri che salgono per la Valle Iannanghera sono aperti ai cani."
+  }
+}

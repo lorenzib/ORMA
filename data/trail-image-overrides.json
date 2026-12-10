@@ -6241,6 +6241,51 @@
       }
     },
     {
+      "id": "majella-a3-bolognano-musellaro",
+      "approvedReviewId": "orma-route-map-majella-a3-bolognano-musellaro",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/majella-a3-bolognano-musellaro-route-map.jpg",
+        "heroImage": "images/trails/majella-a3-bolognano-musellaro-route-map.jpg",
+        "imageAlt": "Route map of From Bolognano to Musellaro on Majella park path A3: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "majella-c2-macchia-metola-majelletta",
+      "approvedReviewId": "orma-route-map-majella-c2-macchia-metola-majelletta",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/majella-c2-macchia-metola-majelletta-route-map.jpg",
+        "heroImage": "images/trails/majella-c2-macchia-metola-majelletta-route-map.jpg",
+        "imageAlt": "Route map of From Macchia Metola up Majella park path C2 past the stone huts to the Majelletta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "majella-o2-rifugio-il-majo-bosco-di-sant-antonio",
+      "approvedReviewId": "orma-route-map-majella-o2-rifugio-il-majo-bosco-di-sant-antonio",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/majella-o2-rifugio-il-majo-bosco-di-sant-antonio-route-map.jpg",
+        "heroImage": "images/trails/majella-o2-rifugio-il-majo-bosco-di-sant-antonio-route-map.jpg",
+        "imageAlt": "Route map of From the Rifugio Il Majo through the beech woods to the Bosco di Sant’Antonio on Majella park path O2: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "malcesine-faigo-san-michele",
       "approvedReviewId": "commons-malcesine-faigo-san-michele-on-route",
       "approvedAt": "2026-12-02T12:00:00.000Z",
@@ -10138,6 +10183,113 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Felixweiher.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "pnalm-i3-civitella-alfedena-barrea",
+      "approvedReviewId": "orma-route-map-pnalm-i3-civitella-alfedena-barrea",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-i3-civitella-alfedena-barrea-route-map.jpg",
+        "heroImage": "images/trails/pnalm-i3-civitella-alfedena-barrea-route-map.jpg",
+        "imageAlt": "Route map of From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-i4-civitella-alfedena-sorgente-iannanghera",
+      "approvedReviewId": "orma-route-map-pnalm-i4-civitella-alfedena-sorgente-iannanghera",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-i4-civitella-alfedena-sorgente-iannanghera-route-map.jpg",
+        "heroImage": "images/trails/pnalm-i4-civitella-alfedena-sorgente-iannanghera-route-map.jpg",
+        "imageAlt": "Route map of From Civitella Alfedena to the Sorgente Iannanghera on park path I4: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-k1-barrea-alfedena",
+      "approvedReviewId": "orma-route-map-pnalm-k1-barrea-alfedena",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-k1-barrea-alfedena-route-map.jpg",
+        "heroImage": "images/trails/pnalm-k1-barrea-alfedena-route-map.jpg",
+        "imageAlt": "Route map of From Barrea to Alfedena on park path K1: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate",
+      "approvedReviewId": "orma-route-map-pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate-route-map.jpg",
+        "heroImage": "images/trails/pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate-route-map.jpg",
+        "imageAlt": "Route map of From Villavallelonga up park path R1 to the Rifugio Fonte Astuni and the Vallone Fossate: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-v2-gioia-dei-marsi-torre-di-sperone",
+      "approvedReviewId": "commons-pnalm-v2-gioia-dei-marsi-torre-di-sperone-on-route",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gioia-dei-marsi-sperone-pastures.jpg",
+        "heroImage": "images/trails/gioia-dei-marsi-sperone-pastures.jpg",
+        "imageAlt": "White cattle graze a green pasture dotted with shrubs below a rocky, grassy hill under a deep blue sky",
+        "imageCredit": "Cattle on the high pastures by Sperone, on the upper part of the walk",
+        "imageCreditText": "Cattle on the high pastures by Sperone, on the upper part of the walk by Marica Massaro",
+        "imageCreator": "Marica Massaro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mountain_bike_Aschi-Sperone.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
+      "approvedReviewId": "orma-route-map-pnalm-v4-aschi-alto-forca-di-san-sebastiano",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-v4-aschi-alto-forca-di-san-sebastiano-route-map.jpg",
+        "heroImage": "images/trails/pnalm-v4-aschi-alto-forca-di-san-sebastiano-route-map.jpg",
+        "imageAlt": "Route map of From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-y8-masseria-parenti-serra-del-campitello",
+      "approvedReviewId": "orma-route-map-pnalm-y8-masseria-parenti-serra-del-campitello",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-y8-masseria-parenti-serra-del-campitello-route-map.jpg",
+        "heroImage": "images/trails/pnalm-y8-masseria-parenti-serra-del-campitello-route-map.jpg",
+        "imageAlt": "Route map of From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

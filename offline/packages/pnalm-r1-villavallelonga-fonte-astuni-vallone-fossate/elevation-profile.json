@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate",
+  "distanceKm": 13,
+  "ascentM": 322,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 993
+    },
+    {
+      "km": 1,
+      "elev": 1007
+    },
+    {
+      "km": 2,
+      "elev": 1057
+    },
+    {
+      "km": 3,
+      "elev": 1126
+    },
+    {
+      "km": 4,
+      "elev": 1174
+    },
+    {
+      "km": 5,
+      "elev": 1213
+    },
+    {
+      "km": 5.3,
+      "elev": 1222
+    },
+    {
+      "km": 5.9,
+      "elev": 1170
+    },
+    {
+      "km": 6.7,
+      "elev": 1144
+    },
+    {
+      "km": 7.7,
+      "elev": 1221
+    },
+    {
+      "km": 8.7,
+      "elev": 1169
+    },
+    {
+      "km": 9.7,
+      "elev": 1150
+    },
+    {
+      "km": 10.7,
+      "elev": 1094
+    },
+    {
+      "km": 11.7,
+      "elev": 1024
+    },
+    {
+      "km": 12.4,
+      "elev": 990
+    },
+    {
+      "km": 12.7,
+      "elev": 996
+    },
+    {
+      "km": 13,
+      "elev": 993
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "majella-a3-bolognano-musellaro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 90,
+    "highestPointM": 404,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 42.216151,
+    "lng": 13.960282,
+    "label": "The end of Via Neviera in Bolognano, where Majella park path A3 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "Low and open among fields and olive groves: hot in summer, so walk it early or in spring and autumn.",
+    "The last stretch into Musellaro is a short road: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Bolognano to Musellaro on Majella park path A3": "Da Bolognano a Musellaro, sentiero A3 del Parco della Majella",
+    "The end of Via Neviera in Bolognano, where Majella park path A3 starts": "La fine di Via Neviera a Bolognano, dove parte il sentiero A3 del Parco della Majella",
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.": "Nel Parco vivono lupi, orsi marsicani, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Low and open among fields and olive groves: hot in summer, so walk it early or in spring and autumn.": "Basso e scoperto tra campi e oliveti: caldo d’estate, quindi percorrilo presto o in primavera e autunno.",
+    "The last stretch into Musellaro is a short road: keep your dog close.": "L’ultimo tratto verso Musellaro è una breve strada: tieni il cane vicino."
+  }
+}

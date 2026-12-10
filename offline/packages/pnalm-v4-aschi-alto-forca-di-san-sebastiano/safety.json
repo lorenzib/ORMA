@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 576,
+    "highestPointM": 1317,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 17
+  },
+  "trailhead": {
+    "lat": 41.969778,
+    "lng": 13.736187,
+    "label": "The church of the Santissimo Salvatore in Aschi Alto, where park path V4 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Turn back at the Forca di San Sebastiano: since 2024 the park closes the path on from the Forca to La Sorgente (V3) to dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4": "Da Aschi Alto oltre il Giovenco alla Forca di San Sebastiano, sentiero V4",
+    "The church of the Santissimo Salvatore in Aschi Alto, where park path V4 starts": "La chiesa del Santissimo Salvatore ad Aschi Alto, dove parte il sentiero V4 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Turn back at the Forca di San Sebastiano: since 2024 the park closes the path on from the Forca to La Sorgente (V3) to dogs.": "Torna indietro alla Forca di San Sebastiano: dal 2024 il Parco chiude ai cani il sentiero che prosegue dalla Forca a La Sorgente (V3)."
+  }
+}

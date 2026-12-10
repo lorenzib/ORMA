@@ -3793,6 +3793,56 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "pnalm-i3-civitella-alfedena-barrea": {
+      "name": "From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea",
+      "slug": "civitella-alfedena-barrea-sentiero-i3",
+      "gloss": "park path I3 of the Abruzzo, Lazio and Molise National Park, a quiet track from the village of Civitella Alfedena over the Colle Ciglio and along the slopes above the Lago di Barrea to the village of Barrea, and back the same way"
+    },
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+      "name": "From Civitella Alfedena to the Sorgente Iannanghera on park path I4",
+      "slug": "civitella-alfedena-sorgente-iannanghera-sentiero-i4",
+      "gloss": "park path I4 of the Abruzzo, Lazio and Molise National Park, a short path from the village of Civitella Alfedena up through the woods to the spring of Iannanghera, and back the same way"
+    },
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": {
+      "name": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4",
+      "slug": "aschi-alto-forca-di-san-sebastiano-sentiero-v4",
+      "gloss": "park path V4 of the Abruzzo, Lazio and Molise National Park, from the hamlet of Aschi Alto down across the Giovenco river and up tracks and paths over open hillsides to the pass of the Forca di San Sebastiano, and back the same way"
+    },
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+      "name": "From Villavallelonga up park path R1 to the Rifugio Fonte Astuni and the Vallone Fossate",
+      "slug": "villavallelonga-sentiero-r1-fonte-astuni-vallone-fossate",
+      "gloss": "park path R1 of the Abruzzo, Lazio and Molise National Park, from the village of Villavallelonga up a forest track through woods past the Fonte Mosciolina and the shelter and spring of Fonte Astuni into the Vallone Fossate, and back the same way"
+    },
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+      "name": "From Gioia dei Marsi up park path V2 to the medieval Torre di Sperone",
+      "slug": "gioia-dei-marsi-sentiero-v2-torre-di-sperone",
+      "gloss": "park path V2 of the Abruzzo, Lazio and Molise National Park, from the edge of Gioia dei Marsi up tracks and paths over open hillsides to the ruined village of Sperone and its medieval tower, and on across the high pastures, then back the same way"
+    },
+    "pnalm-k1-barrea-alfedena": {
+      "name": "From Barrea to Alfedena on park path K1",
+      "slug": "barrea-alfedena-sentiero-k1",
+      "gloss": "park path K1 of the Abruzzo, Lazio and Molise National Park, a path from the village of Barrea over the wooded slopes of the upper Sangro valley and down to the village of Alfedena, and back the same way"
+    },
+    "pnalm-y8-masseria-parenti-serra-del-campitello": {
+      "name": "From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello",
+      "slug": "scanno-masseria-parenti-sentiero-y8-serra-del-campitello",
+      "gloss": "park path Y8 of the Abruzzo, Lazio and Molise National Park, from the road at Masseria Parenti south of Scanno up the Vallone di Capra Morta, through woods and over high pastures past the Stazzo del Campo shelter to the Serra del Campitello, and back the same way"
+    },
+    "majella-a3-bolognano-musellaro": {
+      "name": "From Bolognano to Musellaro on Majella park path A3",
+      "slug": "bolognano-musellaro-sentiero-a3",
+      "gloss": "park path A3 of the Majella National Park, a short old mule track from the village of Bolognano past the aqueduct and old stone houses, through patches of mixed woods and along a grassy track among olive groves and vineyards to the hamlet of Musellaro, and back the same way"
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "name": "From Macchia Metola up Majella park path C2 past the stone huts to the Majelletta",
+      "slug": "roccamorice-macchia-metola-sentiero-c2-majelletta",
+      "gloss": "park path C2 of the Majella National Park, from the end of the road at Macchia Metola above Roccamorice up an old pastoral track past dry-stone shepherds’ huts and great clearance cairns, through fern slopes and beech woods to the Colle Remacinelle and over the high meadows to the Hotel Panorama on the Majelletta, and back the same way"
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "name": "From the Rifugio Il Majo through the beech woods to the Bosco di Sant’Antonio on Majella park path O2",
+      "slug": "cansano-rifugio-il-majo-sentiero-o2-bosco-di-sant-antonio",
+      "gloss": "park path O2 of the Majella National Park, a wide forest track from the Rifugio Il Majo above Cansano along a stream through a great beech wood, then across a long meadow past the Masseria Colabrese to the Valico di Sant’Antonio by the Bosco di Sant’Antonio, and back the same way"
     }
   }
 }

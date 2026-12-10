@@ -676,8 +676,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 883 and 881 with more Apennines walks on paths of the Abruzzo,
+    // Lazio and Molise National Park open to dogs on a lead: Civitella
+    // Alfedena, Aschi Alto, Villavallelonga, Gioia dei Marsi, Barrea and
+    // Scanno.
+    // Then 886 and 884 with the first Majella walks, on park paths the
+    // Majella National Park opens to dogs on a lead: Bolognano, Macchia
+    // Metola and the Rifugio Il Majo.
+    expect(catalogue).toHaveLength(886);
+    expect(currentSiteTrails(catalogue)).toHaveLength(884);
   });
 
   test('requires the artwork the public trail page needs',()=>{

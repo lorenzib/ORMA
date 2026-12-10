@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-k1-barrea-alfedena",
+  "distanceKm": 9,
+  "ascentM": 437,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1102
+    },
+    {
+      "km": 0.7,
+      "elev": 1200
+    },
+    {
+      "km": 1.4,
+      "elev": 1202
+    },
+    {
+      "km": 2.1,
+      "elev": 1161
+    },
+    {
+      "km": 2.7,
+      "elev": 1092
+    },
+    {
+      "km": 3.4,
+      "elev": 1064
+    },
+    {
+      "km": 4.1,
+      "elev": 985
+    },
+    {
+      "km": 4.5,
+      "elev": 937
+    },
+    {
+      "km": 4.7,
+      "elev": 968
+    },
+    {
+      "km": 5.3,
+      "elev": 1042
+    },
+    {
+      "km": 6,
+      "elev": 1059
+    },
+    {
+      "km": 6.7,
+      "elev": 1164
+    },
+    {
+      "km": 7.4,
+      "elev": 1203
+    },
+    {
+      "km": 7.9,
+      "elev": 1213
+    },
+    {
+      "km": 8.1,
+      "elev": 1199
+    },
+    {
+      "km": 8.8,
+      "elev": 1135
+    },
+    {
+      "km": 9,
+      "elev": 1102
+    }
+  ]
+}

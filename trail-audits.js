@@ -99351,6 +99351,717 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'pnalm-i3-civitella-alfedena-barrea': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “I3 Civitella Alfedena – Colle Ciglio – Barrea”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Civitella Alfedena and Barrea (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path I3 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade T, 5.248 km, 1 h 40. Roads: about 50 m on the SP59 del Lago di Barrea at the start in Civitella Alfedena; the walk ends at the edge of Barrea by the SS83 (not walked along). Ground: track about 5.1 km (OSM grade 2 for most of it). The line is OSM hiking route I3 (relation 9682089, operator the park), 5.2 km one way, chained with no gaps and drawn from Civitella Alfedena; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 1,077 m in Civitella Alfedena to 997 m in Barrea, low point 970 m; DIN 33466). No overlap with any ORMA walk. Shade 12% on OSM woods. Fountains in Civitella Alfedena at the start. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Civitella Alfedena – Colle Ciglio – Barrea (Abruzzo, Lazio and Molise National Park, Lago di Barrea)",
+      distance: 10.4,
+      elevation: 216,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path I3 runs one way, from Civitella Alfedena to Barrea (5.2 km). ORMA walks it there and back on the same path: 10.4 km with 216 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Civitella Alfedena, by the Belvedere di Santa Lucia and the park’s wolf museum (Museo del Lupo) at the top of the village, where there are fountains and bars; the park’s signs for path I3 start there.",
+        "sequence": "Follow the I3 signs out of the village onto a wide track that runs over the Colle Ciglio and on along the open slopes above the Lago di Barrea, with views across the lake to the mountains of the park, then drops gently to the edge of the village of Barrea. Come back the same way.",
+        "switches": "I3 signs by the Belvedere di Santa Lucia; the track over the Colle Ciglio; the slopes above the Lago di Barrea; the edge of Barrea; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route I3 (relation 9682089), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4205",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from The Belvedere di Santa Lucia in Civitella Alfedena, where park path I3 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path I3 from Civitella Alfedena to Barrea, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path I3 one way: 5.2 km from Civitella Alfedena (about 1,075 m) to Barrea (about 1,000 m), grade T. There and back on the same path: 10.4 km with 216 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path I3 Civitella Alfedena – Colle Ciglio – Barrea",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path I3 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 12,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Little shade on the open slopes: on warm days start early and bring water for your dog"],
+      terrainType: "Wide track",
+      shadeDescription: "Mostly open on the slopes above the lake: little shade.",
+      terrainDescription: "An easy walk on a wide track between two of the villages of the Abruzzo National Park, Civitella Alfedena and Barrea, over the Colle Ciglio and along the open slopes above the Lago di Barrea, with views over the lake and the mountains around it.",
+      waterDescription: "Fountains in Civitella Alfedena at the start; OSM maps none on the track. Bring water for your dog, and fill up again in Barrea.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path I3 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at the top of Civitella Alfedena by the Belvedere di Santa Lucia: 5.2 km to Barrea on an easy track, then the same way back, about 3 h 10 in all, measured by ORMA. An easy, open walk with lake views.",
+      sourceLinks: [
+        { label: "Park path I3 Civitella Alfedena – Colle Ciglio – Barrea (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4205" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path I3 Civitella Alfedena – Colle Ciglio – Barrea", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4205" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route I3 (relation 9682089), the park path’s line", url: "https://www.openstreetmap.org/relation/9682089" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.767272, lng: 13.943703, label: "The Belvedere di Santa Lucia in Civitella Alfedena, where park path I3 starts" },
+      desc: "Park path I3 from Civitella Alfedena over the Colle Ciglio and above the Lago di Barrea to Barrea: 10.4 km there and back with 216 m of climb, about 3 h 10."
+    },
+    'pnalm-i4-civitella-alfedena-sorgente-iannanghera': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “I4 Civitella Alfedena – Sorgente Iannanghera”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Civitella Alfedena (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path I4 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade T, 2.512 km, 1 h 10. Roads: the walk starts on Via Nazionale, an unclassified lane on the edge of Civitella Alfedena, and crosses no road. Ground: path all the way (2.6 km one way). The line is OSM hiking route I4 (relation 9682096, operator the park), 2.6 km one way, chained with no gaps; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 1,114 m in Civitella Alfedena to 1,267 m at the spring; DIN 33466). Shares its start with I3 of this batch (they part at once); no other ORMA walk within 300 m. Shade 58% on OSM woods. OSM: the Sorgente Iannanghera (spring) at the end. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Civitella Alfedena – Sorgente Iannanghera (Abruzzo, Lazio and Molise National Park, Lago di Barrea)",
+      distance: 5.2,
+      elevation: 146,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path I4 runs one way, from Civitella Alfedena to the Sorgente Iannanghera (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 146 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on Via Nazionale on the edge of Civitella Alfedena, the village above the Lago di Barrea, and follow the park’s signs for path I4.",
+        "sequence": "The I4 path climbs gently out of the village through woods and small clearings to the Sorgente Iannanghera, a spring at the mouth of the Valle Iannanghera at about 1,270 m, where the park path ends. Come back the same way.",
+        "switches": "I4 signs on Via Nazionale; the path through the woods; the Sorgente Iannanghera; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route I4 (relation 9682096), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4216",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Via Nazionale on the edge of Civitella Alfedena, where park path I4 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path I4 from Civitella Alfedena to the Sorgente Iannanghera, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path I4 one way: 2.6 km from Civitella Alfedena (about 1,115 m) to the Sorgente Iannanghera (about 1,265 m), grade T. There and back on the same path: 5.2 km with 146 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path I4 Civitella Alfedena – Sorgente Iannanghera",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path I4 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Stay on path I4 at the spring: the paths on up the Valle Iannanghera are not all open to dogs"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the way in woods; open in the clearings.",
+      terrainDescription: "A short, gentle path from Civitella Alfedena, the village of the wolf museum above the Lago di Barrea, through woods and clearings to a mountain spring at the mouth of the Valle Iannanghera.",
+      waterDescription: "The walk ends at the Sorgente Iannanghera, a spring: your dog can drink there. Bring water for the way up.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path I4 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start on Via Nazionale in Civitella Alfedena: 2.6 km and about 150 m up to the Sorgente Iannanghera, then the same way back, about 1 h 40 in all, measured by ORMA. A short walk that suits young or older dogs.",
+      sourceLinks: [
+        { label: "Park path I4 Civitella Alfedena – Sorgente Iannanghera (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4216" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path I4 Civitella Alfedena – Sorgente Iannanghera", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4216" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route I4 (relation 9682096), the park path’s line", url: "https://www.openstreetmap.org/relation/9682096" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.764456, lng: 13.942504, label: "Via Nazionale on the edge of Civitella Alfedena, where park path I4 starts" },
+      desc: "Park path I4 from Civitella Alfedena through the woods to the Sorgente Iannanghera: 5.2 km there and back with 146 m of climb, about 1 h 40."
+    },
+    'pnalm-v4-aschi-alto-forca-di-san-sebastiano': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “V4 Aschi – Forca di San Sebastiano”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ortona dei Marsi (Aschi Alto) and Gioia dei Marsi (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path V4 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024, which closes V3 from the Forca di San Sebastiano on to La Sorgente: the walk turns back at the Forca, with a caution line; the park page shows V4 open (Aperto), grade E, 6.239 km, 3 h 30. Roads: about 125 m of lanes in Aschi Alto at the start; none tertiary or bigger. Ground: path about 3.1 km, track about 2.7 km (one way); crosses the Giovenco twice (OSM, about 2.5 and 3.8 km). The line is OSM hiking route V4 (relation 9786859, operator the park), 5.9 km one way, chained with no gaps and drawn from Aschi Alto; the park’s KMZ track has the same two ends (within 45 m). Figures measured by ORMA (EU-DEM 25 m: 1,124 m in Aschi Alto down to 993 m at the river and up to 1,328 m at the Forca; DIN 33466). No overlap with any ORMA walk. Shade 17% on OSM woods. No photo of the walk (the Commons files at the start are of the church of the Santissimo Salvatore): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aschi Alto (Ortona dei Marsi) – Giovenco valley – Forca di San Sebastiano (Abruzzo, Lazio and Molise National Park, Marsica)",
+      distance: 11.8,
+      elevation: 576,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path V4 runs one way, from Aschi Alto to the Forca di San Sebastiano (5.9 km). ORMA walks it there and back on the same path: 11.8 km with 576 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Aschi Alto, a hamlet of Ortona dei Marsi in the Giovenco valley, by the church of the Santissimo Salvatore, and follow the park’s signs for path V4.",
+        "sequence": "Follow the V4 signs out of the hamlet and down to the Giovenco river, cross it and climb on tracks and paths over open hillsides with scattered woods, crossing the Giovenco again higher up, to the grassy pass of the Forca di San Sebastiano at about 1,330 m. Turn back there and come back the same way.",
+        "switches": "V4 signs by the church in Aschi Alto; down to the Giovenco and across; the climb over the open hillsides; the second crossing of the Giovenco; the Forca di San Sebastiano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route V4 (relation 9786859), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4268",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or the Forca di San Sebastiano: the Commons files at the start are of the church; no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.9 km from The church of the Santissimo Salvatore in Aschi Alto, where park path V4 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 11.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path V4 from Aschi Alto to the Forca di San Sebastiano, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path V4 one way: 5.9 km from Aschi Alto (about 1,125 m) down to the Giovenco (about 995 m) and up to the Forca di San Sebastiano (about 1,330 m), grade E. There and back on the same path: 11.8 km with 576 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path V4 Aschi – Forca di San Sebastiano",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path V4 is on the list and is not among the paths closed to dogs in 2024; the update of 25 July 2024 closes V3 to dogs from the Forca di San Sebastiano to La Sorgente",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Turn back at the Forca di San Sebastiano: since 2024 the park closes the path on from the Forca to La Sorgente (V3) to dogs","The climb goes both ways: down to the river and up again on the way back, so keep some energy for the return"],
+      terrainType: "Mountain path and track",
+      shadeDescription: "Mostly open on the hillsides, with patches of woods: little shade.",
+      terrainDescription: "A walk across the upper Giovenco valley, on the Marsica side of the Abruzzo National Park: down from the old hamlet of Aschi Alto to the river, then up over open hillsides, crossing the river again, to a grassy pass with views over the valley.",
+      waterDescription: "The path crosses the Giovenco twice, where your dog can drink; OSM maps no fountain. Bring water for the open climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path V4 is one of them. Stay on the path: the paths that branch off are not all open to dogs. Turn back at the Forca di San Sebastiano: the path on to La Sorgente is closed to dogs.",
+      tips: "Start by the church in Aschi Alto: 5.9 km down across the Giovenco and up to the Forca di San Sebastiano, then the same way back, about 4 h 35 in all with 576 m of climb, measured by ORMA. Best in spring and autumn: the hillsides are open and hot in summer.",
+      sourceLinks: [
+        { label: "Park path V4 Aschi – Forca di San Sebastiano (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4268" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path V4 Aschi – Forca di San Sebastiano", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4268" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route V4 (relation 9786859), the park path’s line", url: "https://www.openstreetmap.org/relation/9786859" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.969778, lng: 13.736187, label: "The church of the Santissimo Salvatore in Aschi Alto, where park path V4 starts" },
+      desc: "Park path V4 from Aschi Alto across the Giovenco river and up over open hillsides to the Forca di San Sebastiano: 11.8 km there and back with 576 m of climb, about 4 h 35."
+    },
+    'pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “R1 Villavallelonga – Rifugio Fonte Astuni – Vallone Fossate”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Villavallelonga (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path R1 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 6.254 km, 1 h 50. Roads: the walk starts on a lane on the edge of Villavallelonga and follows the Via per Fonte Astuni, an unpaved forest road (OSM track grade 2, about 4 km); none tertiary or bigger. Ground: track about 5 km, path about 1.5 km (one way). The line is OSM hiking route R1 (relation 9797152, operator the park), 6.5 km one way, chained with no gaps and drawn from Villavallelonga; the park’s KMZ track has the same far end and starts 163 m further up the village lane. Figures measured by ORMA (EU-DEM 25 m: 993 m in Villavallelonga to 1,118 m in the Vallone Fossate, high point 1,220 m; DIN 33466). No overlap with any ORMA walk. Shade 67% on OSM woods. OSM: Fonte Mosciolina (drinking water) about 3 km, Fonte Astuni (drinking water) and the Rifugio Fonte Astuni about 5 km from the start. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villavallelonga – Fonte Astuni – Vallone Fossate (Abruzzo, Lazio and Molise National Park, Vallelonga)",
+      distance: 13,
+      elevation: 322,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path R1 runs one way, from Villavallelonga to the Vallone Fossate (6.5 km). ORMA walks it there and back on the same path: 13 km with 322 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the edge of Villavallelonga, the village at the head of the Vallelonga in the Marsica, where the Via per Fonte Astuni leaves the village, and follow the park’s signs for path R1.",
+        "sequence": "Follow the R1 signs up the Via per Fonte Astuni, a forest track that crosses the Fossato di Rosa stream and climbs gently through the woods past the Fonte Mosciolina, a drinking fountain, to the spring of Fonte Astuni and the Rifugio Fonte Astuni, a park shelter. A path goes on through the woods into the Vallone Fossate, where the park path ends. Come back the same way.",
+        "switches": "R1 signs at the edge of Villavallelonga; the Via per Fonte Astuni and the Fossato di Rosa; the Fonte Mosciolina; Fonte Astuni and its shelter; the path into the Vallone Fossate; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route R1 (relation 9797152), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4255",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.5 km from The edge of Villavallelonga, where park path R1 starts up the Via per Fonte Astuni, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path R1 from Villavallelonga past Fonte Astuni to the Vallone Fossate, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path R1 one way: 6.5 km from Villavallelonga (about 995 m) past Fonte Astuni to the Vallone Fossate (about 1,120 m, high point about 1,220 m), grade E. There and back on the same path: 13 km with 322 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path R1 Villavallelonga – Rifugio Fonte Astuni – Vallone Fossate",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path R1 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","The Via per Fonte Astuni is a forest road: park and forestry vehicles may use it, so keep your dog close when you hear one"],
+      terrainType: "Forest track and woodland path",
+      shadeDescription: "Mostly shaded in woods along the forest track and the path.",
+      terrainDescription: "A gentle, shady walk from Villavallelonga up a quiet forest road through the woods of the Vallelonga, past two springs to the park shelter of Fonte Astuni, then on a woodland path into the Vallone Fossate.",
+      waterDescription: "OSM maps two drinking fountains on the way: the Fonte Mosciolina, about 3 km from the start, and Fonte Astuni by the shelter, about 5 km. The track also crosses the Fossato di Rosa stream near the village.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path R1 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at the edge of Villavallelonga: 6.5 km and about 300 m up to the Vallone Fossate, past two fountains and the Fonte Astuni shelter, then the same way back, about 4 h 05 in all, measured by ORMA. Shady and with water on the way: a good summer walk.",
+      sourceLinks: [
+        { label: "Park path R1 Villavallelonga – Rifugio Fonte Astuni – Vallone Fossate (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4255" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path R1 Villavallelonga – Rifugio Fonte Astuni – Vallone Fossate", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4255" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route R1 (relation 9797152), the park path’s line", url: "https://www.openstreetmap.org/relation/9797152" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.86471, lng: 13.626834, label: "The edge of Villavallelonga, where park path R1 starts up the Via per Fonte Astuni" },
+      desc: "Park path R1 from Villavallelonga up a forest track past the springs and shelter of Fonte Astuni into the Vallone Fossate: 13 km there and back with 322 m of climb, about 4 h 05."
+    },
+    'pnalm-v2-gioia-dei-marsi-torre-di-sperone': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “V2 Gioia dei Marsi – Torre di Sperone”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Gioia dei Marsi (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path V2 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows V2 open (Aperto), grade E, 3.820 km, 2 h 50 (V12, the park’s second path from Gioia dei Marsi to the tower, is shown closed and is not used). Roads: about 50 m of paved service lane at the start on the edge of Gioia dei Marsi; none tertiary or bigger. Ground: path about 2.3 km, track about 1.6 km (one way). The line is OSM hiking route V2 (relation 14136916, operator the park), 4 km one way, chained with no gaps and drawn from Gioia dei Marsi; the park’s KMZ track has the same two ends. Figures measured by ORMA (EU-DEM 25 m: 747 m at Gioia dei Marsi to 1,314 m; DIN 33466). No overlap with any ORMA walk. Shade 0% on OSM woods: an open walk. OSM: the cemetery of Sperone at 3.05 km, the Torre di Sperone and its viewpoint at about 3.3 km. Photo: Commons, 2 m off the line at about 3.6 km.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gioia dei Marsi – Sperone – Torre di Sperone (Abruzzo, Lazio and Molise National Park, Marsica)",
+      distance: 7.9,
+      elevation: 566,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path V2 runs one way, from Gioia dei Marsi up to the Torre di Sperone and on to the high pastures (4 km). ORMA walks it there and back on the same path: 7.9 km with 566 m of climb, about 4 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the upper edge of Gioia dei Marsi, in the Giovenco valley in the Marsica, where a lane leaves the village by a farm, and follow the park’s signs for path V2.",
+        "sequence": "Follow the V2 signs up tracks and then a path that climbs steadily over open hillsides above the valley, past the old cemetery of Sperone, to the ruins of Sperone and its medieval tower, the Torre di Sperone, on a spur with wide views over the Giovenco valley and the Fucino plain. The path goes on a little further across the high pastures, where cattle graze in summer, to the end of the park path at about 1,315 m. Come back the same way.",
+        "switches": "V2 signs on the upper edge of Gioia dei Marsi; the climb over the open hillsides; the old cemetery of Sperone; the Torre di Sperone and its viewpoint; the high pastures; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route V2 (relation 14136916), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4300",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Cattle on the high pastures by Sperone, on the upper part of the walk (Marica Massaro on Wikimedia Commons, CC BY-SA 4.0), 14 May 2017, 2 m from the line.",
+        route: "Official one-way walk of 4 km from The edge of Gioia dei Marsi, where park path V2 starts towards Sperone, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path V2 from Gioia dei Marsi to the Torre di Sperone and the end of the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path V2 one way: 4 km from Gioia dei Marsi (about 750 m) past the Torre di Sperone (about 1,250 m) to the high pastures (about 1,315 m), grade E. There and back on the same path: 7.9 km with 566 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path V2 Gioia dei Marsi – Torre di Sperone",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path V2 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","A steady climb of about 570 m with no shade at all: avoid hot days, start early and bring plenty of water for your dog","The ruins of Sperone and the tower are crumbling: keep your dog out of them"],
+      terrainType: "Mountain path and track",
+      shadeDescription: "No shade: open hillside and pasture all the way.",
+      terrainDescription: "A steady climb from Gioia dei Marsi, on the Marsica side of the Abruzzo National Park, over open hillsides to Sperone, a village abandoned after the 1915 earthquake, and its medieval tower on a spur above the Giovenco valley, then on to the high pastures where cattle graze in summer.",
+      waterDescription: "OSM maps no fountain or spring on the path: bring plenty of water for you and your dog from Gioia dei Marsi.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path V2 is one of them. Stay on the path: the paths that branch off are not all open to dogs. Keep your dog well away from the cattle on the high pastures.",
+      tips: "Start on the upper edge of Gioia dei Marsi: 4 km and about 570 m up past the Torre di Sperone to the high pastures, then the same way back, about 4 h in all, measured by ORMA. Best on a cool day in spring or autumn: there is no shade.",
+      sourceLinks: [
+        { label: "Park path V2 Gioia dei Marsi – Torre di Sperone (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4300" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path V2 Gioia dei Marsi – Torre di Sperone", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4300" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route V2 (relation 14136916), the park path’s line", url: "https://www.openstreetmap.org/relation/14136916" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.9498, lng: 13.70362, label: "The edge of Gioia dei Marsi, where park path V2 starts towards Sperone" },
+      desc: "Park path V2 from Gioia dei Marsi over open hillsides to the medieval Torre di Sperone and the high pastures: 7.9 km there and back with 566 m of climb, about 4 h."
+    },
+    'pnalm-k1-barrea-alfedena': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “K1 Barrea – Alfedena”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Barrea and Alfedena (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path K1 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 4.842 km, 2 h. Roads: the walk starts in Barrea by Via Roma and ends at the top of Alfedena by a lane off Via Fonticella (about 25 m of paved village lane); no road walked along. Ground: path about 4.5 km. The line is OSM hiking route K1 (relation 9684158), 4.5 km one way, chained with no gaps and drawn from Barrea (reversed from OSM, which starts in Alfedena); the park’s KMZ track has the same two ends (within 80 m) and is 7% longer. Figures measured by ORMA (EU-DEM 25 m: about 1,100 m in Barrea, high point 1,214 m, 932 m in Alfedena; DIN 33466). No overlap with any ORMA walk. Shade 13% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Barrea – Alfedena (Abruzzo, Lazio and Molise National Park, upper Sangro valley)",
+      distance: 9,
+      elevation: 437,
+      hours: '3.45',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path K1 runs one way, from Barrea to Alfedena (4.5 km). ORMA walks it there and back on the same path: 9 km with 437 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Barrea, the village above the Lago di Barrea, by Via Roma, where the park’s signs for path K1 begin.",
+        "sequence": "Follow the K1 signs out of Barrea: the path climbs to its high point at about 1,210 m, then runs down the slopes of the upper Sangro valley to the top of the village of Alfedena, at about 930 m. Come back the same way, which means climbing back up from Alfedena.",
+        "switches": "K1 signs by Via Roma in Barrea; the climb to the high point at about 1,210 m; the descent to the top of Alfedena; back the same way, uphill first.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route K1 (relation 9684158), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4222",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from Via Roma in Barrea, where park path K1 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path K1 from Barrea to Alfedena, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path K1 one way: 4.5 km from Barrea (about 1,100 m) over a high point of about 1,210 m to Alfedena (about 930 m), grade E. There and back on the same path: 9 km with 437 m of climb in all, most of it on the way back from Alfedena, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path K1 Barrea – Alfedena",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path K1 is on the list and is not among the paths closed to dogs in 2024",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 13,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","The way back from Alfedena climbs almost 300 m: keep water and energy for the return"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with some stretches of woodland.",
+      terrainDescription: "A walk between two villages of the Abruzzo National Park, Barrea and Alfedena, on a path over the slopes of the upper Sangro valley, with a descent to Alfedena and the climb back to Barrea.",
+      waterDescription: "Fountains in the villages at both ends; OSM maps none on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path K1 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start by Via Roma in Barrea: 4.5 km to Alfedena, then the same way back, about 3 h 25 in all, measured by ORMA. The return is the harder half: almost 300 m up from Alfedena.",
+      sourceLinks: [
+        { label: "Park path K1 Barrea – Alfedena (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4222" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path K1 Barrea – Alfedena", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4222" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route K1 (relation 9684158), the park path’s line", url: "https://www.openstreetmap.org/relation/9684158" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.750714, lng: 13.992443, label: "Via Roma in Barrea, where park path K1 starts" },
+      desc: "Park path K1 from Barrea over the slopes of the upper Sangro valley to Alfedena: 9 km there and back with 437 m of climb, about 3 h 25."
+    },
+    'pnalm-y8-masseria-parenti-serra-del-campitello': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Abruzzo National Park batch 2).
+      // the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path): “Y8 Masseria Parenti – Serra del Campitello”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Scanno (the park rule, a lead on every listed path, is stricter than any commune rule). Park: Parco Nazionale d’Abruzzo, Lazio e Molise; path Y8 is on the park’s list of paths open to dogs (leaflet “Come comportarsi”) and is not among those closed to dogs by the update of 25 July 2024; the park page shows it open (Aperto), grade E, 4.247 km, 3 h. The neighbouring path Y9 is closed to dogs between the park boundary and the Valico del Campitello since 2024: the walk turns back at the end of Y8 and does not use Y9 (caution line). Roads: the walk starts where the path leaves the SR479 Sannite at Masseria Parenti (about 25 m of minor road); no road walked along. Ground: path about 2.6 km, track about 1.7 km. The line is OSM hiking route Y8 (relation 9796415), 4.3 km one way, chained with no gaps and drawn from Masseria Parenti; the park’s KMZ track has the same two ends (within 10 m). Figures measured by ORMA (EU-DEM 25 m: 1,227 m at Masseria Parenti to 1,837 m at the Serra del Campitello; DIN 33466). No overlap with any ORMA walk. Shade 40% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scanno (Masseria Parenti) – Vallone di Capra Morta – Serra del Campitello (Abruzzo, Lazio and Molise National Park)",
+      distance: 8.7,
+      elevation: 603,
+      hours: '4.3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path Y8 runs one way, from Masseria Parenti to the Serra del Campitello (4.3 km). ORMA walks it there and back on the same path: 8.7 km with 603 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Masseria Parenti, on the SR479 Sannite south of Scanno, where the park’s signs for path Y8 leave the road.",
+        "sequence": "Follow the Y8 signs up a track into the Vallone di Capra Morta, then on a path through woods and over open high pastures, past the Stazzo del Campo shelter, to the Serra del Campitello at about 1,840 m. Turn back there: path Y9 beyond is closed to dogs. Come back the same way.",
+        "switches": "Y8 signs at Masseria Parenti on the SR479; the track up the Vallone di Capra Morta; the woods and high pastures; the Stazzo del Campo shelter; the Serra del Campitello, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Y8 (relation 9796415), the park path’s line",
+            "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4278",
+            "authority": "Ente Parco Nazionale d’Abruzzo, Lazio e Molise, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Masseria Parenti on the SR479 south of Scanno, where park path Y8 starts, as the Parco Nazionale d’Abruzzo, Lazio e Molise on its own website (one page per park path) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path Y8 from Masseria Parenti to the Serra del Campitello, and come back the same way. Do not go on along path Y9: it is closed to dogs.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path Y8 one way: 4.3 km from Masseria Parenti (about 1,225 m) to the Serra del Campitello (about 1,840 m), grade E. There and back on the same path: 8.7 km with 603 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, path Y8 Masseria Parenti – Serra del Campitello",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, leaflet “Come comportarsi” (the park’s list of paths and areas open to dogs, “dove devono comunque essere tenuti al guinzaglio”) and the director’s update of 25 July 2024: dogs may use only the listed paths, always on a lead; path Y8 is on the list and is not among the paths closed to dogs in 2024",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024: path Y9 closed to dogs between the park boundary and the Valico del Campitello",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere on the path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Turn back at the Serra del Campitello: path Y9 beyond is closed to dogs by the park","The start is on the SR479, a through road: keep your dog on a short lead until you are on the track","The top is open high ground: turn back in mist or storms"],
+      terrainType: "Track and mountain path",
+      shadeDescription: "Shaded in the woods on the way up; open on the high pastures at the top.",
+      terrainDescription: "A steady climb of about 600 m from the road south of Scanno up the Vallone di Capra Morta, through woods and over high pastures to the Serra del Campitello, at about 1,840 m.",
+      waterDescription: "OSM maps no water on the path. Bring plenty of water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Abruzzo, Lazio and Molise National Park dogs may use only the paths the park lists, always on a lead, and path Y8 is one of them. Stay on the path: the paths that branch off are not all open to dogs.",
+      tips: "Start at Masseria Parenti on the SR479 south of Scanno: 4.3 km and about 600 m up to the Serra del Campitello, then the same way back, about 4 h 20 in all, measured by ORMA. Turn back at the top: Y9 is closed to dogs.",
+      sourceLinks: [
+        { label: "Park path Y8 Masseria Parenti – Serra del Campitello (Parco Nazionale d’Abruzzo, Lazio e Molise)", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4278" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise: path Y8 Masseria Parenti – Serra del Campitello", url: "https://www.parcoabruzzo.it/sentiero.php?id_iti=4278" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, “Come comportarsi”: the paths and areas open to dogs, always on a lead (PDF)", url: "https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf" },
+        { label: "Parco Nazionale d’Abruzzo, Lazio e Molise, director’s update of 25 July 2024 on access to the park’s paths (dogs, bikes, horses) (PDF)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route Y8 (relation 9796415), the park path’s line", url: "https://www.openstreetmap.org/relation/9796415" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.869356, lng: 13.891388, label: "Masseria Parenti on the SR479 south of Scanno, where park path Y8 starts" },
+      desc: "Park path Y8 from Masseria Parenti near Scanno up the Vallone di Capra Morta to the Serra del Campitello: 8.7 km there and back with 603 m of climb, about 4 h 20."
+    },
+    'majella-a3-bolognano-musellaro': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “A3 da Bolognano a Musellaro”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bolognano (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path A3 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 2.6 km, 90 m up, 40 min one way. Roads: the walk starts at the end of Via Neviera in Bolognano (the park’s own directions) and ends where the park path meets the road at the first houses of Musellaro, by a small chapel; the park says the last stretch is a short asphalt road. Ground: mule track, grassy track and farm track (2.6 km one way). The line is OSM hiking route A3 (relation 9800383), 2.6 km one way, chained with no gaps and drawn from Bolognano; the park’s KML track has the same two ends (within 35 m). Figures measured by ORMA (EU-DEM 25 m: 317 m in Bolognano to 393 m in Musellaro; DIN 33466). No overlap with any ORMA walk. Shade 15% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bolognano – Musellaro (Majella National Park, Orta valley)",
+      distance: 5.2,
+      elevation: 90,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path A3 runs one way, from Bolognano to Musellaro (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 90 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Bolognano, a village above the Orta valley at the foot of the Majella: at the end of Via Neviera, by a small car park, the path starts on the left of a large white building.",
+        "sequence": "The old mule track runs beside the aqueduct and past the ruins of old stone houses, climbs gently, drops to a spring and climbs again through patches of mixed woods. It passes below the Colle Bianco on a grassy track lined with broom, then becomes a farm track between hedges of downy oak, hornbeam and service trees with olive groves and vineyards beyond, and a short road leads to the first houses of Musellaro, by a little chapel with a stone plaque for the “Strada del Parco”. Come back the same way.",
+        "switches": "The path by the white building at the end of Via Neviera; the aqueduct and the old stone houses; the spring; the grassy track below the Colle Bianco; the farm track among olive groves and vineyards; the chapel at Musellaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A3 (relation 9800383), the park path’s line",
+            "url": "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The end of Via Neviera in Bolognano, where Majella park path A3 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path A3 from Bolognano to Musellaro, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path A3 one way: 2.6 km from Bolognano (about 320 m) to Musellaro (about 395 m), grade E. There and back on the same path: 5.2 km with 90 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path A3 da Bolognano a Musellaro",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path A3 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Low and open among fields and olive groves: hot in summer, so walk it early or in spring and autumn","The last stretch into Musellaro is a short road: keep your dog close"],
+      terrainType: "Old mule track and farm track",
+      shadeDescription: "Mostly open among fields, olive groves and vineyards, with short shaded stretches in mixed woods.",
+      terrainDescription: "A short, easy walk between two villages in the low hills of the Orta valley, at the foot of the Majella: an old mule track past ruined stone houses and a spring, patches of mixed woods where turtle doves call in spring, and a grassy track through broom, olive groves and the vineyards Bolognano is known for.",
+      waterDescription: "The park lists Bolognano as the water point; the path passes a spring on the way. Bring water for your dog in summer.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path A3 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the end of Via Neviera in Bolognano: 2.6 km and about 90 m up to Musellaro, then the same way back, about 1 h 30 in all, measured by ORMA. A gentle walk for spring and autumn; broom flowers along the way in May.",
+      sourceLinks: [
+        { label: "Park path A3 da Bolognano a Musellaro (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm" },
+        { label: "Parco Nazionale della Majella: path A3 da Bolognano a Musellaro", url: "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route A3 (relation 9800383), the park path’s line", url: "https://www.openstreetmap.org/relation/9800383" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.216151, lng: 13.960282, label: "The end of Via Neviera in Bolognano, where Majella park path A3 starts" },
+      desc: "Majella park path A3 from Bolognano on an old mule track through mixed woods, olive groves and vineyards to Musellaro: 5.2 km there and back with 90 m of climb, about 1 h 30."
+    },
+    'majella-c2-macchia-metola-majelletta': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “C2 da Macchia Metola a località Maielletta”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Roccamorice and Pretoro (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path C2 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 6.2 km, 760 m up, 2 h 30 one way. Roads: the walk starts at the end of the road to Macchia Metola (the park’s own directions: the turning off the road from Roccamorice to Passo Lanciano) and ends at the Hotel Panorama on the Majelletta. The park says the last stretch runs beside one of the ski runs of the Passo Lanciano – Majelletta ski area. The line is OSM hiking route C2 (relation 9802078), 6.3 km one way, chained with no gaps; the park’s KML track has the same two ends (within 15 m). Figures measured by ORMA (EU-DEM 25 m: 818 m at Macchia Metola to 1,596 m at the Majelletta; DIN 33466): 778 m of climb there and back, under the 810 m cap. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roccamorice (Macchia Metola) – Colle Remacinelle – Majelletta (Majella National Park)",
+      distance: 12.5,
+      elevation: 778,
+      hours: '5.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path C2 runs one way, from Macchia Metola to the Majelletta (6.3 km). ORMA walks it there and back on the same path: 12.5 km with 778 m of climb, about 5 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Macchia Metola, above Roccamorice: on the road from Roccamorice up to Passo Lanciano, turn left for Macchia Metola and park at the end of the road, where the park’s signs for path C2 begin.",
+        "sequence": "An old pastoral track climbs across bare, open grassland, the old sheep pastures of the northern Majella, lined with great cairns of stones cleared from the fields over the centuries and dotted with dry-stone shepherds’ huts. Higher up it crosses wide slopes of ferns and enters the beech woods, past the Fonte Tettone, a spring. Out of the woods near the Colle Remacinelle, it goes on over high meadows beside one of the ski runs of the Majelletta to the Hotel Panorama at about 1,600 m. Come back the same way.",
+        "switches": "C2 signs at the end of the road at Macchia Metola; the old pastoral track past the cairns and stone huts; the fern slopes; the beech woods and the Fonte Tettone; the Colle Remacinelle; the meadows beside the ski run to the Hotel Panorama; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route C2 (relation 9802078), the park path’s line",
+            "url": "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path C2 from Macchia Metola to the Hotel Panorama on the Majelletta, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path C2 one way: 6.3 km from Macchia Metola (about 820 m) to the Hotel Panorama on the Majelletta (about 1,600 m), grade E. There and back on the same path: 12.5 km with 778 m of climb in all, about 5 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path C2 da Macchia Metola a località Maielletta",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path C2 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","A long climb of almost 800 m: open and exposed to sun and wind above the woods, so turn back in mist or storms","The last stretch runs beside a ski run: in the snow season the slopes belong to skiers, so walk it from late spring to autumn"],
+      terrainType: "Old pastoral track and mountain path",
+      shadeDescription: "Open on the pastures at the start and the meadows at the top; shaded in the beech woods in the middle.",
+      terrainDescription: "A long climb up the northern slopes of the Majella through one of the richest areas of dry-stone shepherds’ huts in the park: old sheep pastures with great clearance cairns, fern slopes and beech woods, then high meadows with views over the hills down to the Adriatic, to the Majelletta.",
+      waterDescription: "The park names the Fonte Tettone, a spring in the woods, as the water point on the way. Bring water for your dog for the open climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path C2 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the end of the road at Macchia Metola above Roccamorice: 6.3 km and almost 800 m up to the Majelletta, then the same way back, about 5 h 45 in all, measured by ORMA. A big day: start early and bring plenty of water.",
+      sourceLinks: [
+        { label: "Park path C2 da Macchia Metola a località Maielletta (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm" },
+        { label: "Parco Nazionale della Majella: path C2 da Macchia Metola a località Maielletta", url: "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route C2 (relation 9802078), the park path’s line", url: "https://www.openstreetmap.org/relation/9802078" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.204324, lng: 14.05248, label: "The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts" },
+      desc: "Majella park path C2 from Macchia Metola past the dry-stone shepherds’ huts and through the beech woods to the Majelletta: 12.5 km there and back with 778 m of climb, about 5 h 45."
+    },
+    'majella-o2-rifugio-il-majo-bosco-di-sant-antonio': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Cansano and Pescocostanzo (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path O2 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 3.3 km, 240 m up, 1 h one way, and calls it suitable for everyone. Roads: the walk starts at the Rifugio Il Majo above Cansano and ends at the Valico di Sant’Antonio, where it meets the SP55 (the park: a track beside the SP55 across the meadow before the pass); the walk does not follow the road. The line is OSM hiking route O2 (relation 9814777), 3.3 km one way, chained with no gaps and drawn from the Rifugio Il Majo; the park’s KML track has the same two ends (within 25 m). Figures measured by ORMA (EU-DEM 25 m: 1,129 m at the Rifugio Il Majo to 1,325 m at the pass; DIN 33466). No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cansano (Rifugio Il Majo) – Masseria Colabrese – Valico di Sant’Antonio (Majella National Park)",
+      distance: 6.6,
+      elevation: 218,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path O2 runs one way, from the Rifugio Il Majo to the Valico di Sant’Antonio (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 218 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Il Majo, a mountain hut in the woods above Cansano, in the south of the Majella National Park; there is a drinking trough by the hut. The park’s signs for path O2 start there.",
+        "sequence": "A wide, well-marked forest track heads south along a small stream in the shade of a great beech wood; in a few places the ground is washed out or churned by wild boar, so watch your step. After about half an hour the track gives way to a trail across a long, narrow meadow beside the SP55, with the slopes of Monte Rotella on the right and the Bosco di Sant’Antonio on the left. Past the Masseria Colabrese, where path T4 turns off, the trail reaches the Valico di Sant’Antonio at about 1,330 m. Come back the same way.",
+        "switches": "O2 signs at the Rifugio Il Majo; the forest track along the stream through the beech wood; the long meadow beside the SP55; the Masseria Colabrese and the T4 turning; the Valico di Sant’Antonio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route O2 (relation 9814777), the park path’s line",
+            "url": "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The Rifugio Il Majo above Cansano, where Majella park path O2 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path O2 from the Rifugio Il Majo to the Valico di Sant’Antonio, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path O2 one way: 3.3 km from the Rifugio Il Majo (about 1,130 m) to the Valico di Sant’Antonio (about 1,325 m), grade E. There and back on the same path: 6.6 km with 218 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path O2 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Near the pass the trail runs beside the SP55: keep your dog on a short lead there"],
+      terrainType: "Forest track and meadow trail",
+      shadeDescription: "Shaded in the beech wood for the first half; open across the meadow to the pass.",
+      terrainDescription: "An easy walk the park recommends for everyone: a wide forest track along a stream through a great beech wood above Cansano, where wolves and Marsican bears roam, then a long meadow between Monte Rotella and the Bosco di Sant’Antonio to the Valico di Sant’Antonio.",
+      waterDescription: "The park names two water points: the drinking trough by the Rifugio Il Majo at the start and the Masseria Colabrese near the pass; the track also follows a small stream through the woods.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path O2 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the Rifugio Il Majo above Cansano: 3.3 km and about 200 m up to the Valico di Sant’Antonio, then the same way back, about 2 h 15 in all, measured by ORMA. Shady, with water at both ends: good from summer to late autumn.",
+      sourceLinks: [
+        { label: "Park path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm" },
+        { label: "Parco Nazionale della Majella: path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio", url: "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route O2 (relation 9814777), the park path’s line", url: "https://www.openstreetmap.org/relation/9814777" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.970988, lng: 14.01586, label: "The Rifugio Il Majo above Cansano, where Majella park path O2 starts" },
+      desc: "Majella park path O2 from the Rifugio Il Majo through a great beech wood and across a long meadow to the Valico di Sant’Antonio: 6.6 km there and back with 218 m of climb, about 2 h 15."
     }
   };
 

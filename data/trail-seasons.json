@@ -5697,6 +5697,42 @@
         "highPoint": 397
       }
     },
+    "majella-a3-bolognano-musellaro": {
+      "highPoint": 404,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 404
+      }
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "highPoint": 1595,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1595
+      }
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
+      }
+    },
     "malcesine-faigo-san-michele": {
       "highPoint": 583,
       "recommended": {
@@ -9469,6 +9505,93 @@
         ],
         "likelihood": "likely",
         "highPoint": 1623
+      }
+    },
+    "pnalm-i3-civitella-alfedena-barrea": {
+      "highPoint": 1077,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1077
+      }
+    },
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+      "highPoint": 1270,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1270
+      }
+    },
+    "pnalm-k1-barrea-alfedena": {
+      "highPoint": 1213,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1213
+      }
+    },
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+      "highPoint": 1222,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1222
+      }
+    },
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+      "highPoint": 1322,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1322
+      }
+    },
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": {
+      "highPoint": 1317,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1317
+      }
+    },
+    "pnalm-y8-masseria-parenti-serra-del-campitello": {
+      "highPoint": 1837,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1837
       }
     },
     "pomarolo-savignano": {

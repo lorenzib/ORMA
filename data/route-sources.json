@@ -6817,6 +6817,86 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "pnalm-i3-civitella-alfedena-barrea": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4205",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "I3 Civitella Alfedena – Colle Ciglio – Barrea",
+      "quote": "I3 · Civitella Alfedena - Colle Ciglio-Barrea · Aperto · Partenza: Civitella Alfedena · Arrivo: Barrea · Tempo di percorrenza: 1 ora 40 minuti · Difficoltà: T - Turistico · Lunghezza: 5.248 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4216",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "I4 Civitella Alfedena – Sorgente Iannanghera",
+      "quote": "I4 · Civitella Alfedena - Sorgente Iannanghera · Aperto · Partenza: Civitella Alfedena · Arrivo: Sorgente Iannanghera · Tempo di percorrenza: 1 ora 10 minuti · Difficoltà: T - Turistico · Lunghezza: 2.512 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4268",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "V4 Aschi – Forca di San Sebastiano",
+      "quote": "V4 · Aschi - Forca di San Sebastiano · Aperto · Partenza: Aschi · Arrivo: Forca di San Sebastiano · Tempo di percorrenza: 3 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.239 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4255",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "R1 Villavallelonga – Rifugio Fonte Astuni – Vallone Fossate",
+      "quote": "R1 · Villavallelonga - Rifugio Fonte Astuni - Vallone Fossate · Aperto · Partenza: Villavallelonga · Arrivo: Vallone Fossate · Tempo di percorrenza: 1 ora 50 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.254 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4300",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "V2 Gioia dei Marsi – Torre di Sperone",
+      "quote": "V2 · Gioia dei Marsi - Torre di Sperone · Aperto · Partenza: Gioia dei Marsi · Arrivo: Torre di Sperone · Tempo di percorrenza: 2 ore 50 minuti · Difficoltà: E - Escursionistico · Lunghezza: 3.820 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-k1-barrea-alfedena": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4222",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "K1 Barrea – Alfedena",
+      "quote": "K1 · Barrea - Alfedena · Aperto · Partenza: Barrea · Arrivo: Alfedena · Tempo di percorrenza: 2 ore · Difficoltà: E - Escursionistico · Lunghezza: 4.842 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pnalm-y8-masseria-parenti-serra-del-campitello": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4278",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "Y8 Masseria Parenti – Serra del Campitello",
+      "quote": "Y8 · Masseria Parenti - Serra del Campitello · Aperto · Partenza: Masseria Parenti · Arrivo: Serra del Campitello · Tempo di percorrenza: 3 ore · Difficoltà: E - Escursionistico · Lunghezza: 4.247 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "majella-a3-bolognano-musellaro": {
+      "url": "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "A3 da Bolognano a Musellaro",
+      "quote": "A3 - da Bolognano a Musellaro · Località di inizio: Bolognano · Località di arrivo: Musellaro di Bolognano · Difficoltà escursionistica: E · Dislivello in salita: m. 90 circa · Lunghezza: km. 2,600 circa · Tempo di percorrenza: 0 h. 40’ circa",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "url": "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "C2 da Macchia Metola a località Maielletta",
+      "quote": "C2 - da Macchia Metola a località Maielletta · Località di inizio: Macchia Metola (Roccamorice) · Località di arrivo: Hotel Panorama (Majelletta) · Difficoltà escursionistica: E · Dislivello in salita: m. 760 circa · Lunghezza: km. 6,200 circa · Tempo di percorrenza: 2h.30’ circa · Punto acqua: Fonte “Tettone”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "url": "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio",
+      "quote": "O2 - da Rifugio Il Majo (Cansano) a Bosco di S. Antonio · Località di inizio: Rifugio il Majo (Cansano) · Località di arrivo: Bosco di S. Antonio · Difficoltà escursionistica: E · Dislivello in salita: 240 m. circa · Lunghezza: km. 3,300 circa · Tempo di percorrenza: 1 h. 00’ circa · Punti acqua: fontanile c/o rifugio il Majo - Masseria Colabrese",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

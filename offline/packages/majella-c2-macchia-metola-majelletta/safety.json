@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "majella-c2-macchia-metola-majelletta",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.5,
+    "ascentM": 778,
+    "highestPointM": 1595,
+    "expectedDuration": "5 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 42.204324,
+    "lng": 14.05248,
+    "label": "The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "A long climb of almost 800 m: open and exposed to sun and wind above the woods, so turn back in mist or storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Macchia Metola up Majella park path C2 past the stone huts to the Majelletta": "Da Macchia Metola alla Majelletta tra le capanne in pietra, sentiero C2 del Parco della Majella",
+    "The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts": "La fine della strada a Macchia Metola sopra Roccamorice, dove parte il sentiero C2 del Parco della Majella",
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.": "Nel Parco vivono lupi, orsi marsicani, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "A long climb of almost 800 m: open and exposed to sun and wind above the woods, so turn back in mist or storms.": "Una lunga salita di quasi 800 m: scoperta e esposta a sole e vento sopra il bosco, quindi torna indietro con nebbia o temporali."
+  }
+}

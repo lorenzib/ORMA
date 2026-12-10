@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
+  "distanceKm": 11.7,
+  "ascentM": 576,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1124
+    },
+    {
+      "km": 0.9,
+      "elev": 1083
+    },
+    {
+      "km": 1.8,
+      "elev": 1024
+    },
+    {
+      "km": 2.7,
+      "elev": 1009
+    },
+    {
+      "km": 3.6,
+      "elev": 996
+    },
+    {
+      "km": 4.5,
+      "elev": 1013
+    },
+    {
+      "km": 5.3,
+      "elev": 1179
+    },
+    {
+      "km": 5.8,
+      "elev": 1317
+    },
+    {
+      "km": 6.1,
+      "elev": 1265
+    },
+    {
+      "km": 7,
+      "elev": 1035
+    },
+    {
+      "km": 7.9,
+      "elev": 997
+    },
+    {
+      "km": 8.3,
+      "elev": 993
+    },
+    {
+      "km": 8.8,
+      "elev": 1002
+    },
+    {
+      "km": 9.7,
+      "elev": 1029
+    },
+    {
+      "km": 10.6,
+      "elev": 1058
+    },
+    {
+      "km": 11.4,
+      "elev": 1151
+    },
+    {
+      "km": 11.7,
+      "elev": 1124
+    }
+  ]
+}
