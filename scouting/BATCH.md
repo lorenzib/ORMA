@@ -71,6 +71,8 @@ module.exports = {
     startLabel, guidance: { mode, start, sequence, switches | steps },
     routeNumbers, shapeNote, elevationText,
     photo: { platform: 'commons' | 'mapillary', file | key, local, src?, creator, licence, licenceUrl, date, distance, credit, alt },
+    // or photo: null with photoWanted: 'what photo is missing' (owner, 10 Dec 2026): the walk is built with ORMA's
+    // drawing of its route and climb as its picture (data/trail-illustrations.json), Reviewed until a photo is added
     shade, heat, hazards: [...], exposure?,
     terrainType, shadeDesc, terrainDesc, waterDesc, dogNotes, tips, desc,
     sources: [...], links: [{ label, url }],

@@ -69,6 +69,29 @@ describe('board-batch', () => {
     expect(() => batch.italianDict(broken)).toThrow(/no Italian/);
   });
 
+  test('a walk with no photo is built with its map picture, Reviewed, never Verified (owner, 10 December 2026)', () => {
+    const spec = batch.loadSpec(SPEC);
+    const src = fs.readFileSync(path.join(ROOT, 'board-trails-data.js'), 'utf8');
+    const byId = Object.fromEntries(JSON.parse(src.match(/const imported = (\[.*?\]);\n/s)[1]).map(t => [t.id, t]));
+    const lines = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'board-line-routes.geojson'), 'utf8'));
+    const w = { ...spec.walks[0], photo: null, photoWanted: 'no Commons or Mapillary photo within 30 m' };
+    const record = batch.renderRecord(spec, w, byId[w.id], lines.features.find(x => x.properties.trail_id === w.id));
+    expect(record).toContain("tier: 'route-reviewed'");
+    expect(record).toContain("status: 'in-progress'");
+    expect(record).toMatch(/completed: \[(?![^\]]*'photo')[^\]]*\]/);
+    expect(record).toContain('No photo yet (no Commons or Mapillary photo within 30 m)');
+    const image = batch.imageEntry(spec, w);
+    expect(image.fields).toMatchObject({ heroImage: `images/trails/${w.id}-orma-illustration.jpg`, imageSourceType: 'orma-illustration' });
+    expect(image.fields.imageIcon).toBe(image.fields.heroImage);
+    const dict = batch.italianDict({ ...spec, walks: [w] });
+    expect(dict[image.fields.imageAlt]).toMatch(/^Illustrazione ORMA di /);
+    expect(dict[image.fields.imageCredit]).toMatch(/^Illustrazione ORMA/);
+    const file = path.join(require('os').tmpdir(), `board-batch-nophoto-${process.pid}.js`);
+    fs.writeFileSync(file, `const s = require(${JSON.stringify(SPEC)}); module.exports = { ...s, walks: [{ ...s.walks[0], photo: null }] };`);
+    expect(() => batch.loadSpec(file)).toThrow(/photo: null needs photoWanted/);
+    fs.unlinkSync(file);
+  });
+
   test('one-way walks are drawn there and back with the board figures', () => {
     const spec = batch.loadSpec(SPEC);
     spec.file = SPEC;
