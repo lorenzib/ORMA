@@ -501,6 +501,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "canavese-oa-305312972": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -1996,6 +2001,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2015,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -2944,6 +2959,71 @@
     "piancavallo": {
       "hours": 7.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-803866943": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "piedmont-oa-804380804": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-oa-804474832": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-oa-804474838": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804474855": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804506000": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804949059": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-805363206": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-806631087": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-808939455": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-809202167": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-809848066": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-811967766": {
+      "hours": 2.6,
+      "noSunShare": 0.1,
       "points": 20
     },
     "piedmont-san-mauro-superga": {
@@ -4065,6 +4145,11 @@
       "hours": 7.2,
       "noSunShare": 0,
       "points": 17
+    },
+    "valsusa-rifugio-toesca": {
+      "hours": 1.5,
+      "noSunShare": 0.3,
+      "points": 20
     },
     "valsusa-san-giorio-geat-montebenedetto": {
       "hours": 3.3,

@@ -99217,6 +99217,141 @@
       startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
       desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
     },
+    'oetztal-zwoelferkoepfl-issbruecke': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Parkplatz Issbrücke -> Zwölferköpfl”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (2.1 km, 519 m up and 1 m down, 2:00 h, T2, Media), with no return given: built there and back on the same path (owner rule of 12 November 2026): 4.2 km, 520 m up and down (the published up and down added), about 3 h 20 measured by ORMA (DIN 33466). The board’s own line is already drawn there and back (4.29 km on 7 OSM ways, guide 100% / line 100%, 98% walked twice). Communes: Silz, with the summit on the boundary with Haiming (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM; RIS has no Tyrolean protected-area dog rule. Roads: none; 80 m of gravel service track at the car park, then 4.21 km of path, all mountain_hiking on OSM (T2), and the board grades it T2 with sure-footedness needed: caution line. Board season June to October; top 2,253 m: summer walk. The start is a car park and bus stop on the Kühtai road (L237), which is kept open all year for the Kühtai ski area. The Obere Issalm is not run. Photo: the Gaiskogel and Pockkogel over the larches, taken from the path, Commons, 13 October 2012, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kühtai road – Issbrücke – Obere Issalm – Zwölferköpfl (Ötztal, Oetz side)",
+      distance: 4.3,
+      elevation: 520,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from the Issbrücke to the Zwölferköpfl (2.1 km, 519 m up, 2:00 h), and gives no return. ORMA walks it there and back on the same path: 4.2 km with 520 m up and 520 m down (the published up and down added). The time, about 3 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Issbrücke car park and bus stop on the Kühtai road (L237) above Oetz, where Ötztal Tourismus starts the walk.",
+        "sequence": "Take the path that climbs steeply through the forest, past the old Obere Issalm, which is no longer run, to the junction for the Zwölferköpfl. Here you are already at the upper edge of the forest. Keep right, following the signs, on a steep path up to the summit cross of the Zwölferköpfl, with its view towards Kühtai and over the Inn valley. Come back down the same path.",
+        "switches": "From the Issbrücke car park, up the steep forest path; past the Obere Issalm; the Zwölferköpfl junction at the tree line; right on the steep path to the summit cross; back down the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/19894752",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl (Hermann Hammer on Wikimedia Commons, CC0), 13 October 2012, 5 m from the line.",
+        route: "Official one-way walk of 2.1 km from The Issbrücke car park and bus stop on the Kühtai road, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Issbrücke car park on the Kühtai road, up the signed path through the forest past the Obere Issalm to the Zwölferköpfl junction, right to the summit cross, and back down the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 519 m up and 1 m down, 2:00 h, T2, between 1,731 m and 2,253 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 4.2 km, 520 m up and down; about 3 h 20 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Parkplatz Issbrücke -> Zwölferköpfl” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The whole path is a steep mountain path (T2): sure-footedness needed, keep your dog close, above all on the way down","The summit is exposed and the weather turns fast up here: check the forecast and turn back in good time","Cattle or sheep may graze round the Issalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "A steep mountain path",
+      shadeDescription: "Shaded in the forest below the Obere Issalm; open grass and dwarf shrubs above the tree line to the summit.",
+      terrainDescription: "A short, steep climb from the Kühtai road above Oetz: through the forest past the ruins of the old Obere Issalm to the tree line, then up a steep path to the summit cross of the Zwölferköpfl, with a wide view over Kühtai and the Inn valley.",
+      waterDescription: "There is no hut or fountain on the way: the Obere Issalm is not run. Bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Issbrücke car park on the Kühtai road: about 4.2 km there and back with 520 m of climb, about 3 h 20 by ORMA’s estimate. The bus to Kühtai stops at the Issbrücke. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Parkplatz Issbrücke -> Zwölferköpfl", url: "https://www.outdooractive.com/de/r/19894752" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.2243, lng: 10.978925, label: "The Issbrücke car park and bus stop on the Kühtai road" },
+      desc: "A short, steep summer climb from the Kühtai road above Oetz, past the old Obere Issalm to the summit cross of the Zwölferköpfl and its view over Kühtai and the Inn valley, and back the same way. 4.2 km there and back, about 3 h 20."
+    },
+    'oetztal-sattele-runde-ochsengarten': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Treasure hunt Ochsengarten Sattele Runde”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.6 km, 342 m up and down, 3:15 h, Media (a themed treasure-hunt round with small caches along the way; the walk itself is on mountain paths and tracks, so it counts as a nature walk, owner call of 5 December 2026 on themed family trails). Drawn 6.54 km on 14 OSM ways, guide 100% / line 100%, 1% walked twice. Communes: Haiming for most of the line, Silz on the Feldringer Böden (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM at the points checked; RIS has no Tyrolean protected-area dog rule. Roads: none; track 1.71 km, path 4.83 km. OSM sac_scale: 2.15 km mountain_hiking (T2) on the climb to the Grünwasl cross and across the Feldringer Böden; the board grades the round Media: caution line. Board months May to October; top 2,026 m: summer walk. Cows and horses graze the Feldringer Böden (the board says so): Almschutz line. The inn at Marlstein and the Feldringalm are on the way. Photo: the path through the stone pines on the Feldringer Böden, with cattle on the pasture behind, Mapillary (mapflymb), 5 August 2020, 6 m from the line; cropped at the right edge to leave out a walker.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ochsengarten – Sattele – Marlstein – Feldringalm (Ötztal, Kühtai road)",
+      distance: 6.6,
+      elevation: 342,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Sattele car park by Marlstein, the Grünwasl cross and the Feldringalm, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sattele car park above Ochsengarten, off the Kühtai road (L237), where Ötztal Tourismus starts the round.",
+        "sequence": "Take the Kaiser-Franz-Josef-Weg towards Marlstein: a narrow path at first, then a wider one, past the Brotkastl rock and a bench with a view. At Marlstein, with its inn, playground, goats and sheep, close the gate behind you and take the path towards the Faltegartenköpfl. It climbs more steeply through the forest, which soon opens onto meadows of berries and juniper, up to the Grünwasl cross. Carry on across the wide pastures of the Feldringer Böden, with their small bogs and lakes, then through the stone-pine forest to the Feldringalm. From the alm, go back down to the Sattele on the wide track or on the smaller paths that cut its bends.",
+        "switches": "The Kaiser-Franz-Josef-Weg from the Sattele to Marlstein; the path up through the forest towards the Faltegartenköpfl; the Grünwasl cross; across the Feldringer Böden; through the stone pines to the Feldringalm; back down to the Sattele.",
+        "sources": [
+          {
+            "label": "Ötztal, Treasure hunt Ochsengarten Sattele Runde (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/804275822",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path through the stone pines on the Feldringer Böden, on the walk (mapflymb on Mapillary, CC BY-SA 4.0), 5 August 2020, 6 m from the line.",
+        route: "Official loop of 6.6 km from The Sattele car park above Ochsengarten, as Ötztal Tourismus on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Sattele car park along the Kaiser-Franz-Josef-Weg to Marlstein, up the path towards the Faltegartenköpfl to the Grünwasl cross, across the Feldringer Böden to the Feldringalm, and back down to the Sattele, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.6 km, 342 m up and down, 3:15 h, Media, between 1,684 m and 2,026 m (Ötztal Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 6.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Treasure hunt Ochsengarten Sattele Runde” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path (T2): sure-footedness needed, keep your dog close","Cows and horses graze the Feldringer Böden in summer: keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away","Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies","Goats and sheep are kept at Marlstein: close the gate behind you and keep your dog on a short lead there"],
+      terrainType: "Mountain paths and a forest track",
+      shadeDescription: "Partly shaded in the forest below Marlstein and in the stone-pine forest by the Feldringalm; the Feldringer Böden are open pasture.",
+      terrainDescription: "A round on the high pastures above Ochsengarten: along the old Kaiser-Franz-Josef-Weg to the hamlet of Marlstein, up through the forest to the Grünwasl cross, then across the Feldringer Böden, a plateau of pastures, small bogs and lakes with views over the Inn valley and the Mieminger range, and through the stone pines to the Feldringalm.",
+      waterDescription: "The inn at Marlstein and the Feldringalm serve food and drink when they are open. The lakes are home to newts: bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Sattele car park above Ochsengarten: about 6.6 km with 342 m of climb, about 3 h 15. The bus to Ochsengarten stops in the village. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Treasure hunt Ochsengarten Sattele Runde", url: "https://www.outdooractive.com/de/r/804275822" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
+      desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
     'piedmont-oa-805363206': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Turismo Torino e Provincia on Outdooractive: “Anello sul Sentiero del Basilisco”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
@@ -99226,7 +99361,7 @@
       distance: 10.3,
       elevation: 802,
       hours: '4.58',
-      routeShape: 'loop',
+      routeShape: 'lollipop',
       routeShapeNote: "A loop with a shared stem: up the ridge from Ponte Romano, round the basin by the Capannone and Vallossera alps, and back down the lower part of the ridge path, as the board publishes it (10.3 km, 802 m up, 4:35 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
@@ -99558,13 +99693,13 @@
     'piedmont-oa-804474832': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Turismo Torino e Provincia on Outdooractive: “RORÀ Anello dei Bandì”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Rorà (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; a short stretch of village lane at the start and end. About 1.1 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the same short stretch from the village. Kept by the Comune di Rorà and the Comitato luoghi storici valdesi; clockwise recommended. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // Commune: Rorà (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; a short stretch of village lane at the start and end. The drawn line is a lollipop: its first and last 0.2 km are the same lane, as the board’s own line goes. About 1.1 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the same short stretch from the village. Kept by the Comune di Rorà and the Comitato luoghi storici valdesi; clockwise recommended. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Rorà – the Bandì heights above Gianavella and Tribulèt (Val Pellice)",
       distance: 3.5,
       elevation: 174,
       hours: '1.47',
-      routeShape: 'loop',
+      routeShape: 'lollipop',
       routeShapeNote: "A short loop from Rorà over the Bandì heights, walked clockwise, as the board publishes it (3.5 km, 174 m up, 1:28 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
@@ -99625,13 +99760,13 @@
     'piedmont-oa-804474855': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Turismo Torino e Provincia on Outdooractive: “VILLAR PELLICE Anello Comba - Pertusel”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Villar Pellice (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 2.4 km of quiet hamlet lanes (36%: the road from Cuccuruc to Comba and the board’s return by the road down past Bodeina and Uccioire), the rest mule track and track. About 3.9 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the mule track from the cemetery. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // Commune: Villar Pellice (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 2.4 km of quiet hamlet lanes (36%: the road from Cuccuruc to Comba and the board’s return by the road down past Bodeina and Uccioire), the rest mule track and track. About 3.9 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the mule track from the cemetery. Board months all year. The drawn line is a lollipop: its first and last 0.7 km are the same way, as the board’s own line goes. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Villar Pellice – Courbira – Cougn – Comba – Pertusel (Val Pellice)",
       distance: 6.5,
       elevation: 543,
       hours: '2.83',
-      routeShape: 'loop',
+      routeShape: 'lollipop',
       routeShapeNote: "A loop with a shared stem from Villar Pellice to Pertusel and back by Bodeina and Cougn, as the board publishes it (6.5 km, 543 m up, 2:50 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
@@ -99692,7 +99827,7 @@
     'piedmont-oa-804474838': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Turismo Torino e Provincia on Outdooractive: “PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Prarostino (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 1.2 km of quiet unclassified lane (18%, through Costabella), the rest track and path. OSM: no T2. The drawn line is a clean round. Made by the Servizi Territoriali per disabili adulti C.I.A.O. of Torre Pellice with CAI UGET Valpellice; waymarks with a ladybird. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // Commune: Prarostino (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 1.2 km of quiet unclassified lane (18%, through Costabella), the rest track and path. OSM: no T2. The drawn line is a round with about 0.7 km walked both ways in its middle (km 2.1–2.8 and 4.0–4.8), as the board’s own line goes (walkedTwice). Made by the Servizi Territoriali per disabili adulti C.I.A.O. of Torre Pellice with CAI UGET Valpellice; waymarks with a ladybird. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Colletta – Costabella – Sonagliette (Prarostino, Val Pellice)",
       distance: 6.6,
@@ -99753,19 +99888,23 @@
         { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
+      walkedTwice: [
+        { from: 2.07, to: 2.79, note: "About 0.7 km of the board’s own line walked on the way out, between Costabella and the Sonagliette." },
+        { from: 4.03, to: 4.75, note: "The same 0.7 km walked again on the way back towards the Piani, as the board’s own line goes." }
+      ],
       startPoint: { lat: 44.836078, lng: 7.245359, label: "Località Colletta, Prarostino (Bosco didattico della Lia), the published start" },
       desc: "An easy walk on the wooded hill of Prarostino from the Lia teaching wood to the Sonagliette and back, past an open-air museum of old tools, made with and for adults with disabilities. The board lists 6.6 km and 161 m up."
     },
     'piedmont-oa-804380804': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Turismo Torino e Provincia on Outdooractive: “Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Coazze (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 670 m of village lanes (19%: Via Martoglio and the lanes through Ruffinera), the rest path. OSM: no T2. Lollipop: the board’s own line leaves and returns along the Passeggiata dell’Amore. Board months March to December. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // Commune: Coazze (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 670 m of village lanes (19%: Via Martoglio and the lanes through Ruffinera), the rest path. OSM: no T2. Lollipop: the board’s own line leaves and returns along the Passeggiata dell’Amore. Board months March to December. The drawn line is a lollipop: its first and last 0.4 km are the same lane, as the board’s own line goes. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 98% and 100%.
       area: "Coazze – Borgata Ruffinera – the Faro (Coazze, Val Sangone)",
       distance: 3.5,
       elevation: 118,
       hours: '1.5',
-      routeShape: 'loop',
+      routeShape: 'lollipop',
       routeShapeNote: "A short loop with a shared stem from Coazze up to the Faro and back, as the board publishes it (3.5 km, 118 m up, 1:30 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
@@ -100165,13 +100304,13 @@
     'piedmont-oa-809202167': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
       // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “CONDOVE - L’anello del Truc Castelletto”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Condove (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 500 m of hamlet lanes (4%), about 950 m of dirt road, the rest path. About 970 m of T2 (OSM mountain_hiking), T2 on the board: caution line. The drawn line is a clean loop. Board months March to May and September to November. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // Commune: Condove (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 500 m of hamlet lanes (4%), about 950 m of dirt road, the rest path. About 970 m of T2 (OSM mountain_hiking), T2 on the board: caution line. The drawn line is a lollipop: the first and last 1 km (Mocchie to Bonaudi) are the same path, and about 120 m near the San Francesco shrine junction is walked both ways (walkedTwice), as the board’s own line goes. Board months March to May and September to November. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Mocchie – Bonaudi – Muni – Alpe Comba di Breno – Truc Castelletto – Cordole – Magnotti (Condove, Val di Susa)",
       distance: 11.8,
       elevation: 775,
       hours: '4.75',
-      routeShape: 'loop',
+      routeShape: 'lollipop',
       routeShapeNote: "A loop from Mocchie up to the Truc Castelletto and back by Cordole and Magnotti, as the board publishes it (11.8 km, 775 m up, 4:45 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
@@ -100225,6 +100364,10 @@
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 3.32, to: 3.44, note: "About 120 m of path near the San Francesco shrine junction on the way up." },
+        { from: 9.17, to: 9.29, note: "The same 120 m walked again on the way down, as the board’s own line goes." }
       ],
       startPoint: { lat: 45.136108, lng: 7.291605, label: "The square in front of the church of San Saturnino, Mocchie (Condove), the published start" },
       desc: "A loop above Condove from Mocchie through broadleaf and pine woods to the ruins of Alpe Comba di Breno and the Truc Castelletto viewpoint, with views of the Sacra di San Michele, and back by the hamlets. The board lists 11.8 km and 775 m up."

@@ -507,6 +507,13 @@
       ],
       "highPoint": 506
     },
+    "canavese-oa-305312972": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 778
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "regions": [
         "IT-25-BG-02"
@@ -1817,6 +1824,12 @@
       ],
       "highPoint": 1995
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "regions": [
+        "AT-07-09"
+      ],
+      "highPoint": 2025
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "regions": [
         "AT-07-21"
@@ -1828,6 +1841,13 @@
         "AT-07-22"
       ],
       "highPoint": 1913
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 2209
     },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [
@@ -2784,6 +2804,97 @@
         "IT-36-PN-01"
       ],
       "highPoint": 1358
+    },
+    "piedmont-oa-803866943": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 830
+    },
+    "piedmont-oa-804380804": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 868
+    },
+    "piedmont-oa-804474832": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1134
+    },
+    "piedmont-oa-804474838": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 915
+    },
+    "piedmont-oa-804474855": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1232
+    },
+    "piedmont-oa-804506000": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1840
+    },
+    "piedmont-oa-804949059": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1362
+    },
+    "piedmont-oa-805363206": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1522
+    },
+    "piedmont-oa-806631087": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1619
+    },
+    "piedmont-oa-808939455": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1039
+    },
+    "piedmont-oa-809202167": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1502
+    },
+    "piedmont-oa-809848066": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1963
+    },
+    "piedmont-oa-811967766": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1404
     },
     "piedmont-tino-aime-carboneri-frais": {
       "regions": [
@@ -3985,6 +4096,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 991
+    },
+    "valsusa-rifugio-toesca": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1696
     },
     "valsusa-san-giorio-geat-montebenedetto": {
       "regions": [

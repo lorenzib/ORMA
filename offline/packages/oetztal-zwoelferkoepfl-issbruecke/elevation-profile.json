@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-zwoelferkoepfl-issbruecke",
+  "distanceKm": 4.3,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1730
+    },
+    {
+      "km": 0.3,
+      "elev": 1827
+    },
+    {
+      "km": 0.7,
+      "elev": 1905
+    },
+    {
+      "km": 1,
+      "elev": 1930
+    },
+    {
+      "km": 1.3,
+      "elev": 1980
+    },
+    {
+      "km": 1.6,
+      "elev": 2022
+    },
+    {
+      "km": 2,
+      "elev": 2174
+    },
+    {
+      "km": 2.1,
+      "elev": 2209
+    },
+    {
+      "km": 2.2,
+      "elev": 2209
+    },
+    {
+      "km": 2.6,
+      "elev": 2082
+    },
+    {
+      "km": 2.9,
+      "elev": 2008
+    },
+    {
+      "km": 3.2,
+      "elev": 1926
+    },
+    {
+      "km": 3.6,
+      "elev": 1931
+    },
+    {
+      "km": 3.9,
+      "elev": 1827
+    },
+    {
+      "km": 4.2,
+      "elev": 1735
+    },
+    {
+      "km": 4.3,
+      "elev": 1730
+    }
+  ]
+}

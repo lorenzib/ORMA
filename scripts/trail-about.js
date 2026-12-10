@@ -68,6 +68,18 @@ function validate(data, ids){
   ]);
 }
 
+// Where each row is shown (owner's Your dog layout A, 10 Dec 2026: each fact
+// in one place). Dog facts go to "Important for your dog", snow and ice to
+// "When to go"; huts, lifts, peaks, ground and steepness stay in About, by
+// the route.
+const DOG_ICONS = new Set(['dog', 'lead', 'dog-rules', 'livestock', 'drops', 'water', 'shade', 'heat', 'wildlife', 'paws', 'swim', 'plants']);
+const WHEN_ICONS = new Set(['snow']);
+function rowPlace(row){
+  if(DOG_ICONS.has(row.icon)) return 'dog';
+  if(WHEN_ICONS.has(row.icon)) return 'when';
+  return 'about';
+}
+
 function applyTrailAbout(trails, data){
   const entries = (data && data.trails) || {};
   const problems = validate(data);
@@ -76,7 +88,11 @@ function applyTrailAbout(trails, data){
     const entry = entries[trail.id];
     if(!entry) return trail;
     const next = { ...trail };
-    if(entry.summary || entry.rows) next.about = { summary:entry.summary || '', rows:(entry.rows || []).map(row => ({ ...row })) };
+    if(entry.summary || entry.rows){
+      const rows = (entry.rows || []).map(row => ({ ...row }));
+      const placed = place => rows.filter(row => rowPlace(row) === place);
+      next.about = { summary:entry.summary || '', rows:placed('about'), dog:placed('dog'), when:placed('when') };
+    }
     if(entry.start) next.startDetails = { place:entry.start.place, lines:(entry.start.lines || []).map(line => ({ ...line })) };
     if(entry.signs) next.signs = { ...entry.signs };
     if(entry.steps) next.walkSteps = entry.steps.map(step => ({ text:step }));
@@ -94,4 +110,4 @@ function sentencesOf(entry){
   ].filter(Boolean);
 }
 
-module.exports = { sentencesOf, DATA_FILE, ROW_ICONS, SIGN_KINDS, MAX_ROWS, validate, applyTrailAbout };
+module.exports = { rowPlace, DOG_ICONS, WHEN_ICONS, sentencesOf, DATA_FILE, ROW_ICONS, SIGN_KINDS, MAX_ROWS, validate, applyTrailAbout };

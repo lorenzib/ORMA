@@ -627,7 +627,10 @@ async function auditOperationalContract(root=path.resolve(__dirname,'../..'),opt
   add('a-photograph-says-under-what-terms',
     staging.includes("if(!String(trail.imageLicence||'').trim()||!String(trail.imageCreator||'').trim())return null;")
     &&staging.includes("const NOT_A_PHOTOGRAPH=Object.freeze(['ai-illustration','orma-illustration']);")
-    &&staging.includes("if(NOT_A_PHOTOGRAPH.includes(String(trail.imageSourceType||'')))return null;")
+    // A walk's ORMA route map (owner, 10 Dec 2026) is not a photograph either.
+    &&staging.includes("const NO_PHOTOGRAPH=Object.freeze([...NOT_A_PHOTOGRAPH,'orma-route-map']);")
+    &&staging.includes("if(NO_PHOTOGRAPH.includes(String(trail.imageSourceType||'')))return null;")
+    &&photoAudit.includes("return 'route-map';")
     // And the question can be asked again without stumbling on it.
     &&photoAudit.includes('function standingOf(trail)')
     &&photoAudit.includes("return 'terms-not-established';")
