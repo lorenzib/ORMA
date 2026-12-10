@@ -3611,7 +3611,6 @@ ${points}
     'campiglio-valina-d-amola-rifugio-segantini-cornisello': "Valina d’Amola – Segantini – Cornisello",
     'campiglio-vallesinella-malga-brenta-bassa': "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa",
     'campodenno-dercolo-castel-belasi': "The castle road from Dercolo to Castel Belasi",
-    'canavese-oa-305312972': "The Brosso mines along the Assa",
     'cavallina-santa-maria-del-misma-cenate-sopra': "Santa Maria del Misma from Sant’Ambrogio",
     'cembra-castello-segonzano': "Il Castello di Segonzano e il canyon del Prà",
     'cembra-coast-to-coast': "Val di Cembra coast to coast",
@@ -4075,15 +4074,6 @@ ${points}
     'peio-fontanino-malga-palu': "Malga Palù from the Fontanino di Celentino",
     'pfyn-finges-huegelweg': "Hills of the Bois de Finges",
     'piancavallo': "Piancavallo Malghe Loop",
-    'piedmont-oa-803866943': "Monte Muretto from San Defendente",
-    'piedmont-oa-804380804': "The Path of Love and the Pirandello Path, Coazze",
-    'piedmont-oa-804474832': "The Bandì loop above Rorà",
-    'piedmont-oa-804474838': "From the Piani to the Sonagliette, Prarostino",
-    'piedmont-oa-804474855': "The Comba – Pertusel loop above Villar Pellice",
-    'piedmont-oa-804506000': "Punta Arbella from Campidaglio",
-    'piedmont-oa-804949059': "Colle and Punta Lunelle on the Frassati path from Traves",
-    'piedmont-oa-805363206': "The Basilisk Path loop above Cintano",
-    'piedmont-oa-808939455': "San Bernardo and Rocche Finestre loop from Lusernetta",
     'piedmont-san-mauro-superga': "San Mauro Torinese to the Basilica di Superga",
     'piedmont-tino-aime-carboneri-frais': "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
     'piedmont-tino-aime-gravere-losa': "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
@@ -19565,11 +19555,21 @@ function addAlongTheWayMarks(map, t, beforeId){
   map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
     paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
   const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  const lngs = t.path.map(q => q[1]);
+  const midLng = (Math.min(...lngs) + Math.max(...lngs)) / 2;
+  const placed = [];
   marks.points.forEach(p => {
     const el = document.createElement('div');
     el.className = 'along-mark along-mark--' + p.kind;
     el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
-    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+    // A mark in the east half of the walk puts its label to the left, so it
+    // stays on the map rather than running off the right edge (10 Dec 2026).
+    // Two marks close together point their labels opposite ways.
+    const near = placed.find(q => Math.hypot((q.at[0] - p.at[0]) * 111, (q.at[1] - p.at[1]) * 111 * Math.cos(p.at[0] * Math.PI / 180)) < 0.6);
+    const flip = near ? !near.flip : p.at[1] > midLng;
+    placed.push({ at:p.at, flip });
+    if(flip) el.classList.add('along-mark--flip');
+    new maplibregl.Marker({ element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
   showStretch = ranges => {
     const pieces = along.pieces(t, ranges);

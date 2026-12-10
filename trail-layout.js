@@ -139,7 +139,7 @@
     // Owner's option B (10 Dec 2026): the walk in short and what matters
     // for the dog first; the ground in detail second.
     ['dog', 'page.trail.tab.overview', 'Overview'],
-    ['route', 'page.trail.tab.routeDetails', 'Route details'],
+    ['route', 'page.trail.tab.routeDetails', 'Route details', 'page.trail.tab.route', 'Route'],
     ['when', 'page.trail.tab.when', 'When'],
     ['rev', 'page.trail.tab.reviews', 'Reviews']
   ];
@@ -160,8 +160,24 @@
     b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
     b.tabIndex = i === 0 ? 0 : -1;
     b.dataset.tab = tab[0];
-    b.setAttribute('data-i18n', tab[1]);
-    b.textContent = tr(tab[1], tab[2]);
+    if (tab[3]) {
+      // A short label on phones, where "Route details" would wrap (10 Dec 2026).
+      var full = document.createElement('span');
+      full.className = 'tl-tab-full';
+      full.setAttribute('data-i18n', tab[1]);
+      full.textContent = tr(tab[1], tab[2]);
+      var short = document.createElement('span');
+      short.className = 'tl-tab-short';
+      short.setAttribute('aria-hidden', 'true');
+      short.setAttribute('data-i18n', tab[3]);
+      short.textContent = tr(tab[3], tab[4]);
+      b.setAttribute('aria-label', full.textContent);
+      b.appendChild(full);
+      b.appendChild(short);
+    } else {
+      b.setAttribute('data-i18n', tab[1]);
+      b.textContent = tr(tab[1], tab[2]);
+    }
     bar.appendChild(b);
     var p = document.createElement('div');
     p.id = 'tlPanel-' + tab[0];
