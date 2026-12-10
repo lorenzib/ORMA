@@ -4310,6 +4310,16 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     }
   }
 }

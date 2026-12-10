@@ -2653,6 +2653,11 @@ So scouting keeps a share for winter:
 - **The quota never relaxes a rule.** A winter walk passes every check a
   summer walk does; the quota decides which pool is screened next, not what
   passes.
+- **The quota holds no walk (owner, 10 December 2026).** To reach 3,000 walks
+  by the end of December the owner chose "Winter only quota": the share counts
+  from November to March only, and a good summer walk is built and merged now,
+  showing as out of season in winter. The report still runs and is quoted in
+  batch reports.
 
 ## Definition of done for future iterations
 
