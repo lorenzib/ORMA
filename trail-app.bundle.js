@@ -9086,6 +9086,111 @@ function effectiveOverrides(profile, adjustOverride){
     ['Wallgau', 47.5215, 11.2819, 'Alpenwelt Karwendel', 'bavaria', 'garmisch-partenkirchen'],
     ['Aschau im Chiemgau', 47.7765, 12.3234, 'Priental – Aschau', 'bavaria', 'rosenheim'],
     ['Sachrang (Aschau im Chiemgau)', 47.6911, 12.2631, 'Priental – Aschau', 'bavaria', 'rosenheim'],
+
+    // ---- Apennines (central Italy) ----
+    // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
+    // the Apennine national parks (Sibillini, Gran Sasso–Laga, Majella, Abruzzo Lazio e Molise,
+    // Tosco-Emiliano, Foreste Casentinesi) plus Monte Amiata and Monte Cucco. Village centres are
+    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are the tuscany region's.
+    ['Norcia', 42.7924, 13.0929, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
+    ['Castelluccio', 42.8288, 13.2077, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
+    ['Preci', 42.8792, 13.0387, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
+    ['Visso', 42.9312, 13.0874, 'Monti Sibillini – Visso', 'apennines', 'macerata'],
+    ['Ussita', 42.9438, 13.1379, 'Monti Sibillini – Visso', 'apennines', 'macerata'],
+    ['Frontignano (Ussita)', 42.9192, 13.1553, 'Monti Sibillini – Visso', 'apennines', 'macerata'],
+    ['Fiastra', 43.0361, 13.1555, 'Monti Sibillini – Visso', 'apennines', 'macerata'],
+    ['Bolognola', 42.9934, 13.2278, 'Monti Sibillini – Visso', 'apennines', 'macerata'],
+    ['Sarnano', 43.0354, 13.2983, 'Monti Sibillini – Amandola', 'apennines', 'macerata'],
+    ['Amandola', 42.9800, 13.3561, 'Monti Sibillini – Amandola', 'apennines', 'fermo'],
+    ['Montefortino', 42.9431, 13.3448, 'Monti Sibillini – Amandola', 'apennines', 'fermo'],
+    ['Montemonaco', 42.8992, 13.3269, 'Monti Sibillini – Amandola', 'apennines', 'ascoli-piceno'],
+    ['Foce (Montemonaco)', 42.8761, 13.2700, 'Monti Sibillini – Amandola', 'apennines', 'ascoli-piceno'],
+    ['Arquata del Tronto', 42.7724, 13.2966, 'Monti Sibillini – Arquata', 'apennines', 'ascoli-piceno'],
+    ['Pretare (Arquata del Tronto)', 42.7976, 13.3009, 'Monti Sibillini – Arquata', 'apennines', 'ascoli-piceno'],
+    ['Assergi', 42.4153, 13.5072, 'Gran Sasso – Assergi', 'apennines', 'l-aquila'],
+    ['Fonte Cerreto', 42.4260, 13.5291, 'Gran Sasso – Assergi', 'apennines', 'l-aquila'],
+    ['Campo Imperatore', 42.4430, 13.5587, 'Campo Imperatore', 'apennines', 'l-aquila'],
+    ['Castel del Monte', 42.3650, 13.7266, 'Campo Imperatore', 'apennines', 'l-aquila'],
+    ['Santo Stefano di Sessanio', 42.3439, 13.6442, 'Campo Imperatore', 'apennines', 'l-aquila'],
+    ['Calascio', 42.3260, 13.6974, 'Campo Imperatore', 'apennines', 'l-aquila'],
+    ['Pietracamela', 42.5235, 13.5554, 'Gran Sasso – Prati di Tivo', 'apennines', 'teramo'],
+    ['Prati di Tivo', 42.4998, 13.5596, 'Gran Sasso – Prati di Tivo', 'apennines', 'teramo'],
+    ['Fano Adriano', 42.5521, 13.5380, 'Gran Sasso – Prati di Tivo', 'apennines', 'teramo'],
+    ['Isola del Gran Sasso', 42.5028, 13.6620, 'Gran Sasso – Isola', 'apennines', 'teramo'],
+    ['Castelli', 42.4879, 13.7117, 'Gran Sasso – Isola', 'apennines', 'teramo'],
+    ['Farindola', 42.4411, 13.8234, 'Gran Sasso – Farindola', 'apennines', 'pescara'],
+    ['Rigopiano (Farindola)', 42.4306, 13.7818, 'Gran Sasso – Farindola', 'apennines', 'pescara'],
+    ['Amatrice', 42.6292, 13.2892, 'Monti della Laga', 'apennines', 'rieti'],
+    ['Campotosto', 42.5588, 13.3680, 'Monti della Laga', 'apennines', 'l-aquila'],
+    ['Cesacastina (Crognaleto)', 42.5900, 13.4477, 'Monti della Laga', 'apennines', 'teramo'],
+    ['Cortino', 42.6224, 13.5088, 'Monti della Laga', 'apennines', 'teramo'],
+    ['Ceppo (Rocca Santa Maria)', 42.6716, 13.4652, 'Monti della Laga', 'apennines', 'teramo'],
+    ['Valle Castellana', 42.7364, 13.4969, 'Monti della Laga', 'apennines', 'teramo'],
+    ['Caramanico Terme', 42.1564, 14.0032, 'Majella – Caramanico', 'apennines', 'pescara'],
+    ['Sant\'Eufemia a Maiella', 42.1261, 14.0265, 'Majella – Caramanico', 'apennines', 'pescara'],
+    ['Roccamorice', 42.2135, 14.0246, 'Majella – Caramanico', 'apennines', 'pescara'],
+    ['Pretoro', 42.2172, 14.1416, 'Majella – Guardiagrele', 'apennines', 'chieti'],
+    ['Passo Lanciano', 42.1890, 14.1039, 'Majella – Guardiagrele', 'apennines', 'chieti'],
+    ['Guardiagrele', 42.1955, 14.2197, 'Majella – Guardiagrele', 'apennines', 'chieti'],
+    ['Fara San Martino', 42.0899, 14.2053, 'Majella – Fara San Martino', 'apennines', 'chieti'],
+    ['Lama dei Peligni', 42.0418, 14.1867, 'Majella – Fara San Martino', 'apennines', 'chieti'],
+    ['Palena', 41.9834, 14.1379, 'Majella – Fara San Martino', 'apennines', 'chieti'],
+    ['Campo di Giove', 42.0101, 14.0394, 'Majella – Morrone', 'apennines', 'l-aquila'],
+    ['Pacentro', 42.0500, 13.9911, 'Majella – Morrone', 'apennines', 'l-aquila'],
+    ['Pescocostanzo', 41.8863, 14.0656, 'Altopiani Maggiori d\'Abruzzo', 'apennines', 'l-aquila'],
+    ['Rivisondoli', 41.8709, 14.0674, 'Altopiani Maggiori d\'Abruzzo', 'apennines', 'l-aquila'],
+    ['Roccaraso', 41.8503, 14.0783, 'Altopiani Maggiori d\'Abruzzo', 'apennines', 'l-aquila'],
+    ['Pescasseroli', 41.8084, 13.7893, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Opi', 41.7809, 13.8295, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Villetta Barrea', 41.7758, 13.9385, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Civitella Alfedena', 41.7653, 13.9427, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Barrea', 41.7585, 13.9907, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Alfedena', 41.7339, 14.0344, 'Alto Sangro', 'apennines', 'l-aquila'],
+    ['Scanno', 41.9039, 13.8802, 'Scanno – Valle del Sagittario', 'apennines', 'l-aquila'],
+    ['Villavallelonga', 41.8675, 13.6245, 'Marsica', 'apennines', 'l-aquila'],
+    ['Bisegna', 41.9211, 13.7576, 'Marsica', 'apennines', 'l-aquila'],
+    ['Pizzone', 41.6669, 14.0356, 'Mainarde', 'apennines', 'isernia'],
+    ['Picinisco', 41.6463, 13.8678, 'Val di Comino', 'apennines', 'frosinone'],
+    ['Settefrati', 41.6696, 13.8500, 'Val di Comino', 'apennines', 'frosinone'],
+    ['San Donato Val di Comino', 41.7089, 13.8126, 'Val di Comino', 'apennines', 'frosinone'],
+    ['Campoli Appennino', 41.7379, 13.6785, 'Val di Comino', 'apennines', 'frosinone'],
+    ['Cerreto Laghi', 44.2979, 10.2439, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
+    ['Ligonchio', 44.3163, 10.3414, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
+    ['Civago', 44.2537, 10.4753, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
+    ['Febbio', 44.3060, 10.4332, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
+    ['Succiso', 44.3697, 10.1965, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
+    ['Lagdei', 44.4120, 10.0095, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Pievepelago', 44.2048, 10.6166, 'Appennino Modenese', 'apennines', 'modena'],
+    ['Fiumalbo', 44.1800, 10.6477, 'Appennino Modenese', 'apennines', 'modena'],
+    ['Lago Santo Modenese', 44.1372, 10.5843, 'Appennino Modenese', 'apennines', 'modena'],
+    ['Sestola', 44.2305, 10.7714, 'Appennino Modenese', 'apennines', 'modena'],
+    ['Fanano', 44.2077, 10.7938, 'Appennino Modenese', 'apennines', 'modena'],
+    ['Abetone', 44.1445, 10.6645, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['Cutigliano', 44.1001, 10.7557, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['Sassalbo', 44.2883, 10.1970, 'Lunigiana – Passo del Cerreto', 'apennines', 'massa-carrara'],
+    ['Camaldoli', 43.7940, 11.8204, 'Casentino', 'apennines', 'arezzo'],
+    ['Badia Prataglia', 43.7948, 11.8774, 'Casentino', 'apennines', 'arezzo'],
+    ['Stia', 43.8015, 11.7067, 'Casentino', 'apennines', 'arezzo'],
+    ['Chiusi della Verna', 43.6950, 11.9386, 'Casentino', 'apennines', 'arezzo'],
+    ['Castagno d\'Andrea', 43.8969, 11.6588, 'Mugello – Falterona', 'apennines', 'firenze'],
+    ['Campigna', 43.8721, 11.7462, 'Alto Bidente', 'apennines', 'forli-cesena'],
+    ['Corniolo', 43.9077, 11.7942, 'Alto Bidente', 'apennines', 'forli-cesena'],
+    ['Ridracoli', 43.8854, 11.8347, 'Alto Bidente', 'apennines', 'forli-cesena'],
+    ['Bagno di Romagna', 43.8352, 11.9596, 'Alto Savio', 'apennines', 'forli-cesena'],
+    ['San Benedetto in Alpe', 43.9836, 11.6866, 'Acquacheta', 'apennines', 'forli-cesena'],
+    ['Abbadia San Salvatore', 42.8810, 11.6724, 'Monte Amiata', 'apennines', 'siena'],
+    ['Piancastagnaio', 42.8494, 11.6919, 'Monte Amiata', 'apennines', 'siena'],
+    ['Arcidosso', 42.8715, 11.5388, 'Monte Amiata', 'apennines', 'grosseto'],
+    ['Castel del Piano', 42.8932, 11.5384, 'Monte Amiata', 'apennines', 'grosseto'],
+    ['Santa Fiora', 42.8316, 11.5859, 'Monte Amiata', 'apennines', 'grosseto'],
+    ['Seggiano', 42.9288, 11.5582, 'Monte Amiata', 'apennines', 'grosseto'],
+    ['Costacciaro', 43.3604, 12.7124, 'Monte Cucco', 'apennines', 'perugia'],
+    ['Sigillo', 43.3313, 12.7423, 'Monte Cucco', 'apennines', 'perugia'],
+    ['Scheggia', 43.4039, 12.6661, 'Monte Cucco', 'apennines', 'perugia'],
+    ['Pian delle Macinare', 43.3762, 12.7393, 'Monte Cucco', 'apennines', 'perugia'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -9420,6 +9525,7 @@ function effectiveOverrides(profile, adjustOverride){
     liguria: { label: 'Liguria', country: 'Italy', countryCode: 'IT' },
     tyrol: { label: 'Austrian Alps', country: 'Austria', countryCode: 'AT' },
     bavaria: { label: 'Bavarian Alps', country: 'Germany', countryCode: 'DE' },
+    apennines: { label: 'Apennines', country: 'Italy', countryCode: 'IT' },
     switzerland: { label: 'Switzerland', country: 'Switzerland', countryCode: 'CH' }
   };
 
@@ -18231,6 +18337,189 @@ function initTrailReports(map, trail){
 })(typeof window !== 'undefined' ? window : globalThis);
 ;
 
+// ---- trail-along-the-way.js ----
+(function (global) {
+  'use strict';
+
+  // "For your dog, along the way" (owner's Overview option B, 10 Dec 2026):
+  // the dog lines in walking order, each tricky stretch with its km, and the
+  // same stretches marked on the trail map. Shared by the trail page
+  // (trail-blueprint.js, trail.js) and the static page generator.
+  //
+  // What has a place on the line:
+  //  - the steepest stretch, from the elevation profile, when it is 15% or more;
+  //  - streets and lanes, from trail.roadStretches (scripts/road-stretches.js);
+  //  - the high point, a map mark only.
+  // A written line with no place keeps its words and gets no km.
+
+  function phrase(text, vars) {
+    const i18n = typeof window !== 'undefined' && window.DoloPawsI18n;
+    if (i18n && typeof i18n.phrase === 'function') return i18n.phrase(text, vars);
+    return vars ? String(text).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)) : text;
+  }
+
+  const STEEP_PCT = 15;
+  // A computed lanes line only when the card says nothing about roads and
+  // there is at least this much of them.
+  const LANES_MIN_KM = 0.5;
+  const RULE_ICONS = ['lead', 'dog-rules'];
+  const ROAD_WORDS = /\b(roads?|streets?|lanes?|traffic|asphalt|tarmac|cars?)\b/i;
+
+  const RAD = Math.PI / 180;
+  function lineKm(path) {
+    const out = [0];
+    for (let i = 1; i < path.length; i++) {
+      const a = path[i - 1], b = path[i];
+      const dLat = (b[0] - a[0]) * RAD, dLng = (b[1] - a[1]) * RAD;
+      const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.sin(dLng / 2) ** 2;
+      out.push(out[i - 1] + 12742 * Math.asin(Math.min(1, Math.sqrt(h))));
+    }
+    return out;
+  }
+  const cleanPath = t => (Array.isArray(t && t.path) ? t.path.filter(p => Array.isArray(p) && isFinite(p[0]) && isFinite(p[1])) : []);
+  const profileOf = t => (Array.isArray(t && t.elevationProfile) ? t.elevationProfile.filter(p => p && isFinite(p.km) && isFinite(p.elev)) : []);
+
+  // The walk's own km (what the page says the distance is) for a km measured
+  // along the drawn line, and back.
+  function scales(t) {
+    const path = cleanPath(t);
+    const along = path.length > 1 ? lineKm(path) : [0];
+    const line = along[along.length - 1] || 0;
+    const prof = profileOf(t);
+    const walk = Number(t && t.distance) || (prof.length ? prof[prof.length - 1].km : 0) || line;
+    return { path, along, line, walk, toWalk: km => (line ? km * walk / line : km), toLine: km => (walk ? km * line / walk : km) };
+  }
+
+  function steepest(t) {
+    const prof = profileOf(t);
+    let best = null;
+    for (let i = 1; i < prof.length; i++) {
+      const run = prof[i].km - prof[i - 1].km;
+      if (run < 0.1) continue;
+      const grade = (prof[i].elev - prof[i - 1].elev) / (run * 10);
+      if (!best || Math.abs(grade) > Math.abs(best.grade)) best = { from: prof[i - 1].km, to: prof[i].km, grade };
+    }
+    return best && Math.abs(best.grade) >= STEEP_PCT ? { from: best.from, to: best.to, pct: Math.round(Math.abs(best.grade)), up: best.grade > 0 } : null;
+  }
+
+  function highPoint(t) {
+    const prof = profileOf(t);
+    if (prof.length < 3) return null;
+    const top = prof.reduce((a, b) => (b.elev > a.elev ? b : a));
+    const total = prof[prof.length - 1].km;
+    return top.km > 0.2 && total - top.km > 0.2 ? { km: top.km, elev: Math.round(top.elev) } : null;
+  }
+
+  // Streets and lanes in the walk's own km.
+  function roads(t) {
+    const s = scales(t);
+    return (Array.isArray(t && t.roadStretches) ? t.roadStretches : [])
+      .filter(r => r && isFinite(r.from) && isFinite(r.to) && r.to > r.from)
+      .map(r => ({ from: s.toWalk(r.from), to: s.toWalk(r.to) }));
+  }
+
+  const round1 = n => Math.round(n * 10) / 10;
+  function kmWords(ranges, num) {
+    const f = num || (n => String(round1(n)));
+    return ranges.slice(0, 3).map(r => (round1(r.from) === round1(r.to) ? f(round1(r.from)) : `${f(round1(r.from))}–${f(round1(r.to))}`)).join(', ');
+  }
+
+  // The Overview list: rule first, then what has a place in walking order,
+  // then what to act on anywhere, then notes. `dogRows` are the About card's
+  // dog rows ({ icon, title, text, care }).
+  // `opts.words` translates a written line, `opts.num` writes a number and
+  // `opts.phrase` fixed wording (the static page passes its own).
+  function lines(t, dogRows, opts) {
+    const o = opts || {};
+    const say = o.words || (s => s);
+    const f = o.num || (n => n);
+    const tx = o.phrase || phrase;
+    const rows = (dogRows || []).map((row, i) => ({ icon: row.icon, title: say(row.title), text: say(row.text), care: !!row.care, i, written: true }));
+    const roadRanges = roads(t);
+    const roadKm = roadRanges.reduce((sum, r) => sum + r.to - r.from, 0);
+    const roadRow = rows.find(r => !RULE_ICONS.includes(r.icon) && ROAD_WORDS.test(`${(dogRows[r.i] || {}).title} ${(dogRows[r.i] || {}).text}`));
+    if (roadRow && roadRanges.length) roadRow.ranges = roadRanges;
+    const steep = steepest(t);
+    if (steep) {
+      rows.push({
+        icon: 'steepness', care: true, kind: 'steep',
+        title: tx('Steep stretch'),
+        text: steep.up ? tx('Climbing about {pct}% at its steepest.', { pct: steep.pct }) : tx('Going down about {pct}% at its steepest.', { pct: steep.pct }),
+        ranges: [{ from: steep.from, to: steep.to }], i: 1000,
+      });
+    }
+    if (!roadRow && roadKm >= LANES_MIN_KM) {
+      rows.push({
+        icon: 'dog', care: true, kind: 'road',
+        title: tx('Lanes and streets'),
+        text: tx('About {km} km where cars may pass: keep your dog close.', { km: f(round1(roadKm)) }),
+        ranges: roadRanges, i: 1001,
+      });
+    }
+    const rank = r => (RULE_ICONS.includes(r.icon) ? 0 : r.ranges ? 1 : r.care ? 2 : 3);
+    return rows.sort((a, b) => rank(a) - rank(b) || (a.ranges && b.ranges ? a.ranges[0].from - b.ranges[0].from : 0) || a.i - b.i)
+      .map(r => (r.ranges && !r.kind ? { ...r, kind: 'road' } : r));
+  }
+
+  // Line pieces ([lat, lng] lists) for walk-km ranges, for the map.
+  function pieces(t, ranges) {
+    const s = scales(t);
+    if (s.path.length < 2) return [];
+    return ranges.map(r => {
+      const a = s.toLine(r.from), b = s.toLine(r.to);
+      const out = [];
+      for (let i = 0; i < s.path.length; i++) if (s.along[i] >= a && s.along[i] <= b) out.push(s.path[i]);
+      if (out.length < 2) {
+        const near = km => s.path[s.along.findIndex(v => v >= km)] || s.path[s.path.length - 1];
+        return [near(a), near(b)];
+      }
+      return out;
+    }).filter(p => p.length > 1);
+  }
+  function pointAt(t, km) {
+    const s = scales(t);
+    if (!s.path.length) return null;
+    const want = s.toLine(km);
+    const i = s.along.findIndex(v => v >= want);
+    return s.path[i < 0 ? s.path.length - 1 : i];
+  }
+
+  // Everything the map marks: lines to draw and labelled points.
+  function marks(t, num) {
+    const tx = phrase;
+    const f = num || (n => String(n));
+    const out = { steep: [], roads: [], points: [] };
+    const steep = steepest(t);
+    if (steep) {
+      out.steep = pieces(t, [steep]);
+      const mid = pointAt(t, (steep.from + steep.to) / 2);
+      if (mid) out.points.push({ kind: 'steep', at: mid, label: tx('Steepest stretch · {pct}%', { pct: steep.pct }) });
+    }
+    const roadRanges = roads(t);
+    out.roads = pieces(t, roadRanges);
+    if (roadRanges.length) {
+      const longest = roadRanges.reduce((a, b) => (b.to - b.from > a.to - a.from ? b : a));
+      if (longest.to - longest.from >= 0.3) {
+        const mid = pointAt(t, (longest.from + longest.to) / 2);
+        if (mid) out.points.push({ kind: 'road', at: mid, label: tx('Lanes and streets') });
+      }
+    }
+    // A high point at the top of the steep stretch would sit on its label:
+    // the steep stretch says enough there.
+    const top = highPoint(t);
+    if (top && !(steep && top.km >= steep.from - 0.3 && top.km <= steep.to + 0.6)) {
+      const at = pointAt(t, top.km);
+      if (at) out.points.push({ kind: 'top', at, label: tx('Highest point · {m} m', { m: f(top.elev) }) });
+    }
+    return out;
+  }
+
+  const api = { STEEP_PCT, LANES_MIN_KM, steepest, highPoint, roads, lines, kmWords, pieces, pointAt, marks };
+  global.ORMAAlongTheWay = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+;
+
 // ---- trail.js ----
 // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
 function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
@@ -19232,6 +19521,62 @@ function setupElevationProfile(map, t){
     if(bestDist < 80) highlightAtKm(bestKm); // only react when hovering near the actual route
   });
 }
+
+// Owner's Overview option B (10 Dec 2026): where the walk gets tricky for a
+// dog, on the map as on the home page's "How a walk fits your dog" map: the
+// steepest stretch, the lanes and streets, the high point
+// (trail-along-the-way.js). A km on an Overview line shows its stretch here.
+let pendingStretch = null;
+let showStretch = null;
+function addAlongTheWayMarks(map, t, beforeId){
+  const along = window.ORMAAlongTheWay;
+  if(!along || !Array.isArray(t.path) || t.path.length < 2) return;
+  const marks = along.marks(t, num);
+  const lines = (pieces) => ({ type:'FeatureCollection', features:pieces.map(p => ({ type:'Feature', properties:{}, geometry:{ type:'LineString', coordinates:p.map(([lat, lng]) => [lng, lat]) } })) });
+  const before = map.getLayer(beforeId) ? beforeId : undefined;
+  map.addSource('along-roads', { type:'geojson', data:lines(marks.roads) });
+  map.addLayer({ id:'along-roads-line', type:'line', source:'along-roads', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#B8842F', 'line-width':5, 'line-opacity':0.9 } }, before);
+  map.addSource('along-steep', { type:'geojson', data:lines(marks.steep) });
+  map.addLayer({ id:'along-steep-line', type:'line', source:'along-steep', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#9C3A25', 'line-width':6 } }, before);
+  map.addSource('along-focus', { type:'geojson', data:lines([]) });
+  map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
+    paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
+  const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  marks.points.forEach(p => {
+    const el = document.createElement('div');
+    el.className = 'along-mark along-mark--' + p.kind;
+    el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
+    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+  });
+  showStretch = ranges => {
+    const pieces = along.pieces(t, ranges);
+    if(!pieces.length) return;
+    map.getSource('along-focus').setData(lines(pieces));
+    const bounds = new maplibregl.LngLatBounds();
+    pieces.forEach(p => p.forEach(([lat, lng]) => bounds.extend([lng, lat])));
+    map.fitBounds(bounds, { padding:80, maxZoom:16, duration:600 });
+    const box = document.getElementById('trailMapBox');
+    if(box && box.getBoundingClientRect && (box.getBoundingClientRect().top < 0 || box.getBoundingClientRect().bottom > window.innerHeight)){
+      box.scrollIntoView({ behavior:'smooth', block:'center' });
+    }
+  };
+  if(pendingStretch){ showStretch(pendingStretch); pendingStretch = null; }
+}
+document.addEventListener('click', event => {
+  const button = event.target.closest && event.target.closest('.tp-km[data-ranges]');
+  if(!button) return;
+  event.preventDefault();
+  event.stopPropagation();
+  let ranges = [];
+  try { ranges = JSON.parse(button.getAttribute('data-ranges')) || []; } catch(e) { return; }
+  if(showStretch) return showStretch(ranges);
+  // A phone loads the map on request: load it, then show the stretch.
+  pendingStretch = ranges;
+  const load = document.getElementById('mobileMapLoadBtn');
+  if(load && !load.hidden) load.click();
+});
 
 function makeIconEl(iconKey, bgColor){
   if(window.DoloPawsIcons) return window.DoloPawsIcons.createMarkerElement(iconKey, { color: bgColor });
@@ -20350,17 +20695,22 @@ function renderTrail(t){
       [routeReturn.VIEWS.ONE_WAY, routeLabel('trail.routeView.oneWay', 'One way')],
       [routeReturn.VIEWS.OUT_AND_BACK, routeLabel('trail.routeView.outAndBack', 'There and back')],
     ];
-    const note = document.createElement('span');
-    note.className = 'td2-route-switch-note';
+    // Owner's option A (10 Dec 2026): the switch is its own white card above
+    // the figures, a question in plain words, so it no longer reads as part
+    // of the figures box. No note under it (owner, 10 Dec 2026).
+    const card = document.createElement('div');
+    card.className = 'td2-route-card';
+    const question = document.createElement('span');
+    question.className = 'td2-route-card-q';
+    question.id = 'routeViewQuestion';
+    question.textContent = routeLabel('trail.routeView.question', 'How will you walk it?');
+    wrap.setAttribute('aria-labelledby', question.id);
     const paint = () => {
       wrap.querySelectorAll('button').forEach(button => {
         const on = button.dataset.routeView === routeReturn.view(t);
         button.classList.toggle('is-on', on);
         button.setAttribute('aria-pressed', String(on));
       });
-      note.textContent = routeReturn.view(t) === routeReturn.VIEWS.OUT_AND_BACK
-        ? routeLabel('trail.routeView.noteBack', 'Walking back the same way')
-        : routeLabel('trail.routeView.noteOneWay', 'Ends away from the start');
     };
     views.forEach(([value, label]) => {
       const button = document.createElement('button');
@@ -20370,7 +20720,8 @@ function renderTrail(t){
       button.addEventListener('click', () => { routeReturn.setView(value, t); paint(); });
       wrap.appendChild(button);
     });
-    wrap.appendChild(note);
+    card.appendChild(question);
+    card.appendChild(wrap);
     paint();
     // The hero lays its parts out by grid area, so the switch and the strip
     // share the facts area inside one block rather than the switch landing in
@@ -20378,7 +20729,7 @@ function renderTrail(t){
     const block = document.createElement('div');
     block.className = 'td2-facts-block';
     factsEl.parentNode.insertBefore(block, factsEl);
-    block.appendChild(wrap);
+    block.appendChild(card);
     block.appendChild(factsEl);
   }
 
@@ -21152,9 +21503,14 @@ function renderTrail(t){
         // via trail-blueprint.js.
         const bounds = new maplibregl.LngLatBounds();
         t.path.concat(accessLine || []).forEach(([lat, lng]) => bounds.extend([lng, lat]));
-        map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
+        // The buttons along the map's bottom edge (directions, report a
+        // hazard, map style) cover about 170 px on a phone: the first view
+        // keeps the walk above them, not hidden behind them (10 Dec 2026).
+        const narrowMap = map.getContainer().clientWidth < 600;
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: 180, left: 40 } : 60, maxZoom: 17 });
 
         setupElevationProfile(map, t);
+        addAlongTheWayMarks(map, t, firstLabelId);
 
         // NOTE: curated rifugi/water emoji markers used to be placed here
         // from the trail's km data, removed: they duplicated the real OSM
@@ -21575,6 +21931,30 @@ if(document.querySelector('.td2')){
         `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
   }
+  // What moved here from the dog card (owner's Your dog layout A, 10 Dec
+  // 2026): the walk's written snow and ice lines, high ground, and today's
+  // sunset with the latest start, October to March.
+  function whenExtraHtml(t) {
+    const out = [];
+    const rows = t.about && Array.isArray(t.about.when) ? t.about.when : [];
+    rows.forEach(row => out.push(`<p><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</p>`));
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    const out_ = seasonWords && t.season && seasonWords.outOfSeason(t.season, month);
+    const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
+    if (!out_ && !rows.length && maxAlt >= 1800) {
+      out.push(`<p><b>${esc(tx('High ground'))}</b> ${esc(tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }))}</p>`);
+    }
+    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
+    if (daylight) {
+      const locale = isItalian() ? 'it-IT' : 'en-GB';
+      out.push(`<p><b>${esc(tx('Short days'))}</b> ${esc(tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
+        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
+        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
+      }))}</p>`);
+    }
+    return out.join('');
+  }
   // A sentence with its source as a quiet link: the text reads as text, the
   // link shows on hover, and the source and date sit in its title (4 Dec).
   function quietHtml(line, sources) {
@@ -21886,7 +22266,7 @@ if(document.querySelector('.td2')){
     // Breadcrumb: "← Trails · {region} · {valley}"
     const crumb = $('tdBreadcrumb');
     if (crumb && /^browse-trails\.html(?:[?#]|$)/.test(crumb.getAttribute('href') || '')) {
-      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : tx('Dolomites');
+      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : t.region === 'apennines' ? tx('Apennines') : tx('Dolomites');
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
@@ -22234,18 +22614,21 @@ if(document.querySelector('.td2')){
     // cautions. A walk written for the layout (data/trail-about.json) shows
     // its summary and rows; any other walk shows its description and its
     // notes as plain text, no boxed "Good to know".
-    const descEl = $('matchDescription');
+    // Owner's Overview option B (10 Dec 2026): the summary opens the first
+    // tab, above the dog lines; Route details keeps the rows.
+    const descEl = $('td2OverviewSummary') || $('matchDescription');
+    if ($('td2OverviewSummary') && $('matchDescription')) $('matchDescription').hidden = true;
     const aboutRows = $('td2AboutRows');
     const tipsEl = $('td2GoodToKnow');
     if (t.about && (t.about.summary || (t.about.rows || []).length)) {
-      if (descEl) descEl.textContent = cardCopy(trailWords(t.about.summary || ''));
+      if (descEl) { descEl.textContent = cardCopy(trailWords(t.about.summary || '')); descEl.hidden = !descEl.textContent; }
       if (aboutRows && window.ORMAIcons) {
         aboutRows.innerHTML = (t.about.rows || []).map(row => `<li>${window.ORMAIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
           + `<span><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</span></li>`).join('');
         aboutRows.hidden = !aboutRows.children.length;
       }
     } else {
-      if (descEl && t.desc) descEl.textContent = cardCopy(readerWords(t.desc));
+      if (descEl && t.desc) { descEl.textContent = cardCopy(readerWords(t.desc)); descEl.hidden = false; }
       // The notes that used to sit in the "Good to know" box: the summer road
       // booking, parking rules, cows on the pastures (audit finding 1).
       if (tipsEl && t.tips && t.curated !== false) {
@@ -22254,7 +22637,7 @@ if(document.querySelector('.td2')){
       }
     }
     const whenCard = $('td2WhenCard');
-    const whenHtml = whenToGoHtml(t);
+    const whenHtml = whenToGoHtml(t) + whenExtraHtml(t);
     if (whenCard && whenHtml) {
       $('td2WhenBody').innerHTML = whenHtml;
       whenCard.hidden = false;
@@ -22331,6 +22714,24 @@ if(document.querySelector('.td2')){
     const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
     const rows = [];
     const caution = (title, sub, guideId, items, icon) => rows.push({ title, sub, guideId, items: items || [], icon: icon || null });
+    // Owner's Your dog layout A (10 Dec 2026): each fact in one place. A walk
+    // with an About card shows its written dog lines here (rule first, then
+    // what to act on); they were written from the same route facts as the
+    // computed rows, so those are left out. Season and daylight sit in "When
+    // to go"; ground and steepness in About, by the route.
+    const card = t.about && Array.isArray(t.about.dog) ? t.about.dog : null;
+    // Owner's Overview option B (10 Dec 2026): the same lines in walking
+    // order, each stretch with a place on the line showing its km, which
+    // also shows it on the map (trail-along-the-way.js).
+    const along = window.ORMAAlongTheWay;
+    if (card) {
+      const GUIDE = { livestock: 'livestock', water: 'water', heat: 'heat', shade: 'heat', drops: 'exposure', paws: 'paws', steepness: 'steepness' };
+      const ordered = along ? along.lines(t, card, { words: trailWords, num }) : card.map(row => ({ ...row, title: trailWords(row.title), text: trailWords(row.text) }));
+      ordered.forEach(row => rows.push({
+        title: row.title, sub: row.text, guideId: GUIDE[row.icon] || null, items: [], icon: row.icon, plain: !row.care,
+        ranges: row.ranges || null, kind: row.kind || null,
+      }));
+    }
     // An assessment may name its own guide, or none (`guide: null`) when no
     // guide fits, such as cold advice on a page whose guide is about heat.
     // Each row carries an ORMA icon for its topic (3 Dec trail page), in
@@ -22342,6 +22743,7 @@ if(document.querySelector('.td2')){
       caution(item.title, item.detail, guide, item.items, icon === 'heat' && guide === null ? 'snow' : icon);
     };
 
+    if (!card) {
     addAssessment(trust ? trust.exposureAssessment(t) : (t.exposure
       ? { ok: false, title: tx('Exposure'), detail: tx('Narrow ledges or unprotected drop-offs occur on parts of the route.') }
       : null), 'exposure', 'drops');
@@ -22355,45 +22757,22 @@ if(document.querySelector('.td2')){
     addAssessment(trust ? trust.waterAssessment(t) : (hasWater
       ? { ok: true, title: tx('Water'), detail: tx('A water source is mapped on this route. Bring a bowl.') }
       : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water', 'water');
-    // This month against the walk's season (trail-season-words.js): outside the
-    // board's months, snowy by the altitude estimate, or a month the ski runs on
-    // the line are likely open. The altitude line stays for the other months.
-    const seasonWords = window.DoloPawsTrailSeasonWords;
-    const month = new Date().getMonth() + 1;
-    if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
-      const words = seasonWords.describe(t.season);
-      const basis = t.season.recommended ? words.line : '';
-      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
-    } else if (maxAlt >= 1800) {
-      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
+    } else {
+      // Heat follows today's forecast, which the written lines cannot know.
+      addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat', 'heat');
     }
-    // Short days (daylight.js): sunset today and the latest start that still
-    // finishes in daylight, October to March.
-    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
-    if (daylight) {
-      const locale = isItalian() ? 'it-IT' : 'en-GB';
-      caution(tx('Short days'), tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
-        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
-        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
-      }), null);
-    }
+    // Season, high ground and short days are in "When to go" (whenExtraHtml).
     // Seasonal risks to dogs that apply this month (data/dog-seasons.json),
     // each with the months and where they come from.
-    if (seasonWords && t.season && (t.season.dogSeasons || []).length) {
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    if (!card && seasonWords && t.season && (t.season.dogSeasons || []).length) {
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
         caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
-    // A shady walk in midwinter: where the sun never reaches, the path stays
-    // icy and a short-coated dog gets cold.
-    const sunTag = seasonWords && seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, month) : null;
-    if (sunTag && sunTag.kind === 'shady') {
-      const sun = seasonWords.winterSunLine(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString()));
-      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude', null, 'snow');
-    }
-
     if (!rows.length) {
       box.innerHTML = '<p class="safety-clear">' + tx('No additional route cautions are highlighted. Continue to check live weather and local signs.') + '</p>';
       return;
@@ -22414,14 +22793,18 @@ if(document.querySelector('.td2')){
       const icons = window.ORMAIcons;
       if (!icons) return '';
       if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
-      return icons.print(r.icon, { mark: 'care' });
+      return icons.print(r.icon, r.plain ? undefined : { mark: 'care' });
     };
     const rowMarkup = r => `
-      <div class="safety-row is-caution"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
-        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${tx('Caution')}</span></span>
-        <span class="safety-row-copy"><b>${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
+      <div class="safety-row ${r.plain ? 'is-note' : 'is-caution'}"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
+        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${r.plain ? '' : tx('Caution')}</span></span>
+        <span class="safety-row-copy"><b>${r.ranges && along ? `<button type="button" class="tp-km" data-stretch="${esc(r.kind || '')}" data-ranges="${esc(JSON.stringify(r.ranges))}" aria-label="${esc(tx('Show on the map'))}: km ${esc(along.kmWords(r.ranges, num))}">km ${esc(along.kmWords(r.ranges, num))}</button> ` : ''}${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');
+    // With a km on any line the card reads as the walk, start to end.
+    const placed = rows.some(r => r.ranges);
+    if ($('td2SafetyKickDog')) $('td2SafetyKickDog').hidden = placed;
+    if ($('td2SafetyKickAlong')) $('td2SafetyKickAlong').hidden = !placed;
     // A repaint drops the guide links trail-recommendation.js added; it adds
     // them again on the same event, and only to rows that lack one.
   }
@@ -23277,12 +23660,26 @@ if(document.querySelector('.td2')){
   function cautionWords(text){
     const i18n = typeof window !== 'undefined' && window.DoloPawsI18n;
     if(!(i18n && typeof i18n.trailText === 'function') || typeof text !== 'string') return text;
-    return text.split('; ').map(part => {
+    const lookup = part => {
       const shown = i18n.trailText(part);
       if(shown !== part) return shown.replace(/[.;]+$/, '');
       const stopped = i18n.trailText(`${part}.`);
-      return stopped !== `${part}.` ? stopped.replace(/[.;]+$/, '') : part;
-    }).join('; ');
+      return stopped !== `${part}.` ? stopped.replace(/[.;]+$/, '') : null;
+    };
+    // The engine joins the cautions with "; ", and a caution may hold a "; "
+    // of its own ("About 590 m each way on asphalt lanes; the Streda Cuca
+    // carries the bus…"): the longest run of parts that is one sentence wins.
+    const parts = text.split('; ');
+    const out = [];
+    for(let i = 0; i < parts.length;){
+      let taken = false;
+      for(let j = parts.length; j > i; j--){
+        const shown = lookup(parts.slice(i, j).join('; '));
+        if(shown !== null){ out.push(shown); i = j; taken = true; break; }
+      }
+      if(!taken){ out.push(parts[i]); i++; }
+    }
+    return out.join('; ');
   }
 
   // `extra` carries what the engine does not know, such as the dog's name, so
