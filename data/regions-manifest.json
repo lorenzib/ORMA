@@ -925,6 +925,15 @@
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
+    "apennines": {
+      "trailCount": 0,
+      "trails": "data/regions/apennines-trails.js?v=5c23f1a8921e",
+      "details": {},
+      "water": "data/regions/apennines-water.geojson",
+      "hutsBars": "data/regions/apennines-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
     "switzerland": {
       "trailCount": 63,
       "trails": "data/regions/switzerland-trails.js?v=799d50db7de5",
