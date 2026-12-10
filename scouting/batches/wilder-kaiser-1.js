@@ -480,7 +480,7 @@ const walks = [
     gloss: 'a there-and-back walk from the Hüttling trailhead above Going on the forest road beside the Sinnersbach and through the moor and the Kaiser forest past the Rocky trail’s puzzle stations to a clearing with a covered picnic place and a view over the valley',
     pageName: 'Moor & More - percorso Rocky',
     quote: 'Media · Distanza 8 km · Durata 3:00 h · Salita 380 m · Discesa 380 m · Punto più alto 996 m · Punto più basso 779 m · “Avvincente percorso con enigmi con Rocky attraverso la foresta del Kaiser”',
-    loop: false,
+    loop: true,
     shape: 'out-and-back',
     season: BOARD_MONTHS([5, 6, 7, 8, 9, 10], 'Moor & More - percorso Rocky', '30805334'),
     area: 'Going am Wilden Kaiser – Moor & More',
