@@ -68,6 +68,8 @@ const SOURCES = [
   'trail-season-words.js',
   // Sunset and the latest start in the short-day months; trail-blueprint.js reads it.
   'daylight.js',
+  // The dog lines in walking order and the map's marks; trail.js and trail-blueprint.js read it.
+  'trail-along-the-way.js',
   'trail.js',
   'trail-blueprint.js',
   'trail-detail-ui.js',
