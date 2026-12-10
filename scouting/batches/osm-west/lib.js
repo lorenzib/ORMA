@@ -30,7 +30,6 @@ const ART = [
   [/^(Becca|Grangia|Prima|Colla|Barma|Cava|Balma|Tana|Cappelletta|Cascata|Baita|Malga|Casera|Cascina|Bocchetta|Forcella|Sella|Punta|Cima|Croce|Chiesa|Chiesetta|Cappella|Madonna|Torre|Grotta|Capanna|Fonte|Sorgente|Colma|Costa|Testa|Pietra|Rocca|Valle|Val|Conca|Piana|Pozza|Torbiera|Miniera|Casa|Cà|Ca')\b/i, 'alla '],
 ];
 const artIt = name => { for (const [re, a] of ART) if (re.test(name)) return a; return /^[AÀ]/.test(name) ? 'ad ' : 'a '; };
-const fromIt = name => { const a = artIt(name); return a === 'a ' ? 'da ' : `d${a.slice(1)}`.replace(/^dl/, 'dal').replace('dai ', 'dai ').replace('dall’', 'dall’').replace('dalla ', 'dalla '); };
 // "a " → "da ", "al " → "dal ", "alla " → "dalla ", "all’" → "dall’", "ai " → "dai "
 const daIt = name => ({ 'a ': 'da ', 'ad ': 'da ', 'al ': 'dal ', 'alla ': 'dalla ', 'all’': 'dall’', 'ai ': 'dai ', 'alle ': 'dalle ' })[artIt(name)];
 
