@@ -98807,6 +98807,212 @@
       startPoint: { lat: 46.96968, lng: 11.010964, label: "The Freizeit Arena in Sölden" },
       desc: "A summer climb from Sölden up the forest road and the old alpine path through open forest to the Kleblealm in the Windachtal, and back the same way. 10.2 km there and back, about 4 h 35."
     },
+    'osttirol-zunigalm-guggenberg': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zur Zunigalm 1.846m”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Matrei in Osttirol (nothing published), the whole line (Nominatim). Inside the Hohe Tauern National Park for part of the line (OSM is_in): the park asks for a lead (stated). Roads: 450 m of the unclassified alm road, crossed and followed in short stretches (the board: „abwechselnd über Straße und Steig“); 1.4 km of track and 5.3 km of path tagged sac_scale mountain_hiking (T2, caution line); the board grades it Mittel, sure-footedness needed. The start is the Guggenberg car park above the Bichl district of Matrei; no lift, no toll. The page’s 6.8 km is the round trip; the board’s GPX goes there and back: 7.14 km drawn. EU-DEM 1,143–1,844 m, 732 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matrei in Osttirol – Guggenberg – Zunigalm (Tauerntal)",
+      distance: 6.8,
+      elevation: 730,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Guggenberg car park, about five minutes’ drive up the Guggenberg road from the Bichl district of Matrei in Osttirol, past the St. Nikolaus church, where the Tourismusverband Osttirol starts the walk. The nearest bus stop is Matrei i. O. Auerfeld.",
+        "sequence": "Take the path to the left of the old mill. After about five minutes the path forks: keep right, and follow it up through the forest until it meets the alm road. From there the route goes by turns along the road and on the path that cuts its bends, climbing steadily to the Zunigalm (1,846 m), about 2 h 30 to 3 h up, with a view into the Hohe Tauern National Park. Come back down the same way.",
+        "switches": "The path by the mill from the Guggenberg car park; right at the fork after five minutes; up through the forest to the alm road; by turns road and path up to the Zunigalm; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zur Zunigalm 1.846m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 25 July 2023, 10 m from the line.",
+        route: "Official one-way walk of 6.8 km from Guggenberg car park, above Matrei in Osttirol, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Guggenberg car park, take the path by the mill signed for the Zunigalm, keep right at the first fork, and follow the waymarked path and the alm road by turns up to the Zunigalm; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.8 km there and back, 730 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,143 m and 1,844 m with 732 m of climb. The line ORMA drew from the board’s own GPX measures 7.14 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zur Zunigalm 1.846m” (its tour page, with figures and GPX)",
+          "Matrei in Osttirol: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the Tyrolean national-park law has no dog rule; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md). OSM national-park boundary checked 8 December 2026",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the climb is on a mountain path (T2), narrow and steep in places: keep your dog close and take care on the way down","Where the route follows the alm road, farm vehicles may come by","Cattle graze round the Zunigalm in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Mountain path and alm road",
+      shadeDescription: "Shaded in the forest for the lower half; the upper part to the alm is mostly open.",
+      terrainDescription: "A steep, quiet climb from Matrei in Osttirol up the forested slope to the Zunigalm, an alm hut known for its bilberry omelette, high above the Tauerntal with the peaks of the Hohe Tauern National Park opening up to the north.",
+      waterDescription: "The Zunigalm serves food and drink in summer. There is little water on the way: bring water and a bowl.",
+      dogNotes: "Matrei in Osttirol has no published lead order of its own. The walk runs inside the Hohe Tauern National Park, which asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Guggenberg car park above Matrei in Osttirol (bus stop Matrei i. O. Auerfeld): about 6.8 km there and back with 730 m of climb, about 4 h 30. The board’s best season is May to October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zur Zunigalm 1.846m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.987651, lng: 12.512106, label: "Guggenberg car park, above Matrei in Osttirol" },
+      desc: "A steep mountain walk from Guggenberg above Matrei in Osttirol, on a waymarked path and the alm road by turns, up to the Zunigalm with a view into the Hohe Tauern National Park, and back the same way. 6.8 km, about 4 h 30."
+    },
+    'osttirol-tessenberger-see': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung Tessenberger See 2.124m”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Heinfels (nothing published), the whole line (OSM is_in). No protected area on the line. Roads: 40 m of service road at the start; 10.4 km of forest road (no. 1a) and 2.6 km of path, no sac_scale; the board grades it Leicht. The start is the hamlet of Tessenberg above Heinfels (the page names the Heinfels commune car park and the Panzendorf bus stop as the way in; the board’s line starts in Tessenberg); no lift, no toll. The page’s 12.8 km is the round trip; the board’s GPX goes there and back: 13.05 km drawn. EU-DEM 1,330–2,124 m, 795 m of climb, under the 810 m cap.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Heinfels – Tessenberg – Tessenberger See (Hochpustertal)",
+      distance: 12.8,
+      elevation: 800,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Tessenberg on the sunny slope above Heinfels, where the Tourismusverband Osttirol’s line starts. By bus, get off at Panzendorf Gemeindeamt Heinfels; by car, the board suggests the car park at the Heinfels commune office.",
+        "sequence": "Turn left onto forest road no. 1a and follow it up through woods and meadows, past the Astenrast wayside cross, and out over the alpine pasture to the Tessenberger Alm (about 1,900 m), with a wide view over the upper Pustertal. From the alm a comfortable waymarked path climbs in about 30 minutes to the Tessenberger See (2,124 m), with the Lienz and Sexten Dolomites and the Villgraten mountains all round. Come back down the same way.",
+        "switches": "Forest road 1a from Tessenberg up through woods and meadows past the Astenrast cross to the Tessenberger Alm; the waymarked path to the Tessenberger See; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung Tessenberger See 2.124m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts (Haeferl on Wikimedia Commons, CC BY-SA 4.0), 21 September 2019, 44 m from the line.",
+        route: "Official one-way walk of 12.8 km from Tessenberg, above Heinfels, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Tessenberg, follow forest road no. 1a signed for the Tessenberger Alm, then the waymarked path to the Tessenberger See, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12.8 km there and back, 800 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,330 m and 2,124 m with 795 m of climb. The line ORMA drew from the board’s own GPX measures 13.05 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung Tessenberger See 2.124m” (its tour page, with figures and GPX)",
+          "Heinfels: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Tessenberger Alm in summer: keep your dog on a short lead there and give the herd room","The forest road is the alm’s access road: the odd farm vehicle may come by"],
+      terrainType: "Forest road and alpine path",
+      shadeDescription: "Some shade in the forest on the lower half; the pasture, the alm and the lake are open.",
+      terrainDescription: "A long, gentle climb on the sunny side of the upper Pustertal, from the old farms of Tessenberg up a forest road through woods and flowery meadows to the Tessenberger Alm and on to a small mountain lake, with the Lienz and Sexten Dolomites across the valley.",
+      waterDescription: "The Tessenberger Alm serves food and drink in summer, and the lake gives the dog a drink. Bring water and a bowl for the long climb.",
+      dogNotes: "Heinfels has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Tessenberg above Heinfels (bus stop Panzendorf Gemeindeamt Heinfels in the valley): about 12.8 km there and back with 800 m of climb, about 5 h. The board’s best season is May to September.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung Tessenberger See 2.124m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.75446, lng: 12.462881, label: "Tessenberg, above Heinfels" },
+      desc: "A long alm walk from Tessenberg above Heinfels up a forest road to the Tessenberger Alm and on to the Tessenberger See, with the Dolomites across the valley, and back the same way. 12.8 km, about 5 h."
+    },
+    'osttirol-berghaus-aussergschloess': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zum Berghaus Außergschlöß 1.700m”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Matrei in Osttirol (nothing published), the whole line (OSM is_in). Inside the Hohe Tauern National Park (OSM is_in): the park asks for a lead (stated). Roads: none; 5.2 km of the Gschlöss track (closed to private cars; the Gschlöss shuttle uses it), no sac_scale; the board grades it Leicht. The start is the Matreier Tauernhaus car park, off the Felbertauernstraße (open all year); no lift. The page’s 5.2 km is the round trip; the board’s GPX goes there and back: 5.21 km drawn. EU-DEM 1,508–1,676 m, 159 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matrei in Osttirol – Matreier Tauernhaus – Außergschlöß (Gschlösstal)",
+      distance: 5.2,
+      elevation: 169,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same track, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Matreier Tauernhaus, reached from Matrei in Osttirol up the Felbertauernstraße (turn left about 2 km before the south portal of the Felbertauern tunnel), where the Tourismusverband Osttirol starts the walk. The bus stops at Matreier Tauernhaus.",
+        "sequence": "Take the track into the Gschlösstal, past the old Venetian sawmill, and follow it gently up through the forest. Soon after the track leaves the forest the Berghaus Außergschlöß comes into view among the old alm huts of Außergschlöß (about 1,700 m), with the Großvenediger and its glaciers at the head of the valley. Come back the same way.",
+        "switches": "The Gschlöss track from the Matreier Tauernhaus past the old sawmill up through the forest; out of the forest to the Berghaus Außergschlöß; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zum Berghaus Außergschlöß 1.700m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "An old alm hut beside the Gschlöss track at Außergschlöß (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 30 July 2024, 27 m from the line.",
+        route: "Official one-way walk of 5.2 km from Matreier Tauernhaus car park, Gschlösstal, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Matreier Tauernhaus, follow the track signed for Außergschlöß into the Gschlösstal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.2 km there and back, 169 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,508 m and 1,676 m with 159 m of climb. The line ORMA drew from the board’s own GPX measures 5.21 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zum Berghaus Außergschlöß 1.700m” (its tour page, with figures and GPX)",
+          "Matrei in Osttirol: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the Tyrolean national-park law has no dog rule; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md). OSM national-park boundary checked 8 December 2026",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Gschlöss shuttle and hut vehicles use the track: keep your dog close and step aside for them","Cattle graze in the Gschlösstal in summer: keep your dog on a short lead near the herd and give it room"],
+      terrainType: "Gravel valley track",
+      shadeDescription: "Shaded in the forest for the first half; the last stretch to Außergschlöß is open valley floor.",
+      terrainDescription: "An easy walk into the Gschlösstal in the Hohe Tauern National Park, up a gravel track through the forest from the Matreier Tauernhaus to the old alm village of Außergschlöß, with the glaciers of the Großvenediger filling the head of the valley.",
+      waterDescription: "The Matreier Tauernhaus at the start and the Berghaus Außergschlöß at the end serve food and drink in season. The Gschlössbach runs beside the track for a drink for the dog.",
+      dogNotes: "Matrei in Osttirol has no published lead order of its own. The walk runs inside the Hohe Tauern National Park, which asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Matreier Tauernhaus off the Felbertauernstraße (bus stop Matreier Tauernhaus): about 5.2 km there and back with 169 m of climb, about 1 h 45. The board’s best season is June to October. Innergschlöß is about 40 minutes further up the valley if you want more.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zum Berghaus Außergschlöß 1.700m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.118973, lng: 12.496951, label: "Matreier Tauernhaus car park, Gschlösstal" },
+      desc: "An easy walk into the Gschlösstal from the Matreier Tauernhaus up a forest track to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way. 5.2 km, about 1 h 45."
+    },
     'oetztal-zwoelferkoepfl-issbruecke': {
       // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
       // Ötztal Tourismus on Outdooractive: “Parkplatz Issbrücke -> Zwölferköpfl”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).

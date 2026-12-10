@@ -11,69 +11,40 @@ describe('altitude health and safety guide', () => {
 
   test('leads with health-first framing and the library image behind the header', () => {
     expect(document.querySelector('h1').textContent).toBe('Your dog at altitude');
-    expect(document.querySelector('.alt-subtitle').textContent).toMatch(/altitude, effort and heat can look alike/i);
+    expect(document.querySelector('.safety-photo-header .section-page-subtitle').textContent).toMatch(/ask your vet first/i);
     const hero = document.querySelector('.alt-hero.safety-photo-header .safety-photo-header__image');
     expect(hero.getAttribute('src')).toBe('../images/editorial/safety-library/altitude-with-your-dog-v1.jpg');
     expect(hero.getAttribute('alt')).toBe('');
     expect(hero.getAttribute('width')).toBe('1200');
     expect(hero.getAttribute('height')).toBe('800');
-    expect(document.querySelector('.alt-meta').textContent).toMatch(/2 min guide/i);
-    expect(document.querySelector('.alt-meta').textContent).not.toMatch(/reviewed/i);
+    expect(document.querySelector('.guide-read').textContent).toBe('1 min read');
+    expect(document.querySelector('.guide-read').textContent).not.toMatch(/reviewed/i);
     expect(document.querySelector('.alt-jump')).toBeNull();
   });
 
-  test('opens with the altitude explanation followed by the veterinary caution', () => {
-    expect(document.querySelector('.alt-shell > section').classList.contains('guide-quick')).toBe(true);
-    const firstSection = document.querySelector('.alt-shell > section:not(.guide-quick)');
-    expect(firstSection.id).toBe('why-altitude');
-    expect(firstSection.textContent).toMatch(/Higher up, there’s less oxygen/i);
-    expect(firstSection.textContent).toMatch(/Ask your vet first/i);
-    expect(firstSection.querySelector('.alt-context-copy').nextElementSibling.classList.contains('alt-vet-note')).toBe(true);
-    expect(firstSection.querySelector('.alt-vet-note').classList.contains('alt-warning-note')).toBe(true);
-    expect(firstSection.querySelector('.alt-vet-note strong')).toBeNull();
-    expect(document.querySelector('.alt-triage')).toBeNull();
+  test('opens with the vet check and first day, then when to turn back (owner 10 Dec)', () => {
+    expect(document.querySelector('.alt-shell > .winter-layout')).not.toBeNull();
+    expect(Array.from(document.querySelectorAll('.water-card h2')).map(h => h.textContent)).toEqual([
+      'Ask your vet first',
+      'Turn back at the first sign',
+    ]);
+    expect(document.querySelectorAll('.water-card__icon svg')).toHaveLength(2);
+    const signs = [...document.querySelectorAll('.alt-signs li b')].map(b => b.textContent);
+    expect(signs).toEqual(['New cough, odd breathing or low energy', 'Not settling after rest']);
+    expect(document.querySelector('.water-card--signs .alt-med').textContent).toMatch(/Never give human altitude or pain medication/);
     expect(document.querySelector('script[src*="altitude-guide.js"]')).toBeNull();
   });
 
-  test('keeps the medication guidance inside the veterinary warning', () => {
-    const warning = document.querySelector('.alt-vet-note');
-    expect(warning.classList.contains('alt-warning-note')).toBe(true);
-    expect(warning.textContent).toMatch(/Ask your vet first/i);
-    expect(warning.textContent).toMatch(/No human altitude medication/i);
-    expect(warning.textContent).toMatch(/Never give human altitude or pain medication/i);
-    expect(document.querySelector('.alt-medication')).toBeNull();
-  });
-
-  test('gives each warning point its own icon row and repeats them in the quick summary', () => {
-    const items = document.querySelectorAll('.alt-warning-note .alt-warning-item');
-    expect(items).toHaveLength(2);
-    items.forEach((item) => {
-      expect(item.querySelector('svg.alt-warning-icon[aria-hidden="true"]')).not.toBeNull();
-      expect(item.querySelector('p > b')).not.toBeNull();
-    });
-    expect(document.querySelector('.guide-quick').textContent).toMatch(/Ask your vet first/i);
-    expect(document.querySelector('.guide-quick').textContent).toMatch(/Never give human altitude or pain medication/i);
-  });
-
-  test('includes pre-trip veterinary flags and conservative first-day planning', () => {
+  test('keeps the vet flags and an easy first day', () => {
     const page = document.querySelector('main').textContent;
     expect(page).toMatch(/heart or lung disease/i);
     expect(page).toMatch(/coughs/i);
     expect(page).toMatch(/Puppies, seniors and flat-faced dogs/i);
-    expect(page).toMatch(/skip the big route/i);
-    expect(page).toMatch(/No human altitude medication/i);
-    expect(document.querySelectorAll('.alt-plan-panel')).toHaveLength(2);
-    expect(document.querySelectorAll('.alt-plan-list li')).toHaveLength(4);
-    expect(document.querySelector('.alt-health-grid')).toBeNull();
-    expect(document.querySelector('.alt-timeline')).toBeNull();
-  });
-
-  test('places the first-day explanation directly below its title', () => {
-    const head = document.querySelector('.alt-plan-head');
-    expect(head.querySelector('h2').textContent).toBe('Keep the first day easy');
-    expect(head.querySelector('h2').closest('div').nextElementSibling.textContent).toBe(
-      'Even fit dogs can struggle after a fast drive or lift up.'
-    );
+    expect(page).toMatch(/Skip the big route/i);
+    expect(document.getElementById('altPlanTitle').textContent).toBe('Keep the first day easy');
+    expect([...document.querySelectorAll('.alt-steps b')].map(b => b.textContent)).toEqual(['Learn their normal', 'Short route', 'Settle in first']);
+    expect(document.querySelectorAll('.guide-quick.guide-quick--side li')).toHaveLength(3);
+    expect(document.querySelector('.guide-quick').textContent).toMatch(/Ask your vet first/i);
   });
 
   test('links supporting references and related safety guides', () => {

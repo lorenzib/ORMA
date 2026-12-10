@@ -3754,6 +3754,21 @@
       "slug": "kleblealm-soelden",
       "gloss": "from the Freizeit Arena in Sölden on the lane to Granbichl, up the wide forest road and the old alpine path, crossing the new road several times, through open forest to the Kleblealm in the Windachtal, and back the same way"
     },
+    "osttirol-zunigalm-guggenberg": {
+      "name": "Zunigalm from Guggenberg",
+      "slug": "wanderung-zur-zunigalm-1846m",
+      "gloss": "from the Guggenberg car park above Matrei up the waymarked path, with short stretches on the alm road, to the Zunigalm looking into the Hohe Tauern National Park, and back the same way"
+    },
+    "osttirol-tessenberger-see": {
+      "name": "Tessenberger See from Tessenberg",
+      "slug": "wanderung-tessenberger-see-2124m",
+      "gloss": "from Tessenberg above Heinfels up forest road 1a through woods, meadows and alpine pasture to the Tessenberger Alm, on by a waymarked path to the Tessenberger See, and back the same way"
+    },
+    "osttirol-berghaus-aussergschloess": {
+      "name": "Berghaus Außergschlöß from the Matreier Tauernhaus",
+      "slug": "wanderung-zum-berghaus-aussergschloess-1700m",
+      "gloss": "from the Matreier Tauernhaus up the track through the forest into the Gschlösstal to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way"
+    },
     "oetztal-zwoelferkoepfl-issbruecke": {
       "name": "From the Issbrücke up the steep path to the Zwölferköpfl",
       "slug": "zwoelferkoepfl-issbruecke",

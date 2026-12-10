@@ -6754,6 +6754,30 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-08T18:00:00.000Z"
     },
+    "osttirol-zunigalm-guggenberg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung zur Zunigalm 1.846m",
+      "quote": "Mittel · Trittsicherheit erforderlich · Gehzeit 4:30 h (Aufstieg 2:30 h, Abstieg 2:00 h) · Distanz 6,8 km · Aufstieg 730 hm · Beste Jahreszeit Mai–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T20:00:00.000Z"
+    },
+    "osttirol-tessenberger-see": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung Tessenberger See 2.124m",
+      "quote": "Leicht · für Einsteiger:innen geeignet · Gehzeit 5:00 h (Aufstieg 2:30 h, Abstieg 2:30 h) · Distanz 12,8 km · Aufstieg 800 hm · Beste Jahreszeit Mai–September",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T20:00:00.000Z"
+    },
+    "osttirol-berghaus-aussergschloess": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung zum Berghaus Außergschlöß 1.700m",
+      "quote": "Leicht · für Einsteiger:innen geeignet · Gehzeit 1:45 h (Aufstieg 0:55 h, Abstieg 0:50 h) · Distanz 5,2 km · Aufstieg 169 hm · Beste Jahreszeit Juni–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-08T20:00:00.000Z"
+    },
     "oetztal-zwoelferkoepfl-issbruecke": {
       "url": "https://www.outdooractive.com/de/r/19894752",
       "publisher": "Ötztal Tourismus (on Outdooractive)",
