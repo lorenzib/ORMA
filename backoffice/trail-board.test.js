@@ -92,13 +92,38 @@ describe('the trail board', () => {
     expect(rows.get('f').flag).toBe('disagree');
   });
 
+  test('a walk held by hand leaves Research with its reason, unless it carries a flag', () => {
+    const decisions = { r: { settles: 'held', at: '2026-12-09', decision: 'Held: needs a walk photo', note: 'Only dashcam frames.' },
+      s: { settles: 'held', at: '2026-12-09', decision: 'Held: road stretch' } };
+    const b = buildTrailBoard({ trails: [trail('r', { curated: true }), trail('s', { curated: true }), trail('t', { curated: true })], decisions,
+      orchestration: { trails: [flow('r', 'evidence-research'), flow('s', 'blocked', { blockers: ['not-closed-loop'] }), flow('t', 'evidence-research')] } });
+    const rows = byId(b);
+    expect(rows.get('r').stage).toBe('stopped');
+    expect(rows.get('r').stopKind).toBe('decided');
+    expect(rows.get('r').next).toBe('Decided 2026-12-09: Held: needs a walk photo');
+    expect(rows.get('r').detail).toBe('Only dashcam frames.');
+    // A held decision never hides a flag: the stuck trail still asks for someone.
+    expect(rows.get('s').flag).toBe('stuck');
+    // Without a decision the walk is still research waiting on a hand check.
+    expect(rows.get('t').stage).toBe('research');
+    expect(rows.get('t').next).toBe('Paused: paid research is off');
+  });
+
+  test('a walk the site already shows Verified is Passed, not Research', () => {
+    const b = buildTrailBoard({ trails: [verified('v')], orchestration: { trails: [flow('v', 'evidence-research')] } });
+    const v = b.trails[0];
+    expect(v.stage).toBe('passed');
+    expect(v.next).toBe('Verified');
+    expect(b.summary.stages.research).toBe(0);
+  });
+
   test('every settled decision names a catalogue trail and a flag the board raises', () => {
     const { decisions } = require('../data/board-decisions.json');
     const { loadProductionTrails } = require('../scripts/load-production-trails');
     const ids = new Set(loadProductionTrails(path.resolve(__dirname, '..')).map(item => item.id));
     for(const [id, decision] of Object.entries(decisions)){
       expect(ids.has(id) ? id : `missing ${id}`).toBe(id);
-      expect(['stuck', 'disagree', 'withdrawn', 'audit']).toContain(decision.settles);
+      expect(['stuck', 'disagree', 'withdrawn', 'audit', 'held']).toContain(decision.settles);
       expect(decision.at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(decision.decision).toBeTruthy();
     }

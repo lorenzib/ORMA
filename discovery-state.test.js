@@ -12,7 +12,7 @@ describe('canonical discovery state', () => {
       duration: 'day',
       water: true,
       collection: 'water',
-      dog: 'rufus',
+      dog: 'large',
       difficulty: 'Easy',
       terrain: 'soft',
       heat: 'shade-reviewed',
@@ -65,7 +65,7 @@ describe('canonical discovery state', () => {
   });
 
   test('trail links carry the exact canonical browse return target', () => {
-    const state = { search: 'Braies', country:'italy', region:'dolomites', dog:'bella', water:true };
+    const state = { search: 'Braies', country:'italy', region:'dolomites', dog:'small', water:true };
     const trail = new URL(discovery.trailHref('lago-braies', state), 'https://www.app-orma.com/');
 
     expect(trail.searchParams.get('id')).toBe('lago-braies');
@@ -73,7 +73,7 @@ describe('canonical discovery state', () => {
   });
 
   test('dog context alone is not treated as a restrictive filter', () => {
-    expect(discovery.hasFilters({ dog: 'rufus' })).toBe(false);
-    expect(discovery.hasFilters({ dog: 'rufus', water: true })).toBe(true);
+    expect(discovery.hasFilters({ dog: 'large' })).toBe(false);
+    expect(discovery.hasFilters({ dog: 'large', water: true })).toBe(true);
   });
 });
