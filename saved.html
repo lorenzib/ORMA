@@ -300,6 +300,12 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  // The walk's own page (regional-trails-loader.js trailHref), back to Saved.
+  function savedTrailHref(id){
+    var regional = window.DoloPawsRegionalData;
+    return regional && regional.trailHref ? regional.trailHref(id, { from: 'saved.html' })
+      : 'trail.html?id=' + encodeURIComponent(id) + '&from=saved.html';
+  }
 
   function translate(key, fallback, vars){
     if(typeof window.t === 'function'){
@@ -490,11 +496,11 @@ document.addEventListener('DOMContentLoaded', function(){
           '<div class="tc-meta-row">' +
             provenanceBadge + riskBadge + heatBadge + seasonTags +
           '</div>' +
-          '<a href="trail.html?id=' + encodeURIComponent(tr.id) + '&from=saved.html" class="name" style="margin-top:2px;display:block;text-decoration:none;color:inherit;">' + esc(trailDisplayName(tr)) + '</a>' +
+          '<a href="' + esc(savedTrailHref(tr.id)) + '" class="name" style="margin-top:2px;display:block;text-decoration:none;color:inherit;">' + esc(trailDisplayName(tr)) + '</a>' +
           '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(whyFits(tr.recommendation, name)) + '</span></div>' +
           '<div class="tc-stats">' + esc(tr.area || '') + ' · ' + num(tr.distance) + ' km · ' + num(tr.elevation) + ' m' + (tr.hours ? ' · ' + esc(num(tr.hours)) + ' h' : '') + '</div>' +
           '<div class="tc-actions">' +
-            '<a href="trail.html?id=' + encodeURIComponent(tr.id) + '&from=saved.html">' + esc(window.t('card.details')) + '</a>' +
+            '<a href="' + esc(savedTrailHref(tr.id)) + '">' + esc(window.t('card.details')) + '</a>' +
             '<button type="button" class="save save-btn saved" data-remove="' + esc(tr.id) + '">' + esc(window.t('saved.card.remove')) + '</button>' +
           '</div>' +
         '</div>' +

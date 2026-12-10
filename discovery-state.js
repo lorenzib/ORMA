@@ -109,6 +109,7 @@
   function trailHref(trailId, source){
     const browse = browseHref(source);
     const regional = typeof window !== 'undefined' && window.DoloPawsRegionalData;
+    if (regional && regional.trailHref) return regional.trailHref(trailId, { from: browse });
     const name = regional && regional.slugFor ? regional.slugFor(trailId) : trailId;
     return 'trail.html?id=' + encodeURIComponent(name) + '&from=' + encodeURIComponent(browse);
   }

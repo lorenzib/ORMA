@@ -111,7 +111,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     // The trail's readable address, as everywhere else in the app.
     const regional = window.DoloPawsRegionalData;
     const slug = regional && regional.slugFor ? regional.slugFor(trail.id) : trail.id;
-    const href = `trail.html?id=${encodeURIComponent(slug)}&from=saved.html`;
+    const href = regional && regional.trailHref ? regional.trailHref(trail.id, { from: 'saved.html' }) : `trail.html?id=${encodeURIComponent(slug)}&from=saved.html`;
     const thumb = window.DoloPawsTrailVisual
       ? window.DoloPawsTrailVisual.render(trail, { className:'app-saved-ph' })
       : '<div class="trail-visual trail-visual--placeholder app-saved-ph"></div>';
