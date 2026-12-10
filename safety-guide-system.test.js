@@ -30,7 +30,11 @@ describe('shared Safety Library guide visual system', () => {
     expect(stylesheets.at(-1).getAttribute('href')).toBe('safety-guide-system.css?v=20261209-1');
     expect(document.querySelectorAll('.safety-continue')).toHaveLength(1);
     expect(document.querySelectorAll('.safety-sources')).toHaveLength(1);
-    expect(document.querySelector('.safety-photo-header .safety-topic').textContent).toMatch(/^Dog safety \/ /);
+    const crumb = document.querySelector('.safety-photo-header .guide-crumb');
+    expect(crumb.querySelector('a.safety-back-link').textContent).toBe('← Dog safety');
+    expect(crumb.querySelector('.guide-crumb__here').textContent.length).toBeGreaterThan(2);
+    expect(document.querySelector('.safety-photo-header .guide-read').textContent).toMatch(/^\d+ min read$/);
+    expect(document.querySelector('.safety-photo-header .safety-topic')).toBeNull();
   });
 
   test('defines common canvas, hero, card, source and guide-navigation treatments', () => {
