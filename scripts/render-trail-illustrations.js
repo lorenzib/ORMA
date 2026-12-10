@@ -73,7 +73,7 @@ function profileLine(profile, box){
   return smooth(profile.map(p => [box.x + p.km / lastKm * box.w, box.y + box.h - (p.elev - low) / span * box.h]), 1);
 }
 
-function cardSvg(trail){
+function cardSvg(trail, label = 'ILLUSTRATION'){
   // The route sits in the middle, large, so a card that crops the picture to a
   // narrow upright slice still shows the walk's line (owner, 10 December 2026:
   // a walk with no photo goes live with its map as its picture).
@@ -93,7 +93,7 @@ function cardSvg(trail){
   <path d="${pathData(route)}" fill="none" stroke="${PINE}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="${start[0].toFixed(1)}" cy="${start[1].toFixed(1)}" r="8" fill="${BLUE}" stroke="${PINE}" stroke-width="2.5"/>
   <rect x="32" y="30" width="136" height="30" rx="15" fill="rgba(46,59,49,.08)"/>
-  <text x="100" y="50" text-anchor="middle" font-family="ORMA Text" font-size="12.5" letter-spacing="1.5" fill="${PINE}">ILLUSTRATION</text>
+  <text x="100" y="50" text-anchor="middle" font-family="ORMA Text" font-size="12.5" letter-spacing="1.5" fill="${PINE}">${escapeXml(label)}</text>
   <image href="${ICON}" x="34" y="560" width="54" height="54"/>
   <text x="100" y="584" font-family="ORMA Display" font-size="22" fill="${CREAM}">ORMA</text>
   <text x="100" y="604" font-family="ORMA Text" font-size="13" fill="${CREAM}" opacity=".8">${escapeXml(stats)}</text>
@@ -152,17 +152,17 @@ async function main(){
 
 // Draws the card of each { trail, file } into file (a JPEG path), with one
 // browser for them all. The batch tool (scripts/board-batch.js) uses it for
-// walks built with a map picture.
+// walks built with a route map as their picture (label 'ROUTE MAP').
 async function drawCards(items){
   if(!items.length) return;
   const browser = await (await loadPuppeteer()).launch();
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 1040, height: 650, deviceScaleFactor: 1.6 });
-    for(const { trail, file } of items){
+    for(const { trail, file, label } of items){
       if(!Array.isArray(trail.path) || trail.path.length < 2) throw new Error(`${trail.id} has no line to draw`);
       if(!Array.isArray(trail.elevationProfile) || trail.elevationProfile.length < 2) throw new Error(`${trail.id} has no climb profile to draw`);
-      await page.setContent(`<html><head><style>${FONT_CSS}html,body{margin:0}</style></head><body>${cardSvg(trail)}</body></html>`, { waitUntil: 'load' });
+      await page.setContent(`<html><head><style>${FONT_CSS}html,body{margin:0}</style></head><body>${cardSvg(trail, label)}</body></html>`, { waitUntil: 'load' });
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({ path: file, type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 1040, height: 650 } });
     }

@@ -43,13 +43,16 @@
   // reader gets it in Italian (data/trail-text-it); a source's own credit
   // ("Title, author, licence") stays as written. The static page generator
   // passes its own translator, since it runs without i18n.js.
-  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration','orma-route-map'];
+  // A route map is not a photograph either, so it gets no "Photo:" line, but
+  // it is not an illustration under the 24 October rule and keeps the
+  // Verified seal.
+  const CAPTIONED=['licensed-source','moderator-upload','orma-illustration',ROUTE_MAP_TYPE];
   function heroCredit(trail,words=trailWords){
     const own=CAPTIONED.includes(String(trail?.imageSourceType||''));
     const say=text=>own&&typeof text==='string'?words(text.trim()):text;
     if(needsPhoto(trail)){
       const credit=normalizeCredit({text:say(typeof trail.imageCredit==='string'?trail.imageCredit:trail?.imageCredit?.text),bare:true});
-      return credit?{...credit,url:'',isIllustration:isIllustration(trail),notAPhoto:true}:null;
+      return credit?{...credit,url:'',isIllustration:isIllustration(trail),isRouteMap:isRouteMap(trail),notAPhoto:true}:null;
     }
     const raw=trail?.imageCredit;
     const credit=typeof raw==='string'?say(raw):(raw&&typeof raw==='object'?{...raw,text:say(raw.text)}:raw);
