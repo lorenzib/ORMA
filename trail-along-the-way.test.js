@@ -93,9 +93,20 @@ describe('the trail page wiring', () => {
   const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
   test('tabs read Overview and Route details; the summary opens Overview', () => {
     expect(read('trail-layout.js')).toContain("['dog', 'page.trail.tab.overview', 'Overview']");
-    expect(read('trail-layout.js')).toContain("['route', 'page.trail.tab.routeDetails', 'Route details']");
+    expect(read('trail-layout.js')).toContain("['route', 'page.trail.tab.routeDetails', 'Route details', 'page.trail.tab.route', 'Route']");
     expect(read('trail.html')).toContain('id="td2OverviewSummary"');
     expect(read('trail-blueprint.js')).toContain("$('td2OverviewSummary') || $('matchDescription')");
+  });
+  test('phones show the short Route label, so no tab wraps', () => {
+    const css = read('trail-layout.css');
+    expect(css).toMatch(/@media \(max-width:600px\)\{[^}]*white-space:nowrap[\s\S]*\.tl-tab-full\{display:none;\}[\s\S]*\.tl-tab-short\{display:inline;\}/);
+    expect(read('i18n.js')).toContain("'page.trail.tab.route': 'Percorso'");
+  });
+  test('map labels in the east half of the walk sit to the left of their dot', () => {
+    const js = read('trail.js');
+    expect(js).toContain("const flip = near ? !near.flip : p.at[1] > midLng;");
+    expect(js).toContain("anchor:flip ? 'right' : 'left'");
+    expect(read('trail-page.css')).toContain('.along-mark--flip{flex-direction:row-reverse;}');
   });
   test('the bundle loads the module before trail.js and the blueprint', () => {
     const { SOURCES } = require('./scripts/build-trail-page-bundle');

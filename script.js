@@ -68,7 +68,9 @@ function renderTeaser(){
   const generic = guestOverrides();
   const picks = ['lago-braies', 'alpe-siusi', 'santa-maddalena']
     .map(id => trails.find(t => t.id === id))
-    .filter(Boolean);
+    // A walk whose picture is not a real photo stays off the home page
+    // (trail-photo-provenance.js needsPhoto, owner 10 Dec 2026).
+    .filter(t => t && !(window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)));
 
   grid.innerHTML = picks.map(t => `
     <div class="teaser-card">

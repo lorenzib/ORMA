@@ -2177,6 +2177,7 @@
     'page.trail.tile.photos': 'Photos of this walk',
     'page.trail.menu.people': 'Photos and reviews',
     'page.trail.rateQuestion': 'How was this walk with your dog?',
+    'page.trail.reviewGuestLine': 'Log in to rate this walk, write a review or add a photo.',
     'page.trail.shareLink': 'Share',
     'page.trail.importantForDog': 'Important for your dog',
     'page.trail.alongTheWay': 'For your dog, along the way',
@@ -2280,6 +2281,9 @@
     'footer.downloads': 'Downloaded trails',
     'footer.record': 'Record a walk',
     'footer.drawRoute': 'Draw a route',
+    'footer.guestWalks': 'On the trail',
+    'footer.offlineMaps': 'Offline maps',
+    'footer.guestLogin': 'Log in to keep your walks',
     'footer.company': 'Company',
     'footer.about': 'About us',
     'footer.contact': 'Contact',
@@ -4471,6 +4475,7 @@
     'page.trail.tile.photos': 'Foto di questo percorso',
     'page.trail.menu.people': 'Foto e recensioni',
     'page.trail.rateQuestion': 'Com’è andata questa passeggiata con il tuo cane?',
+    'page.trail.reviewGuestLine': 'Accedi per valutare questa passeggiata, scrivere una recensione o aggiungere una foto.',
     'page.trail.shareLink': 'Condividi',
     'page.trail.importantForDog': 'Importante per il tuo cane',
     'page.trail.alongTheWay': 'Per il tuo cane, lungo il percorso',
@@ -4574,6 +4579,9 @@
     'footer.downloads': 'Sentieri scaricati',
     'footer.record': 'Registra una passeggiata',
     'footer.drawRoute': 'Disegna un percorso',
+    'footer.guestWalks': 'Sul sentiero',
+    'footer.offlineMaps': 'Mappe offline',
+    'footer.guestLogin': 'Accedi per salvare le tue passeggiate',
     'footer.company': 'Azienda',
     'footer.about': 'Chi siamo',
     'footer.contact': 'Contatti',
@@ -4643,7 +4651,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261207-1"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261210-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
