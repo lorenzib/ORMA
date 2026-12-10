@@ -104,7 +104,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
   - blurred or tilted frames;
   - bare winter trees on a summer walk.
   - black-and-white photos: the hero photo must be in colour (owner, 7 Dec 2026: Forte Dossaccio, Fiemme, held as photo-only).
-- With no photo the walk is held. It is the most common hold.
+- **No photo: publish with the map (owner, 10 Dec 2026, speed push to 3,000 walks):** a walk that passes every other check but has no photo that meets the rules above is no longer held. It is built and goes live with its map and route line as the picture, and its row on the backoffice photo sheet (tab “Photo requests”) is marked Published with the note “map picture, photo wanted”. When a photo arrives later it is checked against the rules above and added. A new no-photo walk gets a row on the sheet the same way.
 
 ## Dogs (19 Nov)
 - Every ORMA walk should accept dogs. Show a dog rule only when it restricts the walk:
@@ -124,6 +124,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **No quota hold (owner, 10 Dec 2026, speed push to 3,000 walks):** the winter quota no longer holds walks. A good summer-only walk is built now with its season tag, whatever the mix. Keep reporting the mix (`npm run report:winter-mix`) in batch reports and keep preferring winter pools where there is a choice.
 - **The quota is about the overall mix (owner, 7 Dec 2026):** a summer walk, or a summer-only batch, may be released as long as the overall winter mix (`npm run report:winter-mix`) stays at 30% or more. A batch does not need 30% on its own (Forte Dossaccio, Fiemme).
 - **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
