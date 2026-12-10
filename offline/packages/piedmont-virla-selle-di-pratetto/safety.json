@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-virla-selle-di-pratetto",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 101,
+    "highestPointM": 1007,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 59
+  },
+  "trailhead": {
+    "lat": 45.637907,
+    "lng": 8.077734,
+    "label": "Virla, Callabiana, where waymarked path E92 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Selle di Pratetto from Virla": "Da Virla a Selle di Pratetto",
+    "Virla, Callabiana, where waymarked path E92 starts": "Virla, Callabiana, dove parte il sentiero E92",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

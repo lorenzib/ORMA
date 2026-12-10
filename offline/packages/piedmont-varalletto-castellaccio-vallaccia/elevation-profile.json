@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-varalletto-castellaccio-vallaccia",
+  "distanceKm": 4.8,
+  "ascentM": 317,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 475
+    },
+    {
+      "km": 0.4,
+      "elev": 541
+    },
+    {
+      "km": 0.8,
+      "elev": 614
+    },
+    {
+      "km": 1.1,
+      "elev": 674
+    },
+    {
+      "km": 1.2,
+      "elev": 690
+    },
+    {
+      "km": 1.5,
+      "elev": 631
+    },
+    {
+      "km": 1.8,
+      "elev": 601
+    },
+    {
+      "km": 2.2,
+      "elev": 587
+    },
+    {
+      "km": 2.6,
+      "elev": 579
+    },
+    {
+      "km": 2.9,
+      "elev": 584
+    },
+    {
+      "km": 3.3,
+      "elev": 617
+    },
+    {
+      "km": 3.6,
+      "elev": 683
+    },
+    {
+      "km": 4,
+      "elev": 642
+    },
+    {
+      "km": 4.3,
+      "elev": 548
+    },
+    {
+      "km": 4.7,
+      "elev": 483
+    },
+    {
+      "km": 4.8,
+      "elev": 475
+    }
+  ]
+}

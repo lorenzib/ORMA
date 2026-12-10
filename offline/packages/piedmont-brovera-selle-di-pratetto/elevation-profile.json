@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-brovera-selle-di-pratetto",
+  "distanceKm": 3.9,
+  "ascentM": 158,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1006
+    },
+    {
+      "km": 0.3,
+      "elev": 997
+    },
+    {
+      "km": 0.6,
+      "elev": 993
+    },
+    {
+      "km": 0.9,
+      "elev": 983
+    },
+    {
+      "km": 1.2,
+      "elev": 1015
+    },
+    {
+      "km": 1.5,
+      "elev": 1030
+    },
+    {
+      "km": 1.6,
+      "elev": 1033
+    },
+    {
+      "km": 1.8,
+      "elev": 989
+    },
+    {
+      "km": 1.9,
+      "elev": 932
+    },
+    {
+      "km": 2,
+      "elev": 961
+    },
+    {
+      "km": 2.3,
+      "elev": 1032
+    },
+    {
+      "km": 2.6,
+      "elev": 1026
+    },
+    {
+      "km": 2.9,
+      "elev": 989
+    },
+    {
+      "km": 3.2,
+      "elev": 980
+    },
+    {
+      "km": 3.5,
+      "elev": 998
+    },
+    {
+      "km": 3.8,
+      "elev": 1004
+    },
+    {
+      "km": 3.9,
+      "elev": 1006
+    }
+  ]
+}

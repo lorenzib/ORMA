@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-neguggio-chiesa-di-san-giovanni-battista",
+  "distanceKm": 6.6,
+  "ascentM": 419,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 265
+    },
+    {
+      "km": 0.5,
+      "elev": 316
+    },
+    {
+      "km": 1,
+      "elev": 419
+    },
+    {
+      "km": 1.5,
+      "elev": 465
+    },
+    {
+      "km": 2,
+      "elev": 562
+    },
+    {
+      "km": 2.5,
+      "elev": 656
+    },
+    {
+      "km": 3,
+      "elev": 685
+    },
+    {
+      "km": 3.5,
+      "elev": 683
+    },
+    {
+      "km": 4.1,
+      "elev": 659
+    },
+    {
+      "km": 4.5,
+      "elev": 585
+    },
+    {
+      "km": 5,
+      "elev": 481
+    },
+    {
+      "km": 5.5,
+      "elev": 426
+    },
+    {
+      "km": 6,
+      "elev": 320
+    },
+    {
+      "km": 6.5,
+      "elev": 268
+    },
+    {
+      "km": 6.6,
+      "elev": 265
+    }
+  ]
+}

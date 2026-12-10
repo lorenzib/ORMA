@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-di-barmafredda-bagnau",
+  "distanceKm": 7.7,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1017
+    },
+    {
+      "km": 0.6,
+      "elev": 1090
+    },
+    {
+      "km": 1.2,
+      "elev": 1211
+    },
+    {
+      "km": 1.8,
+      "elev": 1236
+    },
+    {
+      "km": 2.3,
+      "elev": 1217
+    },
+    {
+      "km": 2.8,
+      "elev": 1337
+    },
+    {
+      "km": 3.4,
+      "elev": 1455
+    },
+    {
+      "km": 3.9,
+      "elev": 1504
+    },
+    {
+      "km": 4.1,
+      "elev": 1484
+    },
+    {
+      "km": 4.6,
+      "elev": 1412
+    },
+    {
+      "km": 5.2,
+      "elev": 1277
+    },
+    {
+      "km": 5.7,
+      "elev": 1241
+    },
+    {
+      "km": 6.3,
+      "elev": 1242
+    },
+    {
+      "km": 6.9,
+      "elev": 1123
+    },
+    {
+      "km": 7.5,
+      "elev": 1030
+    },
+    {
+      "km": 7.7,
+      "elev": 1017
+    }
+  ]
+}

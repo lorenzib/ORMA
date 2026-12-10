@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-virla-selle-di-pratetto",
+  "distanceKm": 3.4,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 894
+    },
+    {
+      "km": 0.3,
+      "elev": 924
+    },
+    {
+      "km": 0.5,
+      "elev": 944
+    },
+    {
+      "km": 0.8,
+      "elev": 946
+    },
+    {
+      "km": 1.1,
+      "elev": 968
+    },
+    {
+      "km": 1.3,
+      "elev": 974
+    },
+    {
+      "km": 1.6,
+      "elev": 1003
+    },
+    {
+      "km": 1.8,
+      "elev": 1007
+    },
+    {
+      "km": 2.1,
+      "elev": 977
+    },
+    {
+      "km": 2.3,
+      "elev": 974
+    },
+    {
+      "km": 2.6,
+      "elev": 939
+    },
+    {
+      "km": 2.9,
+      "elev": 943
+    },
+    {
+      "km": 3.1,
+      "elev": 931
+    },
+    {
+      "km": 3.4,
+      "elev": 907
+    }
+  ]
+}

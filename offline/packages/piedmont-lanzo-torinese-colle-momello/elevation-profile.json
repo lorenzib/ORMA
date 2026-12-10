@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lanzo-torinese-colle-momello",
+  "distanceKm": 5.1,
+  "ascentM": 274,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 505
+    },
+    {
+      "km": 0.3,
+      "elev": 504
+    },
+    {
+      "km": 0.4,
+      "elev": 514
+    },
+    {
+      "km": 0.8,
+      "elev": 588
+    },
+    {
+      "km": 1.2,
+      "elev": 613
+    },
+    {
+      "km": 1.5,
+      "elev": 604
+    },
+    {
+      "km": 1.9,
+      "elev": 594
+    },
+    {
+      "km": 2.3,
+      "elev": 689
+    },
+    {
+      "km": 2.5,
+      "elev": 734
+    },
+    {
+      "km": 2.6,
+      "elev": 716
+    },
+    {
+      "km": 3,
+      "elev": 614
+    },
+    {
+      "km": 3.4,
+      "elev": 603
+    },
+    {
+      "km": 3.8,
+      "elev": 613
+    },
+    {
+      "km": 4.2,
+      "elev": 597
+    },
+    {
+      "km": 4.6,
+      "elev": 531
+    },
+    {
+      "km": 5,
+      "elev": 509
+    },
+    {
+      "km": 5.1,
+      "elev": 505
+    }
+  ]
+}
