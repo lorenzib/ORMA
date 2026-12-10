@@ -178,10 +178,25 @@
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
-    // Render the same pill the browse-trail cards use, not a bespoke inline seal.
-    el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
-      ? window.DoloPawsIcons.badgeHtml(style, label)
-      : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    if (style === 'verified') {
+      // Verified is a green seal right after the title, its words on hover or
+      // tap (owner, 10 Dec). It follows the name if the name is written again.
+      el.className = 'td-title-seal';
+      el.setAttribute('role', 'img');
+      el.setAttribute('tabindex', '0');
+      el.setAttribute('aria-label', label);
+      el.setAttribute('data-tip', label);
+      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>';
+      const title = $('trailName');
+      const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
+      place();
+      if (title && window.MutationObserver) new MutationObserver(place).observe(title, { childList: true });
+    } else {
+      // Render the same pill the browse-trail cards use, not a bespoke inline seal.
+      el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
+        ? window.DoloPawsIcons.badgeHtml(style, label)
+        : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    }
     el.hidden = false;
   })();
 
@@ -397,16 +412,9 @@
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
-    // The trail level (trail-level.js): what the ground asks of any dog, in
-    // grey. Colour belongs to the dog's verdict, so the quiet line never says
-    // "Higher risk" in red beside a green "Strong option" (owner, 2 + 7 Dec).
-    const riskLine = $('tdRiskLine');
-    const levelOf = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(t);
-    if (riskLine && levelOf) {
-      const levelWords = { easy: tx('Easy trail'), moderate: tx('Moderate trail'), demanding: tx('Demanding trail') };
-      riskLine.innerHTML = `<span class="dp-badge dp-badge--level" title="${esc(tx('Trail level · the ground, for any dog'))}"><span>${esc(levelWords[levelOf.level] || levelOf.label)}</span></span>`;
-      riskLine.hidden = false;
-    }
+    // The trail level is not shown in the header (owner, 10 Dec): it had no
+    // explanation there and read like the Steepness figure below it. The
+    // score, its Why and the Steepness figure carry the same news.
     // A route that rides an open chairlift says so at the top, to everyone.
     // The recommendation card grades it; this is the plain fact.
     const lift = t.liftAccess || {};
@@ -431,7 +439,15 @@
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
-      tags.insertAdjacentHTML('beforeend', `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>${dog}${sun}`);
+      // Out of season: a clay strip above the title, so nobody plans the
+      // walk for the wrong month (owner, 10 Dec). In season stays a tag.
+      const strip = $('tdSeasonStrip');
+      if (chip.out && strip) {
+        strip.textContent = chip.label;
+        strip.hidden = false;
+      }
+      const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
+      tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
@@ -938,6 +954,7 @@
      route" cards, which a reader had to match up with each other. ----- */
   (function walkSteps() {
     const card = $('td2ParkingCard'), list = $('td2ParkingGrid'), maps = $('td2MapsLink');
+    const lineIcon = name => (window.ORMAIcons && typeof window.ORMAIcons.line === 'function' ? window.ORMAIcons.line(name) : '');
     if (!card || !list) return;
     const sp = t.startPoint || {};
     const lat = typeof sp.lat === 'number' ? sp.lat : t.lat;
@@ -987,7 +1004,9 @@
     // The turns, from the most specific record the walk has.
     let steps = [];
     if (Array.isArray(t.walkSteps) && t.walkSteps.length) {
-      steps = t.walkSteps.map(step => esc(trailWords(step)));
+      // Written short steps. Named signs are part of the step's sentence
+      // where they begin (owner's option A, 9 Dec): no chip.
+      steps = t.walkSteps.map(step => esc(trailWords(typeof step === 'string' ? step : step.text)));
     } else if (guidanceSteps) {
       steps = guidanceSteps.steps.map(step => step.source
         ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
@@ -1031,9 +1050,14 @@
       look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="td2-route-ref-list" aria-label="${tx('Trail numbers in order')}">${routeRefs.map((ref, index) =>
         `${index ? '<span class="td2-route-ref-arrow" aria-hidden="true">→</span>' : ''}<span class="td2-route-ref">${esc(ref)}</span>`).join('')}</span></div>`;
     } else if (t.signs && t.signs.text) {
-      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${esc(t.signs.kind)}">${esc(trailWords(t.signs.text))}</span></div>`;
+      // Drawn as it looks only once confirmed; else plain words, no chip.
+      const style = t.signs.confirmed ? esc(t.signs.kind) : 'plain';
+      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${style}">${esc(trailWords(t.signs.text))}</span></div>`;
     } else if (!SIGN_WORDS.test(stepText)) {
-      look = `<p class="tp-signs-gap">${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+      // The gap asks to be filled (owner's option B, 9 Dec): a walker who has
+      // seen the signs can send a photo of them.
+      look = `<div class="tp-signs-gap"><p>${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`
+        + `<button type="button" class="tp-signs-ask" data-fix-topic="signs">${lineIcon('camera')}${esc(tx('Seen them? Send a photo'))}</button></div>`;
     }
 
     // Step one: where to begin. The walk's own place when written for this
@@ -1098,6 +1122,24 @@
     if (status && slot) slot.appendChild(status);
     if (maps) maps.hidden = !hasStartPoint;
     if (hasStartPoint) wireTrailheadDirections(maps, status);
+    // "Something not right? Tell us": a private correction to this card or
+    // the walk's page (trail-corrections.js), checked before anything changes.
+    let fix = card.querySelector('.tp-fix');
+    if (!fix) {
+      fix = document.createElement('p');
+      fix.className = 'tp-fix';
+      list.insertAdjacentElement('afterend', fix);
+    }
+    fix.innerHTML = `${lineIcon('edit')}<span>${esc(tx('Something not right?'))} <button type="button" data-fix-topic="">${esc(tx('Tell us'))}</button></span>`;
+    if (!card.dataset.fixWired) {
+      card.dataset.fixWired = '1';
+      card.addEventListener('click', event => {
+        const button = event.target.closest('[data-fix-topic]');
+        if (!button || !window.OrmaTrailCorrections) return;
+        const topic = button.dataset.fixTopic;
+        window.OrmaTrailCorrections.open({ trail:t, topic, photoFirst:topic === 'signs', returnFocus:button });
+      });
+    }
     card.hidden = false;
   })();
 

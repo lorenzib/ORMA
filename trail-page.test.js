@@ -79,7 +79,7 @@ describe('trail page map controls', () => {
   });
 
   test('renders without waiting for authentication-delayed DOMContentLoaded', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     expect(html).toContain("firebase.src = 'firebase-init.js?v=20261209-1'");
     expect(html).toContain("window.addEventListener('load', scheduleTrailFirebase");
@@ -174,7 +174,7 @@ describe('trail page map controls', () => {
   });
 
   test('while a hike records on a phone, only the map, the calm panel and the hazard button show', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const live = '.td2 .trail-map-box.map-fs:has(.hk-live)';
     const hidden = html.slice(html.indexOf(`${live} :is(`), html.indexOf('{display:none!important;}', html.indexOf(`${live} :is(`)));
     for(const control of ['#detailLayersBtn', '.maplibregl-ctrl-top-right', '#mapExpandBtn', '.td2-elev',
@@ -191,7 +191,7 @@ describe('trail page map controls', () => {
   });
 
   test('uses the main-map Layers pattern and removes the redundant map key', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
     expect(document.querySelector('.map-key--bar')).toBeNull();
     expect(document.getElementById('detailLayersBtn')).not.toBeNull();
@@ -216,7 +216,7 @@ describe('trail page map controls', () => {
   });
 
   test('marked routes and relief are on by default, opt-out via the toggle', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const home = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'explore-map.js'), 'utf8');
     document.body.innerHTML = html;
@@ -241,7 +241,7 @@ describe('trail page map controls', () => {
   });
 
   test('contains a dedicated Nearby trails section and no bottom decision banner', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
 
     const nearbyWrap = document.getElementById('nearbyTrails');
@@ -319,11 +319,11 @@ describe('trail page map controls', () => {
   });
 
   test('the nearby list switches between all walks and similar ones, and offers Similar only when it changes the list', () => {
-    document.body.innerHTML = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    document.body.innerHTML = require('./test-support/trail-page-source')();
     const { current, others } = neighbourhood();
     const context = loadTrailScript({ document, trails:[current, ...others] });
     // Loading the script swaps in the page's loading shell: put the page back.
-    document.body.innerHTML = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    document.body.innerHTML = require('./test-support/trail-page-source')();
     const filter = document.getElementById('nearbyWalksFilter');
     const names = () => Array.from(document.querySelectorAll('#nearbyWalksList [data-nearby-show]'))
       .map(button => button.getAttribute('data-nearby-show'));
@@ -348,7 +348,7 @@ describe('trail page map controls', () => {
   });
 
   test('nearby walks show on the map from the start and are listed under it', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     document.body.innerHTML = html;
     const list = document.getElementById('nearbyWalks');
@@ -367,7 +367,7 @@ describe('trail page map controls', () => {
   });
 
   test('match, safety, risk, and live conditions each have one clear owner', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     document.body.innerHTML = html;
@@ -389,7 +389,7 @@ describe('trail page map controls', () => {
   });
 
   test('the description card has the same section-label treatment as other trail cards', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
 
     const about = document.querySelector('.td2-about');
@@ -403,11 +403,11 @@ describe('trail page map controls', () => {
   });
 
   test('map-rendering scripts rotate their cache keys with the detail markup', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
     expect(html).toContain('i18n.js?v=20261210-1');
-    expect(html).toContain('trail-app.bundle.js?v=20261208-1');
+    expect(html).toContain('trail-app.bundle.js?v=20261210-1');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
@@ -419,7 +419,7 @@ describe('trail page map controls', () => {
   });
 
   test('mobile offline actions remain boxed and no app-style tab bar is injected', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const mobile = fs.readFileSync(path.join(__dirname, 'trail-mobile.js'), 'utf8');
     const mobileCss = fs.readFileSync(path.join(__dirname, 'trail-mobile.css'), 'utf8');
 
@@ -434,7 +434,7 @@ describe('trail page map controls', () => {
   });
 
   test('has a visible provenance slot and loads photo provenance before photo renderers', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
     document.body.innerHTML = html;
 
@@ -452,7 +452,7 @@ describe('trail page map controls', () => {
   });
 
   test('keeps trail evidence internal and attributes weather beside its card', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
     document.body.innerHTML = html;
     expect(document.getElementById('trailEvidence')).toBeNull();
@@ -467,7 +467,7 @@ describe('trail page map controls', () => {
   });
 
   test('the map workspace places elevation below the map while dog fit stays alongside it', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
 
     const heroWeather = document.querySelector('.td2-hero-weather');
@@ -516,7 +516,7 @@ describe('trail page map controls', () => {
   });
 
   test('below-map content follows the requested story and logistics sequence', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
 
     const story = document.querySelector('.td2-story');
@@ -617,7 +617,7 @@ describe('trail page map controls', () => {
   // the itinerary already show. It was removed on 28 Oct 2026 at the owner's
   // request; nothing on the page may write it back.
   test('the trail page has no "On this route" card', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trailJs = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
     const css = fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8');
@@ -644,7 +644,7 @@ describe('trail page map controls', () => {
   });
 
   test('the hero groups compact facts, weather, and every primary trail action', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
 
     const copy = document.querySelector('.td2-hero-copy');
@@ -672,7 +672,7 @@ describe('trail page map controls', () => {
   });
 
   test('the name gloss sits under the name in light ink on the hero photo', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     // The base rule is dark grey for a light page; on the hero it vanished,
     // and with no grid area it fell below the action row.
     expect(html).toMatch(/\.td2-hero \.trail-name-gloss\{grid-area:gloss;[^}]*color:#D5DED6;/);
@@ -680,7 +680,7 @@ describe('trail page map controls', () => {
   });
 
   test('trail detail pages do not link to the scoring explainer', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const generator = fs.readFileSync(path.join(__dirname, 'scripts', 'generate-trail-pages.js'), 'utf8');
     const generatedPages = fs.readdirSync(path.join(__dirname, 'trails'))
       .filter(name => name.endsWith('.html'))
@@ -694,7 +694,7 @@ describe('trail page map controls', () => {
   test('the logged-in mobile layout keeps hero actions and the reading order of the page', () => {
     const mobile = fs.readFileSync(path.join(__dirname, 'trail-mobile.js'), 'utf8');
     const mobileCss = fs.readFileSync(path.join(__dirname, 'trail-mobile.css'), 'utf8');
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
 
     // About stays where the page puts it: after the dog cautions, hazards and
     // weather, the same order a guest reads (4 Dec audit).
@@ -711,7 +711,7 @@ describe('trail page map controls', () => {
   });
 
   test('routes without elevation data remove the current elevation card completely', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
 
     expect(trail).toContain("const elevationCard = document.getElementById('tdElevationPanel')");
@@ -720,7 +720,7 @@ describe('trail page map controls', () => {
   });
 
   test('the personalised match links to the scoring explanation', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const scoring = fs.readFileSync(path.join(__dirname, 'how-scoring-works.html'), 'utf8');
 
@@ -883,7 +883,7 @@ describe('trail page map controls', () => {
   });
 
   test('hike mode keeps live elevation visible and offers explicit relief choices', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const hikeMode = fs.readFileSync(path.join(__dirname, 'hike-mode.js'), 'utf8');
     document.body.innerHTML = html;
@@ -912,7 +912,7 @@ describe('trail page map controls', () => {
   });
 
   test('mobile map controls have dedicated zones and trail amenities start visible', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const detailPois = fs.readFileSync(path.join(__dirname, 'detail-pois.js'), 'utf8');
     const ui = fs.readFileSync(path.join(__dirname, 'trail-detail-ui.js'), 'utf8');
@@ -981,7 +981,7 @@ describe('trail page map controls', () => {
   });
 
   test('labels and positions automatic trail directions above the map-style switch', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     const source = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     expect(html).toContain('<span data-i18n="page.trail.getDirectionsToTrail">Get directions to trail</span>');
     expect(html).toContain('.map-nearest-directions{position:absolute;left:14px;bottom:56px;');
@@ -992,7 +992,7 @@ describe('trail page map controls', () => {
   });
 
   test('trail photos form a compact responsive rail without default figure spacing', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const html = require('./test-support/trail-page-source')();
     expect(html).toContain('grid-auto-columns:calc((100% - 24px)/4);gap:8px;');
     expect(html).toContain('.community-photo{margin:0;border:0;background:transparent;scroll-snap-align:start;}');
     expect(html).toContain('grid-auto-columns:calc((100% - 8px)/2);');
@@ -1009,7 +1009,7 @@ describe('trail page for a trail that does not exist', () => {
     const block = script.slice(start, script.indexOf('improveLoopStart(trail', start));
     const selectors = Array.from(block.matchAll(/document\.querySelector\('([^']+)'\)/g)).map(match => match[1]);
     expect(selectors.length).toBeGreaterThan(0);
-    const page = new DOMParser().parseFromString(fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8'), 'text/html');
+    const page = new DOMParser().parseFromString(require('./test-support/trail-page-source')(), 'text/html');
     const target = selectors.map(selector => page.querySelector(selector)).find(Boolean);
     expect(target).toBeTruthy();
     expect(target.querySelector('#trailName')).not.toBeNull();
@@ -1025,7 +1025,7 @@ describe('one list of nearby walks',()=>{
     const script=read('trail.js');
     expect(script).toContain("const gallery = document.getElementById('nearbyTrails');");
     expect(script).toContain("if(gallery) gallery.hidden = true;");
-    expect(read('trail.html')).toContain('id="nearbyWalksAll"');
+    expect(require('./test-support/trail-page-source')()).toContain('id="nearbyWalksAll"');
   });
   test('the gallery only draws when the list is empty',()=>{
     expect(read('trail-blueprint.js')).toContain("if (nearbyList && !nearbyList.hidden) { wrapEl.hidden = true; return; }");

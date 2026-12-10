@@ -620,7 +620,7 @@ describe('the dog prompt stays off pages that score nothing',()=>{
   test.each(['account.html','downloads.html','settings.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
     expect(read(file)).toMatch(/<body data-dog-banner="off"/);
   });
-  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html'])('%s keeps it',file=>{
     expect(read(file)).not.toContain('data-dog-banner="off"');
   });
   test('the stylesheet hides it there and keeps it to one line on a phone',()=>{

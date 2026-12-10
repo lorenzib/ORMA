@@ -41,13 +41,13 @@ describe('phone layouts', () => {
   });
 
   test('Compare is in More on the trail page, since phone cards do not carry it', () => {
-    const html = read('trail.html');
+    const html = require('./test-support/trail-page-source')();
     expect(html).toContain('<button id="tdMoreCompare" class="td2-more-item" type="button" hidden>');
     expect(read('trail-recommendation.js')).toContain("moreCompare.addEventListener('click', () => compare.click());");
   });
 
   test('the trail page reads map, score, dog cautions, hazards, weather, then the rest', () => {
-    const html = read('trail.html');
+    const html = require('./test-support/trail-page-source')();
     const phones = html.slice(html.indexOf('Phones (4 Dec audit): one reading order'));
     const order = name => Number(phones.split(name + '{order:')[1].split(';')[0]);
     const sequence = [

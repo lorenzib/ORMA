@@ -14,9 +14,7 @@ const all = fs.readdirSync(trailDirectory)
 const isRedirect = name => /<meta http-equiv="refresh"/.test(html(name));
 const redirects = all.filter(isRedirect);
 const pages = all.filter(name => !isRedirect(name));
-// Audit finding 1, pilot: these Google addresses serve the app page itself.
-const onePage = new Set(require('./data/one-page-pilot.json').slugs.map(slug => `${slug}.html`));
-const handoffPages = pages.filter(name => !onePage.has(name));
+const italian = name => fs.readFileSync(path.join(root, 'it', 'trails', name), 'utf8');
 
 describe('SEO-01 generated trail handoff', () => {
   test('covers the complete published trail-page set', () => {
@@ -39,37 +37,32 @@ describe('SEO-01 generated trail handoff', () => {
     }
   });
 
-  test.each([...onePage])('%s is the app trail page, findable as the same address', filename => {
-    const body = html(filename);
+  // One page per walk (owner, 10 Dec 2026; pilot of five walks, 23 Nov): the
+  // address search finds is the app trail page itself, carrying the words
+  // search reads on its first pass.
+  test.each(pages)('%s is the app trail page, findable as the same address', filename => {
     const slug = filename.replace(/\.html$/, '');
-    // Search reads it as the same page as before...
-    expect(body).toContain(`<link rel="canonical" href="https://www.app-orma.com/trails/${filename}">`);
-    expect(body).toContain(`<link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/trails/${filename}">`);
-    expect(body).toMatch(/<title id="pageTitle">[^<]+, dog-friendly trail, ORMA<\/title>/);
-    expect(body).toMatch(/<meta name="description" content="[^"]{40,}">/);
-    expect(body).toContain('<script type="application/ld+json">');
-    // ...and a visitor gets the app page: verdict, map, Save and Directions.
-    expect(body).toContain('<base href="../">');
-    expect(body).toContain(`p.set('id', ${JSON.stringify(slug)})`);
-    for(const id of ['trailName', 'recommendationDecision', 'detailSaveBtn', 'getDirectionsBtn', 'td2WhenCard']) {
-      expect(body).toContain(`id="${id}"`);
+    for (const [lang, body] of [['en', html(filename)], ['it', italian(filename)]]) {
+      const address = `https://www.app-orma.com/${lang === 'it' ? 'it/' : ''}trails/${filename}`;
+      // Search reads it as the same page as before...
+      expect(body).toContain(`<link rel="canonical" href="${address}">`);
+      expect(body).toContain(`<link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/trails/${filename}">`);
+      expect(body).toMatch(/<title id="pageTitle" data-orma-seo-title>[^<]+, (?:dog-friendly trail|sentiero adatto ai cani), ORMA<\/title>/);
+      expect(body).toMatch(/<meta name="description" content="[^"]{40,}">/);
+      expect(body).toContain('<script type="application/ld+json">');
+      expect(body).toContain(`<html lang="${lang}" data-orma-lang="${lang}">`);
+      // ...with the walk's name and words before any script runs...
+      expect(body).toMatch(/<h1 id="trailName" aria-busy="true">[^<]+<\/h1>/);
+      const words = (body.match(/<div class="orma-prefill" data-orma-prefill>([\s\S]*?)\n {12}<\/div>/) || [])[1] || '';
+      expect(words.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length).toBeGreaterThan(15);
+      // ...and a visitor gets the app page: verdict, map, Save and Directions.
+      expect(body).toContain(`<base href="${lang === 'it' ? '/' : '../'}">`);
+      expect(body).toContain(`p.set('id', ${JSON.stringify(slug)})`);
+      for (const id of ['trailName', 'recommendationDecision', 'detailSaveBtn', 'getDirectionsBtn', 'td2WhenCard']) {
+        expect(body).toContain(`id="${id}"`);
+      }
+      expect(body).not.toContain('<a class="sp-cta"');
+      expect(body).not.toMatch(/http-equiv="refresh"|location\.replace\s*\(/i);
     }
-    expect(body).not.toContain('<a class="sp-cta"');
-    expect(body).not.toMatch(/http-equiv="refresh"|location\.replace\s*\(/i);
-  });
-
-  test.each(handoffPages)('%s preserves discovery and hands off to one interactive trail', filename => {
-    const html = fs.readFileSync(path.join(trailDirectory, filename), 'utf8');
-    const canonical = `https://www.app-orma.com/trails/${filename}`;
-    const primary = html.match(/<a class="sp-cta" href="\.\.\/trail\.html\?id=([^"]+)">Open the full trail guide →<\/a>/g) || [];
-    const primaryIndex = html.indexOf('<a class="sp-cta"');
-    const articleIndex = html.indexOf('<div class="sp-body">');
-
-    expect(html).toContain(`<link rel="canonical" href="${canonical}">`);
-    expect(primary).toHaveLength(1);
-    expect(decodeURIComponent(primary[0].match(/\?id=([^"]+)/)[1])).toMatch(/^[a-z0-9._-]{1,80}$/i);
-    expect(primaryIndex).toBeGreaterThan(-1);
-    expect(primaryIndex).toBeLessThan(articleIndex);
-    expect(html).not.toMatch(/http-equiv="refresh"|location\.replace\s*\(/i);
   });
 });

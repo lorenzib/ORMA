@@ -56,8 +56,8 @@ describe("each trail's own words", () => {
     expect(Object.keys(names).filter(id => !ids.has(id))).toEqual([]);
     expect(names['valdisole-peio-paese-lago-covel']).toBe('Da Peio Paese al Lago Covel');
     // The Italian page copy carries it; the English page keeps the English.
-    expect(read('it/trails/peio-paese-lago-covel.html')).toContain('<h1>Da Peio Paese al Lago Covel</h1>');
-    expect(read('trails/peio-paese-lago-covel.html')).toContain('<h1>Peio Paese to Lago Covel</h1>');
+    expect(read('it/trails/peio-paese-lago-covel.html')).toContain('<h1 id="trailName" aria-busy="true">Da Peio Paese al Lago Covel</h1>');
+    expect(read('trails/peio-paese-lago-covel.html')).toContain('<h1 id="trailName" aria-busy="true">Peio Paese to Lago Covel</h1>');
   });
 
   test('an Italian trail page, one folder deeper, still finds the hazard scripts', () => {

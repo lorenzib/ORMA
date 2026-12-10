@@ -11,6 +11,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "the Sonnenalpe Nassfeld on the Nassfeld pass road (B90), the board’s start": "la Sonnenalpe Nassfeld sulla strada del passo di Nassfeld (B90), partenza indicata dalla scheda ufficiale",
   "Green alpine meadows below spruce forest under a grey summer sky at the Sonnenalpe Nassfeld, with a small lift hut and a gravel track": "Prati alpini verdi sotto un bosco di abeti rossi e un cielo estivo grigio alla Sonnenalpe Nassfeld, con una piccola casetta di un impianto e una strada sterrata",
   "Just under half in spruce and larch woods; the alpine pastures and the Sonnenalpe are open.": "Poco meno della metà nei boschi di abeti rossi e larici; i pascoli alpini e la Sonnenalpe sono aperti.",
+  "A loop from the Sonnenalpe Nassfeld across the summer pastures to two alpine dairies that make Gailtaler Almkäse.": "Un anello dalla Sonnenalpe Nassfeld attraverso i pascoli estivi fino a due malghe che producono il Gailtaler Almkäse.",
+  "On a lead": "Al guinzaglio",
+  "Cattle grazing": "Bovini al pascolo",
+  "Traffic and bikes": "Traffico e bici",
+  "Some shade": "Un po’ d’ombra",
+  "The whole walk, with a muzzle carried.": "Per tutta la passeggiata, con la museruola al seguito.",
+  "Alpine pastures in summer: short lead, give the herd room.": "Pascoli alpini d’estate: guinzaglio corto, lascia spazio alla mandria.",
+  "About 500 m by the B90, paved alp roads and a bike singletrail.": "Circa 500 m lungo la B90, strade d’alpeggio asfaltate e un singletrail per bici.",
+  "Under half the walk.": "Meno di metà della passeggiata.",
+  "Sonnenalpe Nassfeld": "Sonnenalpe Nassfeld",
+  "Where": "Dove",
+  "On the Nassfeld pass road (B90)": "Sulla strada del Passo di Pramollo (B90)",
   "From the Sonnenalpe Nassfeld along the Tressdorfer Almweg and the alp tracks and paths across the pastures to two cheese alps, and back to the Sonnenalpe, with short stretches beside the Nassfeld pass road (B90).": "Dalla Sonnenalpe Nassfeld lungo il Tressdorfer Almweg e le carrarecce e i sentieri d'alpeggio attraverso i pascoli fino a due malghe casearie, e ritorno alla Sonnenalpe, con brevi tratti accanto alla strada del passo di Nassfeld (B90).",
   "Summer meadows at the Sonnenalpe Nassfeld": "Prati estivi alla Sonnenalpe Nassfeld"
 });
