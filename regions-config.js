@@ -365,6 +365,11 @@
     ['Mösern', 47.3113, 11.1466, 'Seefeld plateau – Mösern', 'tyrol', 'innsbruck-land'],
     ['Reith bei Seefeld', 47.3010, 11.2010, 'Seefeld plateau – Reith', 'tyrol', 'innsbruck-land'],
     ['Baumkirchen', 47.3017, 11.5650, 'Hall-Wattens – Baumkirchen', 'tyrol', 'innsbruck-land'],
+    // Hall-Wattens batch 1 (10 Dec 2026): Absam and the Halltal, the Gnadenwald plateau, Wattens (OSM place nodes).
+    ['Absam', 47.2955, 11.5056, 'Hall-Wattens – Absam and the Halltal', 'tyrol', 'innsbruck-land'],
+    ['Gnadenwald – St. Martin', 47.3195, 11.5547, 'Hall-Wattens – Gnadenwald', 'tyrol', 'innsbruck-land'],
+    ['Gnadenwald – St. Michael', 47.3226, 11.5859, 'Hall-Wattens – Gnadenwald', 'tyrol', 'innsbruck-land'],
+    ['Wattens', 47.2919, 11.5928, 'Hall-Wattens – Wattens', 'tyrol', 'innsbruck-land'],
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
