@@ -1554,6 +1554,26 @@
         "highPoint": 506
       }
     },
+    "canavese-oa-305312972": {
+      "highPoint": 778,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "CANAVESE VILLAGE, Le miniere di Brosso (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/305312972",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "highPoint": 796,
       "snow": {
@@ -9362,6 +9382,272 @@
         "highPoint": 1358
       }
     },
+    "piedmont-oa-803866943": {
+      "highPoint": 830,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, PINEROLO Escursione a Monte Muretto (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/803866943",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804380804": {
+      "highPoint": 868,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, Sentiero dell’Amore e Sentiero Pirandello Coazze (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804380804",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804474832": {
+      "highPoint": 1134,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, RORÀ Anello dei Bandì (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804474832",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804474838": {
+      "highPoint": 915,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, PRAROSTINO Dai Piani alle Sonagliette e ritorno (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804474838",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804474855": {
+      "highPoint": 1232,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, VILLAR PELLICE Anello Comba - Pertusel (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804474855",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804506000": {
+      "highPoint": 1840,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, Punta Arbella da Campidaglio (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804506000",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-804949059": {
+      "highPoint": 1362,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, TRAVES Colle e punta Lunelle lungo il sentiero Frassati (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804949059",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-805363206": {
+      "highPoint": 1522,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, Anello sul Sentiero del Basilisco (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/805363206",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-806631087": {
+      "highPoint": 1619,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Val Susa Outdoor, BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/806631087",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-808939455": {
+      "highPoint": 1039,
+      "recommended": {
+        "months": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Turismo Torino e Provincia, LUSERNETTA Anello San Bernardo - Rocche Finestre (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/808939455",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-809202167": {
+      "highPoint": 1502,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Val Susa Outdoor, CONDOVE - L’anello del Truc Castelletto (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/809202167",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-809848066": {
+      "highPoint": 1963,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Val Susa Outdoor, CHIANOCCO - Alpe Balmafol (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/809848066",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "piedmont-oa-811967766": {
+      "highPoint": 1404,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1404
+      }
+    },
     "piedmont-san-mauro-superga": {
       "highPoint": 659,
       "snow": {
@@ -13218,6 +13504,20 @@
           "url": "https://www.outdooractive.com/it/r/806598959",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valsusa-rifugio-toesca": {
+      "highPoint": 1696,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1696
       }
     },
     "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {

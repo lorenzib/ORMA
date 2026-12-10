@@ -99216,6 +99216,1018 @@
       ],
       startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
       desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
+    },
+    'piedmont-oa-805363206': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “Anello sul Sentiero del Basilisco”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Cintano (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: none (a few metres of lane at the start); a short stretch of the Vallossera dirt road, the rest path and track. About 2.8 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line climbs the ridge and comes back down its lower part. Board months April to October. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Ponte Romano – Capannone – Vallossera (Cintano, Valle Sacra, Canavese)",
+      distance: 10.3,
+      elevation: 802,
+      hours: '4.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop with a shared stem: up the ridge from Ponte Romano, round the basin by the Capannone and Vallossera alps, and back down the lower part of the ridge path, as the board publishes it (10.3 km, 802 m up, 4:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Castellamonte drive up the Valle Sacra on the SP 59 to Cintano, cross the village and follow Via Alpi to Località Ponte Romano; there is room to park just past the road bridge.",
+        "sequence": "Take the cart track that climbs into the wood on the left bank of the Piova, beside the bridge. Past the ford on the Vernetto turn right, cross a small stream and gain the ridge, then follow it up. At about 1,126 m ignore the path on the left (you come back that way) and keep to the ridge, out of the wood and up through the pastures to the alps of Capannone at 1,447 m. Turn left on a gently rolling path, cross the Piova and the Rio Gavia and reach the Vallossera alps, where a dirt road arrives. Follow the road for a few hundred metres, then turn left on a steep path, faint at first, then clear. After a long descent turn left at a junction to the new wooden bridge and meet the path you came up, which you follow back down.",
+        "switches": "Cart track up the left bank of the Piova; right after the Vernetto ford; up the ridge, ignoring the path on the left at 1,126 m; pastures to the Capannone alps; left across the Piova and the Rio Gavia to Vallossera; a few hundred metres of dirt road, then left on a steep path down; left at the junction to the new wooden bridge; back down the way you came up.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Anello sul Sentiero del Basilisco (route description)",
+            "url": "https://www.outdooractive.com/it/r/805363206",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the Basilisk Path or of the alps above Cintano): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from Località Ponte Romano, by the road bridge over the Piova, Cintano, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 10.2 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Ponte Romano in Cintano up the ridge to the Capannone alps, across the Piova and the Rio Gavia to the Vallossera alps, down a steep path to the new wooden bridge and back down the outward path, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.3 km, 802 m up and 802 m down, 4:35 h (Turismo Torino e Provincia, Outdooractive); from 781 m at Ponte Romano to 1,492 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Anello sul Sentiero del Basilisco (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Cintano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.8 km of mountain path (T2), with a steep, at first faint descent from Vallossera: watch your dog’s footing","You ford the Vernetto and cross the Piova and the Rio Gavia: the streams run higher after rain or snowmelt","Cows graze the alps in summer: keep your dog on a short lead near the herds"],
+      terrainType: "Mountain path and track",
+      shadeDescription: "Shaded in the chestnut and oak woods of the lower half; the alps and pastures above are open.",
+      terrainDescription: "A long loop round the basin under Monte Calvo, Verzel and Quinzeina above Cintano, on the old paths that linked its summer alps, many still grazed. The lower half climbs through chestnut, oak and alder woods that have taken back old fields; the upper half crosses open pastures that turn white with flowering narcissi in the second half of May. The legend of the basilisk, a winged serpent guarding a treasure, gives the path its name.",
+      waterDescription: "There is no water point and nowhere to buy food or drink on the way, as the board warns: carry enough for you and your dog. The Piova, the Vernetto and the Rondonera streams are there for your dog to drink.",
+      dogNotes: "Cintano publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close near the grazing cattle at the alps.",
+      tips: "Start at Ponte Romano, above Cintano: 10.3 km and 802 m up, about 4½ hours, as the board lists. Go in late May for the narcissi, and stay on the paths.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Anello sul Sentiero del Basilisco", url: "https://www.outdooractive.com/it/r/805363206" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.446759, lng: 7.688902, label: "Località Ponte Romano, by the road bridge over the Piova, Cintano, the published start" },
+      desc: "A loop round the high basin above Cintano in the Valle Sacra: up a wooded ridge to the alps of Capannone, across three streams to Vallossera and back down through chestnut woods. The board lists 10.3 km and 802 m up."
+    },
+    'piedmont-oa-804506000': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “Punta Arbella da Campidaglio”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Pont Canavese, Ronco Canavese and Ribordone (no commune dog rule found online: national rule). No park or Natura 2000 site on the line (it stays outside the Gran Paradiso park). Roads: none, path all the way. The whole line is T2 on OSM (mountain_hiking): caution line, with the short easy ridge from the cross to the top. Out-and-back, as the board publishes it (6.1 km is the whole walk; the drawn line is about 8% longer). Board months April to October. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campidaglio – Alpe Nivolaj – Alpe Colmetto – Punta Arbella (above Pont Canavese, between Valle Soana and the Ribordone valley)",
+      distance: 6.1,
+      elevation: 757,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Campidaglio to Punta Arbella, as the board publishes it (6.1 km in all, 757 m up, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Pont Canavese drive up the Valle Soana road and, just before the tunnel, turn sharp left (signs for Lutta, Poetti, Monte Arbella). Go through all the hamlets to Campidaglio, where the road ends, and park at the end of the road or just before the hamlet.",
+        "sequence": "The trail signs are on the wall of an old house as you enter the hamlet. Climb straight up and, at a first grassy flat, head for a low building at the edge of the wood where the power line arrives. The path climbs on through the wood, passes between the two houses of Case Lumberto and reaches Pian Russa (the red waymarks are clear). Follow the path to Alpe Nivolaj; past its huts it climbs diagonally across the slope to the ridge shared with the Ribordone valley. Follow the ridge, keep right at the junction with the path from Frachiamo and climb to the huts of Alpe Colmetto, with its trough carved from a single stone. From here you see the cross on the fore-summit; from the cross a short, easy ridge leads in a few hundred metres to the summit and its wind rose. Come back the same way.",
+        "switches": "Signs on the old house wall in Campidaglio; straight up to the low building at the wood edge; between the Case Lumberto; Pian Russa; Alpe Nivolaj; diagonally to the ridge; right at the Frachiamo junction; Alpe Colmetto; the cross on the fore-summit; short ridge to Punta Arbella; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Punta Arbella da Campidaglio (route description)",
+            "url": "https://www.outdooractive.com/it/r/804506000",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path to Punta Arbella or of the view from the top): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from Frazione Campidaglio, at the end of the road, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 7 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Campidaglio by the red-waymarked path past Case Lumberto, Pian Russa, Alpe Nivolaj and Alpe Colmetto to the cross and the summit of Punta Arbella, then back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.1 km there and back, 757 m up and 757 m down, 3:25 h (Turismo Torino e Provincia, Outdooractive); from 1,120 m at Campidaglio to 1,877 m on Punta Arbella."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Punta Arbella da Campidaglio (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Pont Canavese, Ronco Canavese and Ribordone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The whole walk is a mountain path (T2), steep in places, with a short, easy ridge from the cross to the summit: keep your dog close there","The upper half is open and sunny on a south-facing ridge: avoid hot summer afternoons and carry water for your dog","Cows may graze the Nivolaj and Colmetto alps in summer: keep your dog on a short lead near them"],
+      terrainType: "Mountain path",
+      shadeDescription: "Some shade in the hazel, birch and beech wood at the start; from Alpe Nivolaj up the ridge is open.",
+      terrainDescription: "A steady climb to a lone summit between the Valle Soana and the Ribordone valley, right above Pont Canavese. The path starts in young hazel and birch woods with a few big beeches, crosses the summer alps of Nivolaj and Colmetto with their old stone-and-wood buildings and a trough cut from a single block, then climbs the sunny ridge through open grassland to the iron cross, the summit book and a small wooden Madonna in a niche. A short, easy ridge leads to the true summit and its wind rose, with a view all round.",
+      waterDescription: "There is nowhere to buy food or drink on the way, as the board warns: carry water and food for you and your dog. The trough at Alpe Colmetto may have water in summer, but do not count on it.",
+      dogNotes: "Pont Canavese, Ronco Canavese and Ribordone publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close near grazing cattle at the alps.",
+      tips: "Start at Campidaglio, where the road ends above Pont Canavese: 6.1 km there and back and 757 m up, about 3½ hours, as the board lists. Go on a clear day for the view.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Punta Arbella da Campidaglio", url: "https://www.outdooractive.com/it/r/804506000" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.433531, lng: 7.57072, label: "Frazione Campidaglio, at the end of the road, the published start" },
+      desc: "A steady climb from Campidaglio past the stone alps of Nivolaj and Colmetto to Punta Arbella, a lone summit above Pont Canavese with a view all round, and back the same way. The board lists 6.1 km and 757 m up."
+    },
+    'canavese-oa-305312972': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // CANAVESE VILLAGE (Turismo in Canavese) on Outdooractive: “Le miniere di Brosso”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Brosso (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 850 m of village streets in Brosso (13%, out and back), some track, the rest path and old paved mule track. OSM: no T2. Published one way with no return: built there and back on the same path (6.6 km, 411 m up and down; time measured, EU-DEM 25 m, DIN 33466: 3:08). The board’s own line makes short side trips to the mine sites, declared as sideTrips. Board months April to November. Publisher CANAVESE VILLAGE (Turismo in Canavese), OA verified partner. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Brosso – San Rocco – Pissun – Assa valley mines (Valchiusella, Canavese)",
+      distance: 6.6,
+      elevation: 411,
+      hours: '3.13',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CANAVESE VILLAGE publishes this walk one way on Outdooractive, down from Brosso to the mines (3.3 km, 133 m up and 278 m down, 1 h 10), and gives no return. ORMA walks it there and back on the same path: 6.6 km with 411 m up and 411 m down. The time, about 3 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza Sclopis in Brosso, where there is a large car park; you can also park by the Brosso swimming pool, which has a bar.",
+        "sequence": "From Piazza Sclopis follow the signs for the San Rocco chapel, which holds a display of minerals, then for the Pissun waterfall and the Brosso mines. Unusually, the walk first goes down into the bed of the Assa stream, where the mining works stood, past old iron forges, kilns, water tanks, mine entrances now closed and other buildings of the mines, with short turns to look at them as the board’s line goes. Come back the same way, climbing back up to Brosso.",
+        "switches": "Piazza Sclopis; signs for the San Rocco chapel; signs for the Pissun waterfall and the mines; down into the Assa valley past forges, kilns and mine entrances; back the same way up to Brosso.",
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Le miniere di Brosso (route description)",
+            "url": "https://www.outdooractive.com/it/r/305312972",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path past the Brosso mine sites): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from Piazza Sclopis, Brosso, as CANAVESE VILLAGE (Turismo in Canavese) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Piazza Sclopis in Brosso by the signs for the San Rocco chapel, the Pissun waterfall and the Brosso mines, down into the Assa valley, then back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.1 (OSM nodes 2676849790, 2676849816, 13890653084, 1234160380).",
+        elevation: "Official one way: 3.3 km, 133 m up and 278 m down, 1 h 10 (CANAVESE VILLAGE on Outdooractive). There and back on the same path: 6.6 km, 411 m up and 411 m down, between 524 m in the Assa valley and 773 m; about 3 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times it one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Le miniere di Brosso (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Brosso, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The old paved mule track can be slippery when damp or after rain, as the board warns: take it slowly with your dog","The mine entrances are closed and the ruins are old: keep your dog out of the buildings and away from the openings","The walk goes down first and climbs back at the end: keep some energy for the return to Brosso"],
+      terrainType: "Woodland path and old mule track",
+      shadeDescription: "Mostly in the wood of the Assa valley; the village streets at the start are open.",
+      terrainDescription: "A short walk into the history of the Brosso mines, which worked iron and pyrite in the Assa valley below the village. From Brosso the path goes down past the San Rocco chapel and its mineral display into the wooded stream bed, where old iron forges, firing kilns, water tanks, closed mine entrances and other mine buildings stand among the trees. The board suggests a visit to the Pissun waterfall on the Assa.",
+      waterDescription: "There is a bar by the Brosso swimming pool near the start, but nothing on the way: carry water for you and your dog. The Assa stream is there for your dog to drink.",
+      dogNotes: "Brosso publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog away from the old mine openings and ruins.",
+      tips: "Start in Piazza Sclopis, Brosso: 6.6 km there and back with 411 m up, about 3 hours measured by ORMA. Visit the mineral display in the San Rocco chapel and the Ca Martolo museum.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Le miniere di Brosso", url: "https://www.outdooractive.com/it/r/305312972" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.05,"note":"A short turn to a mine site and back, on the way down, as the board’s own line goes."},{"km":2.03,"note":"A side trip to the mine works by the Assa and back, as the board’s own line goes."},{"km":2.66,"note":"A short turn to a mine building and back, as the board’s own line goes."},{"km":3.73,"note":"The same mine building on the way back."},{"km":4.35,"note":"The same mine works by the Assa on the way back."},{"km":5.33,"note":"The same mine site on the way back up."}],
+      startPoint: { lat: 45.492523, lng: 7.803452, label: "Piazza Sclopis, Brosso, the published start" },
+      desc: "Down from Brosso, in the Valchiusella, into the Assa valley among the old forges, kilns and closed mine entrances of the Brosso mines, then back up the same way. The board lists 3.3 km one way; there and back is 6.6 km with 411 m up."
+    },
+    'piedmont-oa-808939455': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “LUSERNETTA Anello San Bernardo - Rocche Finestre”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Lusernetta (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; quiet asphalt lanes on part of the loop (the board counts 3.2 km of asphalt, 28%), the rest forest tracks and path. About 1.4 km of T2 (OSM mountain_hiking): caution line. Board months February to November. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lusernetta – San Bernardo – Rocca Vulpatera – Rocche Finestre (Val Pellice)",
+      distance: 11.3,
+      elevation: 539,
+      hours: '3.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lusernetta by San Bernardo, the Rocca Vulpatera and the Rocche Finestre cave, as the board publishes it (11.3 km, 539 m up, 3:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Lusernetta, in the lower Val Pellice, where there are free car parks.",
+        "sequence": "Climb from Lusernetta to San Bernardo, a hilltop with a small chapel, an inn, bowling lanes and a picnic area among the chestnuts. Go on to the Rocca Vulpatera viewpoint, with a giant bench and a climbing crag, then keep climbing towards Montoso on forest tracks and a few stretches of asphalt lane. At about 900 m go back into the wood to Pian Porcile and take the path for Rocche Finestre: the only real footpath of the walk, steep, up to the cave where the hermit “Mini Sant” lived for about ten years in the early 1900s. Go down quickly to the San Rocco chapel and follow the asphalt lane back to the start.",
+        "switches": "Lusernetta; up to San Bernardo (chapel, inn); Rocca Vulpatera viewpoint and giant bench; forest tracks and lanes towards Montoso; into the wood at about 900 m to Pian Porcile; steep path to the Rocche Finestre cave; down to the San Rocco chapel; asphalt lane back to Lusernetta.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, LUSERNETTA Anello San Bernardo - Rocche Finestre (route description)",
+            "url": "https://www.outdooractive.com/it/r/808939455",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path to Rocche Finestre or of the view from Rocca Vulpatera): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.3 km from The village centre of Lusernetta, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Lusernetta up to San Bernardo and the Rocca Vulpatera, towards Montoso to Pian Porcile, the path to the Rocche Finestre cave, down to the San Rocco chapel and back to Lusernetta, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.3 km, 539 m up and 539 m down, 3:50 h (Turismo Torino e Provincia, Outdooractive); from 503 m in Lusernetta to 1,006 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, LUSERNETTA Anello San Bernardo - Rocche Finestre (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Lusernetta, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path to Rocche Finestre is steep and often deep in fallen leaves, as the board warns: watch your dog’s footing (about 1.4 km of T2)","About a quarter of the loop is on quiet asphalt lanes, open to local traffic: keep your dog close there","Climbers use the crag at Rocca Vulpatera: keep your dog away from the foot of the rock"],
+      terrainType: "Forest tracks, path and quiet lanes",
+      shadeDescription: "Mostly in chestnut woods; the viewpoints and the lanes near the villages are open.",
+      terrainDescription: "A loop on the slopes above Lusernetta, at the mouth of the Val Pellice. It climbs through chestnut woods to San Bernardo, a hilltop with a small chapel and an inn, and to the Rocca Vulpatera, a viewpoint over the plain with a giant bench, then on forest tracks towards Montoso. The only real footpath, kept up by the Lusernetta forest-fire volunteers, climbs steeply to the cave at Rocche Finestre, home of the hermit “Mini Sant” early in the last century.",
+      waterDescription: "OSM maps a fountain on the loop and there is an inn at San Bernardo. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Lusernetta publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Lusernetta: 11.3 km and 539 m up, about 4 hours, as the board lists. The path to Rocche Finestre is slippery with leaves in autumn.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, LUSERNETTA Anello San Bernardo - Rocche Finestre", url: "https://www.outdooractive.com/it/r/808939455" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.802834, lng: 7.249862, label: "The village centre of Lusernetta, the published start" },
+      desc: "A loop above Lusernetta through chestnut woods to the San Bernardo chapel, the Rocca Vulpatera viewpoint and the hermit’s cave at Rocche Finestre, and back by the San Rocco chapel. The board lists 11.3 km and 539 m up."
+    },
+    'piedmont-oa-803866943': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “PINEROLO Escursione a Monte Muretto”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: San Pietro Val Lemina and Pinerolo (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: about 265 m of quiet lane from the church to the path (both ways), the rest path. About 2.1 km of T2 (OSM mountain_hiking, out and back): caution line. Published one way with the descent “seguendo a ritroso lo stesso sentiero” but timed one way: built there and back on the same path (4.2 km, 306 m up and down; time measured, EU-DEM 25 m, DIN 33466: 2:00). Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Defendente – Monte Muretto (San Pietro Val Lemina and Pinerolo)",
+      distance: 4.2,
+      elevation: 306,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Torino e Provincia publishes this walk one way on Outdooractive, up from San Defendente to Monte Muretto (2.1 km, 305 m up, 1 h), with the descent down the same path. ORMA walks it there and back on the same path: 4.2 km with 306 m up and 306 m down. The time, about 2 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Pinerolo follow the signs for San Pietro Val Lemina; past the village centre on Via Europa turn right into Via Mascagni and carry on along Via Costagrande to the church of San Defendente. Park in the church car park: there is no parking at the start of the path.",
+        "sequence": "Walk past the church of San Defendente on your left. A few metres on, keep right and follow the sign for Borgata Ussei in Galletto, straight on along the asphalt. After a few minutes the path starts on the right, well signed. At every junction follow the purple or white-and-red waymarks, very clear and backed up by twelve wooden crosses along the way, up to the Madonna della Neve chapel on top of Monte Muretto. Come back down the same path.",
+        "switches": "Past San Defendente on the left; right for Borgata Ussei in Galletto; straight on along the lane; path on the right; purple or white-and-red waymarks and twelve wooden crosses to the Madonna della Neve chapel; back down the same path.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, PINEROLO Escursione a Monte Muretto (route description)",
+            "url": "https://www.outdooractive.com/it/r/803866943",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path up Monte Muretto or of the Madonna della Neve chapel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from The church of San Defendente, Via Costagrande, as Turismo Torino e Provincia on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of San Defendente along the lane towards Borgata Ussei in Galletto, then the waymarked path (purple or white-and-red marks, twelve wooden crosses) to the Madonna della Neve chapel on Monte Muretto, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 305 m up and 1 m down, 1 h (Turismo Torino e Provincia on Outdooractive). There and back on the same path: 4.2 km, 306 m up and 306 m down, between 558 m at San Defendente and 862 m on Monte Muretto; about 2 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the climb only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, PINEROLO Escursione a Monte Muretto (its Outdooractive tour)",
+          "No dog rule found online for the Comune di San Pietro Val Lemina and the Comune di Pinerolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the path is a mountain path (T2), steady and steep in places: watch your dog’s footing on the way down","The first and last few hundred metres are on a quiet lane open to local traffic: keep your dog close"],
+      terrainType: "Woodland mountain path",
+      shadeDescription: "Almost all in the wood; the top by the chapel is a little clearing.",
+      terrainDescription: "A short, steady climb in the woods above San Pietro Val Lemina and Pinerolo, on a path marked by twelve wooden crosses, to the Madonna della Neve chapel on top of Monte Muretto. The space round the chapel is ideal for a picnic, as the board suggests.",
+      waterDescription: "There is no water or refreshment on the path, but the little square at the start has a fountain and a bar, as the board says. Carry water for your dog.",
+      dogNotes: "San Pietro Val Lemina and Pinerolo publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Park at the church of San Defendente: 4.2 km there and back and 306 m up, about 2 hours measured by ORMA. Bring a picnic for the clearing by the chapel.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, PINEROLO Escursione a Monte Muretto", url: "https://www.outdooractive.com/it/r/803866943" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.918411, lng: 7.315335, label: "The church of San Defendente, Via Costagrande, the published start" },
+      desc: "A short climb from the church of San Defendente, above Pinerolo, past twelve wooden crosses to the Madonna della Neve chapel on Monte Muretto, and back down the same path: 4.2 km there and back with 306 m up."
+    },
+    'piedmont-oa-804474832': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “RORÀ Anello dei Bandì”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rorà (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; a short stretch of village lane at the start and end. About 1.1 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the same short stretch from the village. Kept by the Comune di Rorà and the Comitato luoghi storici valdesi; clockwise recommended. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rorà – the Bandì heights above Gianavella and Tribulèt (Val Pellice)",
+      distance: 3.5,
+      elevation: 174,
+      hours: '1.47',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from Rorà over the Bandì heights, walked clockwise, as the board publishes it (3.5 km, 174 m up, 1:28 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Rorà, above Luserna San Giovanni in the Val Pellice, where there are free car parks.",
+        "sequence": "From the village take the signed Anello dei Bandì and walk it clockwise, as the board recommends. The loop climbs through the wood onto the Bandì heights above Gianavella, the house of Giosuè Gianavello, and Tribulèt, where he and his companions had their hiding places, and comes back down to the village by the same short stretch you left it.",
+        "switches": "Rorà centre; signs for the Anello dei Bandì, clockwise; up through the wood to the Bandì heights above Gianavella and Tribulèt; round and back down to Rorà.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, RORÀ Anello dei Bandì (route description)",
+            "url": "https://www.outdooractive.com/it/r/804474832",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path or of its main view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.5 km from The village centre of Rorà, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 6 OSM ways along the published line, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The signed Anello dei Bandì from Rorà, walked clockwise as the board recommends, over the heights above Gianavella and Tribulèt.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.5 km, 174 m up and 174 m down, 1:28 h (Turismo Torino e Provincia, Outdooractive); from 903 m to 1,057 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, RORÀ Anello dei Bandì (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Rorà, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km of mountain path (T2): watch your dog’s footing on roots and stones","The first and last metres are on the village lane: keep your dog close"],
+      terrainType: "Woodland path",
+      shadeDescription: "Almost all in the wood.",
+      terrainDescription: "A short loop in the woods above Rorà, in the Val Pellice, through the Bandì: the heights above Gianavella and Tribulèt where Giosuè Gianavello, the “Lion of Rorà”, and his companions, outlawed (“banditi”) for leading the Waldensian resistance against the Duke of Savoy in 1655, hid and raided the valley. Gianavello later wrote, in exile in Geneva, the instructions used in the Waldensians’ return of 1689. The loop is kept by the Comune di Rorà and the Waldensian historic-sites committee.",
+      waterDescription: "OSM maps a fountain in Rorà. Carry water on the loop, with a bowl for your dog.",
+      dogNotes: "Rorà publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Rorà and walk the loop clockwise: 3.5 km and 174 m up, about 1½ hours, as the board lists. The Waldensian museum and temple are in the village.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, RORÀ Anello dei Bandì", url: "https://www.outdooractive.com/it/r/804474832" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.792256, lng: 7.200259, label: "The village centre of Rorà, the published start" },
+      desc: "A short woodland loop above Rorà, in the Val Pellice, over the heights where the Waldensian leader Giosuè Gianavello and his outlawed companions hid in the 1650s. The board lists 3.5 km and 174 m up."
+    },
+    'piedmont-oa-804474855': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “VILLAR PELLICE Anello Comba - Pertusel”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villar Pellice (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 2.4 km of quiet hamlet lanes (36%: the road from Cuccuruc to Comba and the board’s return by the road down past Bodeina and Uccioire), the rest mule track and track. About 3.9 km of T2 (OSM mountain_hiking): caution line. Lollipop: the board’s own line leaves and returns by the mule track from the cemetery. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villar Pellice – Courbira – Cougn – Comba – Pertusel (Val Pellice)",
+      distance: 6.5,
+      elevation: 543,
+      hours: '2.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop with a shared stem from Villar Pellice to Pertusel and back by Bodeina and Cougn, as the board publishes it (6.5 km, 543 m up, 2:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the west side of the cemetery of Villar Pellice, near the Polivalente car park; buses run up the Val Pellice from Pinerolo.",
+        "sequence": "Follow the mule track that climbs with a few bends from the west side of the cemetery to Courbira, above the Rospart valley. It turns left to Cougn, a fairly well kept hamlet, and climbs on to meet the asphalt road near Borgata Cuccuruc (950 m). Follow the road to Borgata Comba, where the path starts again and climbs in bends and diagonals to Pertusel (1,181 m), a hamlet with a view over the wild Rospart valley opposite, the upper Val Pellice and the plain. For the way back, as the board advises, follow the road down towards the valley floor past Bodeina and Uccioire (870 m), take the road that climbs briefly towards Borgata Mottero as far as the next bend, then the level mule track to Cougn and back to Villar Pellice.",
+        "switches": "Mule track from the west side of the cemetery; Courbira; left to Cougn; up to the road near Cuccuruc; road to Comba; path to Pertusel; road down past Bodeina and Uccioire; road up towards Mottero to the next bend; level mule track to Cougn; back down to Villar Pellice.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, VILLAR PELLICE Anello Comba - Pertusel (route description)",
+            "url": "https://www.outdooractive.com/it/r/804474855",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the mule track to Pertusel or of the view from Pertusel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from The west side of the cemetery of Villar Pellice, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the cemetery of Villar Pellice by the mule track to Courbira and Cougn, the road from Cuccuruc to Comba, the path to Pertusel, the road down by Bodeina and Uccioire and the level mule track from the Mottero bend back to Cougn and the village; white-and-red waymarks and arrows with a roe deer, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.5 km, 543 m up and 543 m down, 2:50 h (Turismo Torino e Provincia, Outdooractive); from 684 m in Villar Pellice to 1,182 m at Pertusel."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, VILLAR PELLICE Anello Comba - Pertusel (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Villar Pellice, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.9 km of mountain path and mule track (T2): watch your dog’s footing on the stony bends","About a third of the loop is on quiet hamlet roads, open to local traffic: keep your dog close there"],
+      terrainType: "Mule track, path and hamlet lanes",
+      shadeDescription: "Mostly in chestnut, birch and oak wood; the hamlets and the roads are open.",
+      terrainDescription: "A loop on the slopes above Villar Pellice that people once terraced for potatoes, rye and above all vines (a place on the way is still called “tinage”, from the wine vat); today chestnut, birch and oak have taken them back. Old mule tracks and hamlet lanes link Cougn, Comba and Pertusel, a hamlet in a fine position over the wild Rospart valley, the upper Val Pellice and the plain.",
+      waterDescription: "OSM maps three fountains on the loop. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Villar Pellice publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the cemetery of Villar Pellice: 6.5 km and 543 m up, about 3 hours, as the board lists. Follow the white-and-red marks and the arrows with a roe deer.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, VILLAR PELLICE Anello Comba - Pertusel", url: "https://www.outdooractive.com/it/r/804474855" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.80937, lng: 7.159404, label: "The west side of the cemetery of Villar Pellice, the published start" },
+      desc: "A loop above Villar Pellice on old mule tracks and hamlet lanes, through the terraced slopes that once grew vines, to Pertusel and its view over the Rospart valley. The board lists 6.5 km and 543 m up."
+    },
+    'piedmont-oa-804474838': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Prarostino (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 1.2 km of quiet unclassified lane (18%, through Costabella), the rest track and path. OSM: no T2. The drawn line is a clean round. Made by the Servizi Territoriali per disabili adulti C.I.A.O. of Torre Pellice with CAI UGET Valpellice; waymarks with a ladybird. Board months all year. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colletta – Costabella – Sonagliette (Prarostino, Val Pellice)",
+      distance: 6.6,
+      elevation: 161,
+      hours: '1.92',
+      routeShape: 'loop',
+      routeShapeNote: "From the Piani to the Sonagliette and back, a round, as the board publishes it (6.6 km, 161 m up, 1:54 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Pinerolo head for San Secondo di Pinerolo and the Val Pellice, take the provincial road up to Prarostino and follow the signs for Località Colletta – Trattoria Piani, where there are free car parks by the Lia teaching wood.",
+        "sequence": "From Colletta follow the ladybird waymarks of the “Insieme lentamente” walk along the tracks and paths of the hill. About halfway you pass the open-air museum of Costabella, laid out on both sides of the lane, with old tools, implements and machines from the area, many of them in stone. Carry on to the Sonagliette and come back towards the Piani and Colletta as the waymarks lead.",
+        "switches": "Colletta and the Lia teaching wood; ladybird waymarks; open-air museum of Costabella along the lane; on to the Sonagliette; back towards the Piani and Colletta by the waymarks.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE (route description)",
+            "url": "https://www.outdooractive.com/it/r/804474838",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the Sonagliette tracks or of the open-air museum of Costabella): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.6 km from Località Colletta, Prarostino (Bosco didattico della Lia), as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 11 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The “Insieme lentamente” walk from Colletta, waymarked with a ladybird, past the open-air museum of Costabella to the Sonagliette and back, as the board publishes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.6 km, 161 m up and 161 m down, 1:54 h (Turismo Torino e Provincia, Outdooractive); between 777 m and 879 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Prarostino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km is on a quiet lane through Costabella, open to local traffic: keep your dog close there","Past the open-air museum, keep your dog away from the old tools and machines on display"],
+      terrainType: "Track, path and quiet lane",
+      shadeDescription: "Almost all in the wood.",
+      terrainDescription: "An easy, almost level walk on the wooded hill of Prarostino, made by the Torre Pellice day services for adults with disabilities with the CAI UGET Valpellice, who also made its ceramic ladybird waymarks. It passes the open-air museum of Costabella, laid out along the lane, with old tools, implements and machines of the area, many in stone, and the Lia teaching wood at Colletta, with labelled trees, boards, a fountain and picnic tables. It needs no more training than a stroll, as the board says.",
+      waterDescription: "There is a fountain at the Lia teaching wood by the start, and OSM maps more on the way. Carry a bowl for your dog.",
+      dogNotes: "Prarostino publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Colletta, Prarostino: 6.6 km and 161 m up, about 2 hours, as the board lists. The picnic tables of the Lia teaching wood are good for a rest at the end.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE", url: "https://www.outdooractive.com/it/r/804474838" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.836078, lng: 7.245359, label: "Località Colletta, Prarostino (Bosco didattico della Lia), the published start" },
+      desc: "An easy walk on the wooded hill of Prarostino from the Lia teaching wood to the Sonagliette and back, past an open-air museum of old tools, made with and for adults with disabilities. The board lists 6.6 km and 161 m up."
+    },
+    'piedmont-oa-804380804': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Coazze (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 670 m of village lanes (19%: Via Martoglio and the lanes through Ruffinera), the rest path. OSM: no T2. Lollipop: the board’s own line leaves and returns along the Passeggiata dell’Amore. Board months March to December. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Coazze – Borgata Ruffinera – the Faro (Coazze, Val Sangone)",
+      distance: 3.5,
+      elevation: 118,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop with a shared stem from Coazze up to the Faro and back, as the board publishes it (3.5 km, 118 m up, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza Gramsci in Coazze, at the head of the Val Sangone (a few spaces in the square, more along Viale Italia ’61); buses 252 and 253 run from Turin.",
+        "sequence": "From Piazza Gramsci walk along Via Martoglio and, a few metres past the corner with Via Dovis, turn left between some houses onto what soon becomes a path; it meets the Passeggiata dell’Amore. Take the path towards Borgata Ruffinera, cross the hamlet, and the path curves right and climbs to the Faro, the lighthouse monument. From the Faro cross the meadow again, turn right downhill and meet the almost level path back into Coazze.",
+        "switches": "Piazza Gramsci; Via Martoglio; left between the houses past Via Dovis; Passeggiata dell’Amore; towards Borgata Ruffinera; curve right up to the Faro; across the meadow and right downhill; level path back to Coazze.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone (route description)",
+            "url": "https://www.outdooractive.com/it/r/804380804",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the Path of Love or of the Faro above Coazze): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.5 km from Piazza Gramsci, Coazze, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 3.4 km, with 98% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Piazza Gramsci by Via Martoglio onto the Passeggiata dell’Amore, through Borgata Ruffinera up to the Faro, and back by the level path into Coazze, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.5 km, 118 m up and 118 m down, 1:30 h (Turismo Torino e Provincia, Outdooractive); from 746 m in Coazze to 862 m at the Faro."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Coazze, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start and end are on village streets in Coazze: keep your dog on a short lead there"],
+      terrainType: "Woodland path and village lanes",
+      shadeDescription: "Mostly shaded; the meadow by the Faro is open.",
+      terrainDescription: "A short, mostly shady loop above Coazze, at the head of the Val Sangone, ideal for a few cool hours in summer, as the board says. It follows the Passeggiata dell’Amore through Borgata Ruffinera to the Faro, a lighthouse monument built in 1961 for the centenary of Italian unity in memory of those who fell “for independence and freedom”, the highest point and a fine viewpoint with a giant bench. The board says it suits children too.",
+      waterDescription: "There are fountains and bars in Coazze; carry water on the loop, with a bowl for your dog.",
+      dogNotes: "Coazze publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Piazza Gramsci, Coazze: 3.5 km and 118 m up, about 1½ hours, as the board lists. Good for a cool summer morning.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone", url: "https://www.outdooractive.com/it/r/804380804" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.052333, lng: 7.295387, label: "Piazza Gramsci, Coazze, the published start" },
+      desc: "A short, shady loop from Coazze, at the head of the Val Sangone, along the Path of Love through Borgata Ruffinera to the 1961 lighthouse monument and its giant bench, and back. The board lists 3.5 km and 118 m up."
+    },
+    'piedmont-oa-804949059': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Turismo Torino e Provincia on Outdooractive: “TRAVES Colle e punta Lunelle lungo il sentiero Frassati”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Traves (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: none; about 160 m of dirt road, the rest mule track and path. OSM tags it hiking (T1), but the board says the short climb to Punta Lunelle is a steep trace with small rock steps at the top: caution line. Out-and-back, as the board publishes it; the turn to Punta Lunelle (10 minutes) and back is declared as a side trip. Board months March to November. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Traves – Pian Bracon – Colle Lunelle – Punta Lunelle (Valli di Lanzo)",
+      distance: 7.9,
+      elevation: 767,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Traves to Colle Lunelle on the Frassati path, with a 10-minute turn to Punta Lunelle, as the board publishes it (7.9 km in all, 767 m up, 3:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the Valli di Lanzo provincial road follow the signs for Ceres, turn left over the Stura bridge at Rozello, drive up and turn left into the town-hall square of Traves, where you park opposite the town hall and the church; there are fountains at the start.",
+        "sequence": "The path starts between the houses just before a left-hand bend (notice boards). Turn left at once and soon right, by the board about the old nail forge. The mule track enters the wood and reaches Pian Bracon, where there are a few tables under a small shelter in a birch wood. Just beyond, take the dirt road to the left, then soon the path climbing on the right (signs for the Sentiero Piergiorgio Frassati). Climb the mule track through larch and pine; higher up ignore the turn for Pugnetto and keep left. On a ridge, at a junction, go right towards Colle Lunelle, leaving the path to Colle Prà Lorenzo. Just before the col a sign points right to the rocky Punta Lunelle (10 minutes): a steep trace with small rock steps at the top, a cross and the summit book. Come back down to the junction, turn right and follow the mule track a few minutes to the grassy Colle Lunelle, the place for a long rest. Come back the same way.",
+        "switches": "Between the houses before the left bend; left, then right by the nail-forge board; mule track to Pian Bracon; dirt road left, then the Frassati path up on the right; keep left past the Pugnetto turn; right at the ridge junction towards Colle Lunelle; side trip right to Punta Lunelle and back; on to Colle Lunelle; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, TRAVES Colle e punta Lunelle lungo il sentiero Frassati (route description)",
+            "url": "https://www.outdooractive.com/it/r/804949059",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the Frassati path or on Colle Lunelle): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.9 km from The car park by the town hall and church of Traves, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Sentiero Piergiorgio Frassati from Traves by Pian Bracon to Colle Lunelle, with the short turn to Punta Lunelle, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.9 km there and back, 767 m up and 767 m down, 3:50 h (Turismo Torino e Provincia, Outdooractive); from 627 m in Traves to 1,380 m on Punta Lunelle."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, TRAVES Colle e punta Lunelle lungo il sentiero Frassati (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Traves, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The short climb to Punta Lunelle is a steep trace with small rock steps at the top: keep your dog on a short lead, or wait for it at the junction","The upper mule track is rocky: watch your dog’s paws on the way down","There is no water or food on the way, as the board warns: fill up at the fountains at the start"],
+      terrainType: "Mule track and mountain path",
+      shadeDescription: "Shaded in the young woods low down and among the larches and pines; the col and the summit are open.",
+      terrainDescription: "A climb from Traves, in the Valli di Lanzo, through places once busy with people: an old nail forge just after the start, young woods that still hide the old terraces, then a rockier mule track through larch and pine to the grassy Colle Lunelle. The ultrabasic rock of these mountains is hard for plants to colonise but holds rare species such as the scented Daphne and the endemic Euphorbia gibelliana; there were mines here centuries ago.",
+      waterDescription: "There is no water or refreshment on the way, as the board warns; there are fountains at the start. Carry water for you and your dog.",
+      dogNotes: "Traves publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Park opposite the town hall of Traves: 7.9 km there and back and 767 m up, about 4 hours, as the board lists. Colle Lunelle is the place for a long rest.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, TRAVES Colle e punta Lunelle lungo il sentiero Frassati", url: "https://www.outdooractive.com/it/r/804949059" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.71,"note":"Up to Punta Lunelle and back to the junction (about 10 minutes), as the board’s directions and line go."}],
+      startPoint: { lat: 45.269332, lng: 7.42817, label: "The car park by the town hall and church of Traves, the published start" },
+      desc: "An old mule track from Traves, in the Valli di Lanzo, past a nail forge and through larch and pine to the grassy Colle Lunelle, with a short steep turn to the rocky Punta Lunelle, and back the same way. The board lists 7.9 km and 767 m up."
+    },
+    'piedmont-oa-809848066': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “CHIANOCCO - Alpe Balmafol”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Chianocco (no commune dog rule found online: national rule). No park or Natura 2000 site on the line (the Orrido di Chianocco reserve lies far below). Roads: none; about 1.1 km of track, the rest path. About 2.4 km of T2 (OSM mountain_hiking), T2 on the board too: caution line. Out-and-back, as the board publishes it (4.8 km is the whole walk). Board months May to October. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alpe Combe – Pera Capel – Alpe Balmafol (Chianocco, Val di Susa)",
+      distance: 4.8,
+      elevation: 350,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Alpe Combe to Alpe Balmafol, as the board publishes it (4.8 km in all, 350 m up, 2:10 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the A32 at Chianocco, follow the SS25 about 1 km towards Bussoleno and turn right for Chianocco; above the village turn left for Borgate Baritlera and Molè. Past Molè the road narrows, partly gravel and partly asphalt; leave the car in the small car park on the dirt road to Alpe le Druge.",
+        "sequence": "From Alpe Combe take the path on the left, signed for Balmafol. After a traverse across the slope the path joins the old mule track coming up from the valley: here it steepens and climbs in many bends. At the top it passes the curious Pera Capel boulder and, after a last almost level stretch, reaches the Balmafol alp at 1,928 m. Come back the same way.",
+        "switches": "Path on the left from Alpe Combe (signs for Balmafol); traverse; join the mule track; steep climb in bends; Pera Capel; level stretch to Alpe Balmafol; back the same way.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), CHIANOCCO - Alpe Balmafol (route description)",
+            "url": "https://www.outdooractive.com/it/r/809848066",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the mule track to Balmafol or of the Pera Capel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from The small car park on the dirt road to Alpe le Druge, by Alpe Combe, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 9 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Alpe Combe by the path signed for Balmafol and the old mule track past the Pera Capel to Alpe Balmafol, then back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km there and back, 350 m up and 350 m down, 2:10 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 1,581 m to 1,923 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), CHIANOCCO - Alpe Balmafol (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Chianocco, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of mountain path (T2), steep in bends on the mule track: watch your dog’s footing on the way down","Mostly open slope: carry water for your dog on warm days","Cattle may graze the alps in summer: keep your dog on a short lead near them"],
+      terrainType: "Mountain path and mule track",
+      shadeDescription: "Mostly open slope, with little shade.",
+      terrainDescription: "A short climb high above Chianocco, in the Val di Susa: a traverse across the slope from Alpe Combe, then an old mule track that climbs in many bends, past the curious Pera Capel boulder, to the Balmafol alp at the top of the slope.",
+      waterDescription: "No water point is mapped on the route: carry water for you and your dog.",
+      dogNotes: "Chianocco publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Park by Alpe Combe above Chianocco: 4.8 km there and back and 350 m up, about 2 hours, as the board lists. The last part of the road is narrow and partly gravel.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), CHIANOCCO - Alpe Balmafol", url: "https://www.outdooractive.com/it/r/809848066" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.179483, lng: 7.164606, label: "The small car park on the dirt road to Alpe le Druge, by Alpe Combe, the published start" },
+      desc: "A short climb above Chianocco, in the Val di Susa, from Alpe Combe up an old mule track past the Pera Capel boulder to the Balmafol alp, and back the same way. The board lists 4.8 km and 350 m up."
+    },
+    'valsusa-rifugio-toesca': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “Il Rifugio Toesca”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Bussoleno and San Giorio di Susa (no commune dog rule found online). Most of the line (95%) is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS IT1110006: Alpi Cozie regulation art. 23, dogs on a lead. Roads: none (30 m of asphalt at Cortavetto), path all the way. About 3 km of T2 (OSM mountain_hiking), T2 on the board too: caution line. Out-and-back (paths 513A, 513 and 510), as the board publishes it (8.3 km is the whole walk). The road from Borgata Città to Cortavetto is closed in winter, as the page says; the board gives no months, so the season comes from the snow estimate. Held at build on 30 Nov because the only photo was 533 px; no photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cortavetto – Paradiso delle Rane – Rifugio Amprimo – Alpe Balmetta – Rifugio Toesca (Bussoleno and San Giorio di Susa, Val di Susa)",
+      distance: 8.3,
+      elevation: 489,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Cortavetto by Rifugio Amprimo to Rifugio Toesca, as the board publishes it (8.3 km in all, 489 m up, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the A32 at Chianocco, follow the SS24 to San Giorio di Susa and take the asphalt road about 10 km up to Borgata Cortavetto, where you park. The turn from Borgata Città to Cortavetto is closed in winter.",
+        "sequence": "From Cortavetto follow part of the Sentiero dei Franchi (waymark 513A, which joins path 513) past the two small ponds of the Paradiso delle Rane, where the common frog breeds. In about 40 minutes a mostly level path through beech and larch woods reaches Rifugio Amprimo (1,384 m). From the Amprimo carry on through the deep silver-fir wood of the Sapei (path 510) to Alpe Balmetta; from there a few steeper stretches lead in a little over an hour to Rifugio Toesca. Come back the same way.",
+        "switches": "Path 513A from Cortavetto (Sentiero dei Franchi), joining 513; ponds of the Paradiso delle Rane; Rifugio Amprimo; path 510 through the Sapei fir wood; Alpe Balmetta; steeper stretches to Rifugio Toesca; back the same way.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio Toesca (route description)",
+            "url": "https://www.outdooractive.com/it/r/811967958",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (path from Cortavetto via Rifugio Amprimo to Rifugio Toesca, summer): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from Cortavetto, by the Paradiso delle Rane, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 513A and 513 (Sentiero dei Franchi) from Cortavetto to Rifugio Amprimo, then path 510 by Alpe Balmetta to Rifugio Toesca, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.3 km there and back, 489 m up and 489 m down, 3:00 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 1,243 m to 1,711 m at Rifugio Toesca."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio Toesca (its Outdooractive tour)",
+          "Most of the line is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS IT1110006, run by the Alpi Cozie protected-areas authority, whose regulation (art. 23) allows dogs of any breed only on a lead",
+          "No dog rule found online for the Comune di Bussoleno and the Comune di San Giorio di Susa, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation","About 3 km of mountain path (T2), with a few steeper stretches above Alpe Balmetta: watch your dog’s footing","Frogs breed in the Paradiso delle Rane ponds: keep your dog out of the water there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly in beech, larch and silver-fir woods; the alp and the hut are open.",
+      terrainDescription: "A walk in the Orsiera-Rocciavrè park above the Val di Susa, partly on the old Sentiero dei Franchi. It passes the two small ponds of the Paradiso delle Rane, where the common frog breeds, follows a mostly level path through beech and larch to Rifugio Amprimo, then climbs through the deep silver-fir wood of the Sapei, one of the finest in the park, to Alpe Balmetta and Rifugio Toesca.",
+      waterDescription: "Rifugio Amprimo and Rifugio Toesca serve food and drink when open; there are streams on the way. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Most of the walk is in the Orsiera-Rocciavrè natural park: its regulation allows dogs only on a lead, so keep your dog on a lead for the whole walk.",
+      tips: "Park at Cortavetto: 8.3 km there and back and 489 m up, about 3 hours, as the board lists. Check the huts’ opening days before you go.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio Toesca", url: "https://www.outdooractive.com/it/r/811967958" },
+        { label: "Ente di gestione delle aree protette delle Alpi Cozie, Regolamento delle aree protette (art. 23, dogs on a lead)", url: "https://www.servizipubblicaamministrazione.it/venere_storico_2/prcrsr597/Data/Allegati/PRAS-2021-00024-A1.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.102797, lng: 7.165405, label: "Cortavetto, by the Paradiso delle Rane, the published start" },
+      desc: "A walk in the Orsiera-Rocciavrè park from Cortavetto, past the frog ponds of the Paradiso delle Rane and Rifugio Amprimo, through the silver-fir wood of the Sapei to Rifugio Toesca, and back the same way. The board lists 8.3 km and 489 m up."
+    },
+    'piedmont-oa-811967766': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “Il Rifugio GEAT Val Gravio da Travers a Mont”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: San Giorio di Susa and Bussoleno (no commune dog rule found online). About two thirds of the line is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS IT1110006: Alpi Cozie regulation art. 23, dogs on a lead. Roads: none; about 440 m of dirt road, the rest path. OSM: hiking (T1) on most of it; the board grades it T2: caution line. Published one way with no return: built there and back on the same path (7.4 km, 176 m up and down; time measured, EU-DEM 25 m, DIN 33466: 2:26). The road from Borgata Città to Cortavetto is closed in winter, as the page says; the board gives no months, so the season comes from the snow estimate. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cortavetto – Paradiso delle Rane – Travers a Mont – Rifugio GEAT Val Gravio (San Giorio di Susa, Val di Susa)",
+      distance: 7.4,
+      elevation: 176,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Val Susa Outdoor publishes this walk one way on Outdooractive, from Cortavetto to Rifugio GEAT Val Gravio (3.7 km, 143 m up and 33 m down, 1 h 10), and gives no return. ORMA walks it there and back on the same path: 7.4 km with 176 m up and 176 m down. The time, about 2 h 25, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the A32 at Chianocco, follow the SS24 to San Giorio di Susa and take the asphalt road about 10 km up to Borgata Cortavetto, where you park (or park at Borgata Città). The turn from Borgata Città to Cortavetto is closed in winter.",
+        "sequence": "From Cortavetto walk to the little hamlet of Travers a Mont, with a short detour first to the pretty pond of the Paradiso delle Rane. Follow the signs for Rifugio GEAT Val Gravio along a stretch of the Sentiero dei Franchi, through thick chestnut and beech woods on gentle slopes. At the junction with the path that comes up from Borgata Adret carry on, still on easy slopes, to the hut. Come back the same way.",
+        "switches": "Cortavetto; short detour to the Paradiso delle Rane pond; Travers a Mont; signs for Rifugio GEAT Val Gravio on the Sentiero dei Franchi; straight on at the junction with the path from Adret; the hut; back the same way.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio GEAT Val Gravio da Travers a Mont (route description)",
+            "url": "https://www.outdooractive.com/it/r/811967766",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the Sentiero dei Franchi to Rifugio GEAT Val Gravio): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from Località Cortavetto, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Cortavetto by the Paradiso delle Rane and Travers a Mont, then the Sentiero dei Franchi signed for Rifugio GEAT Val Gravio, past the junction with the path from Adret to the hut, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.7 km, 143 m up and 33 m down, 1 h 10 (Val Susa Outdoor on Outdooractive). There and back on the same path: 7.4 km, 176 m up and 176 m down, between 1,264 m and 1,374 m; about 2 h 25 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times it one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio GEAT Val Gravio da Travers a Mont (its Outdooractive tour)",
+          "About two thirds of the line is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS IT1110006, run by the Alpi Cozie protected-areas authority, whose regulation (art. 23) allows dogs of any breed only on a lead",
+          "No dog rule found online for the Comune di San Giorio di Susa and the Comune di Bussoleno, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Much of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation","Frogs breed in the Paradiso delle Rane pond: keep your dog out of the water there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Almost all in thick chestnut and beech woods.",
+      terrainDescription: "An easy, almost level walk above the Val di Susa on a stretch of the old Sentiero dei Franchi, at the edge of the Orsiera-Rocciavrè park: from Cortavetto by the pond of the Paradiso delle Rane and the little hamlet of Travers a Mont, then through thick chestnut and beech woods on gentle slopes to the GEAT Val Gravio hut.",
+      waterDescription: "The GEAT Val Gravio hut serves food and drink when open. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Much of the walk is in the Orsiera-Rocciavrè natural park: its regulation allows dogs only on a lead, so keep your dog on a lead for the whole walk.",
+      tips: "Park at Cortavetto: 7.4 km there and back and 176 m up, about 2½ hours measured by ORMA. Check the hut’s opening days before you go.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), Il Rifugio GEAT Val Gravio da Travers a Mont", url: "https://www.outdooractive.com/it/r/811967766" },
+        { label: "Ente di gestione delle aree protette delle Alpi Cozie, Regolamento delle aree protette (art. 23, dogs on a lead)", url: "https://www.servizipubblicaamministrazione.it/venere_storico_2/prcrsr597/Data/Allegati/PRAS-2021-00024-A1.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.102797, lng: 7.165405, label: "Località Cortavetto, the published start" },
+      desc: "A gentle walk in chestnut and beech woods on the Sentiero dei Franchi, from Cortavetto by the Paradiso delle Rane pond and Travers a Mont to the GEAT Val Gravio hut, and back the same way: 7.4 km with 176 m up."
+    },
+    'piedmont-oa-806631087': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bruzolo (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 425 m of asphalt lane at the end (Meisonardi to Bigiardi) and about 2.2 km of dirt road, the rest mule track and path. About 8.3 km of T2 (OSM mountain_hiking), T2 on the board too: caution line. Board months March to June and September to November (the board advises against high summer for the heat). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bigiardi – Lunere – Colletto – Prato Ferodo – Combette – Comba (Bruzolo, Val di Susa)",
+      distance: 11.8,
+      elevation: 690,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Bigiardi up to the Colletto and back by Combette and Comba, as the board publishes it (11.8 km, 690 m up, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the A32 at Borgone, take the SS25 towards Susa to Bruzolo and drive about 7 km up the asphalt road, in good condition, to Borgata Bigiardi, where you park.",
+        "sequence": "From Bigiardi follow the dirt road north up to Lunere. At the junction take the left-hand road for the Colletto, then the mule track up to the Rio Sicardera. Across the stream the mule track climbs through beech and pine to the Colletto, where a few old huts remain. From the Colletto bear left across wide pastures towards the Prato Ferodo alp and, past it, go down to the ruins of the old “balma” (rock shelter); take the path that crosses two small streams and joins the old mule track down to Pavaglione and Bianchi. Take path Sb 542 down to Borgata Combette and on to the Madonna della Neve chapel. A long, level traverse leads to Borgata Comba; carry on along the dirt road to Borgata Meisonardi, then the asphalt road back to Bigiardi.",
+        "switches": "Dirt road north from Bigiardi to Lunere; left at the junction for the Colletto; mule track to the Rio Sicardera and up to the Colletto; left across the pastures past Prato Ferodo; down to the ruined balma; path over two streams to the old mule track; Pavaglione and Bianchi; path Sb 542 to Combette and the Madonna della Neve chapel; level traverse to Comba; dirt road to Meisonardi; asphalt road back to Bigiardi.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto (route description)",
+            "url": "https://www.outdooractive.com/it/r/806631087",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the mule track to the Colletto or of the pastures above Bruzolo): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.8 km from Borgata Bigiardi, Bruzolo, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Bigiardi by the dirt road to Lunere and the mule track to the Colletto, across the pastures by Prato Ferodo, the old mule track down to Pavaglione, path Sb 542 by Combette and the Madonna della Neve chapel, and the traverse by Comba and Meisonardi back to Bigiardi, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.8 km, 690 m up and 690 m down, 5:00 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 944 m to 1,603 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Bruzolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the loop is mountain path and mule track (about 8.3 km of T2): watch your dog’s footing, and allow the full 5 hours","The board advises against high summer, when it is too hot: go in spring or autumn","The last stretch from Meisonardi to Bigiardi is on an asphalt lane: keep your dog close there"],
+      terrainType: "Mule track, mountain path and dirt road",
+      shadeDescription: "Mostly in beech, pine and chestnut woods; the pastures round the Colletto and Prato Ferodo are open.",
+      terrainDescription: "A long loop on the “Sentieri degli Ultimi”, the paths of the last people who lived on the slopes above Bruzolo, in the Val di Susa. A mule track climbs through beech and pine to the Colletto and its old huts, wide pastures lead past the Prato Ferodo alp and a ruined rock shelter, and old mule tracks come down through the hamlets of Pavaglione, Bianchi and Combette to the Madonna della Neve chapel, then along a long level traverse to Comba.",
+      waterDescription: "You cross the Rio Sicardera and two small streams, where your dog can drink; there is nowhere to buy food or drink. Carry water for you and your dog.",
+      dogNotes: "Bruzolo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Borgata Bigiardi, 7 km above Bruzolo: 11.8 km and 690 m up, about 5 hours, as the board lists. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto", url: "https://www.outdooractive.com/it/r/806631087" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.153779, lng: 7.209085, label: "Borgata Bigiardi, Bruzolo, the published start" },
+      desc: "A long loop above Bruzolo, in the Val di Susa, by old mule tracks through beech and pine to the huts of the Colletto, across wide pastures and down by the hamlets and the Madonna della Neve chapel. The board lists 11.8 km and 690 m up."
+    },
+    'piedmont-oa-809202167': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail photo-held walks, Piedmont batch 1 (holds-piedmont-aosta-1); route-map picture, owner 10 December).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “CONDOVE - L’anello del Truc Castelletto”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Condove (no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 500 m of hamlet lanes (4%), about 950 m of dirt road, the rest path. About 970 m of T2 (OSM mountain_hiking), T2 on the board: caution line. The drawn line is a clean loop. Board months March to May and September to November. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mocchie – Bonaudi – Muni – Alpe Comba di Breno – Truc Castelletto – Cordole – Magnotti (Condove, Val di Susa)",
+      distance: 11.8,
+      elevation: 775,
+      hours: '4.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Mocchie up to the Truc Castelletto and back by Cordole and Magnotti, as the board publishes it (11.8 km, 775 m up, 4:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the SS24, at the Condove roundabout by the Gravio picnic area, follow the signs for Mocchie: the road climbs steeply in places past many hamlets; at every junction keep following the signs for Mocchie. In the small village of Mocchie park in the square in front of the church of San Saturnino.",
+        "sequence": "From Mocchie take the path from the cemetery towards Borgata Bonaudi and carry on to Muni, with fine views of the Sacra di San Michele and the lower valley. From the hamlet take the path up the mountain to the junction with the wayside shrine of San Francesco, and there go right. You walk first through broadleaf woods of chestnut, birch and beech, then through a fine pine wood, on a gently graded path. At the ruins of Alpe Comba di Breno Inferiore tackle the last climb to the Truc Castelletto, with a splendid view. From there go down to the hamlets of Cordole, Magnotti and Bonaudi, and back to Mocchie.",
+        "switches": "Path from the cemetery of Mocchie to Bonaudi; on to Muni; path up to the San Francesco shrine junction, then right; broadleaf and pine woods; ruins of Alpe Comba di Breno Inferiore; last climb to the Truc Castelletto; down by Cordole and Magnotti to Bonaudi; back to Mocchie.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - L’anello del Truc Castelletto (route description)",
+            "url": "https://www.outdooractive.com/it/r/809202167",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on the path to the Truc Castelletto or of the view from it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.8 km from The square in front of the church of San Saturnino, Mocchie (Condove), as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 11.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Mocchie by Bonaudi and Muni, right at the San Francesco shrine, through the woods to Alpe Comba di Breno Inferiore and the Truc Castelletto, and down by Cordole, Magnotti and Bonaudi to Mocchie, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.8 km, 775 m up and 775 m down, 4:45 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 791 m to 1,477 m on the Truc Castelletto."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - L’anello del Truc Castelletto (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Condove, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 10 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1 km of mountain path (T2), on the last climb to the Truc Castelletto: watch your dog’s footing","A long walk (4:45 h): carry water for your dog, as there is none on the way","The hamlets at the start and end have short stretches of lane: keep your dog close there"],
+      terrainType: "Woodland and mountain path",
+      shadeDescription: "Mostly in broadleaf and pine woods; the top of the Truc Castelletto is open.",
+      terrainDescription: "A loop above Condove, in the lower Val di Susa, from the mountain village of Mocchie through the hamlets of Bonaudi and Muni, with fine views of the Sacra di San Michele. A gently graded path climbs through broadleaf woods of chestnut, birch and beech and then a fine pine wood to the ruins of Alpe Comba di Breno, and a last climb leads to the Truc Castelletto viewpoint before the descent by the hamlets of Cordole and Magnotti.",
+      waterDescription: "No drinking water is mapped on the route: carry enough for you and your dog.",
+      dogNotes: "Condove publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Park in front of San Saturnino in Mocchie: 11.8 km and 775 m up, about 4¾ hours, as the board lists. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - L’anello del Truc Castelletto", url: "https://www.outdooractive.com/it/r/809202167" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.136108, lng: 7.291605, label: "The square in front of the church of San Saturnino, Mocchie (Condove), the published start" },
+      desc: "A loop above Condove from Mocchie through broadleaf and pine woods to the ruins of Alpe Comba di Breno and the Truc Castelletto viewpoint, with views of the Sacra di San Michele, and back by the hamlets. The board lists 11.8 km and 775 m up."
     }
   };
 

@@ -3783,6 +3783,81 @@
       "name": "The Sentiero delle Creste on the Nevegal to the Col Visentin",
       "slug": "sentiero-delle-creste-nevegal",
       "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
+    },
+    "piedmont-oa-805363206": {
+      "name": "The Basilisk Path loop above Cintano",
+      "slug": "cintano-sentiero-del-basilisco",
+      "gloss": "a loop round the high basin above Cintano in the Valle Sacra, through chestnut woods and over three streams to summer alps that turn white with narcissi in late May"
+    },
+    "piedmont-oa-804506000": {
+      "name": "Punta Arbella from Campidaglio",
+      "slug": "pont-canavese-punta-arbella",
+      "gloss": "a steady climb from the end of the road at Campidaglio, past the old stone alps of Nivolaj and Colmetto, to a lone summit above Pont Canavese with a view all round"
+    },
+    "canavese-oa-305312972": {
+      "name": "The Brosso mines along the Assa",
+      "slug": "brosso-miniere",
+      "gloss": "down from Brosso into the Assa valley, where the old iron forges, kilns, water tanks and closed mine entrances of the Brosso mines lie in the wood, and back"
+    },
+    "piedmont-oa-808939455": {
+      "name": "San Bernardo and Rocche Finestre loop from Lusernetta",
+      "slug": "lusernetta-san-bernardo-rocche-finestre",
+      "gloss": "a loop above Lusernetta through chestnut woods to the San Bernardo chapel, the Rocca Vulpatera viewpoint and the cave of the hermit “Mini Sant” at Rocche Finestre"
+    },
+    "piedmont-oa-803866943": {
+      "name": "Monte Muretto from San Defendente",
+      "slug": "san-pietro-val-lemina-monte-muretto",
+      "gloss": "a short, steady climb past twelve wooden crosses to the Madonna della Neve chapel on Monte Muretto, above Pinerolo, and back"
+    },
+    "piedmont-oa-804474832": {
+      "name": "The Bandì loop above Rorà",
+      "slug": "rora-anello-dei-bandi",
+      "gloss": "a short loop above Rorà on the heights where Giosuè Gianavello, the “Lion of Rorà”, and his outlawed Waldensian companions hid in the 1650s"
+    },
+    "piedmont-oa-804474855": {
+      "name": "The Comba – Pertusel loop above Villar Pellice",
+      "slug": "villar-pellice-comba-pertusel",
+      "gloss": "a loop on the old terraced slopes above Villar Pellice, by mule track and hamlet lanes to Pertusel, a hamlet with a view over the wild Rospart valley"
+    },
+    "piedmont-oa-804474838": {
+      "name": "From the Piani to the Sonagliette, Prarostino",
+      "slug": "prarostino-piani-sonagliette",
+      "gloss": "an easy walk on the Prarostino hill from the Lia teaching wood to the Sonagliette and back, past an open-air museum of old tools, made with and for adults with disabilities"
+    },
+    "piedmont-oa-804380804": {
+      "name": "The Path of Love and the Pirandello Path, Coazze",
+      "slug": "coazze-sentiero-amore-pirandello",
+      "gloss": "a short, shady loop from Coazze, at the head of the Val Sangone, through Borgata Ruffinera to the 1961 lighthouse monument and its giant bench"
+    },
+    "piedmont-oa-804949059": {
+      "name": "Colle and Punta Lunelle on the Frassati path from Traves",
+      "slug": "traves-colle-punta-lunelle",
+      "gloss": "an old mule track from Traves, past a nail forge and terraced woods, up to the grassy Colle Lunelle, with a short steep turn to the rocky Punta Lunelle"
+    },
+    "piedmont-oa-809848066": {
+      "name": "Alpe Balmafol from Alpe Combe",
+      "slug": "chianocco-alpe-balmafol",
+      "gloss": "a short climb above Chianocco from Alpe Combe, across the slope and up an old mule track in bends, past the odd Pera Capel boulder to the Balmafol alp"
+    },
+    "valsusa-rifugio-toesca": {
+      "name": "Rifugio Toesca from Cortavetto",
+      "slug": "bussoleno-rifugio-toesca",
+      "gloss": "a walk in the Orsiera-Rocciavrè park from Cortavetto, past the frog ponds of the Paradiso delle Rane and Rifugio Amprimo, through the silver-fir wood of the Sapei to Rifugio Toesca"
+    },
+    "piedmont-oa-811967766": {
+      "name": "Rifugio GEAT Val Gravio from Cortavetto by Travers a Mont",
+      "slug": "san-giorio-rifugio-geat-val-gravio-travers-a-mont",
+      "gloss": "a gentle walk in chestnut and beech woods on the Sentiero dei Franchi, from Cortavetto by the frog pond of the Paradiso delle Rane and the hamlet of Travers a Mont to the GEAT Val Gravio hut, and back"
+    },
+    "piedmont-oa-806631087": {
+      "name": "The Colletto loop from Bigiardi (Sentieri degli Ultimi)",
+      "slug": "bruzolo-anello-del-colletto",
+      "gloss": "a long loop above Bruzolo on the “Paths of the Last Ones”, by mule track through beech and pine to the old huts of the Colletto, across wide pastures and down by the Madonna della Neve chapel"
+    },
+    "piedmont-oa-809202167": {
+      "name": "The Truc Castelletto loop from Mocchie",
+      "slug": "condove-truc-castelletto",
+      "gloss": "a loop above Condove from Mocchie, through broadleaf and fine pine woods on gentle paths to the ruins of Alpe Comba di Breno and the Truc Castelletto viewpoint, with views of the Sacra di San Michele"
     }
   }
 }

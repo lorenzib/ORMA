@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-808939455",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 539,
+    "highestPointM": 1039,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 44.802834,
+    "lng": 7.249862,
+    "label": "The village centre of Lusernetta, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path to Rocche Finestre is steep and often deep in fallen leaves, as the board warns: watch your dog’s footing (about 1.4 km of T2).",
+    "About a quarter of the loop is on quiet asphalt lanes, open to local traffic: keep your dog close there.",
+    "Climbers use the crag at Rocca Vulpatera: keep your dog away from the foot of the rock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Bernardo and Rocche Finestre loop from Lusernetta": "L’anello San Bernardo – Rocche Finestre da Lusernetta",
+    "The village centre of Lusernetta, the published start": "Il centro di Lusernetta, la partenza ufficiale",
+    "The path to Rocche Finestre is steep and often deep in fallen leaves, as the board warns: watch your dog’s footing (about 1.4 km of T2).": "Il sentiero delle Rocche Finestre è ripido e spesso coperto di foglie, come avverte la scheda: attenzione all’appoggio del cane (circa 1,4 km di T2).",
+    "About a quarter of the loop is on quiet asphalt lanes, open to local traffic: keep your dog close there.": "Circa un quarto dell’anello è su tranquille strade asfaltate aperte al traffico locale: lì tieni il cane vicino.",
+    "Climbers use the crag at Rocca Vulpatera: keep your dog away from the foot of the rock.": "Alla Rocca Vulpatera ci sono arrampicatori: tieni il cane lontano dalla base della parete."
+  }
+}

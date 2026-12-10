@@ -579,6 +579,17 @@
     ['Susa', 45.1370, 7.0500, 'Val di Susa', 'piedmont', 'torino'],
     ['Sant\'Ambrogio di Torino / Sacra di San Michele', 45.0975, 7.3600, 'Val di Susa', 'piedmont', 'torino'],
     ['San Mauro Torinese / Superga', 45.1021, 7.7648, 'Turin hills', 'piedmont', 'torino'],
+    // Lower Val di Susa, Val Sangone, Pinerolese and Canavese valleys reached by
+    // the photo-held walks of 10 Dec 2026 (village centres from OSM).
+    ['Condove / Mocchie', 45.1180, 7.3080, 'Val di Susa', 'piedmont', 'torino'],
+    ['Bussoleno / San Giorio di Susa', 45.1390, 7.1480, 'Val di Susa', 'piedmont', 'torino'],
+    ['Coazze / Val Sangone', 45.0530, 7.2960, 'Val Sangone', 'piedmont', 'torino'],
+    ['Pinerolo', 44.8850, 7.3310, 'Val Chisone – Pellice', 'piedmont', 'torino'],
+    ['Torre Pellice', 44.8200, 7.2160, 'Val Chisone – Pellice', 'piedmont', 'torino'],
+    ['Traves', 45.2690, 7.4300, 'Valli di Lanzo', 'piedmont', 'torino'],
+    ['Pont Canavese', 45.4220, 7.5980, 'Canavese – Gran Paradiso', 'piedmont', 'torino'],
+    ['Cintano / Valle Sacra', 45.4290, 7.6880, 'Canavese – Gran Paradiso', 'piedmont', 'torino'],
+    ['Brosso', 45.4930, 7.8030, 'Canavese – Gran Paradiso', 'piedmont', 'torino'],
     ['Pragelato', 45.0145, 6.9415, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Fenestrelle', 45.0360, 7.0500, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Bobbio Pellice', 44.8080, 7.1170, 'Val Chisone – Pellice', 'piedmont', 'torino'],
