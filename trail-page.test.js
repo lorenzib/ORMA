@@ -406,7 +406,7 @@ describe('trail page map controls', () => {
     const html = require('./test-support/trail-page-source')();
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261210-1');
+    expect(html).toContain('i18n.js?v=20261210-2');
     expect(html).toContain('trail-app.bundle.js?v=20261210-1');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
