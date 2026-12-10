@@ -47,6 +47,18 @@ Where a park's text is only a draft, the walk follows the draft's stricter readi
   - About 73 of its 137 paths, in zones A and B, are for walkers only.
   - The park leaflet "Come comportarsi" lists the paths and areas open to dogs, always on a lead: https://www.parcoabruzzo.it/pdfuff/PNALMdocumento-618-5.pdf
   - B1 is listed except for the stretch from the Valico dell'Aceretta to Fonte Aceretta. F2 is listed only for two stretches.
+- **Update of 25 July 2024:** the director's "Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica", art. 1: https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf. It overrides the leaflet where they differ.
+  - **New paths with no limits** (so dogs on a lead may use them): A2, H6, H7, H8, M12, N11, Q3, V5, V7, V10, V11, V12, Y3, Y5. The same goes for S2 (Lecce nei Marsi – La Guardia), C2 (Colle Carpio – Vallone Pesco di Lordo, closed to bikes only) and M2 (Castelnuovo a Volturno – San Michele a Foce).
+  - **Dogs banned on the whole path:** C6, F3, M10, N8, N10, T3, A4 (Rifugio Prato Rosso – Fonte dello Schiappito), N7 (Ponte Lebranche – Prati di Mezzo) and U1 (Gioia Vecchio – La Sorgente).
+  - **Dogs banned on part of the path:**
+    - N9, from Serra Pietre Piane to Monte Forcellone
+    - A3, from the Valico del Carapale to Terraegna
+    - B1, from the Valico dell'Aceretta to Fonte dell'Aceretta
+    - F2, from the Grotta delle Fate to the Rifugio Acquanera
+    - Q2, from the junction with B4 to Prati d'Angro
+    - V3, from Forca San Sebastiano to La Sorgente
+    - Y9, from the park boundary to the Valico del Campitello
+  - Each path's own page (https://www.parcoabruzzo.it/sentiero.php?id_iti=…) shows whether it is open ("Aperto").
 - **Seasonal limits:** in the 2022 draft regulation, art. 32, and the park's yearly notices.
   - C5 and B4, Val Callano – Valle Carbonara: closed for bears from the first Saturday of August to the third Sunday of September.
   - F1, I1 and L1: chamois areas, guided groups only from late July to mid September, so no dogs then.
