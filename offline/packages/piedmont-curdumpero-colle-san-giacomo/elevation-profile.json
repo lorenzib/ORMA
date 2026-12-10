@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-curdumpero-colle-san-giacomo",
+  "distanceKm": 9,
+  "ascentM": 421,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1203
+    },
+    {
+      "km": 0.7,
+      "elev": 1269
+    },
+    {
+      "km": 1.4,
+      "elev": 1227
+    },
+    {
+      "km": 2.1,
+      "elev": 1203
+    },
+    {
+      "km": 2.8,
+      "elev": 1301
+    },
+    {
+      "km": 3.4,
+      "elev": 1364
+    },
+    {
+      "km": 4.1,
+      "elev": 1428
+    },
+    {
+      "km": 4.5,
+      "elev": 1446
+    },
+    {
+      "km": 4.7,
+      "elev": 1428
+    },
+    {
+      "km": 5.4,
+      "elev": 1385
+    },
+    {
+      "km": 6.1,
+      "elev": 1327
+    },
+    {
+      "km": 6.8,
+      "elev": 1236
+    },
+    {
+      "km": 7.2,
+      "elev": 1186
+    },
+    {
+      "km": 7.4,
+      "elev": 1224
+    },
+    {
+      "km": 8.1,
+      "elev": 1274
+    },
+    {
+      "km": 8.8,
+      "elev": 1221
+    },
+    {
+      "km": 9,
+      "elev": 1203
+    }
+  ]
+}

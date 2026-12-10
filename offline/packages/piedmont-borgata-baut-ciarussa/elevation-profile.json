@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-baut-ciarussa",
+  "distanceKm": 4.4,
+  "ascentM": 156,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 983
+    },
+    {
+      "km": 0.3,
+      "elev": 978
+    },
+    {
+      "km": 0.7,
+      "elev": 1012
+    },
+    {
+      "km": 1.1,
+      "elev": 1027
+    },
+    {
+      "km": 1.4,
+      "elev": 1024
+    },
+    {
+      "km": 1.7,
+      "elev": 1025
+    },
+    {
+      "km": 2,
+      "elev": 1049
+    },
+    {
+      "km": 2.4,
+      "elev": 1055
+    },
+    {
+      "km": 2.7,
+      "elev": 1025
+    },
+    {
+      "km": 3.1,
+      "elev": 1024
+    },
+    {
+      "km": 3.4,
+      "elev": 1027
+    },
+    {
+      "km": 3.7,
+      "elev": 1012
+    },
+    {
+      "km": 4.1,
+      "elev": 982
+    },
+    {
+      "km": 4.2,
+      "elev": 964
+    },
+    {
+      "km": 4.4,
+      "elev": 978
+    }
+  ]
+}

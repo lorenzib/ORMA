@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-fabbrica-alpe-praias",
+  "distanceKm": 3.6,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1061
+    },
+    {
+      "km": 0.3,
+      "elev": 1059
+    },
+    {
+      "km": 0.5,
+      "elev": 1078
+    },
+    {
+      "km": 0.8,
+      "elev": 1107
+    },
+    {
+      "km": 1.1,
+      "elev": 1143
+    },
+    {
+      "km": 1.4,
+      "elev": 1174
+    },
+    {
+      "km": 1.6,
+      "elev": 1149
+    },
+    {
+      "km": 1.8,
+      "elev": 1122
+    },
+    {
+      "km": 2.1,
+      "elev": 1179
+    },
+    {
+      "km": 2.4,
+      "elev": 1152
+    },
+    {
+      "km": 2.7,
+      "elev": 1128
+    },
+    {
+      "km": 3,
+      "elev": 1080
+    },
+    {
+      "km": 3.2,
+      "elev": 1060
+    },
+    {
+      "km": 3.5,
+      "elev": 1048
+    },
+    {
+      "km": 3.6,
+      "elev": 1061
+    }
+  ]
+}

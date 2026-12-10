@@ -676,8 +676,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 936 and 934 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley and Piedmont (OSM west lane, batch 2).
+    expect(catalogue).toHaveLength(936);
+    expect(currentSiteTrails(catalogue)).toHaveLength(934);
   });
 
   test('requires the artwork the public trail page needs',()=>{
