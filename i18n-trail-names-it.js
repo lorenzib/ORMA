@@ -401,6 +401,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "oetztal-kleblealm-soelden": "Da Sölden per il vecchio sentiero alpino alla Kleblealm",
   "oetztal-schoenwieshuette-obergurgl": "Da Obergurgl per il bosco di pini cembri alla Schönwieshütte",
   "oetztal-stallwiesalm-winter": "Sulla strada forestale invernale da Sölden alla Stallwiesalm",
+  "oetztal-waalweg-mooserstegle-soelden": "Il canale irriguo del Mooserstegle da Sölden nella Windachtal",
   "orobie-baita-camplano-colle-zambla": "Baita Camplano dal Colle di Zambla",
   "orobie-cima-di-grem-plassa-zambla": "Cima di Grem da Plassa di Zambla",
   "orobie-laghi-ponteranica-piani-avaro": "Laghi di Ponteranica dai Piani dell’Avaro",

@@ -402,6 +402,7 @@
     'oetztal-kleblealm-soelden': "From Sölden up the old alpine path to the Kleblealm",
     'oetztal-schoenwieshuette-obergurgl': "From Obergurgl through the stone-pine forest to the Schönwieshütte",
     'oetztal-stallwiesalm-winter': "Up the winter forest road from Sölden to the Stallwiesalm",
+    'oetztal-waalweg-mooserstegle-soelden': "The Mooserstegle irrigation channel from Sölden into the Windachtal",
     'orobie-baita-camplano-colle-zambla': "Baita Camplano from the Colle di Zambla",
     'orobie-cima-di-grem-plassa-zambla': "Cima di Grem from Plassa di Zambla",
     'orobie-laghi-ponteranica-piani-avaro': "Laghi di Ponteranica from the Piani dell’Avaro",

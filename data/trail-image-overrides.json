@@ -6768,6 +6768,23 @@
       }
     },
     {
+      "id": "oetztal-waalweg-mooserstegle-soelden",
+      "approvedReviewId": "commons-oetztal-waalweg-mooserstegle-soelden-on-route",
+      "approvedAt": "2026-12-10T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-mooserstegle.jpg",
+        "heroImage": "images/trails/oetztal-mooserstegle.jpg",
+        "imageAlt": "A steep green meadow above a village of chalets in a wide valley floor, with spruce forest and green pastures on the slope beyond and a bare grey summit under a blue sky",
+        "imageCredit": "Sölden from the meadows above the village, on the way to the Windachtal",
+        "imageCreditText": "Sölden from the meadows above the village, on the way to the Windachtal by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%B6lden_-_view_5.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "orobie-baita-camplano-colle-zambla",
       "approvedReviewId": "commons-orobie-baita-camplano-colle-zambla-on-route",
       "approvedAt": "2026-12-07T18:00:00.000Z",

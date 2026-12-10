@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:25:57.421Z",
+  "generatedAt": "2026-12-10T12:35:04.385Z",
   "regions": {
     "dolomites": {
       "trailCount": 483,
@@ -827,8 +827,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 65,
-      "trails": "data/regions/tyrol-trails.js?v=db79ae0513f3",
+      "trailCount": 66,
+      "trails": "data/regions/tyrol-trails.js?v=b7d44595b5c2",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -894,7 +894,8 @@
         "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161",
         "osttirol-zunigalm-guggenberg": "data/trail-details/osttirol-zunigalm-guggenberg.js?v=292df379063e",
         "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
-        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb"
+        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb",
+        "oetztal-waalweg-mooserstegle-soelden": "data/trail-details/oetztal-waalweg-mooserstegle-soelden.js?v=faa89cc8e0dc"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1794,6 +1795,7 @@
     "osttirol-zunigalm-guggenberg": "tyrol",
     "osttirol-tessenberger-see": "tyrol",
     "osttirol-berghaus-aussergschloess": "tyrol",
+    "oetztal-waalweg-mooserstegle-soelden": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2738,6 +2740,7 @@
     "osttirol-zunigalm-guggenberg": "wanderung-zur-zunigalm-1846m",
     "osttirol-tessenberger-see": "wanderung-tessenberger-see-2124m",
     "osttirol-berghaus-aussergschloess": "wanderung-zum-berghaus-aussergschloess-1700m",
+    "oetztal-waalweg-mooserstegle-soelden": "waalweg-mooserstegle-soelden",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3611,6 +3614,7 @@
     "wanderung-zur-zunigalm-1846m": "osttirol-zunigalm-guggenberg",
     "wanderung-tessenberger-see-2124m": "osttirol-tessenberger-see",
     "wanderung-zum-berghaus-aussergschloess-1700m": "osttirol-berghaus-aussergschloess",
+    "waalweg-mooserstegle-soelden": "oetztal-waalweg-mooserstegle-soelden",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

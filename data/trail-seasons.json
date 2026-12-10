@@ -6243,6 +6243,22 @@
         }
       }
     },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "highPoint": 1631,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Wasserläufer Waalweg Mooserstegle Sölden (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/19507786",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "orobie-baita-camplano-colle-zambla": {
       "highPoint": 1720,
       "recommended": {

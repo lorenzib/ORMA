@@ -1976,6 +1976,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-kleblealm-soelden": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-schoenwieshuette-obergurgl": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-stallwiesalm-winter": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "hours": 3.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -4279,21 +4299,6 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "oetztal-kleblealm-soelden": {
-      "hours": 4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-schoenwieshuette-obergurgl": {
-      "hours": 2.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-stallwiesalm-winter": {
-      "hours": 4.7,
-      "noSunShare": 0,
       "points": 20
     }
   }

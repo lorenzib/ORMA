@@ -669,8 +669,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 871 and 869 with three East Tyrol mountain walks: the Zunigalm
     // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
     // the Gschlösstal.
-    expect(catalogue).toHaveLength(871);
-    expect(currentSiteTrails(catalogue)).toHaveLength(869);
+    // Then 872 and 870 with one summer walk from Sölden (the Mooserstegle
+    // irrigation channel in the Windachtal).
+    expect(catalogue).toHaveLength(872);
+    expect(currentSiteTrails(catalogue)).toHaveLength(870);
   });
 
   test('requires the artwork the public trail page needs',()=>{
