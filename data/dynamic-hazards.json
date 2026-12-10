@@ -1,7 +1,164 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-09T20:18:37.104Z",
+  "generatedAt": "2026-12-10T02:26:59.688Z",
   "hazards": [
+    {
+      "id": "avalanche-aineva:avalanche-3:it-23-ao-06",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "B - Alta Valle Di Gressoney",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-23-AO-06"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for B - Alta Valle Di Gressoney",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "The sometimes storm force wind will transport the new snow and, in some cases, old snow as well.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "d91890df-6f85-419e-b0e9-de9cd7faa665",
+      "effectiveAt": "2026-12-09T23:00:00Z",
+      "expiresAt": "2026-12-10T23:00:00Z",
+      "firstPublishedAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "aosta-blanchard-lago-blu"
+      ],
+      "trailNames": [
+        "Lago Blu from Blanchard (Val d’Ayas)"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-21",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Gurgler Group",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-21"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Gurgler Group",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "oetztal-schoenwieshuette-obergurgl"
+      ],
+      "trailNames": [
+        "From Obergurgl through the stone-pine forest to the Schönwieshütte"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-25",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Lasörling Group",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-25"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Lasörling Group",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "2ff9c607-7352-4b6a-9e0b-0528a5373686",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "osttirol-rundwanderung-am-staller-sattel"
+      ],
+      "trailNames": [
+        "Obersee loop at the Staller Sattel"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-22",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Stubai Alps Central",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-22"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Stubai Alps Central",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "oetztal-stallwiesalm-winter",
+        "oetztal-kleblealm-soelden"
+      ],
+      "trailNames": [
+        "Up the winter forest road from Sölden to the Stallwiesalm",
+        "From Sölden up the old alpine path to the Kleblealm"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-bz-05-02",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Zillertal Alps South",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-BZ-05-02"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Zillertal Alps South",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "2ff9c607-7352-4b6a-9e0b-0528a5373686",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
+      ],
+      "trailNames": [
+        "Lake Neves to the Ponte di Ghiaccio hut"
+      ]
+    },
     {
       "id": "meteoalarm-france:avalanches:alpes-de-haute-provence",
       "state": "active",
@@ -17,7 +174,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -31,7 +188,9 @@
         "Les Vistes loop from Fouillouse",
         "Canal de l’Adroit loop from Colmars"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:avalanches:alpes-maritimes",
@@ -48,7 +207,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle"
@@ -56,7 +215,9 @@
       "trailNames": [
         "Col d’Anelle from Saint-Dalmas-le-Selvage"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:avalanches:haute-savoie",
@@ -73,7 +234,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -121,7 +282,9 @@
         "Sentier de Lornaz loop from Verchaix",
         "Châtillon-sur-Cluses down to Cluses and back"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:avalanches:hautes-alpes",
@@ -138,7 +301,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -174,7 +337,9 @@
         "Lac Long and Lac Rond loop from Laval",
         "Lac Lavoir from the Granges de la Vallée Étroite"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:avalanches:is-re",
@@ -191,7 +356,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -211,7 +376,9 @@
         "Molière plateau loop above Autrans",
         "Fort du Murier loop above Gières"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:avalanches:savoie",
@@ -228,7 +395,7 @@
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -244,7 +411,6 @@
         "osm-10539302",
         "osm-12118490",
         "osm-12121346",
-        "osm-12121548",
         "osm-12121798",
         "osm-12127424",
         "osm-12745924",
@@ -295,7 +461,6 @@
         "Sentier éco-sylve de Poingt-Ravier",
         "Le Balcon des Plagnes",
         "Le tour des hameaux de Montandré, Champessuit et Grenis",
-        "Le tour de l'Armélaz",
         "Le terroir de Serpolière",
         "Au fil de l'Arvan",
         "Circuit des escaliers",
@@ -332,7 +497,9 @@
         "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
         "Lac des Cerces and the three lakes from Plan Lachat"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:snow-ice:haute-savoie",
@@ -349,7 +516,7 @@
       "effectiveAt": "2026-12-09T23:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -397,7 +564,9 @@
         "Sentier de Lornaz loop from Verchaix",
         "Châtillon-sur-Cluses down to Cluses and back"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     },
     {
       "id": "meteoalarm-france:snow-ice:savoie",
@@ -414,7 +583,7 @@
       "effectiveAt": "2026-12-09T23:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-09T20:18:37.104Z",
+      "lastSeenAt": "2026-12-10T02:26:59.688Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -430,7 +599,6 @@
         "osm-10539302",
         "osm-12118490",
         "osm-12121346",
-        "osm-12121548",
         "osm-12121798",
         "osm-12127424",
         "osm-12745924",
@@ -481,7 +649,6 @@
         "Sentier éco-sylve de Poingt-Ravier",
         "Le Balcon des Plagnes",
         "Le tour des hameaux de Montandré, Champessuit et Grenis",
-        "Le tour de l'Armélaz",
         "Le terroir de Serpolière",
         "Au fil de l'Arvan",
         "Circuit des escaliers",
@@ -518,7 +685,9 @@
         "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
         "Lac des Cerces and the three lakes from Plan Lachat"
       ],
-      "sourceStatus": "available"
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
+      "lastCheckedAt": "2026-12-09T23:15:47.618Z"
     }
   ]
 }
