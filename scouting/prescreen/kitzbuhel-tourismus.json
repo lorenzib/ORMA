@@ -1,0 +1,183 @@
+{
+ "publisher": "Kitzbühel Tourismus",
+ "slug": "kitzbuhel-tourismus",
+ "funnel": {
+  "tours": 7,
+  "outOfScope": 0,
+  "size": 0,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 3,
+  "lineRefusedBy": {
+   "a fold the board line does not have": 1,
+   "no OSM path under the board line": 1,
+   "line and board line differ": 1
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 2
+ },
+ "rows": [
+  {
+   "id": "803916739",
+   "title": "Percorso carsico",
+   "url": "https://www.outdooractive.com/it/r/803916739",
+   "step": "drawn",
+   "why": "",
+   "km": 4.8,
+   "up": 160,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9899193548387096,
+    "lc": 1,
+    "km": 4.66682057642578,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 8,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803916802",
+   "title": "Giro di Lebenberg",
+   "url": "https://www.outdooractive.com/it/r/803916802",
+   "step": "drawn",
+   "why": "",
+   "km": 13.3,
+   "up": 558,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9910802775024777,
+    "lc": 0.9873060648801129,
+    "km": 13.357488925375723,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 10.48 (73 m)",
+    "lift"
+   ],
+   "boardFold": "km 10.48 (73 m)",
+   "lanes": 39,
+   "mainRoad": 0,
+   "shade": 44,
+   "t2": 130,
+   "t3": 0
+  },
+  {
+   "id": "803916808",
+   "title": "St. Bernhard Kapelle hiking route",
+   "url": "https://www.outdooractive.com/it/r/803916808",
+   "step": "line",
+   "why": "the line goes out and comes straight back once mid-walk, at km 3.19 (1276 m)",
+   "km": 6.7,
+   "up": 361,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9750566893424036,
+    "lc": 0.9559471365638766,
+    "km": 6.759540971220054,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "803916784",
+   "title": "Römerweg Kitzbühel - Oberndorf",
+   "url": "https://www.outdooractive.com/it/r/803916784",
+   "step": "held",
+   "why": "1410 m on tertiary or bigger roads",
+   "km": 12.8,
+   "up": 183,
+   "time": "1:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9781271360218728,
+    "lc": 0.9736191261335532,
+    "km": 12.853551873406829,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 1.66 (about 1600 m), km 11.11 (about 1600 m)",
+    "lift",
+    "winter path",
+    "closed"
+   ],
+   "lanes": 50,
+   "mainRoad": 1410,
+   "shade": 6,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803916759",
+   "title": "Hennleiten",
+   "url": "https://www.outdooractive.com/it/r/803916759",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 90% of the line is within 25 m of the guide; the line is 10.14 km against 7.3 km published (39% apart); no OSM path within 50 m of the guide for about 4400 m, first ",
+   "km": 7.3,
+   "up": 125,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9283387622149837,
+    "lc": 0.8950554994954592,
+    "km": 10.140674578902237,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "803916804",
+   "title": "Achrain",
+   "url": "https://www.outdooractive.com/it/r/803916804",
+   "step": "line",
+   "why": "only 95% of the line is within 25 m of the guide",
+   "km": 6.9,
+   "up": 172,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9630314232902033,
+    "lc": 0.9452449567723343,
+    "km": 7.185386292556125,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "803916620",
+   "title": "Sentiero ad alta quota della cima Horn",
+   "url": "https://www.outdooractive.com/it/r/803916620",
+   "step": "held",
+   "why": "20 m graded T3 or harder in OSM",
+   "km": 6.1,
+   "up": 556,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9935897435897436,
+    "lc": 0.9981498612395929,
+    "km": 5.953869024828291,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.34 (320 m), km 5.77 (158 m)",
+    "lift"
+   ],
+   "boardFold": "km 2.34 (320 m), km 5.77 (158 m)",
+   "lanes": 9,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 4470,
+   "t3": 20
+  }
+ ]
+}

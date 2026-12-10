@@ -1,0 +1,1446 @@
+{
+ "publisher": "UNESCO Biosphäre Entlebuch",
+ "slug": "unesco-biosphare-entlebuch",
+ "funnel": {
+  "tours": 83,
+  "outOfScope": 0,
+  "size": 30,
+  "noFigures": 0,
+  "grade": 2,
+  "duplicate": 0,
+  "lineRefused": 16,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 8,
+   "line and board line differ": 5,
+   "length differs from the published km": 1,
+   "a fold the board line does not have": 2
+  },
+  "heldByRoadsOrGrade": 8,
+  "worthReading": 27
+ },
+ "rows": [
+  {
+   "id": "29369426",
+   "title": "Flühli - Cascata Chessiloch",
+   "url": "https://www.outdooractive.com/it/r/29369426",
+   "step": "drawn",
+   "why": "",
+   "km": 8.6,
+   "up": 259,
+   "time": "2:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.501527317116588,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.67 (1379 m)"
+   ],
+   "boardFold": "km 4.67 (1379 m)",
+   "lanes": 43,
+   "mainRoad": 40,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "60977394",
+   "title": "Chäs-Chessi-Weg Tannigsboden",
+   "url": "https://www.outdooractive.com/it/r/60977394",
+   "step": "drawn",
+   "why": "",
+   "km": 6.2,
+   "up": 343,
+   "time": "1:10",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.018532260955426,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 20,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "58815224",
+   "title": "Grande percorso delle torbiere Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/58815224",
+   "step": "drawn",
+   "why": "",
+   "km": 4.5,
+   "up": 115,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.401650560397715,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "24534879",
+   "title": "Sentiero Wissemme da Escholzmatt a Schüpfheim",
+   "url": "https://www.outdooractive.com/it/r/24534879",
+   "step": "held",
+   "why": "370 m on tertiary or bigger roads",
+   "km": 9.1,
+   "up": 50,
+   "time": "2:26",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9957983193277311,
+    "lc": 1,
+    "km": 9.070095475653225,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 21,
+   "mainRoad": 370,
+   "shade": 7,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23435733",
+   "title": "Fürstei - escursione tra Waldemme e il lago di Sarnen",
+   "url": "https://www.outdooractive.com/it/r/23435733",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 9.3,
+   "up": 710,
+   "time": "3:40",
+   "oneWay": false
+  },
+  {
+   "id": "24777235",
+   "title": "Winter hike to Glaubenbielen Pass in Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/24777235",
+   "step": "held",
+   "why": "2910 m on tertiary or bigger roads",
+   "km": 9.6,
+   "up": 385,
+   "time": "2:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.601663890907671,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "snowshoes",
+    "winter path"
+   ],
+   "lanes": 16,
+   "mainRoad": 2910,
+   "shade": 27,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806487743",
+   "title": "#schrattengenuss - escursione con vista e gastronomia",
+   "url": "https://www.outdooractive.com/it/r/806487743",
+   "step": "line",
+   "why": "only 44% of the guide is within 25 m of the line; only 22% of the line is within 25 m of the guide; the line is 10.84 km against 4.9 km published (121% apart); no OSM path within 50 m of the guide for about 2000 m, first",
+   "km": 4.9,
+   "up": 601,
+   "time": "2:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.4369747899159664,
+    "lc": 0.22130013831258644,
+    "km": 10.841776947713328,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54449640",
+   "title": "Percorso circolare Marbachegg",
+   "url": "https://www.outdooractive.com/it/r/54449640",
+   "step": "line",
+   "why": "only 93% of the line is within 25 m of the guide",
+   "km": 1.8,
+   "up": 85,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9770114942528736,
+    "lc": 0.9330708661417323,
+    "km": 1.8782937068318435,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "25220976",
+   "title": "Steinbock-Trek Brienzer Rothorn 2. tappa",
+   "url": "https://www.outdooractive.com/it/r/25220976",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 15,
+   "up": 318,
+   "time": "4:40",
+   "oneWay": false
+  },
+  {
+   "id": "806487706",
+   "title": "Magia della montagna per donne",
+   "url": "https://www.outdooractive.com/it/r/806487706",
+   "step": "drawn",
+   "why": "",
+   "km": 2.7,
+   "up": 46,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.6620223019421974,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.84 (135 m)"
+   ],
+   "boardFold": "km 1.84 (135 m)",
+   "lanes": 42,
+   "mainRoad": 160,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25220079",
+   "title": "Glaubenbielen - Sattelpass - Seewen - Stäldili - Flühli",
+   "url": "https://www.outdooractive.com/it/r/25220079",
+   "step": "size",
+   "why": "20.2 km / 411 m published"
+  },
+  {
+   "id": "807358760",
+   "title": "Steinbock-Trek day hike",
+   "url": "https://www.outdooractive.com/it/r/807358760",
+   "step": "size",
+   "why": "5.5 km / 828 m published"
+  },
+  {
+   "id": "58883317",
+   "title": "Bretzeli Foto-OL sulla Marbachegg",
+   "url": "https://www.outdooractive.com/it/r/58883317",
+   "step": "line",
+   "why": "the line is 4.06 km against 2.1 km published (93% apart)",
+   "km": 2.1,
+   "up": 100,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9803921568627451,
+    "lc": 0.9550561797752809,
+    "km": 4.058205597153173,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "30144043",
+   "title": "Marbachegg - Bumbach - Marbach",
+   "url": "https://www.outdooractive.com/it/r/30144043",
+   "step": "held",
+   "why": "590 m on tertiary or bigger roads",
+   "km": 14,
+   "up": 170,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9954627949183303,
+    "lc": 0.9888129272840274,
+    "km": 14.120274621730005,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 22,
+   "mainRoad": 590,
+   "shade": 13,
+   "t2": 400,
+   "t3": 0
+  },
+  {
+   "id": "30144390",
+   "title": "Percorso ad anello Escholzmatt – Turner",
+   "url": "https://www.outdooractive.com/it/r/30144390",
+   "step": "held",
+   "why": "310 m on tertiary or bigger roads",
+   "km": 10.8,
+   "up": 431,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9930795847750865,
+    "lc": 0.9877149877149877,
+    "km": 10.867209456562165,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 7.04 (175 m)"
+   ],
+   "boardFold": "km 7.04 (175 m)",
+   "lanes": 41,
+   "mainRoad": 310,
+   "shade": 15,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "802436585",
+   "title": "Tappa 1 Emmenuferweg: Brienzer Rothorn–Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/802436585",
+   "step": "drawn",
+   "why": "",
+   "km": 9.7,
+   "up": 42,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9727385377942999,
+    "lc": 0.9801324503311258,
+    "km": 9.651644775031027,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 3.46 (about 600 m), km 3.57 (about 600 m)",
+    "lift",
+    "stage"
+   ],
+   "lanes": 4,
+   "mainRoad": 230,
+   "shade": 14,
+   "t2": 1580,
+   "t3": 0
+  },
+  {
+   "id": "25220822",
+   "title": "Steinbock-Trek Brienzer Rothorn 1st stage",
+   "url": "https://www.outdooractive.com/it/r/25220822",
+   "step": "size",
+   "why": "7.5 km / 865 m published"
+  },
+  {
+   "id": "25268763",
+   "title": "Salwideli - Arniberg - Tannigsbode - Salwideli",
+   "url": "https://www.outdooractive.com/it/r/25268763",
+   "step": "size",
+   "why": "16.1 km / 571 m published"
+  },
+  {
+   "id": "37515760",
+   "title": "Steinbock Trek Brienzer Rothorn",
+   "url": "https://www.outdooractive.com/it/r/37515760",
+   "step": "size",
+   "why": "21.7 km / 1188 m published"
+  },
+  {
+   "id": "32682873",
+   "title": "Moor circular route Rossweid-Salwiden",
+   "url": "https://www.outdooractive.com/it/r/32682873",
+   "step": "drawn",
+   "why": "",
+   "km": 10,
+   "up": 288,
+   "time": "2:59",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.904465370507474,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 11,
+   "t2": 1140,
+   "t3": 0
+  },
+  {
+   "id": "61985391",
+   "title": "Fototrail Rothorn - sponsorizzato da Raiffeisen",
+   "url": "https://www.outdooractive.com/it/r/61985391",
+   "step": "line",
+   "why": "only 86% of the guide is within 25 m of the line; no OSM path within 50 m of the guide for about 800 m, first at km 3.58",
+   "km": 4.7,
+   "up": 454,
+   "time": "2:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8605200945626478,
+    "lc": 1,
+    "km": 5.0620939234796705,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23435727",
+   "title": "Marbachegg - Kemmeriboden",
+   "url": "https://www.outdooractive.com/it/r/23435727",
+   "step": "drawn",
+   "why": "",
+   "km": 8.1,
+   "up": 227,
+   "time": "2:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.135381690960287,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 6,
+   "mainRoad": 30,
+   "shade": 14,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "804665428",
+   "title": "Percorso gastronomico Rothorn",
+   "url": "https://www.outdooractive.com/it/r/804665428",
+   "step": "line",
+   "why": "only 83% of the guide is within 25 m of the line; no OSM path within 50 m of the guide for about 1000 m, first at km 2.38",
+   "km": 3.9,
+   "up": 406,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8314917127071824,
+    "lc": 1,
+    "km": 4.272568687211466,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23435795",
+   "title": "Winter hike Rossweid - Salwideli - Kemmeriboden",
+   "url": "https://www.outdooractive.com/it/r/23435795",
+   "step": "size",
+   "why": "one way, doubled 22.8 km / 561 m",
+   "km": 22.8,
+   "up": 561,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "23435716",
+   "title": "Moor Landscape Trail Stage 2: Hilfere Pass",
+   "url": "https://www.outdooractive.com/it/r/23435716",
+   "step": "size",
+   "why": "24.3 km / 1367 m published"
+  },
+  {
+   "id": "25240524",
+   "title": "Hirsegg - Schrattenfluh - Rossweid - Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/25240524",
+   "step": "size",
+   "why": "18.0 km / 1195 m published"
+  },
+  {
+   "id": "25264513",
+   "title": "Moor Landscape Path Stage 5: Moor Landscape Glaubenberg",
+   "url": "https://www.outdooractive.com/it/r/25264513",
+   "step": "size",
+   "why": "12.4 km / 826 m published"
+  },
+  {
+   "id": "33155162",
+   "title": "Gastronomic Winter Circular Hike Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/33155162",
+   "step": "size",
+   "why": "one way, doubled 18.2 km / 433 m",
+   "km": 18.2,
+   "up": 433,
+   "time": "2:20",
+   "oneWay": true
+  },
+  {
+   "id": "29337201",
+   "title": "Rossweid - Kemmeribodenbad",
+   "url": "https://www.outdooractive.com/it/r/29337201",
+   "step": "drawn",
+   "why": "",
+   "km": 9.2,
+   "up": 35,
+   "time": "2:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.085922412356327,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 5,
+   "mainRoad": 0,
+   "shade": 27,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806044981",
+   "title": "Winter hike Rossweid-Salwideli-Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/806044981",
+   "step": "size",
+   "why": "one way, doubled 17.6 km / 424 m",
+   "km": 17.6,
+   "up": 424,
+   "time": "2:20",
+   "oneWay": true
+  },
+  {
+   "id": "33095557",
+   "title": "Escursione invernale Marbachegg-Marbach",
+   "url": "https://www.outdooractive.com/it/r/33095557",
+   "step": "size",
+   "why": "one way, doubled 18.8 km / 639 m",
+   "km": 18.8,
+   "up": 639,
+   "time": "2:20",
+   "oneWay": true
+  },
+  {
+   "id": "58883777",
+   "title": "Fototrail Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/58883777",
+   "step": "line",
+   "why": "only 58% of the guide is within 25 m of the line; only 74% of the line is within 25 m of the guide; the line is 3.87 km against 2.4 km published (61% apart); no OSM path within 50 m of the guide for about 4600 m, first a",
+   "km": 2.4,
+   "up": 104,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.5773195876288659,
+    "lc": 0.7445544554455445,
+    "km": 3.8741270700830257,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "33095694",
+   "title": "Passeggiata invernale Gassenegg ritorno",
+   "url": "https://www.outdooractive.com/it/r/33095694",
+   "step": "held",
+   "why": "55% on lanes",
+   "km": 2,
+   "up": 41,
+   "time": "0:36",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9941860465116279,
+    "lc": 1,
+    "km": 1.93983119425263,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "winter path"
+   ],
+   "lanes": 55,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "29337868",
+   "title": "Glaubenbielen - Haglere - Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/29337868",
+   "step": "drawn",
+   "why": "",
+   "km": 9.8,
+   "up": 485,
+   "time": "3:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9941860465116279,
+    "lc": 0.9982964224872232,
+    "km": 9.782558038450329,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 16,
+   "mainRoad": 160,
+   "shade": 6,
+   "t2": 1290,
+   "t3": 0
+  },
+  {
+   "id": "29368977",
+   "title": "Glazing trail",
+   "url": "https://www.outdooractive.com/it/r/29368977",
+   "step": "size",
+   "why": "14.2 km / 919 m published"
+  },
+  {
+   "id": "805070271",
+   "title": "Percorso escursionistico Escholzmatt-Wiggen-Marbach",
+   "url": "https://www.outdooractive.com/it/r/805070271",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide; the line is 11.25 km against 9.6 km published (17% apart)",
+   "km": 9.6,
+   "up": 141,
+   "time": "2:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.938715953307393,
+    "km": 11.253720794349578,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "24776453",
+   "title": "Winter hike Rossweid - Schwarzenegg - Rossweid in Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/24776453",
+   "step": "line",
+   "why": "only 58% of the guide is within 25 m of the line; only 74% of the line is within 25 m of the guide; the line is 3.87 km against 2.4 km published (61% apart); no OSM path within 50 m of the guide for about 4600 m, first a",
+   "km": 2.4,
+   "up": 104,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.5773195876288659,
+    "lc": 0.7445544554455445,
+    "km": 3.8741270700830257,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "805261729",
+   "title": "Percorso Joel Wicki",
+   "url": "https://www.outdooractive.com/it/r/805261729",
+   "step": "drawn",
+   "why": "",
+   "km": 2.9,
+   "up": 112,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.876958731567005,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 48,
+   "mainRoad": 100,
+   "shade": 29,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25168763",
+   "title": "Percorso circolare verso l’impianto Kneipp a Flühli",
+   "url": "https://www.outdooractive.com/it/r/25168763",
+   "step": "drawn",
+   "why": "",
+   "km": 4.3,
+   "up": 110,
+   "time": "1:13",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.256653634749397,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 29,
+   "mainRoad": 150,
+   "shade": 19,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "24775815",
+   "title": "Winter hike to the Kneipp facility Schwandalpweiher in Flühli",
+   "url": "https://www.outdooractive.com/it/r/24775815",
+   "step": "drawn",
+   "why": "",
+   "km": 4.3,
+   "up": 111,
+   "time": "1:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.262238290222681,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "closed"
+   ],
+   "lanes": 28,
+   "mainRoad": 190,
+   "shade": 19,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "47530868",
+   "title": "Escursione gastronomica circolare Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/47530868",
+   "step": "held",
+   "why": "400 m on tertiary or bigger roads",
+   "km": 8.8,
+   "up": 60,
+   "time": "2:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9820627802690582,
+    "lc": 0.9899295065458208,
+    "km": 8.84062794947639,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 6.17 (about 400 m)",
+    "lift",
+    "closed"
+   ],
+   "lanes": 21,
+   "mainRoad": 400,
+   "shade": 24,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "24775998",
+   "title": "Winter hike Sörenberg - Schwand - Rossweid",
+   "url": "https://www.outdooractive.com/it/r/24775998",
+   "step": "line",
+   "why": "only 89% of the guide is within 25 m of the line; only 84% of the line is within 25 m of the guide; the line is 9.69 km against 8.8 km published (10% apart); no OSM path within 50 m of the guide for about 4800 m, first a",
+   "km": 8.8,
+   "up": 310,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.8853146853146853,
+    "lc": 0.8430540827147401,
+    "km": 9.691906630797137,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23435721",
+   "title": "Moor Landscape Path Stage 1: Habkern / Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/23435721",
+   "step": "size",
+   "why": "16.8 km / 640 m published"
+  },
+  {
+   "id": "47535494",
+   "title": "Sundew Trail Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/47535494",
+   "step": "size",
+   "why": "1.4 km / 50 m published"
+  },
+  {
+   "id": "25107231",
+   "title": "High route Entlebuch Emmental stage 5: Grosshorben – Schangnau",
+   "url": "https://www.outdooractive.com/it/r/25107231",
+   "step": "line",
+   "why": "the line goes out and comes straight back once mid-walk, at km 0.63 (84 m)",
+   "km": 5.2,
+   "up": 196,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9900199600798403,
+    "km": 5.313473315406809,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "29367792",
+   "title": "Brienzer Rothorn - Eisee - Schönebode",
+   "url": "https://www.outdooractive.com/it/r/29367792",
+   "step": "drawn",
+   "why": "",
+   "km": 6.3,
+   "up": 45,
+   "time": "2:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9590163934426229,
+    "lc": 0.967966573816156,
+    "km": 6.29809559984887,
+    "keep": true
+   },
+   "flags": [
+    "line goes round a gap in the map: km 3.48 (about 800 m), km 3.59 (about 600 m)",
+    "lift"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 4,
+   "t2": 1580,
+   "t3": 0
+  },
+  {
+   "id": "811511253",
+   "title": "Marbach - Sidenmoos - Marbachegg",
+   "url": "https://www.outdooractive.com/it/r/811511253",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide",
+   "km": 3.6,
+   "up": 585,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9796437659033079,
+    "lc": 0.9404517453798767,
+    "km": 3.8065094362360337,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "24515912",
+   "title": "Emmenuferweg",
+   "url": "https://www.outdooractive.com/it/r/24515912",
+   "step": "size",
+   "why": "65.9 km / 233 m published"
+  },
+  {
+   "id": "30143767",
+   "title": "Marbachegg - Hürnli - Marbach",
+   "url": "https://www.outdooractive.com/it/r/30143767",
+   "step": "drawn",
+   "why": "",
+   "km": 14.6,
+   "up": 382,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.578134765721197,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 13,
+   "mainRoad": 150,
+   "shade": 3,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23435709",
+   "title": "Moorland Landscape Path Stage 3: Klein Entlen",
+   "url": "https://www.outdooractive.com/it/r/23435709",
+   "step": "size",
+   "why": "21.4 km / 1129 m published"
+  },
+  {
+   "id": "807989896",
+   "title": "Percorso panoramico ad anello",
+   "url": "https://www.outdooractive.com/it/r/807989896",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 140,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.7036462799174115,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 30,
+   "mainRoad": 190,
+   "shade": 13,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "33064026",
+   "title": "Escursione invernale Marbachegg-Bumbach",
+   "url": "https://www.outdooractive.com/it/r/33064026",
+   "step": "drawn",
+   "why": "",
+   "km": 11,
+   "up": 542,
+   "time": "1:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 11.092287518190908,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "winter path"
+   ],
+   "lanes": 41,
+   "mainRoad": 160,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "24777333",
+   "title": "Winter hike around the golf course in Flühli",
+   "url": "https://www.outdooractive.com/it/r/24777333",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; the line is 3.75 km against 2.3 km published (63% apart); no OSM path within 50 m of the guide for about 200 m, first at km 0.79",
+   "km": 2.3,
+   "up": 48,
+   "time": "0:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9384615384615385,
+    "lc": 1,
+    "km": 3.7542905928464108,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "29336914",
+   "title": "Percorso ad anello Rossweid - Blattenegg",
+   "url": "https://www.outdooractive.com/it/r/29336914",
+   "step": "drawn",
+   "why": "",
+   "km": 5.3,
+   "up": 225,
+   "time": "1:41",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 5.227686755714636,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 1130,
+   "t3": 0
+  },
+  {
+   "id": "802141478",
+   "title": "Escholzmatt - Beichle - Flühli",
+   "url": "https://www.outdooractive.com/it/r/802141478",
+   "step": "size",
+   "why": "16.0 km / 970 m published"
+  },
+  {
+   "id": "807988043",
+   "title": "Valley station Brienzer Rothorn aerial cableway - Schönbüel - Brienzer ...",
+   "url": "https://www.outdooractive.com/it/r/807988043",
+   "step": "size",
+   "why": "13.8 km / 1351 m published"
+  },
+  {
+   "id": "808000466",
+   "title": "Flühli - Salzbüel - Leitere - Flühli",
+   "url": "https://www.outdooractive.com/it/r/808000466",
+   "step": "size",
+   "why": "18.0 km / 1188 m published"
+  },
+  {
+   "id": "807995654",
+   "title": "Sörenberg - Bleikenchopf - Flühli",
+   "url": "https://www.outdooractive.com/it/r/807995654",
+   "step": "size",
+   "why": "one way, doubled 25.0 km / 1640 m",
+   "km": 25,
+   "up": 1640,
+   "time": "4:40",
+   "oneWay": true
+  },
+  {
+   "id": "30985976",
+   "title": "Geo-percorso Escholzmatt",
+   "url": "https://www.outdooractive.com/it/r/30985976",
+   "step": "line",
+   "why": "the line is 22.70 km against 11.5 km published (97% apart); no OSM path within 50 m of the guide for about 1000 m, first at km 8.82",
+   "km": 11.5,
+   "up": 249,
+   "time": "3:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9712707182320443,
+    "lc": 0.9717656974294142,
+    "km": 22.704765687001217,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "807994683",
+   "title": "Sörenberg - Junkholz - Flühli",
+   "url": "https://www.outdooractive.com/it/r/807994683",
+   "step": "size",
+   "why": "one way, doubled 18.2 km / 496 m",
+   "km": 18.2,
+   "up": 496,
+   "time": "2:25",
+   "oneWay": true
+  },
+  {
+   "id": "24954411",
+   "title": "Itinerario ad anello Heiligkreuz-Farnere-First",
+   "url": "https://www.outdooractive.com/it/r/24954411",
+   "step": "drawn",
+   "why": "",
+   "km": 7.8,
+   "up": 456,
+   "time": "2:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.676598455551097,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.56 (120 m)"
+   ],
+   "boardFold": "km 3.56 (120 m)",
+   "lanes": 7,
+   "mainRoad": 0,
+   "shade": 40,
+   "t2": 360,
+   "t3": 0
+  },
+  {
+   "id": "25266007",
+   "title": "Circular hike Gfellen-Schimbrig",
+   "url": "https://www.outdooractive.com/it/r/25266007",
+   "step": "size",
+   "why": "14.4 km / 875 m published"
+  },
+  {
+   "id": "34276129",
+   "title": "Schüpfheim - Obstaldenegg",
+   "url": "https://www.outdooractive.com/it/r/34276129",
+   "step": "line",
+   "why": "the line goes out and comes straight back 3 times mid-walk, at km 10.58 (91 m), km 10.99 (176 m), km 11.42 (430 m)",
+   "km": 12,
+   "up": 392,
+   "time": "3:37",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9819967266775778,
+    "km": 12.951082474694642,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "29557347",
+   "title": "Eremitenweg - circular route between Gfellen and Alp Brüedere",
+   "url": "https://www.outdooractive.com/it/r/29557347",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 93,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9964539007092199,
+    "lc": 1,
+    "km": 3.663601219511979,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.85 (207 m)"
+   ],
+   "boardFold": "km 1.85 (207 m)",
+   "lanes": 10,
+   "mainRoad": 70,
+   "shade": 31,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23435695",
+   "title": "Emmenuferweg Stage 2: Schüpfheim-Wolhusen",
+   "url": "https://www.outdooractive.com/it/r/23435695",
+   "step": "size",
+   "why": "16.8 km / 45 m published"
+  },
+  {
+   "id": "25007831",
+   "title": "Höhenweg Entlebuch Emmental Stage 2: Obstaldenegg - Turner",
+   "url": "https://www.outdooractive.com/it/r/25007831",
+   "step": "drawn",
+   "why": "",
+   "km": 10.1,
+   "up": 414,
+   "time": "3:23",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9974968710888611,
+    "lc": 1,
+    "km": 10.105476277,
+    "keep": true
+   },
+   "flags": [
+    "stage"
+   ],
+   "lanes": 8,
+   "mainRoad": 0,
+   "shade": 39,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "32971799",
+   "title": "escursione invernale Heiligkreuz - First",
+   "url": "https://www.outdooractive.com/it/r/32971799",
+   "step": "drawn",
+   "why": "",
+   "km": 6.5,
+   "up": 336,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.37826567613321,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 5.73 (320 m), km 6.05 (320 m)",
+    "winter path"
+   ],
+   "boardFold": "km 5.73 (320 m), km 6.05 (320 m)",
+   "lanes": 14,
+   "mainRoad": 0,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "806536457",
+   "title": "Mountain hike over the Risete",
+   "url": "https://www.outdooractive.com/it/r/806536457",
+   "step": "size",
+   "why": "9.5 km / 827 m published"
+  },
+  {
+   "id": "800181413",
+   "title": "Barefoot Path Heiligkreuz",
+   "url": "https://www.outdooractive.com/it/r/800181413",
+   "step": "size",
+   "why": "0.3 km / 2 m published"
+  },
+  {
+   "id": "29018616",
+   "title": "Fairy Tale Trail Wurzilla",
+   "url": "https://www.outdooractive.com/it/r/29018616",
+   "step": "size",
+   "why": "1.4 km / 57 m published"
+  },
+  {
+   "id": "28888453",
+   "title": "Bramboden-Napf",
+   "url": "https://www.outdooractive.com/it/r/28888453",
+   "step": "drawn",
+   "why": "",
+   "km": 7,
+   "up": 383,
+   "time": "2:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.00613408174893,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "24713872",
+   "title": "Percorso panoramico a Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/24713872",
+   "step": "drawn",
+   "why": "",
+   "km": 3.7,
+   "up": 140,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.7154804220821505,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "closed"
+   ],
+   "lanes": 27,
+   "mainRoad": 180,
+   "shade": 12,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "31020849",
+   "title": "Seelensteg Heiligkreuz - A Place of Power",
+   "url": "https://www.outdooractive.com/it/r/31020849",
+   "step": "size",
+   "why": "1.2 km / 37 m published"
+  },
+  {
+   "id": "811511213",
+   "title": "Hike from Marbach (LU) via Ober Sidenmoos to Marbachegg",
+   "url": "https://www.outdooractive.com/it/r/811511213",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide",
+   "km": 3.8,
+   "up": 595,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9798994974874372,
+    "lc": 0.9449715370018975,
+    "km": 4.037224950889228,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "807989609",
+   "title": "Sörenberg-Glaubenbielen-Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/807989609",
+   "step": "held",
+   "why": "610 m on tertiary or bigger roads",
+   "km": 12.8,
+   "up": 496,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9826254826254827,
+    "lc": 0.9875486381322958,
+    "km": 12.57321081308663,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 9.62 (123 m)",
+    "line goes round a gap in the map: km 4.62 (about 600 m)",
+    "lift"
+   ],
+   "boardFold": "km 9.62 (123 m)",
+   "lanes": 22,
+   "mainRoad": 610,
+   "shade": 12,
+   "t2": 380,
+   "t3": 0
+  },
+  {
+   "id": "807989396",
+   "title": "Rossweid-Blattenegg-Lättgässli-Brienzer Rothorn",
+   "url": "https://www.outdooractive.com/it/r/807989396",
+   "step": "size",
+   "why": "5.5 km / 831 m published"
+  },
+  {
+   "id": "807997037",
+   "title": "Hirsegg - Bodenhütte - Hirsegg",
+   "url": "https://www.outdooractive.com/it/r/807997037",
+   "step": "drawn",
+   "why": "",
+   "km": 7.2,
+   "up": 402,
+   "time": "2:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 7.219074158129478,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 36,
+   "t2": 2070,
+   "t3": 0
+  },
+  {
+   "id": "807995143",
+   "title": "Flühli - Hilfern Pass - Toregg - Hengst",
+   "url": "https://www.outdooractive.com/it/r/807995143",
+   "step": "size",
+   "why": "9.7 km / 1360 m published"
+  },
+  {
+   "id": "808000755",
+   "title": "Wagliseiboden - Chlus - Wagliseiboden",
+   "url": "https://www.outdooractive.com/it/r/808000755",
+   "step": "drawn",
+   "why": "",
+   "km": 9.2,
+   "up": 538,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.031347689708195,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 6.49 (63 m)"
+   ],
+   "boardFold": "km 6.49 (63 m)",
+   "lanes": 30,
+   "mainRoad": 0,
+   "shade": 14,
+   "t2": 600,
+   "t3": 0
+  },
+  {
+   "id": "55186246",
+   "title": "Wiggen – Marbach",
+   "url": "https://www.outdooractive.com/it/r/55186246",
+   "step": "held",
+   "why": "550 m on tertiary or bigger roads",
+   "km": 6,
+   "up": 98,
+   "time": "1:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.017682212932803,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 26,
+   "mainRoad": 550,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "38971054",
+   "title": "Percorso culturale Schüpfheim",
+   "url": "https://www.outdooractive.com/it/r/38971054",
+   "step": "line",
+   "why": "only 95% of the guide is within 25 m of the line; only 89% of the line is within 25 m of the guide; the line is 6.71 km against 3.7 km published (81% apart)",
+   "km": 3.7,
+   "up": 37,
+   "time": "0:58",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.948170731707317,
+    "lc": 0.8927576601671309,
+    "km": 6.7090524061093415,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "808000827",
+   "title": "Passeggiata Floreale",
+   "url": "https://www.outdooractive.com/it/r/808000827",
+   "step": "drawn",
+   "why": "",
+   "km": 6.7,
+   "up": 213,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.711879363219352,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 9,
+   "t2": 1130,
+   "t3": 0
+  },
+  {
+   "id": "807956198",
+   "title": "Sörenberg-Rossweid-Sörenberg",
+   "url": "https://www.outdooractive.com/it/r/807956198",
+   "step": "drawn",
+   "why": "",
+   "km": 6.1,
+   "up": 324,
+   "time": "2:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.070498917046,
+    "keep": true
+   },
+   "flags": [
+    "lift"
+   ],
+   "lanes": 27,
+   "mainRoad": 0,
+   "shade": 24,
+   "t2": 1380,
+   "t3": 0
+  }
+ ]
+}

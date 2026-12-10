@@ -1,0 +1,223 @@
+{
+ "publisher": "Mürren Tourismus",
+ "slug": "murren-tourismus",
+ "funnel": {
+  "tours": 12,
+  "outOfScope": 0,
+  "size": 4,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 3,
+  "lineRefusedBy": {
+   "OSM paths do not connect": 2,
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 2,
+  "worthReading": 3
+ },
+ "rows": [
+  {
+   "id": "23432038",
+   "title": "Rotstockhütte (5h)",
+   "url": "https://www.outdooractive.com/it/r/23432038",
+   "step": "held",
+   "why": "180 m graded T3 or harder in OSM",
+   "km": 15,
+   "up": 809,
+   "time": "5:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 15.540504102313202,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.68 (93 m), km 6.5 (94 m)",
+    "lift",
+    "variant"
+   ],
+   "boardFold": "km 3.68 (93 m), km 6.5 (94 m)",
+   "lanes": 13,
+   "mainRoad": 0,
+   "shade": 10,
+   "t2": 3760,
+   "t3": 180
+  },
+  {
+   "id": "37755138",
+   "title": "Tanzbödeli loop (6h30)",
+   "url": "https://www.outdooractive.com/it/r/37755138",
+   "step": "size",
+   "why": "16.5 km / 1449 m published"
+  },
+  {
+   "id": "23432070",
+   "title": "Northface-Trail (2h30)",
+   "url": "https://www.outdooractive.com/it/r/23432070",
+   "step": "drawn",
+   "why": "",
+   "km": 13,
+   "up": 523,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.368864411818185,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 7,
+   "mainRoad": 0,
+   "shade": 9,
+   "t2": 2360,
+   "t3": 0
+  },
+  {
+   "id": "23431856",
+   "title": "Percorso Mountain View Grütschalp - Mürren (2h)",
+   "url": "https://www.outdooractive.com/it/r/23431856",
+   "step": "line",
+   "why": "oa23431856 is not drawable: the OSM network does not connect the guide between waypoints 1 and 2.",
+   "km": 10.2,
+   "up": 560,
+   "time": "2:00",
+   "oneWay": true,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "23432051",
+   "title": "Mürren - Lobhornhut Loop (7h)",
+   "url": "https://www.outdooractive.com/it/r/23432051",
+   "step": "size",
+   "why": "23.3 km / 917 m published"
+  },
+  {
+   "id": "63228793",
+   "title": "Gimmelwald/Mürren: allo Sprutz a Stutz",
+   "url": "https://www.outdooractive.com/it/r/63228793",
+   "step": "drawn",
+   "why": "",
+   "km": 6.2,
+   "up": 460,
+   "time": "2:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.254697210400476,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 39,
+   "mainRoad": 0,
+   "shade": 27,
+   "t2": 1890,
+   "t3": 0
+  },
+  {
+   "id": "39076401",
+   "title": "Grütschalp - Winteregg - Mürren (1h30)",
+   "url": "https://www.outdooractive.com/it/r/39076401",
+   "step": "drawn",
+   "why": "",
+   "km": 8.8,
+   "up": 150,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 8.841422021819099,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 10,
+   "mainRoad": 0,
+   "shade": 44,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "59582560",
+   "title": "From Gimmelwald to the Tanzbödeli",
+   "url": "https://www.outdooractive.com/it/r/59582560",
+   "step": "size",
+   "why": "12.3 km / 980 m published"
+  },
+  {
+   "id": "23432033",
+   "title": "Mürren - Allmendhubel con Flower Trail (1h)",
+   "url": "https://www.outdooractive.com/it/r/23432033",
+   "step": "held",
+   "why": "59% on lanes",
+   "km": 4.2,
+   "up": 263,
+   "time": "1:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.2710618861006715,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "variant"
+   ],
+   "lanes": 59,
+   "mainRoad": 0,
+   "shade": 8,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23432036",
+   "title": "Round hike Sausläger (5h)",
+   "url": "https://www.outdooractive.com/it/r/23432036",
+   "step": "size",
+   "why": "16.7 km / 559 m published"
+  },
+  {
+   "id": "23432099",
+   "title": "Grütschalp - Winteregg - Mürren",
+   "url": "https://www.outdooractive.com/it/r/23432099",
+   "step": "line",
+   "why": "oa23432099 is not drawable: the OSM network does not connect the guide between waypoints 1 and 2.",
+   "km": 4.5,
+   "up": 184,
+   "time": "1:30",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "23432086",
+   "title": "Mürren - Gimmeln - Schiltgrat",
+   "url": "https://www.outdooractive.com/it/r/23432086",
+   "step": "line",
+   "why": "only 75% of the guide is within 25 m of the line; the line is 3.08 km against 4.1 km published (25% apart); no OSM path within 50 m of the guide for about 12000 m, first at km 3.20",
+   "km": 4.1,
+   "up": 486,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.7532467532467533,
+    "lc": 0.9855907780979827,
+    "km": 3.083467763486367,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  }
+ ]
+}
