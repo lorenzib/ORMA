@@ -26,6 +26,37 @@
   .rifugio-access-card .scan-rule{margin-top:auto;}
   .rifugio-access-card{display:flex;flex-direction:column;}
   .rifugio-plan .scan-step-number{margin-top:1px;}
+
+  .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
+  .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
+  .safety-guide-article .winter-layout>.guide-quick--side{grid-column:2;grid-row:1;position:sticky;top:88px;margin:0;}
+  body.safety-guide-article main .winter-layout .water-card:not(.water-card--signs){background:#FFFFFF!important;border:1px solid var(--paper-line)!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td,body.safety-guide-article main .winter-layout .water-card .gp-table th{background:transparent!important;}
+  body.safety-guide-article main .winter-layout .water-card .gp-table td:first-child{font-weight:700;white-space:nowrap;}
+  .safety-guide-article .guide-quick.guide-quick--side{background:#DCEBF2;color:#1F3A4A;border:1px solid #B9D5E2;padding:22px 24px 24px;}
+  body.safety-guide-article main .guide-quick--side .guide-quick__title{color:#2B5A72!important;font-size:16px!important;letter-spacing:.08em!important;line-height:1.5!important;}
+  body.safety-guide-article main .guide-quick--side li{color:#1F3A4A!important;}
+  .guide-quick--side .guide-quick__icon{background:#FFFFFF;}
+  .guide-quick__head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  body.safety-guide-article main .guide-quick__head .guide-quick__title{margin:0!important;}
+  .guide-quick__icon{flex:none;width:40px;height:40px;padding:6px;border-radius:50%;background:#F3F1EA;}
+  .guide-quick__icon svg{display:block;width:100%;height:100%;}
+  .guide-quick--side ul{gap:10px!important;}
+  @media (max-width:900px){
+    .winter-layout{grid-template-columns:minmax(0,1fr);}
+    .safety-guide-article .winter-layout>.guide-quick--side{grid-column:1;grid-row:2;position:static;}
+  }
+  .water-card__head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .water-card__head .water-card__kicker{margin-bottom:0;}
+  .water-card__icon{flex:none;width:40px;height:40px;}
+  .water-card__icon svg{display:block;width:100%;height:100%;}
+  body.safety-guide-article main .water-card.water-card--signs{border:1px solid var(--paper-line)!important;border-left:5px solid var(--safety-caution)!important;background:#FFFFFF!important;box-shadow:0 1px 3px rgba(38,64,47,.06)!important;}
+  .gp-body>.winter-layout{margin-top:24px;}
+  .cc-fit{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px;}
+  .cc-fit li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:10px 12px;border-radius:12px;background:#F7F5EF;}
+  .cc-fit li b{color:var(--ink);}
+  .ht-note{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--paper-line);}
+  @media(max-width:700px){.cc-fit li{grid-template-columns:1fr;gap:2px;}}
 </style>
 <link rel="stylesheet" href="safety-guide-system.css?v=20261209-1">
 <script type="application/ld+json">
@@ -78,57 +109,28 @@
 </div>
 
 <main class="gp-body scan-shell content-canvas" id="mainContent">
-  <section class="guide-quick" aria-labelledby="guideQuickTitle">
-    <h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2>
-    <ul><li>Ring the hut first. “Dog-friendly” on a website isn’t enough.</li><li>Terrace, inside and overnight are separate questions. Ask about each one you need.</li><li>Bring water, a bowl and a lead, and have a plan B.</li></ul>
-  </section>
+  <div class="winter-layout">
+    <div class="water-guide-grid">
+      <section class="water-card water-card--wide" aria-labelledby="rifugioStartTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 11v9h14v-9L12 4.5Z" fill="#F2A894" transform="translate(1.8 1.8)"/><path d="M3 12.5L12 4.5l9 8M5 10.8V20h14v-9.2M10 20v-5h4v5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Before you go</span></div>
+        <h2 id="rifugioStartTitle">Call the hut first</h2>
+        <p>“Dog-friendly” on a website isn’t enough. Ring with the date, your dog’s size and the space you need.</p>
+        <p class="ht-note rifugio-until"><strong>Until they say yes</strong>, don’t count on the hut for water, shade or a bed.</p>
+      </section>
 
-  <section class="scan-intro" aria-labelledby="rifugioStartTitle">
-    <div class="scan-intro-copy">
-      <span class="scan-kicker">Start here</span>
-      <h2 id="rifugioStartTitle">Call first</h2>
-      <p>‘Dog-friendly’ on a website tells you very little. Ring the hut and say who’s coming: the date, how many dogs and how big.</p>
+      <section class="water-card water-card--wide" aria-labelledby="rifugioAccessTitle">
+        <div class="water-card__head"><span class="water-card__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4h14v9H5Z" fill="#F1E3B8" transform="translate(1.8 1.8)"/><path d="M5 4h14v9H5ZM12 13v8M9 21h6M8 7.3h8M8 9.9h5" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="water-card__kicker">Three questions</span></div>
+        <h2 id="rifugioAccessTitle">Terrace, inside, overnight</h2>
+        <p>Each one needs its own yes.</p>
+        <ul class="cc-fit rifugio-spaces"><li><b>Terrace</b><span>Usually fine. Ask about shade and water.</span></li><li><b>Inside</b><span>Ask first. Lead only, or a muzzle too?</span></li><li><b>Overnight</b><span>Agree it when you book. Get it in writing.</span></li></ul>
+        <p class="ht-note rifugio-day"><strong>On the day:</strong> water, bowl, lead, bags and a plan B. Taking a lift? Check the <a href="dogs-on-cable-cars.html">lift and muzzle rules</a>.</p>
+      </section>
     </div>
-    <aside class="scan-priority">
-      <strong>Until someone says yes</strong>
-      <p>Don’t count on the hut for water, shade, shelter from a storm or a bed.</p>
+    <aside class="guide-quick guide-quick--side" aria-labelledby="guideQuickTitle">
+      <div class="guide-quick__head"><span class="guide-quick__icon"><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6 3h12v18H6Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M6 3h12v18H6ZM9.5 3v18M12.5 8h3M12.5 11.5h3" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h2 class="guide-quick__title" id="guideQuickTitle">In 20 seconds</h2></div>
+      <ul><li>Ring the hut first. A website isn’t enough.</li><li>Terrace, inside, overnight: ask about each.</li><li>Bring water, a bowl, a lead and a plan B.</li></ul>
     </aside>
-  </section>
-
-  <section class="scan-section" aria-labelledby="rifugioAccessTitle">
-    <div class="scan-section-head">
-      <div><span class="scan-kicker">Three questions</span><h2 id="rifugioAccessTitle">Terrace, inside, overnight</h2></div>
-      <p>A yes for one isn’t a yes for the others.</p>
-    </div>
-    <div class="scan-grid">
-      <article class="scan-card rifugio-access-card">
-        <span class="scan-card-label">Lunch stop</span><h3>Terrace</h3>
-        <p>Usually the easy one, but still ask.</p>
-        <div class="scan-rule"><strong>Ask:</strong> Is there shade, and can they give your dog water?</div>
-      </article>
-      <article class="scan-card rifugio-access-card">
-        <span class="scan-card-label">If it rains</span><h3>Inside</h3>
-        <p>Ask before you walk in. On a busy day the answer can change.</p>
-        <div class="scan-rule"><strong>Ask:</strong> Which room, and when? Lead only, or a muzzle too?</div>
-      </article>
-      <article class="scan-card rifugio-access-card">
-        <span class="scan-card-label">For the night</span><h3>Overnight</h3>
-        <p>CAI rules say a dog in the dormitory has to be agreed with the manager when you book.</p>
-        <div class="scan-rule"><strong>Get it in writing.</strong> Where your dog sleeps, the fee, bedding and house rules.</div>
-      </article>
-    </div>
-  </section>
-
-  <section class="scan-section" aria-labelledby="rifugioBookingTitle">
-    <div class="scan-section-head">
-      <div><span class="scan-kicker">Booking</span><h2 id="rifugioBookingTitle">Three steps before you go</h2></div>
-    </div>
-    <div class="scan-grid rifugio-plan">
-      <article class="scan-card scan-step"><span class="scan-step-number">1</span><div><h3>Send one clear message</h3><p>Give the date, how many dogs and how big, when you’ll arrive and which space you need.</p></div></article>
-      <article class="scan-card scan-step"><span class="scan-step-number">2</span><div><h3>Keep the reply</h3><p>If you booked months ahead, or the details matter, check again nearer the day.</p></div></article>
-      <article class="scan-card scan-step"><span class="scan-step-number">3</span><div><h3>Bring what your dog needs</h3><p>Water, bowl, lead, poo bags and the agreed bedding. Have another route in mind, and check the <a href="dogs-on-cable-cars.html">lift and muzzle rules</a> too.</p></div></article>
-    </div>
-  </section>
+  </div>
 
   <nav class="safety-continue" aria-label="Continue in the Safety Library">
     <a class="safety-continue__previous" href="wildlife-on-the-trail.html"><span class="safety-continue__arrow" aria-hidden="true">←</span><span class="safety-continue__label">Past guide</span><strong>Wildlife on the trail</strong></a>
