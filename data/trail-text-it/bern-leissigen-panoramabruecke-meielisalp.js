@@ -29,11 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Train": "Treno",
   "South shore of Lake Thun": "Riva sud del lago di Thun",
   "On the line from Spiez to Interlaken": "Sulla linea da Spiez a Interlaken",
-  "Cross the Hauptstrasse into the village and go up the Weidweg on the hiking trail towards Brunni.": "Attraversa la Hauptstrasse verso il paese e sali per il Weidweg sul sentiero escursionistico verso Brunni.",
+  "Follow the signs for the Hängebrücke. Cross the Hauptstrasse into the village and go up the Weidweg on the hiking trail towards Brunni.": "Segui i cartelli per la Hängebrücke. Attraversa la Hauptstrasse verso il paese e sali per il Weidweg sul sentiero escursionistico verso Brunni.",
   "Climb on farm tracks and through pastures past Chratzere and Büel to Äbnitweid.": "Sali su strade agricole e tra i pascoli oltre Chratzere e Büel fino ad Äbnitweid.",
   "Cross the Panoramabrücke over the Spissibach gorge, then follow the track along the slope, with little height to gain, to Meielisalp.": "Attraversa la Panoramabrücke sulla gola dello Spissibach, poi segui la strada lungo il versante, quasi in piano, fino alla Meielisalp.",
   "From Meielisalp go down past Finel to the Hodler memorial.": "Dalla Meielisalp scendi oltre Finel fino al luogo commemorativo di Hodler.",
   "Carry on down by Buechholzweidli and Rütele on the Guetliweg and the village lanes back to Leissigen station.": "Continua a scendere da Buechholzweidli e Rütele sul Guetliweg e sulle stradine del paese fino alla stazione di Leissigen.",
-  "Signs for the Hängebrücke": "Cartelli per la Hängebrücke",
   "Leissigen station, the start and end of the walk": "La stazione di Leissigen, partenza e arrivo del percorso"
 });

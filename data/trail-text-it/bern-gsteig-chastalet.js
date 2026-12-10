@@ -29,9 +29,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Post bus from Gstaad to Gsteig, Post": "Autopostale da Gstaad fino a Gsteig, Post",
   "Walk out of the village on the Rohrstrasse and carry on past the houses of Rohr onto the path.": "Esci dal paese sulla Rohrstrasse e prosegui oltre le case di Rohr sul sentiero.",
   "Climb through meadows and woods to the hamlet of Längmatte and on up to the Burgstrasse.": "Sali tra prati e boschi fino alla frazione di Längmatte e poi fino alla Burgstrasse.",
-  "Go up to Burg, the site of the old Chastalet castle and the highest point of the walk.": "Sali fino a Burg, il sito dell’antico castello di Chastalet e il punto più alto del giro.",
+  "Follow the signs for Burg. Go up to Burg, the site of the old Chastalet castle and the highest point of the walk.": "Segui i cartelli per Burg. Sali fino a Burg, il sito dell’antico castello di Chastalet e il punto più alto del giro.",
   "Go down by the Rotengraben signpost (1,400 m) to the valley floor at Innergsteig.": "Scendi dal cartello Rotengraben (1.400 m) fino al fondovalle a Innergsteig.",
   "Follow the Innergsteigstrasse, cross the Saane on the Innergsteig footbridge and take the path along the river back to the Rohrstrasse and Gsteig.": "Segui la Innergsteigstrasse, attraversa la Saane sulla passerella di Innergsteig e prendi il sentiero lungo il fiume fino alla Rohrstrasse e a Gsteig.",
-  "Signs for Burg": "Cartelli per Burg",
   "The Innergsteig footbridge over the Saane, on the walk": "La passerella di Innergsteig sulla Saane, lungo il percorso"
 });

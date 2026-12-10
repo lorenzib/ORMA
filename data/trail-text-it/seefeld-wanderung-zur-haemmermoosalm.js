@@ -28,7 +28,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Entrance to the Gaistal, Leutasch (1,234 m)": "Ingresso della Gaistal, Leutasch (1.234 m)",
   "Paid": "A pagamento",
   "“Gaistal/Salzbach” stop": "Fermata “Gaistal/Salzbach”",
-  "Signs for the Hämmermoosalm": "Indicazioni per la Hämmermoosalm",
   "From the Salzbach car park, take the broad forest track signed for the Hämmermoosalm.": "Dal parcheggio Salzbach prendi l’ampia strada forestale segnalata per la Hämmermoosalm.",
   "It climbs gently through the wood to the hut in its meadow at 1,417 m, under the Wetterstein.": "Sale dolcemente nel bosco fino alla malga, nel suo prato a 1.417 m, sotto il Wetterstein.",
   "Come back the same way.": "Torna per la stessa via.",

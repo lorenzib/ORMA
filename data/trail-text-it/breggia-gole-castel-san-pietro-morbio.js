@@ -31,7 +31,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bus": "Autobus",
   "On the castle hill above Mendrisio and Balerna": "Sul colle del castello sopra Mendrisio e Balerna",
   "From Mendrisio or Chiasso": "Da Mendrisio o Chiasso",
-  "Signs for the Parco delle Gole della Breggia": "Cartelli del Parco delle Gole della Breggia",
   "Follow the signed park path down from the Chiesa Rossa to the Punt da Canaa and the remains of the Mulino di Canaa by the river.": "Segui il sentiero segnalato del parco giù dalla Chiesa Rossa fino al Punt da Canaa e ai resti del Mulino di Canaa sul fiume.",
   "Go on down the gorge to the Prato delle Streghe, a clearing with benches, and the Punt dal Farügin, the Devil’s Bridge.": "Prosegui giù per la gola fino al Prato delle Streghe, una radura con panchine, e al Punt dal Farügin, il Ponte del Diavolo.",
   "At the bottom pass the old Saceba cement works and follow the path to the Mulino del Ghitello, at the edge of Morbio Inferiore.": "In fondo passa accanto all’ex cementificio Saceba e segui il sentiero fino al Mulino del Ghitello, al margine di Morbio Inferiore.",

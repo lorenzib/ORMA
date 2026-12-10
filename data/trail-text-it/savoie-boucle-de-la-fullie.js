@@ -32,11 +32,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the track, then the path signed Col de la Fullie across the pasture. Beyond the second gate carry on through the forest to the Col de la Fullie crossroads.": "Segui la pista, poi il sentiero segnalato Col de la Fullie attraverso il pascolo. Oltre il secondo cancelletto prosegui nel bosco fino al crocevia del Col de la Fullie.",
   "Enter the Fullie pasture and climb left on the faint grassy path to the Chalets de la Fullie on top of the knoll.": "Entra nel pascolo della Fullie e sali a sinistra sul sentiero erboso poco marcato fino ai Chalets de la Fullie in cima al poggio.",
   "Past the chalets, climb the wide grassy ridge towards the Col de la Cochette; the path drops to a small saddle.": "Oltre i chalet sali sull’ampio dosso erboso verso il Col de la Cochette; il sentiero scende a una selletta.",
-  "Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture.": "Supera una recinzione, lascia il sentiero a sinistra verso lo Chalet du Muret e affronta la ripida salita nel bosco e poi nel pascolo.",
+  "Follow the waymarks. Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture.": "Segui i segnavia. Supera una recinzione, lascia il sentiero a sinistra verso lo Chalet du Muret e affronta la ripida salita nel bosco e poi nel pascolo.",
   "At about 1,580 m a long, gentler traverse leads to the pastoral track of the Colombier under the Col de la Cochette.": "Verso i 1.580 m un lungo traverso meno ripido porta alla pista pastorale del Colombier sotto il Col de la Cochette.",
   "Follow this track down into the forest; four bends further on, leave it for a path on the left to the Bois de Saint-Bruno crossroads.": "Segui questa pista in discesa nel bosco; quattro tornanti più avanti lasciala per un sentiero a sinistra fino al crocevia del Bois de Saint-Bruno.",
   "Don’t follow the GRP path: carry on down the track to the tarmac lane, turn left on it and walk the last 1.5 km back to the car park at Praz-Gelaz.": "Non seguire il sentiero GRP: continua a scendere sulla pista fino alla stradina asfaltata, prendila a sinistra e percorri l’ultimo chilometro e mezzo fino al parcheggio di Praz-Gelaz.",
-  "The waymarks": "I segnavia",
   "Drinking water": "Acqua potabile",
   "The Chalets de la Fullie under the Mont Colombier, on the walk": "I Chalets de la Fullie sotto il Mont Colombier, lungo il percorso"
 });

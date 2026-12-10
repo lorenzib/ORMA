@@ -31,12 +31,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "7 km up from the Lago Smeraldo at Fondo, Val di Non": "7 km sopra il Lago Smeraldo di Fondo, Val di Non",
   "The road is paved, then gravel, signed for Malga di Fondo": "La strada è asfaltata, poi sterrata, con le indicazioni per Malga di Fondo",
   "Walk down a little on the same forest road to a hairpin near a stream, and take the forest road on the left up through the firs.": "Scendi di poco lungo la stessa forestale fino a un tornante vicino a un torrente e prendi la forestale di sinistra, che sale tra gli abeti.",
-  "Take SAT path 500: it cuts a hairpin, comes back to the forest road, then leaves it to climb to the Forcola di Gaido.": "Prendi il sentiero SAT 500: taglia un tornante, riporta sulla forestale e poi la abbandona per salire alla Forcola di Gaido.",
+  "Follow the signs for Monte Macaion. Take SAT path 500: it cuts a hairpin, comes back to the forest road, then leaves it to climb to the Forcola di Gaido.": "Segui le indicazioni per il Monte Macaion. Prendi il sentiero SAT 500: taglia un tornante, riporta sulla forestale e poi la abbandona per salire alla Forcola di Gaido.",
   "Keep on SAT 500 to the Croce del Macaion, with a very wide view over Merano, Bolzano, the Adige valley and the Sarentino mountains.": "Prosegui sul SAT 500 fino alla Croce del Macaion, con un ampissimo panorama su Merano, Bolzano, Val d’Adige e Monti Sarentini.",
   "Go on a short way towards the summit and take SAT path 513 down to about 1,650 m, where Baita Genzianella shows in a wide clearing on the right.": "Prosegui per un breve tratto verso la cima e prendi il SAT 513 in discesa fino a quota 1650, dove sulla destra si vede la Baita Genzianella in un’ampia radura.",
   "After about 100 m leave SAT 513 for an unmarked tractor track on the right, past the hut to Malga Manzara di Fondo.": "Dopo circa 100 m lascia il SAT 513 per una trattorabile senza segnavia sulla destra, che passa davanti alla baita e porta a Malga Manzara di Fondo.",
   "Take the forest road steadily down to Malga di Fondo.": "Prendi la strada forestale e scendi con regolarità fino a Malga di Fondo.",
-  "Signs for Monte Macaion": "Indicazioni per il Monte Macaion",
   "Drinking water": "Acqua potabile",
   "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk": "Una pietra commemorativa in cima al Monte Macaion, sopra la Val d’Adige, sul percorso"
 });

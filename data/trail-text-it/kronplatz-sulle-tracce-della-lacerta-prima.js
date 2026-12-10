@@ -35,8 +35,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cross the Rio Brunst and take the narrow path along the stream to the Chill Area.": "Attraversa il Rio Brunst e prendi il sentiero stretto lungo il torrente fino alla Chill Area.",
   "A forest road then leads to the Otto Chiese viewpoint, looking over the Braies Dolomites and the Kühwiesenkopf.": "Una strada forestale porta poi al punto panoramico “Otto Chiese”, con vista sulle Dolomiti di Braies e sul Kühwiesenkopf.",
   "Back on the forest road, carry on towards “Alte Böden”.": "Tornato sulla strada forestale, prosegui in direzione “Alte Böden”.",
-  "Cross the wide meadows; the loop brings you back to the church.": "Attraversa gli ampi prati: l’anello ti riporta alla chiesa.",
-  "Signs for “Seefelder”": "Indicazioni per “Seefelder”",
+  "Follow the signs for “Seefelder”. Cross the wide meadows; the loop brings you back to the church.": "Segui le indicazioni per “Seefelder”. Attraversa gli ampi prati: l’anello ti riporta alla chiesa.",
   "Drinking water": "Acqua potabile",
   "Valdaora di Sopra church": "La chiesa di Valdaora di Sopra"
 });

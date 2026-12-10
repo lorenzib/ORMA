@@ -22,9 +22,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Keep your dog off the ice; the path may be icy.": "Tieni il cane lontano dal ghiaccio; il sentiero può essere ghiacciato.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Walk a short way down the main road and take the first right onto the Broch-Weg.": "Scendi per un breve tratto lungo la strada principale e prendi la prima a destra, il Broch-Weg.",
-  "Follow the Broch-Weg uphill to its end and, at the forest edge, take the path to the Möserer See.": "Segui il Broch-Weg in salita fino in fondo e, al margine del bosco, prendi il sentiero per il Möserer See.",
+  "Follow the signs for the Möserer See. Follow the Broch-Weg uphill to its end and, at the forest edge, take the path to the Möserer See.": "Segui le indicazioni per il Möserer See. Segui il Broch-Weg in salita fino in fondo e, al margine del bosco, prendi il sentiero per il Möserer See.",
   "After a short climb the path meets a wide gravel road; a little further on, turn left to the Möserer Seestub’n.": "Dopo una breve salita il sentiero incontra una larga strada sterrata; poco dopo gira a sinistra verso la Möserer Seestub’n.",
   "Walk once round the lake, then come back on the gravel road to the path and down the Broch-Weg to the information office.": "Fai un giro del lago, poi torna sulla strada sterrata fino al sentiero e giù per il Broch-Weg fino all’ufficio informazioni.",
-  "Signs for the Möserer See": "Indicazioni per il Möserer See",
   "The Möserer See under snow, from the path round the lake": "Il Möserer See innevato, dal sentiero intorno al lago"
 });

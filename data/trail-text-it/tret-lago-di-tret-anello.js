@@ -20,12 +20,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Albergo Scoiattolo car park": "Parcheggio dell’Albergo Scoiattolo",
   "Where": "Dove",
   "Tret, on the road from Fondo to the Passo Palade": "Tret, sulla strada da Fondo al Passo Palade",
-  "Climb through the wood on path 512 to a forest road.": "Sali nel bosco sul sentiero 512 fino a una forestale.",
+  "Follow the signs for the lake. Climb through the wood on path 512 to a forest road.": "Segui le indicazioni per il lago. Sali nel bosco sul sentiero 512 fino a una forestale.",
   "Turn right on it and follow path 57 gently up through cool woods and green meadows.": "Prendila a destra e segui il segnavia 57 salendo dolcemente tra freschi boschi e verdi prati.",
   "Near the Dosso di Solomp the track drops to meet path 512 again. Turn left to the Lago di Tret, with the Malga di San Felice and the Rifugio Waldruhe close by.": "Vicino al Dosso di Solomp la carrareccia scende fino a incrociare di nuovo il 512. Vai a sinistra fino al Lago di Tret, con la Malga di San Felice e il Rifugio Waldruhe.",
   "From the west shore, take forest road 9 down towards St. Felix. It becomes a path, then a gravel road again at a big bend.": "Dalla sponda ovest prendi la forestale 9 che scende verso San Felice. Diventa sentiero e poi di nuovo sterrata a una grande curva.",
   "Carry on down almost to the first farms of St. Felix, then take the path on the left at a fork in the wood with wooden signs.": "Continua a scendere fin quasi ai primi masi di San Felice, poi prendi a sinistra il sentiero nel bosco a un bivio con cartelli di legno.",
   "Keep left on this level path through the wood to the forest road that drops to Plazze di Tret and the car park.": "Tieni la sinistra sul sentiero pianeggiante nel bosco fino alla forestale che scende a Plazze di Tret e al parcheggio.",
-  "Signs for the lake": "Indicazioni per il lago",
   "The Lago di Tret (Felixer Weiher), on the walk": "Il Lago di Tret (Felixer Weiher), sul percorso"
 });

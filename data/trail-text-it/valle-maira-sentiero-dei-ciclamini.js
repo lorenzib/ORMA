@@ -29,7 +29,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "On the Maira valley road": "Sulla strada della Valle Maira",
   "A fountain by the houses": "Una fontana vicino alle case",
-  "Signs for the Sentiero dei Ciclamini": "Indicazioni per il Sentiero dei Ciclamini",
   "Follow the signs for the Sentiero dei Ciclamini out of Macra and down past a wayside shrine to the hamlet of Langra and on to Caricatori.": "Segui le indicazioni per il Sentiero dei Ciclamini fuori da Macra e scendi oltre un pilone votivo fino alla borgata di Langra e poi a Caricatori.",
   "The path climbs gently across the sunny slope, through woods and old terraces, to a wayside shrine with a viewpoint over the valley.": "Il sentiero sale dolcemente lungo il versante soleggiato, tra boschi e vecchi terrazzamenti, fino a un pilone votivo con un punto panoramico sulla valle.",
   "Carry on along the slope to the stone hamlet of Camoglieres, with its painted chapels.": "Prosegui a mezzacosta fino alla borgata in pietra di Camoglieres, con le sue cappelle dipinte.",

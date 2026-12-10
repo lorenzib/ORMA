@@ -30,10 +30,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "By the lake at the pass": "Sul lago, al passo",
   "Past the boardwalk, follow the lakeside path for about 200 m.": "Passato il pontile, segui la passeggiata lungolago per circa 200 m.",
-  "At the fork keep left, across the pastures.": "Al bivio tieni la sinistra, tra i pascoli.",
+  "Follow waymark 9 for Malga Costa. At the fork keep left, across the pastures.": "Segui il segnavia 9 per Malga Costa. Al bivio tieni la sinistra, tra i pascoli.",
   "After about 500 m, take the forest track into the woods: it runs gently down for about 2 km through stone pines to the clearing of Malga Costa (Liegalm).": "Dopo circa 500 m prendi la strada forestale che entra nel bosco: scende dolcemente per circa 2 km tra i cirmoli fino alla radura di Malga Costa (Liegalm).",
   "Come back the same way to the lake.": "Torna per la stessa via fino al lago.",
-  "Waymark 9 for Malga Costa": "Segnavia 9 per Malga Costa",
   "Drinking water": "Acqua potabile",
   "Fontana del Lavazè": "Fontana del Lavazè",
   "Walkers on the pasture track at Passo Lavazè": "Escursionisti sulla strada tra i pascoli di Passo Lavazè"

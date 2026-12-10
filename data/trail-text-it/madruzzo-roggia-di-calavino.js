@@ -32,10 +32,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Free": "Gratuito",
   "The path starts behind the car park": "Il sentiero parte da dietro il parcheggio",
   "Take the path behind the car park along the fish farm.": "Prendi il sentiero dietro il parcheggio lungo la pescicoltura.",
-  "Climb the narrow Canevai gorge beside the stream’s waterfalls, up to Calavino.": "Risali la stretta gola dei Canevai accanto alle cascate del torrente, fino a Calavino.",
+  "Follow the signs for the Roggia di Calavino. Climb the narrow Canevai gorge beside the stream’s waterfalls, up to Calavino.": "Segui le indicazioni per la Roggia di Calavino. Risali la stretta gola dei Canevai accanto alle cascate del torrente, fino a Calavino.",
   "From the church of Santi Mauro, Grato e Giocondo at Corgnon, go down through the Nosiola vineyards to the fish farm at La Stretta.": "Dalla chiesa dei Santi Mauro, Grato e Giocondo in località Corgnon scendi tra i vigneti di Nosiola fino alla pescicoltura della Stretta.",
   "Walk back along the fish farm to the car park.": "Lungo la pescicoltura torna al parcheggio.",
-  "Signs for the Roggia di Calavino": "Indicazioni per la Roggia di Calavino",
   "Drinking water": "Acqua potabile",
   "The gravel path on the walk at Calavino, in spring": "Il sentiero di ghiaia del percorso a Calavino, in primavera"
 });

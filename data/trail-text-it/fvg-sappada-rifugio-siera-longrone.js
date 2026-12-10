@@ -29,11 +29,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Monte Siera chairlift car park": "Parcheggio della seggiovia del Monte Siera",
   "Where": "Dove",
   "Borgata Cima Sappada, on the SR355": "Borgata Cima Sappada, sulla SR355",
-  "Path 319": "Sentiero 319",
-  "From the Monte Siera chairlift car park at Cima Sappada, take path 319.": "Dal parcheggio della seggiovia del Monte Siera a Cima Sappada prendi il sentiero 319.",
-  "Climb through the great spruce forest of the Longrone.": "Sali attraverso la grande foresta di abeti del Longrone.",
+  "Follow path 319. From the Monte Siera chairlift car park at Cima Sappada, take path 319.": "Segui il sentiero 319. Dal parcheggio della seggiovia del Monte Siera a Cima Sappada prendi il sentiero 319.",
+  "Follow the waymarks of the Longrone nature trail (N1). Climb through the great spruce forest of the Longrone.": "Segui i segnavia del sentiero naturalistico del Longrone (N1). Sali attraverso la grande foresta di abeti del Longrone.",
   "The second half is sunnier, with views over Sappada, the Val Sesis and the Peralba group, up to the Rifugio Siera on the northern edge of the Pian dei Larici.": "La seconda metà è più soleggiata, con vista su Sappada, sulla Val Sesis e sul gruppo del Peralba, fino al Rifugio Siera sul bordo settentrionale del Pian dei Larici.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Waymarks of the Longrone nature trail (N1)": "Segnavia del sentiero naturalistico del Longrone (N1)",
   "The forest track through the Longrone above Cima Sappada": "La strada forestale nel Longrone sopra Cima Sappada"
 });

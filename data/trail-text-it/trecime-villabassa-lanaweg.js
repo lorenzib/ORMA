@@ -27,7 +27,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fire station": "Caserma dei vigili del fuoco",
   "Where": "Dove",
   "Centre of Niederdorf": "Centro di Niederdorf",
-  "Signs for path 46": "Indicazioni per il sentiero 46",
   "Follow the signed path 46 through meadows and woods to the Sinna Mihle, an old mill.": "Segui il sentiero segnalato 46 tra prati e boschi fino alla Sinna Mihle, un vecchio mulino.",
   "Turn right there onto the Lanaweg, which runs level for about 1.5 km towards Toblach along the sunny slope of the Eggerberg.": "Lì gira a destra sul Lanaweg, che corre in piano per circa 1,5 km verso Toblach lungo il versante soleggiato dell’Eggerberg.",
   "Drinking fountain at the start": "Fontanella alla partenza",

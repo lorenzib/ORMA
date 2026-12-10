@@ -32,7 +32,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "A few hundred metres from Roccavione, beyond the expressway underpass": "A poche centinaia di metri da Roccavione, oltre il sottopasso della superstrada",
   "Along the road near the houses": "Lungo la strada vicino alle case",
-  "Signs for Bric Berciassa": "Indicazioni per il Bric Berciassa",
   "Follow the signs for Bric Berciassa up a dirt road through a chestnut grove; at a signed junction keep left.": "Segui le indicazioni per il Bric Berciassa su una sterrata in un castagneto; a un bivio con palina tieni la sinistra.",
   "Past Tetto Patacino the road becomes a steep path up to a small saddle, where a sign points to the Pilone dell’Arnostia on a knoll.": "Oltre Tetto Patacino la strada diventa un sentiero ripido fino a un colletto, dove un cartello indica il Pilone dell’Arnostia su un cocuzzolo.",
   "Back at the saddle, take the path on the left along the ridge to the Bric Berciassa summit and its votive pillar.": "Tornato al colletto, prendi a sinistra il sentiero lungo la dorsale fino alla cima del Bric Berciassa e al suo pilone votivo.",

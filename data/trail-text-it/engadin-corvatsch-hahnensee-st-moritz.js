@@ -35,10 +35,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Middle station of the Corvatsch cable car, up from Surlej": "Stazione intermedia della funivia del Corvatsch, salendo da Surlej",
   "Bus 601 links St. Moritz and Surlej for the way back": "L’autobus 601 collega St. Moritz e Surlej per il ritorno",
   "Take the path down to the small lake Lej da la Fuorcla. After a short climb it meets the path to Fuorcla Surlej.": "Prendi il sentiero che scende al laghetto Lej da la Fuorcla. Dopo una breve salita incrocia il sentiero per la Fuorcla Surlej.",
-  "From that junction the path goes steeply down a scree slope and across moorland to the Hahnensee restaurant beside the moor lake Lej dals Chöds.": "Da quel bivio il sentiero scende ripido lungo un ghiaione e attraversa la torbiera fino al ristorante Hahnensee, accanto al laghetto Lej dals Chöds.",
+  "Follow the signs for Hahnensee. From that junction the path goes steeply down a scree slope and across moorland to the Hahnensee restaurant beside the moor lake Lej dals Chöds.": "Segui le indicazioni per Hahnensee. Da quel bivio il sentiero scende ripido lungo un ghiaione e attraversa la torbiera fino al ristorante Hahnensee, accanto al laghetto Lej dals Chöds.",
   "From the restaurant go steeply down through the forest, first on a narrow path and then on a wide one.": "Dal ristorante scendi ripido nel bosco, prima su un sentiero stretto e poi su uno largo.",
   "At the second junction leave the wide path to the left and walk past Lej Nair and Lej Marsch.": "Al secondo bivio lascia il sentiero largo a sinistra e passa accanto al Lej Nair e al Lej Marsch.",
   "Go down Via San Gian and Via Mezdi into St. Moritz Bad, where the walk ends.": "Scendi per Via San Gian e Via Mezdi fino a St. Moritz Bad, dove finisce l’escursione.",
-  "Signs for Hahnensee": "Indicazioni per Hahnensee",
   "Lej da la Fuorcla below Murtèl": "Lej da la Fuorcla sotto Murtèl"
 });

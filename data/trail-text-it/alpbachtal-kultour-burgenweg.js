@@ -26,13 +26,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About a quarter of the walk: hot in summer.": "Circa un quarto della passeggiata: d’estate fa caldo.",
   "Climb the path beside the town wall and up the Stations of the Cross to the Stadtberg chapel in a forest clearing.": "Sali sul sentiero lungo le mura della città e per la Via Crucis fino alla cappella dello Stadtberg in una radura nel bosco.",
   "At the junction above the clearing take the left-hand path uphill, then go down, partly over wooden bridges, to the Mariahilfbergl houses in Brixlegg.": "All’incrocio sopra la radura prendi il sentiero di sinistra in salita, poi scendi, in parte su ponticelli di legno, fino alle case del Mariahilfbergl a Brixlegg.",
-  "Take the narrow lane uphill to the high point, then go right past the farm and steeply down to the school centre in Brixlegg.": "Prendi la stradina in salita fino al punto più alto, poi vai a destra oltre il maso e scendi ripido fino al centro scolastico di Brixlegg.",
+  "Follow the signs for the Burgenweg. Take the narrow lane uphill to the high point, then go right past the farm and steeply down to the school centre in Brixlegg.": "Segui i cartelli del Burgenweg. Prendi la stradina in salita fino al punto più alto, poi vai a destra oltre il maso e scendi ripido fino al centro scolastico di Brixlegg.",
   "Turn right along the Badgasse to St. Bartholomew’s church in Mehrn, cross the Alpbach, then go left and up over the Marienhöhe to the main road.": "Gira a destra lungo la Badgasse fino alla chiesa di San Bartolomeo a Mehrn, attraversa l’Alpbach, poi vai a sinistra e sali sulla Marienhöhe fino alla strada principale.",
   "Cross the main road and climb briefly to Mühlbichl.": "Attraversa la strada principale e sali per un breve tratto fino a Mühlbichl.",
-  "Pass the Rolandsbogen ruins to Schloss Lipperheide, then go through the Matzen park between its ponds to Burg Matzen and Gut Matzen.": "Passa per i ruderi del Rolandsbogen fino allo Schloss Lipperheide, poi attraversa il parco di Matzen tra i suoi stagni fino alla Burg Matzen e al Gut Matzen.",
+  "Follow the signs for the Burgenweg and Matzenpark. Pass the Rolandsbogen ruins to Schloss Lipperheide, then go through the Matzen park between its ponds to Burg Matzen and Gut Matzen.": "Segui i cartelli Burgenweg e Matzenpark. Passa per i ruderi del Rolandsbogen fino allo Schloss Lipperheide, poi attraversa il parco di Matzen tra i suoi stagni fino alla Burg Matzen e al Gut Matzen.",
   "Go right past the castle to the forest playground, and down past the tennis courts to the Matzentor.": "Vai a destra oltre il castello fino al parco giochi nel bosco, e giù oltre i campi da tennis fino al Matzentor.",
   "Cross the main road and follow the Inn cycle path back to Rattenberg.": "Attraversa la strada principale e segui la ciclabile dell’Inn fino a Rattenberg.",
-  "Signs for the Burgenweg": "Cartelli del Burgenweg",
-  "Signs for the Burgenweg and Matzenpark": "Cartelli Burgenweg e Matzenpark",
   "The old town of Rattenberg, where the loop starts and ends": "Il centro storico di Rattenberg, dove l’anello parte e finisce"
 });

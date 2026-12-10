@@ -32,9 +32,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Climb the dirt track to the Rio Bianco waterfall and its springs, then come back a short way.": "Sali per la strada sterrata fino alla Cascata del Rio Bianco e alle sue sorgenti, poi torna indietro per un breve tratto.",
   "Take the traverse on a path cut into the rock to the Casa della Flora.": "Prendi la traversata su un sentiero scavato nella roccia fino alla Casa della Flora.",
   "Take the path behind the Casa della Flora to the botanical garden, and on to BoscoArteStenico.": "Prendi il sentiero dietro la Casa della Flora fino al giardino botanico e prosegui fino al BoscoArteStenico.",
-  "Walk the loop among the artworks, made only from natural materials.": "Percorri l’anello tra le opere, fatte solo di materiali naturali.",
+  "Follow the signs for the BoscoArteStenico loop. Walk the loop among the artworks, made only from natural materials.": "Segui le indicazioni dell’anello del BoscoArteStenico. Percorri l’anello tra le opere, fatte solo di materiali naturali.",
   "The way back meets the road into Stenico: follow the main road on the pavement back to the car park.": "Il ritorno incontra la strada verso il centro di Stenico: segui la strada principale sul marciapiede fino al parcheggio.",
-  "Signs for the BoscoArteStenico loop": "Indicazioni dell’anello del BoscoArteStenico",
   "Drinking water": "Acqua potabile",
   "Rio Bianco": "Rio Bianco",
   "Meadows by the start at Stenico, with Castel Stenico below the mountains of the Giudicarie": "I prati presso la partenza a Stenico, con Castel Stenico sotto le montagne delle Giudicarie"

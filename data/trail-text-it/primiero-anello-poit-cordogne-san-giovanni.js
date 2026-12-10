@@ -30,7 +30,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1 km on quiet tarmac roads.": "Circa 1 km su strade asfaltate tranquille.",
   "Carry water for your dog.": "Porta acqua per il tuo cane.",
   "About two thirds of the walk.": "Circa due terzi della passeggiata.",
-  "Signs for the walk": "Cartelli del percorso",
   "From the car park, follow the signs for the walk up the crest of Monte Cordognè, then down towards Falasorni.": "Dal parcheggio segui i cartelli del percorso su per la cresta del Monte Cordognè, poi giù verso Falasorni.",
   "Turn left on reaching the tarred road, then take the path on the left to the San Giovanni meadows and chapel.": "Gira a sinistra quando raggiungi la strada asfaltata, poi prendi il sentiero a sinistra fino ai prati e alla cappella di San Giovanni.",
   "Go on along the tarred road to Poit, then turn left down the road to the car park.": "Prosegui lungo la strada asfaltata fino a Poit, poi gira a sinistra giù per la strada fino al parcheggio.",

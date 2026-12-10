@@ -24,7 +24,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Malga Preghena di Sotto car park": "Parcheggio di Malga Preghena di Sotto",
   "Where": "Dove",
   "About 1,910 m in the Val di Bresimo, beside the malga": "Circa 1.910 m in Val di Bresimo, accanto alla malga",
-  "Signs for SAT path 118A and the Sella di Zoccolo": "Indicazioni per il sentiero SAT 118A e la Sella di Zoccolo",
   "From the Malga Preghena di Sotto car park follow the signs for SAT path 118A up the forest track above the malga, with its small pond below you.": "Dal parcheggio di Malga Preghena di Sotto segui le indicazioni del sentiero SAT 118A su per la strada forestale sopra la malga, con il laghetto sotto di te.",
   "Go on through the larches to Malga Preghena di Sopra (2,080 m).": "Prosegui tra i larici fino a Malga Preghena di Sopra (2.080 m).",
   "From the upper malga the path climbs the open pasture to the Sella di Zoccolo, a grassy saddle on the ridge.": "Dalla malga alta il sentiero sale per il pascolo aperto fino alla Sella di Zoccolo, una sella erbosa sulla cresta.",

@@ -31,10 +31,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "At the top of Grauno": "In cima a Grauno",
   "Walk past the church and up the cobbled lane.": "Passa davanti alla chiesa e sali per la stradina acciottolata.",
-  "At the top of the lane, take the first level track into the woods.": "In cima alla stradina prendi la prima strada pianeggiante nel bosco.",
+  "Follow the signs for Capriana. At the top of the lane, take the first level track into the woods.": "Segui le indicazioni per Capriana. In cima alla stradina prendi la prima strada pianeggiante nel bosco.",
   "Leave it where a path goes down through the woods back towards Grauno.": "Lasciala dove un sentiero scende nel bosco di nuovo verso Grauno.",
   "Go along Via Orti to the roundabout by the cemetery, then back up to the start.": "Prosegui lungo Via Orti fino alla rotatoria vicino al cimitero, poi risali fino alla partenza.",
-  "Signs for Capriana": "Indicazioni per Capriana",
   "Drinking fountain at the start": "Fontanella alla partenza",
   "San Martino, Grauno": "San Martino, Grauno"
 });

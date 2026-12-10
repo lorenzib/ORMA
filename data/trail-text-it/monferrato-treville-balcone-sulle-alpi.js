@@ -26,13 +26,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "A few kilometres from the former SS457": "A pochi chilometri dalla ex SS457",
   "Take the little road down towards Località Palude – Parese; after a short stretch of tarmac carry on along a dirt track between woods, vineyards and hazel groves.": "Prendi la stradina in discesa verso località Palude – Parese; dopo un breve tratto d’asfalto prosegui su sterrato fra boschetti, vigneti e noccioleti.",
-  "On the small tarmac lane turn left, past the church of San Quirico on its hill, to the crossroads at Regione Crosietta.": "Sulla stradina asfaltata gira a sinistra, oltre la chiesa di San Quirico sul suo colle, fino al crocevia in Regione Crosietta.",
+  "Follow the CAI waymark 713. On the small tarmac lane turn left, past the church of San Quirico on its hill, to the crossroads at Regione Crosietta.": "Segui i segnavia CAI 713. Sulla stradina asfaltata gira a sinistra, oltre la chiesa di San Quirico sul suo colle, fino al crocevia in Regione Crosietta.",
   "Take the way down on the left, then the lane on the right out between the fields. At a fork on the valley floor go left.": "Prendi la discesa a sinistra, poi la strada a destra fra i campi. A un bivio sul fondovalle prendi a sinistra.",
-  "Keep straight on to the tarmac road and turn left, past the old Fonte Sulfurea on the right.": "Continua diritto fino alla strada asfaltata e svolta a sinistra, oltre la vecchia Fonte Sulfurea sulla destra.",
+  "Follow waymark 713A. Keep straight on to the tarmac road and turn left, past the old Fonte Sulfurea on the right.": "Segui il segnavia 713A. Continua diritto fino alla strada asfaltata e svolta a sinistra, oltre la vecchia Fonte Sulfurea sulla destra.",
   "After a few hundred metres take the dirt lane on the right and climb along the wood to the ridge.": "Dopo alcune centinaia di metri prendi la stradina sterrata a destra e risali lungo il bosco fino al crinale.",
   "Follow the provincial road for a few metres, then take the lane on the left; past the Cascina Sortina, go left on the main road into Treville.": "Segui la provinciale per pochi metri, poi prendi la stradina a sinistra; superata la Cascina Sortina, prendi a sinistra la strada principale per Treville.",
   "Follow Via Roma, then the ramp up to the church of Sant’Ambrogio.": "Segui via Roma, poi la rampa che sale alla chiesa di Sant’Ambrogio.",
-  "CAI waymark 713": "Segnavia CAI 713",
-  "Waymark 713A": "Segnavia 713A",
   "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left": "La chiesa di Sant’Ambrogio a Treville, alla fine del percorso, con la terrazza sul Monferrato a sinistra"
 });

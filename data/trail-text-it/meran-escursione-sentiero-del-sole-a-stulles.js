@@ -25,7 +25,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mostly a quiet tarred road with cars and tractors; 120 m on the Stuls road.": "Soprattutto una strada asfaltata tranquilla con auto e trattori; 120 m sulla strada di Stuls.",
   "None on the way: bring water for your dog.": "Nessuna lungo il percorso: porta acqua per il cane.",
   "About half the walk.": "Circa metà della passeggiata.",
-  "Signs for the Sonnenrundweg": "Indicazioni per il Sonnenrundweg",
   "Follow the Sonnenrundweg signs to the junction at the Kofler Kreuz.": "Segui i cartelli del Sonnenrundweg fino al bivio al Kofler Kreuz.",
   "There turn sharply left and follow the road up to its seventh hairpin.": "Lì svolta bruscamente a sinistra e segui la strada in salita fino al settimo tornante.",
   "At the hairpin leave the road to the left on path 14A and follow it to the Morx Puite.": "Al tornante lascia la strada a sinistra sul sentiero 14A e seguilo fino alla Morx Puite.",

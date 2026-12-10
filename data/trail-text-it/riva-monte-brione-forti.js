@@ -35,12 +35,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Riva’s car parks, such as by the old hospital (Via Rosmini)": "I parcheggi di Riva, per esempio presso il vecchio ospedale (via Rosmini)",
   "Buses and boats run to Riva.": "Riva è servita da autobus e battelli.",
   "From Porto San Nicolò, take the path that climbs past Forte San Nicolò onto the south ridge of Monte Brione.": "Da Porto San Nicolò prendi il sentiero che sale oltre il Forte San Nicolò sulla cresta sud del Monte Brione.",
-  "Go up the ridge past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro near the top, crossing Via Monte Brione.": "Sali lungo la cresta oltre il Forte Garda e la Batteria di Mezzo fino al Forte Sant’Alessandro vicino alla cima, attraversando via Monte Brione.",
+  "Follow the signs for the Sentiero della Pace. Go up the ridge past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro near the top, crossing Via Monte Brione.": "Segui i segnavia del sentiero della Pace. Sali lungo la cresta oltre il Forte Garda e la Batteria di Mezzo fino al Forte Sant’Alessandro vicino alla cima, attraversando via Monte Brione.",
   "Beyond the top, follow the Sentiero della Pace down the north side to Campetel.": "Oltre la cima segui il sentiero della Pace che scende sul versante nord fino a Campetel.",
   "Take Via Tenente Miorelli and Via Sisto Mazzoldi down to Sant’Alessandro.": "Scendi per via Tenente Miorelli e via Sisto Mazzoldi fino a Sant’Alessandro.",
   "Turn left onto Via Longa, through the olive groves of Colombera, past the Roman necropolis and the church of Santi Pietro e Paolo.": "Gira a sinistra in via Longa, tra gli ulivi della Colombera, oltre la necropoli romana e la chiesa dei Santi Pietro e Paolo.",
   "Take Via Brione and the cycle path back to Porto San Nicolò.": "Prendi via Brione e la ciclabile fino a Porto San Nicolò.",
-  "Signs for the Sentiero della Pace": "Segnavia del sentiero della Pace",
   "Drinking water": "Acqua potabile",
   "Olive trees on the way down from Monte Brione, looking over the vineyards of Riva to Lake Garda": "Ulivi lungo la discesa dal Monte Brione, con i vigneti di Riva e il Lago di Garda"
 });

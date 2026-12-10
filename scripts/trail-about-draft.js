@@ -98,7 +98,6 @@ const plain = text => String(text).normalize('NFC').replace(/[’']/g, "'").toLo
 function checkSteps(steps, guidance){
   const source = [guidance && guidance.start, guidance && guidance.sequence, guidance && guidance.switches].filter(Boolean).join(' ');
   if(!source.trim()) return ['steps written for a walk with no sourced directions'];
-  steps = steps.map(step => (typeof step === 'string' ? step : [step.follow, step.text].filter(Boolean).join('. ')));
   const said = plain(steps.join(' '));
   const problems = [];
   for(const name of names(steps.join(' '))) if(!plain(source).includes(plain(name))) problems.push(`"${name}" is not in the source directions`);

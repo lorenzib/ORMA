@@ -28,10 +28,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "On the hill above Valdagno": "Sulla collina sopra Valdagno",
   "Walk up the quiet lane of Via Cornetto for about 1.4 km, then take the path into the wood and on to Contrada Bernardi.": "Sali per la tranquilla via Cornetto per circa 1,4 km, poi prendi il sentiero nel bosco fino a Contrada Bernardi.",
-  "Follow the concrete lane past the hamlet, then the dirt path to the Chiesetta del Mucciòn, the little church on the pass, with the trattoria beside it.": "Segui la stradina in cemento oltre la contrada e poi il sentiero sterrato fino alla chiesetta del Mucciòn, sul passo, con la trattoria accanto.",
+  "Follow the signs for the Piccole Dolomiti eco-trail. Follow the concrete lane past the hamlet, then the dirt path to the Chiesetta del Mucciòn, the little church on the pass, with the trattoria beside it.": "Segui le indicazioni per l’anello ecoturistico delle Piccole Dolomiti. Segui la stradina in cemento oltre la contrada e poi il sentiero sterrato fino alla chiesetta del Mucciòn, sul passo, con la trattoria accanto.",
   "Take the Strada dei Rocoli for a few metres, then the track past the Ex Voto dell’Emigrante wayside shrine.": "Prendi per pochi metri la Strada dei Rocoli, poi la carrareccia oltre il capitello dell’Ex Voto dell’Emigrante.",
   "Cross the road at Contrada Preti and follow the paths and tracks down through the wood and back to Bergamini di Sopra.": "Attraversa la strada a Contrada Preti e segui sentieri e carrarecce giù nel bosco fino a Bergamini di Sopra.",
-  "Signs for the Piccole Dolomiti eco-trail": "Indicazioni per l’anello ecoturistico delle Piccole Dolomiti",
   "Drinking water": "Acqua potabile",
   "The gravel path past Contrada Bernardi, looking towards the Piccole Dolomiti": "Il sentiero di ghiaia oltre Contrada Bernardi, verso le Piccole Dolomiti"
 });

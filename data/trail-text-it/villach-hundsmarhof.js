@@ -28,7 +28,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bus": "Autobus",
   "Heiligengeist, above Villach": "Heiligengeist, sopra Villach",
   "Line 8570 from Villach main station": "Linea 8570 dalla stazione centrale di Villach",
-  "Signs for the Hundsmarhof": "Indicazioni per l’Hundsmarhof",
   "Walk up the asphalt Almweg past the meadows, following the signs for the Hundsmarhof.": "Sali lungo l’Almweg asfaltato tra i prati, seguendo i cartelli per l’Hundsmarhof.",
   "After a few minutes, cross under a ski lift and go into the forest: most of the climb is now behind you.": "Dopo pochi minuti passa sotto uno skilift ed entra nel bosco: gran parte della salita è ormai alle spalle.",
   "Follow the gravel forest road, mostly level with small ups and downs, to the meadows of the Hundsmarhof.": "Segui la strada forestale sterrata, quasi in piano con lievi saliscendi, fino ai prati dell’Hundsmarhof.",

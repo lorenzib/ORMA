@@ -32,12 +32,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About half the walk.": "Circa metà della passeggiata.",
   "Restaurant halfway round.": "Ristorante a metà giro.",
   "Follow path 420 from Cates across the meadows and into the wood along the stream.": "Segui il sentiero 420 da Cates attraverso i prati e nel bosco lungo il rio.",
-  "At the bridge turn right and climb to Case Magnetti.": "Al ponte svolta a destra e sali fino a Case Magnetti.",
+  "Follow the signs for the Mulino Turcin. At the bridge turn right and climb to Case Magnetti.": "Segui le indicazioni Mulino Turcin. Al ponte svolta a destra e sali fino a Case Magnetti.",
   "Turn left, cross the road and follow the lane beside the irrigation channel, then the path to the Casassa stone bridge.": "Gira a sinistra, attraversa la strada e segui il viottolo accanto al canale d’irrigazione, poi il sentiero fino al ponte in pietra di Casassa.",
   "Cross it, go a few metres down the road and take the path up on the left; at the fork turn right to the Mulino Turcin.": "Attraversalo, scendi per pochi metri sulla strada e prendi il sentiero che sale a sinistra; al bivio gira a destra fino al Mulino Turcin.",
   "Cross its bridge, go up the lane to the road, then right, and left at the fork to the football pitch and back into the wood.": "Attraversa il suo ponte, risali il viottolo fino alla strada, poi a destra e al bivio a sinistra fino al campo da calcio e di nuovo nel bosco.",
   "Turn right on the road into San Pietro, go left at the junction above the school and take path 426 down on the right by the shrine.": "Prendi a destra la strada fino a San Pietro, al bivio sopra la scuola gira a sinistra e prendi il sentiero 426 che scende a destra accanto al pilone.",
   "Follow the lanes and paths down through the hamlets and meadows back to Lanzo, and along the flat last stretch to Cates.": "Segui stradine e sentieri giù tra le borgate e i prati fino a Lanzo e lungo l’ultimo tratto in piano fino a Cates.",
-  "Signs for the Mulino Turcin": "Indicazioni Mulino Turcin",
   "Wayside shrine on the path near Coassolo": "Pilone votivo sul sentiero vicino a Coassolo"
 });

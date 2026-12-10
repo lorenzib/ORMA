@@ -29,7 +29,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parish church, Sant’Ambrogio di Torino": "Chiesa parrocchiale, Sant’Ambrogio di Torino",
   "Train": "Treno",
   "Sant’Ambrogio station, on the Turin–Susa line": "Stazione di Sant’Ambrogio, sulla linea Torino–Susa",
-  "CAI signs for path 502": "Segnavia CAI del sentiero 502",
   "Follow the CAI 502 signs up Via Pirchiriano behind the church, through the last houses of the old village to the start of the mule track.": "Segui i segnavia CAI 502 su per Via Pirchiriano dietro la chiesa, tra le ultime case del vecchio borgo, fino all’inizio della mulattiera.",
   "The cobbled mule track climbs in tight bends through oak and chestnut woods, past the stone crosses of the Via Crucis, numbered I to XIV, and a wayside shrine to San Michele.": "La mulattiera selciata sale a tornanti stretti tra querce e castagni, oltre le croci in pietra della Via Crucis, numerate da I a XIV, e un pilone dedicato a San Michele.",
   "Above the woods it reaches the hamlet of San Pietro and the Fonte Sant’Anna.": "Uscita dal bosco raggiunge la frazione San Pietro e la Fonte Sant’Anna.",

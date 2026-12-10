@@ -229,10 +229,7 @@
       "steps": [
         "Go through the underpass between the houses of Celat and climb, fairly steeply at first, to the fork for Pianezze, where the loop begins.",
         "Go down towards Pianezze.",
-        {
-          "follow": "Signs for the Forcella San Tomaso",
-          "text": "Climb to the Forcella San Tomaso, the highest point, past the sculptures of the Dolomite groups."
-        },
+        "Follow the signs for the Forcella San Tomaso. Climb to the Forcella San Tomaso, the highest point, past the sculptures of the Dolomite groups.",
         "From the forcella come back to the fork and down the same way to Celat."
       ]
     },
@@ -281,12 +278,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks of the Sentiero Alpago Natura"
-      },
       "steps": [
-        "From Archeton, take the forest road east into the woods; it is closed to traffic.",
+        "Follow the waymarks of the Sentiero Alpago Natura. From Archeton, take the forest road east into the woods; it is closed to traffic.",
         "After about 400 m, pass the Val Palazzo signpost and the map board of the eastern Cansiglio forest, where the road enters Friuli Venezia Giulia.",
         "Soon after the Area Wilderness boards, stay on the Candaglia forest road through the beech and fir woods.",
         "At about 1.8 km the Fontana Pian de L’Erba spring is a few steps off the road.",
@@ -322,10 +315,7 @@
         "Walk past the Hotel Alpbacherhof and over a small bridge, then turn left along the Mühlbachweg beside the stream to the road.",
         "Turn left, cross the bridge, walk 50 m towards the village and turn right uphill past the insect hotel to the barbecue area and playground.",
         "Follow the Lärchenweg to the Thierberg chapel.",
-        {
-          "follow": "Signs for the Heimatweg",
-          "text": "Keep straight on over meadows and through the forest, past the Thierberg farms, and back down to the village."
-        }
+        "Follow the signs for the Heimatweg. Keep straight on over meadows and through the forest, past the Thierberg farms, and back down to the village."
       ]
     },
     "alpbachtal-berglsteiner-see": {
@@ -395,16 +385,10 @@
       "steps": [
         "Climb the path beside the town wall and up the Stations of the Cross to the Stadtberg chapel in a forest clearing.",
         "At the junction above the clearing take the left-hand path uphill, then go down, partly over wooden bridges, to the Mariahilfbergl houses in Brixlegg.",
-        {
-          "follow": "Signs for the Burgenweg",
-          "text": "Take the narrow lane uphill to the high point, then go right past the farm and steeply down to the school centre in Brixlegg."
-        },
+        "Follow the signs for the Burgenweg. Take the narrow lane uphill to the high point, then go right past the farm and steeply down to the school centre in Brixlegg.",
         "Turn right along the Badgasse to St. Bartholomew’s church in Mehrn, cross the Alpbach, then go left and up over the Marienhöhe to the main road.",
         "Cross the main road and climb briefly to Mühlbichl.",
-        {
-          "follow": "Signs for the Burgenweg and Matzenpark",
-          "text": "Pass the Rolandsbogen ruins to Schloss Lipperheide, then go through the Matzen park between its ponds to Burg Matzen and Gut Matzen."
-        },
+        "Follow the signs for the Burgenweg and Matzenpark. Pass the Rolandsbogen ruins to Schloss Lipperheide, then go through the Matzen park between its ponds to Burg Matzen and Gut Matzen.",
         "Go right past the castle to the forest playground, and down past the tennis courts to the Matzentor.",
         "Cross the main road and follow the Inn cycle path back to Rattenberg."
       ]
@@ -434,10 +418,6 @@
           "text": "About a third of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Seerundweg"
-      },
       "steps": [
         "Walk down to the lake and follow the lakeside path signed “Seerundweg” round the Reintaler See, keeping the water on your left.",
         "Pass the campsites, the bathing areas and the inns.",
@@ -656,12 +636,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for La Rochaille"
-      },
       "steps": [
-        "Pass to the right of the restaurant and climb between the houses to a junction about 100 m higher. Turn left: the tarmac becomes a level track to the Les Faysses junction.",
+        "Follow the signs for La Rochaille. Pass to the right of the restaurant and climb between the houses to a junction about 100 m higher. Turn left: the tarmac becomes a level track to the Les Faysses junction.",
         "Turn left past the holiday centre, then take the path on the right towards La Rochaille.",
         "Ford the torrent below the check dams, then climb in steady zigzags through the replanted Rochaille forest, past its dry-stone walls.",
         "Keep climbing, make the short out-and-back to the viewpoint, then traverse to a wooden hut and a blockhouse at the Blockhaus de Serre la Plate.",
@@ -708,10 +684,6 @@
             "text": "At signpost 68"
           }
         ]
-      },
-      "signs": {
-        "kind": "waymark",
-        "text": "GR 5 waymarks"
       },
       "steps": [
         "From signpost 68 follow the GR 5 down past the Romanesque church, cross the bridge and carry on along the track on the left to signpost 69.",
@@ -1433,10 +1405,7 @@
       },
       "steps": [
         "Walk up the lane from the festival square to the Egger farms (Eggerhöfe).",
-        {
-          "follow": "Waymark 12",
-          "text": "Follow path 12 on the forest road past the Klammbach waterfall and up to the Malga Berger."
-        },
+        "Follow waymark 12. Follow path 12 on the forest road past the Klammbach waterfall and up to the Malga Berger.",
         "Above the malga the Mittertaler Höhenweg branches off to the left: keep on waymark 12 through quiet woods and open stretches with views over the valley.",
         "Below the Kumpflalm the path meets the forest road again.",
         "Follow the forest road down to the Egger farms and back to the festival square."
@@ -1491,12 +1460,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 7 towards the Rotwand"
-      },
       "steps": [
-        "From Passo Stalle follow path 7 towards the Rotwand to a fork at a small bridge.",
+        "Follow the signs for path 7 towards the Rotwand. From Passo Stalle follow path 7 towards the Rotwand to a fork at a small bridge.",
         "Take path 7a, which turns right over the bridge and climbs steadily up the grassy slopes to the summit of the Vogelgrand.",
         "Go back down the same way to the pass."
       ]
@@ -1545,12 +1510,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 7"
-      },
       "steps": [
-        "Leave Blanchard on path 7 and go up the farm track to the old hamlet of Beau Bois.",
+        "Follow the signs for path 7. Leave Blanchard on path 7 and go up the farm track to the old hamlet of Beau Bois.",
         "Above Beau Bois, climb through larch woods to the open meadows of Plan de Verraz, below the Monte Rosa.",
         "Carry on up the valley beside the Torrent de Verraz, past a drinking fountain, to the shore of the Lago Blu.",
         "Turn back at the lake, where path 7 goes on up the valley, and come back the same way."
@@ -1673,12 +1634,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for paths 9 and 10 and Prarayer"
-      },
       "steps": [
-        "Take the track from the dam along the lake, on paths 9 and 10.",
+        "Follow the signs for paths 9 and 10 and Prarayer. Take the track from the dam along the lake, on paths 9 and 10.",
         "It runs almost level above the Lago di Place Moulin, past small waterfalls and a few memorial plaques.",
         "Near the head of the lake, pass the shrines of San Grato and San Bernardo, the chapel of La Lè and the old rascard of Novailloz.",
         "Go through the hamlet of Les Ley, with a drinking fountain.",
@@ -1950,12 +1907,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "board",
-        "text": "Bärnsee nature trail boards"
-      },
       "steps": [
-        "Follow the nature trail across the meadows.",
+        "Follow the Bärnsee nature trail boards. Follow the nature trail across the meadows.",
         "Where the trail turns left, go towards the Bärnsee for the view over the lake.",
         "Walk along the shore on the boardwalk through the reeds, a little further towards the houses you can see.",
         "Come back the same way to the trail and on to the car park. One short stretch over the meadow can be muddy."
@@ -2413,10 +2366,7 @@
       ],
       "steps": [
         "Cross the little bridge and keep right.",
-        {
-          "follow": "Signs for the Soinsee",
-          "text": "Take the narrow path to a fork, where you keep left."
-        },
+        "Follow the signs for the Soinsee. Take the narrow path to a fork, where you keep left.",
         "The path climbs steeply in zigzags to the broad forest road; follow it until the high valley opens with the view of the Ruchenköpfe.",
         "The marked way passes several alms and crosses the alm meadows on a narrow path, climbing steadily to a rise from which the lake is in sight.",
         "Go down the path to the Soinsee, then come back the same way."
@@ -2649,10 +2599,7 @@
       "steps": [
         "Walk out of the village on the Rohrstrasse and carry on past the houses of Rohr onto the path.",
         "Climb through meadows and woods to the hamlet of Längmatte and on up to the Burgstrasse.",
-        {
-          "follow": "Signs for Burg",
-          "text": "Go up to Burg, the site of the old Chastalet castle and the highest point of the walk."
-        },
+        "Follow the signs for Burg. Go up to Burg, the site of the old Chastalet castle and the highest point of the walk.",
         "Go down by the Rotengraben signpost (1,400 m) to the valley floor at Innergsteig.",
         "Follow the Innergsteigstrasse, cross the Saane on the Innergsteig footbridge and take the path along the river back to the Rohrstrasse and Gsteig."
       ]
@@ -2747,10 +2694,7 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for the Hängebrücke",
-          "text": "Cross the Hauptstrasse into the village and go up the Weidweg on the hiking trail towards Brunni."
-        },
+        "Follow the signs for the Hängebrücke. Cross the Hauptstrasse into the village and go up the Weidweg on the hiking trail towards Brunni.",
         "Climb on farm tracks and through pastures past Chratzere and Büel to Äbnitweid.",
         "Cross the Panoramabrücke over the Spissibach gorge, then follow the track along the slope, with little height to gain, to Meielisalp.",
         "From Meielisalp go down past Finel to the Hodler memorial.",
@@ -2784,10 +2728,6 @@
           "text": "About a third of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Bächlen/Diemtigen"
-      },
       "steps": [
         "Follow the hiking trail signed Bächlen/Diemtigen up the Bahnhofstrasse and the Bachtelestrasse, past the church and the castle, out of the old village.",
         "Cross the Spissi meadows between the Burgflue and the Niesen, past the old tank barrier.",
@@ -2934,10 +2874,6 @@
             "text": "On the Strada dei Bindesi above Villazzano, Trento"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 412"
       },
       "steps": [
         "Follow the signs for SAT path 412 from the Rifugio Bindesi towards the Rifugio Maranza. After a level first stretch, pass through the park of the Pian dei Bindesi.",
@@ -3238,10 +3174,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Parco delle Gole della Breggia"
-      },
       "steps": [
         "Follow the signed park path down from the Chiesa Rossa to the Punt da Canaa and the remains of the Mulino di Canaa by the river.",
         "Go on down the gorge to the Prato delle Streghe, a clearing with benches, and the Punt dal Farügin, the Devil’s Bridge.",
@@ -3457,10 +3389,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 136 and the Passo Alplaner"
-      },
       "steps": [
         "From the Malga Bordolona di Sotto car park follow the signs for SAT path 136 up the pastures and over the Torrente Barnes.",
         "Carry on to Malga Bordolona di Sopra (2,084 m) and its fountain.",
@@ -3502,10 +3430,6 @@
             "text": "About 1,910 m in the Val di Bresimo, beside the malga"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 118A and the Sella di Zoccolo"
       },
       "steps": [
         "From the Malga Preghena di Sotto car park follow the signs for SAT path 118A up the forest track above the malga, with its small pond below you.",
@@ -3600,10 +3524,6 @@
           "text": "Weisse Lilie, Gasthof Seppi and more."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Spinges"
-      },
       "steps": [
         "From the village, follow the signed walking path up the slope, with views over the valley on the way.",
         "Climb to the neighbouring village of Spinges.",
@@ -3757,10 +3677,6 @@
             "text": "With care at the end of the road"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for CAI path 471 and the Rifugio Venezia"
       },
       "steps": [
         "From Sagui follow the signs for CAI path 471. It starts as a forest track beside the Ru di Giaz stream and climbs through larch and spruce woods.",
@@ -4342,10 +4258,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 382 and the Rifugio Graffer"
-      },
       "steps": [
         "From the Vallesinella car park follow the signs for SAT path 382, the Sentiero della Corna Rossa, up through the woods to the Malga Vallesinella di Sopra.",
         "The path climbs on through spruce woods, then up the open pastures and ski slopes under the Corna Rossa, with the walls of the Brenta to the right.",
@@ -4401,10 +4313,6 @@
             "text": "Paid in summer and bookable online; the Vallesinella Express shuttle runs up from Campiglio"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 317 and the Rifugio Tuckett"
       },
       "steps": [
         "From the Vallesinella car park follow the signs for SAT path 317 up through the spruce woods to the Rifugio Casinei (1,825 m).",
@@ -4812,10 +4720,7 @@
         "Take the country road from the sports ground down through the terraced vineyards to the bank of the Avisio.",
         "Cross the footbridge opposite the Pozzolago power station and climb on path E463 to the hamlet of Piazzole.",
         "Go on up E463 to the provincial road, follow it briefly uphill, then turn left for Sevignano. Walk through the village to Prada.",
-        {
-          "follow": "Signs for the Piramidi di Segonzano",
-          "text": "Go on through the wood towards the Val Pomara. Cross the Rio Regnana and the paved road beyond it."
-        },
+        "Follow the signs for the Piramidi di Segonzano. Go on through the wood towards the Val Pomara. Cross the Rio Regnana and the paved road beyond it.",
         "Follow the road through the wood down to the Chiosco delle Piramidi, then on down to the village of Piazzo and the Ponte dell’Amicizia.",
         "Cross the bridge, turn left and follow the Avisio for about 1 km.",
         "Country roads through the vineyards lead back up to Cembra."
@@ -4905,10 +4810,7 @@
       },
       "steps": [
         "Walk past the church and up the cobbled lane.",
-        {
-          "follow": "Signs for Capriana",
-          "text": "At the top of the lane, take the first level track into the woods."
-        },
+        "Follow the signs for Capriana. At the top of the lane, take the first level track into the woods.",
         "Leave it where a path goes down through the woods back towards Grauno.",
         "Go along Via Orti to the roundabout by the cemetery, then back up to the start."
       ]
@@ -5498,10 +5400,7 @@
         "Take the 5 Torri chairlift to Rifugio Scoiattoli.",
         "From Rifugio Scoiattoli, follow the signs through the Cinque Torri open-air museum.",
         "At the east side of the towers, leave the museum route and continue to Rifugio Cinque Torri.",
-        {
-          "follow": "Signs for Lago di Bai de Dones and Baita Bai de Dones",
-          "text": "From the refuge, take the cart track down; where it enters the forest, stay on the path."
-        },
+        "Follow the signs for Lago di Bai de Dones and Baita Bai de Dones. From the refuge, take the cart track down; where it enters the forest, stay on the path.",
         "Pass Lago di Bai de Dones and continue on the same path for about five minutes to Baita Bai de Dones."
       ]
     },
@@ -6080,12 +5979,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "board",
-        "text": "Boards of the Légende de Frâchette"
-      },
       "steps": [
-        "Walk towards the Croix de l’Aiguille as far as the Gouille aux Sangliers pond.",
+        "Follow the boards of the Légende de Frâchette. Walk towards the Croix de l’Aiguille as far as the Gouille aux Sangliers pond.",
         "Turn right there towards the Chez Gaby 1670 restaurant, reached after about 1.8 km.",
         "Go down past La Ferme à Gaby and the chapel through the hamlet of Champoussin, on the Route de Champoussin, to the Le Virage restaurant.",
         "Keep going down to Sur Crête, then climb back through the woods on a mountain path to the Frâchette shelter."
@@ -6140,12 +6035,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "board",
-        "text": "Bee-trail boards and signs for the Chemin des Ponts"
-      },
       "steps": [
-        "From the Place du 6 Août follow the bee-trail boards and the Chemin des Ponts (route 6) down to the Vièze.",
+        "Follow the bee-trail boards and signs for the Chemin des Ponts. From the Place du 6 Août follow the bee-trail boards and the Chemin des Ponts (route 6) down to the Vièze.",
         "Climb gently upstream through the woods, crossing and recrossing the river on small wooden footbridges, past the Eau Rouge iron spring.",
         "After about 2.8 km the path comes out by the Vieux They farm restaurant at En They, joins the alp track for a few metres and goes on along the river to Sassex.",
         "Turn round at the last board of the bee trail, below Tovassière, and come back the same way to Morgins."
@@ -6198,10 +6089,7 @@
       },
       "steps": [
         "Past the boardwalk, follow the lakeside path for about 200 m.",
-        {
-          "follow": "Waymark 9 for Malga Costa",
-          "text": "At the fork keep left, across the pastures."
-        },
+        "Follow waymark 9 for Malga Costa. At the fork keep left, across the pastures.",
         "After about 500 m, take the forest track into the woods: it runs gently down for about 2 km through stone pines to the clearing of Malga Costa (Liegalm).",
         "Come back the same way to the lake."
       ]
@@ -6716,10 +6604,7 @@
       },
       "steps": [
         "From the car park go through the underpass and along the right-hand side of the Lago di Carezza to path [8], towards Obereggen.",
-        {
-          "follow": "Signs for Almgasthaus Baita Häusler Sam",
-          "text": "Follow the Templ path [8] on the forest road through the Latemar forest."
-        },
+        "Follow the signs for Almgasthaus Baita Häusler Sam. Follow the Templ path [8] on the forest road through the Latemar forest.",
         "At the end, turn right onto the Sam path [S], which leads to the Häusler Sam hut.",
         "Come back the same way."
       ]
@@ -7104,10 +6989,7 @@
       },
       "steps": [
         "Take the path down to the small lake Lej da la Fuorcla. After a short climb it meets the path to Fuorcla Surlej.",
-        {
-          "follow": "Signs for Hahnensee",
-          "text": "From that junction the path goes steeply down a scree slope and across moorland to the Hahnensee restaurant beside the moor lake Lej dals Chöds."
-        },
+        "Follow the signs for Hahnensee. From that junction the path goes steeply down a scree slope and across moorland to the Hahnensee restaurant beside the moor lake Lej dals Chöds.",
         "From the restaurant go steeply down through the forest, first on a narrow path and then on a wide one.",
         "At the second junction leave the wide path to the left and walk past Lej Nair and Lej Marsch.",
         "Go down Via San Gian and Via Mezdi into St. Moritz Bad, where the walk ends."
@@ -7156,10 +7038,6 @@
             "text": "Middle station of the Corvatsch cable car, up from Surlej"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Fuorcla Surlej"
       },
       "steps": [
         "Take the signed path towards Fuorcla Surlej, Via da l’Alp: it starts wide and climbs gently across the stony slope.",
@@ -7406,10 +7284,6 @@
           "text": "About 40% of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the La Senda nature trail"
-      },
       "steps": [
         "Follow the La Senda signs up the Muntarütsch track and on the forest path that climbs the slope above the village, past the trail’s 30 stations.",
         "Go on along the slope towards Cristolais and down the track to the road by the San Peter church.",
@@ -7560,10 +7434,7 @@
       },
       "steps": [
         "Follow the small paved road that carries on behind the Rifugio Erterle.",
-        {
-          "follow": "Signs for Malga Masi",
-          "text": "Soon take SAT path 372B, an old mule track, through the Cinquevalli mining area."
-        },
+        "Follow the signs for Malga Masi. Soon take SAT path 372B, an old mule track, through the Cinquevalli mining area.",
         "Go on up the small valley that climbs to the left, to the wide clearing of Malga Masi (1,712 m).",
         "Carry on along the path, across a forest road, up to the meadows of the Valico della Bassa (1,834 m).",
         "Here turn right on SAT path 325 and follow the long south ridge of Monte Fravort as far as La Fontanella (2,018 m).",
@@ -8468,12 +8339,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 602 and the Rifugio Contrin"
-      },
       "steps": [
-        "From the Ciampac car park, follow SAT path 602 past the cable-car station and up the forest track into the woods.",
+        "Follow the signs for SAT path 602 and the Rifugio Contrin. From the Ciampac car park, follow SAT path 602 past the cable-car station and up the forest track into the woods.",
         "The track climbs in wide bends beside the Ruf de Contrin, then levels out into the open Val de Contrin.",
         "Past a drinking fountain, climb the last meadows to the Rifugio Contrin (2,016 m).",
         "Come back the same way."
@@ -8517,12 +8384,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 655 and the Passo Sella"
-      },
       "steps": [
-        "From the church in Canazei, follow SAT path 655 up the Strèda dò Ruf de Antermont, out of the village into the Val de Antermont.",
+        "Follow the signs for SAT path 655 and the Passo Sella. From the church in Canazei, follow SAT path 655 up the Strèda dò Ruf de Antermont, out of the village into the Val de Antermont.",
         "Beside the stream, the path passes the waterfall of the Rio Antermont, which falls over columns of basalt.",
         "The track climbs on through the woods, then up an old cobbled track over the open meadows of Pradel.",
         "It ends at the Rifugio Valentini at the Passo Sella (2,218 m), by the pass road.",
@@ -8572,10 +8435,6 @@
             "text": "At the pass"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 552, the Rifugio Paolina and the Hirzelweg"
       },
       "steps": [
         "From the car park at the Passo Costalunga, walk about 80 m up the short lane where the SAT 552 signs leave the road.",
@@ -8637,10 +8496,7 @@
       },
       "steps": [
         "From the church at Passo San Pellegrino, walk east for about 130 m beside the pass road.",
-        {
-          "follow": "Signs for SAT path 658 and Passo Valles",
-          "text": "Leave the road onto the pastures, on path and gravel track across the open slopes under Col Margherita."
-        },
+        "Follow the signs for SAT path 658 and Passo Valles. Leave the road onto the pastures, on path and gravel track across the open slopes under Col Margherita.",
         "Pass the small Lago Cavia and carry on along the hillside, with the Pale di San Martino coming into view ahead.",
         "The path ends at Passo Valles (2,032 m), at the Rifugio Capanna Passo Valles by the pass road.",
         "Come back the same way."
@@ -8695,12 +8551,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT path 544 and Ciampedìe"
-      },
       "steps": [
-        "From the centre of Vigo, follow SAT path 544 up the lanes above the village, past the last houses and a drinking fountain.",
+        "Follow the signs for SAT path 544 and Ciampedìe. From the centre of Vigo, follow SAT path 544 up the lanes above the village, past the last houses and a drinking fountain.",
         "Above the houses the path climbs steeply through the woods, crossing the Ruf de Pantl stream, under the cable car.",
         "It comes out on the meadows of Ciampedìe at about 2,000 m, past the huts Baita Checco and La Zondra to the Rifugio Ciampedìe.",
         "Come back the same way."
@@ -9012,10 +8864,7 @@
       },
       "steps": [
         "Take the dirt road that climbs through the pastures to the Capanna Cervino and on to the Baita Segantini.",
-        {
-          "follow": "Signs for the “Trekking del Cristo pensante”",
-          "text": "Carry on towards the Val Venegia, and after about 100 m take the path on the left."
-        },
+        "Follow the signs for the “Trekking del Cristo pensante”. Carry on towards the Val Venegia, and after about 100 m take the path on the left.",
         "It runs level and then gently down to the foot of Monte Castellazzo; a mule track and then a path climb to the summit and the Cristo Pensante statue.",
         "Go down the other side on a zigzag path to the Capanna Cervino, then back along the dirt road to the start."
       ]
@@ -9186,16 +9035,10 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for “Malga Fraul” on path 13",
-          "text": "Start on the left of the road; the level forest road runs first among spruces, then through bright larch woods."
-        },
+        "Follow the signs for “Malga Fraul” on path 13. Start on the left of the road; the level forest road runs first among spruces, then through bright larch woods.",
         "After about a kilometre pass the huge “Larice di confine”, then reach a wide pasture with a small wooden hut.",
         "Keep on path 13 to Malga Fraul (the malga is not a restaurant).",
-        {
-          "follow": "Signs for the viewpoint (waymark 7)",
-          "text": "Behind the malga, ten minutes take you to a spur with a view over the village of Anterivo."
-        },
+        "Follow the signs for the viewpoint (waymark 7). Behind the malga, ten minutes take you to a spur with a view over the village of Anterivo.",
         "Come back the same way."
       ]
     },
@@ -9376,12 +9219,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Signs for path 503 and Monte Cucal"
-      },
       "steps": [
-        "From Bancoline on the Lavazè road, follow SAT path 503 into the woods on the forest road, then the path climbing through spruce and larch woods.",
+        "Follow the signs for path 503 and Monte Cucal. From Bancoline on the Lavazè road, follow SAT path 503 into the woods on the forest road, then the path climbing through spruce and larch woods.",
         "Climb to the Passo di Pramadiccio, a wooded saddle, then on along the wooded ridge to the meadows of Monte Cucal.",
         "Pass the ruin of the old Cucal hut and go on to the summit (1,704 m).",
         "Come back the same way."
@@ -9440,12 +9279,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Signs for path 574 and the Pala di Santa"
-      },
       "steps": [
-        "From the Passo di Lavazè, follow SAT path 574 east up the forest track through the spruce woods.",
+        "Follow the signs for path 574 and the Pala di Santa. From the Passo di Lavazè, follow SAT path 574 east up the forest track through the spruce woods.",
         "Pass the water tanks of the Busa della Neve and a drinking fountain.",
         "Above the trees the path climbs the open slopes to the Baito dei Bissi, a small shepherds’ hut at 2,220 m.",
         "Go up the grassy ridge to the summit of the Pala di Santa (2,493 m), with the Latemar, the Val di Fiemme and the Lagorai all round.",
@@ -9527,10 +9362,7 @@
       "steps": [
         "Go up the cobbled lane; after about 100 m take the level track on the right, signed for Capriana.",
         "Follow the signed path to Capriana.",
-        {
-          "follow": "Signs for Cao de Villa",
-          "text": "Take paths and forest roads up to the Rifugio Fontana d’Ao."
-        },
+        "Follow the signs for Cao de Villa. Take paths and forest roads up to the Rifugio Fontana d’Ao.",
         "Go down the cobbled road to Grauno."
       ]
     },
@@ -10270,16 +10102,9 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Path 319"
-      },
       "steps": [
-        "From the Monte Siera chairlift car park at Cima Sappada, take path 319.",
-        {
-          "follow": "Waymarks of the Longrone nature trail (N1)",
-          "text": "Climb through the great spruce forest of the Longrone."
-        },
+        "Follow path 319. From the Monte Siera chairlift car park at Cima Sappada, take path 319.",
+        "Follow the waymarks of the Longrone nature trail (N1). Climb through the great spruce forest of the Longrone.",
         "The second half is sunnier, with views over Sappada, the Val Sesis and the Peralba group, up to the Rifugio Siera on the northern edge of the Pian dei Larici.",
         "Come back the same way."
       ]
@@ -10605,10 +10430,7 @@
       },
       "steps": [
         "From the church of San Giuseppe walk along Via Migazzone to the hamlet of the same name and beyond it.",
-        {
-          "follow": "Signs for “33 I Piani di Bosentino”",
-          "text": "Go on to Maso Pergher, where two hairpins in a row climb back towards Bosentino on a road parallel to the one you came on."
-        },
+        "Follow the signs for “33 I Piani di Bosentino”. Go on to Maso Pergher, where two hairpins in a row climb back towards Bosentino on a road parallel to the one you came on.",
         "At Maso Tofoi go on to the picnic area of the Parco agricolo delle Fratte and follow the winding road up to the Piani di Bosentino.",
         "Follow the road down through the wooded slope to the Baito dei Foli fork, where route 41 joins.",
         "The path to Castel Vigolo was closed by the 2018 Vaia storm, so go on towards Vigolo Vattaro on a minor road, paved and downhill along the Rombonoss stream.",
@@ -10743,12 +10565,8 @@
           "text": "About 90%: a good walk for a warm day."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Sentiero della Pace marks"
-      },
       "steps": [
-        "From Lanzino take the easy gravel road marked as the Sentiero della Pace to Tomazol.",
+        "Follow the Sentiero della Pace marks. From Lanzino take the easy gravel road marked as the Sentiero della Pace to Tomazol.",
         "A short detour leads to the viewpoint over the upper Valsugana and the Lago di Caldonazzo; come back to the road the same way.",
         "Go on east, always in the spruce woods, to the Austro-Hungarian war cemetery of Slaghenaufi.",
         "From the cemetery pass above the little hamlet of Slaghenaufi, go down to Bertoldi and back to Lanzino."
@@ -10993,12 +10811,8 @@
           "text": "Some shade only: go early in summer."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signpost for Cluses"
-      },
       "steps": [
-        "From the foot of the church take the Route de la Côte, which drops gently; after about 200 m take the path on the right into the woods.",
+        "Follow the signpost for Cluses. From the foot of the church take the Route de la Côte, which drops gently; after about 200 m take the path on the right into the woods.",
         "Where it comes out on a lane, cross and take the path opposite, past a few houses with views of the Bargy, the Môle and the Arve valley.",
         "Lower down the path rejoins the Route de la Côte for about 450 m, past apple orchards.",
         "At the junction at about 1.3 km follow the Chemin de Brizac; after about 200 m the path goes back into the woods and drops towards Cluses.",
@@ -11054,10 +10868,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for Doran"
-      },
       "steps": [
         "Follow the waymarks towards Doran by the Sentier du Gypaète; at the first junction turn right towards the village of Outredière.",
         "Keep left, still towards Doran, up a good climb on the forest track with views of the Arve valley and the Mont Blanc massif behind.",
@@ -11105,12 +10915,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Arrows from the square"
-      },
       "steps": [
-        "From the square turn left towards Seythenex – Grottes et cascades, then take a gravel path on the left and go down across a meadow to the caves and waterfall.",
+        "Follow the arrows from the square. From the square turn left towards Seythenex – Grottes et cascades, then take a gravel path on the left and go down across a meadow to the caves and waterfall.",
         "Take the road on the left towards the Pont du Villaret; in Le Villaret, after the bridge, turn right towards Frontenex.",
         "In Frontenex turn right towards Les Combes, walk beside the main road for about 100 m, then turn left past an old carriage and take the Passage du Four on the right.",
         "At the bread oven keep straight on to La Recorbaz; at the crossroads leave the lane on the path to the left towards Les Combes.",
@@ -11355,19 +11161,12 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Sur les Prés and the Pont de Rego"
-      },
       "steps": [
         "Follow the signs for Sur les Prés and the Pont de Rego along the valley floor, always straight on.",
         "Through two pastures, the climb in the forest ends at a fine view of the Sangle and the Aiguille Croche: you are at Sur les Prés.",
         "Take the forest track to Rochebrune on your left: it crosses the top of the Megève ski area.",
         "At the Chalet de l’Alpette carry on along the track to the right, dropping gently towards Rochebrune.",
-        {
-          "follow": "Signs for Le Leutaz, then Les Fontanettes",
-          "text": "Close the loop down through the forest."
-        }
+        "Follow the signs for Le Leutaz, then Les Fontanettes. Close the loop down through the forest."
       ]
     },
     "haute-savoie-sentier-de-lornaz-verchaix": {
@@ -11543,10 +11342,7 @@
       },
       "steps": [
         "From the car park take the little path into the forest by the old snack bar, along the Vallon stream for about 250 m, to a wide forest track.",
-        {
-          "follow": "GR5 waymarks and signs for the Fort des Têtes",
-          "text": "Turn right on the track towards Le Fontenil and follow it for about 3 km through the Bois de l’Infernet, past the Batterie de la Lame, to the Fort Dauphin."
-        },
+        "Follow the GR5 waymarks and signs for the Fort des Têtes. Turn right on the track towards Le Fontenil and follow it for about 3 km through the Bois de l’Infernet, past the Batterie de la Lame, to the Fort Dauphin.",
         "Keep on the track past the shooting range to the Fort des Trois Têtes above Briançon.",
         "Come back the same way to La Vachette."
       ]
@@ -11800,10 +11596,7 @@
       },
       "steps": [
         "From Le Bourget, take the path along the edge of the marsh towards the hamlet of Les Hugues.",
-        {
-          "follow": "Signs for the Lac des Chiens",
-          "text": "A few metres before the Rif Tord stream, take the path on the right and follow the pasture track up to the lake."
-        },
+        "Follow the signs for the Lac des Chiens. A few metres before the Rif Tord stream, take the path on the right and follow the pasture track up to the lake.",
         "Come back the same way to Le Bourget."
       ]
     },
@@ -11839,10 +11632,6 @@
           "text": "Above the larches: start early on hot days."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Lac du Crachet"
-      },
       "steps": [
         "From the car park take the path on the right after the earth mound, signed Lac du Crachet.",
         "Higher up, in the forest, the path runs beside the Crachet torrent.",
@@ -12094,10 +11883,7 @@
       "steps": [
         "From the car park take the road on the left into the village.",
         "At the fountain take the street on the right and follow the Chemin des Amoureux, then go down on the left to Pied de Vière.",
-        {
-          "follow": "Signs for the Plage de Port St-Pierre",
-          "text": "At the bottom of the descent take the path on the right."
-        },
+        "Follow the signs for the Plage de Port St-Pierre. At the bottom of the descent take the path on the right.",
         "At the next junction, by the small wooden steps, go straight on, to the left of the wooden table.",
         "Carry on down, and where you meet a track turn right to the shore and picnic area of Port Saint-Pierre.",
         "Come back up the same way to the belvédère."
@@ -12131,10 +11917,7 @@
       ],
       "steps": [
         "From the car park go to the Rue de la Mairie behind the information boards and walk 150 m up the road to the left to the start.",
-        {
-          "follow": "Signs for Notre-Dame-du-Laus",
-          "text": "Head due south on the farm track up through the fields; where it meets a track, follow it to the right."
-        },
+        "Follow the signs for Notre-Dame-du-Laus. Head due south on the farm track up through the fields; where it meets a track, follow it to the right.",
         "At the tarmac road go straight on towards the Puy Maurel telecom tower, as far as L’Hermitage.",
         "Carry on towards Rambaud on the same road and after 500 m leave it for a track down into the forest (the GR 653D, a Way of St James).",
         "Walk through Rambaud: at the crossroads go past the fountain, turn right towards Les Gays and climb to the bell tower and its orientation table.",
@@ -12484,12 +12267,8 @@
           "text": "About three quarters of the loop."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for route 1, Muoschbachweg"
-      },
       "steps": [
-        "Walk up the Schönbühl and Tenn lanes out of the village, then take the path into the woods to the Mülibach waterfall.",
+        "Follow the signs for route 1, Muoschbachweg. Walk up the Schönbühl and Tenn lanes out of the village, then take the path into the woods to the Mülibach waterfall.",
         "Climb on by the Müli to the open meadows and the hamlet of Fura.",
         "Follow the quiet farm lane and the path along the slope to Muoschbach.",
         "Turn back by the Louberli farm and take the forest path down to the Gässli.",
@@ -12522,12 +12301,8 @@
           "text": "Under half the loop."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for route 4, Panoramaweg"
-      },
       "steps": [
-        "Walk west along the lake on the Schoren lane, past the hotels and the lido, with Schloss Seeburg on its little peninsula.",
+        "Follow the signs for route 4, Panoramaweg. Walk west along the lake on the Schoren lane, past the hotels and the lido, with Schloss Seeburg on its little peninsula.",
         "Leave the shore on a farm lane that climbs under the motorway to Brand.",
         "Follow farm tracks and paths through the woods and meadows of Büel, Hagweid, Hag and Bärlouena, high above the lake.",
         "Carry on by Obere Hagweid and Geeren to the hamlet of Isch.",
@@ -12561,12 +12336,8 @@
           "text": "Under half the loop."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for route 2, Senggflueweg"
-      },
       "steps": [
-        "Walk up the Schönbühl lane and take the path to the Glashütte lane.",
+        "Follow the signs for route 2, Senggflueweg. Walk up the Schönbühl lane and take the path to the Glashütte lane.",
         "Take the forest path up by Müligrund and Blatteschopf, with a short flight of steps.",
         "Cross the Sengg lane and take the path up to the Senggflue lookout, then come back the same few hundred metres to the lane.",
         "Follow the Senegg and Fuhren lanes to Fura.",
@@ -12677,18 +12448,11 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the 3V path"
-      },
       "steps": [
         "Follow the signs for the 3V path (CAI 393) for a few minutes to the sanctuary of Santa Maria del Giogo.",
         "Past the church the path drops a little and runs straight on above the Val Trompia to I Colmi, a viewpoint over Monte Isola and the Val Camonica.",
         "Carry on to the road by the closed Trattoria I Colmi and cross it.",
-        {
-          "follow": "Signs for Punta dell’Orto",
-          "text": "Go into the woods, past a clearing with a small pond, then left up to the summit with the CAI Iseo cross."
-        },
+        "Follow the signs for Punta dell’Orto. Go into the woods, past a clearing with a small pond, then left up to the summit with the CAI Iseo cross.",
         "Come back the same way."
       ]
     },
@@ -12887,12 +12651,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signposts for La Croix de Gouret"
-      },
       "steps": [
-        "Pass Les Tibannes and Pracouiret on the way up to the Croix de Gouret.",
+        "Follow the signposts for La Croix de Gouret. Pass Les Tibannes and Pracouiret on the way up to the Croix de Gouret.",
         "From the Croix de Gouret carry on along the ridge to the Col du Parché, then by La Chinarde to the Col de l’Oullière.",
         "From the col head back down past the Lac Charlet and Aux Alisiers, following Saint-Honoré 1500 to the resort."
       ]
@@ -13115,12 +12875,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks of the Tour des 4 Montagnes"
-      },
       "steps": [
-        "Head north towards the Col de la Croix Perrin, passing the Pas du Tracollet.",
+        "Follow the waymarks of the Tour des 4 Montagnes. Head north towards the Col de la Croix Perrin, passing the Pas du Tracollet.",
         "At Charande, the highest point of Autrans at 1,709 m, stop for the view over the Alps, then carry on along the edge towards the Pas de l’Ours by Sous Charande.",
         "Leave the yellow-and-red waymarks and go down to the Gîte de la Molière.",
         "Cross the alpage, where heifers graze in summer, back to La Molière and past Sous le Tracollet to the car park."
@@ -13454,12 +13210,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Pyramidenweg"
-      },
       "steps": [
-        "Climb the wooden steps from the car park to the Pyramidenweg, a themed path.",
+        "Follow the signs for the Pyramidenweg. Climb the wooden steps from the car park to the Pyramidenweg, a themed path.",
         "It winds through the forest, almost level in places and gently uphill in others, joined for a stretch by path 16A.",
         "After about 45 minutes reach an asphalt lane, the Via delle piramidi, and follow it a short way uphill.",
         "At the hairpin take the narrower path on the right down to the wooden balcony over the earth pyramids, with a drinking fountain nearby.",
@@ -13599,12 +13351,8 @@
           "text": "Water on the way and at the 40 springs near the lake."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the “Tres La Val” path"
-      },
       "steps": [
-        "From the main square head towards Valiares and take the “Tres La Val” path to the Ciamaor beach.",
+        "Follow the signs for the “Tres La Val” path. From the main square head towards Valiares and take the “Tres La Val” path to the Ciamaor beach.",
         "After the Ciamaor beach keep to the “Tres La Val” signs, on the right-hand side of the Rü de Rudo stream.",
         "Go on beside the stream to a small bridge and Lé dla Creda."
       ]
@@ -13972,10 +13720,7 @@
         "Cross the Rio Brunst and take the narrow path along the stream to the Chill Area.",
         "A forest road then leads to the Otto Chiese viewpoint, looking over the Braies Dolomites and the Kühwiesenkopf.",
         "Back on the forest road, carry on towards “Alte Böden”.",
-        {
-          "follow": "Signs for “Seefelder”",
-          "text": "Cross the wide meadows; the loop brings you back to the church."
-        }
+        "Follow the signs for “Seefelder”. Cross the wide meadows; the loop brings you back to the church."
       ]
     },
     "kronplatz-talbodenweg-gais": {
@@ -14022,12 +13767,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 7: “Talbodenweg” and “Sentieri degli elementi”"
-      },
       "steps": [
-        "Follow path 7 gently up through the wood of the Gais culture path, past a viewpoint pavilion, to Schloss Neuhaus and its chapel.",
+        "Follow the signs for path 7: “Talbodenweg” and “Sentieri degli elementi”. Follow path 7 gently up through the wood of the Gais culture path, past a viewpoint pavilion, to Schloss Neuhaus and its chapel.",
         "Go on north on the path and forest track along the edge of the Gais alluvial fan to Uttenheim.",
         "Cross the village on quiet streets past the school and leave it on the Griesbergweg.",
         "Path 7 then follows tracks and paths through the forest on the valley side towards Mühlen in Taufers, to the end of the line.",
@@ -14108,12 +13849,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 32B"
-      },
       "steps": [
-        "Follow path 32B south out of the village on the lane In der Länge, past the cemetery wall.",
+        "Follow the signs for path 32B. Follow path 32B south out of the village on the lane In der Länge, past the cemetery wall.",
         "Carry on along quiet farm roads across the meadows past Casola.",
         "Climb on forest roads through the woods to Bad Bergfall (Bagni di Pervalle). Do not take the forest roads that branch off towards Geiselsberg or Furkelpass.",
         "Come back the same way."
@@ -14193,12 +13930,8 @@
           "text": "About a third of the walk."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks 2 or AA of the Anello Azzurro"
-      },
       "steps": [
-        "From the centre of Ameno walk through the park of Palazzo Tornielli and go down to the farmland of the Agogna valley floor.",
+        "Follow the waymarks 2 or AA of the Anello Azzurro. From the centre of Ameno walk through the park of Palazzo Tornielli and go down to the farmland of the Agogna valley floor.",
         "Follow the tracks north between old mills and farms, meadows and woods, past the Molino di Mezzo, to the hamlet of Pisogno and its church of San Gottardo.",
         "Walk through the centre of Pisogno, then turn back south along the Agogna stream.",
         "Pass a small Roman bridge and carry on between the farms of Pezzasco.",
@@ -14237,10 +13970,7 @@
         }
       ],
       "steps": [
-        {
-          "follow": "Signs for the Sentiero Azzurro",
-          "text": "Facing the water, go right to Via Borzoni, then straight away left and up the cobbled stairway."
-        },
+        "Follow the signs for the Sentiero Azzurro. Facing the water, go right to Via Borzoni, then straight away left and up the cobbled stairway.",
         "At the top go left along Via Maffioli to the Oratorio di Santa Elisabetta, with a fountain.",
         "Behind the oratory go briefly left on Via Nostrani, then right up Via Montorfano on wide, deep steps.",
         "The way turns to tarmac between small villas, then to a dirt track, then to a paved mule track between dry-stone walls.",
@@ -14441,10 +14171,7 @@
       ],
       "steps": [
         "Follow path 420 from Cates across the meadows and into the wood along the stream.",
-        {
-          "follow": "Signs for the Mulino Turcin",
-          "text": "At the bridge turn right and climb to Case Magnetti."
-        },
+        "Follow the signs for the Mulino Turcin. At the bridge turn right and climb to Case Magnetti.",
         "Turn left, cross the road and follow the lane beside the irrigation channel, then the path to the Casassa stone bridge.",
         "Cross it, go a few metres down the road and take the path up on the left; at the fork turn right to the Mulino Turcin.",
         "Cross its bridge, go up the lane to the road, then right, and left at the fork to the football pitch and back into the wood.",
@@ -15107,10 +14834,7 @@
         "Cross the bridge over the Greghentino stream and climb the cobbled lane to Molinello Superiore.",
         "Take the old mule track on the left, past the stone plaques of the Rosary, up to the terraces of Ganzola and the sanctuary of the Madonna di Częstochowa.",
         "Go on left into Dozio, past its big wash-house, and up the cobbled lane to the junction.",
-        {
-          "follow": "The signpost for Consonno, path 9",
-          "text": "Turn right and follow the forest track along the hillside for about 2 km through the Val de’ Vai to the ruins of Consonno."
-        },
+        "Follow the signpost for Consonno, path 9. Turn right and follow the forest track along the hillside for about 2 km through the Val de’ Vai to the ruins of Consonno.",
         "At the road turn right to the church of San Maurizio, then left along the road to the ruined Pavesino hotel, with its view over the Adda valley.",
         "Just past it turn right on the path down through the woods for about 2 km to Serigola.",
         "Past Serigola, by the little chapel, take the cobbled track beside the road to Bornedo. At the first houses of Molino take the narrow lane right, then the mule track to Parzano.",
@@ -15218,10 +14942,7 @@
       },
       "steps": [
         "From the centre, take Via Capitan Rabaglia and follow SAT path 454 up Via dei Molini into the Val dei Molini, as far as the first hairpin.",
-        {
-          "follow": "Ledro Trek Low signs towards Mezzolago",
-          "text": "Take the path on the right along the sunny slope above the lake, past the Games of Cubes land-art viewpoint."
-        },
+        "Follow the Ledro Trek Low signs towards Mezzolago. Take the path on the right along the sunny slope above the lake, past the Games of Cubes land-art viewpoint.",
         "At Mezzolago go down Via Dromaè and cross the village through the Contrà del Pase, a street with paintings on the house walls.",
         "Go down to the lakeshore and follow the lakeside promenade back to the start in Pieve di Ledro."
       ]
@@ -15496,18 +15217,11 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Ederplan"
-      },
       "steps": [
         "Take the signed path across from the car park and climb fairly steeply in hairpins through the forest, through a few pasture gates, to a clearing.",
         "The path leaves the forest and passes a small stone hut; a few more hairpins bring you to the Anna-Schutzhaus.",
         "From the hut follow the path to the summit cross of the Ederplan.",
-        {
-          "follow": "The waymarked Rundweg Annahütte",
-          "text": "Carry on to the junction with the Rundwanderweg klein, turn right and go down through the forest back to the Anna-Schutzhaus."
-        },
+        "Follow the waymarked Rundweg Annahütte. Carry on to the junction with the Rundwanderweg klein, turn right and go down through the forest back to the Anna-Schutzhaus.",
         "From the hut go back down the same way to the car park."
       ]
     },
@@ -15543,12 +15257,8 @@
           "text": "About 60% of the walk."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for park path 119"
-      },
       "steps": [
-        "Follow park path 119 from Agueta up past Passo Gua to the Lago della Tina, and take the short path down to the pool.",
+        "Follow the waymarks for park path 119. Follow park path 119 from Agueta up past Passo Gua to the Lago della Tina, and take the short path down to the pool.",
         "Carry on on path C5 and take the side path towards the Sambuco hut, then come back to the junction.",
         "Turn back on path 122 through I Ruggi and over the Ponte dei Ruggi.",
         "Follow the track past Cianella, where a short side path leads to the Cianelli hut, to Passo Gua.",
@@ -15593,10 +15303,6 @@
             "text": "By the Nava forts"
           }
         ]
-      },
-      "signs": {
-        "kind": "waymark",
-        "text": "Alta Via (AV) waymarks"
       },
       "steps": [
         "Follow the Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the lone San Bernardo chapel in its meadow.",
@@ -15698,12 +15404,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Signs and waymarks for path 504"
-      },
       "steps": [
-        "Follow path 504 up from Biassa between the houses, then through a chestnut wood. Leave on the right a track to the Colle del Telegrafo and reach the Valico di Sant’Antonio.",
+        "Follow the signs and waymarks for path 504. Follow path 504 up from Biassa between the houses, then through a chestnut wood. Leave on the right a track to the Colle del Telegrafo and reach the Valico di Sant’Antonio.",
         "Follow the tarmac lane gently down through the scrub to a block of stone on the right, the Menhir di Tramonti.",
         "Leave the lane and follow path 504 down on the right; soon cross a dirt road and pick up the path on the other side.",
         "At a junction go right and down, and right again at the next, not the path to Campiglia on the left.",
@@ -15794,12 +15496,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Punta Manara"
-      },
       "steps": [
-        "Turn into Vico del Bottone, under a small arch, and straight away take Salita Mandrella on the left, climbing between two walls.",
+        "Follow the signs for Punta Manara. Turn into Vico del Bottone, under a small arch, and straight away take Salita Mandrella on the left, climbing between two walls.",
         "Past olive groves and vegetable gardens, reach Casa Mandrella and the signposted junction at the Colla Mandrella.",
         "Leave on the left the branch across the north side of Monte Castello and keep to the sea side, over stepped rock, then across the slope through the wood.",
         "Ignore a branch on the left; a steep stone stairway brings you to the rocky clearing of the Telegrafo, high above Punta Manara and the sea.",
@@ -15930,12 +15628,8 @@
           "text": "About half the walk."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for path 633"
-      },
       "steps": [
-        "Follow path 633 along the village lanes past the Buschiazzi houses and the sports ground.",
+        "Follow the waymarks for path 633. Follow path 633 along the village lanes past the Buschiazzi houses and the sports ground.",
         "Cross the Urbe–Piampaludo road and keep on the quiet lane, then take the path past Moja del Gattun across the plateau.",
         "Join the Alta Via dei Monti Liguri at Prato Ferretto and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama.",
         "Come back the same way."
@@ -15982,12 +15676,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for path 663C"
-      },
       "steps": [
-        "Follow path 663C along Via Dano, a quiet lane past the little Lago del Tin.",
+        "Follow the waymarks for path 663C. Follow path 663C along Via Dano, a quiet lane past the little Lago del Tin.",
         "Take the path and the stony Bucastrella track up through the woods past the Rocca del Lupo and the Fonte del Lupo spring.",
         "Keep on the waymarked path up to the open ridge and the Alta Via dei Monti Liguri near the Passo Pian di Lerca, and on to Monte Argentea.",
         "Come back the same way."
@@ -16041,10 +15731,7 @@
       },
       "steps": [
         "Walk along Via Dano, a quiet lane past the little Lago del Tin.",
-        {
-          "follow": "Waymarks for path 636",
-          "text": "Take path 636 and the lane beyond it, then the long woodland path up to the Piano del Bric Damè."
-        },
+        "Follow the waymarks for path 636. Take path 636 and the lane beyond it, then the long woodland path up to the Piano del Bric Damè.",
         "Join the Alta Via dei Monti Liguri there and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama.",
         "Come back the same way."
       ]
@@ -16387,14 +16074,8 @@
       },
       "steps": [
         "Walk through the car-free old centre, by Piazza Garibaldi and the Porto Vecchio, with the little church of San Rocco on your left.",
-        {
-          "follow": "Signs for the Sentiero del Sole – Ciclabile del Garda (135)",
-          "text": "Leave the houses behind on Via Nova, a quiet paved lane among olive trees."
-        },
-        {
-          "follow": "Signs for the waterfall",
-          "text": "Turn left off Via Nova, cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica."
-        },
+        "Follow the signs for the Sentiero del Sole – Ciclabile del Garda (135). Leave the houses behind on Via Nova, a quiet paved lane among olive trees.",
+        "Follow the signs for the waterfall. Turn left off Via Nova, cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica.",
         "A few metres on, take the small path on the left that climbs to the Gardesana.",
         "Cross the road carefully and take the path again: a long stairway with a green railing climbs beside the stream to the foot of the Sopino waterfall.",
         "Come back to Limone the same way."
@@ -16457,10 +16138,7 @@
       },
       "steps": [
         "Walk through the old centre and up to Via Nova, with the little church of San Rocco on your left.",
-        {
-          "follow": "Signs for the Sentiero del Sole – Ciclabile del Garda (135)",
-          "text": "Go along Via Nova among olive trees. Past the Hotel Villa Romantica keep straight on where the path to the Sopino waterfall goes left, and pass a small fountain."
-        },
+        "Follow the signs for the Sentiero del Sole – Ciclabile del Garda (135). Go along Via Nova among olive trees. Past the Hotel Villa Romantica keep straight on where the path to the Sopino waterfall goes left, and pass a small fountain.",
         "Climb gently to the start of the suspended cycle path at Reamol. Walk it, fixed to the cliff above the water, to its end at the border with Trentino.",
         "Come back along it as far as Capo Reamol. Leave the cycle path there, cross the Gardesana carefully and join the Sentiero del Sole.",
         "Take the short side path on the right to the viewpoint with First World War posts and back, then the path on the right to the war bunkers and tunnels and back.",
@@ -16504,12 +16182,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Sign for path CAI 533"
-      },
       "steps": [
-        "Follow path CAI 533 up the steps from via Quintino Alto and on through chestnut woods, with some rocky stretches and a slope of about 15%.",
+        "Follow the sign for path CAI 533. Follow path CAI 533 up the steps from via Quintino Alto and on through chestnut woods, with some rocky stretches and a slope of about 15%.",
         "At the top are the Colle della Maresana (546 m) and the church of San Marco, with the Ca’ Matta park and a view over Bergamo and the plain.",
         "Come back the same way."
       ]
@@ -16605,12 +16279,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for the Panoramaweg"
-      },
       "steps": [
-        "Walk up the Unterrungger Straße lane for about 450 m and cross the Petschieder Straße.",
+        "Follow the waymarks for the Panoramaweg. Walk up the Unterrungger Straße lane for about 450 m and cross the Petschieder Straße.",
         "Take the mountain path up for about 900 m to the Alter Rungger Weg, then a short lane and track (path 11).",
         "Join the Lüsner Panoramaweg, a mountain path, for about 1.2 km across the slope, then a gravel track (path 3) down to the Berger Straße.",
         "Follow the Berger Straße lane (path 3) for about 800 m past the bathing pond into Lüsen, by the fire station.",
@@ -16928,10 +16598,7 @@
       },
       "steps": [
         "Take the path behind the car park along the fish farm.",
-        {
-          "follow": "Signs for the Roggia di Calavino",
-          "text": "Climb the narrow Canevai gorge beside the stream’s waterfalls, up to Calavino."
-        },
+        "Follow the signs for the Roggia di Calavino. Climb the narrow Canevai gorge beside the stream’s waterfalls, up to Calavino.",
         "From the church of Santi Mauro, Grato e Giocondo at Corgnon, go down through the Nosiola vineyards to the fish farm at La Stretta.",
         "Walk back along the fish farm to the car park."
       ]
@@ -16991,10 +16658,7 @@
       },
       "steps": [
         "From Malcesine take Via Navene Vecchia and, at the top of the climb, the road climbing on the right. On the mule track, keep left at the first fork and right at the second.",
-        {
-          "follow": "Signs for Monte Fubia – San Michele",
-          "text": "Cross the Via Panoramica and keep climbing. After a steep climb the concrete ends; at the fork keep right and climb on path 4 for Faigo and San Michele."
-        },
+        "Follow the signs for Monte Fubia – San Michele. Cross the Via Panoramica and keep climbing. After a steep climb the concrete ends; at the fork keep right and climb on path 4 for Faigo and San Michele.",
         "At Faigo there is a large meadow and a level stretch of white road. Where it meets the road, climb left for five minutes on the concrete road of the Prai.",
         "Take the first road on the right, downhill, towards the cable-car middle station. Just before the station, take the path on the left into the wood, signed for San Maggiore.",
         "At the chapel of San Michele, stay on the upper path and go down through the wood on the Sentiero della Salute. Out of the wood, go on downhill to the left and turn right after the concrete descent.",
@@ -17103,10 +16767,7 @@
       },
       "steps": [
         "Walk down a little on the same forest road to a hairpin near a stream, and take the forest road on the left up through the firs.",
-        {
-          "follow": "Signs for Monte Macaion",
-          "text": "Take SAT path 500: it cuts a hairpin, comes back to the forest road, then leaves it to climb to the Forcola di Gaido."
-        },
+        "Follow the signs for Monte Macaion. Take SAT path 500: it cuts a hairpin, comes back to the forest road, then leaves it to climb to the Forcola di Gaido.",
         "Keep on SAT 500 to the Croce del Macaion, with a very wide view over Merano, Bolzano, the Adige valley and the Sarentino mountains.",
         "Go on a short way towards the summit and take SAT path 513 down to about 1,650 m, where Baita Genzianella shows in a wide clearing on the right.",
         "After about 100 m leave SAT 513 for an unmarked tractor track on the right, past the hut to Malga Manzara di Fondo.",
@@ -17283,10 +16944,7 @@
       ],
       "steps": [
         "Walk to the Algund open-air pool, cross the wooden bridge over the Adige to Forst and follow Brauereistraße west to the Alperia power station.",
-        {
-          "follow": "Old signs for the Marlinger Waalweg and Marlinger Höhenweg",
-          "text": "Climb the steps to the old Vinschgau state road, cross it and take the clear path up to the Marlinger Waalweg."
-        },
+        "Follow the old signs for the Marlinger Waalweg and Marlinger Höhenweg. Climb the steps to the old Vinschgau state road, cross it and take the clear path up to the Marlinger Waalweg.",
         "Follow the Waalweg east to a hiking path that climbs to the Marlinger Höhenweg, and follow it to the Rastbichlhof farm.",
         "Take the wide access road east to the former Josefsberg hotel, then go down the tarred road, number 9, to the Waalweg.",
         "Walk west along the Waalweg to the Töll hydroelectric power station, then return to Algund the way you came."
@@ -17366,10 +17024,6 @@
           "text": "About half the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Sonnenrundweg"
-      },
       "steps": [
         "Follow the Sonnenrundweg signs to the junction at the Kofler Kreuz.",
         "There turn sharply left and follow the road up to its seventh hairpin.",
@@ -17708,10 +17362,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Brandis-Waalweg"
-      },
       "steps": [
         "Follow the signs for the Brandis-Waalweg towards Niederlana (Lana di Sotto), almost level through orchards, vineyards and chestnut groves.",
         "Pass near St Margaret’s church and the parish church of Niederlana; just above the parish church a short steep stretch of about 20 m leads on.",
@@ -17950,12 +17600,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for CAI path 115 and the Rifugio Fonda Savio"
-      },
       "steps": [
-        "From the Pian dei Spiriti car park, CAI path 115 starts as a wide forest track and soon becomes a mountain path, climbing steadily through the last larches and dwarf pines.",
+        "Follow the signs for CAI path 115 and the Rifugio Fonda Savio. From the Pian dei Spiriti car park, CAI path 115 starts as a wide forest track and soon becomes a mountain path, climbing steadily through the last larches and dwarf pines.",
         "It comes into the Ciadìn dei Tòce, a stony basin ringed by the towers of the Cadini di Misurina, and skirts round it.",
         "Climb the short scree slope to the Passo dei Tocci and the Rifugio Fonda Savio, at 2,367 m.",
         "Come back the same way."
@@ -18149,15 +17795,9 @@
       },
       "steps": [
         "Take the little road down towards Località Palude – Parese; after a short stretch of tarmac carry on along a dirt track between woods, vineyards and hazel groves.",
-        {
-          "follow": "CAI waymark 713",
-          "text": "On the small tarmac lane turn left, past the church of San Quirico on its hill, to the crossroads at Regione Crosietta."
-        },
+        "Follow the CAI waymark 713. On the small tarmac lane turn left, past the church of San Quirico on its hill, to the crossroads at Regione Crosietta.",
         "Take the way down on the left, then the lane on the right out between the fields. At a fork on the valley floor go left.",
-        {
-          "follow": "Waymark 713A",
-          "text": "Keep straight on to the tarmac road and turn left, past the old Fonte Sulfurea on the right."
-        },
+        "Follow waymark 713A. Keep straight on to the tarmac road and turn left, past the old Fonte Sulfurea on the right.",
         "After a few hundred metres take the dirt lane on the right and climb along the wood to the ridge.",
         "Follow the provincial road for a few metres, then take the lane on the left; past the Cascina Sortina, go left on the main road into Treville.",
         "Follow Via Roma, then the ramp up to the church of Sant’Ambrogio."
@@ -18641,10 +18281,7 @@
       },
       "steps": [
         "Follow the lane north from the Colle di Zambla. Keep right at the first fork to the wayside shrine of the Santella.",
-        {
-          "follow": "Waymark 223/238",
-          "text": "Go on to the right, level and then downhill to the fork at the Cascine Sinelli, then straight down about 20 metres to the end of the gravel."
-        },
+        "Follow waymark 223/238. Go on to the right, level and then downhill to the fork at the Cascine Sinelli, then straight down about 20 metres to the end of the gravel.",
         "Take the left of the two paths (the right one goes to the Rifugio Alpe Grem). Go straight on at the next fork; at the third, path 238 leaves path 223 and goes left.",
         "At the following fork turn sharp left onto the pastures of the Monte di Zambla, and climb the gravel track to the Baita di Monte di Zambla.",
         "Above the hut the path goes north into the wood, almost level along the side of the Cima di Grem and then the Cimetto, with the Parina stream below on the left.",
@@ -18828,12 +18465,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signpost for the Passo Branchino, path 219"
-      },
       "steps": [
-        "Go down the lane from the car park, cross the stream and reach the Casera di Mezzeno.",
+        "Follow the signpost for the Passo Branchino, path 219. Go down the lane from the car park, cross the stream and reach the Casera di Mezzeno.",
         "Carry on south on the path, over meadows and then through woods, climbing steadily across the foot of the rocks of the Corno Branchino.",
         "Out of the wood, pass the Baita del Branchino.",
         "Bearing gradually left, cross the pastures to the wide saddle of the Passo Branchino (1,821 m), above the Lago Branchino.",
@@ -19751,14 +19384,8 @@
       ],
       "steps": [
         "Leave Lajen on path 5 for a short way.",
-        {
-          "follow": "Signs for Wasserbühl",
-          "text": "Leave path 5 and cross the plateau to the Wasserbühl."
-        },
-        {
-          "follow": "Signs for the Wetterkreuz",
-          "text": "From the Wasserbühl carry on to the Wetterkreuz, then back to Lajen."
-        }
+        "Follow the signs for Wasserbühl. Leave path 5 and cross the plateau to the Wasserbühl.",
+        "Follow the signs for the Wetterkreuz. From the Wasserbühl carry on to the Wetterkreuz, then back to Lajen."
       ]
     },
     "osm-11816373": {
@@ -19809,12 +19436,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Bunkerweg"
-      },
       "steps": [
-        "Leave Montal on path 10 along the village lanes.",
+        "Follow the signs for the Bunkerweg. Leave Montal on path 10 along the village lanes.",
         "After about 500 m take the Bunkerweg path into the woods, then lanes and forest tracks past the bunkers.",
         "Carry on along tracks and a forest path, and cross the Onach road (SP125) at about km 2.3.",
         "Follow tracks and a lane back down to the church."
@@ -20192,12 +19815,8 @@
           "text": "About a quarter of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Lang-Erl-Weg"
-      },
       "steps": [
-        "Walk down the Bahnhofstraße (path 1) to Niederdorf station, where there is a fountain.",
+        "Follow the signs for the Lang-Erl-Weg. Walk down the Bahnhofstraße (path 1) to Niederdorf station, where there is a fountain.",
         "Turn onto the Schatteleweg and follow it out of the village to the Langerl track.",
         "Follow the Langerlweg across the meadows, through several gates, to the “Stein sein” viewpoint.",
         "Return on the Maistattweg, crossing the Pustertaler Straße (SS49).",
@@ -21232,12 +20851,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Kirchensteig"
-      },
       "steps": [
-        "From the Rathausplatz, take the Kirchensteig path and steps up to the St. Jakob lane.",
+        "Follow the signs for the Kirchensteig. From the Rathausplatz, take the Kirchensteig path and steps up to the St. Jakob lane.",
         "Follow the lane a short way up, then turn back down.",
         "The two branches of the Kirchensteig share the short stretch below the St. Jakob lane: at its foot, keep to the branch you did not come up by.",
         "Go down its footpath and steps into Sankt Julitta Gasse, past the parish church.",
@@ -22250,16 +21865,9 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the GR5"
-      },
       "steps": [
         "Follow the GR5 signs to the start of the circuit.",
-        {
-          "follow": "Signs for the Circuit de Ragairon",
-          "text": "Take the Circuit de Ragairon up the old mule track through Le Martorey and past the Charbonnet stream to Ragairon."
-        },
+        "Follow the signs for the Circuit de Ragairon. Take the Circuit de Ragairon up the old mule track through Le Martorey and past the Charbonnet stream to Ragairon.",
         "Come back by Les Charmettes."
       ]
     },
@@ -22627,12 +22235,8 @@
           "text": "Open, south-facing stretches; about half is wooded."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Plates for this trail circuit"
-      },
       "steps": [
-        "Go up through the forest above Saint-Pierre-d’Albigny to the viewpoint.",
+        "Follow the plates for this trail circuit. Go up through the forest above Saint-Pierre-d’Albigny to the viewpoint.",
         "Carry on to Mont Benoît.",
         "Come down by the Col du Taccon and the hamlet of La Noiriat."
       ]
@@ -23939,12 +23543,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Naturlehrpfad"
-      },
       "steps": [
-        "Follow the Sternwaldile lane, then the track on path 14 along the Rienz, under the main-road viaduct, for about 1.5 km.",
+        "Follow the signs for the Naturlehrpfad. Follow the Sternwaldile lane, then the track on path 14 along the Rienz, under the main-road viaduct, for about 1.5 km.",
         "Near the covered Lamprechtsburg bridge, stay on the Naturlehrpfad path through the forest for about a kilometre, first with path 14B, then on its own.",
         "Return on the track and footpath of path 17 to the start."
       ]
@@ -24899,16 +24499,10 @@
       "steps": [
         "Walk a few metres south to the first “Roda de Armentara” sign, then head south-east up to San Linert.",
         "Go north-east on the farm lanes past the Fussé, Ciastel and Valgiarëi farms.",
-        {
-          "follow": "Signposts for Roda de Armentara – Furnacia",
-          "text": "At Valgiarëi, turn left onto the forest road and follow it through the wood to the Arciara farms and on to Furnacia."
-        },
+        "Follow the signposts for Roda de Armentara – Furnacia. At Valgiarëi, turn left onto the forest road and follow it through the wood to the Arciara farms and on to Furnacia.",
         "Bear right at Furnacia and take the road up towards Armentara; from the Furnacia car park it is also path 15A.",
         "Once out of the wood, at the junction, follow the sign for the Ütia Ranch da André, five minutes away.",
-        {
-          "follow": "Signposts for Roda de Armentara – Badia",
-          "text": "From the hut, go down across the meadows past the Razuns barns and turn left again at the Valgiarëi farm."
-        },
+        "Follow the signposts for Roda de Armentara – Badia. From the hut, go down across the meadows past the Razuns barns and turn left again at the Valgiarëi farm.",
         "Keep on the same signs past the Cialaruns, Alfarëi, Ruac and Fussé farms, and come back into Badia."
       ]
     },
@@ -25079,10 +24673,6 @@
             "text": "Deutschnofen, where the loop meets the road"
           }
         ]
-      },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymark A"
       },
       "steps": [
         "Go up on waymark A to the small St. Agatha chapel.",
@@ -25951,10 +25541,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for SAT 325 and E5"
-      },
       "steps": [
         "Walk up the closed forest road, signed SAT 325 and E5. At the first junction, after the hairpin to the left, turn right.",
         "The road climbs through the wood to another car park, where it steepens and turns to rough gravel. Climb to the fork for Maso Erdemolo.",
@@ -26005,12 +25591,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "E5 signs for the Rifugio Sette Selle"
-      },
       "steps": [
-        "From Palù del Fersina, take the road to Frotten and cross the bridge over the Rio Battisti.",
+        "Follow the E5 signs for the Rifugio Sette Selle. From Palù del Fersina, take the road to Frotten and cross the bridge over the Rio Battisti.",
         "Follow the paved road, or the path just to its right, to Frotten.",
         "At the car park take SAT path 343 for the Rifugio Sette Selle, past Laner and on towards the Intertol valley.",
         "The path climbs steadily, never too steep, up to the Rifugio Sette Selle.",
@@ -26093,10 +25675,6 @@
             "text": "Upper Val di Zoldo, where CAI path 556 starts"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for CAI path 556 and the Rifugio Coldai"
       },
       "steps": [
         "From the church in Pecol, follow the signs for CAI path 556 up Via Tieda.",
@@ -26181,12 +25759,8 @@
           "text": "About 90% of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Hügelweg / Percorso circolare colline"
-      },
       "steps": [
-        "Head into the pine forest of the Bois de Finges on the fitness-trail path, past a drinking fountain.",
+        "Follow the signs for the Hügelweg / Percorso circolare colline. Head into the pine forest of the Bois de Finges on the fitness-trail path, past a drinking fountain.",
         "After about half a kilometre, the path splits into the loop.",
         "Climb over the low wooded hills of the reserve, past a viewpoint.",
         "Come back on forest tracks through the pines and oaks to the same fork.",
@@ -26230,10 +25804,7 @@
       },
       "steps": [
         "Walk 150 m south along Via Collalto towards the entrance roundabout, to where a track leaves it on the left.",
-        {
-          "follow": "Waymarks for the Passeggiata delle Malghe",
-          "text": "Take the track south through woods and pastures to Casera Collalt."
-        },
+        "Follow the waymarks for the Passeggiata delle Malghe. Take the track south through woods and pastures to Casera Collalt.",
         "At about 2.3 km, leave the track for the path down towards Casera Barzan.",
         "Go north on farm tracks up to Casera Caseratte, at about 6.1 km, and there leave the track for the path heading west through the woods.",
         "At about 7.2 km, at the CAI “Passeggiata delle Malghe” sign by the substation, turn right onto Via Collalto and walk back along the road."
@@ -26501,10 +26072,7 @@
       "steps": [
         "Walk on along the road from the Plazze di Tret car park, paved at first and gravel after the last houses.",
         "After a few minutes take the waymarked path on the left into the wood. After about 100 m it crosses the gravel road.",
-        {
-          "follow": "Signs for path 512 to the Lago di Tret",
-          "text": "The path climbs steadily, with a few slightly steep stretches over stones and roots, and crosses the longer forest road several times."
-        },
+        "Follow the signs for path 512 to the Lago di Tret. The path climbs steadily, with a few slightly steep stretches over stones and roots, and crosses the longer forest road several times.",
         "The last stretch is a steep pull on the forest road, which then drops gently to the lake.",
         "Walk round the whole Lago di Tret, starting on the left shore, past meadows, benches and two jetties.",
         "Come back down the same way."
@@ -26837,10 +26405,6 @@
           "text": "About two thirds of the walk."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the walk"
-      },
       "steps": [
         "From the car park, follow the signs for the walk up the crest of Monte Cordognè, then down towards Falasorni.",
         "Turn left on reaching the tarred road, then take the path on the left to the San Giovanni meadows and chapel.",
@@ -27148,10 +26712,6 @@
           "text": "Long forest roads to the rifugio: ask it about their state."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Croce degli Alpini"
-      },
       "steps": [
         "From the rifugio, take the forest road signed “Croce degli Alpini” up to the meadows near Cima Vederna.",
         "At the level meadow, take the marked path on the right to the cross.",
@@ -27679,16 +27239,9 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signposts for the Bastione"
-      },
       "steps": [
-        "Climb the paved path, SAT path 404. At the fork at about 245 m, go left to the Bastione, then come back to the fork.",
-        {
-          "follow": "Signposts for Campi and Rifugio Pernici",
-          "text": "Follow the dirt road, SAT path 402."
-        },
+        "Follow the signposts for the Bastione. Climb the paved path, SAT path 404. At the fork at about 245 m, go left to the Bastione, then come back to the fork.",
+        "Follow the signposts for Campi and Rifugio Pernici. Follow the dirt road, SAT path 402.",
         "After about 600 m take the turn for Foci/San Giacomo; 100 m on is the chapel of Santa Maria Maddalena.",
         "Carry on along the level path to a clearing with a noticeboard, and go down the stepped path to the Foci di San Giacomo.",
         "Walk back into Riva del Garda along Via Ardaro."
@@ -27749,10 +27302,7 @@
       },
       "steps": [
         "From Porto San Nicolò, take the path that climbs past Forte San Nicolò onto the south ridge of Monte Brione.",
-        {
-          "follow": "Signs for the Sentiero della Pace",
-          "text": "Go up the ridge past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro near the top, crossing Via Monte Brione."
-        },
+        "Follow the signs for the Sentiero della Pace. Go up the ridge past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro near the top, crossing Via Monte Brione.",
         "Beyond the top, follow the Sentiero della Pace down the north side to Campetel.",
         "Take Via Tenente Miorelli and Via Sisto Mazzoldi down to Sant’Alessandro.",
         "Turn left onto Via Longa, through the olive groves of Colombera, past the Roman necropolis and the church of Santi Pietro e Paolo.",
@@ -27785,12 +27335,8 @@
           "text": "Good all year, outside snowy spells."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Sentiero del Gioco, one way round"
-      },
       "steps": [
-        "Walk past the village hall and along a short stretch of the provincial road to the picnic area; opposite it, take the small tarmac lane uphill on the right.",
+        "Follow the signs for the Sentiero del Gioco, one way round. Walk past the village hall and along a short stretch of the provincial road to the picnic area; opposite it, take the small tarmac lane uphill on the right.",
         "Climb steadily to the Bricco Bissoca, the highest point, with an old round water tower.",
         "Go down to a fork and keep right, still downhill. At the next fork go straight on up a short climb to the viewpoint over the Rocche.",
         "Down again, then up to the chapels of the Sacro Monte dei Piloni on a panoramic knoll.",
@@ -27832,12 +27378,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Campana dei Caduti and “Camminando nella Pace”"
-      },
       "steps": [
-        "From the north side of the Castel Dante car park, climb the path up the Colle di Miravalle, over a few limestone steps; then it levels out.",
+        "Follow the signs for the Campana dei Caduti and “Camminando nella Pace”. From the north side of the Castel Dante car park, climb the path up the Colle di Miravalle, over a few limestone steps; then it levels out.",
         "Go through the wood, past an old lime kiln, to the square in front of the Campana dei Caduti.",
         "To go back, walk north from the bell’s car park; after about 100 m a noticeboard on the left marks the way down to the ossuary.",
         "Follow the dirt road down through the wood, round two hairpins and a wide right-hand bend.",
@@ -27911,10 +27453,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "board",
-        "text": "Rundweg St. Magdalena"
-      },
       "steps": [
         "From Bergerplatz, follow the “Rundweg St. Magdalena” signs past the Fallerhof and Kaserotthof farms up to the church.",
         "From the church, take the road to the Bühlerhof.",
@@ -27967,12 +27505,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signposts for Malga Zocchi"
-      },
       "steps": [
-        "Take the small path south-west from the car park towards Malga Zocchi; soon it meets path SAT E122.",
+        "Follow the signposts for Malga Zocchi. Take the small path south-west from the car park towards Malga Zocchi; soon it meets path SAT E122.",
         "Follow SAT E122 up through the wood to the meadows below Malga Zocchi, and on to the Bocchetta Foxi.",
         "Turn right there for the Corno. Past the wood the path crosses the head of the steep Vallone dei Foxi, then drops to the Selletta Battisti, with its altar to Cesare Battisti.",
         "At the next fork go left, up to the summit; right drops to the tunnels.",
@@ -28084,10 +27618,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for La Grande Berge"
-      },
       "steps": [
         "Take the alpage road opposite the refuge and follow the signs for La Grande Berge, up past the Plan Mya refuge to the farm building of La Petite Berge.",
         "You can turn back at La Petite Berge to save an hour; the line shown carries on along the path to the ruins of the Grande Berge.",
@@ -28143,10 +27673,7 @@
         "Follow the track, then the path signed Col de la Fullie across the pasture. Beyond the second gate carry on through the forest to the Col de la Fullie crossroads.",
         "Enter the Fullie pasture and climb left on the faint grassy path to the Chalets de la Fullie on top of the knoll.",
         "Past the chalets, climb the wide grassy ridge towards the Col de la Cochette; the path drops to a small saddle.",
-        {
-          "follow": "The waymarks",
-          "text": "Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture."
-        },
+        "Follow the waymarks. Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture.",
         "At about 1,580 m a long, gentler traverse leads to the pastoral track of the Colombier under the Col de la Cochette.",
         "Follow this track down into the forest; four bends further on, leave it for a path on the left to the Bois de Saint-Bruno crossroads.",
         "Don’t follow the GRP path: carry on down the track to the tarmac lane, turn left on it and walk the last 1.5 km back to the car park at Praz-Gelaz."
@@ -28872,12 +28399,8 @@
           "text": "About halfway round."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 60/2, then path 61"
-      },
       "steps": [
-        "Follow path 60/2, then path 61, up through the forest round the Brunschkopf to the open meadows of the Wildmoos.",
+        "Follow the signs for path 60/2, then path 61. Follow path 60/2, then path 61, up through the forest round the Brunschkopf to the open meadows of the Wildmoos.",
         "Pass the Wildmoossee, a lake that fills and empties with the seasons, and go on along the road across the Wildmoos to the Lottensee and the Lottenseehütte.",
         "From the hut, take the path back through the forest to the Friedensglocke above Mösern.",
         "Go on to the Möserer See and the Möserer Seestub’n, and back to car park P3."
@@ -29129,10 +28652,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Hämmermoosalm"
-      },
       "steps": [
         "From the Salzbach car park, take the broad forest track signed for the Hämmermoosalm.",
         "It climbs gently through the wood to the hut in its meadow at 1,417 m, under the Wetterstein.",
@@ -29195,10 +28714,7 @@
       "steps": [
         "Walk along the road to the next junction.",
         "Just before the railway underpass, cross the road and walk beside the tracks.",
-        {
-          "follow": "Signs for the Panoramaweg",
-          "text": "Turn right where the panorama path branches off, and follow it through the Hölltal and back down to Reith."
-        },
+        "Follow the signs for the Panoramaweg. Turn right where the panorama path branches off, and follow it through the Hölltal and back down to Reith.",
         "In the village, take the old Roman road (Römerstraße), turn right across the village square and walk on a little way back to the station."
       ]
     },
@@ -29230,10 +28746,7 @@
       ],
       "steps": [
         "Walk a short way down the main road and take the first right onto the Broch-Weg.",
-        {
-          "follow": "Signs for the Möserer See",
-          "text": "Follow the Broch-Weg uphill to its end and, at the forest edge, take the path to the Möserer See."
-        },
+        "Follow the signs for the Möserer See. Follow the Broch-Weg uphill to its end and, at the forest edge, take the path to the Möserer See.",
         "After a short climb the path meets a wide gravel road; a little further on, turn left to the Möserer Seestub’n.",
         "Walk once round the lake, then come back on the gravel road to the path and down the Broch-Weg to the information office."
       ]
@@ -29416,12 +28929,8 @@
           "text": "At the start and around km 5.5."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signposts for Hofer Alpl and Malga Tuff"
-      },
       "steps": [
-        "Go up a few hairpins, then right on path 3 (“Hofer Alpl, Sciliar”), steeply through the forest to the Hofer Alpl.",
+        "Follow the signposts for Hofer Alpl and Malga Tuff. Go up a few hairpins, then right on path 3 (“Hofer Alpl, Sciliar”), steeply through the forest to the Hofer Alpl.",
         "Go on by forest road and footpath to join the broad path 1 towards the Sciliar, across the Völser Bach and the pastures towards Malga Tuff.",
         "Before the hut, take the rocky path on the left through the forest to the Lago di Fiè.",
         "After the Huber pond take path 2 left, down a small wooded valley with a stream to Umes."
@@ -29472,12 +28981,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 9"
-      },
       "steps": [
-        "Leaving the station, take path 9 to the left, to the Schgaguler hut.",
+        "Follow the signs for path 9. Leaving the station, take path 9 to the left, to the Schgaguler hut.",
         "Stay on path 9 across the flowering alpine meadows to the Sporthotel Sonne.",
         "Come back the same way to the cable car."
       ]
@@ -29577,12 +29082,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the geological mile"
-      },
       "steps": [
-        "Follow Via Santner to the roundabout and on to the house of culture.",
+        "Follow the signs for the geological mile. Follow Via Santner to the roundabout and on to the house of culture.",
         "Turn left there towards the playground, and cross the main road towards the post office.",
         "Go left down Vicolo della Posta to the Maria Ausiliatrice church, and walk back to the main square."
       ]
@@ -29655,12 +29156,8 @@
           "text": "In Ums, about halfway."
         }
       ],
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for the Umser Rundweg"
-      },
       "steps": [
-        "Follow path 8, a track and then a lane, up to the Schlernstraße.",
+        "Follow the waymarks for the Umser Rundweg. Follow path 8, a track and then a lane, up to the Schlernstraße.",
         "Cross the Umser Straße onto the Müllerweg lane for about 600 m.",
         "At its end take path 4 into Ums, past the fire station and the Gasthof Kircher.",
         "Cross the Umser Straße by St. Martin’s church and walk the Tschafonweg lane (paths 3 and 4) for about 650 m.",
@@ -29855,10 +29352,7 @@
       },
       "steps": [
         "Climb into the old centre to the small square by the trattoria and take Via San Rocco.",
-        {
-          "follow": "Waymarks",
-          "text": "Leave the village to Via Cortasse, where a steep lane between the vineyards leads to a stair, then a mule track through the wood to Sengie."
-        },
+        "Follow the waymarks. Leave the village to Via Cortasse, where a steep lane between the vineyards leads to a stair, then a mule track through the wood to Sengie.",
         "Carry on among panoramic vineyards towards Cesnola, down old stone mule tracks to the village.",
         "Cross the stream and climb through vineyards and woods to Costanza and its San Grato chapel.",
         "Go on among vineyards and farm tracks back to Cesnola and its Sant’Agata chapel, then on paths through woods and fields back to Torre Daniele."
@@ -30007,12 +29501,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for the Pyramidenrundweg"
-      },
       "steps": [
-        "Follow the paved Pyramidenweg footpath for about 1.3 km to the Weißenbilder farm.",
+        "Follow the waymarks for the Pyramidenrundweg. Follow the paved Pyramidenweg footpath for about 1.3 km to the Weißenbilder farm.",
         "Take the Bühlweg up to the Hauptstraße and walk it for about 180 m through Mariahilf, past the Maria-Hilf chapel.",
         "Turn off onto path 2 past the Glirg farm, cross the Rosengartenstraße and go on to the earth pyramids, where the path is narrow and steeper for about 300 m.",
         "Join path 2A, walk up the Pyramidenstraße lane for about 260 m, then take a short service road and the path past the Heigler bench.",
@@ -30069,10 +29559,7 @@
         "Climb the dirt track to the Rio Bianco waterfall and its springs, then come back a short way.",
         "Take the traverse on a path cut into the rock to the Casa della Flora.",
         "Take the path behind the Casa della Flora to the botanical garden, and on to BoscoArteStenico.",
-        {
-          "follow": "Signs for the BoscoArteStenico loop",
-          "text": "Walk the loop among the artworks, made only from natural materials."
-        },
+        "Follow the signs for the BoscoArteStenico loop. Walk the loop among the artworks, made only from natural materials.",
         "The way back meets the road into Stenico: follow the main road on the pavement back to the car park."
       ]
     },
@@ -30480,10 +29967,7 @@
       "steps": [
         "Go a few metres towards the Crò and take the first narrow lane on the right past Case Borgogna, where path 049 begins.",
         "Follow path 049, the Sentiero Ecomuseo delle Carbonaie, through the Bosco dell’Impero to the Colle Eremita.",
-        {
-          "follow": "Carbonaie signs",
-          "text": "At the Colle Eremita go right, up to the Colle Ciardonet."
-        },
+        "Follow the Carbonaie signs. At the Colle Eremita go right, up to the Colle Ciardonet.",
         "Go down right on track 060 to the Rifugio Melano-Casa Canada.",
         "Go back 150 m on path 060 and take path 060A on the left, steeper at first, across the Noce valley under the Rocca Laubert cliffs.",
         "Rejoin the outward path near the Colle Eremita and go down path 049 the same way to Talucco."
@@ -30999,10 +30483,7 @@
       ],
       "steps": [
         "Follow the cycle path towards Sexten.",
-        {
-          "follow": "Signs for Wildbad Innichen",
-          "text": "Turn right off the cycle path onto the forest road, through woods and meadows to the old spa."
-        },
+        "Follow the signs for Wildbad Innichen. Turn right off the cycle path onto the forest road, through woods and meadows to the old spa.",
         "From Wildbad a forest road goes on to the Haunold hut at the top of the chairlift; that stretch is not part of this walk."
       ]
     },
@@ -32194,10 +31675,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 46"
-      },
       "steps": [
         "Follow the signed path 46 through meadows and woods to the Sinna Mihle, an old mill.",
         "Turn right there onto the Lanaweg, which runs level for about 1.5 km towards Toblach along the sunny slope of the Eggerberg.",
@@ -32295,14 +31772,8 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for the Hotel Le Balze",
-          "text": "From Campi go past the hotel and keep north to the end of the asphalt."
-        },
-        {
-          "follow": "Signs for the Bassa Via del Garda (110, BVG)",
-          "text": "Take the path on the left and climb along the ridge to the Bocchetta Rocca saddle."
-        },
+        "Follow the signs for the Hotel Le Balze. From Campi go past the hotel and keep north to the end of the asphalt.",
+        "Follow the signs for the Bassa Via del Garda (110, BVG). Take the path on the left and climb along the ridge to the Bocchetta Rocca saddle.",
         "Make the last climb to the top of Monte Bestone, with its bell and the view over the whole lake.",
         "From the bell the first stretch down is steep, so go carefully. Soon after, turn left onto the old military path, which zigzags down to the meadows of Fornaci.",
         "From Fornaci follow the white road south and then the communal road back to Campi."
@@ -32353,10 +31824,7 @@
       },
       "steps": [
         "Take the asphalt road east and then south, where it turns to dirt, up through the wood round a hairpin and a few more bends to the Val Granda.",
-        {
-          "follow": "Signs for SAT path 627",
-          "text": "At a fork, go left on the mule track. It soon reaches the restored Austro-Hungarian post called the Fuciliera."
-        },
+        "Follow the signs for SAT path 627. At a fork, go left on the mule track. It soon reaches the restored Austro-Hungarian post called the Fuciliera.",
         "Climb in hairpins to the eastern edge of the Sorasas, with a view straight down on the Adige valley north of Trento.",
         "The mule track reaches some caves and the Pontesel viewpoint, above a drop of six hundred metres.",
         "Two hairpins lead into the northern part of the mountain, away from the edge, and down to more posts at Spazadomeneghe.",
@@ -32404,10 +31872,7 @@
       },
       "steps": [
         "Climb the dirt road that passes left of the Rifugio Maranza and runs along it, round a hairpin bend to the left.",
-        {
-          "follow": "Signs for path 412",
-          "text": "A few dozen metres on, take the path on the right. It climbs steeply through the wood past the turn-off for the Maranza battery."
-        },
+        "Follow the signs for path 412. A few dozen metres on, take the path on the right. It climbs steeply through the wood past the turn-off for the Maranza battery.",
         "Go straight on uphill onto a better dirt lane to just past a calchera, an old lime kiln. Turn right there onto another lane in the wood.",
         "At a bench and table, turn right again onto the path. It crosses the slope, then turns north-east at a hairpin up an open stretch, the hottest of the walk.",
         "Back in the wood, hairpins gain height. At 1,580 m, at the junction with path 411, turn right.",
@@ -32489,10 +31954,7 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for the lake",
-          "text": "Climb through the wood on path 512 to a forest road."
-        },
+        "Follow the signs for the lake. Climb through the wood on path 512 to a forest road.",
         "Turn right on it and follow path 57 gently up through cool woods and green meadows.",
         "Near the Dosso di Solomp the track drops to meet path 512 again. Turn left to the Lago di Tret, with the Malga di San Felice and the Rifugio Waldruhe close by.",
         "From the west shore, take forest road 9 down towards St. Felix. It becomes a path, then a gravel road again at a big bend.",
@@ -32575,10 +32037,7 @@
       ],
       "steps": [
         "Walk through the summer village of S-charl, past its fountains and the Chasa Sesvenna guest house.",
-        {
-          "follow": "Signs for Alp Sesvenna",
-          "text": "Go up the valley on the alp road, climbing gently through open meadows and stone-pine forest."
-        },
+        "Follow the signs for Alp Sesvenna. Go up the valley on the alp road, climbing gently through open meadows and stone-pine forest.",
         "At the alp buildings of Alp Sesvenna, turn round and walk back the same way to S-charl."
       ]
     },
@@ -32796,10 +32255,7 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for Bleick",
-          "text": "Go across the Halbammer and at the first fork turn left onto the gravel forest road."
-        },
+        "Follow the signs for Bleick. Go across the Halbammer and at the first fork turn left onto the gravel forest road.",
         "At the next junction keep left again towards the Bleick, rising gently through the forest, and turn right at the next two forest roads.",
         "Cross the Leimbach; just after, take the steeper forest road on the left.",
         "Go straight on along the waymarked forest path past the Saulochhütte (the branch to the left is a dead end).",
@@ -32848,10 +32304,7 @@
       },
       "steps": [
         "Take the gentle path up from the Volpara car park to the junction.",
-        {
-          "follow": "Signs for the Rifugio escursionistico Piani di San Lorenzo",
-          "text": "Follow the path to the Rifugio Piani di San Lorenzo, in a wide clearing ringed by beech and fir woods."
-        },
+        "Follow the signs for the Rifugio escursionistico Piani di San Lorenzo. Follow the path to the Rifugio Piani di San Lorenzo, in a wide clearing ringed by beech and fir woods.",
         "From the refuge climb on to the summit of Monte Giarolo, a grassy dome crowned by a statue of Christ and radio masts.",
         "Carry on along the ridge towards Monte Panà and, a little before it, take the path down on the right back to Volpara."
       ]
@@ -32895,12 +32348,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 332 to the Rifugio Caldenave"
-      },
       "steps": [
-        "From the Ponte Rio Caserine, take the forest road that climbs on path 332.",
+        "Follow the signs for path 332 to the Rifugio Caldenave. From the Ponte Rio Caserine, take the forest road that climbs on path 332.",
         "At Tedon the road becomes a mule track, climbing beside the Rio Caserine.",
         "Keep on path 332 past Ponte Campivelo (1,500 m) and Ponte Caldenave (1,750 m).",
         "The trees thin out and the last stretch climbs through open ground to the Rifugio Caldenave at 1,792 m.",
@@ -32950,12 +32399,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for CAI path 555 and the Rifugio Vazzoler"
-      },
       "steps": [
-        "From the Capanna Trieste, follow CAI path 555 up the gravel track. It crosses the Corpassa stream at the Pont dele Caiade.",
+        "Follow the signs for CAI path 555 and the Rifugio Vazzoler. From the Capanna Trieste, follow CAI path 555 up the gravel track. It crosses the Corpassa stream at the Pont dele Caiade.",
         "Climb in bends through the woods, past the small Capanna Dottor Ginetto and two waterfalls in the Val dei Cantói.",
         "Go on past the spring of Sàs de la Despénsa and the clearings of Pian dele Taie and Pian dei Péz, with the towers of the Civetta above.",
         "The track ends at the Rifugio Vazzoler, beside the Antonio Segni alpine garden.",
@@ -33012,10 +32457,7 @@
       },
       "steps": [
         "Cross the bridge in front of the Cascata Nardis, which falls more than 130 m in one drop.",
-        {
-          "follow": "Signs of the Parco Naturale Adamello Brenta",
-          "text": "Take the path on the right of the Rifugio Cascate Nardis and follow the Sarca river through conifer woods, gently up and down."
-        },
+        "Follow the signs of the Parco Naturale Adamello Brenta. Take the path on the right of the Rifugio Cascate Nardis and follow the Sarca river through conifer woods, gently up and down.",
         "Cross the stream coming down from the Cascata di Siniciaga and carry on, almost level, to the Valle di Lares.",
         "From there, SAT path 214 climbs gently to the foot of the Lares waterfalls.",
         "Come back the same way."
@@ -33281,14 +32723,8 @@
       },
       "steps": [
         "Climb from behind the church of Valda towards Le Bornie, old rural houses among wide meadows. You can visit the hamlet now or on the way back.",
-        {
-          "follow": "Signs for Noval – Lago di Valda",
-          "text": "Carry on to the Lago di Valda, a peat bog of great natural value."
-        },
-        {
-          "follow": "Signs for Ponciach",
-          "text": "After a few kilometres, you find the signs for the lovara and Le Bornie."
-        },
+        "Follow the signs for Noval – Lago di Valda. Carry on to the Lago di Valda, a peat bog of great natural value.",
+        "Follow the signs for Ponciach. After a few kilometres, you find the signs for the lovara and Le Bornie.",
         "On the way back you pass the lovara, an old wolf trap, and close to the hamlet a calcara, an old lime kiln, then go back to Valda."
       ]
     },
@@ -33613,10 +33049,7 @@
       },
       "steps": [
         "Follow SAT path 137 from Forte Strino towards Malga Strino.",
-        {
-          "follow": "Signs for “Masi di Strino” and “Bait de Mezòl”",
-          "text": "Near the bridge over the Rio Strino, turn right onto the forest road and climb to the Bait de Mezòl (1,880 m), a hut used by shepherds and hunters."
-        },
+        "Follow the signs for “Masi di Strino” and “Bait de Mezòl”. Near the bridge over the Rio Strino, turn right onto the forest road and climb to the Bait de Mezòl (1,880 m), a hut used by shepherds and hunters.",
         "Carry on along the forest road through thick forest, then on a path, to Malga Verniana (1,838 m).",
         "From the malga follow a path and then a forest road to Malga Saviana (1,917 m).",
         "There take SAT path 126/B down.",
@@ -34137,10 +33570,7 @@
       "steps": [
         "Walk up Via Resciesa, gently, to the Solaria house.",
         "Keep left to the Cudan house, where path 8A begins.",
-        {
-          "follow": "Path 8A",
-          "text": "Follow 8A across a wide meadow with views over Ortisei and into a quiet conifer wood to the Dumat farm."
-        },
+        "Follow path 8A. Follow 8A across a wide meadow with views over Ortisei and into a quiet conifer wood to the Dumat farm.",
         "Come back down along Via Mureda.",
         "After about 700 m turn left at the junction into Via Mëisules, which leads back to the centre of Ortisei."
       ]
@@ -34926,12 +34356,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "waymark",
-        "text": "Waymarks for path 10A"
-      },
       "steps": [
-        "Follow the Streda Cuca lane (paths 5 and 10A) for about 250 m.",
+        "Follow the waymarks for path 10A. Follow the Streda Cuca lane (paths 5 and 10A) for about 250 m.",
         "Then turn onto the Streda Costes lane for about 330 m, past the Ronch, Raineles and Còsta farms to La Mauta.",
         "There path 10A, the Troi da la Tambres, leaves the lane: follow it for about 700 m through meadows and forest to the La Tambres farmhouse.",
         "The last 300 m beyond the farm is a narrower mountain path.",
@@ -34976,10 +34402,6 @@
             "text": "Monte Pana above Santa Cristina, by the P2 car park"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Troi Unika art trail"
       },
       "steps": [
         "Follow the signed art trail on the loop around the Monte Pana meadows.",
@@ -35224,10 +34646,6 @@
             "text": "A fountain by the houses"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Sentiero dei Ciclamini"
       },
       "steps": [
         "Follow the signs for the Sentiero dei Ciclamini out of Macra and down past a wayside shrine to the hamlet of Langra and on to Caricatori.",
@@ -35651,14 +35069,8 @@
       "steps": [
         "Facing the sanctuary, take the road on the right through Borgata Selvaggio Sopra.",
         "At the end of the houses take the steeper path up on the right to the Prese Colonnello, then a short dirt lane.",
-        {
-          "follow": "Signs for Prese Franca and Pian Aschiero",
-          "text": "Go on to Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine."
-        },
-        {
-          "follow": "Signs for Bagagera",
-          "text": "Walk on to Bagagera, a well-kept hamlet with a frescoed shrine and a village oven."
-        },
+        "Follow the signs for Prese Franca and Pian Aschiero. Go on to Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine.",
+        "Follow the signs for Bagagera. Walk on to Bagagera, a well-kept hamlet with a frescoed shrine and a village oven.",
         "Carry on east towards Tortorello; just before it, turn right down a dirt lane to Case Bronzino, then on to the Prese Colonnello.",
         "Go down the winding lane (Via Trieste) to the start."
       ]
@@ -35929,10 +35341,7 @@
       ],
       "steps": [
         "Follow path 501 along the road to Giavina.",
-        {
-          "follow": "Signs for paths 501 and 507",
-          "text": "In Giavina leave the road for the mule track on the right, past the oratory of the Consolata to the small hamlet of Orlino."
-        },
+        "Follow the signs for paths 501 and 507. In Giavina leave the road for the mule track on the right, past the oratory of the Consolata to the small hamlet of Orlino.",
         "Carry on under the rock spur with the chapel of San Martino and up through the woods to the chapel of Santi Pietro e Paolo.",
         "Climb gradually into the side valley under Punta Castello to the meadows of Taponaccio, cross the pastures and climb to the Madonna del Balmone."
       ]
@@ -35973,10 +35382,6 @@
           "text": "At the Alpe Pianello, just below the pass."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "GTA signs for Rimella"
-      },
       "steps": [
         "Leave the village heading west on the paved mule track; keep to the GTA signs all the way over the Bocchetta, and ignore the path to Monte Capio.",
         "Within half a kilometre pass the branch of path Z99 and cross the stream on a small bridge (path Z17 for the Capezzone leaves just before it).",
@@ -36305,16 +35710,9 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Orrido"
-      },
       "steps": [
         "From the church follow the signs for the Orrido; at the end of the lane take path 536, cut into the cliff, past an old lime kiln.",
-        {
-          "follow": "Signs for the Sentiero dei Ginepri",
-          "text": "Leave the path to Ambruna and go down left on path 536B, a steep slope, to a knoll with a lone juniper."
-        },
+        "Follow the signs for the Sentiero dei Ginepri. Leave the path to Ambruna and go down left on path 536B, a steep slope, to a knoll with a lone juniper.",
         "Carry on among limestone cliffs, grassy slopes and rock steps to the edge of the reserve.",
         "Take the wide mule track to the hamlet of la Cota, then the lanes back to the school square in Foresto."
       ]
@@ -36556,10 +35954,7 @@
       "steps": [
         "From Borgata Adret take path 512 up to the Rifugio GEAT Val Gravio: steeper at first through chestnut woods, then gentler.",
         "At the refuge take the path across the stream, steep for a few tens of metres, up to path 506.",
-        {
-          "follow": "Signs for the Certosa di Montebenedetto",
-          "text": "Take the well-marked path past Prà du Sap and down to the Certosa."
-        },
+        "Follow the signs for the Certosa di Montebenedetto. Take the well-marked path past Prà du Sap and down to the Certosa.",
         "Go on to the Grange di Montebenedetto and take path 524 back down to Borgata Adret."
       ]
     },
@@ -36607,10 +36002,6 @@
             "text": "Sant’Ambrogio station, on the Turin–Susa line"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "CAI signs for path 502"
       },
       "steps": [
         "Follow the CAI 502 signs up Via Pirchiriano behind the church, through the last houses of the old village to the start of the mule track.",
@@ -36741,12 +36132,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Sentiero dei Franchi"
-      },
       "steps": [
-        "Take the Sentiero dei Franchi from Alpe Fumavecchia Inferiore: it climbs very gently at first.",
+        "Follow the signs for the Sentiero dei Franchi. Take the Sentiero dei Franchi from Alpe Fumavecchia Inferiore: it climbs very gently at first.",
         "The path gets steeper right below the chapel of Pian dell’Orso.",
         "It comes out on the wide, open grassy col with the Madonna della Neve chapel and views over the Susa and Sangone valleys.",
         "Come back the same way."
@@ -36919,12 +36306,8 @@
           "text": "At the end of the walk, with food and drink."
         }
       ],
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 323"
-      },
       "steps": [
-        "From Chiareggio follow path 323 a few tens of metres down to the Mallero torrent and cross it on a wooden footbridge.",
+        "Follow the signs for path 323. From Chiareggio follow path 323 a few tens of metres down to the Mallero torrent and cross it on a wooden footbridge.",
         "Climb gently on the wide mule track through the larches to the open plateau at about 1,960 m.",
         "The Rifugio Porro and then the Rifugio Ventina stand there one after the other. Come back the same way."
       ]
@@ -37179,10 +36562,7 @@
       },
       "steps": [
         "Walk up the quiet lane of Via Cornetto for about 1.4 km, then take the path into the wood and on to Contrada Bernardi.",
-        {
-          "follow": "Signs for the Piccole Dolomiti eco-trail",
-          "text": "Follow the concrete lane past the hamlet, then the dirt path to the Chiesetta del Mucciòn, the little church on the pass, with the trattoria beside it."
-        },
+        "Follow the signs for the Piccole Dolomiti eco-trail. Follow the concrete lane past the hamlet, then the dirt path to the Chiesetta del Mucciòn, the little church on the pass, with the trattoria beside it.",
         "Take the Strada dei Rocoli for a few metres, then the track past the Ex Voto dell’Emigrante wayside shrine.",
         "Cross the road at Contrada Preti and follow the paths and tracks down through the wood and back to Bergamini di Sopra."
       ]
@@ -37272,10 +36652,7 @@
       },
       "steps": [
         "Take the dirt lane of Località Mucchione from the church.",
-        {
-          "follow": "Signs for the Anello ecoturistico Piccole Dolomiti",
-          "text": "Take the Strada dei Rocoli track past the Ex Voto dell’Emigrante wayside shrine."
-        },
+        "Follow the signs for the Anello ecoturistico Piccole Dolomiti. Take the Strada dei Rocoli track past the Ex Voto dell’Emigrante wayside shrine.",
         "Keep on the Strada dei Rocoli along the ridge past the old Castellani Mondin fountain (1924) to the Capitello Cima wayside shrine.",
         "Step out to Località Cima, the saddle on the Agno–Leogra ridge, and back.",
         "Follow the Strada dei Rocoli round the loop signed Maronari Lungo, then walk back along the ridge the way you came to the church."
@@ -37329,10 +36706,7 @@
       },
       "steps": [
         "From the square in Enna, walk up through Contrada Sberze and along Strada degli Sberze.",
-        {
-          "follow": "Signs for the Sentiero panoramico Val Leogra (paths 31 and 33)",
-          "text": "Take the gravel track past the crosses of Contrada Soglio-Corà, Contrada Garbini and Contrada Cappelletto."
-        },
+        "Follow the signs for the Sentiero panoramico Val Leogra (paths 31 and 33). Take the gravel track past the crosses of Contrada Soglio-Corà, Contrada Garbini and Contrada Cappelletto.",
         "Follow Strada delle Giare and a short path into the wood, then the track signed 33 and S3 up Monte Enna to Forte Enna.",
         "Walk back down the same track for about 700 m, past the old barracks and the Forte Enna cave.",
         "Follow the S. Caterina – M. Enna track down, cross the lane and take the track back to Contrada Maule and the square in Enna."
@@ -37479,10 +36853,6 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for Bric Berciassa"
-      },
       "steps": [
         "Follow the signs for Bric Berciassa up a dirt road through a chestnut grove; at a signed junction keep left.",
         "Past Tetto Patacino the road becomes a steep path up to a small saddle, where a sign points to the Pilone dell’Arnostia on a knoll.",
@@ -37540,10 +36910,7 @@
         ]
       },
       "steps": [
-        {
-          "follow": "Signs for the Via Ferrata",
-          "text": "Carry on up the forest track; where it forks, keep left."
-        },
+        "Follow the signs for the Via Ferrata. Carry on up the forest track; where it forks, keep left.",
         "The track climbs through beech wood to the Maire Valletta, leaves the path to the Lago Terrasole on the right and ends a few metres on.",
         "A path carries on south past the ruins of a few summer huts; turn left below the walls of the Bec Valletta, where the via ferrata starts.",
         "At about 1,590 m the path forks: ignore the path ahead for the Colletto Campanin and keep left.",
@@ -37639,10 +37006,6 @@
             "text": "Line 8570 from Villach main station"
           }
         ]
-      },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for the Hundsmarhof"
       },
       "steps": [
         "Walk up the asphalt Almweg past the meadows, following the signs for the Hundsmarhof.",
@@ -37953,10 +37316,6 @@
       "start": {
         "place": "Burgeis tourist office"
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signs for path 3"
-      },
       "steps": [
         "Follow sign 3 up to the small lake above the village, with a view over the whole valley.",
         "At the lake leave path 3 for path 4 on the far side.",
@@ -38056,10 +37415,7 @@
       },
       "steps": [
         "Walk north-east to the end of the pedestrian zone and on to the Heilig-Geist church next to the hospital.",
-        {
-          "follow": "Signs for the Sonnenpromenade (Passeggiata al Sole)",
-          "text": "At the Heilig-Geist church, follow the signs uphill to the waal path, along the old Grübenmauer walls."
-        },
+        "At the Heilig-Geist church, follow the signs uphill to the waal path, along the old Grübenmauer walls.",
         "Stay on the wide path to the Pulverturm (powder tower).",
         "At the Pulverturm turn left and walk down the lane through the first houses of the village to the start."
       ]
@@ -38842,10 +38198,7 @@
       },
       "steps": [
         "Follow the prepared, almost level winter path through the snowy forest towards the Großberghütte.",
-        {
-          "follow": "Signs for path 15",
-          "text": "Out of the wood the sunny Altfass valley opens up: path 15 follows a small stream up the valley to the Wieserhütte at 1,850 m, at its head."
-        },
+        "Follow the signs for path 15. Out of the wood the sunny Altfass valley opens up: path 15 follows a small stream up the valley to the Wieserhütte at 1,850 m, at its head.",
         "Come back the same way to the car park."
       ]
     },
@@ -39210,12 +38563,8 @@
           }
         ]
       },
-      "signs": {
-        "kind": "signpost",
-        "text": "Signposts for path 490"
-      },
       "steps": [
-        "From Pontesei take path 490. At 925 m ignore path 485 on the right.",
+        "Follow the signposts for path 490. From Pontesei take path 490. At 925 m ignore path 485 on the right.",
         "Higher up a path joins from the left. At Pian del Mugon (1,060 m) path 491 leaves on the left and another path on the right: keep on path 490.",
         "Cross the stony bed of the Val Bosconero and two small streams.",
         "Pass the junction where path 485 joins from the right, and reach the Rifugio Bosconero (1,457 m), about 1 h 45 up. Come back the same way."

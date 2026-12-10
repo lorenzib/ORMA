@@ -25,8 +25,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Steps on via Quintino Alto": "Scalinata di via Quintino Alto",
   "Where": "Dove",
   "Bergamo, between the parks of two private villas": "Bergamo, tra i parchi di due ville private",
-  "Sign for path CAI 533": "Cartello del sentiero CAI 533",
-  "Follow path CAI 533 up the steps from via Quintino Alto and on through chestnut woods, with some rocky stretches and a slope of about 15%.": "Segui il sentiero CAI 533 su per la scalinata da via Quintino Alto e poi tra boschi di castagno, con alcuni tratti rocciosi e una pendenza di circa il 15%.",
+  "Follow the sign for path CAI 533. Follow path CAI 533 up the steps from via Quintino Alto and on through chestnut woods, with some rocky stretches and a slope of about 15%.": "Segui il cartello del sentiero CAI 533. Segui il sentiero CAI 533 su per la scalinata da via Quintino Alto e poi tra boschi di castagno, con alcuni tratti rocciosi e una pendenza di circa il 15%.",
   "At the top are the Colle della Maresana (546 m) and the church of San Marco, with the Ca’ Matta park and a view over Bergamo and the plain.": "In cima ci sono il Colle della Maresana (546 m) e la chiesa di San Marco, con il Parco Ca’ Matta e la vista su Bergamo e sulla pianura.",
   "Come back the same way.": "Torna per la stessa via.",
   "The CAI 533 signpost for the Colle della Maresana at the start, on via Quintino Alto": "Il cartello del sentiero CAI 533 per il Colle della Maresana alla partenza, in via Quintino Alto"

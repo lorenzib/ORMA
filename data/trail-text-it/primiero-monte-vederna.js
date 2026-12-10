@@ -27,7 +27,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the rifugio; carry some for the way.": "Al rifugio; portane un po’ per il percorso.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Long forest roads to the rifugio: ask it about their state.": "Lunghe strade forestali fino al rifugio: chiedi al rifugio come sono.",
-  "Signs for the Croce degli Alpini": "Cartelli per la Croce degli Alpini",
   "From the rifugio, take the forest road signed “Croce degli Alpini” up to the meadows near Cima Vederna.": "Dal rifugio prendi la strada forestale segnalata “Croce degli Alpini” fino ai prati vicino a Cima Vederna.",
   "At the level meadow, take the marked path on the right to the cross.": "Sul prato pianeggiante prendi il sentiero segnato a destra fino alla croce.",
   "Drinking fountain at the start": "Fontanella alla partenza",

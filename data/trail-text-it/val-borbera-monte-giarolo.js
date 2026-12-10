@@ -28,9 +28,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Above Albera Ligure, at the head of Val Borbera, about 870 m": "Sopra Albera Ligure, in testa alla Val Borbera, circa 870 m",
   "Take the gentle path up from the Volpara car park to the junction.": "Prendi il sentiero in leggera salita dal parcheggio di Volpara fino al bivio.",
-  "Follow the path to the Rifugio Piani di San Lorenzo, in a wide clearing ringed by beech and fir woods.": "Segui il sentiero fino al Rifugio Piani di San Lorenzo, in un’ampia radura circondata da faggete e abetaie.",
+  "Follow the signs for the Rifugio escursionistico Piani di San Lorenzo. Follow the path to the Rifugio Piani di San Lorenzo, in a wide clearing ringed by beech and fir woods.": "Segui le indicazioni per il Rifugio escursionistico Piani di San Lorenzo. Segui il sentiero fino al Rifugio Piani di San Lorenzo, in un’ampia radura circondata da faggete e abetaie.",
   "From the refuge climb on to the summit of Monte Giarolo, a grassy dome crowned by a statue of Christ and radio masts.": "Dal rifugio sali alla vetta del Monte Giarolo, una cupola prativa con una statua del Cristo e alcune antenne.",
   "Carry on along the ridge towards Monte Panà and, a little before it, take the path down on the right back to Volpara.": "Prosegui lungo il crinale verso il Monte Panà e, poco prima, prendi il sentiero che scende a destra e riporta a Volpara.",
-  "Signs for the Rifugio escursionistico Piani di San Lorenzo": "Indicazioni per il Rifugio escursionistico Piani di San Lorenzo",
   "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk": "Gli ultimi 200 m verso la vetta del Monte Giarolo e la sua statua del Cristo, lungo il percorso"
 });

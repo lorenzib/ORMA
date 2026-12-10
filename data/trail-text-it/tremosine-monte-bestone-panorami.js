@@ -32,12 +32,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "Above Voltino, Tremosine sul Garda": "Sopra Voltino, Tremosine sul Garda",
   "Near the start, or at Pertica near Vesio, walking up the communal road": "Vicino alla partenza, oppure a Pertica vicino a Vesio, salendo a piedi per la strada comunale",
-  "From Campi go past the hotel and keep north to the end of the asphalt.": "Da Campi supera l’albergo e prosegui verso nord fino alla fine dell’asfalto.",
-  "Take the path on the left and climb along the ridge to the Bocchetta Rocca saddle.": "Prendi a sinistra il sentiero e sali lungo la cresta fino alla sella della Bocchetta Rocca.",
+  "Follow the signs for the Hotel Le Balze. From Campi go past the hotel and keep north to the end of the asphalt.": "Segui le indicazioni per l’Hotel Le Balze. Da Campi supera l’albergo e prosegui verso nord fino alla fine dell’asfalto.",
+  "Follow the signs for the Bassa Via del Garda (110, BVG). Take the path on the left and climb along the ridge to the Bocchetta Rocca saddle.": "Segui le indicazioni della Bassa Via del Garda (110, BVG). Prendi a sinistra il sentiero e sali lungo la cresta fino alla sella della Bocchetta Rocca.",
   "Make the last climb to the top of Monte Bestone, with its bell and the view over the whole lake.": "Affronta l’ultima salita fino alla cima del Monte Bestone, con la sua campana e la vista su tutto il lago.",
   "From the bell the first stretch down is steep, so go carefully. Soon after, turn left onto the old military path, which zigzags down to the meadows of Fornaci.": "Dalla campana il primo tratto in discesa è ripido: procedi con cautela. Poco dopo svolta a sinistra sul vecchio sentiero militare, che scende a tornanti fino ai prati di Fornaci.",
   "From Fornaci follow the white road south and then the communal road back to Campi.": "Da Fornaci segui la strada bianca verso sud e poi la strada comunale fino a Campi.",
-  "Signs for the Hotel Le Balze": "Indicazioni per l’Hotel Le Balze",
-  "Signs for the Bassa Via del Garda (110, BVG)": "Indicazioni della Bassa Via del Garda (110, BVG)",
   "Lake Garda and Monte Baldo from the Monte Bestone ridge": "Il Lago di Garda e il Monte Baldo dalla cresta del Monte Bestone"
 });

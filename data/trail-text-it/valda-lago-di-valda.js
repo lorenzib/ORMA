@@ -25,11 +25,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Altavalle, upper Val di Cembra": "Altavalle, alta Val di Cembra",
   "Climb from behind the church of Valda towards Le Bornie, old rural houses among wide meadows. You can visit the hamlet now or on the way back.": "Sali da dietro la chiesa di Valda verso le Bornie, antiche case rurali tra vasti prati. Puoi visitare la frazione ora o al ritorno.",
-  "Carry on to the Lago di Valda, a peat bog of great natural value.": "Prosegui fino al Lago di Valda, una torbiera di grande pregio naturalistico.",
-  "After a few kilometres, you find the signs for the lovara and Le Bornie.": "Dopo alcuni chilometri trovi le indicazioni per la lovara e le Bornie.",
+  "Follow the signs for Noval – Lago di Valda. Carry on to the Lago di Valda, a peat bog of great natural value.": "Segui le indicazioni per Noval – Lago di Valda. Prosegui fino al Lago di Valda, una torbiera di grande pregio naturalistico.",
+  "Follow the signs for Ponciach. After a few kilometres, you find the signs for the lovara and Le Bornie.": "Segui le indicazioni per Ponciach. Dopo alcuni chilometri trovi le indicazioni per la lovara e le Bornie.",
   "On the way back you pass the lovara, an old wolf trap, and close to the hamlet a calcara, an old lime kiln, then go back to Valda.": "Al ritorno passi accanto alla lovara, un’antica trappola per lupi, e vicino alla frazione a una calcara, un’antica fornace da calce, poi torni a Valda.",
-  "Signs for Noval – Lago di Valda": "Indicazioni per Noval – Lago di Valda",
-  "Signs for Ponciach": "Indicazioni per Ponciach",
   "Drinking water": "Acqua potabile",
   "The path past the fenced Lago di Valda bog, on the walk": "Il sentiero lungo la torbiera recintata del Lago di Valda, sul percorso"
 });

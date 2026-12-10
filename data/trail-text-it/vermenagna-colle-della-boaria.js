@@ -30,7 +30,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "End of the dirt road, Vallone di San Giovanni": "Termine della sterrata, Vallone di San Giovanni",
   "Where": "Dove",
   "Above Limone Piemonte: Via San Giovanni, then the dirt road past the Casali Brick": "Sopra Limone Piemonte: via San Giovanni, poi la sterrata oltre i Casali Brick",
-  "Carry on up the forest track; where it forks, keep left.": "Prosegui sulla pista forestale; quando si biforca tieni la sinistra.",
+  "Follow the signs for the Via Ferrata. Carry on up the forest track; where it forks, keep left.": "Segui le indicazioni per la Via Ferrata. Prosegui sulla pista forestale; quando si biforca tieni la sinistra.",
   "The track climbs through beech wood to the Maire Valletta, leaves the path to the Lago Terrasole on the right and ends a few metres on.": "La pista sale nella faggeta fino alle Maire Valletta, lascia a destra il sentiero per il Lago Terrasole e pochi metri dopo termina.",
   "A path carries on south past the ruins of a few summer huts; turn left below the walls of the Bec Valletta, where the via ferrata starts.": "Un sentiero prosegue verso sud oltre i ruderi di alcune maire; svolta a sinistra ai piedi delle pareti del Bec Valletta, dove inizia la via ferrata.",
   "At about 1,590 m the path forks: ignore the path ahead for the Colletto Campanin and keep left.": "Intorno a quota 1.590 il sentiero si biforca: ignora la traccia di fronte per il Colletto Campanin e tieni la sinistra.",
@@ -38,6 +38,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Climb wide bends up the grassy slope, where tall grass can hide the path; they get steep on gravel and lead into a gully, climbed along its right-hand side.": "Sali con ampi tornanti sul pendio prativo, dove l’erba alta può nascondere il sentiero; si fanno ripidi su ghiaia e portano a una gola, che percorri sul versante destro.",
   "Out of the gully, cross to the left side and climb a steep step in easy zigzags, then a long, gentler traverse along the valley side.": "Usciti dalla gola, passa sul lato sinistro e rimonta un’erta balza con tornanti non faticosi, poi un lungo traverso meno ripido sul fianco del vallone.",
   "A short pull leads to a meadow plateau; cross it and climb the last step to the Colle della Boaria. Come back the same way.": "Un breve strappo porta a un pianoro prativo; attraversalo e rimonta l’ultima balza fino al Colle della Boaria. Torna per la stessa via.",
-  "Signs for the Via Ferrata": "Indicazioni per la Via Ferrata",
   "Border stone 219 at the Colle della Boaria, the top of the walk": "Il cippo di confine 219 al Colle della Boaria, in cima al percorso"
 });

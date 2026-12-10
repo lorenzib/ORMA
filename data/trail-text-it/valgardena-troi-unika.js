@@ -26,7 +26,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Hotel Cendevaves": "Hotel Cendevaves",
   "Where": "Dove",
   "Monte Pana above Santa Cristina, by the P2 car park": "Monte Pana sopra Santa Cristina, vicino al parcheggio P2",
-  "Signs for the Troi Unika art trail": "Indicazioni del percorso artistico Troi Unika",
   "Follow the signed art trail on the loop around the Monte Pana meadows.": "Segui il percorso artistico segnalato sull’anello attorno ai prati del Monte Pana.",
   "Pass the wooden sculptures “Pultredes” and “La piuma”, with the Sassolungo straight ahead.": "Passa le sculture in legno “Pultredes” e “La piuma”, con il Sassolungo proprio davanti.",
   "Keep to the signed Troi Unika loop back round to the Hotel Cendevaves, where it began.": "Resta sull’anello segnalato Troi Unika fino a tornare all’Hotel Cendevaves, dove è iniziato.",

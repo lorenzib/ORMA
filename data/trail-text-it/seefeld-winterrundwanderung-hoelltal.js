@@ -21,8 +21,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Over half the walk.": "Più di metà della passeggiata.",
   "Walk along the road to the next junction.": "Segui la strada fino al primo incrocio.",
   "Just before the railway underpass, cross the road and walk beside the tracks.": "Subito prima del sottopassaggio ferroviario attraversa la strada e cammina lungo i binari.",
-  "Turn right where the panorama path branches off, and follow it through the Hölltal and back down to Reith.": "Gira a destra dove si stacca il sentiero panoramico, e seguilo attraverso l’Hölltal e di nuovo giù fino a Reith.",
+  "Follow the signs for the Panoramaweg. Turn right where the panorama path branches off, and follow it through the Hölltal and back down to Reith.": "Segui le indicazioni per il Panoramaweg. Gira a destra dove si stacca il sentiero panoramico, e seguilo attraverso l’Hölltal e di nuovo giù fino a Reith.",
   "In the village, take the old Roman road (Römerstraße), turn right across the village square and walk on a little way back to the station.": "In paese prendi l’antica strada romana (Römerstraße), gira a destra attraverso la piazza del paese e prosegui per un breve tratto fino alla stazione.",
-  "Signs for the Panoramaweg": "Indicazioni per il Panoramaweg",
   "The Nikolauskapelle in Reith bei Seefeld, on the way back through the village": "La Nikolauskapelle a Reith bei Seefeld, sulla via del ritorno attraverso il paese"
 });

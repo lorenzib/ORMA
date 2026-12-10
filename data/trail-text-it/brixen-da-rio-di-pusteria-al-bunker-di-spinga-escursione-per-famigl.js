@@ -26,7 +26,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "South-facing slope: go early in summer and carry water.": "Pendio esposto a sud: d’estate parti presto e porta acqua.",
   "At the start and in Spinges.": "Alla partenza e a Spinga.",
   "Weisse Lilie, Gasthof Seppi and more.": "Weisse Lilie, Gasthof Seppi e altri.",
-  "Signs for Spinges": "Indicazioni per Spinga",
   "From the village, follow the signed walking path up the slope, with views over the valley on the way.": "Dal paese segui il sentiero segnalato su per il pendio, con vista sulla valle lungo il percorso.",
   "Climb to the neighbouring village of Spinges.": "Sali fino al vicino paese di Spinga.",
   "Carry on to the Spinges bunker, the end of the walk.": "Prosegui fino al bunker di Spinga, la fine della camminata.",

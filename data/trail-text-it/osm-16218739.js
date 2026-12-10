@@ -30,11 +30,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Saint-Michel church, Landry": "Chiesa di Saint-Michel, Landry",
   "Parking": "Parcheggio",
   "Free car park by the church": "Parcheggio gratuito accanto alla chiesa",
-  "Signs for the GR5": "Cartelli del GR5",
   "Follow the GR5 signs to the start of the circuit.": "Segui i cartelli del GR5 fino all’inizio del circuito.",
-  "Take the Circuit de Ragairon up the old mule track through Le Martorey and past the Charbonnet stream to Ragairon.": "Prendi il Circuit de Ragairon su per la vecchia mulattiera attraverso Le Martorey e oltre il torrente Charbonnet fino a Ragairon.",
+  "Follow the signs for the Circuit de Ragairon. Take the Circuit de Ragairon up the old mule track through Le Martorey and past the Charbonnet stream to Ragairon.": "Segui i cartelli “Circuit de Ragairon”. Prendi il Circuit de Ragairon su per la vecchia mulattiera attraverso Le Martorey e oltre il torrente Charbonnet fino a Ragairon.",
   "Come back by Les Charmettes.": "Ritorna per Les Charmettes.",
-  "Signs for the Circuit de Ragairon": "Cartelli “Circuit de Ragairon”",
   "Drinking water": "Acqua potabile",
   "The Tarentaise from above Vallandry": "La Tarentaise da sopra Vallandry"
 });

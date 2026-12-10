@@ -33,11 +33,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Settimo Vittone": "Settimo Vittone",
   "Climb into the old centre to the small square by the trattoria and take Via San Rocco.": "Sali verso il centro storico fino alla piazzetta vicino alla trattoria e imbocca via San Rocco.",
-  "Leave the village to Via Cortasse, where a steep lane between the vineyards leads to a stair, then a mule track through the wood to Sengie.": "Esci dal paese fino a via Cortasse, dove un ripido viottolo tra i vigneti porta a una scalinata, poi a una mulattiera nel bosco fino a Sengie.",
+  "Follow the waymarks. Leave the village to Via Cortasse, where a steep lane between the vineyards leads to a stair, then a mule track through the wood to Sengie.": "Segui i segnavia. Esci dal paese fino a via Cortasse, dove un ripido viottolo tra i vigneti porta a una scalinata, poi a una mulattiera nel bosco fino a Sengie.",
   "Carry on among panoramic vineyards towards Cesnola, down old stone mule tracks to the village.": "Prosegui tra vigneti panoramici verso Cesnola, per antiche mulattiere in pietra fino al paese.",
   "Cross the stream and climb through vineyards and woods to Costanza and its San Grato chapel.": "Attraversa il torrente e risali tra vigneti e boschi fino a Costanza e alla sua cappella di San Grato.",
   "Go on among vineyards and farm tracks back to Cesnola and its Sant’Agata chapel, then on paths through woods and fields back to Torre Daniele.": "Continua tra vigneti e strade interpoderali fino a rientrare a Cesnola, accanto alla cappella di Sant’Agata, poi per sentieri tra boschi e campagna fino a Torre Daniele.",
-  "Waymarks": "Segnavia",
   "Drinking water": "Acqua potabile",
   "The mule track below the Pieve di San Lorenzo, Settimo Vittone": "La mulattiera sotto la Pieve di San Lorenzo, Settimo Vittone"
 });

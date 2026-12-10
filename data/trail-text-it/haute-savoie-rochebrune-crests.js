@@ -29,12 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Le Leutaz car park": "Parcheggio di Le Leutaz",
   "Where": "Dove",
   "Above Megève": "Sopra Megève",
-  "Signs for Sur les Prés and the Pont de Rego": "Indicazioni per Sur les Prés e il Pont de Rego",
   "Follow the signs for Sur les Prés and the Pont de Rego along the valley floor, always straight on.": "Segui le indicazioni per Sur les Prés e il Pont de Rego in fondo alla valle, sempre dritto.",
   "Through two pastures, the climb in the forest ends at a fine view of the Sangle and the Aiguille Croche: you are at Sur les Prés.": "Attraverso due alpeggi, la salita nel bosco finisce su una bella vista sulla Sangle e sull’Aiguille Croche: sei a Sur les Prés.",
   "Take the forest track to Rochebrune on your left: it crosses the top of the Megève ski area.": "Prendi a sinistra la pista forestale per Rochebrune: attraversa la parte alta del comprensorio sciistico di Megève.",
   "At the Chalet de l’Alpette carry on along the track to the right, dropping gently towards Rochebrune.": "Allo Chalet de l’Alpette prosegui sulla pista a destra, scendendo dolcemente verso Rochebrune.",
-  "Close the loop down through the forest.": "Chiudi l’anello scendendo nel bosco.",
-  "Signs for Le Leutaz, then Les Fontanettes": "Indicazioni per Le Leutaz, poi per Les Fontanettes",
+  "Follow the signs for Le Leutaz, then Les Fontanettes. Close the loop down through the forest.": "Segui le indicazioni per Le Leutaz, poi per Les Fontanettes. Chiudi l’anello scendendo nel bosco.",
   "The crest track above Megève, on the walk": "La pista di cresta sopra Megève, lungo il percorso"
 });

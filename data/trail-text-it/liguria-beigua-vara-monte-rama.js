@@ -30,9 +30,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Vara Inferiore, a hamlet of Urbe": "Vara Inferiore, frazione di Urbe",
   "Walk along Via Dano, a quiet lane past the little Lago del Tin.": "Cammina lungo Via Dano, una stradina tranquilla oltre il laghetto Lago del Tin.",
-  "Take path 636 and the lane beyond it, then the long woodland path up to the Piano del Bric Damè.": "Prendi il sentiero 636 e la stradina successiva, poi il lungo sentiero nel bosco fino al Piano del Bric Damè.",
+  "Follow the waymarks for path 636. Take path 636 and the lane beyond it, then the long woodland path up to the Piano del Bric Damè.": "Segui i segnavia del sentiero 636. Prendi il sentiero 636 e la stradina successiva, poi il lungo sentiero nel bosco fino al Piano del Bric Damè.",
   "Join the Alta Via dei Monti Liguri there and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama.": "Lì raggiungi l’Alta Via dei Monti Liguri e segui il sentiero di crinale oltre Cima Fontanaccia fino alla vetta del Monte Rama.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Waymarks for path 636": "Segnavia del sentiero 636",
   "Pines in the long grass of the ridge meadows near Monte Rama, on the walk": "Pini nell’erba alta dei prati del crinale vicino al Monte Rama, lungo il percorso"
 });

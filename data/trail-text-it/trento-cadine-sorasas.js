@@ -29,11 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Near the start": "Vicino alla partenza",
   "Cadine or Soraval stops, a short walk below": "Fermate di Cadine o Soraval, poco più in basso",
   "Take the asphalt road east and then south, where it turns to dirt, up through the wood round a hairpin and a few more bends to the Val Granda.": "Prendi la strada asfaltata verso est e poi verso sud, dove diventa sterrata, su nel bosco con un tornante e alcune curve fino alla Val Granda.",
-  "At a fork, go left on the mule track. It soon reaches the restored Austro-Hungarian post called the Fuciliera.": "A un bivio vai a sinistra sulla mulattiera. In breve raggiunge l’opera austroungarica restaurata detta Fuciliera.",
+  "Follow the signs for SAT path 627. At a fork, go left on the mule track. It soon reaches the restored Austro-Hungarian post called the Fuciliera.": "Segui le indicazioni per il sentiero SAT 627. A un bivio vai a sinistra sulla mulattiera. In breve raggiunge l’opera austroungarica restaurata detta Fuciliera.",
   "Climb in hairpins to the eastern edge of the Sorasas, with a view straight down on the Adige valley north of Trento.": "Sali a tornanti fino al bordo orientale del Sorasas, con vista a picco sulla Valle dell’Adige a nord di Trento.",
   "The mule track reaches some caves and the Pontesel viewpoint, above a drop of six hundred metres.": "La mulattiera raggiunge alcune caverne e il punto panoramico del Pontesel, sopra seicento metri di precipizio.",
   "Two hairpins lead into the northern part of the mountain, away from the edge, and down to more posts at Spazadomeneghe.": "Due tornanti portano nel settore settentrionale del monte, lontano dal ciglio, e giù fino ad altre postazioni a Spazadomeneghe.",
   "Go back a short way, then down to a wide clearing, where a winding dirt road leads back to Fer de Caval.": "Torna indietro per un breve tratto, poi scendi fino a un’ampia radura, da cui una strada sterrata a tornanti riporta a Fer de Caval.",
-  "Signs for SAT path 627": "Indicazioni per il sentiero SAT 627",
   "A picnic table on the mule track up the Sorasas": "Un tavolo da picnic lungo la mulattiera che sale al Sorasas"
 });

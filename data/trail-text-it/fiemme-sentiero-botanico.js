@@ -32,9 +32,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "In Capriana, halfway.": "A Capriana, a metà strada.",
   "Go up the cobbled lane; after about 100 m take the level track on the right, signed for Capriana.": "Sali per la stradina acciottolata; dopo circa 100 m prendi a destra la stradina in piano segnalata per Capriana.",
   "Follow the signed path to Capriana.": "Segui il sentiero segnalato fino a Capriana.",
-  "Take paths and forest roads up to the Rifugio Fontana d’Ao.": "Prendi sentieri e strade forestali fino al Rifugio Fontana d’Ao.",
+  "Follow the signs for Cao de Villa. Take paths and forest roads up to the Rifugio Fontana d’Ao.": "Segui le indicazioni per Cao de Villa. Prendi sentieri e strade forestali fino al Rifugio Fontana d’Ao.",
   "Go down the cobbled road to Grauno.": "Scendi per la strada acciottolata fino a Grauno.",
-  "Signs for Cao de Villa": "Indicazioni per Cao de Villa",
   "Drinking fountain at the start": "Fontanella alla partenza",
   "Drinking fountain": "Fontana",
   "San Martino, Grauno": "San Martino, Grauno"

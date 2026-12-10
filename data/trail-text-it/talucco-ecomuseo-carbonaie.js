@@ -33,10 +33,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Snowshoes advised, and extra care on the steep slopes of path 060A.": "Consigliate le ciaspole, e più attenzione sui pendii ripidi del sentiero 060A.",
   "Go a few metres towards the Crò and take the first narrow lane on the right past Case Borgogna, where path 049 begins.": "Prosegui per pochi metri verso il Crò e prendi la prima stretta via a destra passando per le Case Borgogna, dove inizia il sentiero 049.",
   "Follow path 049, the Sentiero Ecomuseo delle Carbonaie, through the Bosco dell’Impero to the Colle Eremita.": "Segui il sentiero 049, il Sentiero Ecomuseo delle Carbonaie, attraverso il Bosco dell’Impero fino al Colle Eremita.",
-  "At the Colle Eremita go right, up to the Colle Ciardonet.": "Al Colle Eremita prendi a destra, su fino al Colle Ciardonet.",
+  "Follow the Carbonaie signs. At the Colle Eremita go right, up to the Colle Ciardonet.": "Segui le indicazioni delle Carbonaie. Al Colle Eremita prendi a destra, su fino al Colle Ciardonet.",
   "Go down right on track 060 to the Rifugio Melano-Casa Canada.": "Scendi a destra sulla sterrata 060 fino al Rifugio Melano-Casa Canada.",
   "Go back 150 m on path 060 and take path 060A on the left, steeper at first, across the Noce valley under the Rocca Laubert cliffs.": "Torna indietro di 150 m sul sentiero 060 e prendi a sinistra il sentiero 060A, più ripido all’inizio, attraverso il vallone del Noce sotto le pareti della Rocca Laubert.",
   "Rejoin the outward path near the Colle Eremita and go down path 049 the same way to Talucco.": "Ritrova il sentiero dell’andata vicino al Colle Eremita e scendi per il sentiero 049, per la stessa via, fino al Talucco.",
-  "Carbonaie signs": "Indicazioni delle Carbonaie",
   "The Rifugio Melano-Casa Canada under the Rocca Sbarua": "Il Rifugio Melano-Casa Canada sotto la Rocca Sbarua"
 });

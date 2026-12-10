@@ -32,7 +32,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "End of the road up from Madonna di Campiglio, by the Vallesinella di Sotto information point": "In fondo alla strada da Madonna di Campiglio, accanto al punto informativo di Vallesinella di Sotto",
   "Paid in summer and bookable online; the Vallesinella Express shuttle runs up from Campiglio": "A pagamento d’estate e prenotabile online; la navetta Vallesinella Express sale da Campiglio",
-  "Signs for SAT path 317 and the Rifugio Tuckett": "Indicazioni per il sentiero SAT 317 e il Rifugio Tuckett",
   "From the Vallesinella car park follow the signs for SAT path 317 up through the spruce woods to the Rifugio Casinei (1,825 m).": "Dal parcheggio di Vallesinella segui le indicazioni del sentiero SAT 317 su nel bosco di abeti fino al Rifugio Casinei (1.825 m).",
   "Above the hut the path climbs on, out of the trees and over the open, stony slopes under the walls of the Brenta.": "Sopra il rifugio il sentiero continua a salire, esce dal bosco e attraversa i pendii aperti e sassosi sotto le pareti del Brenta.",
   "Near the top there is one short, steeper, rockier step; then you reach the Rifugio Tuckett and the Rifugio Quintino Sella (2,272 m).": "Vicino alla cima c’è un breve gradino più ripido e roccioso; poi arrivi al Rifugio Tuckett e al Rifugio Quintino Sella (2.272 m).",

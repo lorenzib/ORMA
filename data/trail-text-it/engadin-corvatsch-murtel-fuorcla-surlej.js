@@ -31,7 +31,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Murtèl": "Murtèl",
   "Where": "Dove",
   "Middle station of the Corvatsch cable car, up from Surlej": "Stazione intermedia della funivia del Corvatsch, salendo da Surlej",
-  "Signs for Fuorcla Surlej": "Indicazioni per la Fuorcla Surlej",
   "Take the signed path towards Fuorcla Surlej, Via da l’Alp: it starts wide and climbs gently across the stony slope.": "Prendi il sentiero segnalato verso la Fuorcla Surlej, Via da l’Alp: all’inizio è largo e sale dolcemente lungo il pendio sassoso.",
   "In early summer you may need to cross a snowfield. The last climb to the pass goes up a few steep switchbacks.": "A inizio estate potresti dover attraversare un nevaio. L’ultima salita al passo prosegue con alcuni tornanti ripidi.",
   "At the top are the Fuorcla Surlej hut and a small lake, with the view into Val Roseg and to Piz Bernina.": "In cima ci sono il rifugio della Fuorcla Surlej e un laghetto, con la vista sulla Val Roseg e sul Piz Bernina.",

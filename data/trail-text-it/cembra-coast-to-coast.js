@@ -29,11 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Take the country road from the sports ground down through the terraced vineyards to the bank of the Avisio.": "Dal campo sportivo prendi la strada di campagna che scende tra i vigneti terrazzati fin sulla riva dell’Avisio.",
   "Cross the footbridge opposite the Pozzolago power station and climb on path E463 to the hamlet of Piazzole.": "Attraversa la passerella di fronte alla Centrale di Pozzolago e sali sul sentiero E463 fino al borgo di Piazzole.",
   "Go on up E463 to the provincial road, follow it briefly uphill, then turn left for Sevignano. Walk through the village to Prada.": "Sali ancora sull’E463 fino alla strada provinciale, seguila brevemente verso monte e svolta a sinistra per Sevignano. Attraversa il paese fino alla località Prada.",
-  "Go on through the wood towards the Val Pomara. Cross the Rio Regnana and the paved road beyond it.": "Prosegui nel bosco verso la Val Pomara. Attraversa il Rio Regnana e la strada asfaltata subito oltre.",
+  "Follow the signs for the Piramidi di Segonzano. Go on through the wood towards the Val Pomara. Cross the Rio Regnana and the paved road beyond it.": "Segui le indicazioni per le Piramidi di Segonzano. Prosegui nel bosco verso la Val Pomara. Attraversa il Rio Regnana e la strada asfaltata subito oltre.",
   "Follow the road through the wood down to the Chiosco delle Piramidi, then on down to the village of Piazzo and the Ponte dell’Amicizia.": "Segui la strada nel bosco che scende al Chiosco delle Piramidi, poi scendi ancora al paese di Piazzo e al Ponte dell’Amicizia.",
   "Cross the bridge, turn left and follow the Avisio for about 1 km.": "Attraversa il ponte, svolta a sinistra e costeggia l’Avisio per circa 1 km.",
   "Country roads through the vineyards lead back up to Cembra.": "Per strade di campagna tra i vigneti risali verso Cembra.",
-  "Signs for the Piramidi di Segonzano": "Indicazioni per le Piramidi di Segonzano",
   "Drinking water": "Acqua potabile",
   "The church of the Immacolata in Piazzo, on the walk": "La chiesa dell’Immacolata a Piazzo, sul percorso"
 });

@@ -35,10 +35,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Paid": "A pagamento",
   "Buses from Bolzano and Nova Levante stop at the lake": "Gli autobus da Bolzano e Nova Levante fermano al lago",
   "From the car park go through the underpass and along the right-hand side of the Lago di Carezza to path [8], towards Obereggen.": "Dal parcheggio passa nel sottopassaggio e segui il lato destro del Lago di Carezza fino al sentiero [8], verso Obereggen.",
-  "Follow the Templ path [8] on the forest road through the Latemar forest.": "Segui il sentiero Templ [8] sulla strada forestale nel bosco del Latemar.",
+  "Follow the signs for Almgasthaus Baita Häusler Sam. Follow the Templ path [8] on the forest road through the Latemar forest.": "Segui le indicazioni per l’Almgasthaus Baita Häusler Sam. Segui il sentiero Templ [8] sulla strada forestale nel bosco del Latemar.",
   "At the end, turn right onto the Sam path [S], which leads to the Häusler Sam hut.": "Alla fine svolta a destra sul sentiero Sam [S], che porta alla baita Häusler Sam.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Signs for Almgasthaus Baita Häusler Sam": "Indicazioni per l’Almgasthaus Baita Häusler Sam",
   "Drinking water": "Acqua potabile",
   "The Lago di Carezza and the Latemar, where the walk starts": "Il Lago di Carezza e il Latemar, da dove parte la camminata"
 });

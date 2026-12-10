@@ -35,10 +35,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Car parks in Pieve near the start": "Parcheggi a Pieve vicino alla partenza",
   "Bus 214 from Riva del Garda": "Autobus 214 da Riva del Garda",
   "From the centre, take Via Capitan Rabaglia and follow SAT path 454 up Via dei Molini into the Val dei Molini, as far as the first hairpin.": "Dal centro imbocca via Capitan Rabaglia e segui il sentiero SAT 454 su per via dei Molini nella Val dei Molini, fino al primo tornante.",
-  "Take the path on the right along the sunny slope above the lake, past the Games of Cubes land-art viewpoint.": "Prendi il sentiero sulla destra lungo il versante soleggiato sopra il lago, oltre il belvedere di land art di Games of Cubes.",
+  "Follow the Ledro Trek Low signs towards Mezzolago. Take the path on the right along the sunny slope above the lake, past the Games of Cubes land-art viewpoint.": "Segui le indicazioni del Ledro Trek Low verso Mezzolago. Prendi il sentiero sulla destra lungo il versante soleggiato sopra il lago, oltre il belvedere di land art di Games of Cubes.",
   "At Mezzolago go down Via Dromaè and cross the village through the Contrà del Pase, a street with paintings on the house walls.": "Raggiunta Mezzolago, scendi lungo via Dromaè e attraversa il paese per la Contrà del Pase, una via con dipinti sui muri delle case.",
   "Go down to the lakeshore and follow the lakeside promenade back to the start in Pieve di Ledro.": "Scendi fino al lago e segui la passeggiata lungolago fino alla partenza a Pieve di Ledro.",
-  "Ledro Trek Low signs towards Mezzolago": "Indicazioni del Ledro Trek Low verso Mezzolago",
   "Drinking water": "Acqua potabile",
   "Fontana di Pieve": "Fontana di Pieve",
   "The Games of Cubes land-art viewpoint above Lago di Ledro, on the Ledro Trek Low": "Il belvedere di land art Games of Cubes sopra il Lago di Ledro, sul Ledro Trek Low"

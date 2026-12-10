@@ -32,8 +32,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mont Sëuc cable car, top station": "Funivia del Mont Sëuc, stazione a monte",
   "Where": "Dove",
   "Above Ortisei, at 2,005 m": "Sopra Ortisei, a 2.005 m",
-  "Signs for path 9": "Indicazioni per il sentiero 9",
-  "Leaving the station, take path 9 to the left, to the Schgaguler hut.": "Uscendo dalla stazione prendi a sinistra il sentiero 9, fino alla baita Schgaguler.",
+  "Follow the signs for path 9. Leaving the station, take path 9 to the left, to the Schgaguler hut.": "Segui le indicazioni per il sentiero 9. Uscendo dalla stazione prendi a sinistra il sentiero 9, fino alla baita Schgaguler.",
   "Stay on path 9 across the flowering alpine meadows to the Sporthotel Sonne.": "Resta sul sentiero 9 attraverso i prati alpini fioriti fino allo Sporthotel Sonne.",
   "Come back the same way to the cable car.": "Torna alla funivia per la stessa via.",
   "Path 9 on the Alpe di Siusi": "Il sentiero 9 sull'Alpe di Siusi"

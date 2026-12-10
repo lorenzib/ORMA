@@ -30,11 +30,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "511 from Turin to Giaveno, then 253 to Selvaggio, about hourly": "511 da Torino a Giaveno, poi 253 fino a Selvaggio, circa ogni ora",
   "Facing the sanctuary, take the road on the right through Borgata Selvaggio Sopra.": "Guardando la facciata del santuario, prendi la via a destra e attraversa Borgata Selvaggio Sopra.",
   "At the end of the houses take the steeper path up on the right to the Prese Colonnello, then a short dirt lane.": "Alla fine delle case imbocca a destra il sentiero più ripido che sale alle Prese Colonnello, poi un breve tratto di stradina sterrata.",
-  "Go on to Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine.": "Prosegui fino a Pian Aschiero, dove Giaveno, Valgioie e Coazze si incontrano presso un pilone votivo.",
-  "Walk on to Bagagera, a well-kept hamlet with a frescoed shrine and a village oven.": "Prosegui fino a Bagagera, borgata ben conservata con un pilone affrescato e il forno.",
+  "Follow the signs for Prese Franca and Pian Aschiero. Go on to Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine.": "Segui le indicazioni per Prese Franca e Pian Aschiero. Prosegui fino a Pian Aschiero, dove Giaveno, Valgioie e Coazze si incontrano presso un pilone votivo.",
+  "Follow the signs for Bagagera. Walk on to Bagagera, a well-kept hamlet with a frescoed shrine and a village oven.": "Segui le indicazioni per Bagagera. Prosegui fino a Bagagera, borgata ben conservata con un pilone affrescato e il forno.",
   "Carry on east towards Tortorello; just before it, turn right down a dirt lane to Case Bronzino, then on to the Prese Colonnello.": "Prosegui verso est in direzione Tortorello; poco prima gira a destra in discesa su una stradina sterrata verso Case Bronzino, poi verso le Prese Colonnello.",
   "Go down the winding lane (Via Trieste) to the start.": "Scendi per la strada a tornanti (Via Trieste) fino alla partenza.",
-  "Signs for Prese Franca and Pian Aschiero": "Indicazioni per Prese Franca e Pian Aschiero",
-  "Signs for Bagagera": "Indicazioni per Bagagera",
   "The Santuario di Selvaggio, where the loop starts and ends": "Il Santuario di Selvaggio, dove l’anello inizia e finisce"
 });

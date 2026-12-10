@@ -31,10 +31,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Opposite the Rifugio Cascate Nardis; free only out of season": "Di fronte al Rifugio Cascate Nardis; gratuito solo fuori stagione",
   "The park’s summer shuttle bus": "Il bus navetta estivo del parco",
   "Cross the bridge in front of the Cascata Nardis, which falls more than 130 m in one drop.": "Attraversa il ponte di fronte alla Cascata Nardis, con il suo salto di oltre 130 metri.",
-  "Take the path on the right of the Rifugio Cascate Nardis and follow the Sarca river through conifer woods, gently up and down.": "Imbocca il sentiero alla destra del Rifugio Cascate Nardis e costeggia il fiume Sarca nel bosco di conifere, in leggero saliscendi.",
+  "Follow the signs of the Parco Naturale Adamello Brenta. Take the path on the right of the Rifugio Cascate Nardis and follow the Sarca river through conifer woods, gently up and down.": "Segui le indicazioni del Parco Naturale Adamello Brenta. Imbocca il sentiero alla destra del Rifugio Cascate Nardis e costeggia il fiume Sarca nel bosco di conifere, in leggero saliscendi.",
   "Cross the stream coming down from the Cascata di Siniciaga and carry on, almost level, to the Valle di Lares.": "Attraversa il torrente che scende dalla Cascata di Siniciaga e continua, quasi in piano, fino alla Valle di Lares.",
   "From there, SAT path 214 climbs gently to the foot of the Lares waterfalls.": "Da qui il sentiero SAT 214 sale dolcemente fino ai piedi delle Cascate di Lares.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Signs of the Parco Naturale Adamello Brenta": "Indicazioni del Parco Naturale Adamello Brenta",
   "The Cascata Nardis and the bridge at the start of the walk": "La Cascata Nardis e il ponte alla partenza del percorso"
 });

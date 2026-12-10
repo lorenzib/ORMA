@@ -31,7 +31,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "On the road from the Col du Méraillet to the Cormet de Roselend": "Sulla strada dal Col du Méraillet al Cormet de Roselend",
   "About 20 m past the refuge": "Circa 20 m dopo il rifugio",
-  "Signs for La Grande Berge": "Cartelli per La Grande Berge",
   "Take the alpage road opposite the refuge and follow the signs for La Grande Berge, up past the Plan Mya refuge to the farm building of La Petite Berge.": "Prendi la strada d’alpeggio di fronte al rifugio e segui i cartelli per La Grande Berge, salendo oltre il rifugio di Plan Mya fino all’edificio rurale di La Petite Berge.",
   "You can turn back at La Petite Berge to save an hour; the line shown carries on along the path to the ruins of the Grande Berge.": "Puoi tornare indietro a La Petite Berge per risparmiare un’ora; la traccia mostrata prosegue sul sentiero fino ai ruderi della Grande Berge.",
   "Climb the grassy knoll on the right for the view over the Lac de Roselend.": "Sali sul poggio erboso a destra per la vista sul Lac de Roselend.",

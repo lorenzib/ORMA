@@ -36,9 +36,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "On the SS50, just past Passo Rolle": "Sulla SS50, subito dopo Passo Rolle",
   "Take the dirt road that climbs through the pastures to the Capanna Cervino and on to the Baita Segantini.": "Prendi la strada sterrata che sale tra i pascoli fino alla Capanna Cervino e poi alla Baita Segantini.",
-  "Carry on towards the Val Venegia, and after about 100 m take the path on the left.": "Prosegui verso la Val Venegia e dopo circa 100 m prendi il sentiero a sinistra.",
+  "Follow the signs for the “Trekking del Cristo pensante”. Carry on towards the Val Venegia, and after about 100 m take the path on the left.": "Segui le indicazioni per il “Trekking del Cristo pensante”. Prosegui verso la Val Venegia e dopo circa 100 m prendi il sentiero a sinistra.",
   "It runs level and then gently down to the foot of Monte Castellazzo; a mule track and then a path climb to the summit and the Cristo Pensante statue.": "Corre in piano e poi in leggera discesa fino alla base del Monte Castellazzo; una mulattiera e poi un sentiero salgono alla cima e alla statua del Cristo Pensante.",
   "Go down the other side on a zigzag path to the Capanna Cervino, then back along the dirt road to the start.": "Scendi dall’altro versante su un sentiero a zig zag fino alla Capanna Cervino e torna alla partenza lungo la sterrata.",
-  "Signs for the “Trekking del Cristo pensante”": "Indicazioni per il “Trekking del Cristo pensante”",
   "The Pale di San Martino from the path on Monte Castellazzo": "Le Pale di San Martino dal sentiero sul Monte Castellazzo"
 });

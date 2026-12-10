@@ -29,9 +29,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Keep out of the fenced spa area.": "Stai fuori dall’area recintata dei bagni.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Follow the cycle path towards Sexten.": "Segui la pista ciclabile verso Sesto.",
-  "Turn right off the cycle path onto the forest road, through woods and meadows to the old spa.": "Lascia la ciclabile a destra e prendi la strada forestale, tra boschi e prati fino agli antichi bagni.",
+  "Follow the signs for Wildbad Innichen. Turn right off the cycle path onto the forest road, through woods and meadows to the old spa.": "Segui le indicazioni per Wildbad Innichen. Lascia la ciclabile a destra e prendi la strada forestale, tra boschi e prati fino agli antichi bagni.",
   "From Wildbad a forest road goes on to the Haunold hut at the top of the chairlift; that stretch is not part of this walk.": "Da Wildbad una strada forestale prosegue fino al rifugio Haunold, in cima alla seggiovia; quel tratto non fa parte di questa passeggiata.",
-  "Signs for Wildbad Innichen": "Indicazioni per Wildbad Innichen",
   "Drinking fountain": "Fontana",
   "The old spa at Wildbad Innichen in July": "Le vecchie terme di Wildbad Innichen a luglio"
 });

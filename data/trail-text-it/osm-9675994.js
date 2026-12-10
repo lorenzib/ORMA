@@ -28,7 +28,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Farm road at Unterkofl": "Strada del maso a Unterkofl",
   "Where": "Dove",
   "Deutschnofen, where the loop meets the road": "Nova Ponente, dove l’anello incontra la strada",
-  "Waymark A": "Segnavia A",
   "Go up on waymark A to the small St. Agatha chapel.": "Sali sul segnavia A fino alla piccola cappella di St. Agatha.",
   "Carry on through the forest over the hilltop to the Oberkofl farm.": "Prosegui nel bosco sopra la cima della collina fino al maso Oberkofl.",
   "The Unterkofl farm, Deutschnofen": "Il maso Unterkofl, Deutschnofen"

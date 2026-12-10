@@ -32,8 +32,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the pass (few places) or on the right of the road facing the Obersee": "Al passo (pochi posti) o sulla destra della strada, di fronte all’Obersee",
   "Traffic lights on the pass road: up at :30 to :45, down at :00 to :15": "Semaforo sulla strada del passo: in salita da :30 a :45, in discesa da :00 a :15",
   "Summer shuttle from the Lago di Anterselva": "Navetta estiva dal Lago di Anterselva",
-  "Signs for path 7 towards the Rotwand": "Cartelli del sentiero 7 verso la Rotwand",
-  "From Passo Stalle follow path 7 towards the Rotwand to a fork at a small bridge.": "Dal Passo Stalle segui il sentiero 7 in direzione Rotwand fino a un bivio presso un piccolo ponte.",
+  "Follow the signs for path 7 towards the Rotwand. From Passo Stalle follow path 7 towards the Rotwand to a fork at a small bridge.": "Segui i cartelli del sentiero 7 verso la Rotwand. Dal Passo Stalle segui il sentiero 7 in direzione Rotwand fino a un bivio presso un piccolo ponte.",
   "Take path 7a, which turns right over the bridge and climbs steadily up the grassy slopes to the summit of the Vogelgrand.": "Prendi il sentiero 7a, che svolta a destra oltre il ponte e sale costante sui pendii erbosi fino alla vetta del Vogelgrand.",
   "Go back down the same way to the pass.": "Scendi per la stessa via fino al passo.",
   "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind": "Il Passo Stalle, da dove parte la camminata, con il Lago di Anterselva in basso e le cime delle Vedrette di Ries sullo sfondo"

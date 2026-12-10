@@ -32,13 +32,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Near the church or the commune sports hall": "Vicino alla chiesa o alla palestra comunale",
   "Bus 303 from Trento": "Autobus 303 da Trento",
   "From the church of San Giuseppe walk along Via Migazzone to the hamlet of the same name and beyond it.": "Dalla chiesa di San Giuseppe prosegui lungo Via Migazzone fino all’omonima frazione e oltre.",
-  "Go on to Maso Pergher, where two hairpins in a row climb back towards Bosentino on a road parallel to the one you came on.": "Arrivi a Maso Pergher, dove due tornanti consecutivi risalgono verso Bosentino su una strada parallela a quella già percorsa.",
+  "Follow the signs for “33 I Piani di Bosentino”. Go on to Maso Pergher, where two hairpins in a row climb back towards Bosentino on a road parallel to the one you came on.": "Segui i cartelli “33 I Piani di Bosentino”. Arrivi a Maso Pergher, dove due tornanti consecutivi risalgono verso Bosentino su una strada parallela a quella già percorsa.",
   "At Maso Tofoi go on to the picnic area of the Parco agricolo delle Fratte and follow the winding road up to the Piani di Bosentino.": "A Maso Tofoi prosegui verso l’area attrezzata del Parco agricolo delle Fratte e segui la strada a tornanti fino ai Piani di Bosentino.",
   "Follow the road down through the wooded slope to the Baito dei Foli fork, where route 41 joins.": "Segui la strada che scende nel versante boscato fino al Bivio Baito dei Foli, dove si unisce l’itinerario 41.",
   "The path to Castel Vigolo was closed by the 2018 Vaia storm, so go on towards Vigolo Vattaro on a minor road, paved and downhill along the Rombonoss stream.": "Il sentiero per Castel Vigolo è chiuso dalla tempesta Vaia del 2018: prosegui verso Vigolo Vattaro su una strada secondaria, asfaltata e in discesa lungo il torrente Rombonoss.",
   "In the village follow Via Filzi to the library, then Via 21 Aprile and Via al Castello to Castel Vigolo, with a short steep rise at the end.": "In paese percorri Via Filzi fino alla biblioteca, poi Via 21 Aprile e Via al Castello fino a Castel Vigolo, con una breve ma decisa salita finale.",
   "From Castel Vigolo a gravel road leads to the sanctuary of the Madonna del Feles, and a paved road back to the church in Bosentino.": "Da Castel Vigolo una strada sterrata porta al santuario della Madonna del Feles, e una strada pavimentata riporta alla chiesa di Bosentino.",
-  "Signs for “33 I Piani di Bosentino”": "Cartelli “33 I Piani di Bosentino”",
   "Drinking water": "Acqua potabile",
   "A route-33 signpost for Vigolo Vattaro and Bosentino on the forest road, about 8.9 km into the loop, on the walk": "Un cartello dell’itinerario 33 per Vigolo Vattaro e Bosentino sulla strada forestale, a circa 8,9 km dalla partenza, sul percorso"
 });

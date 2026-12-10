@@ -32,12 +32,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "Behind the Unternogg forester’s house on the Königsstraße": "Dietro la casa forestale di Unternogg sulla Königsstraße",
   "No public transport": "Nessun mezzo pubblico",
-  "Go across the Halbammer and at the first fork turn left onto the gravel forest road.": "Attraversa la Halbammer e al primo bivio gira a sinistra sulla strada forestale di ghiaia.",
+  "Follow the signs for Bleick. Go across the Halbammer and at the first fork turn left onto the gravel forest road.": "Segui le indicazioni per Bleick. Attraversa la Halbammer e al primo bivio gira a sinistra sulla strada forestale di ghiaia.",
   "At the next junction keep left again towards the Bleick, rising gently through the forest, and turn right at the next two forest roads.": "All’incrocio successivo tieni di nuovo la sinistra verso la Bleick, salendo dolcemente nel bosco, e gira a destra alle due strade forestali successive.",
   "Cross the Leimbach; just after, take the steeper forest road on the left.": "Attraversa il Leimbach; subito dopo prendi a sinistra la strada forestale più ripida.",
   "Go straight on along the waymarked forest path past the Saulochhütte (the branch to the left is a dead end).": "Prosegui dritto sul sentiero forestale segnato oltre la Saulochhütte (la deviazione a sinistra è un vicolo cieco).",
   "At the next fork turn left towards the Lähnbachhütte and climb a narrow, partly steep path to the Niederbleick, the best viewpoint of the walk.": "Al bivio successivo gira a sinistra verso la Lähnbachhütte e sali per un sentiero stretto e in parte ripido fino alla Niederbleick, il punto panoramico migliore del percorso.",
   "Past the Bleickhütte the path reaches the wooded top of the Hohe Bleick in about 10 minutes. Come back the same way.": "Oltre la Bleickhütte il sentiero raggiunge in circa 10 minuti la cima boscosa della Hohe Bleick. Torna per la stessa strada.",
-  "Signs for Bleick": "Indicazioni per Bleick",
   "The summit cross on the Niederbleick, the viewpoint of the walk, in early April": "La croce di vetta sulla Niederbleick, il punto panoramico del percorso, a inizio aprile"
 });

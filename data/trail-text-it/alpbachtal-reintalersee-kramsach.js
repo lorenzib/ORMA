@@ -21,7 +21,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Dogs are banned from the water, above all at the bathing areas.": "I cani non possono entrare in acqua, soprattutto nelle zone balneari.",
   "Step on the ice only where signs say it is checked and open.": "Sali sul ghiaccio solo dove i cartelli dicono che è controllato e aperto.",
   "About a third of the walk.": "Circa un terzo della passeggiata.",
-  "Signs for the Seerundweg": "Cartelli del Seerundweg",
   "Walk down to the lake and follow the lakeside path signed “Seerundweg” round the Reintaler See, keeping the water on your left.": "Scendi al lago e segui il sentiero lungo la riva segnalato “Seerundweg” intorno al Reintaler See, con l’acqua alla tua sinistra.",
   "Pass the campsites, the bathing areas and the inns.": "Passa oltre i campeggi, le zone balneari e le locande.",
   "Walk back up to the car park.": "Risali al parcheggio.",

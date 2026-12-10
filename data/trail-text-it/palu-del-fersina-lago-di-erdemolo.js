@@ -25,7 +25,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Car park above Palù del Fersina": "Parcheggio sopra Palù del Fersina",
   "Where": "Dove",
   "Start of the forest road to Erdemolo": "Inizio della strada forestale per Erdemolo",
-  "Signs for SAT 325 and E5": "Cartelli SAT 325 ed E5",
   "Walk up the closed forest road, signed SAT 325 and E5. At the first junction, after the hairpin to the left, turn right.": "Sali lungo la forestale chiusa al traffico, segnata SAT 325 ed E5. Al primo bivio, dopo il tornante a sinistra, svolta a destra.",
   "The road climbs through the wood to another car park, where it steepens and turns to rough gravel. Climb to the fork for Maso Erdemolo.": "La strada sale nel bosco fino a un altro parcheggio, dove diventa più ripida e sterrata. Sali fino al bivio per Maso Erdemolo.",
   "Leave the road and walk on the level, then gently down to the Fersina stream. Cross it and climb left into the meadow, with the Maso Erdemolo house on your right.": "Lascia la strada e vai in piano, poi in leggera discesa, fino al torrente Fersina. Attraversalo e sali a sinistra nel prato, con la casa di Maso Erdemolo a destra.",

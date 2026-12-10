@@ -37,12 +37,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From Riva del Garda, Desenzano and Brescia": "Da Riva del Garda, Desenzano e Brescia",
   "Boats from the other lake towns": "Battelli dagli altri paesi del lago",
   "Walk through the car-free old centre, by Piazza Garibaldi and the Porto Vecchio, with the little church of San Rocco on your left.": "Attraversa il centro storico pedonale, per piazza Garibaldi e il Porto Vecchio, con la chiesetta di San Rocco sulla sinistra.",
-  "Leave the houses behind on Via Nova, a quiet paved lane among olive trees.": "Lasciate le case, prosegui su via Nova, una stradina asfaltata tranquilla tra gli ulivi.",
-  "Turn left off Via Nova, cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica.": "Lascia via Nova a sinistra, attraversa il torrente Sè e passa accanto ad alcuni hotel e ristoranti fino all’Hotel Villa Romantica.",
+  "Follow the signs for the Sentiero del Sole – Ciclabile del Garda (135). Leave the houses behind on Via Nova, a quiet paved lane among olive trees.": "Segui le indicazioni Sentiero del Sole – Ciclabile del Garda (135). Lasciate le case, prosegui su via Nova, una stradina asfaltata tranquilla tra gli ulivi.",
+  "Follow the signs for the waterfall. Turn left off Via Nova, cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica.": "Segui le indicazioni per la cascata. Lascia via Nova a sinistra, attraversa il torrente Sè e passa accanto ad alcuni hotel e ristoranti fino all’Hotel Villa Romantica.",
   "A few metres on, take the small path on the left that climbs to the Gardesana.": "Pochi metri più avanti prendi a sinistra il sentierino che sale fino alla Gardesana.",
   "Cross the road carefully and take the path again: a long stairway with a green railing climbs beside the stream to the foot of the Sopino waterfall.": "Attraversa con attenzione la strada e riprendi il sentiero: una lunga scalinata con ringhiera verde risale il torrente fino ai piedi della cascata di Sopino.",
   "Come back to Limone the same way.": "Torna a Limone per la stessa strada.",
-  "Signs for the Sentiero del Sole – Ciclabile del Garda (135)": "Indicazioni Sentiero del Sole – Ciclabile del Garda (135)",
-  "Signs for the waterfall": "Indicazioni per la cascata",
   "The view from beside the Hotel Villa Romantica on the way to the Sopino waterfall, Limone sul Garda": "La vista accanto all’Hotel Villa Romantica sulla strada per la cascata di Sopino, Limone sul Garda"
 });

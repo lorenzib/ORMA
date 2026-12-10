@@ -33,11 +33,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Anterselva di Mezzo (Antholz Mittertal)": "Anterselva di Mezzo (Antholz Mittertal)",
   "Bus 431 from Valdaora-Anterselva station, stop “Anterselva di Mezzo”": "Autobus 431 dalla stazione di Valdaora-Anterselva, fermata «Anterselva di Mezzo»",
   "Walk up the lane from the festival square to the Egger farms (Eggerhöfe).": "Dal piazzale delle feste sali per la stradina ai masi Egger (Eggerhöfe).",
-  "Follow path 12 on the forest road past the Klammbach waterfall and up to the Malga Berger.": "Segui il sentiero 12 sulla strada forestale oltre la cascata Klammbach e in salita fino alla Malga Berger.",
+  "Follow waymark 12. Follow path 12 on the forest road past the Klammbach waterfall and up to the Malga Berger.": "Segui il segnavia 12. Segui il sentiero 12 sulla strada forestale oltre la cascata Klammbach e in salita fino alla Malga Berger.",
   "Above the malga the Mittertaler Höhenweg branches off to the left: keep on waymark 12 through quiet woods and open stretches with views over the valley.": "Sopra la malga, a sinistra, si stacca l’Alta Via di Anterselva di Mezzo: continua sul segnavia 12 tra boschi tranquilli e tratti aperti con viste sulla valle.",
   "Below the Kumpflalm the path meets the forest road again.": "Sotto la Malga Kumpfl il sentiero incontra di nuovo la strada forestale.",
   "Follow the forest road down to the Egger farms and back to the festival square.": "Segui la strada forestale in discesa fino ai masi Egger e torna al piazzale delle feste.",
-  "Waymark 12": "Segnavia 12",
   "Drinking water": "Acqua potabile",
   "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop": "La Valle di Anterselva dai prati sopra Anterselva di Mezzo, all’inizio dell’anello"
 });

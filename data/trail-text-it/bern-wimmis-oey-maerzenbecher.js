@@ -22,7 +22,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lead on at the platform, the railway crossing and the main road.": "Guinzaglio sul binario, all’attraversamento della ferrovia e della strada principale.",
   "It can lie in the Zünigwald: if in doubt, turn back.": "Può restare nello Zünigwald: nel dubbio, torna indietro.",
   "About a third of the walk.": "Circa un terzo della passeggiata.",
-  "Signs for Bächlen/Diemtigen": "Cartelli per Bächlen/Diemtigen",
   "Follow the hiking trail signed Bächlen/Diemtigen up the Bahnhofstrasse and the Bachtelestrasse, past the church and the castle, out of the old village.": "Segui il sentiero escursionistico indicato Bächlen/Diemtigen su per la Bahnhofstrasse e la Bachtelestrasse, oltre la chiesa e il castello, fuori dal vecchio borgo.",
   "Cross the Spissi meadows between the Burgflue and the Niesen, past the old tank barrier.": "Attraversa i prati della Spissi tra la Burgflue e il Niesen, oltre il vecchio sbarramento anticarro.",
   "From Spissi to Chessel the path runs beside an old stone wall and a row of trees to the edge of the forest.": "Dalla Spissi a Chessel il sentiero corre accanto a un vecchio muro di pietra e a un filare di alberi fino al margine del bosco.",

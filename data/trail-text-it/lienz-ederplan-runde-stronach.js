@@ -31,12 +31,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "End of the toll gravel road off the Iselsberg road (B107)": "In fondo alla strada sterrata a pedaggio che lascia la strada dell’Iselsberg (B107)",
   "€6 in cash at the unmanned barrier": "6 € in contanti alla sbarra automatica",
-  "Signs for the Ederplan": "Cartelli per l’Ederplan",
   "Take the signed path across from the car park and climb fairly steeply in hairpins through the forest, through a few pasture gates, to a clearing.": "Prendi il sentiero segnalato di fronte al parcheggio e sali piuttosto ripido a tornanti nel bosco, attraverso alcuni cancelli dei pascoli, fino a una radura.",
   "The path leaves the forest and passes a small stone hut; a few more hairpins bring you to the Anna-Schutzhaus.": "Il sentiero esce dal bosco e passa davanti a una piccola baita di pietra; ancora qualche tornante e arrivi all’Anna-Schutzhaus.",
   "From the hut follow the path to the summit cross of the Ederplan.": "Dal rifugio segui il sentiero fino alla croce di vetta dell’Ederplan.",
-  "Carry on to the junction with the Rundwanderweg klein, turn right and go down through the forest back to the Anna-Schutzhaus.": "Prosegui fino al bivio con il Rundwanderweg klein, gira a destra e scendi nel bosco di nuovo all’Anna-Schutzhaus.",
+  "Follow the waymarked Rundweg Annahütte. Carry on to the junction with the Rundwanderweg klein, turn right and go down through the forest back to the Anna-Schutzhaus.": "Segui il Rundweg Annahütte segnalato. Prosegui fino al bivio con il Rundwanderweg klein, gira a destra e scendi nel bosco di nuovo all’Anna-Schutzhaus.",
   "From the hut go back down the same way to the car park.": "Dal rifugio torna giù per la stessa via fino al parcheggio.",
-  "The waymarked Rundweg Annahütte": "Il Rundweg Annahütte segnalato",
   "The Lienz Dolomites from the Anna-Schutzhaus": "Le Dolomiti di Lienz dall’Anna-Schutzhaus"
 });

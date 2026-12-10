@@ -27,7 +27,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Malga Bordolona di Sotto car park": "Parcheggio di Malga Bordolona di Sotto",
   "Where": "Dove",
   "About 1,810 m, at the end of the road up the Val di Bresimo": "Circa 1.810 m, in fondo alla strada della Val di Bresimo",
-  "Signs for SAT path 136 and the Passo Alplaner": "Indicazioni per il sentiero SAT 136 e il Passo Alplaner",
   "From the Malga Bordolona di Sotto car park follow the signs for SAT path 136 up the pastures and over the Torrente Barnes.": "Dal parcheggio di Malga Bordolona di Sotto segui le indicazioni del sentiero SAT 136 su per i pascoli e oltre il Torrente Barnes.",
   "Carry on to Malga Bordolona di Sopra (2,084 m) and its fountain.": "Prosegui fino a Malga Bordolona di Sopra (2.084 m) e alla sua fontana.",
   "Above the malga the path climbs the open grassy slopes to the Passo Alplaner (2,424 m) on the ridge.": "Sopra la malga il sentiero sale i pendii erbosi aperti fino al Passo Alplaner (2.424 m) sulla cresta.",

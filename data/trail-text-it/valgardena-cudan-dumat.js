@@ -29,10 +29,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ortisei": "Ortisei",
   "Walk up Via Resciesa, gently, to the Solaria house.": "Sali dolcemente lungo Via Resciesa fino alla casa Solaria.",
   "Keep left to the Cudan house, where path 8A begins.": "Tieni la sinistra fino alla casa Cudan, dove inizia il sentiero 8A.",
-  "Follow 8A across a wide meadow with views over Ortisei and into a quiet conifer wood to the Dumat farm.": "Segui l’8A attraverso un ampio prato con vista su Ortisei e dentro un tranquillo bosco di conifere fino al maso Dumat.",
+  "Follow path 8A. Follow 8A across a wide meadow with views over Ortisei and into a quiet conifer wood to the Dumat farm.": "Segui il sentiero 8A. Segui l’8A attraverso un ampio prato con vista su Ortisei e dentro un tranquillo bosco di conifere fino al maso Dumat.",
   "Come back down along Via Mureda.": "Torna giù lungo Via Mureda.",
   "After about 700 m turn left at the junction into Via Mëisules, which leads back to the centre of Ortisei.": "Dopo circa 700 m, al bivio, svolta a sinistra in Via Mëisules, che riporta in centro a Ortisei.",
-  "Path 8A": "Sentiero 8A",
   "Drinking water": "Acqua potabile",
   "Ortisei and the Sassolungo from the walk": "Ortisei e il Sassolungo visti dalla passeggiata"
 });

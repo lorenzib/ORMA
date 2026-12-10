@@ -32,10 +32,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Avoid hot afternoons: the climb back is often in full sun.": "Evita i pomeriggi caldi: la risalita è spesso in pieno sole.",
   "From the car park take the road on the left into the village.": "Dal parcheggio prendi la strada a sinistra che entra in paese.",
   "At the fountain take the street on the right and follow the Chemin des Amoureux, then go down on the left to Pied de Vière.": "Alla fontana prendi la via a destra e segui il Chemin des Amoureux, poi scendi a sinistra fino a Pied de Vière.",
-  "At the bottom of the descent take the path on the right.": "In fondo alla discesa prendi il sentiero a destra.",
+  "Follow the signs for the Plage de Port St-Pierre. At the bottom of the descent take the path on the right.": "Segui le indicazioni per la Plage de Port St-Pierre. In fondo alla discesa prendi il sentiero a destra.",
   "At the next junction, by the small wooden steps, go straight on, to the left of the wooden table.": "Al bivio successivo, vicino ai piccoli gradini di legno, vai dritto, a sinistra del tavolo di legno.",
   "Carry on down, and where you meet a track turn right to the shore and picnic area of Port Saint-Pierre.": "Continua a scendere e, dove incontri una pista, gira a destra fino alla riva e all’area picnic di Port Saint-Pierre.",
   "Come back up the same way to the belvédère.": "Torna in salita per la stessa via fino al belvedere.",
-  "Signs for the Plage de Port St-Pierre": "Indicazioni per la Plage de Port St-Pierre",
   "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac": "Il lago di Serre-Ponçon dal belvedere di Le Sauze-du-Lac"
 });

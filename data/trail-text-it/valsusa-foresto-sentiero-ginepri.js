@@ -32,11 +32,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Church square, Foresto": "Piazzale della chiesa, Foresto",
   "Where": "Dove",
   "Bussoleno, Val di Susa": "Bussoleno, Val di Susa",
-  "Signs for the Orrido": "Indicazioni per l’Orrido",
   "From the church follow the signs for the Orrido; at the end of the lane take path 536, cut into the cliff, past an old lime kiln.": "Dalla chiesa segui le indicazioni per l’Orrido; in fondo alla stradina prendi il sentiero 536, scavato nella bastionata, accanto a una vecchia fornace.",
-  "Leave the path to Ambruna and go down left on path 536B, a steep slope, to a knoll with a lone juniper.": "Lascia il sentiero per Ambruna e scendi a sinistra sul sentiero 536B, lungo un ripido pendio, fino a un cocuzzolo con un ginepro isolato.",
+  "Follow the signs for the Sentiero dei Ginepri. Leave the path to Ambruna and go down left on path 536B, a steep slope, to a knoll with a lone juniper.": "Segui le indicazioni “Sentiero dei Ginepri”. Lascia il sentiero per Ambruna e scendi a sinistra sul sentiero 536B, lungo un ripido pendio, fino a un cocuzzolo con un ginepro isolato.",
   "Carry on among limestone cliffs, grassy slopes and rock steps to the edge of the reserve.": "Prosegui tra bastionate calcaree, coste erbose e balzi di roccia fino al confine della riserva.",
   "Take the wide mule track to the hamlet of la Cota, then the lanes back to the school square in Foresto.": "Prendi la larga mulattiera fino alla borgata la Cota, poi le stradine che riportano al piazzale della scuola di Foresto.",
-  "Signs for the Sentiero dei Ginepri": "Indicazioni “Sentiero dei Ginepri”",
   "The juniper path in the Orrido di Foresto reserve": "Il sentiero dei ginepri nella riserva dell’Orrido di Foresto"
 });

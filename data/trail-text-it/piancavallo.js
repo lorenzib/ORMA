@@ -31,10 +31,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Via Collalto, Piancavallo": "Via Collalto, Piancavallo",
   "Walk 150 m south along Via Collalto towards the entrance roundabout, to where a track leaves it on the left.": "Cammina 150 m verso sud lungo Via Collalto, verso la rotonda d’ingresso, fino a dove una sterrata se ne stacca a sinistra.",
-  "Take the track south through woods and pastures to Casera Collalt.": "Prendi la sterrata verso sud tra boschi e pascoli fino a Casera Collalt.",
+  "Follow the waymarks for the Passeggiata delle Malghe. Take the track south through woods and pastures to Casera Collalt.": "Segui i segnavia della Passeggiata delle Malghe. Prendi la sterrata verso sud tra boschi e pascoli fino a Casera Collalt.",
   "At about 2.3 km, leave the track for the path down towards Casera Barzan.": "A circa 2,3 km lascia la sterrata per il sentiero che scende verso Casera Barzan.",
   "Go north on farm tracks up to Casera Caseratte, at about 6.1 km, and there leave the track for the path heading west through the woods.": "Vai verso nord sulle strade agricole fino a Casera Caseratte, a circa 6,1 km, e lì lascia la sterrata per il sentiero verso ovest nel bosco.",
   "At about 7.2 km, at the CAI “Passeggiata delle Malghe” sign by the substation, turn right onto Via Collalto and walk back along the road.": "A circa 7,2 km, al cartello CAI “Passeggiata delle Malghe” accanto alla cabina elettrica, svolta a destra su Via Collalto e torna lungo la strada.",
-  "Waymarks for the Passeggiata delle Malghe": "i segnavia della Passeggiata delle Malghe",
   "The pastures at Casera Caseratte on the Passeggiata delle Malghe": "I pascoli di Casera Caseratte sulla Passeggiata delle Malghe"
 });

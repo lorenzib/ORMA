@@ -21,7 +21,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bergerplatz": "Bergerplatz",
   "Where": "Dove",
   "The main square of St. Magdalena, Villnöss": "La piazza principale di Santa Maddalena, Funes",
-  "Rundweg St. Magdalena": "Rundweg St. Magdalena",
   "From Bergerplatz, follow the “Rundweg St. Magdalena” signs past the Fallerhof and Kaserotthof farms up to the church.": "Da Bergerplatz segui i cartelli “Rundweg St. Magdalena” oltre i masi Fallerhof e Kaserotthof fino alla chiesa.",
   "From the church, take the road to the Bühlerhof.": "Dalla chiesa prendi la strada per il Bühlerhof.",
   "Turn left onto the Sunnseitenweg and walk back across the meadows to Bergerplatz.": "Gira a sinistra sul Sunnseitenweg e torna attraverso i prati fino a Bergerplatz.",

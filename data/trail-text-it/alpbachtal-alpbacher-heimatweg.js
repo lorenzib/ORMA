@@ -24,7 +24,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Walk past the Hotel Alpbacherhof and over a small bridge, then turn left along the Mühlbachweg beside the stream to the road.": "Passa davanti all’Hotel Alpbacherhof e su un piccolo ponte, poi gira a sinistra lungo il Mühlbachweg accanto al torrente fino alla strada.",
   "Turn left, cross the bridge, walk 50 m towards the village and turn right uphill past the insect hotel to the barbecue area and playground.": "Gira a sinistra, attraversa il ponte, cammina 50 m verso il paese e gira a destra in salita passando davanti all’hotel per insetti fino all’area barbecue e al parco giochi.",
   "Follow the Lärchenweg to the Thierberg chapel.": "Segui il Lärchenweg fino alla cappella del Thierberg.",
-  "Keep straight on over meadows and through the forest, past the Thierberg farms, and back down to the village.": "Prosegui dritto tra prati e boschi, passando per i masi del Thierberg, e scendi di nuovo in paese.",
-  "Signs for the Heimatweg": "Cartelli dell’Heimatweg",
+  "Follow the signs for the Heimatweg. Keep straight on over meadows and through the forest, past the Thierberg farms, and back down to the village.": "Segui i cartelli dell’Heimatweg. Prosegui dritto tra prati e boschi, passando per i masi del Thierberg, e scendi di nuovo in paese.",
   "Old wooden houses in the centre of Alpbach, near the start": "Vecchie case in legno nel centro di Alpbach, vicino alla partenza"
 });

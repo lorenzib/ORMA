@@ -24,9 +24,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "None mapped on the way: bring water for your dog.": "Nessuna fonte segnata sul percorso: porta acqua per il cane.",
   "Wooded the whole way.": "Nel bosco per tutto il percorso.",
   "Follow path 501 along the road to Giavina.": "Segui il sentiero 501 lungo la strada fino a Giavina.",
-  "In Giavina leave the road for the mule track on the right, past the oratory of the Consolata to the small hamlet of Orlino.": "A Giavina lascia la strada per la mulattiera a destra, oltre l’oratorio della Consolata fino alla piccola frazione di Orlino.",
+  "Follow the signs for paths 501 and 507. In Giavina leave the road for the mule track on the right, past the oratory of the Consolata to the small hamlet of Orlino.": "Segui le indicazioni per i sentieri 501 e 507. A Giavina lascia la strada per la mulattiera a destra, oltre l’oratorio della Consolata fino alla piccola frazione di Orlino.",
   "Carry on under the rock spur with the chapel of San Martino and up through the woods to the chapel of Santi Pietro e Paolo.": "Prosegui sotto lo sperone roccioso con la cappella di San Martino e sali nel bosco fino alla cappella dei Santi Pietro e Paolo.",
   "Climb gradually into the side valley under Punta Castello to the meadows of Taponaccio, cross the pastures and climb to the Madonna del Balmone.": "Sali gradualmente nel vallone laterale sotto Punta Castello fino ai prati di Taponaccio, attraversa i pascoli e sali alla Madonna del Balmone.",
-  "Signs for paths 501 and 507": "Indicazioni per i sentieri 501 e 507",
   "The chapel of the Madonna della Neve at Cadvilli on the walk": "La cappella della Madonna della Neve a Cadvilli lungo la passeggiata"
 });

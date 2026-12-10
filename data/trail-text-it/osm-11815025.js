@@ -30,10 +30,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Open plateau: go in the morning or evening in summer.": "Altopiano aperto: d’estate vai al mattino o la sera.",
   "Fill up before you set off.": "Fai il pieno prima di partire.",
   "Leave Lajen on path 5 for a short way.": "Esci da Laion sul sentiero 5 per un breve tratto.",
-  "Leave path 5 and cross the plateau to the Wasserbühl.": "Lascia il sentiero 5 e attraversa l’altopiano fino al Wasserbühl.",
-  "From the Wasserbühl carry on to the Wetterkreuz, then back to Lajen.": "Dal Wasserbühl prosegui fino alla Wetterkreuz, poi torna a Laion.",
-  "Signs for Wasserbühl": "Indicazioni per il Wasserbühl",
-  "Signs for the Wetterkreuz": "Indicazioni per la Wetterkreuz",
+  "Follow the signs for Wasserbühl. Leave path 5 and cross the plateau to the Wasserbühl.": "Segui le indicazioni per il Wasserbühl. Lascia il sentiero 5 e attraversa l’altopiano fino al Wasserbühl.",
+  "Follow the signs for the Wetterkreuz. From the Wasserbühl carry on to the Wetterkreuz, then back to Lajen.": "Segui le indicazioni per la Wetterkreuz. Dal Wasserbühl prosegui fino alla Wetterkreuz, poi torna a Laion.",
   "Village fountain on the square in Lajen (seasonal)": "Fontana del paese in piazza a Lajen (stagionale)",
   "Lajen über das Eisacktal": "Lajen sopra l'Eisacktal"
 });

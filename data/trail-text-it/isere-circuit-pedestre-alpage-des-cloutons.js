@@ -25,8 +25,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Saint-Honoré 1500 car park": "Parcheggio di Saint-Honoré 1500",
   "Where": "Dove",
   "Top of the D 115c above Saint-Honoré": "In cima alla D 115c sopra Saint-Honoré",
-  "Signposts for La Croix de Gouret": "Cartelli per La Croix de Gouret",
-  "Pass Les Tibannes and Pracouiret on the way up to the Croix de Gouret.": "Passa da Les Tibannes e Pracouiret salendo alla Croix de Gouret.",
+  "Follow the signposts for La Croix de Gouret. Pass Les Tibannes and Pracouiret on the way up to the Croix de Gouret.": "Segui i cartelli per La Croix de Gouret. Passa da Les Tibannes e Pracouiret salendo alla Croix de Gouret.",
   "From the Croix de Gouret carry on along the ridge to the Col du Parché, then by La Chinarde to the Col de l’Oullière.": "Dalla Croix de Gouret prosegui lungo la cresta fino al Col du Parché, poi per La Chinarde fino al Col de l’Oullière.",
   "From the col head back down past the Lac Charlet and Aux Alisiers, following Saint-Honoré 1500 to the resort.": "Dal colle riscendi passando dal Lac Charlet e da Aux Alisiers, seguendo Saint-Honoré 1500 fino alla stazione.",
   "The Pérollier above the Lac Charlet": "Il Pérollier sopra il Lac Charlet"

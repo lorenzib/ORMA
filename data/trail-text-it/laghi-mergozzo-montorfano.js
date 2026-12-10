@@ -23,7 +23,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A few short stretches of tarmac: keep close.": "Alcuni brevi tratti d’asfalto: tienilo vicino.",
   "Along the lake path.": "Lungo il sentiero del lago.",
   "About 70% of the walk.": "Circa il 70% della passeggiata.",
-  "Facing the water, go right to Via Borzoni, then straight away left and up the cobbled stairway.": "Di fronte all’acqua vai a destra fino a via Borzoni, poi subito a sinistra e su per la scalinata selciata.",
+  "Follow the signs for the Sentiero Azzurro. Facing the water, go right to Via Borzoni, then straight away left and up the cobbled stairway.": "Segui i cartelli “Sentiero Azzurro”. Di fronte all’acqua vai a destra fino a via Borzoni, poi subito a sinistra e su per la scalinata selciata.",
   "At the top go left along Via Maffioli to the Oratorio di Santa Elisabetta, with a fountain.": "In cima prendi a sinistra per via Maffioli fino all’Oratorio di Santa Elisabetta, con una fontana.",
   "Behind the oratory go briefly left on Via Nostrani, then right up Via Montorfano on wide, deep steps.": "Dietro l’oratorio vai per un momento a sinistra in via Nostrani, poi a destra su per via Montorfano, lungo larghi e profondi gradini.",
   "The way turns to tarmac between small villas, then to a dirt track, then to a paved mule track between dry-stone walls.": "Si passa su asfalto tra le villette, poi su sterrato, poi su una mulattiera selciata tra muretti a secco.",
@@ -31,6 +31,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Sentiero Azzurro runs along the north side of Montorfano, almost always in sight of the lake, then climbs more steeply to a tarmac road.": "Il Sentiero Azzurro percorre il versante nord del Montorfano, quasi sempre a vista sul lago, poi sale più deciso fino a una strada asfaltata.",
   "Go left uphill past the small cemetery to a car park, then take the track on the right across the meadows to the church of San Giovanni.": "Prendi a sinistra in salita, oltre il piccolo cimitero, fino a un parcheggio, poi segui la sterrata a destra tra i prati fino alla chiesa di San Giovanni.",
   "Climb between the houses of the hamlet and bear left onto the grassy track up to the belvedere over Lake Maggiore. Come back the same way.": "Sali tra le case della frazione e devia a sinistra sulla pista erbosa che sale al belvedere sul Lago Maggiore. Torna per la stessa via.",
-  "Signs for the Sentiero Azzurro": "Cartelli “Sentiero Azzurro”",
   "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains": "Il lungolago di Mergozzo da dove parte la passeggiata, sotto i pendii boscosi delle montagne"
 });

@@ -28,7 +28,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Brandis-Waalweg access": "Accesso al Brandis-Waalweg",
   "Where": "Dove",
   "Just above the Gampen car park (P4), Via Palade, Lana": "Appena sopra il parcheggio Gampen (P4), Via Palade, Lana",
-  "Signs for the Brandis-Waalweg": "Cartelli per il Brandis-Waalweg",
   "Follow the signs for the Brandis-Waalweg towards Niederlana (Lana di Sotto), almost level through orchards, vineyards and chestnut groves.": "Segui i cartelli per il Brandis-Waalweg verso Niederlana (Lana di Sotto), quasi in piano tra frutteti, vigneti e castagneti.",
   "Pass near St Margaret’s church and the parish church of Niederlana; just above the parish church a short steep stretch of about 20 m leads on.": "Passa vicino alla chiesa di Santa Margherita e alla chiesa parrocchiale di Niederlana; appena sopra la parrocchiale si prosegue con un breve tratto ripido di circa 20 m.",
   "The walk ends at the Brandis waterfall.": "La passeggiata termina alla cascata di Brandis.",

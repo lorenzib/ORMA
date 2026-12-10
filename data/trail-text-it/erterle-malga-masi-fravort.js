@@ -29,11 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Above Roncegno Terme in the Valsugana": "Sopra Roncegno Terme in Valsugana",
   "Follow the small paved road that carries on behind the Rifugio Erterle.": "Segui la stradina asfaltata che prosegue alle spalle del Rifugio Erterle.",
-  "Soon take SAT path 372B, an old mule track, through the Cinquevalli mining area.": "Prendi presto il sentiero SAT 372B, una vecchia mulattiera, attraverso la zona mineraria di Cinquevalli.",
+  "Follow the signs for Malga Masi. Soon take SAT path 372B, an old mule track, through the Cinquevalli mining area.": "Segui le indicazioni per Malga Masi. Prendi presto il sentiero SAT 372B, una vecchia mulattiera, attraverso la zona mineraria di Cinquevalli.",
   "Go on up the small valley that climbs to the left, to the wide clearing of Malga Masi (1,712 m).": "Prosegui nella valletta che sale sulla sinistra fino all’ampia radura di Malga Masi (1.712 m).",
   "Carry on along the path, across a forest road, up to the meadows of the Valico della Bassa (1,834 m).": "Continua sul sentiero, oltre una strada forestale, fino ai prati del Valico della Bassa (1.834 m).",
   "Here turn right on SAT path 325 and follow the long south ridge of Monte Fravort as far as La Fontanella (2,018 m).": "Qui prendi a destra il sentiero SAT 325 e segui la lunga dorsale sud del Monte Fravort fino a La Fontanella (2.018 m).",
   "Turn back there, well below the summit, and come back the same way.": "Lì torna indietro, ben sotto la vetta, e rientra per la stessa strada.",
-  "Signs for Malga Masi": "Indicazioni per Malga Masi",
   "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk": "Un palo segnavia SAT 325 accanto al sentiero di ghiaia sulla dorsale del Fravort, sul percorso"
 });

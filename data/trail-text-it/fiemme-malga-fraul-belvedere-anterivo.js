@@ -29,12 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "About 3 km from San Lugano, after the right-hand hairpin": "A circa 3 km da San Lugano, dopo il tornante a destra",
   "Just before the turn-off for Solaiolo": "Subito prima del bivio per Solaiolo",
-  "Start on the left of the road; the level forest road runs first among spruces, then through bright larch woods.": "Parti a sinistra della strada; la stradina forestale pianeggiante corre prima tra gli abeti, poi in un luminoso bosco di larici.",
+  "Follow the signs for “Malga Fraul” on path 13. Start on the left of the road; the level forest road runs first among spruces, then through bright larch woods.": "Segui le indicazioni per «Malga Fraul» sul sentiero 13. Parti a sinistra della strada; la stradina forestale pianeggiante corre prima tra gli abeti, poi in un luminoso bosco di larici.",
   "After about a kilometre pass the huge “Larice di confine”, then reach a wide pasture with a small wooden hut.": "Dopo circa un chilometro passi l’enorme «Larice di confine» e arrivi a un ampio pascolo con una piccola baita in legno.",
   "Keep on path 13 to Malga Fraul (the malga is not a restaurant).": "Continua sul sentiero 13 fino a Malga Fraul (la malga non è un ristorante).",
-  "Behind the malga, ten minutes take you to a spur with a view over the village of Anterivo.": "Dietro la malga, in dieci minuti arrivi a un promontorio con vista sul paese di Anterivo.",
+  "Follow the signs for the viewpoint (waymark 7). Behind the malga, ten minutes take you to a spur with a view over the village of Anterivo.": "Segui le indicazioni per il punto panoramico (segnavia 7). Dietro la malga, in dieci minuti arrivi a un promontorio con vista sul paese di Anterivo.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Signs for “Malga Fraul” on path 13": "Indicazioni per «Malga Fraul» sul sentiero 13",
-  "Signs for the viewpoint (waymark 7)": "Indicazioni per il punto panoramico (segnavia 7)",
   "The forest road through the larch meadows on the way to Malga Fraul": "La strada forestale tra i prati di larici verso Malga Fraul"
 });

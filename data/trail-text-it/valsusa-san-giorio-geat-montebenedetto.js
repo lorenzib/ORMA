@@ -34,8 +34,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "San Giorio di Susa, Val di Susa": "San Giorio di Susa, Val di Susa",
   "From Borgata Adret take path 512 up to the Rifugio GEAT Val Gravio: steeper at first through chestnut woods, then gentler.": "Da borgata Adret prendi il sentiero 512 che sale al Rifugio GEAT Val Gravio: più ripido all’inizio nel castagneto, poi più dolce.",
   "At the refuge take the path across the stream, steep for a few tens of metres, up to path 506.": "Al rifugio prendi il sentiero che attraversa il rio, ripido per qualche decina di metri, fino al sentiero 506.",
-  "Take the well-marked path past Prà du Sap and down to the Certosa.": "Prendi il sentiero ben segnato oltre Prà du Sap e scendi fino alla Certosa.",
+  "Follow the signs for the Certosa di Montebenedetto. Take the well-marked path past Prà du Sap and down to the Certosa.": "Segui le indicazioni per la Certosa di Montebenedetto. Prendi il sentiero ben segnato oltre Prà du Sap e scendi fino alla Certosa.",
   "Go on to the Grange di Montebenedetto and take path 524 back down to Borgata Adret.": "Prosegui per le Grange di Montebenedetto e prendi il sentiero 524 che riporta a borgata Adret.",
-  "Signs for the Certosa di Montebenedetto": "Indicazioni per la Certosa di Montebenedetto",
   "The stone bridge by the Certosa di Montebenedetto": "Il ponte in pietra vicino alla Certosa di Montebenedetto"
 });

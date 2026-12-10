@@ -31,7 +31,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Church of San Carlo Borromeo, Pecol": "Chiesa di San Carlo Borromeo, Pecol",
   "Where": "Dove",
   "Upper Val di Zoldo, where CAI path 556 starts": "Alta Val di Zoldo, dove parte il sentiero CAI 556",
-  "Signs for CAI path 556 and the Rifugio Coldai": "Cartelli del sentiero CAI 556 per il Rifugio Coldai",
   "From the church in Pecol, follow the signs for CAI path 556 up Via Tieda.": "Dalla chiesa di Pecol segui i cartelli del sentiero CAI 556 su per Via Tieda.",
   "After the last houses the path climbs through the woods, over the Ru Grant and the Ru dei Serai, to the open pastures of Roa Bianca.": "Dopo le ultime case il sentiero sale nel bosco, oltre il Ru Grant e il Ru dei Serai, fino ai pascoli aperti di Roa Bianca.",
   "Join the gravel track to the Casera di Pioda, where there is a drinking fountain.": "Prendi la strada sterrata fino alla Casera di Pioda, dove c’è una fontanella.",

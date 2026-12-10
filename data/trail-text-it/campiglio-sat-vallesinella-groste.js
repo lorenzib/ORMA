@@ -32,7 +32,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "End of the road up from Madonna di Campiglio, by the Vallesinella di Sotto information point": "In fondo alla strada da Madonna di Campiglio, accanto al punto informativo di Vallesinella di Sotto",
   "Paid in summer and bookable online; the Vallesinella Express shuttle runs up from Campiglio": "A pagamento d’estate e prenotabile online; la navetta Vallesinella Express sale da Campiglio",
-  "Signs for SAT path 382 and the Rifugio Graffer": "Indicazioni per il sentiero SAT 382 e il Rifugio Graffer",
   "From the Vallesinella car park follow the signs for SAT path 382, the Sentiero della Corna Rossa, up through the woods to the Malga Vallesinella di Sopra.": "Dal parcheggio di Vallesinella segui le indicazioni del sentiero SAT 382, il Sentiero della Corna Rossa, su nel bosco fino alla Malga Vallesinella di Sopra.",
   "The path climbs on through spruce woods, then up the open pastures and ski slopes under the Corna Rossa, with the walls of the Brenta to the right.": "Il sentiero sale ancora nel bosco di abeti e poi sui pascoli aperti e le piste da sci sotto la Corna Rossa, con le pareti del Brenta a destra.",
   "It ends at the Rifugio Graffer (2,261 m) at the Grostè, beside the top station of the cable car.": "Arriva al Rifugio Graffer (2.261 m) al Grostè, accanto alla stazione a monte della funivia.",

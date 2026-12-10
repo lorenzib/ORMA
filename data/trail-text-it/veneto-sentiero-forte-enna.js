@@ -30,11 +30,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "By the church of San Giovanni Battista, above Torrebelvicino": "Accanto alla chiesa di San Giovanni Battista, sopra Torrebelvicino",
   "From the square in Enna, walk up through Contrada Sberze and along Strada degli Sberze.": "Dalla piazza di Enna sali per Contrada Sberze e Strada degli Sberze.",
-  "Take the gravel track past the crosses of Contrada Soglio-Corà, Contrada Garbini and Contrada Cappelletto.": "Prendi la carrareccia oltre le croci di Contrada Soglio-Corà, Contrada Garbini e Contrada Cappelletto.",
+  "Follow the signs for the Sentiero panoramico Val Leogra (paths 31 and 33). Take the gravel track past the crosses of Contrada Soglio-Corà, Contrada Garbini and Contrada Cappelletto.": "Segui le indicazioni per il Sentiero panoramico Val Leogra (sentieri 31 e 33). Prendi la carrareccia oltre le croci di Contrada Soglio-Corà, Contrada Garbini e Contrada Cappelletto.",
   "Follow Strada delle Giare and a short path into the wood, then the track signed 33 and S3 up Monte Enna to Forte Enna.": "Segui Strada delle Giare e un breve sentiero nel bosco, poi la carrareccia segnata 33 e S3 su per il Monte Enna fino al Forte Enna.",
   "Walk back down the same track for about 700 m, past the old barracks and the Forte Enna cave.": "Torna giù per la stessa carrareccia per circa 700 m, oltre le vecchie caserme e la grotta del Forte Enna.",
   "Follow the S. Caterina – M. Enna track down, cross the lane and take the track back to Contrada Maule and the square in Enna.": "Segui la carrareccia S. Caterina – M. Enna in discesa, attraversa la stradina e prendi la carrareccia fino a Contrada Maule e alla piazza di Enna.",
-  "Signs for the Sentiero panoramico Val Leogra (paths 31 and 33)": "Indicazioni per il Sentiero panoramico Val Leogra (sentieri 31 e 33)",
   "Drinking water": "Acqua potabile",
   "The stony track between a meadow and the wood near Enna, on the walk": "La mulattiera sassosa tra il prato e il bosco vicino a Enna, lungo il percorso"
 });

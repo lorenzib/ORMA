@@ -25,8 +25,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "By the marsh, above Cervières": "Accanto alla palude, sopra Cervières",
   "From Le Bourget, take the path along the edge of the marsh towards the hamlet of Les Hugues.": "Da Le Bourget prendi il sentiero lungo il bordo della palude verso la frazione di Les Hugues.",
-  "A few metres before the Rif Tord stream, take the path on the right and follow the pasture track up to the lake.": "Pochi metri prima del ruscello Rif Tord prendi il sentiero a destra e segui la pista di pascolo fino al lago.",
+  "Follow the signs for the Lac des Chiens. A few metres before the Rif Tord stream, take the path on the right and follow the pasture track up to the lake.": "Segui le indicazioni per il Lac des Chiens. Pochi metri prima del ruscello Rif Tord prendi il sentiero a destra e segui la pista di pascolo fino al lago.",
   "Come back the same way to Le Bourget.": "Torna per la stessa via a Le Bourget.",
-  "Signs for the Lac des Chiens": "Indicazioni per il Lac des Chiens",
   "The chapel of Saint-Pierre at Le Bourget, at the start of the walk": "La cappella di Saint-Pierre a Le Bourget, alla partenza del percorso"
 });

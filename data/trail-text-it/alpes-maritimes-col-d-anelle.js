@@ -26,7 +26,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "Reached by road from Saint-Étienne-de-Tinée": "Si raggiunge in auto da Saint-Étienne-de-Tinée",
   "At signpost 68": "Alla palina 68",
-  "GR 5 waymarks": "Segnavia del GR 5",
   "From signpost 68 follow the GR 5 down past the Romanesque church, cross the bridge and carry on along the track on the left to signpost 69.": "Dalla palina 68 segui il GR 5 che scende accanto alla chiesa romanica, attraversa il ponte e prosegui sulla pista di sinistra fino alla palina 69.",
   "Stay on the track towards the Col d’Anelle, which climbs gradually in zigzags, with a view back over the village.": "Resta sulla pista verso il Col d’Anelle, che sale gradualmente a tornanti, con la vista sul villaggio.",
   "Reach the wide Anelle plateau with its larch-wood hay barns, cross it and carry on along the track to the col at signposts 70 and 71.": "Arriva sull’ampio altopiano d’Anelle con i suoi fienili di legno di larice, attraversalo e prosegui sulla pista fino al colle, alle paline 70 e 71.",

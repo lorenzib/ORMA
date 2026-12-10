@@ -67,23 +67,19 @@ Leave `start` out when the label is already a short place name.
 
 ## Signs (only when the directions name them)
 
-Never invent a sign, and never say what one looks like: the facts name signs,
-they don't describe them. A sign appears in one of two places.
+Never invent a sign, and never say what one looks like (no colours, no
+"wooden", no shapes): the facts name signs, they don't describe them.
 
-**`signs`, at the top**, is `{ "kind": "signpost" | "waymark" | "board", "text" }`.
-Add it only when the walk has no `trailNumbers` and the named signs hold
-**from the very start** (a named loop whose boards begin at the car park).
-The text says in words what the thing is: "Signposts for Lac du Crachet",
-"Yellow-and-red painted marks", "Signs for the Heimatweg". It shows as a plain
-chip. Don't set `confirmed`: only a walker's photo or our own check does that.
+Named signs go **in the step's sentence**, where they begin: "Follow the signs
+for Monte Fubia – San Michele. Cross the Via Panoramica…" (owner's option A,
+9 Dec: no chips). A landmark ("keep the lake on your right") is part of the
+sentence too.
 
-**`follow`, on a step**, is for signs that start partway: the step is
-`{ "text": "…", "follow": "Signposts for Monte Fubia – San Michele" }` and
-the page prints "From here, follow …" above that step.
-
-A landmark ("keep the lake on your right", "stay on the dirt road") is not a
-sign: put it in the step's sentence. With no sign named, write none: the page
-says plainly that the signs aren't recorded yet.
+Only a walk **with no written steps** may carry `signs` at the top,
+`{ "kind": "signpost" | "waymark" | "board", "text" }`: it shows as plain words
+after "Look for". Don't set `confirmed`: only a walker's photo or our own
+check does that. With no sign named, write none: the page says plainly that
+the signs aren't recorded yet.
 
 ## Steps (when `stepsNeeded` is true)
 
@@ -111,7 +107,7 @@ is for the summary and rows, not the steps.
 ## Italian
 
 Every sentence you write (summary, row titles and texts, start place, labels
-and lines, sign text, every step and every `follow`) needs its Italian in the batch's `it` map:
+and lines, sign text and every step) needs its Italian in the batch's `it` map:
 `{ "English sentence": "Frase italiana" }`. Use natural Italian, the
 informal "tu", and the same words the site uses: "guinzaglio",
 "museruola", "ombra", "acqua", "rifugio", "ripido". Keep the names of places,

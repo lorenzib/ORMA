@@ -24,8 +24,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "In S-charl, at the start and end.": "A S-charl, alla partenza e all’arrivo.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Walk through the summer village of S-charl, past its fountains and the Chasa Sesvenna guest house.": "Attraversa il villaggio estivo di S-charl, passando dalle sue fontane e dalla pensione Chasa Sesvenna.",
-  "Go up the valley on the alp road, climbing gently through open meadows and stone-pine forest.": "Sali per la valle sulla strada d’alpe, dolcemente tra prati aperti e bosco di pino cembro.",
+  "Follow the signs for Alp Sesvenna. Go up the valley on the alp road, climbing gently through open meadows and stone-pine forest.": "Segui i cartelli per l’Alp Sesvenna. Sali per la valle sulla strada d’alpe, dolcemente tra prati aperti e bosco di pino cembro.",
   "At the alp buildings of Alp Sesvenna, turn round and walk back the same way to S-charl.": "Agli edifici dell’Alp Sesvenna torna indietro per la stessa strada fino a S-charl.",
-  "Signs for Alp Sesvenna": "Cartelli per l’Alp Sesvenna",
   "The alp road from S-charl towards Alp Sesvenna": "La strada dell'alpe da S-charl verso Alp Sesvenna"
 });

@@ -25,10 +25,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The summits beyond it are not part of this walk.": "Le cime oltre il lago non fanno parte di questa passeggiata.",
   "Over half the walk.": "Più di metà della passeggiata.",
   "Cross the little bridge and keep right.": "Attraversa il ponticello e tieni la destra.",
-  "Take the narrow path to a fork, where you keep left.": "Prendi il sentiero stretto fino a un bivio, dove tieni la sinistra.",
+  "Follow the signs for the Soinsee. Take the narrow path to a fork, where you keep left.": "Segui le indicazioni per il Soinsee. Prendi il sentiero stretto fino a un bivio, dove tieni la sinistra.",
   "The path climbs steeply in zigzags to the broad forest road; follow it until the high valley opens with the view of the Ruchenköpfe.": "Il sentiero sale ripido a tornanti fino all’ampia strada forestale; seguila finché l’alta valle si apre con la vista sui Ruchenköpfe.",
   "The marked way passes several alms and crosses the alm meadows on a narrow path, climbing steadily to a rise from which the lake is in sight.": "Il percorso segnato passa diverse malghe e attraversa i prati su un sentiero stretto, salendo con regolarità fino a un dosso da cui si vede il lago.",
   "Go down the path to the Soinsee, then come back the same way.": "Scendi per il sentiero fino al Soinsee, poi torna per la stessa strada.",
-  "Signs for the Soinsee": "Indicazioni per il Soinsee",
   "The Soinsee, the walk’s turning point, looking towards the Hochmiesing": "Il Soinsee, la meta del percorso, guardando verso lo Hochmiesing"
 });

@@ -22,7 +22,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the start and at km 0.1.": "Alla partenza e al km 0,1.",
   "Schlossbar, Mohrenwirt Plattner Stube and more.": "Schlossbar, Mohrenwirt Plattner Stube e altri.",
   "Burgeis tourist office": "Ufficio turistico di Burgeis",
-  "Signs for path 3": "Indicazioni per il sentiero 3",
   "Follow sign 3 up to the small lake above the village, with a view over the whole valley.": "Segui il cartello 3 in salita fino al laghetto sopra il paese, con vista su tutta la valle.",
   "At the lake leave path 3 for path 4 on the far side.": "Al lago lascia il sentiero 3 per il sentiero 4 sul lato opposto.",
   "Path 4 leads back down to the village and the start.": "Il sentiero 4 riporta giù al paese e alla partenza.",

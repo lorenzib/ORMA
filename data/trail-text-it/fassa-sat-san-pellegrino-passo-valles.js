@@ -33,11 +33,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "By the church of Sant’Antonio da Padova": "Vicino alla chiesetta di Sant’Antonio da Padova",
   "Beside the pass road": "Accanto alla strada del passo",
   "From the church at Passo San Pellegrino, walk east for about 130 m beside the pass road.": "Dalla chiesetta di Passo San Pellegrino cammina verso est per circa 130 m accanto alla strada del passo.",
-  "Leave the road onto the pastures, on path and gravel track across the open slopes under Col Margherita.": "Lascia la strada sui pascoli, su sentiero e strada sterrata attraverso i pendii aperti sotto il Col Margherita.",
+  "Follow the signs for SAT path 658 and Passo Valles. Leave the road onto the pastures, on path and gravel track across the open slopes under Col Margherita.": "Segui le indicazioni per il sentiero SAT 658 e Passo Valles. Lascia la strada sui pascoli, su sentiero e strada sterrata attraverso i pendii aperti sotto il Col Margherita.",
   "Pass the small Lago Cavia and carry on along the hillside, with the Pale di San Martino coming into view ahead.": "Passa il piccolo Lago Cavia e prosegui a mezza costa, con le Pale di San Martino che compaiono davanti.",
   "The path ends at Passo Valles (2,032 m), at the Rifugio Capanna Passo Valles by the pass road.": "Il sentiero arriva a Passo Valles (2.032 m), al Rifugio Capanna Passo Valles accanto alla strada del passo.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Signs for SAT path 658 and Passo Valles": "Indicazioni per il sentiero SAT 658 e Passo Valles",
   "Drinking water": "Acqua potabile",
   "The Pale di San Martino from the path, about 1.6 km before Passo Valles": "Le Pale di San Martino dal sentiero, circa 1,6 km prima di Passo Valles"
 });

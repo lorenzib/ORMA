@@ -31,6 +31,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the Heilig-Geist church, follow the signs uphill to the waal path, along the old Grübenmauer walls.": "Alla chiesa di Heilig-Geist segui i cartelli in salita fino al sentiero della roggia, lungo le antiche mura Grübenmauer.",
   "Stay on the wide path to the Pulverturm (powder tower).": "Resta sull’ampio sentiero fino al Pulverturm (torre delle polveri).",
   "At the Pulverturm turn left and walk down the lane through the first houses of the village to the start.": "Al Pulverturm gira a sinistra e scendi per la stradina tra le prime case del paese fino alla partenza.",
-  "Signs for the Sonnenpromenade (Passeggiata al Sole)": "Cartelli per la Sonnenpromenade (Passeggiata al Sole)",
   "The Sonnenpromenade sign in Schlanders": "Il cartello della Sonnenpromenade a Schlanders"
 });

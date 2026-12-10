@@ -29,7 +29,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "On the SS241 between Vigo di Fassa and the Lago di Carezza": "Sulla SS241 tra Vigo di Fassa e il Lago di Carezza",
   "At the pass": "Al passo",
-  "Signs for SAT path 552, the Rifugio Paolina and the Hirzelweg": "Indicazioni per il sentiero SAT 552, il Rifugio Paolina e l’Hirzelweg",
   "From the car park at the Passo Costalunga, walk about 80 m up the short lane where the SAT 552 signs leave the road.": "Dal parcheggio al Passo di Costalunga sali per circa 80 m la breve stradina dove i segnavia SAT 552 lasciano la strada.",
   "Follow SAT path 552 up the meadows and ski slopes below the Roda di Vaèl to the Rifugio Paolina (2,125 m), by the top of the chairlift.": "Segui il sentiero SAT 552 su per i prati e le piste da sci sotto la Roda di Vaèl fino al Rifugio Paolina (2.125 m), accanto all’arrivo della seggiovia.",
   "From the hut follow the Hirzelweg (path 549/552) north along the foot of the Rosengarten walls.": "Dal rifugio segui l’Hirzelweg (sentiero 549/552) verso nord ai piedi delle pareti del Catinaccio.",

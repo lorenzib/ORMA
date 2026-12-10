@@ -21,10 +21,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Malga di San Felice and Rifugio Waldruhe, a few minutes from the lake.": "Malga di San Felice e rifugio Waldruhe, a pochi minuti dal lago.",
   "Walk on along the road from the Plazze di Tret car park, paved at first and gravel after the last houses.": "Prosegui lungo la strada dal parcheggio di Plazze di Tret, prima asfaltata e sterrata dopo le ultime case.",
   "After a few minutes take the waymarked path on the left into the wood. After about 100 m it crosses the gravel road.": "Dopo pochi minuti prendi a sinistra il sentiero segnato che entra nel bosco. Dopo un centinaio di metri attraversa la sterrata.",
-  "The path climbs steadily, with a few slightly steep stretches over stones and roots, and crosses the longer forest road several times.": "Il sentiero sale gradualmente, con alcuni tratti leggermente ripidi su sassi e radici, e attraversa più volte la sterrata più lunga.",
+  "Follow the signs for path 512 to the Lago di Tret. The path climbs steadily, with a few slightly steep stretches over stones and roots, and crosses the longer forest road several times.": "Segui i cartelli del sentiero 512 per il Lago di Tret. Il sentiero sale gradualmente, con alcuni tratti leggermente ripidi su sassi e radici, e attraversa più volte la sterrata più lunga.",
   "The last stretch is a steep pull on the forest road, which then drops gently to the lake.": "L’ultimo tratto sale ripido sulla sterrata, che poi scende dolcemente verso il lago.",
   "Walk round the whole Lago di Tret, starting on the left shore, past meadows, benches and two jetties.": "Fai il giro completo del Lago di Tret partendo dalla sponda sinistra, tra prati, panchine e due pontili.",
   "Come back down the same way.": "Torna giù per la stessa via.",
-  "Signs for path 512 to the Lago di Tret": "i cartelli del sentiero 512 per il Lago di Tret",
   "The Lago di Tret (Felixer Weiher) from its shore path, on the walk": "Il Lago di Tret (Felixer Weiher) dal sentiero lungo la riva, sul percorso"
 });

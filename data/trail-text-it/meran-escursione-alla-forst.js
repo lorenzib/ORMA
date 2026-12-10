@@ -29,11 +29,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "In Algund at the start.": "Ad Algund alla partenza.",
   "Töllerkeller, Gasthof Gstör and more.": "Töllerkeller, Gasthof Gstör e altri.",
   "Walk to the Algund open-air pool, cross the wooden bridge over the Adige to Forst and follow Brauereistraße west to the Alperia power station.": "Cammina fino alla piscina all’aperto di Algund, attraversa il ponte di legno sull’Adige fino a Forst e segui la Brauereistraße verso ovest fino alla centrale Alperia.",
-  "Climb the steps to the old Vinschgau state road, cross it and take the clear path up to the Marlinger Waalweg.": "Sali i gradini fino alla vecchia statale della Val Venosta, attraversala e prendi il sentiero evidente che sale al Marlinger Waalweg.",
+  "Follow the old signs for the Marlinger Waalweg and Marlinger Höhenweg. Climb the steps to the old Vinschgau state road, cross it and take the clear path up to the Marlinger Waalweg.": "Segui i vecchi cartelli per il Marlinger Waalweg e il Marlinger Höhenweg. Sali i gradini fino alla vecchia statale della Val Venosta, attraversala e prendi il sentiero evidente che sale al Marlinger Waalweg.",
   "Follow the Waalweg east to a hiking path that climbs to the Marlinger Höhenweg, and follow it to the Rastbichlhof farm.": "Segui il Waalweg verso est fino a un sentiero escursionistico che sale al Marlinger Höhenweg, e seguilo fino al maso Rastbichlhof.",
   "Take the wide access road east to the former Josefsberg hotel, then go down the tarred road, number 9, to the Waalweg.": "Prendi l’ampia strada d’accesso verso est fino all’ex hotel Josefsberg, poi scendi per la strada asfaltata, numero 9, fino al Waalweg.",
   "Walk west along the Waalweg to the Töll hydroelectric power station, then return to Algund the way you came.": "Cammina verso ovest lungo il Waalweg fino alla centrale idroelettrica della Töll, poi torna ad Algund per la stessa via dell’andata.",
-  "Old signs for the Marlinger Waalweg and Marlinger Höhenweg": "Vecchi cartelli per il Marlinger Waalweg e il Marlinger Höhenweg",
   "Drinking water": "Acqua potabile",
   "The path along the railing above Forst": "Il sentiero lungo la ringhiera sopra Forst"
 });

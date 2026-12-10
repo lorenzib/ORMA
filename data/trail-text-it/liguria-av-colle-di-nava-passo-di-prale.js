@@ -32,7 +32,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Colle di Nava": "Colle di Nava",
   "Where": "Dove",
   "By the Nava forts": "Accanto ai forti di Nava",
-  "Alta Via (AV) waymarks": "Segnavia dell’Alta Via (AV)",
   "Follow the Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the lone San Bernardo chapel in its meadow.": "Segui i segnavia dell’Alta Via (AV) dal Colle di Nava su per le stradine fino al Colle di San Bernardo d’Armo e alla solitaria cappella di San Bernardo, nel suo prato.",
   "Carry on along dirt roads through small woods and pasture to the Bocchino di Semola.": "Prosegui su strade sterrate tra boschetti e pascoli fino al Bocchino di Semola.",
   "Go round the south-east side of Bric Castagnino to the Passo di Prale, with views towards the sea and the peaks of the upper Val Tanaro.": "Aggira il versante sud-est del Bric Castagnino fino al Passo di Prale, con vista verso il mare e le vette dell’alta Val Tanaro.",

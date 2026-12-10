@@ -32,9 +32,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the valley entrance above Meransen; follow the Altfasstal signs through the village": "All’ingresso della valle sopra Maranza; in paese segui le indicazioni per la Val di Altafossa",
   "Paid": "A pagamento",
   "Follow the prepared, almost level winter path through the snowy forest towards the Großberghütte.": "Segui il sentiero invernale preparato e quasi pianeggiante nel bosco innevato in direzione della Malga Großberg.",
-  "Out of the wood the sunny Altfass valley opens up: path 15 follows a small stream up the valley to the Wieserhütte at 1,850 m, at its head.": "Usciti dal bosco si apre la soleggiata Valle Altafossa: il sentiero 15 segue un piccolo torrente su per la valle fino al Rifugio Wieser a 1.850 m, in fondo alla valle.",
+  "Follow the signs for path 15. Out of the wood the sunny Altfass valley opens up: path 15 follows a small stream up the valley to the Wieserhütte at 1,850 m, at its head.": "Segui le indicazioni per il sentiero 15. Usciti dal bosco si apre la soleggiata Valle Altafossa: il sentiero 15 segue un piccolo torrente su per la valle fino al Rifugio Wieser a 1.850 m, in fondo alla valle.",
   "Come back the same way to the car park.": "Torna per la stessa via fino al parcheggio.",
-  "Signs for path 15": "Indicazioni per il sentiero 15",
   "Drinking water": "Acqua potabile",
   "The forest track at the start of the walk into the Altfass valley, in summer": "La strada forestale all’inizio del percorso verso la Valle Altafossa, d’estate"
 });

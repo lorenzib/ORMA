@@ -27,13 +27,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Above Trento, via Povo and the Passo del Cimirlo": "Sopra Trento, passando per Povo e il Passo del Cimirlo",
   "Climb the dirt road that passes left of the Rifugio Maranza and runs along it, round a hairpin bend to the left.": "Sali per la strada sterrata che passa a sinistra del Rifugio Maranza e lo costeggia, oltre un tornante a sinistra.",
-  "A few dozen metres on, take the path on the right. It climbs steeply through the wood past the turn-off for the Maranza battery.": "Poche decine di metri oltre prendi il sentiero a destra. Sale ripido nel bosco oltre il bivio per la Batteria Maranza.",
+  "Follow the signs for path 412. A few dozen metres on, take the path on the right. It climbs steeply through the wood past the turn-off for the Maranza battery.": "Segui le indicazioni per il sentiero 412. Poche decine di metri oltre prendi il sentiero a destra. Sale ripido nel bosco oltre il bivio per la Batteria Maranza.",
   "Go straight on uphill onto a better dirt lane to just past a calchera, an old lime kiln. Turn right there onto another lane in the wood.": "Prosegui diritto in salita su una stradina sterrata più bella fino a poco dopo una calchera, un’antica fornace da calce. Lì gira a destra su un’altra stradina nel bosco.",
   "At a bench and table, turn right again onto the path. It crosses the slope, then turns north-east at a hairpin up an open stretch, the hottest of the walk.": "A una panca con tavolo gira di nuovo a destra sul sentiero. Attraversa il versante, poi con un tornante piega a nord-est su un tratto aperto, il più caldo del percorso.",
   "Back in the wood, hairpins gain height. At 1,580 m, at the junction with path 411, turn right.": "Rientrato nel bosco, una serie di tornanti guadagna quota. A quota 1.580 m, al bivio con il sentiero 411, gira a destra.",
   "Climb past the junction with path 438 to the Bivacco Bailoni (1,650 m), then take the path from its north side to the top of Cima Marzola Sud.": "Sali oltre il bivio con il sentiero 438 fino al Bivacco Bailoni (1.650 m), poi prendi il sentiero dal suo lato nord fino in vetta alla Cima Marzola Sud.",
   "From the cross, follow path 412 along the ridge over the Sella della Marzola, with some ups and downs, to La Marzola.": "Dalla croce segui il sentiero 412 lungo il crinale per la Sella della Marzola, con alcuni saliscendi, fino alla Marzola.",
   "Come down the same way.": "Scendi per la stessa strada.",
-  "Signs for path 412": "Indicazioni per il sentiero 412",
   "The Rifugio Maranza and its sign at the start of the walk": "Il Rifugio Maranza e il suo cartello alla partenza del percorso"
 });

@@ -25,9 +25,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Beside the N94 opposite the hamlet, between Briançon and Montgenèvre": "Lungo la N94 di fronte alla frazione, tra Briançon e Montgenèvre",
   "From the car park take the little path into the forest by the old snack bar, along the Vallon stream for about 250 m, to a wide forest track.": "Dal parcheggio prendi il sentierino che entra nel bosco accanto al vecchio chiosco, lungo il ruscello del Vallon per circa 250 m, fino a un’ampia pista forestale.",
-  "Turn right on the track towards Le Fontenil and follow it for about 3 km through the Bois de l’Infernet, past the Batterie de la Lame, to the Fort Dauphin.": "Gira a destra sulla pista verso Le Fontenil e seguila per circa 3 km nel Bois de l’Infernet, oltre la Batterie de la Lame, fino al Fort Dauphin.",
+  "Follow the GR5 waymarks and signs for the Fort des Têtes. Turn right on the track towards Le Fontenil and follow it for about 3 km through the Bois de l’Infernet, past the Batterie de la Lame, to the Fort Dauphin.": "Segui i segnavia del GR5 e cartelli per il Fort des Têtes. Gira a destra sulla pista verso Le Fontenil e seguila per circa 3 km nel Bois de l’Infernet, oltre la Batterie de la Lame, fino al Fort Dauphin.",
   "Keep on the track past the shooting range to the Fort des Trois Têtes above Briançon.": "Prosegui sulla pista oltre il poligono di tiro fino al Fort des Trois Têtes sopra Briançon.",
   "Come back the same way to La Vachette.": "Torna per la stessa via a La Vachette.",
-  "GR5 waymarks and signs for the Fort des Têtes": "Segnavia del GR5 e cartelli per il Fort des Têtes",
   "The walls of the Fort Dauphin above Briançon, on the walk": "Le mura del Fort Dauphin sopra Briançon, lungo il percorso"
 });

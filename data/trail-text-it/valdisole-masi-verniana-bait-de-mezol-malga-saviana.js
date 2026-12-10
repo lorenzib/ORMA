@@ -31,12 +31,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Where": "Dove",
   "Beside the SS42, below Passo del Tonale": "Accanto alla SS42, sotto il Passo del Tonale",
   "Follow SAT path 137 from Forte Strino towards Malga Strino.": "Da Forte Strino segui il sentiero SAT 137 in direzione Malga Strino.",
-  "Near the bridge over the Rio Strino, turn right onto the forest road and climb to the Bait de Mezòl (1,880 m), a hut used by shepherds and hunters.": "Vicino al ponte sul Rio Strino svolta a destra sulla strada forestale e sali fino al Bait de Mezòl (1.880 m), un riparo usato da pastori e cacciatori.",
+  "Follow the signs for “Masi di Strino” and “Bait de Mezòl”. Near the bridge over the Rio Strino, turn right onto the forest road and climb to the Bait de Mezòl (1,880 m), a hut used by shepherds and hunters.": "Segui le indicazioni “Masi di Strino” e “Bait de Mezòl”. Vicino al ponte sul Rio Strino svolta a destra sulla strada forestale e sali fino al Bait de Mezòl (1.880 m), un riparo usato da pastori e cacciatori.",
   "Carry on along the forest road through thick forest, then on a path, to Malga Verniana (1,838 m).": "Prosegui sulla strada forestale in un fitto bosco, poi su sentiero, fino a Malga Verniana (1.838 m).",
   "From the malga follow a path and then a forest road to Malga Saviana (1,917 m).": "Dalla malga segui un sentiero e poi una strada forestale fino a Malga Saviana (1.917 m).",
   "There take SAT path 126/B down.": "Da qui scendi sul sentiero SAT 126/B.",
   "Just above the SS42, turn onto the forest road that climbs gently back to Forte Strino.": "Poco sopra la SS42 prendi la strada forestale che in leggera salita riporta a Forte Strino.",
-  "Signs for “Masi di Strino” and “Bait de Mezòl”": "Indicazioni “Masi di Strino” e “Bait de Mezòl”",
   "Drinking water": "Acqua potabile",
   "Bait del Vedeler, a hut beside the route": "Bait del Vedeler, una baita lungo il percorso"
 });

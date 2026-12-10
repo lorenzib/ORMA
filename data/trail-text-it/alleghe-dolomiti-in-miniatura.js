@@ -36,7 +36,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "By the church": "Vicino alla chiesa",
   "Go through the underpass between the houses of Celat and climb, fairly steeply at first, to the fork for Pianezze, where the loop begins.": "Passa nel sottopassaggio tra le case di Celat e sali, in modo abbastanza ripido all’inizio, fino al bivio per Pianezze, dove inizia l’anello.",
   "Go down towards Pianezze.": "Scendi verso Pianezze.",
-  "Climb to the Forcella San Tomaso, the highest point, past the sculptures of the Dolomite groups.": "Sali fino alla Forcella San Tomaso, il punto più alto, accanto alle sculture dei gruppi dolomitici.",
-  "From the forcella come back to the fork and down the same way to Celat.": "Dalla forcella torna al bivio e scendi per la stessa via fino a Celat.",
-  "Signs for the Forcella San Tomaso": "Indicazioni per la Forcella San Tomaso"
+  "Follow the signs for the Forcella San Tomaso. Climb to the Forcella San Tomaso, the highest point, past the sculptures of the Dolomite groups.": "Segui le indicazioni per la Forcella San Tomaso. Sali fino alla Forcella San Tomaso, il punto più alto, accanto alle sculture dei gruppi dolomitici.",
+  "From the forcella come back to the fork and down the same way to Celat.": "Dalla forcella torna al bivio e scendi per la stessa via fino a Celat."
 });

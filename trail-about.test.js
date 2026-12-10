@@ -32,7 +32,7 @@ describe('data/trail-about.json', () => {
       if(entry.summary) expect(trail.about.summary).toBe(entry.summary);
       if(entry.start) expect(trail.startDetails.place).toBe(entry.start.place);
       if(entry.signs) expect(trail.signs).toEqual(entry.signs);
-      if(entry.steps) expect(trail.walkSteps).toEqual(entry.steps.map(step => (typeof step === 'string' ? { text:step } : step)));
+      if(entry.steps) expect(trail.walkSteps).toEqual(entry.steps.map(step => ({ text:step })));
     }
   });
 
@@ -86,13 +86,16 @@ describe('the trail page draws the two cards', () => {
     expect(blueprint).toContain("tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')");
   });
 
-  test('signs are words in a plain chip until confirmed, and steps say where signs begin', () => {
+  test('signs are plain words until confirmed, and steps name signs in their sentence', () => {
     expect(blueprint).toContain("const style = t.signs.confirmed ? esc(t.signs.kind) : 'plain';");
-    expect(blueprint).toContain("tx('From here, follow')");
-    expect(html).toContain('.tp-sign--plain{');
+    expect(blueprint).not.toContain('From here, follow');
+    expect(html).toContain('.tp-sign--plain{color:#2E4034;font-size:15px;}');
     const { validate } = require('./scripts/trail-about');
     expect(validate({ trails:{ x:{ signs:{ kind:'landmark', text:'Keep the lake on your right' } } } })).toHaveLength(1);
-    expect(validate({ trails:{ x:{ steps:[{ text:'Cross the road.', follow:'Signposts for Faigo' }] } } })).toEqual([]);
+    expect(validate({ trails:{ x:{ steps:[{ text:'Cross the road.', follow:'Signposts for Faigo' }] } } })).toHaveLength(1);
+    expect(validate({ trails:{ x:{ steps:['Follow the signs for Faigo. Cross the road.'] } } })).toEqual([]);
+    // A walk with written steps says its signs in them, not in a chip on top.
+    expect(Object.entries(data.trails).filter(([, entry]) => entry.signs && entry.steps).map(([id]) => id)).toEqual([]);
     expect(validate({ trails:{ x:{ steps:['x'.repeat(261)] } } })[0]).toMatch(/over 260/);
     // Nothing is confirmed by a photo yet: no yellow board on any walk.
     expect(Object.values(data.trails).filter(entry => entry.signs && entry.signs.confirmed)).toEqual([]);

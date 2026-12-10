@@ -24,8 +24,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Stony mule track in places: watch your dog’s paws.": "Mulattiera sassosa in alcuni punti: attenzione alle zampe del cane.",
   "About a tenth of the walk; storms build fast on summer afternoons.": "Circa un decimo della passeggiata; nei pomeriggi d’estate i temporali arrivano in fretta.",
   "At the end of the walk, with food and drink.": "In fondo alla passeggiata, con cibo e bevande.",
-  "Signs for path 323": "Cartelli per il sentiero 323",
-  "From Chiareggio follow path 323 a few tens of metres down to the Mallero torrent and cross it on a wooden footbridge.": "Da Chiareggio segui il sentiero 323 e scendi di qualche decina di metri fino al torrente Mallero, poi attraversalo su una passerella di legno.",
+  "Follow the signs for path 323. From Chiareggio follow path 323 a few tens of metres down to the Mallero torrent and cross it on a wooden footbridge.": "Segui i cartelli per il sentiero 323. Da Chiareggio segui il sentiero 323 e scendi di qualche decina di metri fino al torrente Mallero, poi attraversalo su una passerella di legno.",
   "Climb gently on the wide mule track through the larches to the open plateau at about 1,960 m.": "Sali dolcemente sull’ampia mulattiera tra i larici fino al pianoro aperto a circa 1.960 m.",
   "The Rifugio Porro and then the Rifugio Ventina stand there one after the other. Come back the same way.": "Lì si trovano, uno dopo l’altro, il Rifugio Porro e il Rifugio Ventina. Torna per la stessa via.",
   "The meadow at the Porro and Ventina huts below Monte Disgrazia": "Il prato presso i rifugi Porro e Ventina sotto il Monte Disgrazia"

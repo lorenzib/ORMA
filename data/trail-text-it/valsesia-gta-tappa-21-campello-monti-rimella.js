@@ -26,7 +26,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "620 m up and 750 m down over 1,924 m: check the weather.": "620 m di salita e 750 m di discesa oltre i 1.924 m: controlla il meteo.",
   "None mapped on the way: bring water for your dog.": "Nessuna fonte segnata sul percorso: porta acqua per il cane.",
   "At the Alpe Pianello, just below the pass.": "All’Alpe Pianello, poco sotto il passo.",
-  "GTA signs for Rimella": "Indicazioni GTA per Rimella",
   "Leave the village heading west on the paved mule track; keep to the GTA signs all the way over the Bocchetta, and ignore the path to Monte Capio.": "Esci dal paese verso ovest sulla mulattiera lastricata; segui le indicazioni GTA fino oltre la Bocchetta e ignora il sentiero per il Monte Capio.",
   "Within half a kilometre pass the branch of path Z99 and cross the stream on a small bridge (path Z17 for the Capezzone leaves just before it).": "Entro mezzo chilometro supera la diramazione del sentiero Z99 e attraversa il torrente su un ponticello (il sentiero Z17 per il Capezzone si stacca poco prima).",
   "Climb through meadows to the Alpe del Vecchio; leave path Z15A for the Alpe Penninetto on the left and climb the stony hairpins to the Alpe Scarpia.": "Sali tra i prati fino all’Alpe del Vecchio; lascia a sinistra il sentiero Z15A per l’Alpe Penninetto e sali i tornanti sassosi fino all’Alpe Scarpia.",

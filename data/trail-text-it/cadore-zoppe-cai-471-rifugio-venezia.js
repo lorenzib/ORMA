@@ -33,7 +33,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Parking": "Parcheggio",
   "Top of Zoppè di Cadore, by road from Forno di Zoldo or Vodo di Cadore": "In cima a Zoppè di Cadore, su strada da Forno di Zoldo o da Vodo di Cadore",
   "With care at the end of the road": "Con attenzione in fondo alla strada",
-  "Signs for CAI path 471 and the Rifugio Venezia": "Indicazioni per il sentiero CAI 471 e il Rifugio Venezia",
   "From Sagui follow the signs for CAI path 471. It starts as a forest track beside the Ru di Giaz stream and climbs through larch and spruce woods.": "Da Sagui segui le indicazioni del sentiero CAI 471. Parte come strada forestale accanto al Ru di Giaz e sale tra boschi di larici e abeti.",
   "Higher up it becomes a mountain path across the meadows of Ciampe de Rutorto, climbing to the Passo di Rutorto (about 1,930 m) under the south face of the Pelmo.": "Più in alto diventa un sentiero di montagna che attraversa i prati di Ciampe de Rutorto e sale al Passo di Rutorto (circa 1.930 m), sotto la parete sud del Pelmo.",
   "A few minutes on, past a memorial to John Ball, you reach the Rifugio Venezia – Alba Maria De Luca.": "Pochi minuti dopo, oltre un cippo in ricordo di John Ball, arrivi al Rifugio Venezia – Alba Maria De Luca.",

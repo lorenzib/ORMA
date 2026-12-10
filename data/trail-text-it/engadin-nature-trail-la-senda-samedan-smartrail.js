@@ -26,7 +26,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Closed 15 May–30 September: keep to the path.": "Chiusi dal 15 maggio al 30 settembre: resta sul sentiero.",
   "Just before the end.": "Poco prima dell’arrivo.",
   "About 40% of the walk.": "Circa il 40% della passeggiata.",
-  "Signs for the La Senda nature trail": "Cartelli del sentiero natura La Senda",
   "Follow the La Senda signs up the Muntarütsch track and on the forest path that climbs the slope above the village, past the trail’s 30 stations.": "Segui i cartelli La Senda su per la sterrata del Muntarütsch e sul sentiero nel bosco che sale il pendio sopra il paese, oltre le 30 stazioni del sentiero.",
   "Go on along the slope towards Cristolais and down the track to the road by the San Peter church.": "Prosegui lungo il pendio verso Cristolais e scendi per la sterrata fino alla strada vicino alla chiesa di San Peter.",
   "Walk back through the upper village by Quadrellas to the Muntarütsch car park.": "Torna attraverso la parte alta del paese per Quadrellas fino al parcheggio Muntarütsch.",

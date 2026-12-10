@@ -26,12 +26,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Santa Maria del Giogo": "Santa Maria del Giogo",
   "Where": "Dove",
   "Above Sulzano, by the bar-trattoria car park": "Sopra Sulzano, vicino al parcheggio del bar-trattoria",
-  "Signs for the 3V path": "Indicazioni del sentiero 3V",
   "Follow the signs for the 3V path (CAI 393) for a few minutes to the sanctuary of Santa Maria del Giogo.": "Segui le indicazioni del sentiero 3V (CAI 393) che in pochi minuti portano al santuario di Santa Maria del Giogo.",
   "Past the church the path drops a little and runs straight on above the Val Trompia to I Colmi, a viewpoint over Monte Isola and the Val Camonica.": "Oltre la chiesa il sentiero scende un poco e prosegue dritto sopra la Val Trompia fino ai Colmi, un belvedere su Monte Isola e la Valle Camonica.",
   "Carry on to the road by the closed Trattoria I Colmi and cross it.": "Prosegui fino alla strada vicino alla Trattoria I Colmi, chiusa, e attraversala.",
-  "Go into the woods, past a clearing with a small pond, then left up to the summit with the CAI Iseo cross.": "Entra nel bosco, oltre uno spiazzo con una piccola pozza, poi a sinistra fino alla cima con la croce del CAI di Iseo.",
+  "Follow the signs for Punta dell’Orto. Go into the woods, past a clearing with a small pond, then left up to the summit with the CAI Iseo cross.": "Segui le indicazioni per Punta dell’Orto. Entra nel bosco, oltre uno spiazzo con una piccola pozza, poi a sinistra fino alla cima con la croce del CAI di Iseo.",
   "Come back the same way.": "Torna per la stessa via.",
-  "Signs for Punta dell’Orto": "Indicazioni per Punta dell’Orto",
   "Monte Isola and Lake Iseo from the meadows at I Colmi, on the walk": "Monte Isola e il Lago d’Iseo dai prati dei Colmi, lungo il percorso"
 });

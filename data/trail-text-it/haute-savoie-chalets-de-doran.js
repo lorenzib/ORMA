@@ -32,7 +32,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Note": "Nota",
   "On the Route d’Outredière above Sallanches": "Sulla Route d’Outredière sopra Sallanches",
   "Check the “ouvert / fermé” sign for the Dière footbridge": "Controlla il cartello «ouvert / fermé» per la passerella della Dière",
-  "Waymarks for Doran": "Segnavia per Doran",
   "Follow the waymarks towards Doran by the Sentier du Gypaète; at the first junction turn right towards the village of Outredière.": "Segui i segnavia verso Doran per il Sentier du Gypaète; al primo bivio gira a destra verso il villaggio di Outredière.",
   "Keep left, still towards Doran, up a good climb on the forest track with views of the Arve valley and the Mont Blanc massif behind.": "Tieni la sinistra, sempre verso Doran, su per una bella salita sulla pista forestale con vista sulla valle dell’Arve e sul massiccio del Monte Bianco alle spalle.",
   "Near the chalets of the Prés d’Outredière turn left along the edge of the field; a short traverse brings you to the footbridge over the Dière torrent.": "Vicino agli chalet dei Prés d’Outredière gira a sinistra lungo il bordo del prato; un breve traverso ti porta alla passerella sul torrente Dière.",

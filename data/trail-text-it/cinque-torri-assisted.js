@@ -25,7 +25,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Take the 5 Torri chairlift to Rifugio Scoiattoli.": "Prendi la seggiovia 5 Torri fino al Rifugio Scoiattoli.",
   "From Rifugio Scoiattoli, follow the signs through the Cinque Torri open-air museum.": "Dal Rifugio Scoiattoli segui le indicazioni attraverso il museo all’aperto delle Cinque Torri.",
   "At the east side of the towers, leave the museum route and continue to Rifugio Cinque Torri.": "Sul lato est delle torri lascia il percorso del museo e prosegui fino al Rifugio Cinque Torri.",
-  "From the refuge, take the cart track down; where it enters the forest, stay on the path.": "Dal rifugio prendi la strada carrabile in discesa; dove entra nel bosco, resta sul sentiero.",
-  "Pass Lago di Bai de Dones and continue on the same path for about five minutes to Baita Bai de Dones.": "Supera il Lago di Bai de Dones e continua sullo stesso sentiero per circa cinque minuti fino alla Baita Bai de Dones.",
-  "Signs for Lago di Bai de Dones and Baita Bai de Dones": "Indicazioni per Lago di Bai de Dones e Baita Bai de Dones"
+  "Follow the signs for Lago di Bai de Dones and Baita Bai de Dones. From the refuge, take the cart track down; where it enters the forest, stay on the path.": "Segui le indicazioni per Lago di Bai de Dones e Baita Bai de Dones. Dal rifugio prendi la strada carrabile in discesa; dove entra nel bosco, resta sul sentiero.",
+  "Pass Lago di Bai de Dones and continue on the same path for about five minutes to Baita Bai de Dones.": "Supera il Lago di Bai de Dones e continua sullo stesso sentiero per circa cinque minuti fino alla Baita Bai de Dones."
 });

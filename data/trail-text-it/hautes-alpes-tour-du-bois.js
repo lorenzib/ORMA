@@ -29,14 +29,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "In Rambaud, about halfway round.": "A Rambaud, circa a metà giro.",
   "Avoid hot summer afternoons and carry water.": "Evita i pomeriggi caldi d’estate e porta acqua.",
   "From the car park go to the Rue de la Mairie behind the information boards and walk 150 m up the road to the left to the start.": "Dal parcheggio raggiungi la Rue de la Mairie dietro i pannelli informativi e sali a sinistra lungo la strada per 150 m fino alla partenza.",
-  "Head due south on the farm track up through the fields; where it meets a track, follow it to the right.": "Vai verso sud sulla sterrata agricola che sale tra i campi; dove incontra una pista, seguila a destra.",
+  "Follow the signs for Notre-Dame-du-Laus. Head due south on the farm track up through the fields; where it meets a track, follow it to the right.": "Segui le indicazioni per Notre-Dame-du-Laus. Vai verso sud sulla sterrata agricola che sale tra i campi; dove incontra una pista, seguila a destra.",
   "At the tarmac road go straight on towards the Puy Maurel telecom tower, as far as L’Hermitage.": "Sulla strada asfaltata vai dritto verso il ripetitore del Puy Maurel, fino a L’Hermitage.",
   "Carry on towards Rambaud on the same road and after 500 m leave it for a track down into the forest (the GR 653D, a Way of St James).": "Prosegui verso Rambaud sulla stessa strada e dopo 500 m lasciala per una pista che scende nel bosco (il GR 653D, un Cammino di Santiago).",
   "Walk through Rambaud: at the crossroads go past the fountain, turn right towards Les Gays and climb to the bell tower and its orientation table.": "Attraversa Rambaud: all’incrocio passa la fontana, gira a destra verso Les Gays e sali al campanile e alla sua tavola di orientamento.",
   "Carry on along the ridge and take the path down through the black marls: short, steep and slippery.": "Prosegui lungo il crinale e prendi il sentiero che scende tra le marne nere: breve, ripido e scivoloso.",
   "At the foot of the marl slope take the track to the left, north. At the hamlet of Les Gays turn right towards La Bâtie-Vieille, through the Bois des Seigneurs.": "Ai piedi del pendio di marna prendi la pista a sinistra, verso nord. Alla frazione di Les Gays gira a destra verso La Bâtie-Vieille, attraverso il Bois des Seigneurs.",
   "Walk through the first houses of La Bâtie-Vieille to the main road and straight on along it back to the car park.": "Attraversa le prime case di La Bâtie-Vieille fino alla strada principale e seguila dritto fino al parcheggio.",
-  "Signs for Notre-Dame-du-Laus": "Indicazioni per Notre-Dame-du-Laus",
   "Drinking water mapped in Rambaud village": "Acqua potabile segnata nel paese di Rambaud",
   "Rambaud and its bell tower, on the loop": "Rambaud e il suo campanile, lungo l’anello"
 });

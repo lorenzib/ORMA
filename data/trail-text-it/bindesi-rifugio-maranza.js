@@ -23,7 +23,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Rifugio Bindesi – Pino Prati": "Rifugio Bindesi – Pino Prati",
   "Where": "Dove",
   "On the Strada dei Bindesi above Villazzano, Trento": "Sulla strada dei Bindesi sopra Villazzano, Trento",
-  "Signs for SAT path 412": "Indicazioni per il sentiero SAT 412",
   "Follow the signs for SAT path 412 from the Rifugio Bindesi towards the Rifugio Maranza. After a level first stretch, pass through the park of the Pian dei Bindesi.": "Dal Rifugio Bindesi segui le indicazioni del sentiero SAT 412 per il Rifugio Maranza. Dopo un primo tratto pianeggiante attraversa il parco del Pian dei Bindesi.",
   "Carry on up the mule track marked 412, which has some quite steep stretches.": "Prosegui sulla mulattiera segnata 412, che ha alcuni tratti abbastanza ripidi.",
   "At the Sass del Carpen fork (820 m) go straight on uphill, still on path 412.": "Al bivio del Sass del Carpen (820 m) vai dritto in salita, sempre sul sentiero 412.",
