@@ -467,6 +467,18 @@
         }
       }
     },
+    "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
+      "highPoint": 1081,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1081
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -847,6 +859,20 @@
         "highPoint": 1095
       }
     },
+    "bedollo-sat-e443b-malga-stramaiolo-bassa": {
+      "highPoint": 1689,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1689
+      }
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "highPoint": 748,
       "recommended": {
@@ -1021,6 +1047,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1453
+      }
+    },
+    "borgo-valsugana-sat-e208a-baite-lanzola": {
+      "highPoint": 1369,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1369
+      }
+    },
+    "borgo-valsugana-sat-e210-eremo-di-san-lorenzo-al-monte": {
+      "highPoint": 1172,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1172
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -1275,6 +1325,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1943
+      }
+    },
+    "caldonazzo-sat-e220-monte-cimone": {
+      "highPoint": 1512,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1512
       }
     },
     "campiglio-bissina-passo-campo": {
@@ -1552,6 +1614,50 @@
         ],
         "likelihood": "occasional",
         "highPoint": 506
+      }
+    },
+    "capriana-sat-e482-malga-monte-corno": {
+      "highPoint": 1715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1715
+      }
+    },
+    "capriana-sat-e483-monte-corno": {
+      "highPoint": 1762,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1762
+      }
+    },
+    "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
+      "highPoint": 2150,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2150
       }
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
@@ -1928,6 +2034,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "civezzano-sat-e471-montepiano": {
+      "highPoint": 940,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 940
       }
     },
     "como-intelvi-rifugio-prabello": {
@@ -3158,6 +3276,18 @@
       "winterOnly": {
         "decided": "2026-12-04",
         "why": "Fails the summer roads check: the whole line is on the unclassified road to Fuciade and its spur to the Rifugio Flora Alpina (OSM, 4 Dec 2026), lanes 100% of the walk against the half allowed; in winter it is the prepared winter path."
+      }
+    },
+    "fiave-sat-o406-rifugio-monte-san-pietro": {
+      "highPoint": 969,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 969
       }
     },
     "fiemme-cascata-di-cavalese-salanzada": {
@@ -4448,6 +4578,18 @@
         "highPoint": 706
       }
     },
+    "imer-sat-e346-chiesa-di-san-gottardo": {
+      "highPoint": 999,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 999
+      }
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "highPoint": 1606,
       "snow": {
@@ -5357,6 +5499,18 @@
         "highPoint": 495
       }
     },
+    "levico-terme-sat-e235-busa-delle-scandole": {
+      "highPoint": 1457,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1457
+      }
+    },
     "lienz-ederplan-runde-stronach": {
       "highPoint": 2039,
       "recommended": {
@@ -5575,6 +5729,34 @@
         ],
         "likelihood": "occasional",
         "highPoint": 213
+      }
+    },
+    "lona-lases-sat-e470-ponte-dei-vasoni": {
+      "highPoint": 2042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2042
+      }
+    },
+    "lona-lases-sat-e474a-pian-del-gacc": {
+      "highPoint": 1012,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1012
       }
     },
     "luesen-panoramaweg": {
@@ -6085,6 +6267,18 @@
         }
       }
     },
+    "mezzano-sat-e358b-capitello-di-sant-antonio": {
+      "highPoint": 1521,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1521
+      }
+    },
     "mezzolombardo-giro-dei-ponti": {
       "highPoint": 223,
       "snow": {
@@ -6095,6 +6289,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 223
+      }
+    },
+    "mezzolombardo-sat-o602c-al-monte-val-del-ri": {
+      "highPoint": 731,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 731
       }
     },
     "mezzolombardo-val-del-ri": {
@@ -8926,6 +9132,21 @@
         }
       ]
     },
+    "ossana-sat-o204-lago-di-barco": {
+      "highPoint": 1912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1912
+      }
+    },
     "osttirol-berghaus-aussergschloess": {
       "highPoint": 1727,
       "recommended": {
@@ -9315,6 +9536,20 @@
         "highPoint": 1978
       }
     },
+    "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi": {
+      "highPoint": 1673,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1673
+      }
+    },
     "palu-del-fersina-rifugio-sette-selle": {
       "highPoint": 1993,
       "snow": {
@@ -9457,6 +9692,90 @@
         "highPoint": 1203
       }
     },
+    "pieve-tesino-sat-e330-monte-lefre": {
+      "highPoint": 1407,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1407
+      }
+    },
+    "pieve-tesino-sat-e365-malga-ravetta-di-sotto": {
+      "highPoint": 1837,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1837
+      }
+    },
+    "pieve-tesino-sat-e367-malga-val-del-lago": {
+      "highPoint": 1828,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1828
+      }
+    },
+    "pieve-tesino-sat-e397b-pra-castellana": {
+      "highPoint": 1207,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1207
+      }
+    },
+    "pinzolo-sat-o277-lago-ritort": {
+      "highPoint": 2060,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2060
+      }
+    },
+    "pinzolo-sat-o355-malga-scale-ruderi": {
+      "highPoint": 1668,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1668
+      }
+    },
     "plazze-di-tret-giro-del-lago": {
       "highPoint": 1623,
       "snow": {
@@ -9533,6 +9852,18 @@
           "url": "https://www.dreizinnen.com/de/activity/sommerwanderung-parkplatz-pl-tzwiese-strudelkopf_50065",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "predaia-sat-o533-sella-di-favogna": {
+      "highPoint": 1583,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1583
       }
     },
     "pregasina-punta-larici": {
@@ -9837,6 +10168,33 @@
         ],
         "likelihood": "likely",
         "highPoint": 1666
+      }
+    },
+    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
+      "highPoint": 1964,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1964
+      }
+    },
+    "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
+      "highPoint": 1301,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1301
       }
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
@@ -10804,6 +11162,18 @@
         }
       }
     },
+    "sover-sat-e469-baita-monte-pat": {
+      "highPoint": 1500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1500
+      }
+    },
     "spitzingsee-barrierefreier-wanderweg": {
       "highPoint": 1128,
       "recommended": {
@@ -10862,6 +11232,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 654
+      }
+    },
+    "storo-sat-o259b-passo-delle-cornelle": {
+      "highPoint": 2008,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2008
       }
     },
     "surselva-brigels-la-cuorta": {
@@ -11017,6 +11403,21 @@
         }
       }
     },
+    "telve-sat-e310a-malga-cadinello-alta": {
+      "highPoint": 1958,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1958
+      }
+    },
     "tenna-anello-del-colle": {
       "highPoint": 596,
       "snow": {
@@ -11053,6 +11454,18 @@
         "highPoint": 1488
       }
     },
+    "terre-d-adige-sat-o681-molinel": {
+      "highPoint": 838,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 838
+      }
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -11075,6 +11488,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 643
+      }
+    },
+    "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
+      "highPoint": 2185,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2185
       }
     },
     "trambileno-eremo-lago-san-colombano": {
@@ -11808,6 +12237,54 @@
         ],
         "likelihood": "likely",
         "highPoint": 1713
+      }
+    },
+    "trento-sat-e403a-sella-di-val-mistai": {
+      "highPoint": 1032,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1032
+      }
+    },
+    "trento-sat-e419a-sella-del-celvet": {
+      "highPoint": 673,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 673
+      }
+    },
+    "trento-sat-e431b-maso-dei-cucchi": {
+      "highPoint": 805,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 805
+      }
+    },
+    "trento-sat-e441-rifugio-maranza": {
+      "highPoint": 1078,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1078
       }
     },
     "tret-cascata-punto-panoramico": {
@@ -12839,6 +13316,18 @@
         }
       }
     },
+    "vallarsa-sat-e117-passo-buole": {
+      "highPoint": 1449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1449
+      }
+    },
     "valle-gesso-colletto-della-lausa": {
       "highPoint": 1293,
       "snow": {
@@ -13575,6 +14064,21 @@
         "highPoint": 2052
       }
     },
+    "vermiglio-sat-o111a-passo-del-tonale": {
+      "highPoint": 1974,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1974
+      }
+    },
     "viamala-lueschersee-glaspass": {
       "highPoint": 1938,
       "snow": {
@@ -13660,6 +14164,22 @@
           "url": "https://www.outdooractive.com/de/r/55245379",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "ville-d-anaunia-sat-o311-malga-tassulla": {
+      "highPoint": 2085,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2085
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

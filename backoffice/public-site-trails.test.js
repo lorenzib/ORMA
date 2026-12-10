@@ -676,8 +676,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 915 and 913 with 39 walks from the SAT path register in Trentino
+    // (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di Sole,
+    // Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(915);
+    expect(currentSiteTrails(catalogue)).toHaveLength(913);
   });
 
   test('requires the artwork the public trail page needs',()=>{

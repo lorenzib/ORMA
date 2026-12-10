@@ -3793,6 +3793,201 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "storo-sat-o259b-passo-delle-cornelle": {
+      "name": "Passo delle Cornelle from Malga Vacil",
+      "slug": "passo-delle-cornelle-malga-vacil",
+      "gloss": "SAT path 259B from Malga Vacil in the Giudicarie, up through woods and open meadows, past Portole and Serodine, to Passo delle Cornelle, and back the same way"
+    },
+    "vallarsa-sat-e117-passo-buole": {
+      "name": "Passo Buole from Riva di Vallarsa",
+      "slug": "passo-buole-riva-di-vallarsa",
+      "gloss": "SAT path 117 from Riva di Vallarsa in the Vallagarina, up through woods and clearings, past Bisele (1,312 m), to Passo Buole, and back the same way"
+    },
+    "fiave-sat-o406-rifugio-monte-san-pietro": {
+      "name": "Rifugio Monte San Pietro from Ballino - Chiesa",
+      "slug": "rifugio-monte-san-pietro-ballino-chiesa",
+      "gloss": "SAT path 406 from Ballino - Chiesa in the Garda Trentino, up through woods and clearings, past Castil (794 m) and Laghisoi (790 m), to Rifugio Monte San Pietro, and back the same way"
+    },
+    "pinzolo-sat-o277-lago-ritort": {
+      "name": "Lago Ritort from Madonna di Campiglio",
+      "slug": "lago-ritort-madonna-di-campiglio",
+      "gloss": "SAT path 277 from Madonna di Campiglio in the Brenta, up through woods and open meadows, past Eni and Bar Ristorante Malga Ritorto, to Lago Ritort, and back the same way"
+    },
+    "ossana-sat-o204-lago-di-barco": {
+      "name": "Lago di Barco from Sant'Antonio",
+      "slug": "lago-di-barco-sant-antonio",
+      "gloss": "SAT path 204 from Sant'Antonio in the Val di Sole, up through the woods to Lago di Barco, and back the same way"
+    },
+    "pinzolo-sat-o355-malga-scale-ruderi": {
+      "name": "Malga Scale - Ruderi from Malga Prà del Maza",
+      "slug": "malga-scale-ruderi-malga-pra-del-maza",
+      "gloss": "SAT path 355 from Malga Prà del Maza in the Brenta, along through the woods, past Malga Scale, to Malga Scale - Ruderi, and back the same way"
+    },
+    "vermiglio-sat-o111a-passo-del-tonale": {
+      "name": "Passo del Tonale from Ospizio San Bartolomeo",
+      "slug": "passo-del-tonale-ospizio-san-bartolomeo",
+      "gloss": "SAT path 111A from Ospizio San Bartolomeo in the Val di Sole, up over open pastures and slopes to Passo del Tonale, and back the same way"
+    },
+    "trento-sat-e403a-sella-di-val-mistai": {
+      "name": "Sella di Val Mistai from Ristorante Campel",
+      "slug": "sella-di-val-mistai-ristorante-campel",
+      "gloss": "SAT path 403A from Ristorante Campel in the Trento – Monte Bondone, up through the woods, past Madonina da l'ociolin and Stoi Bassi, to Sella di Val Mistai, and back the same way"
+    },
+    "bedollo-sat-e443b-malga-stramaiolo-bassa": {
+      "name": "Malga Stramaiolo Bassa from Passo del Redebus",
+      "slug": "malga-stramaiolo-bassa-passo-del-redebus",
+      "gloss": "SAT path 443B from Passo del Redebus in the Valsugana, up through woods and open meadows, past Rudere ex malga Regnana - ASUC di Faida and Malga Pontara, to Malga Stramaiolo Bassa, and back the same way"
+    },
+    "trento-sat-e431b-maso-dei-cucchi": {
+      "name": "Maso dei Cucchi from Acquaviva",
+      "slug": "maso-dei-cucchi-acquaviva",
+      "gloss": "SAT path 431B from Acquaviva in the Trento – Monte Bondone, up through the woods to Maso dei Cucchi, and back the same way"
+    },
+    "sover-sat-e469-baita-monte-pat": {
+      "name": "Baita Monte Pat from Monte Alto - Piscine",
+      "slug": "baita-monte-pat-monte-alto-piscine",
+      "gloss": "SAT path 469 from Monte Alto - Piscine in the Val di Cembra, up through the woods, past El Bait del Gian, to Baita Monte Pat, and back the same way"
+    },
+    "lona-lases-sat-e470-ponte-dei-vasoni": {
+      "name": "Ponte dei Vasoni from Malga delle Buse del Sasso",
+      "slug": "ponte-dei-vasoni-malga-delle-buse-del-sasso",
+      "gloss": "SAT path 470 from Malga delle Buse del Sasso in the Val di Fiemme – Latemar, down through the woods, past Buse dal Sas and Passo Mirafiori (2,047 m), to Ponte dei Vasoni, and back the same way"
+    },
+    "mezzolombardo-sat-o602c-al-monte-val-del-ri": {
+      "name": "Al Monte - Val del Rì from Ai Piani - Al Castagneto",
+      "slug": "al-monte-val-del-ri-ai-piani-al-castagneto",
+      "gloss": "SAT path 602C from Ai Piani - Al Castagneto in the Piana Rotaliana, up through the woods, past Giuel, to Al Monte - Val del Rì, and back the same way"
+    },
+    "terre-d-adige-sat-o681-molinel": {
+      "name": "Molinel from Lago di Lamar",
+      "slug": "molinel-lago-di-lamar",
+      "gloss": "SAT path 681 from Lago di Lamar in the Trento – Monte Bondone, down through the woods to Molinel, and back the same way"
+    },
+    "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
+      "name": "Forcella delle Conelle - Sensattel from Stalon",
+      "slug": "forcella-delle-conelle-sensattel-stalon",
+      "gloss": "SAT path 311 from Stalon in the Valsugana, up through woods and open meadows, past Busa delle Mee, to Forcella delle Conelle - Sensattel, and back the same way"
+    },
+    "predaia-sat-o533-sella-di-favogna": {
+      "name": "Sella di Favogna from Predaia - Località Lapide",
+      "slug": "sella-di-favogna-predaia-localita-lapide",
+      "gloss": "SAT path 533 from Predaia - Località Lapide in the Val di Non, up through the woods to Sella di Favogna, and back the same way"
+    },
+    "levico-terme-sat-e235-busa-delle-scandole": {
+      "name": "Busa delle Scandole from Luserna",
+      "slug": "busa-delle-scandole-luserna",
+      "gloss": "SAT path 235 from Luserna in the Alpe Cimbra, along through woods and clearings, past Hüttn and Tornante Rivetta, to Busa delle Scandole, and back the same way"
+    },
+    "caldonazzo-sat-e220-monte-cimone": {
+      "name": "Monte Cimone from Fratesele",
+      "slug": "monte-cimone-fratesele",
+      "gloss": "SAT path 220 from Fratesele in the Alpe Cimbra, up through the woods, past Belvedere Belem and Hinderloch, to Monte Cimone, and back the same way"
+    },
+    "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi": {
+      "name": "Maso Lenzi from Understoll - Palù del Fèrsina",
+      "slug": "maso-lenzi-understoll-palu-del-fersina",
+      "gloss": "SAT path 325A from Understoll - Palù del Fèrsina in the Valsugana, up through the woods to Maso Lenzi, and back the same way"
+    },
+    "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
+      "name": "Rifugio Maranza from Vigolo Vattaro",
+      "slug": "rifugio-maranza-vigolo-vattaro",
+      "gloss": "SAT path 429 from Vigolo Vattaro in the Altopiano della Vigolana, up through the woods to Rifugio Maranza, and back the same way"
+    },
+    "trento-sat-e441-rifugio-maranza": {
+      "name": "Rifugio Maranza from Pinara",
+      "slug": "rifugio-maranza-pinara",
+      "gloss": "SAT path 441 from Pinara in the Trento – Monte Bondone, up through the woods, past Pin dei Frati and Sas del Piocio, to Rifugio Maranza, and back the same way"
+    },
+    "capriana-sat-e483-monte-corno": {
+      "name": "Monte Corno from Capriana - Chiesa",
+      "slug": "monte-corno-capriana-chiesa",
+      "gloss": "SAT path 483 from Capriana - Chiesa in the Val di Fiemme – Latemar, up through woods and clearings, past Le Palue and Doi Strade, to Monte Corno, and back the same way"
+    },
+    "capriana-sat-e482-malga-monte-corno": {
+      "name": "Malga Monte Corno from Capriana - Chiesa",
+      "slug": "malga-monte-corno-capriana-chiesa",
+      "gloss": "SAT path 482 from Capriana - Chiesa in the Val di Fiemme – Latemar, up through woods and clearings to Malga Monte Corno, and back the same way"
+    },
+    "civezzano-sat-e471-montepiano": {
+      "name": "Montepiano from Civezzano",
+      "slug": "montepiano-civezzano",
+      "gloss": "SAT path 471 from Civezzano in the Trento – Monte Bondone, up through woods and open meadows, past Chiesa di San Giovanni Battista and Dos del Cuz, to Montepiano, and back the same way"
+    },
+    "lona-lases-sat-e474a-pian-del-gacc": {
+      "name": "Pian del Gacc from Bosch dei Siori",
+      "slug": "pian-del-gacc-bosch-dei-siori",
+      "gloss": "SAT path 474A from Bosch dei Siori in the Val di Cembra, up through the woods to Pian del Gacc, and back the same way"
+    },
+    "ville-d-anaunia-sat-o311-malga-tassulla": {
+      "name": "Malga Tassulla from Malga Tuena",
+      "slug": "malga-tassulla-malga-tuena",
+      "gloss": "SAT path 311 from Malga Tuena in the Val di Sole, up over open pastures and slopes to Malga Tassulla, and back the same way"
+    },
+    "trento-sat-e419a-sella-del-celvet": {
+      "name": "Sella del Celvet from Celva",
+      "slug": "sella-del-celvet-celva",
+      "gloss": "SAT path 419A from Celva in the Trento – Monte Bondone, along through the woods, past Le fontane and Le piazze, to Sella del Celvet, and back the same way"
+    },
+    "imer-sat-e346-chiesa-di-san-gottardo": {
+      "name": "Chiesa di San Gottardo from Masi d'Imer",
+      "slug": "chiesa-di-san-gottardo-masi-d-imer",
+      "gloss": "SAT path 346 from Masi d'Imer in the Primiero – Pale, up through woods and clearings, past Chiesetta di San Silvestro, to Chiesa di San Gottardo, and back the same way"
+    },
+    "mezzano-sat-e358b-capitello-di-sant-antonio": {
+      "name": "Capitello di Sant'Antonio from Val del Lozen",
+      "slug": "capitello-di-sant-antonio-val-del-lozen",
+      "gloss": "SAT path 358B from Val del Lozen in the Primiero – Pale, up through the woods to Capitello di Sant'Antonio, and back the same way"
+    },
+    "telve-sat-e310a-malga-cadinello-alta": {
+      "name": "Malga Cadinello Alta from Malga Valsolero di Sopra",
+      "slug": "malga-cadinello-alta-malga-valsolero-di-sopra",
+      "gloss": "SAT path 310A from Malga Valsolero di Sopra in the Val di Fiemme – Latemar, along through woods and open meadows to Malga Cadinello Alta, and back the same way"
+    },
+    "pieve-tesino-sat-e330-monte-lefre": {
+      "name": "Monte Lefre from Passo Forcella",
+      "slug": "monte-lefre-passo-forcella",
+      "gloss": "SAT path 330 from Passo Forcella in the Valsugana, up through the woods, past Chiesetta Alpina Monte Lefre and Rifugio Monte Lefre, to Monte Lefre, and back the same way"
+    },
+    "pieve-tesino-sat-e365-malga-ravetta-di-sotto": {
+      "name": "Malga Ravetta di Sotto from Spiado",
+      "slug": "malga-ravetta-di-sotto-spiado",
+      "gloss": "SAT path 365 from Spiado in the Valsugana, up through the woods, past Malga Fierollo di Sotto and Malga Rava di Sotto, to Malga Ravetta di Sotto, and back the same way"
+    },
+    "borgo-valsugana-sat-e210-eremo-di-san-lorenzo-al-monte": {
+      "name": "Eremo di San Lorenzo al Monte from Sella",
+      "slug": "eremo-di-san-lorenzo-al-monte-sella",
+      "gloss": "SAT path 210 from Sella in the Valsugana, up through the woods to Eremo di San Lorenzo al Monte, and back the same way"
+    },
+    "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
+      "name": "Pian delle Fave from Lago Cadinello presso Passo del Mànghen",
+      "slug": "pian-delle-fave-lago-cadinello-presso-passo-del-manghen",
+      "gloss": "SAT path 322A from Lago Cadinello presso Passo del Mànghen in the Val di Fiemme – Latemar, up over open pastures and slopes to Pian delle Fave, and back the same way"
+    },
+    "pieve-tesino-sat-e367-malga-val-del-lago": {
+      "name": "Malga Val del Lago from Val Malene",
+      "slug": "malga-val-del-lago-val-malene",
+      "gloss": "SAT path 367 from Val Malene in the Valsugana, up through woods and clearings, past Malga Quarazza and Dogo di Quarazza, to Malga Val del Lago, and back the same way"
+    },
+    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
+      "name": "Malga Rolle from Ristorante Malga Ces",
+      "slug": "malga-rolle-ristorante-malga-ces",
+      "gloss": "SAT path 348 from Ristorante Malga Ces in the Primiero – Pale, up through woods and clearings, past Rifugio Laghi di Colbricon and Chalet La Baita, to Malga Rolle, and back the same way"
+    },
+    "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
+      "name": "Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon",
+      "slug": "maso-dei-nanei-nolesca-ponte-sul-torrente-cismon",
+      "gloss": "SAT path 355 from Nolesca - Ponte sul Torrente Cismon in the Primiero – Pale, up through the woods to Maso dei Nanei, and back the same way"
+    },
+    "borgo-valsugana-sat-e208a-baite-lanzola": {
+      "name": "Baite Lanzola from Sella",
+      "slug": "baite-lanzola-sella",
+      "gloss": "SAT path 208A from Sella in the Valsugana, up through the woods, past Spigolo Val dei Dordi, to Baite Lanzola, and back the same way"
+    },
+    "pieve-tesino-sat-e397b-pra-castellana": {
+      "name": "Pra Castellana from Drio Castello",
+      "slug": "pra-castellana-drio-castello",
+      "gloss": "SAT path 397B from Drio Castello in the Valsugana, up through the woods to Pra Castellana, and back the same way"
     }
   }
 }
