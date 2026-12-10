@@ -84,19 +84,6 @@
       "lastPublishedAt": null,
       "nextEligibleAt": "2027-03-02T10:00:05.787Z",
       "activePacketFingerprint": "f9e6fb0c48e8992843146af1e95cf7ec85a3c53a3125f48ab016f375ba6b5271"
-    },
-    {
-      "contentId": "guide-dog-friendly-hikes-lago-di-braies",
-      "type": "guide",
-      "sourceRef": "guides/dog-friendly-hikes-lago-di-braies.html",
-      "status": "in-review",
-      "contentFingerprint": "0cdcf6366ebe7b194caec12d835d3bf9ea06811cf7d2e82be8fdb726fe907648",
-      "sourcesFingerprint": "a7d7948d74eb28b122bc50e1462bf5b92a90801f0c5fe3a797b714d59df31ae0",
-      "lastDecision": "in-review",
-      "lastReviewedAt": "2026-09-03T10:00:05.787Z",
-      "lastPublishedAt": null,
-      "nextEligibleAt": "2026-10-15T10:00:05.787Z",
-      "activePacketFingerprint": "e7439d9bcc67e867cc08b6af550699ede6fe2494b1e232e4f37cdf638fe5efe0"
     }
   ]
 }

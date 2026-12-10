@@ -21616,10 +21616,25 @@ if(document.querySelector('.td2')){
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
-    // Render the same pill the browse-trail cards use, not a bespoke inline seal.
-    el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
-      ? window.DoloPawsIcons.badgeHtml(style, label)
-      : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    if (style === 'verified') {
+      // Verified is a green seal right after the title, its words on hover or
+      // tap (owner, 10 Dec). It follows the name if the name is written again.
+      el.className = 'td-title-seal';
+      el.setAttribute('role', 'img');
+      el.setAttribute('tabindex', '0');
+      el.setAttribute('aria-label', label);
+      el.setAttribute('data-tip', label);
+      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>';
+      const title = $('trailName');
+      const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
+      place();
+      if (title && window.MutationObserver) new MutationObserver(place).observe(title, { childList: true });
+    } else {
+      // Render the same pill the browse-trail cards use, not a bespoke inline seal.
+      el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
+        ? window.DoloPawsIcons.badgeHtml(style, label)
+        : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    }
     el.hidden = false;
   })();
 
@@ -21835,16 +21850,9 @@ if(document.querySelector('.td2')){
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
-    // The trail level (trail-level.js): what the ground asks of any dog, in
-    // grey. Colour belongs to the dog's verdict, so the quiet line never says
-    // "Higher risk" in red beside a green "Strong option" (owner, 2 + 7 Dec).
-    const riskLine = $('tdRiskLine');
-    const levelOf = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(t);
-    if (riskLine && levelOf) {
-      const levelWords = { easy: tx('Easy trail'), moderate: tx('Moderate trail'), demanding: tx('Demanding trail') };
-      riskLine.innerHTML = `<span class="dp-badge dp-badge--level" title="${esc(tx('Trail level · the ground, for any dog'))}"><span>${esc(levelWords[levelOf.level] || levelOf.label)}</span></span>`;
-      riskLine.hidden = false;
-    }
+    // The trail level is not shown in the header (owner, 10 Dec): it had no
+    // explanation there and read like the Steepness figure below it. The
+    // score, its Why and the Steepness figure carry the same news.
     // A route that rides an open chairlift says so at the top, to everyone.
     // The recommendation card grades it; this is the plain fact.
     const lift = t.liftAccess || {};
@@ -21869,7 +21877,15 @@ if(document.querySelector('.td2')){
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
-      tags.insertAdjacentHTML('beforeend', `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>${dog}${sun}`);
+      // Out of season: a clay strip above the title, so nobody plans the
+      // walk for the wrong month (owner, 10 Dec). In season stays a tag.
+      const strip = $('tdSeasonStrip');
+      if (chip.out && strip) {
+        strip.textContent = chip.label;
+        strip.hidden = false;
+      }
+      const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
+      tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
@@ -24213,15 +24229,16 @@ if(document.querySelector('.td2')){
     // scrolling past the map; the full card stays one tap away.
     const hero = document.getElementById('heroVerdict');
     if(hero){
-      // The verdict in words, no percentage (21 Nov review): "Strong option
-      // for Rufus". The score and its breakdown stay in the card behind Why.
+      // A small score card, as the wide-screen sidebar shows it (owner,
+      // 10 Dec): "67%", "Good with care", "for Rufus". The breakdown stays behind Why.
       const forWhom = view.dogName
         ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
         : tr('recommendation.hero.forGuest', 'for a typical dog');
       hero.innerHTML =
         (Number.isFinite(view.score)
-          ? `<span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
-            `<span class="td2-verdict-text">${esc(forWhom)}</span> `
+          ? `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> ` +
+            `<span class="td2-verdict-mid"><span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
+            `<span class="td2-verdict-text">${esc(forWhom)}</span></span> `
           : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
       hero.dataset.scored = 'true';

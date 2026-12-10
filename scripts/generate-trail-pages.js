@@ -684,9 +684,7 @@ function guidanceLabelText(label) {
 
 // Valley hub guides (add here as new area guides are published)
 const VALLEY_GUIDES = {
-  // ../guides/ from trails/ is guides/, and from it/trails/ the Italian it/guides/.
-  'Val Gardena': { href: '../guides/dog-friendly-hikes-val-gardena.html', get label() { return L('Dog-friendly hikes in Val Gardena'); } },
-  'Alta Pusteria – Tre Cime': { href: '../guides/dog-friendly-hikes-lago-di-braies.html', get label() { return L('Lago di Braies & Tre Cime with a dog'); } },
+  // Val Gardena and Lago di Braies area pages retired 10 Dec 2026 (owner).
 };
 
 // ---------------------------------------------------------------
