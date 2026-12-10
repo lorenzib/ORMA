@@ -394,7 +394,7 @@ describe('trail page map controls', () => {
 
     const about = document.querySelector('.td2-about');
     expect(about).not.toBeNull();
-    expect(about.querySelector('.td2-kick').textContent.trim()).toBe('About this trail');
+    expect(about.querySelector('.td2-kick').textContent.trim()).toBe('About this walk');
     expect(about.querySelector('#matchDescription')).not.toBeNull();
     const legacyTags = about.querySelector('#trailTags');
     expect(legacyTags).not.toBeNull();
@@ -540,34 +540,27 @@ describe('trail page map controls', () => {
       'td2Hazards'
     ]);
     expect(logistics.parentElement).toBe(story);
-    const gettingThere = document.getElementById('td2ParkingCard');
-    const gettingAround = document.getElementById('td2GettingAroundCard');
-    expect(gettingThere.hidden).toBe(false);
-    expect(gettingThere.querySelector('.td2-kick').textContent.trim()).toBe('Getting there');
-    expect(gettingThere.parentElement.id).toBe('td2AboutCard');
-    expect(gettingThere.classList.contains('td2-card')).toBe(false);
-    expect(gettingAround.querySelector('.td2-kick').textContent.trim()).toBe('Getting around');
-    expect(gettingAround.previousElementSibling).toBe(gettingThere);
-    expect(gettingThere.previousElementSibling.id).toBe('tpRoute');
-    expect(gettingThere.querySelector('#td2MapsLink').nextElementSibling.id).toBe('td2MapsStatus');
+    // One card in walking order since 9 Dec (owner's layout B): the start,
+    // what to look for, then the turns. "Getting around" is folded into it.
+    const walkCard = document.getElementById('td2ParkingCard');
+    expect(walkCard.hidden).toBe(false);
+    expect(walkCard.querySelector('.td2-kick').textContent.trim()).toBe('Your walk, step by step');
+    expect(walkCard.parentElement.id).toBe('td2AboutCard');
+    expect(walkCard.classList.contains('td2-card')).toBe(false);
+    expect(document.getElementById('td2GettingAroundCard')).toBeNull();
+    expect(walkCard.previousElementSibling.id).toBe('tpRoute');
+    expect(walkCard.querySelector('#td2MapsLink').nextElementSibling.id).toBe('td2MapsStatus');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
     expect(bundle.indexOf('// ---- trail-route-refs.js ----')).toBeLessThan(bundle.indexOf('// ---- trail.js ----'));
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
-    expect(blueprint).toContain("verifiedRouteGuidance || (!routeRefs.length && auditDirections.written) ? 'How to follow this route'");
-    expect(blueprint).toContain("routeRefs.length ? 'Trail numbers' : 'Following the route'");
     expect(blueprint).not.toMatch(/'Waymarked|Follow waymarked/);
     expect(blueprint).toContain("tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) })");
     expect(blueprint).toContain("tx('At approximately km {km}', { km: esc(item.km.toFixed(1)");
     expect(blueprint).toContain("switch from trail <b>{from}</b> to trail <b>{to}</b>.', switchVars)");
-    expect(blueprint).toContain("guidanceIsLandmarkLed ? 'Route' : 'Trail numbers and route'");
-    expect(blueprint).toContain("guidanceIsLandmarkLed ? 'Key turns' : 'Where to switch'");
-    expect(blueprint).toContain("? `<p>${startLine(text)}</p>`");
     expect(blueprint).toContain('for the final section to the route finish');
     expect(blueprint).toContain('marked only on the verified section');
-    expect(blueprint).toContain('aroundGrid.innerHTML = routeRefMarkup ? renderCards([routeCard])');
-    expect(blueprint).toContain("'<div class=\"s\"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route.");
-    expect(blueprint).toContain('? `${routeBadges}<div class="s">${guidanceSteps ? `<p class="td2-route-badge">');
-    expect(blueprint).toContain('.map(([label, text]) => label === \'Start\'');
+    expect(blueprint).toContain("tx('Look for')");
+    expect(blueprint).toContain('<li class="tp-step tp-step--start">');
     expect(blueprint).not.toContain('does not publish a usable trail number or numbered switch');
     expect(html).toContain('.td2-route-ref{display:inline-flex;');
     expect(html).toContain('.td2-route-switch-list{display:grid;');
@@ -589,7 +582,7 @@ describe('trail page map controls', () => {
   // it is phrased.
   test('getting around never reprints the description shown above it', () => {
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
-    const start = blueprint.indexOf('Getting there + getting around');
+    const start = blueprint.indexOf('(function walkSteps()');
     expect(start).toBeGreaterThan(-1);
     const end = blueprint.indexOf("(function sidebar()", start);
     expect(end).toBeGreaterThan(start);
@@ -605,17 +598,16 @@ describe('trail page map controls', () => {
     expect(section).not.toContain('routeOverview');
 
     // What it says instead when nothing about the route is recorded: the
-    // honest note, on its own.
-    expect(section).toContain(': noRouteNumbers;');
-    expect(section).toContain("'<div class=\"s\"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route.");
+    // honest note that the signs are not recorded yet, on its own.
+    expect(section).toContain("tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')");
 
     // The sourced cases keep their real guidance.
-    expect(section).toContain("? `<p>${startLine(text)}</p>`");
+    expect(section).toContain("guidanceSteps.steps.map(step => step.source");
     expect(section).toContain("tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) })");
 
     // The built bundle is what the browser runs, so it has to carry the fix.
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
-    const bundleStart = bundle.indexOf('Getting there + getting around');
+    const bundleStart = bundle.indexOf('(function walkSteps()');
     expect(bundleStart).toBeGreaterThan(-1);
     expect(codeOnly(bundle.slice(bundleStart, bundle.indexOf("(function sidebar()", bundleStart)))).not.toContain('t.desc');
   });
