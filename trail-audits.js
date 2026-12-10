@@ -99351,6 +99351,613 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'wilder-kaiser-hintersteiner-see-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Percorso ad anello del lago Hintersteiner See”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 5.3 km, 130 m up (170 m down on the page; a loop, so 130 m), 1:30 h, Facile. Drawn 5.25 km on 26 OSM ways, guide 100% / line 100%, clean loop. Commune: Scheffau (no commune lead order; Tyrol default). Roads: no tertiary or bigger road (10 m crossing the L207 at the car park); the north shore is the Hinterstein lane (unclassified, asphalt, about 2.5 km with the farm accesses), 50% of the walk, at the half-the-walk limit for hamlet lanes; the south shore is a gravel woodland path with steps. OSM sac_scale: no T2. Board months May to October. Photo: the lake and the Wilder Kaiser from the shore, Commons, 15 June 2016, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hintersteiner See – Scheffau am Wilden Kaiser",
+      distance: 5.3,
+      elevation: 130,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop round the lake, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park opposite the Seestüberl on the east shore of the Hintersteiner See (paid). In summer the Hintersteiner See walkers’ bus runs from Scheffau to the “Seestüberl Strandbad” stop.",
+        "sequence": "Follow path 822 along the north shore on the asphalt lane, past the Goingstätt snack bar to the Maier inn. Just before the Maier inn the path turns left: follow the signs for Seestüberl (path 822) onto the woodland path along the south shore, a gravel path that goes up and down through the shade with steps in places. It brings you back to the east shore and the car park.",
+        "switches": "North shore on the lane (path 822); left just before the Maier inn; south shore on the woodland path back to the Seestüberl.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Percorso ad anello del lago Hintersteiner See (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/113138594",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hintersteiner See and the Wilder Kaiser from the shore path (Ansgar Koreng on Wikimedia Commons, CC BY 4.0), 15 June 2016, 5 m from the line.",
+        route: "Official loop of 5.3 km from The car park at the Seestüberl, east shore of the Hintersteiner See, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Seestüberl car park, path 822 all the way round: out along the north shore on the lane to the Maier inn, back along the south shore on the woodland path, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.3 km, 130 m up, 1:30 h, Facile, between 879 m and 947 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 5.3 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Percorso ad anello del lago Hintersteiner See” (its tour page, with figures and line)",
+          "Gemeinde Scheffau am Wilden Kaiser: no commune lead order (oesterreich.gv.at “Leben in der Gemeinde Scheffau am Wilden Kaiser”: „keine Vorgaben“; the commune’s list of orders, read 10 December 2026, has none), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The north shore is a public lane with local traffic to the farms and inns: keep your dog on a short lead there","The south-shore path has steps and roots and runs close to the water in places: keep your dog close and mind swimmers and other dogs at the bathing spots"],
+      terrainType: "Lakeside lane and woodland path",
+      shadeDescription: "Half shaded: the north shore is open, the south shore runs through the woods.",
+      terrainDescription: "An easy loop round a clear mountain lake under the western peaks of the Wilder Kaiser: the north shore on a quiet lane past two snack bars, the south shore on a gravel woodland path that goes up and down with a few steps.",
+      waterDescription: "The lake is beside you all the way round; the Seestüberl and two snack bars on the north shore serve drinks in season. Bring a bowl.",
+      dogNotes: "Scheffau has no commune lead order, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Seestüberl car park: about 5.3 km with 130 m of climb, about 1 h 30. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Percorso ad anello del lago Hintersteiner See", url: "https://www.outdooractive.com/de/r/113138594" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.542538, lng: 12.223558, label: "The car park at the Seestüberl, east shore of the Hintersteiner See" },
+      desc: "An easy loop round the Hintersteiner See below the Wilder Kaiser: a quiet lane along the north shore and a woodland path back along the south shore. 5.3 km, about 1 h 30."
+    },
+    'wilder-kaiser-hochsoell-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Giro di Hochsöll”, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 7.9 km, 410 m up and down, 3:00 h, Facile. Drawn 7.90 km on 38 OSM ways, guide 100% / line 100%, clean loop. Walked on foot both ways from the valley station car park; the Hochsöll gondola and the Hexenwasser play area at its middle station are landmarks only (liftMentions). Commune: Söll (2025 lead order, maps not readable: lead throughout). Roads: no tertiary or bigger road; lanes 14%. OSM sac_scale: 170 m T2 (steps through the wood). The descent is a sledge run in winter: summer walk, board months May to October. Photo: view from Hochsöll over Söll to the Wilder Kaiser, Commons, 22 June 2016, 7 m from the line, cropped from a panorama.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Söll – Hochsöll (Wilder Kaiser)",
+      distance: 7.9,
+      elevation: 410,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the valley station up to Hochsöll and back down by the Stampfanger chapel, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park behind the Moonlight bar at the Söll valley station of the SkiWelt gondola; the KaiserJet bus stops at “Söll Bergbahn Hexenwasser – Hohe Salve”. You walk up and down: no lift ride.",
+        "sequence": "Turn right from the car park and walk along the forest edge to the Oberhausberg snack bar. Carry on up to the Foischingalm, then up steps through the wood to the Stöcklalm: you are now at Hexenwasser, the play area round the gondola’s middle station. Walk on to the Alpengasthof Hochsöll. From there the walkers’ path (a sledge run in winter) goes down past the Stampfanger chapel and back to the valley.",
+        "switches": "Right along the forest edge to the Oberhausberg; up to the Foischingalm; steps through the wood to the Stöcklalm; on to the Hochsöll inn; down the walkers’ path past the Stampfanger chapel.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Giro di Hochsöll (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/29214249",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wilder Kaiser over the meadows below Hochsöll, cropped from a panorama (Ansgar Koreng on Wikimedia Commons, CC BY-SA 4.0), 22 June 2016, 7 m from the line.",
+        route: "Official loop of 7.9 km from The car park at the Söll valley station (Hexenwasser – Hohe Salve), as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 38 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the valley station along the forest edge to the Oberhausberg, up past the Foischingalm and the Stöcklalm to Hochsöll, and down by the Stampfanger chapel, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.9 km, 410 m up and down, 3:00 h, Facile, between 724 m and 1,139 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 7.9 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Giro di Hochsöll” (its tour page, with figures and line)",
+          "Gemeinde Söll, Verordnung über die Pflichten der Hundehalter (Gemeinderat 6 February 2025, soell.gv.at): lead on the roads inside the area marked on its maps, along the R14 Wilder Kaiser and R28 Kaiserrunde cycle routes and on the Sonnseitweg and Schattseitweg; the maps cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 170 m of the climb is a steeper path with steps through the wood (graded T2): wear proper shoes and keep your dog close","Cattle may graze the alm meadows round the Foischingalm and Stöcklalm in summer: keep your dog on a short lead and give the herd room","Hexenwasser is a busy family play area round the gondola station in summer: keep your dog on a short lead there"],
+      terrainType: "Forest edge paths, alm tracks and a walkers’ path",
+      shadeDescription: "Partly shaded: the steps go through the wood, the meadows round the alms are open.",
+      terrainDescription: "A steady climb from Söll along the forest edge and past three alms to the Hochsöll inn, with wide views over the valley to the Wilder Kaiser, and a gentle walkers’ path back down past a pilgrimage chapel.",
+      waterDescription: "The Oberhausberg snack bar, the alms and the Hochsöll inn serve food and drink in season. Bring water and a bowl for your dog.",
+      dogNotes: "Söll’s commune order (2025) asks for a lead on the roads inside the area on its maps, along the cycle routes and on the Sonnseitweg and Schattseitweg. Its maps cannot be read online, so keep your dog on a lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law asks for a short lead. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Söll valley station car park: about 7.9 km with 410 m of climb, about 3 h. Summer walk: the way down is a sledge run in winter.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Giro di Hochsöll", url: "https://www.outdooractive.com/de/r/29214249" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.497286, lng: 12.198975, label: "The car park at the Söll valley station (Hexenwasser – Hohe Salve)" },
+      desc: "A summer loop from Söll up past three alms to Hochsöll, with views to the Wilder Kaiser, and back down past the Stampfanger chapel. 7.9 km, about 3 h."
+    },
+    'wilder-kaiser-ellmauer-steinkreis': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Giro del Cerchio di Pietre di Ellmau”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 2.4 km, 120 m up and down, 1:00 h, Facile. Drawn 2.41 km on 5 OSM ways, guide 100% / line 100%, clean loop. The page offers the same way back or the upper root path; the board’s line takes the root path 822 and path 825 (owner rule of 30 Nov: build the board’s own line). Commune: Ellmau (no commune lead order; Tyrol default). Roads: none. OSM sac_scale: 1.23 km T2 (the root path, slippery when wet). Board months May to November. No photo on the line meets the photo rule (only signposts): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wochenbrunner Alm – Ellmau (Wilder Kaiser)",
+      distance: 2.4,
+      elevation: 120,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "One short loop from the Wochenbrunner Alm to the stone circle and back by the upper path, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the walkers’ car park at the Wochenbrunner Alm above Ellmau (paid); the Wochenbrunner Alm walkers’ bus runs from the “Ellmau Dorf/Bauhof” stop.",
+        "sequence": "From the Wochenbrunner Alm follow forest path 14 gently uphill to the west. After about 30 minutes you reach the clearing with the Ellmau stone circle, a great mandala of stones. Go back by the woodland path that runs above the way up along the slope: the root path 822 goes up and down and is slippery when wet. Just before the Hausbach stream change onto path 825 and go down to the alm.",
+        "switches": "Forest path 14 west to the stone circle; back on the root path 822 along the slope; path 825 down before the Hausbach.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Giro del Cerchio di Pietre di Ellmau (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/12966391",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the stone circle clearing or forest path 14 above the Wochenbrunner Alm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.4 km from The walkers’ car park at the Wochenbrunner Alm, above Ellmau, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 5 OSM ways along the published line, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Wochenbrunner Alm car park, up forest path 14 to the stone circle, back on root path 822 and down path 825 to the Wochenbrunner Alm, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.4 km, 120 m up and down, 1:00 h, Facile, between 1,069 m and 1,202 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 2.4 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Giro del Cerchio di Pietre di Ellmau” (its tour page, with figures and line)",
+          "Gemeinde Ellmau: no commune lead order (the commune’s dog page and list of orders, read 10 December 2026, give only the dog-waste order and a fenced off-lead meadow), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The way back is a root path (graded T2) that goes up and down along the slope and is slippery when wet: wear proper shoes and keep your dog close","There is a game enclosure and grazing at the Wochenbrunner Alm: keep your dog on a short lead round the alm"],
+      terrainType: "Forest road and woodland root path",
+      shadeDescription: "Almost all in the shade of the forest.",
+      terrainDescription: "A short, shady walk from the Wochenbrunner Alm at the foot of the Wilder Kaiser to a circle of stones in a forest clearing, out on a gentle forest road and back on a narrower root path along the slope.",
+      waterDescription: "The Wochenbrunner Alm inn at the start serves food and drink. Bring water and a bowl.",
+      dogNotes: "Ellmau has no commune lead order, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Wochenbrunner Alm car park: about 2.4 km with 120 m of climb, about 1 h. The board lists it from May to November.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Giro del Cerchio di Pietre di Ellmau", url: "https://www.outdooractive.com/de/r/12966391" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.541137, lng: 12.31917, label: "The walkers’ car park at the Wochenbrunner Alm, above Ellmau" },
+      desc: "A short shady loop from the Wochenbrunner Alm above Ellmau to the stone circle in a forest clearing, back on a root path along the slope. 2.4 km, about 1 h."
+    },
+    'wilder-kaiser-kaiseralm-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Anello Kaiseralm”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 5 km, 250 m up and down, 1:45 h, Facile. Drawn 4.96 km on 26 OSM ways, guide 100% / line 100%, clean loop. Commune: Scheffau (no commune lead order; Tyrol default). Roads: no tertiary or bigger road; lanes 7% (farm lanes at Wegscheid and Schießling). OSM sac_scale: 1.09 km T2 (path 814 through the pasture). Grazed alm: Almschutz hazard. Board months May to October. No photo on the line meets the photo rule (only signposts): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scheffau am Wilden Kaiser – Kaiseralm",
+      distance: 5,
+      elevation: 250,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Jägerwirt to the Kaiseralm and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Wegscheid car park below the Jägerwirt restaurant above Scheffau (paid). From the “Scheffau Dorf” bus stop it is about 30 minutes on foot by path 814.",
+        "sequence": "Follow forest road 826/814 to the junction at the former Wegscheid-Niederalm. Keep left and carry on across the Wegscheidbach stream, then follow path 814 through the pasture up to the Kaiseralm (1,146 m), with the rock walls of the Wilder Kaiser above you. Go down forest road 826. Just before the Schießling farms turn left onto a field path; after a few steps and a stretch of wood, past the Treffen farm, you are back at the Jägerwirt.",
+        "switches": "Forest road 826/814; left at the former Wegscheid-Niederalm; across the Wegscheidbach onto path 814 to the Kaiseralm; down forest road 826; left before Schießling onto the field path past Treffen.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Anello Kaiseralm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/31115085",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Kaiseralm pasture or path 814 with the Wilder Kaiser rock walls): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5 km from The Wegscheid car park below the Jägerwirt, above Scheffau, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Wegscheid car park, up forest road 826/814 and path 814 to the Kaiseralm, down forest road 826 and the field path past the Treffen farm, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5 km, 250 m up and down, 1:45 h, Facile, between 883 m and 1,143 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 5.0 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Anello Kaiseralm” (its tour page, with figures and line)",
+          "Gemeinde Scheffau am Wilden Kaiser: no commune lead order (oesterreich.gv.at “Leben in der Gemeinde Scheffau am Wilden Kaiser”: „keine Vorgaben“; the commune’s list of orders, read 10 December 2026, has none), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1 km of path 814 through the pasture is a mountain path (graded T2): wear proper shoes and keep your dog close","Cattle graze the Kaiseralm pasture in summer: Tyrolean law asks for a short lead there; if cattle threaten, let the dog go and move away"],
+      terrainType: "Forest roads, an alm path and a field path",
+      shadeDescription: "Mostly open: pasture round the Kaiseralm, with some wood on the forest roads.",
+      terrainDescription: "An easy alpine loop above Scheffau to the Kaiseralm, right under the rock walls of the Wilder Kaiser: up on a forest road and an alm path through the pasture, down a forest road and a quiet field path past old farms.",
+      waterDescription: "The Kaiseralm and the Jägerwirt serve food and drink in season, and the path crosses the Wegscheidbach stream. Bring water and a bowl.",
+      dogNotes: "Scheffau has no commune lead order, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Wegscheid car park: about 5 km with 250 m of climb, about 1 h 45. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Anello Kaiseralm", url: "https://www.outdooractive.com/de/r/31115085" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.536625, lng: 12.26606, label: "The Wegscheid car park below the Jägerwirt, above Scheffau" },
+      desc: "An easy loop from the Jägerwirt above Scheffau through the pasture to the Kaiseralm, under the rock walls of the Wilder Kaiser, and back by forest road and field path. 5 km, about 1 h 45."
+    },
+    'wilder-kaiser-schleierwasserfall-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Giro della cascata Schleierwasserfall”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 5.5 km, 520 m up and down, 3:00 h, Facile on the page, but the page says the path to the falls is narrow and needs a sure step. Drawn 5.47 km on 33 OSM ways, guide 100% / line 100%; a lollipop: the first and last 0.6 km on the forest road from the Aschinger chapel are the same way out and back (walkedTwice). Commune: Going (2021 lead order, map not readable: lead throughout). Roads: none. OSM sac_scale: 2.05 km T2 (the narrow path to and below the falls): T2 caution line. Board months May to October; top 1,283 m. No photo on the line meets the photo rule: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Going am Wilden Kaiser – Schleierwasserfall",
+      distance: 5.5,
+      elevation: 520,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Hüttling to the Schleierwasserfall and back by the Graspoint-Niederalm; the first and last half kilometre on the forest road from the chapel is the same way out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hüttling trailhead above Going, by the small Aschinger chapel and its fountain (paid day car park, open May to October; the Hüttling walkers’ bus runs from Going).",
+        "sequence": "Take the forest road towards the Wilder Kaiser to the junction “Sentiero-Cascata-Graspoint”. Here a path starts through pasture and wood, back onto a forest road after about 20 minutes. Then a narrow path that needs a sure step leads to the Schleierwasserfall, a climbers’ crag where the water falls in front of overhanging rock walls. Carry on below the overhanging rocks towards the Stiegenbachfall, then down a path through alpine meadows and wood to the Graspoint-Niederalm (981 m). From there go down the forest road to the Aschinger chapel and the start.",
+        "switches": "Forest road to the “Sentiero-Cascata-Graspoint” junction; path through pasture and wood; narrow path to the Schleierwasserfall; on below the rocks towards the Stiegenbachfall; down to the Graspoint-Niederalm; forest road back to the chapel.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Giro della cascata Schleierwasserfall (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/30805223",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Schleierwasserfall and its overhanging rock walls, or the alpine meadows below the Graspoint-Niederalm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.5 km from The Hüttling trailhead and Aschinger chapel above Going, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 33 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Hüttling up to the Schleierwasserfall, on towards the Stiegenbachfall and down by the Graspoint-Niederalm, as Infobüro Going describes it for Tourismusverband Wilder Kaiser.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.5 km, 520 m up and down, 3:00 h, between 819 m and 1,283 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 5.5 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Giro della cascata Schleierwasserfall” (its tour page, with figures and line)",
+          "Gemeinde Going am Wilden Kaiser, Verordnung über Pflichten der Hundehalter (Gemeinderat 9 June 2021, going.gv.at): outside the village a lead of at most 2 m in the areas on its map, on all marked cycle paths, ski tracks and winter walking paths, and on and beside grazed pasture; the map cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km to and below the Schleierwasserfall is a narrow mountain path (graded T2) that needs a sure step: wear proper shoes and keep your dog close","Climbers use the crag at the falls: keep your dog away from the foot of the rock walls, where stones can fall","Cattle graze the meadows round the Graspoint-Niederalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Forest roads and narrow mountain paths",
+      shadeDescription: "Mostly open: pasture and alpine meadows, with some wood on the way up.",
+      terrainDescription: "A real mountain loop above Going to a waterfall that drops in front of overhanging rock walls under the Wilder Kaiser, on to the Stiegenbachfall and back down through alpine meadows by an alm. The climb is steep in places and the path to the falls is narrow.",
+      waterDescription: "The Aschinger chapel fountain at the start has fresh water, and the Graspoint-Niederalm serves food and drink in season. Bring water and a bowl for the climb.",
+      dogNotes: "Going’s commune order (2021) asks for a lead of at most 2 m outside the village in the areas on its map, on winter walking paths and on and beside grazed pasture. Its map cannot be read online, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Hüttling trailhead above Going: about 5.5 km with 520 m of climb, about 3 h. The path to the falls is narrow: for sure-footed walkers and dogs.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Giro della cascata Schleierwasserfall", url: "https://www.outdooractive.com/de/r/30805223" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.63, note: "The forest road from the Aschinger chapel towards the Wilder Kaiser on the way out, as the board’s own line goes." },
+        { from: 4.86, to: 5.49, note: "The same forest road back down to the Aschinger chapel at the end of the loop." }
+      ],
+      startPoint: { lat: 47.530493, lng: 12.354499, label: "The Hüttling trailhead and Aschinger chapel above Going" },
+      desc: "A mountain loop from Hüttling above Going to the Schleierwasserfall under overhanging rock walls, back through alpine meadows by the Graspoint-Niederalm. 5.5 km, about 3 h."
+    },
+    'wilder-kaiser-hollenauer-kreuz-going': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Percorso Hollenauer Kreuz”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 5.8 km, 290 m up and down, 2:15 h, Facile. Drawn 5.75 km on 30 OSM ways, guide 100% / line 100%, clean loop. Starts in the village (the first few hundred metres along the Hausbach past the inn and the baker); the rest is stream path, wood and meadows: a nature walk. Commune: Going (2021 lead order, map not readable: lead throughout). Roads: no tertiary or bigger road (crosses the Söllner Straße); lanes 27%. OSM sac_scale: no T2. Board months May to October. No photo on the line meets the photo rule (village objects only): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Going am Wilden Kaiser – Hollenauer Kreuz",
+      distance: 5.8,
+      elevation: 290,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the centre of Going up to the Hollenauer Kreuz and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free public car park in the centre of Going, by the fire station east of the village centre (the former tourist office); the KaiserJet and Postbus stop at “Going Dorf”.",
+        "sequence": "Walk along the Goinger Hausbach stream to the Dorfwirt inn and its chapel, and on along the stream past the baker. At the end of the village, by a large car park, cross the bridge on your right towards the fire station and turn left onto the gravel path towards the Stanglwirt, through the wood beside the stream. At the “Auhäusl” signpost turn right for Hollenauer Kreuz and follow the path to the Nottenberg farm. Past flowering fields and meadows, with the Kitzbühel Alps ahead, walk on to the Söllner Straße, cross it and follow the signs to the Hollenauer Kreuz inn at 1,030 m, with a view of the Wilder Kaiser. Then follow the path back towards Going over meadows and through woods to the practice ski lifts, turn right and return to the start.",
+        "switches": "Along the Hausbach through the village; right over the bridge, left on the gravel path towards the Stanglwirt; right at “Auhäusl” for Hollenauer Kreuz; past Nottenberg; across the Söllner Straße up to the Hollenauer Kreuz; back by the practice ski lifts.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Percorso Hollenauer Kreuz (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/30805331",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the meadows below the Hollenauer Kreuz with the Wilder Kaiser, or the gravel path along the Goinger Hausbach): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.8 km from The Going Zentrum car park by the fire station, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Going Zentrum car park, along the Goinger Hausbach, the path towards the Stanglwirt, right at “Auhäusl” up to the Hollenauer Kreuz and back by the practice ski lifts, as Infobüro Going describes it for Tourismusverband Wilder Kaiser.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.8 km, 290 m up and down, 2:15 h, Facile, between 732 m and 1,027 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 5.8 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Percorso Hollenauer Kreuz” (its tour page, with figures and line)",
+          "Gemeinde Going am Wilden Kaiser, Verordnung über Pflichten der Hundehalter (Gemeinderat 9 June 2021, going.gv.at): outside the village a lead of at most 2 m in the areas on its map, on all marked cycle paths, ski tracks and winter walking paths, and on and beside grazed pasture; the map cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretch goes through the village of Going on lanes and footways, and the walk crosses the Söllner Straße: keep your dog on a short lead there","Cattle may graze the meadows round Nottenberg and the Hollenauer Kreuz in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Stream path, gravel path, field paths and lanes",
+      shadeDescription: "Half shaded: the stream path runs through the wood, the meadows above are open.",
+      terrainDescription: "A gentle panoramic loop from Going: along a stream through the village and a wood, then up across flowering meadows to the Hollenauer Kreuz inn in front of the Wilder Kaiser, and back over meadows and through woods.",
+      waterDescription: "The Goinger Hausbach runs beside the first part of the walk, and the Hollenauer Kreuz inn serves food and drink in season. Bring water and a bowl.",
+      dogNotes: "Going’s commune order (2021) asks for a lead of at most 2 m outside the village in the areas on its map, on winter walking paths and on and beside grazed pasture. Its map cannot be read online, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Going Zentrum car park: about 5.8 km with 290 m of climb, about 2 h 15. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Percorso Hollenauer Kreuz", url: "https://www.outdooractive.com/de/r/30805331" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.514557, lng: 12.326977, label: "The Going Zentrum car park by the fire station" },
+      desc: "A gentle loop from Going along the Hausbach stream and up across meadows to the Hollenauer Kreuz, in front of the Wilder Kaiser, and back over meadows and woods. 5.8 km, about 2 h 15."
+    },
+    'wilder-kaiser-moor-and-more-rocky': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Moor & More - percorso Rocky”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // The board’s own line goes out to the clearing and back the same way (the page offers that or a variant by the last two stations; the board draws the same way back): 8 km, 380 m up and down, 3:00 h, Media. Drawn 7.93 km on 27 OSM ways, guide 100% / line 100%, an out-and-back (99% walked twice), declared out-and-back. A themed puzzle trail for children through the moor and the forest, on forest roads and forest paths: a nature walk (owner call of 5 December 2026 on themed trails). Commune: Going (2021 lead order, map not readable: lead throughout). Roads: none. OSM sac_scale: 550 m T2 (root paths and boardwalks). Board months May to October. No photo on the line meets the photo rule (only signposts): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Going am Wilden Kaiser – Moor & More",
+      distance: 7.9,
+      elevation: 380,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out to the clearing above Going and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hüttling trailhead above the Going bathing lake (paid day car park, open May to October; the Hüttling walkers’ bus runs from Going).",
+        "sequence": "Walk on the forest road towards the Wilder Kaiser, with the Sinnersbach stream beside you for a while, then turn right. Through the moor there are play stations for children, information boards and orientation maps. At the stone cairn a forest path leads to the next stations and back onto the forest road. Follow the Rocky trail, marked by small stickers on the signposts, through the shady forest to a clearing above Going with a wide view over the valley and a covered picnic place. Go back the same way to Hüttling.",
+        "switches": "Forest road beside the Sinnersbach; right into the moor; forest path at the stone cairn; Rocky stickers through the forest to the clearing; back the same way.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Moor & More - percorso Rocky (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/30805334",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Moor & More forest path or the clearing with the picnic shelter above Going): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The Hüttling trailhead above Going, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Hüttling trailhead, the Rocky trail of the Moor & More area, marked by small stickers on the signposts, out to the clearing and back the same way, as Infobüro Going describes it for Tourismusverband Wilder Kaiser.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km, 380 m up and down, 3:00 h, Media, between 779 m and 996 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 7.9 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Moor & More - percorso Rocky” (its tour page, with figures and line)",
+          "Gemeinde Going am Wilden Kaiser, Verordnung über Pflichten der Hundehalter (Gemeinderat 9 June 2021, going.gv.at): outside the village a lead of at most 2 m in the areas on its map, on all marked cycle paths, ski tracks and winter walking paths, and on and beside grazed pasture; the map cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 550 m is on root paths and boardwalks through the moor and the forest (graded T2): wear proper shoes and keep your dog close on the boardwalks","The trail is popular with families and children at the play stations: keep your dog on a short lead there"],
+      terrainType: "Forest roads, forest paths and boardwalks",
+      shadeDescription: "Mostly in the forest, with open moor and a clearing at the top.",
+      terrainDescription: "A themed family trail above Going: through a moor and the forest at the foot of the Wilder Kaiser, past puzzle and play stations, to a clearing with a view over the valley, and back the same way.",
+      waterDescription: "The Sinnersbach stream runs beside the forest road at the start. Bring water and a bowl.",
+      dogNotes: "Going’s commune order (2021) asks for a lead of at most 2 m outside the village in the areas on its map, on winter walking paths and on and beside grazed pasture. Its map cannot be read online, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Hüttling trailhead: about 8 km there and back with 380 m of climb, about 3 h. The tourist office gives children a puzzle map for the trail.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Moor & More - percorso Rocky", url: "https://www.outdooractive.com/de/r/30805334" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.530493, lng: 12.354499, label: "The Hüttling trailhead above Going" },
+      desc: "A themed family trail from Hüttling above Going through the moor and the Kaiser forest to a clearing with a valley view, and back the same way. 7.9 km, about 3 h."
+    },
+    'wilder-kaiser-energieweg-soell': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Percorso invernale Energieweg”, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // A cleared winter walking path as the board draws it: 6.3 km, 90 m up and down, 2:15 h, Media. Drawn 6.28 km on 38 OSM ways, guide 100% / line 100%, clean loop. Board months November to April: a winter walk, prepared path, no snowshoes on the page. Commune: Söll (2025 lead order, maps not readable: lead throughout). Roads: no tertiary or bigger road along the walk; it passes under the B178/B173 in an underpass (30 m each beside the line); lanes 43%, under half; flat winter walk on quiet lanes (owner, 4 Dec). OSM sac_scale: no T2. No photo on the line meets the photo rule (village church and winter street frames only): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Söll – Weissache – Moorsee (Wilder Kaiser)",
+      distance: 6.3,
+      elevation: 90,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the centre of Söll along the river and back by the Moorsee, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office in the centre of Söll; the Postbus stops at “Söll Dorf”, and there is a free public car park at West Pölven.",
+        "sequence": "From the village centre walk through the hamlet of Gänsleit and down through the underpass to the dog area. At the Mühlbodenbrücke turn left and follow the Weissache river, past the water treatment works, to the Oberstegen inn. From there the path climbs to the Moorsee lake. Past the Franzlhof you return to the tourist office in Söll.",
+        "switches": "Through Gänsleit; the underpass to the dog area; left at the Mühlbodenbrücke along the Weissache; up from the Oberstegen inn to the Moorsee; back past the Franzlhof.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Percorso invernale Energieweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/52264992",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a winter photo of the path along the Weissache or the Moorsee near Söll): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from The tourist office in Söll, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 38 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Through Gänsleit and the underpass, along the Weissache from the Mühlbodenbrücke to the Oberstegen inn, up to the Moorsee and back past the Franzlhof, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.3 km, 90 m up and down, 2:15 h, Media, between 602 m and 706 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 6.3 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Percorso invernale Energieweg” (its tour page, with figures and line)",
+          "Gemeinde Söll, Verordnung über die Pflichten der Hundehalter (Gemeinderat 6 February 2025, soell.gv.at): lead on the roads inside the area marked on its maps, along the R14 Wilder Kaiser and R28 Kaiserrunde cycle routes and on the Sonnseitweg and Schattseitweg; the maps cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 13,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start and end are on village lanes and footways in Söll, and the path passes under the main road: keep your dog on a short lead there","Winter paths can be icy: wear shoes with a good grip"],
+      terrainType: "Winter walking path, riverside path and village lanes",
+      shadeDescription: "Mostly open: riverside meadows and village, with a stretch of wood by the Moorsee.",
+      terrainDescription: "A flat winter loop from Söll: along the Weissache river through the woods and up to the small Moorsee lake, and back to the village. The path is kept walkable in winter.",
+      waterDescription: "The Weissache runs beside the path and the Oberstegen inn and the Moorsee inn are on the way. Bring a bowl.",
+      dogNotes: "Söll’s commune order (2025) asks for a lead on the roads inside the area on its maps, along the cycle routes and on the Sonnseitweg and Schattseitweg. Its maps cannot be read online, so keep your dog on a lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law asks for a short lead. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the tourist office in Söll: about 6.3 km with 90 m of climb, about 2 h 15. A winter walk: the board lists it from November to April.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Percorso invernale Energieweg", url: "https://www.outdooractive.com/de/r/52264992" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.502996, lng: 12.191007, label: "The tourist office in Söll" },
+      desc: "A flat winter loop from Söll along the Weissache river and up to the Moorsee, back past the Franzlhof. 6.3 km, about 2 h 15."
+    },
+    'wilder-kaiser-sonnbichl-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Wilder Kaiser on Outdooractive, queue row 29, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Going (2021) and Söll (2025)).
+      // Tourismusverband Wilder Kaiser on Outdooractive: “Giro Sonnbichl”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 2.4 km, 50 m up and down, 0:45 h, Facile. Drawn 2.45 km on 19 OSM ways, guide 100% / line 100%, clean loop. Commune: Söll (2025 lead order, maps not readable: lead throughout). Roads: no tertiary or bigger road; lanes 31% (Dorfbichl, Sonnbichl and farm lanes). OSM sac_scale: no T2. Board months April to November. No photo on the line meets the photo rule: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Söll – Sonnbichl – Moorsee (Wilder Kaiser)",
+      distance: 2.5,
+      elevation: 50,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "One short loop from the Franzlhof by the Moorsee, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park at the Franzlhof recreation area above Söll; from the “Söll Dorf” bus stop it is about 10 minutes on foot.",
+        "sequence": "Follow the signs for the “Kriegerdenkmal” (war memorial). Past the memorial turn right towards the Hotel Alpenpanorama, with a fine view of the Hohe Salve, Söll’s own mountain. Carry on to the Oberstegen inn and go down the root path to the Moorsee inn. On the far side of the lake the path climbs again and brings you back to the start.",
+        "switches": "Signs for the Kriegerdenkmal; right towards the Hotel Alpenpanorama; on to the Oberstegen inn; down the root path to the Moorsee; up the far shore back to the Franzlhof.",
+        "sources": [
+          {
+            "label": "Wilder Kaiser, Giro Sonnbichl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/29214265",
+            "authority": "Tourismusverband Wilder Kaiser",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Moorsee or the meadows above Söll with the Hohe Salve): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.4 km from The Franzlhof car park above Söll, as Tourismusverband Wilder Kaiser on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Franzlhof by the war memorial and the Hotel Alpenpanorama to the Oberstegen inn, down to the Moorsee and back, as Tourismusverband Wilder Kaiser describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.4 km, 50 m up and down, 0:45 h, Facile, between 671 m and 733 m (Tourismusverband Wilder Kaiser on Outdooractive). The line ORMA drew from the board’s line measures 2.5 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wilder Kaiser on Outdooractive, “Giro Sonnbichl” (its tour page, with figures and line)",
+          "Gemeinde Söll, Verordnung über die Pflichten der Hundehalter (Gemeinderat 6 February 2025, soell.gv.at): lead on the roads inside the area marked on its maps, along the R14 Wilder Kaiser and R28 Kaiserrunde cycle routes and on the Sonnseitweg and Schattseitweg; the maps cannot be read online, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the walk is on quiet lanes round the Sonnbichl hamlet: keep your dog on a short lead there","The path down to the Moorsee is a root path: watch your step when it is wet"],
+      terrainType: "Quiet lanes, field paths and a root path",
+      shadeDescription: "Partly shaded: open meadows on the Sonnbichl, wood by the Moorsee.",
+      terrainDescription: "A short, gentle loop above Söll over the Sonnbichl meadows, with a view of the Hohe Salve, down a root path to the small Moorsee lake and back up the far shore. A good first walk on a hot day.",
+      waterDescription: "The Moorsee and its inn and the Oberstegen inn are on the way. Bring a bowl.",
+      dogNotes: "Söll’s commune order (2025) asks for a lead on the roads inside the area on its maps, along the cycle routes and on the Sonnseitweg and Schattseitweg. Its maps cannot be read online, so keep your dog on a lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law asks for a short lead. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Franzlhof car park: about 2.5 km with 50 m of climb, about 45 minutes. The board lists it from April to November.",
+      sourceLinks: [
+        { label: "Wilder Kaiser on Outdooractive, Giro Sonnbichl", url: "https://www.outdooractive.com/de/r/29214265" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.507567, lng: 12.189692, label: "The Franzlhof car park above Söll" },
+      desc: "A short gentle loop above Söll over the Sonnbichl meadows with a view of the Hohe Salve, down to the Moorsee and back. 2.5 km, about 45 minutes."
     }
   };
 

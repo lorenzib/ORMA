@@ -14595,6 +14595,145 @@
       }
     },
     {
+      "id": "wilder-kaiser-ellmauer-steinkreis",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-ellmauer-steinkreis",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-ellmauer-steinkreis-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-ellmauer-steinkreis-route-map.jpg",
+        "imageAlt": "Route map of To the Ellmau stone circle from the Wochenbrunner Alm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-energieweg-soell",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-energieweg-soell",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-energieweg-soell-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-energieweg-soell-route-map.jpg",
+        "imageAlt": "Route map of The Energieweg winter walk from Söll along the Weissache: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-hintersteiner-see-runde",
+      "approvedReviewId": "commons-wilder-kaiser-hintersteiner-see-runde-on-route",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wk-hintersteiner-see.jpg",
+        "heroImage": "images/trails/wk-hintersteiner-see.jpg",
+        "imageAlt": "A still turquoise lake mirrors a wooded hill, a grey rocky massif and white clouds under a blue sky",
+        "imageCredit": "The Hintersteiner See and the Wilder Kaiser from the shore path",
+        "imageCreditText": "The Hintersteiner See and the Wilder Kaiser from the shore path by Ansgar Koreng",
+        "imageCreator": "Ansgar Koreng",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hintersteinersee,_Scheffau,_Tirol,_160615,_ako_(3).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wilder-kaiser-hochsoell-runde",
+      "approvedReviewId": "commons-wilder-kaiser-hochsoell-runde-on-route",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wk-hochsoell.jpg",
+        "heroImage": "images/trails/wk-hochsoell.jpg",
+        "imageAlt": "Green meadows with farmhouses and spruce woods fall away below a pale grey limestone ridge under a blue sky with white clouds",
+        "imageCredit": "The Wilder Kaiser over the meadows below Hochsöll, cropped from a panorama",
+        "imageCreditText": "The Wilder Kaiser over the meadows below Hochsöll, cropped from a panorama by Ansgar Koreng",
+        "imageCreator": "Ansgar Koreng",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_von_Hochs%C3%B6ll,_Tirol,_160622,_ako.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wilder-kaiser-hollenauer-kreuz-going",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-hollenauer-kreuz-going",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-hollenauer-kreuz-going-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-hollenauer-kreuz-going-route-map.jpg",
+        "imageAlt": "Route map of Up to the Hollenauer Kreuz from Going: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-kaiseralm-runde",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-kaiseralm-runde",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-kaiseralm-runde-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-kaiseralm-runde-route-map.jpg",
+        "imageAlt": "Route map of The Kaiseralm round from the Jägerwirt above Scheffau: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-moor-and-more-rocky",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-moor-and-more-rocky",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-moor-and-more-rocky-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-moor-and-more-rocky-route-map.jpg",
+        "imageAlt": "Route map of The Rocky trail through the Moor & More forest above Going: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-schleierwasserfall-runde",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-schleierwasserfall-runde",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-schleierwasserfall-runde-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-schleierwasserfall-runde-route-map.jpg",
+        "imageAlt": "Route map of The Schleierwasserfall round from Hüttling above Going: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-sonnbichl-runde",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-sonnbichl-runde",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
+        "imageAlt": "Route map of The Sonnbichl round from the Franzlhof above Söll: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "winter-carezza-baita-haeusler-sam",
       "approvedReviewId": "commons-winter-carezza-baita-haeusler-sam-on-route",
       "approvedAt": "2026-12-03T19:00:00.000Z",

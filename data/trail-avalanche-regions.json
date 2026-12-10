@@ -4190,6 +4190,66 @@
       ],
       "highPoint": 772
     },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1235
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 729
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 935
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1138
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1009
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1148
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1028
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1334
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 737
+    },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [
         "IT-32-BZ-17",

@@ -14054,6 +14054,171 @@
         "highPoint": 1018
       }
     },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "highPoint": 1235,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Giro del Cerchio di Pietre di Ellmau (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/12966391",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "highPoint": 729,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Percorso invernale Energieweg (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/52264992",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "highPoint": 935,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Percorso ad anello del lago Hintersteiner See (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/113138594",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "highPoint": 1138,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Giro di Hochsöll (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/29214249",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "highPoint": 1009,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Percorso Hollenauer Kreuz (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/30805331",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "highPoint": 1148,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Anello Kaiseralm (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/31115085",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "highPoint": 1028,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Moor & More - percorso Rocky (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/30805334",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "highPoint": 1334,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Giro della cascata Schleierwasserfall (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/30805223",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "highPoint": 737,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Giro Sonnbichl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/29214265",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "winter-carezza-baita-haeusler-sam": {
       "highPoint": 1578,
       "recommended": {

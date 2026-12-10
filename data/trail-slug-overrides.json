@@ -3793,6 +3793,51 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "name": "Round the Hintersteiner See",
+      "slug": "hintersteiner-see-runde",
+      "gloss": "a loop round the Hintersteiner See below the Wilder Kaiser, out along the north shore by the lane past the Goingstätt and Maier inns and back on the woodland path along the south shore"
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "name": "Up to Hochsöll and the Stampfanger chapel from Söll",
+      "slug": "hochsoell-runde",
+      "gloss": "a loop from the valley station in Söll up along the forest edge past the Oberhausberg, Foischingalm and Stöcklalm to the Hochsöll inn, and down the walkers’ path past the Stampfanger chapel"
+    },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "name": "To the Ellmau stone circle from the Wochenbrunner Alm",
+      "slug": "ellmauer-steinkreis",
+      "gloss": "a short loop from the Wochenbrunner Alm up forest path 14 to the stone circle in a clearing below the Wilder Kaiser, and back on the root path 822 along the slope and path 825 down to the alm"
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "name": "The Kaiseralm round from the Jägerwirt above Scheffau",
+      "slug": "kaiseralm-runde",
+      "gloss": "a loop from the Wegscheid car park below the Jägerwirt up forest road 826/814 and across the Wegscheidbach on path 814 through the pasture to the Kaiseralm, and down forest road 826 and a field path past the Treffen farm"
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "name": "The Schleierwasserfall round from Hüttling above Going",
+      "slug": "schleierwasserfall-runde",
+      "gloss": "a loop from the Hüttling trailhead above Going up the forest road and through pasture and wood to the Schleierwasserfall under its overhanging rock walls, on below the rocks towards the Stiegenbachfall and down through alpine meadows to the Graspoint-Niederalm"
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "name": "Up to the Hollenauer Kreuz from Going",
+      "slug": "hollenauer-kreuz-going",
+      "gloss": "a loop from the centre of Going along the Goinger Hausbach and the gravel path through the wood towards the Stanglwirt, up past the Nottenberg farm across meadows to the Hollenauer Kreuz inn at 1,030 m, and back over meadows and woods by the practice ski lifts"
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "name": "The Rocky trail through the Moor & More forest above Going",
+      "slug": "moor-and-more-rocky",
+      "gloss": "a there-and-back walk from the Hüttling trailhead above Going on the forest road beside the Sinnersbach and through the moor and the Kaiser forest past the Rocky trail’s puzzle stations to a clearing with a covered picnic place and a view over the valley"
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "name": "The Energieweg winter walk from Söll along the Weissache",
+      "slug": "energieweg-soell",
+      "gloss": "a winter loop from the tourist office in Söll through the hamlet of Gänsleit, under the underpass to the dog area, left at the Mühlbodenbrücke along the Weissache to the Oberstegen inn, up to the Moorsee and back past the Franzlhof"
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "name": "The Sonnbichl round from the Franzlhof above Söll",
+      "slug": "sonnbichl-runde",
+      "gloss": "a short loop from the Franzlhof recreation area above Söll past the war memorial and the Hotel Alpenpanorama, with a view of the Hohe Salve, to the Oberstegen inn, down the root path to the Moorsee inn and back up the far shore"
     }
   }
 }

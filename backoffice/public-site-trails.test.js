@@ -676,8 +676,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 885 and 883 with nine walks round Ellmau, Going, Scheffau and
+    // Söll below the Wilder Kaiser (one winter walk; seven with the map
+    // picture until a photo comes).
+    expect(catalogue).toHaveLength(885);
+    expect(currentSiteTrails(catalogue)).toHaveLength(883);
   });
 
   test('requires the artwork the public trail page needs',()=>{
