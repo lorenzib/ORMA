@@ -136,8 +136,10 @@
 
   // ---- 3. Four cards switched by a menu ----
   var TABS = [
-    ['dog', 'page.trail.tab.dog', 'Your dog'],
-    ['route', 'page.trail.tab.route', 'Route'],
+    // Owner's option B (10 Dec 2026): the walk in short and what matters
+    // for the dog first; the ground in detail second.
+    ['dog', 'page.trail.tab.overview', 'Overview'],
+    ['route', 'page.trail.tab.routeDetails', 'Route details'],
     ['when', 'page.trail.tab.when', 'When'],
     ['rev', 'page.trail.tab.reviews', 'Reviews']
   ];
@@ -216,7 +218,7 @@
     foldRows();
     safety.addEventListener('click', function (e) {
       var row = e.target.closest('.safety-row.tl-fold');
-      if (!row || e.target.closest('a')) return;
+      if (!row || e.target.closest('a, .tp-km')) return;
       var open = row.classList.toggle('tl-open');
       var btn = row.querySelector('.tl-fold-btn');
       if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -225,8 +227,8 @@
 
   var put = function (panel, el) { if (el) panels[panel].appendChild(el); };
   put('dog', $('td2SafetyCard'));
-  put('route', $('td2AboutCard'));
   put('route', $('tdElevationPanel'));
+  put('route', $('td2AboutCard'));
   put('when', $('td2WhenCard'));
   // Today's weather: trail-mobile.js puts it in this slot on phones and in
   // the side column on wide screens.
