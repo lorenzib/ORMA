@@ -127,3 +127,11 @@ html.tl-d #nearbyWalks{margin-top:20px;}
   html.tl-d .td2 .td2-hero .td2-stat .f b{white-space:nowrap;}
   html.tl-d .td2 .td2-hero .trail-name-gloss:not([hidden]):not(.tl-open){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 }
+
+/* Phones: "Route details" becomes "Route" so no tab wraps (10 Dec 2026). */
+html.tl-d .tl-tabs .tl-tab-short{display:none;}
+@media (max-width:600px){
+  html.tl-d .tl-tabs [role=tab]{white-space:nowrap;}
+  html.tl-d .tl-tabs .tl-tab-full{display:none;}
+  html.tl-d .tl-tabs .tl-tab-short{display:inline;}
+}
