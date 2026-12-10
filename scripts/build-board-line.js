@@ -386,7 +386,10 @@ function matchGuide(graph, guide) {
       // ever pass is refused by `judge`, and `main` adds where the gaps are.
       if (!gaps.length || gaps[gaps.length - 1].last !== i - 1) gaps.push({ km: along / 1000, metres: 0, last: i });
       const gap = gaps[gaps.length - 1];
-      gap.metres += SAMPLE_M; gap.last = i;
+      // The length of guide actually off the paths: `densify` keeps every vertex of the guide, so on a
+      // GPX with a point every few metres a flat 200 m a sample read 10 to 20 times too long (an 8 km
+      // walk printed "about 117000 m", 10 Dec 2026).
+      gap.metres += i ? meters(samples[i - 1], samples[i]) : 0; gap.last = i;
       continue;
     }
     if (waypoints[waypoints.length - 1]?.node !== node) waypoints.push({ node, sample: samples[i] });
@@ -449,7 +452,7 @@ function matchGuide(graph, guide) {
     if (key) surfaces[key] = Math.round(((surfaces[key] || 0) + edge.length / 1000) * 100) / 100;
   }
   for (const key of Object.keys(surfaces)) surfaces[key] = Math.round(surfaces[key] * 10) / 10;
-  return { line, ways: wayOrder, surfaces, meters: lineMeters(line), gaps: gaps.map(gap => ({ km: Math.round(gap.km * 100) / 100, metres: gap.metres })) };
+  return { line, ways: wayOrder, surfaces, meters: lineMeters(line), gaps: gaps.map(gap => ({ km: Math.round(gap.km * 100) / 100, metres: Math.max(10, Math.round(gap.metres / 10) * 10) })) };
 }
 
 /** Whether a drawn line is the operator's walk, and why not when it is not. */
