@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:12:47.734Z",
+  "generatedAt": "2026-12-10T20:10:22.792Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -926,15 +926,9 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
-      "details": {
-        "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
-        "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
-        "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
-        "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
-      },
+      "trailCount": 0,
+      "trails": "data/regions/apennines-trails.js?v=5c23f1a8921e",
+      "details": {},
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
@@ -1828,11 +1822,6 @@
     "aschau-baernsee-naturerlebnisweg": "bavaria",
     "aschau-bankerlweg": "bavaria",
     "unternogg-hohe-bleick": "bavaria",
-    "pnalm-a9-pescasseroli-valle-di-prato-rosso": "apennines",
-    "pnalm-d3-pescasseroli-macchiarvana": "apennines",
-    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
-    "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
-    "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2773,11 +2762,6 @@
     "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
     "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
     "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
-    "pnalm-a9-pescasseroli-valle-di-prato-rosso": "pescasseroli-sentiero-a9-valle-di-prato-rosso",
-    "pnalm-d3-pescasseroli-macchiarvana": "pescasseroli-sentiero-d3-macchiarvana",
-    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "pescasseroli-sentiero-d6-bellaveduta-colli-alti",
-    "pnalm-s4-il-campo-monna-della-rapanella": "lecce-nei-marsi-il-campo-sentiero-s4-monna-della-rapanella",
-    "pnalm-q7-ponte-del-nibbio-valle-lattara": "alvito-ponte-del-nibbio-sentiero-q7-valle-lattara",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3656,11 +3640,6 @@
     "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
     "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
     "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
-    "pescasseroli-sentiero-a9-valle-di-prato-rosso": "pnalm-a9-pescasseroli-valle-di-prato-rosso",
-    "pescasseroli-sentiero-d3-macchiarvana": "pnalm-d3-pescasseroli-macchiarvana",
-    "pescasseroli-sentiero-d6-bellaveduta-colli-alti": "pnalm-d6-pescasseroli-bellaveduta-colli-alti",
-    "lecce-nei-marsi-il-campo-sentiero-s4-monna-della-rapanella": "pnalm-s4-il-campo-monna-della-rapanella",
-    "alvito-ponte-del-nibbio-sentiero-q7-valle-lattara": "pnalm-q7-ponte-del-nibbio-valle-lattara",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

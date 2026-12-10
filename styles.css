@@ -576,6 +576,19 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   .topbar-search{flex:1 1 170px;min-width:150px;max-width:220px;padding:0 12px;margin-left:14px;}
   .topnav .links{font-size:13px;gap:0;}
   .topnav .links > a{padding:8px 6px;}
+  /* The sections never shrink; the search gives up width first, so the
+     row never runs off the screen (10 Dec: Italian labels overflowed by
+     up to 80px between 701 and 780px). */
+  .topnav .links{flex:none;}
+  .topbar-search{min-width:96px;}
+}
+/* Italian labels are longer ("Sicurezza del cane", "Le mie passeggiate"):
+   tighter padding keeps them and a usable search box on the row. */
+@media (max-width:820px) and (min-width:701px){
+  html[lang="it"] .topnav{gap:6px;}
+  html[lang="it"] .topbar-search{margin-left:8px;}
+  html[lang="it"] .topnav .links > a{padding:8px 4px;}
+  html[lang="it"] .topnav .links .account-btn{margin-left:6px;padding:0 12px;}
 }
 
 /* Language toggle (injected by i18n.js) */
@@ -1641,6 +1654,8 @@ a.notification-row--unread:hover{background:#E2E7DA;}
 .trail-visual-placeholder-icon{display:flex;align-items:center;justify-content:center;}
 .trail-visual-placeholder-label{font:700 9px/1.2 'Inter',sans-serif;letter-spacing:.04em;text-transform:uppercase;text-align:center;max-width:90%;}
 .trail-visual--clickable{cursor:pointer;}
+/* "Photo wanted" on a walk whose picture is its route map (trail-card-visual.js). */
+.trail-photo-wanted{position:absolute;left:6px;bottom:6px;z-index:1;max-width:calc(100% - 12px);box-sizing:border-box;padding:3px 7px;border-radius:999px;background:rgba(255,255,255,.94);color:#23352A;box-shadow:0 1px 3px rgba(0,0,0,.18);font:700 10px/1.2 'Inter',sans-serif;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;}
 .trail-visual--clickable::after{content:"";position:absolute;inset:0;border:2px solid transparent;border-radius:inherit;transition:border-color .15s ease;pointer-events:none;}
 .trail-visual--clickable:hover::after{border-color:rgba(46,64,52,.28);}
 
