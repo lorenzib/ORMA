@@ -20,6 +20,7 @@ A run **screens** one pool and reports what it finds. It never builds walks into
 
 - Work folders are kept in `~/.cache/orma/prescreen/<pool>` and OSM tiles are shared by every pool in `~/.cache/orma/osm-grid`.
 - A line that goes out and back **where the board's own line does** is no longer refused in the dry run: it is listed with the flag "board's own out-and-back, owner check" and the stretches, ready for the side-trip or walkedTwice call. A fold the board line does not have is still refused.
+- Where OSM has no path under a short stretch of the board's line, the builder now draws the line round it on the paths there are (the 95% and 10% checks are unchanged) and the report flags it "line goes round a gap in the map" with the place: look at that stretch on the map before building.
 - The page-word flags (lift, snowshoes, winter path, variant, stage, closed) are hints for the reader, not verdicts.
 - A run that starts from a pre-screen report still does everything from "Variant wording" in step 4 onwards: the page text, times, parks, photos, dogs, directions, findings.
 
