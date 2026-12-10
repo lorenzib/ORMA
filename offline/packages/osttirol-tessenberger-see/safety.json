@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-tessenberger-see",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 800,
+    "highestPointM": 2126,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.75446,
+    "lng": 12.462881,
+    "label": "Tessenberg, above Heinfels"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze round the Tessenberger Alm in summer: keep your dog on a short lead there and give the herd room.",
+    "The forest road is the alm’s access road: the odd farm vehicle may come by.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tessenberger See from Tessenberg": "Tessenberger See da Tessenberg",
+    "Tessenberg, above Heinfels": "Tessenberg, sopra Heinfels",
+    "Cattle graze round the Tessenberger Alm in summer: keep your dog on a short lead there and give the herd room.": "D’estate le mucche pascolano intorno alla Tessenberger Alm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "The forest road is the alm’s access road: the odd farm vehicle may come by.": "La strada forestale è l’accesso alla malga: può passare qualche mezzo agricolo."
+  }
+}

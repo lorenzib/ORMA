@@ -666,8 +666,11 @@ describe('the existing-site verification boundary',()=>{
     // Kleblealm).
     // Then 868 and 866 with Herrnsteig and the Tour de l'Armélaz removed
     // (owner, 9 December 2026: half on lanes; exposed and over the climb cap).
-    expect(catalogue).toHaveLength(868);
-    expect(currentSiteTrails(catalogue)).toHaveLength(866);
+    // Then 871 and 869 with three East Tyrol mountain walks: the Zunigalm
+    // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
+    // the Gschlösstal.
+    expect(catalogue).toHaveLength(871);
+    expect(currentSiteTrails(catalogue)).toHaveLength(869);
   });
 
   test('requires the artwork the public trail page needs',()=>{
