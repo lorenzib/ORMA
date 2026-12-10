@@ -48,7 +48,8 @@ function dogs(f) {
 
 const REGIONS = (() => { const r = new Set(facts.map(f => /Aosta/.test(f.region) ? 'the Aosta Valley' : /Piemonte/.test(f.region) ? 'Piedmont' : 'Lombardy')); return ['the Aosta Valley', 'Piedmont', 'Lombardy'].filter(x => r.has(x)); })();
 const REG = REGIONS.length > 1 ? `${REGIONS.slice(0, -1).join(', ')} and ${REGIONS[REGIONS.length - 1]}` : REGIONS[0];
-const walks = facts.map(f => build(f, { dogs, dir: 'osm-west-3', searched: '10 Dec 2026' }));
+const PUBLISHER = f => `Club Alpino Italiano (CAI) and the regional path network (${/Aosta/.test(f.region) ? 'Valle d’Aosta path register' : /Piemonte/.test(f.region) ? 'Rete del Patrimonio Escursionistico del Piemonte' : 'Rete Escursionistica Lombarda'}), as mapped on OpenStreetMap`;
+const walks = facts.map(f => { const w = build(f, { dogs, dir: 'osm-west-3', searched: '10 Dec 2026' }); return { ...w, source: { ...(w.source || {}), publisher: PUBLISHER(f) } }; });
 
 module.exports = {
   batch: `OSM west batch 3 (waymarked OSM/CAI routes, ${REG.replace('the ', '')})`,
