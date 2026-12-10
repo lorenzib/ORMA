@@ -5541,6 +5541,548 @@
         "highPoint": 765
       }
     },
+    "liguria-osm-bardineto-bric-agnellino": {
+      "highPoint": 1308,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1308
+      }
+    },
+    "liguria-osm-bardineto-bric-schenasso": {
+      "highPoint": 1161,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1161
+      }
+    },
+    "liguria-osm-bardineto-casa-forestale": {
+      "highPoint": 1240,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1240
+      }
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice": {
+      "highPoint": 1314,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1314
+      }
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
+      "highPoint": 1142,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1142
+      }
+    },
+    "liguria-osm-bardineto-pianfieno": {
+      "highPoint": 1030,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1030
+      }
+    },
+    "liguria-osm-bavastrelli-monte-antola": {
+      "highPoint": 1571,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1571
+      }
+    },
+    "liguria-osm-bavastri-passo-del-colletto": {
+      "highPoint": 1316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1316
+      }
+    },
+    "liguria-osm-caffarena-cappella-di-san-rocco": {
+      "highPoint": 1176,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1176
+      }
+    },
+    "liguria-osm-caffarena-lago-del-brugneto": {
+      "highPoint": 952,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 952
+      }
+    },
+    "liguria-osm-campori-monte-bregaceto": {
+      "highPoint": 1122,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1122
+      }
+    },
+    "liguria-osm-camposilvano-monte-penello": {
+      "highPoint": 978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 978
+      }
+    },
+    "liguria-osm-carpasio-passo-del-maro": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
+      }
+    },
+    "liguria-osm-carpeneto-rondanina": {
+      "highPoint": 989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 989
+      }
+    },
+    "liguria-osm-casanova-di-rovegno-monte-montarlone": {
+      "highPoint": 1469,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1469
+      }
+    },
+    "liguria-osm-case-il-pirolo-fontana-del-ratto": {
+      "highPoint": 965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 965
+      }
+    },
+    "liguria-osm-chiappa-colletta-delle-cianazze": {
+      "highPoint": 1344,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1344
+      }
+    },
+    "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
+      "highPoint": 1048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1048
+      }
+    },
+    "liguria-osm-corsiglia-passo-di-stre-biurche": {
+      "highPoint": 1109,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1109
+      }
+    },
+    "liguria-osm-cravasco-monte-figne": {
+      "highPoint": 1162,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1162
+      }
+    },
+    "liguria-osm-due-ponti-passo-della-rocca": {
+      "highPoint": 1236,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1236
+      }
+    },
+    "liguria-osm-fascia-pian-della-cavalla": {
+      "highPoint": 1281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1281
+      }
+    },
+    "liguria-osm-fontanigorda-monte-roccabruna": {
+      "highPoint": 1394,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1394
+      }
+    },
+    "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
+      "highPoint": 1073,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1073
+      }
+    },
+    "liguria-osm-lorsica-passo-ventarola-nord": {
+      "highPoint": 985,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 985
+      }
+    },
+    "liguria-osm-parazzuolo-monte-ramaceto": {
+      "highPoint": 1279,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1279
+      }
+    },
+    "liguria-osm-passo-dell-incisa-monte-buio": {
+      "highPoint": 1377,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1377
+      }
+    },
+    "liguria-osm-passo-della-cappelletta-monte-gottero": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
+      }
+    },
+    "liguria-osm-priosa-monte-pagliaro": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
+      }
+    },
+    "liguria-osm-rondanina-cassingheno": {
+      "highPoint": 993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 993
+      }
+    },
+    "liguria-osm-rondanina-fascia": {
+      "highPoint": 1108,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1108
+      }
+    },
+    "liguria-osm-san-bernardo-di-mendatica-mendatica": {
+      "highPoint": 1263,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1263
+      }
+    },
+    "liguria-osm-san-carlo-di-cese-monte-penello": {
+      "highPoint": 980,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 980
+      }
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
+      "highPoint": 1760,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1760
+      }
+    },
+    "liguria-osm-suvero-casoni": {
+      "highPoint": 957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 957
+      }
+    },
+    "liguria-osm-tonno-piancassina": {
+      "highPoint": 1069,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1069
+      }
+    },
+    "liguria-osm-torpiana-costa-cavallara-loop": {
+      "highPoint": 1035,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1035
+      }
+    },
+    "liguria-osm-torpiana-foce-di-cavagina": {
+      "highPoint": 1025,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1025
+      }
+    },
+    "liguria-osm-torriglia-cappella-di-garaventa": {
+      "highPoint": 1005,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1005
+      }
+    },
+    "liguria-osm-traso-monte-croce-dei-fo": {
+      "highPoint": 956,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 956
+      }
+    },
+    "liguria-osm-tre-fontane-monte-bano": {
+      "highPoint": 992,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 992
+      }
+    },
+    "liguria-osm-upega-colla-bassa": {
+      "highPoint": 1541,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1541
+      }
+    },
+    "liguria-osm-ventarola-sella-nord-del-monte-roncazi": {
+      "highPoint": 1017,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1017
+      }
+    },
+    "liguria-osm-villanoce-re-di-coppe": {
+      "highPoint": 1475,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1475
+      }
+    },
+    "liguria-osm-vobbietta-bric-delle-camere": {
+      "highPoint": 991,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 991
+      }
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "highPoint": 489,
       "snow": {

@@ -3793,6 +3793,231 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
+      "name": "Santo Stefano d’Aveto to Monte Maggiorasca",
+      "slug": "santo-stefano-d-aveto-to-monte-maggiorasca",
+      "gloss": "path 308 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Monte Maggiorasca, and back the same way"
+    },
+    "liguria-osm-villanoce-re-di-coppe": {
+      "name": "Villanoce to Re di Coppe",
+      "slug": "villanoce-to-re-di-coppe",
+      "gloss": "path 315 from Villanoce up through the woods and open slopes of the Val d’Aveto to Re di Coppe, and back the same way"
+    },
+    "liguria-osm-chiappa-colletta-delle-cianazze": {
+      "name": "Chiappa to Colletta delle Cianazze",
+      "slug": "chiappa-to-colletta-delle-cianazze",
+      "gloss": "path 620 from Chiappa up through the woods and open slopes of the Valbrevenna to Colletta delle Cianazze, and back the same way"
+    },
+    "liguria-osm-bavastri-passo-del-colletto": {
+      "name": "Bavastri to Passo del Colletto",
+      "slug": "bavastri-to-passo-del-colletto",
+      "gloss": "path 615 from Bavastri up through the woods and open slopes of the Antola park to Passo del Colletto, and back the same way"
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice": {
+      "name": "Bardineto to Giogo di Giustenice",
+      "slug": "bardineto-to-giogo-di-giustenice",
+      "gloss": "the waymarked path from Bardineto up through the woods and open slopes of the upper Val Bormida to Giogo di Giustenice, and back the same way"
+    },
+    "liguria-osm-parazzuolo-monte-ramaceto": {
+      "name": "Parazzuolo to Monte Ramaceto",
+      "slug": "parazzuolo-to-monte-ramaceto",
+      "gloss": "path 257C from Parazzuolo up through the woods and open slopes of the Val d’Aveto to Monte Ramaceto, past Bocca di Feia, and back the same way"
+    },
+    "liguria-osm-san-bernardo-di-mendatica-mendatica": {
+      "name": "San Bernardo di Mendatica to Mendatica",
+      "slug": "san-bernardo-di-mendatica-to-mendatica",
+      "gloss": "path 360C from San Bernardo di Mendatica down through the woods and open slopes of the upper Valle Arroscia to Mendatica, and back the same way"
+    },
+    "liguria-osm-bardineto-casa-forestale": {
+      "name": "Bardineto to Casa Forestale",
+      "slug": "bardineto-to-casa-forestale",
+      "gloss": "the waymarked path from Bardineto up through the woods and open slopes of the upper Val Bormida to Casa Forestale, and back the same way"
+    },
+    "liguria-osm-cravasco-monte-figne": {
+      "name": "Cravasco to Monte Figne",
+      "slug": "cravasco-to-monte-figne",
+      "gloss": "path 255C from Cravasco up through the woods and open slopes of the Val Polcevera hills to Monte Figne, past Prato Perseghin, and back the same way"
+    },
+    "liguria-osm-bardineto-bric-schenasso": {
+      "name": "Bardineto to Bric Schenasso",
+      "slug": "bardineto-to-bric-schenasso",
+      "gloss": "path 360C from Bardineto up through the woods and open slopes of the upper Val Bormida to Bric Schenasso, past Casa Dondella, and back the same way"
+    },
+    "liguria-osm-corsiglia-passo-di-stre-biurche": {
+      "name": "Corsiglia to Passo di Stre Biurche",
+      "slug": "corsiglia-to-passo-di-stre-biurche",
+      "gloss": "path 213 from Corsiglia up through the woods and open slopes of the Val Fontanabuona to Passo di Stre Biurche, and back the same way"
+    },
+    "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
+      "name": "Colli di Valletti to Sella del Monte Porcile",
+      "slug": "colli-di-valletti-to-sella-del-monte-porcile",
+      "gloss": "path 610 from Colli di Valletti up through the woods and open slopes of the upper Val di Vara to Sella del Monte Porcile, and back the same way"
+    },
+    "liguria-osm-torpiana-costa-cavallara-loop": {
+      "name": "Torpiana and Costa Cavallara loop",
+      "slug": "torpiana-and-costa-cavallara-loop",
+      "gloss": "a loop on path 132 from Torpiana, through the woods and open slopes of the Val di Vara"
+    },
+    "liguria-osm-bardineto-pianfieno": {
+      "name": "Bardineto to Pianfieno",
+      "slug": "bardineto-to-pianfieno",
+      "gloss": "the waymarked path from Bardineto up through the woods and open slopes of the upper Val Bormida to Pianfieno, and back the same way"
+    },
+    "liguria-osm-torpiana-foce-di-cavagina": {
+      "name": "Torpiana to Foce di Cavagina",
+      "slug": "torpiana-to-foce-di-cavagina",
+      "gloss": "path 131 from Torpiana up through the woods and open slopes of the Val di Vara to Foce di Cavagina, and back the same way"
+    },
+    "liguria-osm-ventarola-sella-nord-del-monte-roncazi": {
+      "name": "Ventarola to Sella nord del Monte Roncazi",
+      "slug": "ventarola-to-sella-nord-del-monte-roncazi",
+      "gloss": "path 220 from Ventarola up through the woods and open slopes of the Val d’Aveto to Sella nord del Monte Roncazi, and back the same way"
+    },
+    "liguria-osm-tre-fontane-monte-bano": {
+      "name": "Tre Fontane to Monte Bano",
+      "slug": "tre-fontane-to-monte-bano",
+      "gloss": "path 314 from Tre Fontane up through the woods and open slopes of the Valle Scrivia to Monte Bano, and back the same way"
+    },
+    "liguria-osm-carpeneto-rondanina": {
+      "name": "Carpeneto to Rondanina",
+      "slug": "carpeneto-to-rondanina",
+      "gloss": "path 629 from Carpeneto up through the woods and open slopes of the Antola park to Rondanina, and back the same way"
+    },
+    "liguria-osm-san-carlo-di-cese-monte-penello": {
+      "name": "San Carlo di Cese to Monte Penello",
+      "slug": "san-carlo-di-cese-to-monte-penello",
+      "gloss": "path 203 from San Carlo di Cese up through the woods and open slopes of the hills above Genoa to Monte Penello, past Punta del Corno, and back the same way"
+    },
+    "liguria-osm-camposilvano-monte-penello": {
+      "name": "Camposilvano to Monte Penello",
+      "slug": "camposilvano-to-monte-penello",
+      "gloss": "path 252C from Camposilvano up through the woods and open slopes of the hills above Genoa to Monte Penello, past Colle Gandolfi, and back the same way"
+    },
+    "liguria-osm-case-il-pirolo-fontana-del-ratto": {
+      "name": "Case il Pirolo to Fontana del Ratto",
+      "slug": "case-il-pirolo-to-fontana-del-ratto",
+      "gloss": "path 153C from Case il Pirolo up through the woods and open slopes of the Val di Vara to Fontana del Ratto, and back the same way"
+    },
+    "liguria-osm-suvero-casoni": {
+      "name": "Suvero to Casoni",
+      "slug": "suvero-to-casoni",
+      "gloss": "path 154 from Suvero up through the woods and open slopes of the Val di Vara to Casoni, and back the same way"
+    },
+    "liguria-osm-traso-monte-croce-dei-fo": {
+      "name": "Traso to Monte Croce dei Fo",
+      "slug": "traso-to-monte-croce-dei-fo",
+      "gloss": "path 404 from Traso up through the woods and open slopes of the upper Val Bisagno to Monte Croce dei Fo, and back the same way"
+    },
+    "liguria-osm-caffarena-lago-del-brugneto": {
+      "name": "Caffarena to Lago del Brugneto",
+      "slug": "caffarena-to-lago-del-brugneto",
+      "gloss": "path 601C from Caffarena down through the woods and open slopes of the Antola park to Lago del Brugneto, past Albora, and back the same way"
+    },
+    "liguria-osm-passo-della-cappelletta-monte-gottero": {
+      "name": "Passo della Cappelletta to Monte Gottero",
+      "slug": "passo-della-cappelletta-to-monte-gottero",
+      "gloss": "path 116 from Passo della Cappelletta up through the woods and open slopes of the upper Val di Vara to Monte Gottero, and back the same way"
+    },
+    "liguria-osm-bavastrelli-monte-antola": {
+      "name": "Bavastrelli to Monte Antola",
+      "slug": "bavastrelli-to-monte-antola",
+      "gloss": "path 602 from Bavastrelli up through the woods and open slopes of the Antola park to Monte Antola, and back the same way"
+    },
+    "liguria-osm-upega-colla-bassa": {
+      "name": "Upega to Colla Bassa",
+      "slug": "upega-to-colla-bassa",
+      "gloss": "path 381C from Upega up through the woods and open slopes of the upper Valle Arroscia to Colla Bassa, past Costa Simone, and back the same way"
+    },
+    "liguria-osm-casanova-di-rovegno-monte-montarlone": {
+      "name": "Casanova di Rovegno to Monte Montarlone",
+      "slug": "casanova-di-rovegno-to-monte-montarlone",
+      "gloss": "path 205 from Casanova di Rovegno up through the woods and open slopes of the upper Val Trebbia to Monte Montarlone, past Passo Vallersone, and back the same way"
+    },
+    "liguria-osm-fontanigorda-monte-roccabruna": {
+      "name": "Fontanigorda to Monte Roccabruna",
+      "slug": "fontanigorda-to-monte-roccabruna",
+      "gloss": "path 203 from Fontanigorda up through the woods and open slopes of the upper Val Trebbia to Monte Roccabruna, past Passo del Gifarco, and back the same way"
+    },
+    "liguria-osm-passo-dell-incisa-monte-buio": {
+      "name": "Passo dell’Incisa to Monte Buio",
+      "slug": "passo-dell-incisa-to-monte-buio",
+      "gloss": "path 625 from Passo dell’Incisa up through the woods and open slopes of the Valbrevenna to Monte Buio, and back the same way"
+    },
+    "liguria-osm-bardineto-bric-agnellino": {
+      "name": "Bardineto to Bric Agnellino",
+      "slug": "bardineto-to-bric-agnellino",
+      "gloss": "the waymarked path from Bardineto up through the woods and open slopes of the upper Val Bormida to Bric Agnellino, and back the same way"
+    },
+    "liguria-osm-fascia-pian-della-cavalla": {
+      "name": "Fascia to Pian della Cavalla",
+      "slug": "fascia-to-pian-della-cavalla",
+      "gloss": "path 617 from Fascia up through the woods and open slopes of the Antola park to Pian della Cavalla, and back the same way"
+    },
+    "liguria-osm-due-ponti-passo-della-rocca": {
+      "name": "Due Ponti to Passo della Rocca",
+      "slug": "due-ponti-to-passo-della-rocca",
+      "gloss": "path 225 from Due Ponti up through the woods and open slopes of the upper Val Trebbia to Passo della Rocca, past Canale, and back the same way"
+    },
+    "liguria-osm-caffarena-cappella-di-san-rocco": {
+      "name": "Caffarena to Cappella di San Rocco",
+      "slug": "caffarena-to-cappella-di-san-rocco",
+      "gloss": "path 613 from Caffarena up through the woods and open slopes of the Antola park to Cappella di San Rocco, and back the same way"
+    },
+    "liguria-osm-priosa-monte-pagliaro": {
+      "name": "Priosa to Monte Pagliaro",
+      "slug": "priosa-to-monte-pagliaro",
+      "gloss": "path 254C from Priosa up through the woods and open slopes of the Val d’Aveto to Monte Pagliaro, and back the same way"
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
+      "name": "Bardineto to Giogo di Giustenice via Pianfieno",
+      "slug": "bardineto-to-giogo-di-giustenice-via-pianfieno",
+      "gloss": "path 356C from Bardineto up through the woods and open slopes of the upper Val Bormida to Giogo di Giustenice, past Pianfieno, and back the same way"
+    },
+    "liguria-osm-campori-monte-bregaceto": {
+      "name": "Campori to Monte Bregaceto",
+      "slug": "campori-to-monte-bregaceto",
+      "gloss": "path 302 from Campori up through the woods and open slopes of the Val Sturla to Monte Bregaceto, past Lago di Giacopiane, and back the same way"
+    },
+    "liguria-osm-rondanina-fascia": {
+      "name": "Rondanina to Fascia",
+      "slug": "rondanina-to-fascia",
+      "gloss": "path 628 from Rondanina up through the woods and open slopes of the Antola park to Fascia, and back the same way"
+    },
+    "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
+      "name": "Lago delle Lame to Cascata della Ravezza",
+      "slug": "lago-delle-lame-to-cascata-della-ravezza",
+      "gloss": "path 314 from Lago delle Lame across through the woods and open slopes of the Val d’Aveto to Cascata della Ravezza, and back the same way"
+    },
+    "liguria-osm-tonno-piancassina": {
+      "name": "Tonno to Piancassina",
+      "slug": "tonno-to-piancassina",
+      "gloss": "path 618 from Tonno up through the woods and open slopes of the Valbrevenna to Piancassina, and back the same way"
+    },
+    "liguria-osm-carpasio-passo-del-maro": {
+      "name": "Carpasio to Passo del Maro",
+      "slug": "carpasio-to-passo-del-maro",
+      "gloss": "path 217C from Carpasio up through the woods and open slopes of the Valle Argentina to Passo del Maro, and back the same way"
+    },
+    "liguria-osm-torriglia-cappella-di-garaventa": {
+      "name": "Torriglia to Cappella di Garaventa",
+      "slug": "torriglia-to-cappella-di-garaventa",
+      "gloss": "path 609 from Torriglia up through the woods and open slopes of the Antola park to Cappella di Garaventa, and back the same way"
+    },
+    "liguria-osm-rondanina-cassingheno": {
+      "name": "Rondanina to Cassingheno",
+      "slug": "rondanina-to-cassingheno",
+      "gloss": "path 630 from Rondanina up through the woods and open slopes of the Antola park to Cassingheno, and back the same way"
+    },
+    "liguria-osm-vobbietta-bric-delle-camere": {
+      "name": "Vobbietta to Bric delle Camere",
+      "slug": "vobbietta-to-bric-delle-camere",
+      "gloss": "path 508 from Vobbietta up through the woods and open slopes of the hills to Bric delle Camere, and back the same way"
+    },
+    "liguria-osm-lorsica-passo-ventarola-nord": {
+      "name": "Lorsica to Passo Ventarola Nord",
+      "slug": "lorsica-to-passo-ventarola-nord",
+      "gloss": "path 255C from Lorsica up through the woods and open slopes of the hills to Passo Ventarola Nord, and back the same way"
     }
   }
 }

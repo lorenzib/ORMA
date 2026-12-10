@@ -1597,6 +1597,13 @@
       ],
       "highPoint": 2039
     },
+    "liguria-osm-upega-colla-bassa": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1541
+    },
     "limone-cascata-di-sopino": {
       "regions": [
         "IT-25-BS-02"
