@@ -1635,7 +1635,10 @@
 
     function primeTrailLink(link){
       if(!link || !window.DoloPawsRegionalData || typeof window.DoloPawsRegionalData.primeTrailDetail !== 'function') return;
-      const id = new URL(link.href, window.location.href).searchParams.get('id');
+      // A walk's own page (trails/<slug>.html) or the app page (trail.html?id=).
+      const url = new URL(link.href, window.location.href);
+      const page = url.pathname.match(/\/trails\/([^/]+)\.html$/);
+      const id = window.DoloPawsRegionalData.resolveTrailId(page ? decodeURIComponent(page[1]) : url.searchParams.get('id'));
       const trail = id && trails.find(item => item.id === id);
       if(trail) window.DoloPawsRegionalData.primeTrailDetail(trail);
     }
@@ -1644,7 +1647,7 @@
     // selected public trail before navigation so the detail page does not
     // need another network round trip before it can paint.
     document.addEventListener('pointerdown', event => {
-      const link = event.target.closest('a[href*="trail.html?id="]');
+      const link = event.target.closest('a[href*="trail.html?id="], a[href*="trails/"]');
       if(link) primeTrailLink(link);
     }, { capture:true, passive:true });
     const valleyDropdown = window.OrmaAreaDropdown.enhance(valleySelect);
@@ -2696,7 +2699,7 @@
         const reason = verdict.steepness && verdict.category !== 'strong-option' ? steepnessReason(verdict.steepness) : reasonIsWater
           ? (t.waterSources.length === 1 ? bt('browse.card.waterOne', 'Water access listed at one point') : bt('browse.card.waterMany', 'Water access listed at {n} points', { n: t.waterSources.length }))
           : (t.shadeCoverage >= 50 ? bt('browse.card.shade', '{pct}% shade along the route', { pct: t.shadeCoverage }) : '');
-        const openHref = `trail.html?id=${encodeURIComponent(t.id)}&from=${encodeURIComponent(browseStateTarget())}`;
+        const openHref = window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(t.id, { from: browseStateTarget() }) : `trail.html?id=${encodeURIComponent(t.id)}&from=${encodeURIComponent(browseStateTarget())}`;
         const isCompared = compareIds.includes(t.id);
         const compareDisabled = !isCompared && compareIds.length >= compareApi.MAX_TRAILS;
         // The one trail card (styles.css .tcard): the verdict for this dog on

@@ -999,7 +999,7 @@ document.addEventListener('DOMContentLoaded', function(){
       var ratingHtml = e.rating
         ? '<span class="jn-stars" aria-label="' + esc(translate('journal.ratingValue', '{rating} out of 5', { rating:e.rating })) + '">' + stars(e.rating) + '</span>'
         : '';
-      var link = e.trailId ? '<a class="btn btn--sm" href="trail.html?id=' + encodeURIComponent(e.trailId) + '&from=journal.html">' + esc(window.t('journal.walkAgain')) + '</a>' : '';
+      var link = e.trailId ? '<a class="btn btn--sm" href="' + esc(window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(e.trailId, { from: 'journal.html' }) : 'trail.html?id=' + encodeURIComponent(e.trailId) + '&from=journal.html') + '">' + esc(window.t('journal.walkAgain')) + '</a>' : '';
       var open = state.open === e.id;
       var act = function(attr, label){ return '<button type="button" class="btn btn--sm" ' + attr + '="' + esc(e.id) + '">' + esc(label) + '</button>'; };
       var extras = (ratingHtml || e.cond || faces)

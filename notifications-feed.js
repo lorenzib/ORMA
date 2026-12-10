@@ -120,7 +120,7 @@
           + (flag.confirmationSource === 'community' && flag.confirmations > 0
             ? (flag.confirmations === 1 ? tx('Confirmed by 1 walker.') : tx('Confirmed by {count} walkers.', { count: flag.confirmations }))
             : tx('Community report, conditions can change.')),
-        href: 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(flag.trailId) : (flag.trailId))),
+        href: (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(flag.trailId) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(flag.trailId) : (flag.trailId)))),
       });
     });
 
@@ -166,7 +166,7 @@
           icon: 'verified', alert: false, group: 'earlier', timeLabel: shortDate(entry.date),
           title: trailDisplayName(t),
           body: auditLine(t),
-          href: 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)))
+          href: (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(t.id) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id))))
         });
       });
 

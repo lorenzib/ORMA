@@ -20,13 +20,14 @@ const slugOverrides = loadSlugOverrides(root);
 const slugs = assignSlugs(trails, slugOverrides);
 
 /** The loader's public API, run against the real manifest in a bare sandbox. */
-function loadRegionalApi(search) {
+function loadRegionalApi(search, { lang = 'en', app = false } = {}) {
   const written = [];
   const sandbox = {
     window: { DoloPawsRegionManifest: manifest, location: { search }, dispatchEvent() {}, addEventListener() {} },
     document: {
       currentScript: { dataset: { defaultRegion: 'trail' } },
       createElement: () => ({}), head: { appendChild() {} }, write(chunk) { written.push(chunk); },
+      documentElement: { lang, classList: { contains: name => app && name === 'orma-app' } },
     },
     sessionStorage: { setItem() {} },
     URLSearchParams, Set, Promise, CustomEvent: function () {}, console,
@@ -113,9 +114,22 @@ describe('a trail URL reads as the trail, and the id stays the key', () => {
     const sample = trails.find(trail => /^osm-/.test(trail.id));
     expect(api.slugFor(sample.id)).toBe(manifest.trailSlug[sample.id]);
     expect(api.slugFor({ id: sample.id })).toBe(manifest.trailSlug[sample.id]);
-    expect(api.trailHref({ id: sample.id })).toBe(`trail.html?id=${manifest.trailSlug[sample.id]}`);
-    expect(api.trailHref({ id: sample.id }, { from: 'collections.html' }))
-      .toBe(`trail.html?id=${manifest.trailSlug[sample.id]}&from=collections.html`);
+    // A published walk's link is its own page, the address search knows...
+    const slug = manifest.trailSlug[sample.id];
+    expect(api.trailHref({ id: sample.id })).toBe(`trails/${slug}.html`);
+    expect(api.trailHref(slug)).toBe(`trails/${slug}.html`);
+    expect(api.trailHref({ id: sample.id }, { from: 'collections.html', date: '' }))
+      .toBe(`trails/${slug}.html?from=collections.html`);
+    // ...an Italian reader's is the Italian copy...
+    const italian = loadRegionalApi('?id=osm-19974725', { lang: 'it' }).api;
+    expect(italian.trailHref(sample.id)).toBe(`it/trails/${slug}.html`);
+    // ...and the app page stays for a walk with no page and inside the iPhone app.
+    const draft = manifest.noPage[0];
+    expect(draft).toBeTruthy();
+    expect(fs.existsSync(path.join(root, 'trails', `${manifest.trailSlug[draft]}.html`))).toBe(false);
+    expect(api.trailHref(draft, { from: 'saved.html' })).toBe(`trail.html?id=${manifest.trailSlug[draft]}&from=saved.html`);
+    const app = loadRegionalApi('?id=osm-19974725', { app: true }).api;
+    expect(app.trailHref(sample.id)).toBe(`trail.html?id=${slug}`);
     // An unknown trail keeps a working link rather than an empty one.
     expect(api.slugFor('no-such-trail')).toBe('no-such-trail');
   });
@@ -204,7 +218,7 @@ describe('the static pages and the app agree on the slug', () => {
       if (PASSES_THROUGH.has(name) || name.endsWith('.test.js')) continue;
       const source = fs.readFileSync(path.join(root, name), 'utf8');
       if (!source.includes('trail.html?id=')) continue;
-      if (source.includes('slugFor')) continue;
+      if (source.includes('slugFor') || source.includes('.trailHref(')) continue;
       offenders.push(name);
     }
     expect(offenders).toEqual([]);

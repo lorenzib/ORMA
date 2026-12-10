@@ -815,7 +815,7 @@
           // Name on one line, the area under it, as on the homepage menu.
           const a = document.createElement('a');
           a.className = 'nav-dogmenu-item nav-dogmenu-recent';
-          a.href = prefix + 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id)));
+          a.href = prefix + (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(item.id) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id))));
           const name = document.createElement('span');
           name.className = 'nav-dogmenu-recent-name';
           name.textContent = item.name;

@@ -3560,9 +3560,12 @@ function liScoredSubject(profile){
  * asked silently.
  */
 function liTrailHref(trailId){
-  const query = [`id=${encodeURIComponent(trailId)}`];
-  if(liWalkDate && liWalkDate !== liDateOffsetIso(0)) query.push(`date=${encodeURIComponent(liWalkDate)}`);
+  const date = liWalkDate && liWalkDate !== liDateOffsetIso(0) ? liWalkDate : '';
   const here = `${window.location.pathname || ''}${window.location.search || ''}`;
+  const regional = window.DoloPawsRegionalData;
+  if(regional && regional.trailHref) return regional.trailHref(trailId, { date, from: here });
+  const query = [`id=${encodeURIComponent(trailId)}`];
+  if(date) query.push(`date=${encodeURIComponent(date)}`);
   if(here) query.push(`from=${encodeURIComponent(here)}`);
   return `trail.html?${query.join('&')}`;
 }
