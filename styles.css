@@ -576,6 +576,19 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   .topbar-search{flex:1 1 170px;min-width:150px;max-width:220px;padding:0 12px;margin-left:14px;}
   .topnav .links{font-size:13px;gap:0;}
   .topnav .links > a{padding:8px 6px;}
+  /* The sections never shrink; the search gives up width first, so the
+     row never runs off the screen (10 Dec: Italian labels overflowed by
+     up to 80px between 701 and 780px). */
+  .topnav .links{flex:none;}
+  .topbar-search{min-width:96px;}
+}
+/* Italian labels are longer ("Sicurezza del cane", "Le mie passeggiate"):
+   tighter padding keeps them and a usable search box on the row. */
+@media (max-width:820px) and (min-width:701px){
+  html[lang="it"] .topnav{gap:6px;}
+  html[lang="it"] .topbar-search{margin-left:8px;}
+  html[lang="it"] .topnav .links > a{padding:8px 4px;}
+  html[lang="it"] .topnav .links .account-btn{margin-left:6px;padding:0 12px;}
 }
 
 /* Language toggle (injected by i18n.js) */

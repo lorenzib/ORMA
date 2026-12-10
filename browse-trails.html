@@ -347,8 +347,11 @@
      is a compact row: photo left, facts right, four to a screen.
      ============================================================ */
   @media(max-width:700px){
-    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
-    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    /* The dog line sits beside the title when it fits whole; otherwise it
+       takes its own row under it instead of leaving a word alone on a
+       second line (10 Dec). It does not shrink, so it never breaks early. */
+    .browse-design-head{flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{flex:0 0 auto;max-width:100%;margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
     #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
