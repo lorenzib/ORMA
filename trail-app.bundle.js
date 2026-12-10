@@ -19737,11 +19737,21 @@ function addAlongTheWayMarks(map, t, beforeId){
   map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
     paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
   const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  const lngs = t.path.map(q => q[1]);
+  const midLng = (Math.min(...lngs) + Math.max(...lngs)) / 2;
+  const placed = [];
   marks.points.forEach(p => {
     const el = document.createElement('div');
     el.className = 'along-mark along-mark--' + p.kind;
     el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
-    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+    // A mark in the east half of the walk puts its label to the left, so it
+    // stays on the map rather than running off the right edge (10 Dec 2026).
+    // Two marks close together point their labels opposite ways.
+    const near = placed.find(q => Math.hypot((q.at[0] - p.at[0]) * 111, (q.at[1] - p.at[1]) * 111 * Math.cos(p.at[0] * Math.PI / 180)) < 0.6);
+    const flip = near ? !near.flip : p.at[1] > midLng;
+    placed.push({ at:p.at, flip });
+    if(flip) el.classList.add('along-mark--flip');
+    new maplibregl.Marker({ element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
   showStretch = ranges => {
     const pieces = along.pieces(t, ranges);
