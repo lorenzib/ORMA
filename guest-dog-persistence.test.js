@@ -90,7 +90,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).toContain("'hp.sug.topFor': 'Migliori abbinamenti per {name}'");
     const html = read('index.html');
     expect(html).toContain('data-i18n-ph="hp.search.ph"');
-    expect(html).toContain('<span id="hpDogLabel" data-i18n="hp.preset.medium.name">Medium dog</span>');
+    // The hidden "Preview as" dog picker is gone (owner, 9 Dec 2026).
+    expect(html).not.toContain('id="hpDogPill"');
     expect(html).toContain('<span data-i18n="hp.filters.button">Filter trails</span>');
     expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search</button>');
     // The label is the season ("This autumn"), set by homepage-search.js from seasonal-chips.js.

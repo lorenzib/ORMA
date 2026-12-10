@@ -991,7 +991,8 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
 }
 .guide-hero .sub{font-size:15px;color:var(--ink-soft);line-height:1.6;}
-.guide-article{max-width:var(--wrap);margin:30px auto 0;padding:0 var(--wrap-gutter) 60px;box-sizing:border-box;}
+/* The About page reads as a letter: keep its narrow centred column. */
+.guide-article{max-width:760px;margin:30px auto 0;padding:0 24px 60px;}
 .guide-context-return{display:inline-flex;margin:0 0 18px;color:var(--accent);font-size:13px;font-weight:700;text-decoration:none;}
 .guide-context-return:hover{text-decoration:underline;}
 .guide-page-nav{margin:0 0 24px;padding:16px 18px;background:var(--sage-dim);border:1px solid #d3dbcf;border-radius:14px;}
@@ -2403,8 +2404,6 @@ body.map-fs-open{overflow:hidden;}
 .hp-search-icon{color:var(--ink-soft);flex:none;}
 #hpSearch{flex:1;min-width:0;border:none;outline:none;font-family:'Inter',sans-serif;font-size:15px;color:var(--ink);background:none;}
 #hpSearch::placeholder{color:#9AA69B;}
-.hp-dogpill{display:inline-flex;align-items:center;gap:7px;background:var(--sage-dim);border:none;border-radius:999px;padding:6px 12px 6px 9px;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer;font-family:'Inter',sans-serif;white-space:nowrap;}
-.hp-dog-emoji{font-size:15px;}
 .hp-filter-row{display:flex;gap:8px;flex-wrap:wrap;padding:10px 4px 2px;border-top:1px solid #EDE9DD;margin-top:4px;}
 .hp-filt-wrap{flex:1;min-width:150px;}
 .hp-filt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:1.5px solid var(--paper-line);border-radius:12px;padding:9px 12px;font-size:13px;color:var(--ink);background:#fff;cursor:pointer;font-family:'Inter',sans-serif;box-sizing:border-box;}
@@ -4503,7 +4502,7 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
    the tap. The first list is given position:relative to anchor that area;
    the second is already positioned on a map or a photo. */
 @media (max-width:700px){
-  :is(.hp-guestbar-cta,.hp-dogpill,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
+  :is(.hp-guestbar-cta,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
       .browse-search-submit,.browse-chip,.li-filt,.browse-saved-only,.browse-view-toggle button,.browse-offseason button,.browse-card-compare,.page-btn,
       .td2-verdict-why,.td-layer-switch button,.td2-mobile-card-toggle,.td2-nearby-walks-filter button,.td2-nearby-walk-show,.td2-nearby-walks-all,
       .td2-weather-source,.td2-fc6 summary,.safety-row-guide,.td2-maps-link,.add-photo-btn,.add-review-btn,.tp-rate-paws button,
@@ -4513,7 +4512,7 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
       .wr-back,.planner-shape,.compare-open,.compare-remove,.sc-score-option,.legal-toc a,.legal-updated a,
       .li-draw-route,.li-new,.li-location-nudge-dismiss,.li-chip,.li-saved-toggle,.li-list-showall,.li-alternatives-heading a,
       .breed-selection-chip,#dogPhotoAddBtn){position:relative;}
-  :is(.hp-guestbar-cta,.hp-dogpill,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
+  :is(.hp-guestbar-cta,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
       .browse-search-submit,.browse-chip,.li-filt,.browse-saved-only,.browse-view-toggle button,.browse-offseason button,.browse-card-compare,.page-btn,
       .td2-verdict-why,.td-layer-switch button,.td2-mobile-card-toggle,.td2-nearby-walks-filter button,.td2-nearby-walk-show,.td2-nearby-walks-all,
       .td2-weather-source,.td2-fc6 summary,.safety-row-guide,.td2-maps-link,.add-photo-btn,.add-review-btn,.tp-rate-paws button,

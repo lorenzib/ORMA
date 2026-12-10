@@ -149,6 +149,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
    directions underneath were the quieter of them. Same setting as the rest of
    the card now. */
 #matchDescription{font-size:14px;line-height:1.65;color:#3A473C;margin:0;font-family:'Inter',sans-serif;}
+#td2GoodToKnow{font-size:14px;line-height:1.65;color:#3A473C;font-family:'Inter',sans-serif;}
 .trail-data-details{margin-top:22px;font-size:12px;color:#8a8d80;}
 .trail-data-details summary{cursor:pointer;}
 
@@ -1053,7 +1054,33 @@ body{background:#EFECE2;}
 .td2-about-getting .td2-maps-link{display:inline-flex;margin-top:10px;}
 .td2-story .trail-photos-list{grid-template-columns:repeat(3,minmax(0,1fr));}
 .td2-story>.td2-card,.td2-logistics>.td2-card,.td2-map-stack>.td2-card{scroll-margin-top:88px;}
-.td2-good-to-know{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#F5F2E8;color:#2E4034;font-size:14px;line-height:1.5;}
+.td2-good-to-know{margin:10px 0 0;font-size:14px;line-height:1.65;color:#3A473C;font-family:'Inter',sans-serif;}
+/* About this walk + Your walk, step by step (owner's layout B, 9 Dec 2026).
+   Print icons sit bare at the score-reasons size, as elsewhere on the page. */
+.tp-about-rows{list-style:none;margin:12px 0 0;padding:0;}
+.tp-about-rows li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #EFEDE4;font-size:15px;line-height:1.45;color:#56665A;}
+.tp-about-rows li b{color:#2E4034;margin-right:4px;}
+.tp-about-rows .orma-icon{width:28px;height:28px;flex:none;}
+.tp-walk{list-style:none;counter-reset:tpstep;margin:6px 0 0;padding:0;display:grid;gap:12px;}
+.tp-step{counter-increment:tpstep;position:relative;padding-left:36px;font-size:15px;line-height:1.5;}
+.tp-step::before{content:counter(tpstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}
+.tp-step--look,.tp-step--note{counter-increment:none;}
+.tp-step--look::before,.tp-step--note::before{content:none;}
+.tp-step--note{color:#56665A;font-size:14px;}
+.tp-step-k{margin:0 0 8px;font-weight:800;font-size:16px;color:#2E4034;}
+.tp-start{display:flex;gap:16px;align-items:flex-start;}
+.tp-start-outline{flex:none;width:132px;height:96px;border-radius:12px;background:#E7EEE3;}
+.tp-start-copy{min-width:0;}
+.tp-start-line{margin:0 0 4px;color:#56665A;}
+.tp-start-line b{display:inline-block;min-width:44px;margin-right:6px;font-size:13px;color:#56665A;}
+.tp-start-maps .td2-maps-link:not([hidden]){display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 16px;border-radius:10px;background:#3D5445;color:#fff;font-weight:700;font-size:15px;text-decoration:none;}
+.tp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}
+.tp-look-k{font-size:13px;font-weight:700;color:#56665A;}
+.tp-sign{display:inline-block;font-weight:800;font-size:14px;}
+.tp-sign--board{padding:6px 26px 6px 12px;border-radius:3px 0 0 3px;background:#F6CF6B;color:#2A2A1C;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}
+.tp-sign--waymark,.tp-sign--landmark{padding:6px 12px;border-radius:10px;background:#EAF3F6;color:#2E4034;}
+.tp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;font-size:15px;}
+@media (max-width:600px){.tp-start{flex-direction:column;gap:10px;}}
 .td2-when p{margin:6px 0;font-size:14px;line-height:1.5;color:#2E4034;}
 .td2-when .sp-src{font-size:12.5px;color:#657369;}
 .td2-when .sp-src a{color:#3E7A91;}
@@ -1469,11 +1496,8 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 #td2Hazards{padding:18px 20px;}
   .td2 #tpRoute{order:40;}
   .td2 #td2ParkingCard{order:41;}
-  .td2 #td2GettingAroundCard{order:42;margin-top:12px;}
-  .td2 #td2ParkingCard,.td2 #td2GettingAroundCard{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
-  .td2 #td2ParkingCard>.td2-kick,.td2 #td2GettingAroundCard>.td2-kick{display:none;}
-  .td2 #td2ParkingCard .td2-park .t,.td2 #td2GettingAroundCard .td2-park .t{color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
-  .td2 #td2ParkingCard .td2-park .s,.td2 #td2GettingAroundCard .td2-park .s{font-size:16px;line-height:1.55;}
+  .td2 #td2ParkingCard{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 #td2ParkingCard>.td2-kick{display:block;margin:0 0 12px;color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 #td2WhenCard{order:50;padding:0;border:0;background:none;}
   .td2 #td2WhenBody{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
   .td2 .td2-when .sp-months{max-width:none;gap:6px;}
@@ -1906,21 +1930,18 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
              up here where it helps choose a trail; the technical data
              footnote lives at the very end of the page. -->
         <div class="td2-card td2-section td2-about" id="td2AboutCard">
-          <div class="td2-kick" id="tpAbout" style="margin-bottom:14px;" data-i18n="trail.aboutTitle">About this trail</div>
+          <div class="td2-kick" id="tpAbout" style="margin-bottom:14px;" data-i18n="trail.aboutWalk">About this walk</div>
           <div class="tp-body">
             <p id="matchDescription" style="margin-top:0;"></p>
+            <ul id="td2AboutRows" class="tp-about-rows" hidden></ul>
             <p id="td2GoodToKnow" class="td2-good-to-know" hidden></p>
           </div>
           <h2 class="tp-h" id="tpRoute" data-i18n="qa.accessTitle">Getting there</h2>
           <section class="td2-about-getting" id="td2ParkingCard" aria-labelledby="td2GettingThereHeading">
-            <div class="td2-kick" id="td2GettingThereHeading"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span data-i18n="qa.accessTitle">Getting there</span></div>
-            <div class="td2-parking-grid" id="td2ParkingGrid"></div>
-            <a id="td2MapsLink" class="td2-maps-link" href="#" target="_blank" rel="noopener" hidden data-i18n="page.trail.directionsToTheRecommendedStart">Directions to the recommended start →</a>
+            <div class="td2-kick" id="td2GettingThereHeading" data-i18n="page.trail.walkStepByStep">Your walk, step by step</div>
+            <ol class="tp-walk" id="td2ParkingGrid"></ol>
+            <a id="td2MapsLink" class="td2-maps-link" href="#" target="_blank" rel="noopener" hidden data-i18n="page.trail.directionsToTheStart">Directions to the start</a>
             <span id="td2MapsStatus" class="parking-directions-status" role="status" aria-live="polite"></span>
-          </section>
-          <section class="td2-about-around" id="td2GettingAroundCard" aria-labelledby="td2GettingAroundHeading">
-            <div class="td2-kick" id="td2GettingAroundHeading"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l5-5 4 4 7-9"></path><path d="M15 7h5v5"></path></svg><span data-i18n="trail.gettingAround">Getting around</span></div>
-            <div class="td2-parking-grid" id="td2GettingAroundGrid"></div>
           </section>
           <!-- Kept hidden for visitors whose browser still has the previous
                trail.js cached; that version writes here before building the
