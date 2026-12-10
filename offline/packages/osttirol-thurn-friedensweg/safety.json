@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-thurn-friedensweg",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 260,
+    "highestPointM": 1317,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.855483,
+    "lng": 12.747772,
+    "label": "Prappernitze above Thurn (bus stop Thurn Rottmann)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Forest tracks on the slope can be used by farm and forestry vehicles: keep your dog close.",
+    "Meadows near the hamlets may be grazed in summer: keep your dog on a short lead by the cattle.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Friedensweg to St. Helena above Thurn": "Il Friedensweg fino a Sant’Elena sopra Thurn",
+    "Prappernitze above Thurn (bus stop Thurn Rottmann)": "Prappernitze sopra Thurn (fermata dell’autobus Thurn Rottmann)",
+    "Forest tracks on the slope can be used by farm and forestry vehicles: keep your dog close.": "Le strade forestali sul versante possono essere usate da mezzi agricoli e forestali: tieni il cane vicino.",
+    "Meadows near the hamlets may be grazed in summer: keep your dog on a short lead by the cattle.": "D’estate i prati vicino ai masi possono essere pascolati: tieni il cane al guinzaglio corto vicino al bestiame."
+  }
+}

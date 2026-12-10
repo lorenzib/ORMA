@@ -856,6 +856,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fassa-campitello-pian": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "fassa-ciajeole-malga-roncac": {
       "hours": 4.3,
       "noSunShare": 0,
@@ -903,6 +908,16 @@
     },
     "fassa-pastori-erranti": {
       "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fassa-penia-ega-te-cuna": {
+      "hours": 0.2,
+      "noSunShare": 0.86,
+      "points": 14
+    },
+    "fassa-pozza-pra-repe": {
+      "hours": 5.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -1996,6 +2011,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2025,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -2856,6 +2881,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "osttirol-thurn-friedensweg": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 18
+    },
     "osttirol-tristachersee-runde": {
       "hours": 0,
       "noSunShare": 1,
@@ -3423,6 +3453,11 @@
     },
     "tegernsee-baumgartenschneid": {
       "hours": 3.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "tegernsee-riederstein": {
+      "hours": 4.8,
       "noSunShare": 0.15,
       "points": 20
     },
@@ -4310,16 +4345,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
