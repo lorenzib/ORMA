@@ -10141,6 +10141,81 @@
       }
     },
     {
+      "id": "pnalm-a9-pescasseroli-valle-di-prato-rosso",
+      "approvedReviewId": "orma-route-map-pnalm-a9-pescasseroli-valle-di-prato-rosso",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-a9-pescasseroli-valle-di-prato-rosso-route-map.jpg",
+        "heroImage": "images/trails/pnalm-a9-pescasseroli-valle-di-prato-rosso-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path A9 into the Valle di Prato Rosso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-d3-pescasseroli-macchiarvana",
+      "approvedReviewId": "orma-route-map-pnalm-d3-pescasseroli-macchiarvana",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-d3-pescasseroli-macchiarvana-route-map.jpg",
+        "heroImage": "images/trails/pnalm-d3-pescasseroli-macchiarvana-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path D3 to the plateau of Macchiarvana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+      "approvedReviewId": "orma-route-map-pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-d6-pescasseroli-bellaveduta-colli-alti-route-map.jpg",
+        "heroImage": "images/trails/pnalm-d6-pescasseroli-bellaveduta-colli-alti-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path D6 to the meadows of the Colli Alti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-q7-ponte-del-nibbio-valle-lattara",
+      "approvedReviewId": "orma-route-map-pnalm-q7-ponte-del-nibbio-valle-lattara",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-q7-ponte-del-nibbio-valle-lattara-route-map.jpg",
+        "heroImage": "images/trails/pnalm-q7-ponte-del-nibbio-valle-lattara-route-map.jpg",
+        "imageAlt": "Route map of From the Ponte del Nibbio up park path Q7 to the Valle Lattara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-s4-il-campo-monna-della-rapanella",
+      "approvedReviewId": "orma-route-map-pnalm-s4-il-campo-monna-della-rapanella",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-s4-il-campo-monna-della-rapanella-route-map.jpg",
+        "heroImage": "images/trails/pnalm-s4-il-campo-monna-della-rapanella-route-map.jpg",
+        "imageAlt": "Route map of From Il Campo above Lecce nei Marsi up park path S4 to the Monna della Rapanella pass: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "pomarolo-savignano",
       "approvedReviewId": "commons-pomarolo-savignano-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
