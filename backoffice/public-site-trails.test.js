@@ -648,8 +648,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 857 and 855 with two Belluno Dolomites walks on CAI waymarked
     // paths: the Rifugio Coldai under the Civetta from Pecol and the
     // Rifugio Fonda Savio in the Cadini di Misurina.
-    expect(catalogue).toHaveLength(857);
-    expect(currentSiteTrails(catalogue)).toHaveLength(855);
+    // Then 860 and 858 with three East Tyrol mountain walks: the Zunigalm
+    // above Matrei, the Tessenberger See above Heinfels and Außergschlöß in
+    // the Gschlösstal.
+    expect(catalogue).toHaveLength(860);
+    expect(currentSiteTrails(catalogue)).toHaveLength(858);
   });
 
   test('requires the artwork the public trail page needs',()=>{

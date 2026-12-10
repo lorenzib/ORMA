@@ -3696,6 +3696,21 @@
       "name": "Rifugio Fonda Savio in the Cadini di Misurina",
       "slug": "rifugio-fonda-savio-cadini-misurina",
       "gloss": "CAI path 115 from the Pian dei Spiriti above Misurina, up a forest track and then a mountain path into the stony basin of the Ciadìn dei Tòce among the rock towers of the Cadini di Misurina, to the Rifugio Fratelli Fonda Savio at the Passo dei Tocci, and back the same way"
+    },
+    "osttirol-zunigalm-guggenberg": {
+      "name": "Zunigalm from Guggenberg",
+      "slug": "wanderung-zur-zunigalm-1846m",
+      "gloss": "from the Guggenberg car park above Matrei up the waymarked path, with short stretches on the alm road, to the Zunigalm looking into the Hohe Tauern National Park, and back the same way"
+    },
+    "osttirol-tessenberger-see": {
+      "name": "Tessenberger See from Tessenberg",
+      "slug": "wanderung-tessenberger-see-2124m",
+      "gloss": "from Tessenberg above Heinfels up forest road 1a through woods, meadows and alpine pasture to the Tessenberger Alm, on by a waymarked path to the Tessenberger See, and back the same way"
+    },
+    "osttirol-berghaus-aussergschloess": {
+      "name": "Berghaus Außergschlöß from the Matreier Tauernhaus",
+      "slug": "wanderung-zum-berghaus-aussergschloess-1700m",
+      "gloss": "from the Matreier Tauernhaus up the track through the forest into the Gschlösstal to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way"
     }
   }
 }
