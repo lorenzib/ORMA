@@ -59769,6 +59769,9 @@
       // NLW Tourismus’s walk “Trail 2 „Urschitz“ – Nordic Walking” (nassfeld.at), drawn on 25 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 1 km of the loop is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Gatschach – Urschitz',
       distance: 7.3,
       elevation: 129,
@@ -59832,6 +59835,9 @@
       // NLW Tourismus’s walk “Trail 8 „Naggler Alm – Alpine Walking“” (nassfeld.at), drawn on 22 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 500 m of steep, rough track is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Techendorf – Naggler Alm',
       distance: 3.1,
       elevation: 385,
@@ -59892,6 +59898,9 @@
       // NLW Tourismus’s walk “Techendorf-Tschabitscher-Kreuzwirt” (nassfeld.at), drawn on 34 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 1 km is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Techendorf – Tschabitscher – Kreuzwirt',
       distance: 6.5,
       elevation: 177,

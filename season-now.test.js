@@ -65,14 +65,14 @@ describe('the match score and the season', () => {
 
 describe('the pages', () => {
   test('a trail page carries both tags, the month shown by the reader’s clock', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trails', 'col-raiser-seceda.html'), 'utf8');
+    const html = require('./test-support/trail-summary-page')('col-raiser-seceda');
     expect(html).toContain('data-season-out="111110000011"');
     // Audit 6: one chip. In season it reads "In season · June to October" and
     // shows only in those months; out of season the back-in tag shows instead.
     expect(html).toContain('data-season-out="000001111100" hidden><span>In season · June to October</span>');
     expect(html).not.toContain('<span>Best time: June to October</span>');
     expect(html).not.toContain('sp-plan-month');
-    const it = fs.readFileSync(path.join(__dirname, 'it', 'trails', 'col-raiser-seceda.html'), 'utf8');
+    const it = require('./test-support/trail-summary-page')('col-raiser-seceda', 'it');
     expect(it).toContain('Fuori stagione');
     expect(it).toContain('Di stagione · da giugno a ottobre');
   });

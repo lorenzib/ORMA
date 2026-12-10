@@ -8,7 +8,7 @@ const source = file => fs.readFileSync(path.join(__dirname, file), 'utf8')
 describe('map browsing controls', () => {
   test('the browse map and trail map expose accessible fullscreen controls', () => {
     const home = source('index.html');
-    const trail = source('trail.html');
+    const trail = require('./test-support/trail-page-source')();
     const app = source('script.js');
     const detail = source('trail.js');
     const css = source('styles.css');
@@ -39,7 +39,7 @@ describe('map browsing controls', () => {
 
   test('map-card directions hand straight off to a maps app; the detail page stays location-gated', () => {
     const home = source('index.html');
-    const trail = source('trail.html');
+    const trail = require('./test-support/trail-page-source')();
     const app = source('script.js');
     const blueprint = source('trail-blueprint.js');
 
@@ -53,7 +53,7 @@ describe('map browsing controls', () => {
   });
 
   test('the trail map prefers a mapped footpath route, supports a nearby route handoff, and keeps the start-point fallback explicit', () => {
-    const trail = source('trail.html');
+    const trail = require('./test-support/trail-page-source')();
     const detail = source('trail.js');
     const coverage = source('trail-routing-coverage.js');
 

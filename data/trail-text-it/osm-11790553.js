@@ -6,6 +6,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Surface not yet field-verified": "Fondo non ancora verificato sul campo",
   "Start here — Parking, 87 m from the route (OSM-verified access point)": "Parti da qui — Parcheggio, a 87 m dal percorso (punto di accesso verificato su OSM)",
   "Hay meadows, mixed woodland and scattered farms on the shelf at Rodeneck, the village church spire among them, under a grey summer sky.": "Prati da fieno, bosco misto e masi sparsi sul terrazzo di Rodeneck, tra cui il campanile della chiesa del paese, sotto un cielo estivo grigio.",
+  "A short walk near Bressanone / Brixen, on a mapped hiking path.": "Una breve passeggiata vicino a Bressanone, su un sentiero escursionistico mappato.",
+  "No hard sections": "Nessun tratto difficile",
+  "No via ferrata, ladders or T3+ on record.": "Nessuna via ferrata, scala o tratto T3+ registrato.",
+  "Car park": "Parcheggio",
+  "Where": "Dove",
+  "87 m from the route": "A 87 m dal percorso",
   "Drinking water": "Acqua potabile",
   "Karlsbrunnen": "Karlsbrunnen",
   "Rodeneck": "Rodeneck"

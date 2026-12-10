@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valgardena-passeggiata-da-ortisei-a-s-cristina",
   "name": "Ortisei valley promenade",
-  "version": "2026.12.09-beta.5",
-  "generatedAt": "2026-12-09T04:47:50.099Z",
+  "version": "2026.12.10-beta.6",
+  "generatedAt": "2026-12-10T12:45:28.059Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1005352,
+  "packageBytes": 1005351,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55598,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ortisei valley promenade safety information",
       "url": "safety.json",
-      "bytes": 2485,
-      "sha256": "cdefda2573f2851226e0527d29c5994d040650556fa4b482159eb7fbf47dc643"
+      "bytes": 2484,
+      "sha256": "e17eb97326784f832f8f82052a43302920801a82cd39d74566a6fa403097c737"
     }
   ]
 }

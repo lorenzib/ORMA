@@ -93,11 +93,11 @@ describe('heat and salt words', () => {
 
 describe('the pages', () => {
   test('a trail page carries the tags hidden until their month, and the lines', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'trails', 'fenn-promenade.html'), 'utf8');
+    const html = require('./test-support/trail-summary-page')('fenn-promenade');
     expect(html).toContain('<span class="dp-badge sp-tag sp-tag--dog" data-season-out="001111000000" hidden><span>Tick season</span></span>');
     expect(html).toContain("document.querySelectorAll('.sp-tag[data-season-out]')");
     expect(html).toContain('<h3 class="sp-season-dog">For your dog</h3>');
-    const it = fs.readFileSync(path.join(__dirname, 'it', 'trails', 'fenn-promenade.html'), 'utf8');
+    const it = require('./test-support/trail-summary-page')('fenn-promenade', 'it');
     expect(it).toContain('<span>Stagione delle zecche</span>');
     expect(it).toContain('Da marzo a giugno: zecche nei boschi');
   });

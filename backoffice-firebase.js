@@ -334,7 +334,7 @@ async function submitRouteReview(input){
   }catch(error){console.error('submitRouteReview failed:',error);return writeFailure('route-review-submit-failed',error);}
 }
 
-const MODERATION_COLLECTIONS={flag:'flags',review:'reviews',photo:'trailPhotos',placeDog:'placeDogReports'};
+const MODERATION_COLLECTIONS={flag:'flags',review:'reviews',photo:'trailPhotos',placeDog:'placeDogReports',correction:'trailCorrections'};
 // The moderation desk is a working queue, not an exhaustive export. Reading every
 // visible flag on every refresh grew without bound and exhausted the daily Firestore
 // read quota, which starved the hazard watch.
@@ -345,7 +345,7 @@ function moderationItem(type,snapshot,reportReasons=[],reportIds=[]){
   return {type,id:snapshot.id,trailId:data.trailId||null,targetId:data.placeId||data.trailId||snapshot.id,authorUid:data.uid,status:data.status,createdAt:data.createdAt,
     content:{type:data.type||null,km:typeof data.km==='number'?data.km:null,rating:typeof data.rating==='number'?data.rating:null,
       text:data.text||null,hikedOn:data.hikedOn||null,image:data.image||null,caption:data.caption||null,
-      placeName:data.placeName||null,placeType:data.placeType||null,policy:data.policy||null,evidence:data.evidence||null,note:data.note||null,
+      placeName:data.placeName||null,topic:data.topic||null,trailName:data.trailName||null,placeType:data.placeType||null,policy:data.policy||null,evidence:data.evidence||null,note:data.note||null,
       confirmationSource:data.confirmationSource||null,confirmations:Number(data.confirmations)||0,disputes:Number(data.disputes)||0,
       expiresAt:data.expiresAt||null,lifecyclePresent:data.confirmationSource!=null&&data.confirmations!=null&&data.disputes!=null&&data.expiresAt!=null},
     reportReasons,reportIds};

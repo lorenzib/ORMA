@@ -10,6 +10,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Pradèt car park above Grumes, the APT’s start": "Parcheggio di Pradèt sopra Grumes, la partenza indicata dall'APT",
   "The wooden Rifugio Potzmauer with walkers at its tables, on a green meadow edged by tall larches and a big bare tree under a blue sky": "Il Rifugio Potzmauer in legno con escursionisti ai tavoli, su un prato verde bordato da alti larici e da un grande albero spoglio sotto un cielo azzurro",
   "Almost all shaded: about 95% of the way runs through woods.": "Quasi tutto all'ombra: circa il 95% del percorso passa nei boschi.",
-  "Path 480: from the Pradèt car park, reached from Grumes past the Masi di Grumes, along the lane towards the hut, then path 480 almost parallel to the forest road beside the Rio dei Pezzi, crossing the road twice, onto the road just below the Potzmauer pass (1,350 m), then following the signs down through the woods to the meadow of the Rifugio Potzmauer (1,292 m). Back the same way.": "Sentiero 480: dal parcheggio di Pradèt, raggiungibile da Grumes oltre i Masi di Grumes, lungo la stradina verso il rifugio, poi il sentiero 480 quasi parallelo alla strada forestale accanto al Rio dei Pezzi, attraversando due volte la strada, fino alla strada poco sotto il passo Potzmauer (1.350 m), poi segui i cartelli in discesa nel bosco fino al prato del Rifugio Potzmauer (1.292 m). Ritorno per la stessa strada.",
-  "Rifugio Potzmauer": "Rifugio Potzmauer"
+  "A walk through the woods above Grumes, over the Potzmauer pass to the Rifugio Potzmauer and its meadow, and back the same way.": "Una camminata nei boschi sopra Grumes, oltre il passo del Potzmauer fino al Rifugio Potzmauer e al suo prato, e ritorno per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Roots and stones": "Radici e sassi",
+  "Stream": "Torrente",
+  "Shady": "Ombreggiato",
+  "No water": "Niente acqua",
+  "Rifugio Potzmauer": "Rifugio Potzmauer",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "On mountain path 480; the odd forestry vehicle on the forest roads.": "Sul sentiero di montagna 480; qualche mezzo forestale sulle strade forestali.",
+  "Beside the path: keep your dog out of it after heavy rain.": "Accanto al sentiero: dopo forti piogge tieni il cane fuori dall’acqua.",
+  "Almost all in the woods.": "Quasi tutto nel bosco.",
+  "No fountain mapped: carry water for your dog.": "Nessuna fontanella segnata: porta acqua per il cane.",
+  "Serves food at the turn.": "Si mangia al punto di ritorno.",
+  "Path 480: from the Pradèt car park, reached from Grumes past the Masi di Grumes, along the lane towards the hut, then path 480 almost parallel to the forest road beside the Rio dei Pezzi, crossing the road twice, onto the road just below the Potzmauer pass (1,350 m), then following the signs down through the woods to the meadow of the Rifugio Potzmauer (1,292 m). Back the same way.": "Sentiero 480: dal parcheggio di Pradèt, raggiungibile da Grumes oltre i Masi di Grumes, lungo la stradina verso il rifugio, poi il sentiero 480 quasi parallelo alla strada forestale accanto al Rio dei Pezzi, attraversando due volte la strada, fino alla strada poco sotto il passo Potzmauer (1.350 m), poi segui i cartelli in discesa nel bosco fino al prato del Rifugio Potzmauer (1.292 m). Ritorno per la stessa strada."
 });

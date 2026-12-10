@@ -44,6 +44,6 @@ describe('phone polish', () => {
   });
 
   test('the offline rows in More carry an icon', () => {
-    expect(read('trail.html')).toContain('.td2-more-menu .offline-package .td2-more-item::before{content:"";');
+    expect(require('./test-support/trail-page-source')()).toContain('.td2-more-menu .offline-package .td2-more-item::before{content:"";');
   });
 });
