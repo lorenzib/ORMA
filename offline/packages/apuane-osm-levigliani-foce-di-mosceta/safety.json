@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-levigliani-foce-di-mosceta",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.03,
+    "ascentM": 810,
+    "highestPointM": 1208,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 44.02244,
+    "lng": 10.287979,
+    "label": "Levigliani, where path 119 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.0 km of path 119 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Levigliani to Foce di Mosceta": "Da Levigliani alla Foce di Mosceta",
+    "Levigliani, where path 119 starts": "Levigliani, dove parte il sentiero 119",
+    "About 2.0 km of path 119 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,0 km del sentiero 119 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

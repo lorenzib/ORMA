@@ -125,6 +125,7 @@
     ['bavaria', 'baviera', 'bayern'],
     ['bavarian alps', 'alpi bavaresi', 'bayerische alpen'],
     ['apennines', 'appennini', 'appennino', 'apennin'],
+    ['apuan alps', 'alpi apuane', 'apuane'],
   ];
 
   function fold(value){

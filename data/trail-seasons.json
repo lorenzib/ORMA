@@ -678,6 +678,342 @@
         "highPoint": 1901
       }
     },
+    "apuane-osm-basati-minazzana": {
+      "highPoint": 564,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 564
+      }
+    },
+    "apuane-osm-basati-terrinca": {
+      "highPoint": 534,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 534
+      }
+    },
+    "apuane-osm-colle-della-tecchia-passo-della-greppia": {
+      "highPoint": 1213,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1213
+      }
+    },
+    "apuane-osm-equi-terme-ugliancaldo": {
+      "highPoint": 727,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 727
+      }
+    },
+    "apuane-osm-fabbiano-minazzana": {
+      "highPoint": 508,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 508
+      }
+    },
+    "apuane-osm-farnocchia-sant-anna-di-stazzema": {
+      "highPoint": 866,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 866
+      }
+    },
+    "apuane-osm-fornovolasco-foce-di-valli": {
+      "highPoint": 1246,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1246
+      }
+    },
+    "apuane-osm-fornovolasco-le-rocchette": {
+      "highPoint": 1003,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1003
+      }
+    },
+    "apuane-osm-gabellaccia-case-respettolo": {
+      "highPoint": 1145,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1145
+      }
+    },
+    "apuane-osm-gramolazzo-poggio-baldozzana": {
+      "highPoint": 1273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1273
+      }
+    },
+    "apuane-osm-groppa-foce-del-crocione": {
+      "highPoint": 1067,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1067
+      }
+    },
+    "apuane-osm-isola-santa-foce-di-mosceta": {
+      "highPoint": 1184,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1184
+      }
+    },
+    "apuane-osm-levigliani-foce-di-mosceta": {
+      "highPoint": 1208,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1208
+      }
+    },
+    "apuane-osm-mazzola-turlago": {
+      "highPoint": 689,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 689
+      }
+    },
+    "apuane-osm-palagnana-foce-del-pallone": {
+      "highPoint": 1070,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1070
+      }
+    },
+    "apuane-osm-pascoso-casoli": {
+      "highPoint": 957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 957
+      }
+    },
+    "apuane-osm-pizzorno-piglionico": {
+      "highPoint": 1097,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1097
+      }
+    },
+    "apuane-osm-ponte-merletti-fociomboli": {
+      "highPoint": 1281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1281
+      }
+    },
+    "apuane-osm-pruno-passo-dell-alpino": {
+      "highPoint": 1087,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1087
+      }
+    },
+    "apuane-osm-retignano-levigliani": {
+      "highPoint": 767,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 767
+      }
+    },
+    "apuane-osm-stazzema-alpe-della-grotta": {
+      "highPoint": 925,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 925
+      }
+    },
+    "apuane-osm-stazzema-farnocchia": {
+      "highPoint": 626,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 626
+      }
+    },
+    "apuane-osm-terrinca-levigliani": {
+      "highPoint": 584,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 584
+      }
+    },
+    "apuane-osm-turlago-fivizzano": {
+      "highPoint": 684,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 684
+      }
+    },
+    "apuane-osm-val-seranaia-orto-di-donna": {
+      "highPoint": 1482,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1482
+      }
+    },
+    "apuane-osm-vergemoli-le-rocchette-loop": {
+      "highPoint": 998,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 998
+      }
+    },
+    "apuane-osm-vinca-foce-di-giovo": {
+      "highPoint": 1478,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1478
+      }
+    },
+    "apuane-osm-virolo-chiesina-tergagliana": {
+      "highPoint": 598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 598
+      }
+    },
     "arco-sentiero-dell-olivo": {
       "highPoint": 250,
       "snow": {

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-palagnana-foce-del-pallone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.72,
+    "ascentM": 338,
+    "highestPointM": 1070,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 43.994762,
+    "lng": 10.360957,
+    "label": "Palagnana, where path 113 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.0 km of path 113 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Palagnana to Foce del Pallone": "Da Palagnana alla Foce del Pallone",
+    "Palagnana, where path 113 starts": "Palagnana, dove parte il sentiero 113",
+    "About 1.0 km of path 113 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,0 km del sentiero 113 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

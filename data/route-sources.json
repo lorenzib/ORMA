@@ -6817,6 +6817,230 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "apuane-osm-val-seranaia-orto-di-donna": {
+      "url": "https://www.openstreetmap.org/relation/2733078",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "180: Val Seranaia – Orto di Donna",
+      "quote": "180 · Val Seranaia – Orto di Donna · difficoltà E · 2.2 km · codice LLUA1800",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-vinca-foce-di-giovo": {
+      "url": "https://www.openstreetmap.org/relation/6181842",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "175: Vinca – Foce di Giovo",
+      "quote": "175 · Vinca – Foce di Giovo · difficoltà E · 3.2 km · salita 745 m · codice LMSA1750",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-ponte-merletti-fociomboli": {
+      "url": "https://www.openstreetmap.org/relation/3007500",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "129: Ponte Merletti – Fociomboli",
+      "quote": "129 · Ponte Merletti – Fociomboli · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-gramolazzo-poggio-baldozzana": {
+      "url": "https://www.openstreetmap.org/relation/6654715",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "189: Gramolazzo – Poggio Baldozzana",
+      "quote": "189 · Gramolazzo – Poggio Baldozzana · difficoltà E · 4.5 km · codice LLUA1890",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-fornovolasco-foce-di-valli": {
+      "url": "https://www.openstreetmap.org/relation/6341705",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "130: Fornovolasco – Foce di Valli",
+      "quote": "130 · Fornovolasco – Foce di Valli · difficoltà E · codice LLUA1300",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-colle-della-tecchia-passo-della-greppia": {
+      "url": "https://www.openstreetmap.org/relation/3237301",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "188: Colle della Tecchia – Passo della Greppia",
+      "quote": "188 · Colle della Tecchia – Passo della Greppia · difficoltà E · salita 332 m · codice LMSA1880",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-levigliani-foce-di-mosceta": {
+      "url": "https://www.openstreetmap.org/relation/18116989",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "119: Levigliani – Foce di Mosceta",
+      "quote": "119 · Levigliani – Foce di Mosceta · difficoltà E · codice LLUA1190",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-isola-santa-foce-di-mosceta": {
+      "url": "https://www.openstreetmap.org/relation/2733083",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "9: Isola Santa – Foce di Mosceta",
+      "quote": "9 · Isola Santa – Foce di Mosceta · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-gabellaccia-case-respettolo": {
+      "url": "https://www.openstreetmap.org/relation/5742585",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "184: Gabellaccia – Case Respettolo",
+      "quote": "184 · Gabellaccia – Case Respettolo · difficoltà E · 5.2 km · salita 580 m · codice LMSA1840",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-pizzorno-piglionico": {
+      "url": "https://www.openstreetmap.org/relation/4079714",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "138: Pizzorno – Piglionico",
+      "quote": "138 · Pizzorno – Piglionico · difficoltà E · codice LLUA1380",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-pruno-passo-dell-alpino": {
+      "url": "https://www.openstreetmap.org/relation/1610792",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "122: Pruno – Passo dell’Alpino",
+      "quote": "122 · Pruno – Passo dell’Alpino · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-palagnana-foce-del-pallone": {
+      "url": "https://www.openstreetmap.org/relation/18113078",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "113: Palagnana – Foce del Pallone",
+      "quote": "113 · Palagnana – Foce del Pallone · difficoltà E · codice LLUA1130",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-groppa-foce-del-crocione": {
+      "url": "https://www.openstreetmap.org/relation/6801292",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "103: Groppa – Foce del Crocione",
+      "quote": "103 · Groppa – Foce del Crocione · difficoltà E · codice LLUA1030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-fornovolasco-le-rocchette": {
+      "url": "https://www.openstreetmap.org/relation/6653828",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "134: Boscaccio (Fornovolasco) – Le Rocchette",
+      "quote": "134 · Boscaccio (Fornovolasco) – Le Rocchette · difficoltà E · 3.63 km · salita 665 m · tempo 2:00 · codice LLUA1340",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-vergemoli-le-rocchette-loop": {
+      "url": "https://www.openstreetmap.org/relation/6653852",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "132: Vergemoli – Le Rocchette (strada del Piglionico)",
+      "quote": "132 · Vergemoli – Le Rocchette (strada del Piglionico) · difficoltà E · codice LLUA1320",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-pascoso-casoli": {
+      "url": "https://www.openstreetmap.org/relation/4147954",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "2: Pascoso – Casoli",
+      "quote": "2 · Pascoso – Casoli · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-stazzema-alpe-della-grotta": {
+      "url": "https://www.openstreetmap.org/relation/6267086",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "5a: Stazzema – Alpe della Grotta",
+      "quote": "5a · Stazzema – Alpe della Grotta · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-farnocchia-sant-anna-di-stazzema": {
+      "url": "https://www.openstreetmap.org/relation/6451376",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T10: Farnocchia – Sant’Anna di Stazzema",
+      "quote": "SAV T10 · Farnocchia – Sant’Anna di Stazzema · difficoltà E · salita 250 m · tempo 1:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-retignano-levigliani": {
+      "url": "https://www.openstreetmap.org/relation/6440944",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T06: Retignano – Levigliani",
+      "quote": "SAV T06 · Retignano – Levigliani · difficoltà E · salita 150 m · tempo 1:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-equi-terme-ugliancaldo": {
+      "url": "https://www.openstreetmap.org/relation/7604208",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "176: Equi Terme – Ugliancaldo",
+      "quote": "176 · Equi Terme – Ugliancaldo · difficoltà E · codice LMSA1760",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-mazzola-turlago": {
+      "url": "https://www.openstreetmap.org/relation/13436928",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "Mazzola – Turlago",
+      "quote": "Mazzola – Turlago · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-turlago-fivizzano": {
+      "url": "https://www.openstreetmap.org/relation/13436907",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "Turlago – Fivizzano",
+      "quote": "Turlago – Fivizzano · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-stazzema-farnocchia": {
+      "url": "https://www.openstreetmap.org/relation/6441020",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T09: Stazzema – Farnocchia",
+      "quote": "SAV T09 · Stazzema – Farnocchia · difficoltà E · salita 410 m · tempo 1:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-virolo-chiesina-tergagliana": {
+      "url": "https://www.openstreetmap.org/relation/13434395",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "184A: Virolo – Chiesina Tergagliana",
+      "quote": "184A · Virolo – Chiesina Tergagliana · difficoltà T · codice LMSN184A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-terrinca-levigliani": {
+      "url": "https://www.openstreetmap.org/relation/6440925",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T05: Terrinca – Levigliani",
+      "quote": "SAV T05 · Terrinca – Levigliani · difficoltà E · salita 60 m · tempo 0:35",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-basati-minazzana": {
+      "url": "https://www.openstreetmap.org/relation/6440918",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T03: Basati – Minazzana",
+      "quote": "SAV T03 · Basati – Minazzana · difficoltà E · salita 50 m · tempo 0:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-basati-terrinca": {
+      "url": "https://www.openstreetmap.org/relation/6440922",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T04: Basati – Terrinca",
+      "quote": "SAV T04 · Basati – Terrinca · difficoltà E · salita 100 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "apuane-osm-fabbiano-minazzana": {
+      "url": "https://www.openstreetmap.org/relation/6440857",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T02: Fabbiano – Minazzana",
+      "quote": "SAV T02 · Fabbiano – Minazzana · difficoltà E · tempo 0:55",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T09:00:00.000Z"
     }
   }
 }

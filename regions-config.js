@@ -417,7 +417,7 @@
     // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
     // the Apennine national parks (Sibillini, Gran Sasso–Laga, Majella, Abruzzo Lazio e Molise,
     // Tosco-Emiliano, Foreste Casentinesi) plus Monte Amiata and Monte Cucco. Village centres are
-    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are the tuscany region's.
+    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are listed after Monte Cucco.
     ['Norcia', 42.7924, 13.0929, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Castelluccio', 42.8288, 13.2077, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Preci', 42.8792, 13.0387, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
@@ -517,6 +517,31 @@
     ['Sigillo', 43.3313, 12.7423, 'Monte Cucco', 'apennines', 'perugia'],
     ['Scheggia', 43.4039, 12.6661, 'Monte Cucco', 'apennines', 'perugia'],
     ['Pian delle Macinare', 43.3762, 12.7393, 'Monte Cucco', 'apennines', 'perugia'],
+    // Apuan Alps, Garfagnana and inner Lunigiana (coast + pre-Alps lane, 10 Dec 2026): the Apuan Alps are the
+    // northern Apennines' marble chain, so they join the apennines region; village centres from OSM place nodes.
+    ['Stazzema', 43.9937, 10.3112, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Seravezza', 43.9947, 10.2283, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Camaiore', 43.9417, 10.3036, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Palagnana (Stazzema)', 44.0030, 10.3560, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Arni (Stazzema)', 44.0597, 10.2333, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Massa', 44.0354, 10.1396, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Resceto (Massa)', 44.0710, 10.1760, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Montignoso', 44.0186, 10.1717, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Carrara', 44.0793, 10.0977, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Campocecina (Carrara)', 44.1000, 10.1080, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Vagli Sotto', 44.1086, 10.2895, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Careggine', 44.1199, 10.3245, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Isola Santa (Careggine)', 44.0656, 10.3073, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Fornovolasco (Fabbriche di Vergemoli)', 44.0394, 10.3537, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Molazzana', 44.0717, 10.4172, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Gorfigliano (Minucciano)', 44.1636, 10.2591, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Castelnuovo di Garfagnana', 44.1101, 10.4103, 'Garfagnana', 'apennines', 'lucca'],
+    ['Gallicano', 44.0603, 10.4362, 'Garfagnana', 'apennines', 'lucca'],
+    ['Barga', 44.0750, 10.4810, 'Garfagnana', 'apennines', 'lucca'],
+    ['Piazza al Serchio', 44.1847, 10.2985, 'Garfagnana', 'apennines', 'lucca'],
+    ['Equi Terme (Fivizzano)', 44.1665, 10.1561, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fivizzano', 44.2380, 10.1250, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fosdinovo', 44.1336, 10.0180, 'Lunigiana', 'apennines', 'massa-carrara'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

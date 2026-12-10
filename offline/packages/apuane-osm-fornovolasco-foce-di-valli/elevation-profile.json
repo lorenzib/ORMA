@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-fornovolasco-foce-di-valli",
+  "distanceKm": 7.3,
+  "ascentM": 774,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 507
+    },
+    {
+      "km": 0.1,
+      "elev": 507
+    },
+    {
+      "km": 0.6,
+      "elev": 552
+    },
+    {
+      "km": 1.1,
+      "elev": 615
+    },
+    {
+      "km": 1.7,
+      "elev": 770
+    },
+    {
+      "km": 2.2,
+      "elev": 887
+    },
+    {
+      "km": 2.8,
+      "elev": 999
+    },
+    {
+      "km": 3.3,
+      "elev": 1163
+    },
+    {
+      "km": 3.6,
+      "elev": 1246
+    },
+    {
+      "km": 3.8,
+      "elev": 1213
+    },
+    {
+      "km": 4.3,
+      "elev": 1015
+    },
+    {
+      "km": 4.9,
+      "elev": 924
+    },
+    {
+      "km": 5.4,
+      "elev": 817
+    },
+    {
+      "km": 6,
+      "elev": 664
+    },
+    {
+      "km": 6.5,
+      "elev": 530
+    },
+    {
+      "km": 7.1,
+      "elev": 510
+    },
+    {
+      "km": 7.3,
+      "elev": 507
+    }
+  ]
+}
