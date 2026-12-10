@@ -14,6 +14,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "None: stay on the paved road up to the Gasthof Panorama.": "Nessuno: resta sulla strada asfaltata fino al Gasthof Panorama.",
   "From Sexten parish church, walk up the paved road, with views of the Sexten Sundial peaks, to the Gasthof Panorama (1,576 m).": "Dalla chiesa parrocchiale di Sexten, sali sulla strada asfaltata, con vista sulle cime della Meridiana di Sexten, fino al Gasthof Panorama (1.576 m).",
   "The board’s times are for there and back: return the same way.": "I tempi della scheda ufficiale sono per andata e ritorno: torna per la stessa via.",
+  "A short climb from Sexten up the paved Mitterberg road, with views of the Sexten Sundial peaks, to the Gasthof Panorama, and back the same way.": "Una breve salita da Sexten sulla strada asfaltata del Mitterberg, con vista sulle cime della Meridiana di Sesto, fino al Gasthof Panorama, e ritorno per la stessa via.",
+  "Gasthof Panorama": "Gasthof Panorama",
+  "Where you turn back.": "Dove torni indietro.",
+  "On a lead": "Al guinzaglio",
+  "Little shade": "Poca ombra",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "All on the road: watch for cars and the Mitterberg shuttle bus.": "Tutta su strada: attenzione alle auto e alla navetta del Mitterberg.",
+  "Open slopes: carry water on hot days.": "Pendii aperti: nelle giornate calde porta l’acqua.",
+  "Sexten parish church": "Chiesa parrocchiale di Sexten",
+  "From the parish church, walk up the paved road across the Mitterberg.": "Dalla chiesa parrocchiale sali sulla strada asfaltata attraverso il Mitterberg.",
+  "Stay on the road, with views of the Sexten Sundial peaks, up to the Gasthof Panorama (1,576 m).": "Resta sulla strada, con vista sulle cime della Meridiana di Sesto, fino al Gasthof Panorama (1.576 m).",
+  "Come back the same way.": "Torna per la stessa via.",
   "Drinking fountain at the start": "Fontanella alla partenza",
   "The Sexten Dolomites from the walk above Sexten, in September": "Le Dolomiti di Sesto dalla passeggiata sopra Sexten, a settembre"
 });

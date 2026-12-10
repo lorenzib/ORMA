@@ -2281,6 +2281,57 @@
       }
     },
     {
+      "id": "dmo-belluno-anello-monte-pezza",
+      "approvedReviewId": "commons-dmo-belluno-anello-monte-pezza-on-route",
+      "approvedAt": "2026-12-08T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/dmo-belluno-monte-pezza.jpg",
+        "heroImage": "images/trails/dmo-belluno-monte-pezza.jpg",
+        "imageAlt": "Walkers on a snow-covered forest track between tall dark spruce and bare larch trees, with a wooded mountainside and a small hut in the misty distance",
+        "imageCredit": "The forest road below Valmorel in late winter snow, on the way back to Malga Van",
+        "imageCreditText": "The forest road below Valmorel in late winter snow, on the way back to Malga Van by Luigi Mengato",
+        "imageCreator": "Luigi Mengato",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Valmorel,_veneto.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "dmo-belluno-pian-de-le-femene",
+      "approvedReviewId": "mapillary-dmo-belluno-pian-de-le-femene-on-route",
+      "approvedAt": "2026-12-08T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/dmo-belluno-pian-de-le-femene.jpg",
+        "heroImage": "images/trails/dmo-belluno-pian-de-le-femene.jpg",
+        "imageAlt": "A small wooden chalet with a covered porch beside a bronze statue on a dry-stone plinth, on a mown lawn by a gravel track, with fir trees and a green pasture slope under a cloudy sky",
+        "imageCredit": "The Resistance museum and its monument at Pian de le Femene, on the walk",
+        "imageCreditText": "The Resistance museum and its monument at Pian de le Femene, on the walk by CasGroenigen",
+        "imageCreator": "CasGroenigen",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1930412704540324",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "dmo-belluno-sentiero-delle-creste",
+      "approvedReviewId": "commons-dmo-belluno-sentiero-delle-creste-on-route",
+      "approvedAt": "2026-12-08T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/dmo-belluno-sentiero-delle-creste.jpg",
+        "heroImage": "images/trails/dmo-belluno-sentiero-delle-creste.jpg",
+        "imageAlt": "A grassy ridge with tufts of dry grass and white limestone, rising to a small hut and two radio masts, above a wide valley with a river and a lake under white clouds",
+        "imageCredit": "The Nevegal ridge above the Piave valley and the Lago di Santa Croce, about 1.8 km from the start",
+        "imageCreditText": "The Nevegal ridge above the Piave valley and the Lago di Santa Croce, about 1.8 km from the start by Davide Mauro",
+        "imageCreator": "Davide Mauro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vetta_Nevegal_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "dolomitiunesco-lavaze-malga-costa",
       "approvedReviewId": "mapillary-dolomitiunesco-lavaze-malga-costa-on-route",
       "approvedAt": "2026-11-16T12:00:00.000Z",
@@ -6734,6 +6785,23 @@
       }
     },
     {
+      "id": "oetztal-sattele-runde-ochsengarten",
+      "approvedReviewId": "mapillary-oetztal-sattele-runde-ochsengarten-on-route",
+      "approvedAt": "2026-12-10T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-sattele-runde.jpg",
+        "heroImage": "images/trails/oetztal-sattele-runde.jpg",
+        "imageAlt": "A narrow dirt path winding between tall stone pines and juniper scrub across a green alpine pasture, with cattle grazing on the slope beyond and a wooded crest with a pale rock face under a blue, cloudy sky",
+        "imageCredit": "The path through the stone pines on the Feldringer Böden, on the walk",
+        "imageCreditText": "The path through the stone pines on the Feldringer Böden, on the walk by mapflymb",
+        "imageCreator": "mapflymb",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=226855522574714",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "oetztal-schoenwieshuette-obergurgl",
       "approvedReviewId": "commons-oetztal-schoenwieshuette-obergurgl-on-route",
       "approvedAt": "2026-12-08T18:00:00.000Z",
@@ -6764,6 +6832,23 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stallwiesalm-S%C3%B6lden.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-zwoelferkoepfl-issbruecke",
+      "approvedReviewId": "commons-oetztal-zwoelferkoepfl-issbruecke-on-route",
+      "approvedAt": "2026-12-10T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-zwoelferkoepfl.jpg",
+        "heroImage": "images/trails/oetztal-zwoelferkoepfl.jpg",
+        "imageAlt": "Snow-dusted rocky peaks under a pale blue sky, seen past dark stone pines and golden autumn larches on a forested slope",
+        "imageCredit": "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl",
+        "imageCreditText": "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl by Hermann Hammer",
+        "imageCreator": "Hermann Hammer",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gaiskogel_und_Pockkogel.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9444,6 +9529,23 @@
       }
     },
     {
+      "id": "osttirol-berghaus-aussergschloess",
+      "approvedReviewId": "commons-osttirol-berghaus-aussergschloess-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-aussergschloess-almhuette.jpg",
+        "heroImage": "images/trails/osttirol-aussergschloess-almhuette.jpg",
+        "imageAlt": "A dark wooden alm hut with red geraniums on its balcony and a big grey boulder beside a gravel track, below steep green slopes and spruce forest",
+        "imageCredit": "An old alm hut beside the Gschlöss track at Außergschlöß",
+        "imageCreditText": "An old alm hut beside the Gschlöss track at Außergschlöß by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fergschl%C3%B6%C3%9F_-_Almh%C3%BCtte_Au%C3%9Fergschl%C3%B6%C3%9F_1_a.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-karlsbader-huette-normalweg",
       "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
       "approvedAt": "2026-12-07T20:00:00.000Z",
@@ -9580,6 +9682,23 @@
       }
     },
     {
+      "id": "osttirol-tessenberger-see",
+      "approvedReviewId": "commons-osttirol-tessenberger-see-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-tessenberg-widum.jpg",
+        "heroImage": "images/trails/osttirol-tessenberg-widum.jpg",
+        "imageAlt": "A white three-storey farmhouse with yellow window frames on a steep green meadow, with dark barns and forest behind",
+        "imageCredit": "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts",
+        "imageCreditText": "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts by Haeferl",
+        "imageCreator": "Haeferl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Heinfels-Tessenberg_-_Widum_-_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-themenweg-kreuzweg-virgen",
       "approvedReviewId": "commons-osttirol-themenweg-kreuzweg-virgen-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -9661,6 +9780,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Virgen_-_Weg_der_Sinne.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-zunigalm-guggenberg",
+      "approvedReviewId": "commons-osttirol-zunigalm-guggenberg-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-zunigalm-muehle-ganz.jpg",
+        "heroImage": "images/trails/osttirol-zunigalm-muehle-ganz.jpg",
+        "imageAlt": "An old wooden mill with a waterwheel and a yellow trail signpost beside a narrow road, in a shady spruce forest",
+        "imageCredit": "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts",
+        "imageCreditText": "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Getreidem%C3%BChle_Ganz_b.jpg",
         "imageSourceType": "licensed-source"
       }
     },

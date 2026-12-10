@@ -2103,6 +2103,62 @@
         }
       }
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "highPoint": 1453,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Dolomiti Bellunesi, Anello del Monte Pezza (visitdolomitibellunesi.com, recommended period)",
+          "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "highPoint": 1190,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Dolomiti Bellunesi, Anello di Pian de le Femene (visitdolomitibellunesi.com, recommended period)",
+          "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "highPoint": 1745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1745
+      }
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "highPoint": 1762,
       "recommended": {
@@ -6209,6 +6265,24 @@
         }
       }
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "highPoint": 2025,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Treasure hunt Ochsengarten Sattele Runde (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/804275822",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "highPoint": 2265,
       "recommended": {
@@ -6240,6 +6314,23 @@
           "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/23693614",
           "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "highPoint": 2209,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/19894752",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -8835,6 +8926,23 @@
         }
       ]
     },
+    "osttirol-berghaus-aussergschloess": {
+      "highPoint": 1727,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zum Berghaus Außergschlöß 1.700m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "highPoint": 2173,
       "recommended": {
@@ -8958,6 +9066,23 @@
         "highPoint": 1032
       }
     },
+    "osttirol-tessenberger-see": {
+      "highPoint": 2126,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung Tessenberger See 2.124m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "osttirol-themenweg-kreuzweg-virgen": {
       "highPoint": 1299,
       "snow": {
@@ -9023,6 +9148,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1197
+      }
+    },
+    "osttirol-zunigalm-guggenberg": {
+      "highPoint": 1840,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zur Zunigalm 1.846m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m",
+          "accessedAt": "2026-12-08"
+        }
       }
     },
     "paganella-andalo-tana-ermellino": {

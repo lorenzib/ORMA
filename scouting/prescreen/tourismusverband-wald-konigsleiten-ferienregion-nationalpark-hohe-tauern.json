@@ -1,0 +1,357 @@
+{
+ "publisher": "Tourismusverband Wald-Königsleiten - Ferienregion Nationalpark Hohe Tauern",
+ "slug": "tourismusverband-wald-konigsleiten-ferienregion-nationalpark-hohe-tauern",
+ "funnel": {
+  "tours": 24,
+  "outOfScope": 0,
+  "size": 11,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 11,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 7,
+   "line and board line differ": 4
+  },
+  "heldByRoadsOrGrade": 1,
+  "worthReading": 1
+ },
+ "rows": [
+  {
+   "id": "52017234",
+   "title": "Lago di Durlaßboden",
+   "url": "https://www.outdooractive.com/it/r/52017234",
+   "step": "line",
+   "why": "only 90% of the guide is within 25 m of the line; only 89% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 2000 m, first at km 4.89",
+   "km": 11.4,
+   "up": 151,
+   "time": "3:29",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9023605150214592,
+    "lc": 0.8874501992031872,
+    "km": 11.671265507326131,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "18372642",
+   "title": "Spring trail into Salzachtal",
+   "url": "https://www.outdooractive.com/it/r/18372642",
+   "step": "size",
+   "why": "11.1 km / 840 m published"
+  },
+  {
+   "id": "1549872",
+   "title": "Sonnenweg from Krimml to Mühlbach",
+   "url": "https://www.outdooractive.com/it/r/1549872",
+   "step": "size",
+   "why": "26.6 km / 680 m published"
+  },
+  {
+   "id": "18370481",
+   "title": "Königsleiten - Müllachtal - Salzachtal - Salzachhütte",
+   "url": "https://www.outdooractive.com/it/r/18370481",
+   "step": "size",
+   "why": "one way, doubled 16.2 km / 1155 m",
+   "km": 16.2,
+   "up": 1155,
+   "time": "3:03",
+   "oneWay": true
+  },
+  {
+   "id": "1508089",
+   "title": "Ochsenkopf",
+   "url": "https://www.outdooractive.com/it/r/1508089",
+   "step": "size",
+   "why": "5.4 km / 905 m published"
+  },
+  {
+   "id": "1497765",
+   "title": "Müllachgeier",
+   "url": "https://www.outdooractive.com/it/r/1497765",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 93% of the line is within 25 m of the guide",
+   "km": 6.1,
+   "up": 41,
+   "time": "2:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9428044280442804,
+    "lc": 0.9273356401384083,
+    "km": 6.46797380307175,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "1528921",
+   "title": "Valley route from Mühlbach to Krimml",
+   "url": "https://www.outdooractive.com/it/r/1528921",
+   "step": "size",
+   "why": "23.3 km / 624 m published"
+  },
+  {
+   "id": "801390816",
+   "title": "Markkirchl - Salzachgeier",
+   "url": "https://www.outdooractive.com/it/r/801390816",
+   "step": "size",
+   "why": "9.4 km / 1074 m published"
+  },
+  {
+   "id": "58350874",
+   "title": "Percorso della riflessione",
+   "url": "https://www.outdooractive.com/it/r/58350874",
+   "step": "line",
+   "why": "only 81% of the guide is within 25 m of the line; only 82% of the line is within 25 m of the guide; the line is 12.80 km against 9.8 km published (31% apart); no OSM path within 50 m of the guide for about 2800 m, first ",
+   "km": 9.8,
+   "up": 466,
+   "time": "1:41",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.8081471747700394,
+    "lc": 0.8208232445520581,
+    "km": 12.804791160186914,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "1497762",
+   "title": "Königsleitenspitze (attraverso Larmachalm)",
+   "url": "https://www.outdooractive.com/it/r/1497762",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide; the line is 14.14 km against 12.8 km published (10% apart)",
+   "km": 12.8,
+   "up": 700,
+   "time": "3:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9779208831646734,
+    "lc": 0.9394602479941648,
+    "km": 14.142397035054806,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "1508004",
+   "title": "Mountain hike to Gernkogel",
+   "url": "https://www.outdooractive.com/it/r/1508004",
+   "step": "size",
+   "why": "11.2 km / 1383 m published"
+  },
+  {
+   "id": "52018488",
+   "title": "Sentiero soleggiato Wald - Krimml",
+   "url": "https://www.outdooractive.com/it/r/52018488",
+   "step": "size",
+   "why": "one way, doubled 17.6 km / 595 m",
+   "km": 17.6,
+   "up": 595,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "18333730",
+   "title": "Sentiero per lo yodel di Königsleiten",
+   "url": "https://www.outdooractive.com/it/r/18333730",
+   "step": "line",
+   "why": "only 88% of the guide is within 25 m of the line; only 81% of the line is within 25 m of the guide; the line is 14.89 km against 13 km published (15% apart); no OSM path within 50 m of the guide for about 2400 m, first a",
+   "km": 13,
+   "up": 752,
+   "time": "3:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.8814489571899012,
+    "lc": 0.8092605390463027,
+    "km": 14.886900142114243,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54742788",
+   "title": "Percorso dei presepi di Wald",
+   "url": "https://www.outdooractive.com/it/r/54742788",
+   "step": "line",
+   "why": "only 60% of the guide is within 25 m of the line; only 53% of the line is within 25 m of the guide; the line is 4.37 km against 3.8 km published (15% apart); no OSM path within 50 m of the guide for about 1200 m, first a",
+   "km": 3.8,
+   "up": 91,
+   "time": "0:36",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.5986622073578596,
+    "lc": 0.529113924050633,
+    "km": 4.374652320599562,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "52017053",
+   "title": "Escursione al Plattenkogel",
+   "url": "https://www.outdooractive.com/it/r/52017053",
+   "step": "line",
+   "why": "only 92% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 1600 m, first at km 3.01",
+   "km": 14,
+   "up": 598,
+   "time": "2:23",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9647946353730092,
+    "lc": 0.920028818443804,
+    "km": 14.871006928294978,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54947074",
+   "title": "Escursione da Wald alle cascate di Krimml",
+   "url": "https://www.outdooractive.com/it/r/54947074",
+   "step": "size",
+   "why": "one way, doubled 15.8 km / 223 m",
+   "km": 15.8,
+   "up": 223,
+   "time": "2:11",
+   "oneWay": true
+  },
+  {
+   "id": "54946813",
+   "title": "Winter trail Königsleiten - Hochkrimml/Filzstein",
+   "url": "https://www.outdooractive.com/it/r/54946813",
+   "step": "line",
+   "why": "only 89% of the guide is within 25 m of the line; only 78% of the line is within 25 m of the guide; the line is 11.79 km against 10.4 km published (13% apart); no OSM path within 50 m of the guide for about 1200 m, first",
+   "km": 10.4,
+   "up": 297,
+   "time": "1:29",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.888748419721871,
+    "lc": 0.7833800186741363,
+    "km": 11.792479212131232,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "52017981",
+   "title": "Passeggiata a Wald",
+   "url": "https://www.outdooractive.com/it/r/52017981",
+   "step": "line",
+   "why": "only 85% of the guide is within 25 m of the line; only 89% of the line is within 25 m of the guide",
+   "km": 4.7,
+   "up": 70,
+   "time": "1:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8503937007874016,
+    "lc": 0.8877805486284289,
+    "km": 4.468317879436084,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "52016891",
+   "title": "Sixtus Chapel",
+   "url": "https://www.outdooractive.com/it/r/52016891",
+   "step": "size",
+   "why": "1.2 km / 74 m published"
+  },
+  {
+   "id": "52016344",
+   "title": "Sentiero panoramico lungo l'Arnoweg",
+   "url": "https://www.outdooractive.com/it/r/52016344",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; the line is 21.59 km against 11.4 km published (89% apart); no OSM path within 50 m of the guide for about 1200 m, first at km 9.60",
+   "km": 11.4,
+   "up": 599,
+   "time": "3:57",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9305103148751357,
+    "lc": 0.9509453244762391,
+    "km": 21.58687246608057,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "54743552",
+   "title": "Panorama trail Königsleiten",
+   "url": "https://www.outdooractive.com/it/r/54743552",
+   "step": "size",
+   "why": "0.7 km / 16 m published"
+  },
+  {
+   "id": "52017600",
+   "title": "Percorso ad anello nel bosco di Wieser",
+   "url": "https://www.outdooractive.com/it/r/52017600",
+   "step": "line",
+   "why": "only 88% of the line is within 25 m of the guide; the line is 7.69 km against 6.6 km published (16% apart)",
+   "km": 6.6,
+   "up": 421,
+   "time": "2:29",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9616122840690979,
+    "lc": 0.8801711840228246,
+    "km": 7.687886087050814,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "52018549",
+   "title": "Sonnenweg Wald - Neukirchen",
+   "url": "https://www.outdooractive.com/it/r/52018549",
+   "step": "drawn",
+   "why": "",
+   "km": 5,
+   "up": 93,
+   "time": "0:47",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9750623441396509,
+    "lc": 0.9820224719101124,
+    "km": 5.008214435564351,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 46,
+   "mainRoad": 0,
+   "shade": 36,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "54850948",
+   "title": "Sentiero invernale Königsleiten - Finkau",
+   "url": "https://www.outdooractive.com/it/r/54850948",
+   "step": "held",
+   "why": "1800 m on tertiary or bigger roads",
+   "km": 14.2,
+   "up": 167,
+   "time": "1:53",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9914748508098892,
+    "lc": 1,
+    "km": 14.094869323754716,
+    "keep": true
+   },
+   "flags": [
+    "lift",
+    "winter path"
+   ],
+   "lanes": 59,
+   "mainRoad": 1800,
+   "shade": 29,
+   "t2": 0,
+   "t3": 0
+  }
+ ]
+}

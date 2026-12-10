@@ -59769,6 +59769,9 @@
       // NLW Tourismus’s walk “Trail 2 „Urschitz“ – Nordic Walking” (nassfeld.at), drawn on 25 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 1 km of the loop is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Gatschach – Urschitz',
       distance: 7.3,
       elevation: 129,
@@ -59832,6 +59835,9 @@
       // NLW Tourismus’s walk “Trail 8 „Naggler Alm – Alpine Walking“” (nassfeld.at), drawn on 22 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 500 m of steep, rough track is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Techendorf – Naggler Alm',
       distance: 3.1,
       elevation: 385,
@@ -59892,6 +59898,9 @@
       // NLW Tourismus’s walk “Techendorf-Tschabitscher-Kreuzwirt” (nassfeld.at), drawn on 34 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Weißensee. Dog rules: ORMA’s Austrian standard
       // (docs/editorial/austria-sources-and-dog-rules.md), the commune’s own rule first.
+      // Held 10 December 2026 by the owner: a T3 stretch, longer than the short pitch the T2 rule lets through.
+      ormaVerified: false,
+      withdrawal: { reason: 't3-rule', at: '2026-12-10', note: 'About 1 km is graded T3 (demanding mountain hiking) in OpenStreetMap. Held under the T2 rule by the owner on 10 December 2026.' },
       area: 'Techendorf – Tschabitscher – Kreuzwirt',
       distance: 6.5,
       elevation: 177,
@@ -98806,6 +98815,542 @@
       ],
       startPoint: { lat: 46.96968, lng: 11.010964, label: "The Freizeit Arena in Sölden" },
       desc: "A summer climb from Sölden up the forest road and the old alpine path through open forest to the Kleblealm in the Windachtal, and back the same way. 10.2 km there and back, about 4 h 35."
+    },
+    'osttirol-zunigalm-guggenberg': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zur Zunigalm 1.846m”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Matrei in Osttirol (nothing published), the whole line (Nominatim). Inside the Hohe Tauern National Park for part of the line (OSM is_in): the park asks for a lead (stated). Roads: 450 m of the unclassified alm road, crossed and followed in short stretches (the board: „abwechselnd über Straße und Steig“); 1.4 km of track and 5.3 km of path tagged sac_scale mountain_hiking (T2, caution line); the board grades it Mittel, sure-footedness needed. The start is the Guggenberg car park above the Bichl district of Matrei; no lift, no toll. The page’s 6.8 km is the round trip; the board’s GPX goes there and back: 7.14 km drawn. EU-DEM 1,143–1,844 m, 732 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matrei in Osttirol – Guggenberg – Zunigalm (Tauerntal)",
+      distance: 6.8,
+      elevation: 730,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Guggenberg car park, about five minutes’ drive up the Guggenberg road from the Bichl district of Matrei in Osttirol, past the St. Nikolaus church, where the Tourismusverband Osttirol starts the walk. The nearest bus stop is Matrei i. O. Auerfeld.",
+        "sequence": "Take the path to the left of the old mill. After about five minutes the path forks: keep right, and follow it up through the forest until it meets the alm road. From there the route goes by turns along the road and on the path that cuts its bends, climbing steadily to the Zunigalm (1,846 m), about 2 h 30 to 3 h up, with a view into the Hohe Tauern National Park. Come back down the same way.",
+        "switches": "The path by the mill from the Guggenberg car park; right at the fork after five minutes; up through the forest to the alm road; by turns road and path up to the Zunigalm; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zur Zunigalm 1.846m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 25 July 2023, 10 m from the line.",
+        route: "Official one-way walk of 6.8 km from Guggenberg car park, above Matrei in Osttirol, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Guggenberg car park, take the path by the mill signed for the Zunigalm, keep right at the first fork, and follow the waymarked path and the alm road by turns up to the Zunigalm; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.8 km there and back, 730 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,143 m and 1,844 m with 732 m of climb. The line ORMA drew from the board’s own GPX measures 7.14 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zur Zunigalm 1.846m” (its tour page, with figures and GPX)",
+          "Matrei in Osttirol: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the Tyrolean national-park law has no dog rule; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md). OSM national-park boundary checked 8 December 2026",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the climb is on a mountain path (T2), narrow and steep in places: keep your dog close and take care on the way down","Where the route follows the alm road, farm vehicles may come by","Cattle graze round the Zunigalm in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Mountain path and alm road",
+      shadeDescription: "Shaded in the forest for the lower half; the upper part to the alm is mostly open.",
+      terrainDescription: "A steep, quiet climb from Matrei in Osttirol up the forested slope to the Zunigalm, an alm hut known for its bilberry omelette, high above the Tauerntal with the peaks of the Hohe Tauern National Park opening up to the north.",
+      waterDescription: "The Zunigalm serves food and drink in summer. There is little water on the way: bring water and a bowl.",
+      dogNotes: "Matrei in Osttirol has no published lead order of its own. The walk runs inside the Hohe Tauern National Park, which asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Guggenberg car park above Matrei in Osttirol (bus stop Matrei i. O. Auerfeld): about 6.8 km there and back with 730 m of climb, about 4 h 30. The board’s best season is May to October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zur Zunigalm 1.846m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.987651, lng: 12.512106, label: "Guggenberg car park, above Matrei in Osttirol" },
+      desc: "A steep mountain walk from Guggenberg above Matrei in Osttirol, on a waymarked path and the alm road by turns, up to the Zunigalm with a view into the Hohe Tauern National Park, and back the same way. 6.8 km, about 4 h 30."
+    },
+    'osttirol-tessenberger-see': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung Tessenberger See 2.124m”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Heinfels (nothing published), the whole line (OSM is_in). No protected area on the line. Roads: 40 m of service road at the start; 10.4 km of forest road (no. 1a) and 2.6 km of path, no sac_scale; the board grades it Leicht. The start is the hamlet of Tessenberg above Heinfels (the page names the Heinfels commune car park and the Panzendorf bus stop as the way in; the board’s line starts in Tessenberg); no lift, no toll. The page’s 12.8 km is the round trip; the board’s GPX goes there and back: 13.05 km drawn. EU-DEM 1,330–2,124 m, 795 m of climb, under the 810 m cap.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Heinfels – Tessenberg – Tessenberger See (Hochpustertal)",
+      distance: 12.8,
+      elevation: 800,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Tessenberg on the sunny slope above Heinfels, where the Tourismusverband Osttirol’s line starts. By bus, get off at Panzendorf Gemeindeamt Heinfels; by car, the board suggests the car park at the Heinfels commune office.",
+        "sequence": "Turn left onto forest road no. 1a and follow it up through woods and meadows, past the Astenrast wayside cross, and out over the alpine pasture to the Tessenberger Alm (about 1,900 m), with a wide view over the upper Pustertal. From the alm a comfortable waymarked path climbs in about 30 minutes to the Tessenberger See (2,124 m), with the Lienz and Sexten Dolomites and the Villgraten mountains all round. Come back down the same way.",
+        "switches": "Forest road 1a from Tessenberg up through woods and meadows past the Astenrast cross to the Tessenberger Alm; the waymarked path to the Tessenberger See; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung Tessenberger See 2.124m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts (Haeferl on Wikimedia Commons, CC BY-SA 4.0), 21 September 2019, 44 m from the line.",
+        route: "Official one-way walk of 12.8 km from Tessenberg, above Heinfels, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Tessenberg, follow forest road no. 1a signed for the Tessenberger Alm, then the waymarked path to the Tessenberger See, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12.8 km there and back, 800 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,330 m and 2,124 m with 795 m of climb. The line ORMA drew from the board’s own GPX measures 13.05 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung Tessenberger See 2.124m” (its tour page, with figures and GPX)",
+          "Heinfels: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Tessenberger Alm in summer: keep your dog on a short lead there and give the herd room","The forest road is the alm’s access road: the odd farm vehicle may come by"],
+      terrainType: "Forest road and alpine path",
+      shadeDescription: "Some shade in the forest on the lower half; the pasture, the alm and the lake are open.",
+      terrainDescription: "A long, gentle climb on the sunny side of the upper Pustertal, from the old farms of Tessenberg up a forest road through woods and flowery meadows to the Tessenberger Alm and on to a small mountain lake, with the Lienz and Sexten Dolomites across the valley.",
+      waterDescription: "The Tessenberger Alm serves food and drink in summer, and the lake gives the dog a drink. Bring water and a bowl for the long climb.",
+      dogNotes: "Heinfels has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Tessenberg above Heinfels (bus stop Panzendorf Gemeindeamt Heinfels in the valley): about 12.8 km there and back with 800 m of climb, about 5 h. The board’s best season is May to September.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung Tessenberger See 2.124m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.75446, lng: 12.462881, label: "Tessenberg, above Heinfels" },
+      desc: "A long alm walk from Tessenberg above Heinfels up a forest road to the Tessenberger Alm and on to the Tessenberger See, with the Dolomites across the valley, and back the same way. 12.8 km, about 5 h."
+    },
+    'osttirol-berghaus-aussergschloess': {
+      // Hand audit: 8 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zum Berghaus Außergschlöß 1.700m”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Matrei in Osttirol (nothing published), the whole line (OSM is_in). Inside the Hohe Tauern National Park (OSM is_in): the park asks for a lead (stated). Roads: none; 5.2 km of the Gschlöss track (closed to private cars; the Gschlöss shuttle uses it), no sac_scale; the board grades it Leicht. The start is the Matreier Tauernhaus car park, off the Felbertauernstraße (open all year); no lift. The page’s 5.2 km is the round trip; the board’s GPX goes there and back: 5.21 km drawn. EU-DEM 1,508–1,676 m, 159 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matrei in Osttirol – Matreier Tauernhaus – Außergschlöß (Gschlösstal)",
+      distance: 5.2,
+      elevation: 169,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same track, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Matreier Tauernhaus, reached from Matrei in Osttirol up the Felbertauernstraße (turn left about 2 km before the south portal of the Felbertauern tunnel), where the Tourismusverband Osttirol starts the walk. The bus stops at Matreier Tauernhaus.",
+        "sequence": "Take the track into the Gschlösstal, past the old Venetian sawmill, and follow it gently up through the forest. Soon after the track leaves the forest the Berghaus Außergschlöß comes into view among the old alm huts of Außergschlöß (about 1,700 m), with the Großvenediger and its glaciers at the head of the valley. Come back the same way.",
+        "switches": "The Gschlöss track from the Matreier Tauernhaus past the old sawmill up through the forest; out of the forest to the Berghaus Außergschlöß; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zum Berghaus Außergschlöß 1.700m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "An old alm hut beside the Gschlöss track at Außergschlöß (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 30 July 2024, 27 m from the line.",
+        route: "Official one-way walk of 5.2 km from Matreier Tauernhaus car park, Gschlösstal, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Matreier Tauernhaus, follow the track signed for Außergschlöß into the Gschlösstal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.2 km there and back, 169 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,508 m and 1,676 m with 159 m of climb. The line ORMA drew from the board’s own GPX measures 5.21 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zum Berghaus Außergschlöß 1.700m” (its tour page, with figures and GPX)",
+          "Matrei in Osttirol: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the Tyrolean national-park law has no dog rule; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md). OSM national-park boundary checked 8 December 2026",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Gschlöss shuttle and hut vehicles use the track: keep your dog close and step aside for them","Cattle graze in the Gschlösstal in summer: keep your dog on a short lead near the herd and give it room"],
+      terrainType: "Gravel valley track",
+      shadeDescription: "Shaded in the forest for the first half; the last stretch to Außergschlöß is open valley floor.",
+      terrainDescription: "An easy walk into the Gschlösstal in the Hohe Tauern National Park, up a gravel track through the forest from the Matreier Tauernhaus to the old alm village of Außergschlöß, with the glaciers of the Großvenediger filling the head of the valley.",
+      waterDescription: "The Matreier Tauernhaus at the start and the Berghaus Außergschlöß at the end serve food and drink in season. The Gschlössbach runs beside the track for a drink for the dog.",
+      dogNotes: "Matrei in Osttirol has no published lead order of its own. The walk runs inside the Hohe Tauern National Park, which asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Matreier Tauernhaus off the Felbertauernstraße (bus stop Matreier Tauernhaus): about 5.2 km there and back with 169 m of climb, about 1 h 45. The board’s best season is June to October. Innergschlöß is about 40 minutes further up the valley if you want more.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zum Berghaus Außergschlöß 1.700m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.118973, lng: 12.496951, label: "Matreier Tauernhaus car park, Gschlösstal" },
+      desc: "An easy walk into the Gschlösstal from the Matreier Tauernhaus up a forest track to the Berghaus Außergschlöß, with the Großvenediger ahead, and back the same way. 5.2 km, about 1 h 45."
+    },
+    'dmo-belluno-pian-de-le-femene': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Anello di Pian de le Femene”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (GPX on its page): 7.13 km, 272 m up and down, 2 h, E; drawn 6.99 km on 10 OSM ways, guide 100% / line 100%, no stretch walked twice. Commune: Limana for the whole line (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 460 m of the asphalt road towards Malga Canal del Gat (unclassified, 7%); the rest gravel forest road (Troi dei Cavai, forest road 2000) and path 2200; no sac_scale (T1). No ski run on the line (OSM piste tags: none within 20 m). Year-round: the board says “tutto l’anno”, top 1,170 m, with a warning that the road along the Canal di Limana can be dangerously icy in winter: caution line. Mostly in nature: woods and ridge pastures; the Resistance museum at Pian de le Femene is a stop on the way. Measured by ORMA: 278 m up, about 2 h 30 (DIN 33466, EU-DEM 25 m). Photo: the Resistance museum hut and its monument at Pian de le Femene, Mapillary, 2 August 2021, 3 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limana – Malga Montegal – Pian de le Femene (Valbelluna)",
+      distance: 7.1,
+      elevation: 272,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Malga Montegal over the ridge to Pian de le Femene and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Malga Montegal above Limana, where there is a car park and where the Dolomiti Bellunesi board starts the loop.",
+        "sequence": "Follow the asphalt road towards Malga Canal del Gat and, soon after, turn onto the gravel road 2204, known as the Troi dei Cavai. It runs through fir woods to the Casere Frascon. Carry on along forest road 2000 on a panoramic stretch of ridge to Pian de le Femene, where the Agriturismo Casera Vecia and the small Resistance museum stand; on clear days the view reaches the Venice lagoon. To come back, take path 2200 north to Malga Montegal.",
+        "switches": "The road towards Malga Canal del Gat; gravel road 2204 (Troi dei Cavai) through the fir woods; the Casere Frascon; forest road 2000 along the ridge to Pian de le Femene; path 2200 north back to Malga Montegal.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Anello di Pian de le Femene (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Resistance museum and its monument at Pian de le Femene, on the walk (CasGroenigen on Mapillary, CC BY-SA 4.0), 2 August 2021, 3 m from the line.",
+        route: "Official loop of 7.13 km from Malga Montegal above Limana (car park), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it; the stored line is drawn on 10 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Montegal on the road towards Malga Canal del Gat, then forest road 2204 (Troi dei Cavai) to the Casere Frascon, forest road 2000 along the ridge to Pian de le Femene, and path 2200 back north to Malga Montegal, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 4.7 (OSM nodes 728967413).",
+        elevation: "Official: 7.13 km, 272 m up and down, 2 h, E, between 910 m and 1,169 m (Dolomiti Bellunesi). The line ORMA drew from the board’s GPX measures 7.0 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Anello di Pian de le Femene” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Limana: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["In winter the road along the Canal di Limana can be dangerously icy, as the board warns: check the conditions and your dog’s paws","The first 460 m is on the asphalt road towards Malga Canal del Gat: keep your dog on a short lead for cars","Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them"],
+      terrainType: "Gravel forest roads, a path and a short road",
+      shadeDescription: "Half shaded: the Troi dei Cavai and path 2200 run through fir woods; the ridge to Pian de le Femene is open pasture.",
+      terrainDescription: "An easy loop in the mountains south of Belluno, through fir woods and along an open ridge to Pian de le Femene, with views that on clear days reach the Venice lagoon. On the way, the small museum of the Resistance remembers the partisans of these hills.",
+      waterDescription: "The Agriturismo Casera Vecia at Pian de le Femene serves food and drink when it is open. Bring water and a bowl.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk. Guardian dogs watch the herds on the pastures in summer: keep well away.",
+      tips: "Start at Malga Montegal: about 7.1 km with 272 m of climb, about 2 h. The board lists it for the whole year; in winter, ask about ice on the road before you go.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Anello di Pian de le Femene", url: "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.035391, lng: 12.233732, label: "Malga Montegal above Limana (car park)" },
+      desc: "An easy loop from Malga Montegal above Limana through the fir woods and along the ridge to Pian de le Femene and its view to the Venice lagoon, good all year. 7.1 km, about 2 h."
+    },
+    'dmo-belluno-anello-monte-pezza': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Anello del Monte Pezza”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (GPX on its page): 7.6 km, 491 m up and down, 3 h, E; drawn 7.42 km on 14 OSM ways, guide 100% / line 100%, no stretch walked twice. Communes: Limana for most of the line, with the ridge on the boundary of Belluno and Vittorio Veneto (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online for any of them. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 130 m of unclassified road and 20 m of service lane (2%); forest road 1.6 km, path 5.65 km. OSM sac_scale: 1.44 km mountain_hiking (T2) on the ridge to the top; the board asks for “passo sicuro”: caution line. Board months summer and autumn (June to November); top 1,453 m. Measured by ORMA: 481 m up, about 3 h 30 (DIN 33466, EU-DEM 25 m). Photo: the snowy forest road below Valmorel, Commons, 30 March 2016, 6 m from the line at km 7.1.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limana – Valmorel – Malga Van – Monte Pezza (Valbelluna)",
+      distance: 7.6,
+      elevation: 491,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Malga Van over the top of Monte Pezza and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Malga Van above Valmorel (Limana), where there is a free car park just before the hut and where the Dolomiti Bellunesi board starts the loop.",
+        "sequence": "Follow forest road 2200, signed for Malga Pianezze. At the malga, turn right onto path 2201 across the ridge of the Col della Crosetta (1,285 m), with views of Monte Sambuga. At Sella Sambuga the path turns south and climbs through the wood to the ridge pastures and the top of Monte Pezza (1,453 m), the highest summit of Limana. From the top, follow path 2000 towards Malga Cor, then go down path 2202 past the Saonera spring back to Malga Van.",
+        "switches": "Forest road 2200 to Malga Pianezze; right on path 2201 over the Col della Crosetta; south from Sella Sambuga up to the top of Monte Pezza; path 2000 towards Malga Cor; path 2202 past the Saonera spring to Malga Van.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Anello del Monte Pezza (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest road below Valmorel in late winter snow, on the way back to Malga Van (Luigi Mengato on Wikimedia Commons, CC BY-SA 2.0), 30 March 2016, 6 m from the line.",
+        route: "Official loop of 7.6 km from Malga Van above Valmorel (free car park), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Forest road 2200 from Malga Van to Malga Pianezze, path 2201 over the Col della Crosetta to Sella Sambuga and the top of Monte Pezza, path 2000 towards Malga Cor and path 2202 past the Saonera spring back to Malga Van, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 5 (OSM nodes 11108390812, 11741790110).",
+        elevation: "Official: 7.6 km, 491 m up and down, 3 h, E, between 980 m and 1,468 m (Dolomiti Bellunesi). The line ORMA drew from the board’s GPX measures 7.4 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Anello del Monte Pezza” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Limana: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "Comune di Belluno: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "Comune di Vittorio Veneto: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km on the ridge to the top is a mountain path (T2): sure-footedness needed, as the board says, so keep your dog close","Cattle graze the pastures in summer, guarded by livestock guardian dogs: keep your dog on a short lead, give the herd and its dogs a wide berth and do not stop near them","The ridge pastures are open to sun and wind: bring water for your dog on warm days"],
+      terrainType: "Forest road and mountain paths",
+      shadeDescription: "Half shaded: the climb from Sella Sambuga and the way down past the Saonera spring are in the wood; the ridge pastures and the top are open.",
+      terrainDescription: "A panoramic loop to the highest summit of Limana, through woods and high pastures above Valmorel, with wide views over the Valbelluna and Monte Sambuga.",
+      waterDescription: "The board names the Saonera spring on the way down. Bring water and a bowl for the climb.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk. Guardian dogs watch the herds on the pastures in summer: keep well away.",
+      tips: "Start at Malga Van above Valmorel: about 7.6 km with 491 m of climb, about 3 h. The board recommends summer and autumn and asks for walking boots.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Anello del Monte Pezza", url: "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.044977, lng: 12.240909, label: "Malga Van above Valmorel (free car park)" },
+      desc: "A panoramic loop from Malga Van above Valmorel through woods and high pastures to the top of Monte Pezza, the highest summit of Limana. 7.6 km, about 3 h."
+    },
+    'dmo-belluno-sentiero-delle-creste': {
+      // Hand audit: 8 December 2026, verified on arrival (DMO Dolomiti Bellunesi batch 1 (Valbelluna mountains, board GPX)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Sentiero delle Creste”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (5.6 km, 416 m of climb, media, half a day; the GPX on the page ends at the Col Visentin), with no return given (the page also mentions following the road back as a loop): built there and back on the same path (owner rule of 12 November 2026): 11.2 km, 440 m up and down and about 3 h 55, measured by ORMA on the drawn line (DIN 33466, EU-DEM 25 m; 1,398–1,741 m). Drawn 11.03 km on 23 OSM ways, guide 100% / line 100%. Commune: Belluno for the whole line (Nominatim every 1.5 km); no commune police or animal regulation with a dog rule found online. The board’s own rules for the walk ask for dogs on a lead: lead line for the whole walk. No park, reserve or protected area on the line (OSM is_in every 500 m); the line passes the entrance of the Giardino Botanico delle Prealpi Orientali, not walked inside; Natura 2000 not checked (EEA service did not answer on 8 December 2026). Roads: no tertiary or bigger road; 380 m of the Via del Col Visentin (unclassified, both ways, 3%); the rest is the Sentiero 13 delle Creste, a forestry track (10.65 km); no sac_scale (T1). The line crosses the Brigata Cadore ski run and runs near the Nevegal ski area (24 piste ways near; no piste stretch on the line): the board says “Stagione: tutte”, but on a ski area ridge at 1,400–1,740 m ORMA does not count it a winter walk, so it keeps the snow estimate. Photo: the top of the Nevegal ridge, Commons, 5 September 2021, 24 m from the line at km 1.85.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Belluno – Nevegal – Col Visentin (Valbelluna)",
+      distance: 11.2,
+      elevation: 440,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Dolomiti Bellunesi board publishes this walk one way, up from the Nevegal to the Col Visentin (5.6 km, 416 m of climb). ORMA walks it there and back on the same path: 11.2 km with 440 m up and 440 m down, and about 3 h 55, measured by ORMA (DIN 33466, EU-DEM 25 m).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large car park of the La Casera restaurant on the Nevegal above Belluno (1,399 m), where the Dolomiti Bellunesi board starts the walk.",
+        "sequence": "Climb the slope with the aqueduct on your right to 1,545 m, where the old Faverghèra 2 ski lift stood. Drop a little to the old Malga Faverghèra and, on the right, take the short rise to the Faverghèra Dolomiti UNESCO balcony (1,550 m); just before it is the Giazèra, a small cave once used to store dairy products, and a little further the entrance of the botanical garden of the Eastern Prealps. Climb the mule track to the top of the chairlift and past the old Brigata Alpina Cadore hut, then past the ARPAV weather station. Cross the Brigata Cadore ski run to the Rifugio Angelo Bristòt. The mule track carries on south above the great hollow of the Busa de Canp, past the hollow of the Coro Pìciol and below the Col dei Gai, with the Coro Grande on your right, to the little saddle and the last ramp to the Col Visentin (1,763 m). Come back the same way.",
+        "switches": "Up the slope past the aqueduct; the old Malga Faverghèra and the Faverghèra balcony; past the botanical garden; up the mule track to the chairlift top; across the Brigata Cadore run to the Rifugio Bristòt; south along the ridge above the Busa de Canp; below the Col dei Gai to the saddle and the Col Visentin; back the same way.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Sentiero delle Creste (the board’s GPX, as a guide; line on OSM ways)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/sentiero-delle-creste",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-08"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-08',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Nevegal ridge above the Piave valley and the Lago di Santa Croce, about 1.8 km from the start (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 5 September 2021, 24 m from the line.",
+        route: "Official one-way walk of 5.6 km from Car park of the La Casera restaurant on the Nevegal (1,399 m), as the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Sentiero 13 delle Creste from the La Casera car park on the Nevegal past Malga Faverghèra and the Rifugio Bristòt along the ridge to the Col Visentin, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.6 km, 416 m of climb, media, half a day (Dolomiti Bellunesi). There and back on the same path: 11.2 km, 440 m up and down, about 3 h 55, measured by ORMA (DIN 33466, EU-DEM 25 m), between 1,398 m and 1,741 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Sentiero delle Creste” (visitdolomitibellunesi.com, route, figures and rules)",
+          "Comune di Belluno: no commune police or animal regulation with a dog rule found online (8 December 2026)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-08'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Nearly all of the ridge is open grass with little shade: bring plenty of water for your dog and avoid the hottest hours","The walk crosses the Brigata Cadore ski run and passes the Nevegal ski lifts: in summer mountain bikers may come down the runs, so keep your dog close","About 190 m each way is on the Via del Col Visentin road: keep your dog on a short lead for cars"],
+      terrainType: "Forestry track and mule track on an open ridge",
+      shadeDescription: "Hardly any shade: the ridge from the Nevegal to the Col Visentin is open grassland above the tree line.",
+      terrainDescription: "A walk along the open grassy ridge of the Nevegal above Belluno, past the Faverghèra balcony with its view of the Dolomites, the botanical garden of the Eastern Prealps and the great glacial hollows of the Busa de Canp and the Coro Grande, to the Col Visentin, with the Piave valley and the Lago di Santa Croce below.",
+      waterDescription: "The old Malga Faverghèra and the Rifugio Bristòt serve food and drink when they are open; there is no fountain on the ridge. Bring water and a bowl.",
+      dogNotes: "The board’s rules for this walk ask for dogs on a lead and their waste picked up (Dolomiti Bellunesi: “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”), so keep your dog on a lead for the whole walk.",
+      tips: "Start at the La Casera car park on the Nevegal: 5.6 km one way to the Col Visentin, as the board lists, and the same way back, about 11.2 km and 3 h 55 in all by ORMA’s estimate. Go on a clear day for the view of the Dolomites and the Piave valley.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Sentiero delle Creste", url: "https://www.visitdolomitibellunesi.com/it/pois/sentiero-delle-creste" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
+      desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
+    },
+    'oetztal-zwoelferkoepfl-issbruecke': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Parkplatz Issbrücke -> Zwölferköpfl”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (2.1 km, 519 m up and 1 m down, 2:00 h, T2, Media), with no return given: built there and back on the same path (owner rule of 12 November 2026): 4.2 km, 520 m up and down (the published up and down added), about 3 h 20 measured by ORMA (DIN 33466). The board’s own line is already drawn there and back (4.29 km on 7 OSM ways, guide 100% / line 100%, 98% walked twice). Communes: Silz, with the summit on the boundary with Haiming (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM; RIS has no Tyrolean protected-area dog rule. Roads: none; 80 m of gravel service track at the car park, then 4.21 km of path, all mountain_hiking on OSM (T2), and the board grades it T2 with sure-footedness needed: caution line. Board season June to October; top 2,253 m: summer walk. The start is a car park and bus stop on the Kühtai road (L237), which is kept open all year for the Kühtai ski area. The Obere Issalm is not run. Photo: the Gaiskogel and Pockkogel over the larches, taken from the path, Commons, 13 October 2012, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kühtai road – Issbrücke – Obere Issalm – Zwölferköpfl (Ötztal, Oetz side)",
+      distance: 4.3,
+      elevation: 520,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from the Issbrücke to the Zwölferköpfl (2.1 km, 519 m up, 2:00 h), and gives no return. ORMA walks it there and back on the same path: 4.2 km with 520 m up and 520 m down (the published up and down added). The time, about 3 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Issbrücke car park and bus stop on the Kühtai road (L237) above Oetz, where Ötztal Tourismus starts the walk.",
+        "sequence": "Take the path that climbs steeply through the forest, past the old Obere Issalm, which is no longer run, to the junction for the Zwölferköpfl. Here you are already at the upper edge of the forest. Keep right, following the signs, on a steep path up to the summit cross of the Zwölferköpfl, with its view towards Kühtai and over the Inn valley. Come back down the same path.",
+        "switches": "From the Issbrücke car park, up the steep forest path; past the Obere Issalm; the Zwölferköpfl junction at the tree line; right on the steep path to the summit cross; back down the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/19894752",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl (Hermann Hammer on Wikimedia Commons, CC0), 13 October 2012, 5 m from the line.",
+        route: "Official one-way walk of 2.1 km from The Issbrücke car park and bus stop on the Kühtai road, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Issbrücke car park on the Kühtai road, up the signed path through the forest past the Obere Issalm to the Zwölferköpfl junction, right to the summit cross, and back down the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 519 m up and 1 m down, 2:00 h, T2, between 1,731 m and 2,253 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 4.2 km, 520 m up and down; about 3 h 20 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Parkplatz Issbrücke -> Zwölferköpfl” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The whole path is a steep mountain path (T2): sure-footedness needed, keep your dog close, above all on the way down","The summit is exposed and the weather turns fast up here: check the forecast and turn back in good time","Cattle or sheep may graze round the Issalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "A steep mountain path",
+      shadeDescription: "Shaded in the forest below the Obere Issalm; open grass and dwarf shrubs above the tree line to the summit.",
+      terrainDescription: "A short, steep climb from the Kühtai road above Oetz: through the forest past the ruins of the old Obere Issalm to the tree line, then up a steep path to the summit cross of the Zwölferköpfl, with a wide view over Kühtai and the Inn valley.",
+      waterDescription: "There is no hut or fountain on the way: the Obere Issalm is not run. Bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Issbrücke car park on the Kühtai road: about 4.2 km there and back with 520 m of climb, about 3 h 20 by ORMA’s estimate. The bus to Kühtai stops at the Issbrücke. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Parkplatz Issbrücke -> Zwölferköpfl", url: "https://www.outdooractive.com/de/r/19894752" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.2243, lng: 10.978925, label: "The Issbrücke car park and bus stop on the Kühtai road" },
+      desc: "A short, steep summer climb from the Kühtai road above Oetz, past the old Obere Issalm to the summit cross of the Zwölferköpfl and its view over Kühtai and the Inn valley, and back the same way. 4.2 km there and back, about 3 h 20."
+    },
+    'oetztal-sattele-runde-ochsengarten': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Treasure hunt Ochsengarten Sattele Runde”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.6 km, 342 m up and down, 3:15 h, Media (a themed treasure-hunt round with small caches along the way; the walk itself is on mountain paths and tracks, so it counts as a nature walk, owner call of 5 December 2026 on themed family trails). Drawn 6.54 km on 14 OSM ways, guide 100% / line 100%, 1% walked twice. Communes: Haiming for most of the line, Silz on the Feldringer Böden (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM at the points checked; RIS has no Tyrolean protected-area dog rule. Roads: none; track 1.71 km, path 4.83 km. OSM sac_scale: 2.15 km mountain_hiking (T2) on the climb to the Grünwasl cross and across the Feldringer Böden; the board grades the round Media: caution line. Board months May to October; top 2,026 m: summer walk. Cows and horses graze the Feldringer Böden (the board says so): Almschutz line. The inn at Marlstein and the Feldringalm are on the way. Photo: the path through the stone pines on the Feldringer Böden, with cattle on the pasture behind, Mapillary (mapflymb), 5 August 2020, 6 m from the line; cropped at the right edge to leave out a walker.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ochsengarten – Sattele – Marlstein – Feldringalm (Ötztal, Kühtai road)",
+      distance: 6.6,
+      elevation: 342,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Sattele car park by Marlstein, the Grünwasl cross and the Feldringalm, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sattele car park above Ochsengarten, off the Kühtai road (L237), where Ötztal Tourismus starts the round.",
+        "sequence": "Take the Kaiser-Franz-Josef-Weg towards Marlstein: a narrow path at first, then a wider one, past the Brotkastl rock and a bench with a view. At Marlstein, with its inn, playground, goats and sheep, close the gate behind you and take the path towards the Faltegartenköpfl. It climbs more steeply through the forest, which soon opens onto meadows of berries and juniper, up to the Grünwasl cross. Carry on across the wide pastures of the Feldringer Böden, with their small bogs and lakes, then through the stone-pine forest to the Feldringalm. From the alm, go back down to the Sattele on the wide track or on the smaller paths that cut its bends.",
+        "switches": "The Kaiser-Franz-Josef-Weg from the Sattele to Marlstein; the path up through the forest towards the Faltegartenköpfl; the Grünwasl cross; across the Feldringer Böden; through the stone pines to the Feldringalm; back down to the Sattele.",
+        "sources": [
+          {
+            "label": "Ötztal, Treasure hunt Ochsengarten Sattele Runde (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/804275822",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path through the stone pines on the Feldringer Böden, on the walk (mapflymb on Mapillary, CC BY-SA 4.0), 5 August 2020, 6 m from the line.",
+        route: "Official loop of 6.6 km from The Sattele car park above Ochsengarten, as Ötztal Tourismus on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Sattele car park along the Kaiser-Franz-Josef-Weg to Marlstein, up the path towards the Faltegartenköpfl to the Grünwasl cross, across the Feldringer Böden to the Feldringalm, and back down to the Sattele, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.6 km, 342 m up and down, 3:15 h, Media, between 1,684 m and 2,026 m (Ötztal Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 6.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Treasure hunt Ochsengarten Sattele Runde” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path (T2): sure-footedness needed, keep your dog close","Cows and horses graze the Feldringer Böden in summer: keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away","Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies","Goats and sheep are kept at Marlstein: close the gate behind you and keep your dog on a short lead there"],
+      terrainType: "Mountain paths and a forest track",
+      shadeDescription: "Partly shaded in the forest below Marlstein and in the stone-pine forest by the Feldringalm; the Feldringer Böden are open pasture.",
+      terrainDescription: "A round on the high pastures above Ochsengarten: along the old Kaiser-Franz-Josef-Weg to the hamlet of Marlstein, up through the forest to the Grünwasl cross, then across the Feldringer Böden, a plateau of pastures, small bogs and lakes with views over the Inn valley and the Mieminger range, and through the stone pines to the Feldringalm.",
+      waterDescription: "The inn at Marlstein and the Feldringalm serve food and drink when they are open. The lakes are home to newts: bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Sattele car park above Ochsengarten: about 6.6 km with 342 m of climb, about 3 h 15. The bus to Ochsengarten stops in the village. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Treasure hunt Ochsengarten Sattele Runde", url: "https://www.outdooractive.com/de/r/804275822" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
+      desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
     }
   };
 

@@ -7,6 +7,15 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Sparsely mapped: paved (50%), grass (50%), compacted gravel (0%), from OSM surface data": "Mappatura scarsa: asfalto (50%), erba (50%), ghiaia compatta (0%), da dati OSM sul fondo",
   "Les Karellis tourist office (official start)": "Ufficio turistico di Les Karellis (partenza ufficiale)",
   "A narrow cracked-asphalt lane curving away between banks of cow parsley and meadow grass under larch woodland above Albanne": "Una stretta stradina di asfalto screpolato che curva tra cespugli di cerfoglio selvatico ed erba di prato, sotto un bosco di larici sopra Albanne",
+  "A forest loop round the Les Karellis resort, from the tourist office through larch and fir woods to open viewpoints over the mountains, and back without retracing its steps.": "Un anello nel bosco intorno alla stazione di Les Karellis: dall’ufficio turistico tra larici e abeti fino a punti panoramici aperti sulle montagne, e ritorno senza ripassare dalla stessa via.",
+  "Keep close": "Tienilo vicino",
+  "Grazed meadows": "Prati al pascolo",
+  "Taps at the start": "Rubinetti alla partenza",
+  "Shady": "Ombreggiato",
+  "About 700 m on resort lanes and one crossing of the forest road.": "Circa 700 m sulle stradine della stazione e un attraversamento della strada forestale.",
+  "May hold animals in summer: keep your dog close.": "D’estate possono esserci animali: tieni il cane vicino.",
+  "In the resort; take water for the loop.": "Nella stazione; porta acqua per l’anello.",
+  "Over half the walk, under larch and fir.": "Più di metà della passeggiata, sotto larici e abeti.",
   "Drinking water": "Acqua potabile",
   "The lane above Albanne in late June": "La stradina sopra Albanne a fine giugno"
 });

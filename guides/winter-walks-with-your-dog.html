@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261208-4">
+<link rel="stylesheet" href="../styles.css?v=20261210-1">
 <style>
   .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start;}
   .winter-layout>.water-guide-grid{grid-column:1;grid-row:1;}
@@ -111,13 +111,10 @@
 
 <header class="guide-hero safety-photo-header section-page-head content-canvas" style="--safety-photo-position:62% 88%;">
   <img class="safety-photo-header__image" src="../images/editorial/safety-library/winter-walks-forest-track-v3.jpg" alt="" width="1600" height="1033" decoding="async">
-  <a class="safety-back-link" href="../safety-guide.html">← Dog safety</a>
-  <div>
-    <div class="safety-topic">Dog safety / Winter</div>
-    <h1>Winter walks with your dog</h1>
-    <p class="sub section-page-subtitle">Snow makes the Dolomites quiet and beautiful. Pick a cleared path, watch for cold, and be back before dark.</p>
-    <div class="scan-meta"><strong>2 min guide</strong></div>
-  </div>
+  <nav class="guide-crumb" aria-label="Breadcrumb"><a class="safety-back-link" href="../safety-guide.html">← Dog safety</a><span class="guide-crumb__sep" aria-hidden="true">/</span><span class="guide-crumb__here" aria-current="page">Winter</span></nav>
+  <h1>Winter walks with your dog</h1>
+  <p class="section-page-subtitle">Cleared paths, signs of cold, and back before dark.</p>
+  <p class="guide-read">2 min read</p>
 </header>
 
 <main class="gp-body water-guide-body content-canvas" id="mainContent">
@@ -251,7 +248,7 @@
   </div>
 </footer>
 
-<script src="../mobile-nav.js?v=20261207-1"></script>
+<script src="../mobile-nav.js?v=20261210-2"></script>
 <script src="../guide-navigation.js?v=20260825-1"></script>
 </body>
 </html>

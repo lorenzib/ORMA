@@ -25,7 +25,7 @@ html.tl-d .tl-outline svg{width:min(78%,520px);height:auto;max-height:86%;}
 /* ---- One quiet line under the title (option A, 5 Dec 2026) ----
    Rating, Verified, risk and season as plain text, split by dots. The dot
    before the first item on each line is clipped away. */
-html.tl-d .td2 .td2-hero .td2-tags{order:1;display:flex;flex-wrap:wrap;align-items:center;column-gap:18px;row-gap:2px;margin:6px 0 0;
+html.tl-d .td2 .td2-hero .td2-tags{order:3;display:flex;flex-wrap:wrap;align-items:center;column-gap:18px;row-gap:2px;margin:6px 0 0;
   clip-path:inset(-6px -6px -6px 0);}
 html.tl-d .td2 .td2-hero .td2-tags>*{position:relative;}
 html.tl-d .td2 .td2-hero .td2-tags>*::before{content:"·";position:absolute;left:-11px;top:50%;transform:translateY(-50%);color:#59695D;font:400 15px/1 'Inter',sans-serif;}
@@ -33,6 +33,7 @@ html.tl-d .td2 .td2-hero .td2-tags .dp-badge,
 html.tl-d .td2 .td2-hero .td2-tags #heroRating{min-height:0;padding:0;border:0;border-radius:0;background:none;color:#59695D;font:400 14px/1.5 'Inter',sans-serif;letter-spacing:0;}
 html.tl-d .td2 .td2-hero .td2-tags .dp-badge--verified{color:#2C5C34;font-weight:600;}
 html.tl-d .td2 .td2-hero .td2-tags #tdRiskLine:not([hidden]){display:inline-flex;}
+html.tl-d .td2 .td2-hero .td2-tags>[hidden]{display:none;}
 html.tl-d .td2 .td2-hero .td2-tags .dp-badge--caution,
 html.tl-d .td2 .td2-hero .td2-tags .dp-badge--danger{color:#9C3A25;font-weight:600;}
 html.tl-d .td2 .td2-hero .td2-tags .dp-badge svg{color:currentColor;}
@@ -42,15 +43,29 @@ html.tl-d .td2 #heroRating.is-empty svg{opacity:.3;}
 /* No reviews yet says nothing about the walk: the line keeps to what it does
    say, so it fits on one phone line (7 Dec). The Reviews tab still asks. */
 html.tl-d .td2 .td2-hero .td2-tags #heroRating.is-empty{display:none;}
-html.tl-d .td2 .td2-hero #heroVerdict{order:1;}
 
-/* The description: full width, a capital first letter, two lines on a phone. */
-html.tl-d .td2 .td2-hero .trail-name-gloss{order:2;max-width:none;}
-/* A clear gap under the verdict line, so the description reads as its own
-   sentence and not as part of "Strong option … Why" (7 Dec). */
-html.tl-d .td2 .td2-hero #heroVerdict:not([hidden]) ~ .trail-name-gloss{margin-top:10px;}
+/* The description: full width, a capital first letter, two lines on a phone.
+   It sits right under the title (trail-layout.js moves it there, owner 10 Dec). */
+html.tl-d .td2 .td2-hero .trail-name-gloss{max-width:none;margin-top:4px;font-size:16px;line-height:1.4;color:#46564A;}
+/* The score as a small card on a phone, like the wide-screen sidebar (owner, 10 Dec). */
+@media(max-width:980px){
+  html.tl-d .td2 .td2-hero #heroVerdict:not([hidden]){display:flex;flex-wrap:nowrap;align-items:center;gap:12px;margin-top:12px;padding:10px 12px;background:#fff;border:1px solid #DEDDD0;border-radius:12px;}
+  html.tl-d .td2 .td2-hero .td2-verdict-score{flex:none;min-width:0;height:auto;padding:0;border-radius:0;background:none;font:700 30px/1 'Bricolage Grotesque',sans-serif;color:#2C5C34;}
+  html.tl-d .td2 .td2-hero .td2-verdict-score[data-tone="caution"]{background:none;color:#8A5A12;}
+  html.tl-d .td2 .td2-hero .td2-verdict-score[data-tone="stop"]{background:none;color:#8A2E1C;}
+  html.tl-d .td2 .td2-hero .td2-verdict-score[data-tone="unknown"]{background:none;color:#33403A;}
+  html.tl-d .td2 .td2-hero .td2-verdict-mid{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px;}
+  html.tl-d .td2 .td2-hero .td2-verdict-pill{height:26px;font-size:13px;padding:0 10px;}
+  html.tl-d .td2 .td2-hero .td2-verdict-text{font-size:12px;color:#59695D;}
+  html.tl-d .td2 .td2-hero .td2-verdict-why{flex:none;}
+}
+/* Verified: a green seal after the title; hover or tap shows its words (owner, 10 Dec). */
+html.tl-d .td2 #trailName .td-title-seal{position:relative;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:8px;vertical-align:4px;border-radius:50%;background:#DCEBDD;color:#2C5C34;cursor:help;}
+html.tl-d .td2 #trailName .td-title-seal:focus-visible{outline:2px solid #2C5C34;outline-offset:2px;}
+html.tl-d .td2 #trailName .td-title-seal::after{content:attr(data-tip);position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;padding:4px 8px;border-radius:6px;background:#2E4034;color:#fff;font:500 12px/1.2 'Inter',sans-serif;opacity:0;pointer-events:none;transition:opacity .12s;z-index:5;}
+html.tl-d .td2 #trailName .td-title-seal:hover::after,html.tl-d .td2 #trailName .td-title-seal:focus::after{opacity:1;}
 html.tl-d .td2 .td2-hero .trail-name-gloss::first-letter{text-transform:uppercase;}
-html.tl-d .tl-more{order:2;align-self:flex-start;margin:2px 0 0;padding:4px 0;min-height:32px;border:0;background:none;color:#2F6F8A;font:600 14px/1.2 'Inter',sans-serif;cursor:pointer;}
+html.tl-d .tl-more{align-self:flex-start;margin:2px 0 0;padding:4px 0;min-height:32px;border:0;background:none;color:#2F6F8A;font:600 14px/1.2 'Inter',sans-serif;cursor:pointer;}
 html.tl-d .tl-more[hidden]{display:none;}
 html.tl-d .tl-more:focus-visible{outline:2px solid #2F6F8A;outline-offset:2px;border-radius:4px;}
 
@@ -111,4 +126,12 @@ html.tl-d #nearbyWalks{margin-top:20px;}
   html.tl-d .td2 .td2-hero .td2-stat .f{padding:0 8px;}
   html.tl-d .td2 .td2-hero .td2-stat .f b{white-space:nowrap;}
   html.tl-d .td2 .td2-hero .trail-name-gloss:not([hidden]):not(.tl-open){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+}
+
+/* Phones: "Route details" becomes "Route" so no tab wraps (10 Dec 2026). */
+html.tl-d .tl-tabs .tl-tab-short{display:none;}
+@media (max-width:600px){
+  html.tl-d .tl-tabs [role=tab]{white-space:nowrap;}
+  html.tl-d .tl-tabs .tl-tab-full{display:none;}
+  html.tl-d .tl-tabs .tl-tab-short{display:inline;}
 }

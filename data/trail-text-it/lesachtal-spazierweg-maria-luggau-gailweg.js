@@ -9,6 +9,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "below the pilgrimage church in Maria Luggau, the board’s start": "Sotto la chiesa di pellegrinaggio di Maria Luggau, la partenza indicata dalla scheda ufficiale",
   "The main street of Maria Luggau with an old inn and village houses below steep green wooded slopes, in late spring": "La strada principale di Maria Luggau con una vecchia locanda e case del paese sotto ripidi pendii verdi e boscosi, a fine primavera",
   "Mostly open meadows and the village, with a short wooded stretch on the path back up from the river.": "Per lo più prati aperti e il paese, con un breve tratto nel bosco sul sentiero che risale dal fiume.",
+  "A short loop from the pilgrimage village of Maria Luggau down to the Gail and along the river.": "Un breve anello dal paese di pellegrinaggio di Maria Luggau giù fino al Gail e lungo il fiume.",
+  "Places to eat": "Dove mangiare",
+  "Gasthof Paternwirt, Gasthof Bäckwirt and Gasthof Luggau.": "Gasthof Paternwirt, Gasthof Bäckwirt e Gasthof Luggau.",
+  "On a lead": "Al guinzaglio",
+  "Main road": "Strada principale",
+  "Fast river": "Fiume veloce",
+  "Little shade": "Poca ombra",
+  "The whole walk, with a muzzle carried.": "Per tutta la passeggiata, con la museruola al seguito.",
+  "About 300 m on the B111 through the village: short lead.": "Circa 300 m sulla B111 attraverso il paese: guinzaglio corto.",
+  "The Gail runs fast beside the path: keep your dog out of it.": "Il Gail scorre veloce accanto al sentiero: tieni il cane fuori dall’acqua.",
+  "About a quarter of the walk.": "Circa un quarto della passeggiata.",
+  "Below the pilgrimage church, Maria Luggau": "Sotto la chiesa di pellegrinaggio, Maria Luggau",
   "From below the church in Maria Luggau west along the Gailtalstraße, left down to the Gail, left along the Gailweg by the river, and left again up the woodland path before the Moos bridge back to the start.": "Da sotto la chiesa di Maria Luggau verso ovest lungo la Gailtalstraße, a sinistra scendi al Gail, a sinistra lungo il Gailweg accanto al fiume, e di nuovo a sinistra sali per il sentiero nel bosco prima del ponte di Moos per tornare alla partenza.",
   "Maria Luggau in the Lesachtal": "Maria Luggau nel Lesachtal"
 });

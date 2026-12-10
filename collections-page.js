@@ -23,7 +23,7 @@
   const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
     '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
   })[char]);
-  const trailHref = trail => `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(trail.id) : (trail.id)))}&from=${encodeURIComponent('collections.html' + window.location.search)}`;
+  const trailHref = trail => `${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(trail.id, { from: 'collections.html' + window.location.search }) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(trail.id) : (trail.id)))}&from=${encodeURIComponent('collections.html' + window.location.search)}`}`;
   const collectionHref = id => `collections.html?collection=${encodeURIComponent(id)}`;
   // Two pages in one file (owner, 7 Dec 2026, "B, by region"): the list of
   // collections, one row per region with this month's pick on top, and one

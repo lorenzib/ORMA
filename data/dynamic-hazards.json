@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-10T08:25:28.964Z",
+  "generatedAt": "2026-12-10T17:19:05.526Z",
   "hazards": [
     {
       "id": "avalanche-aineva:avalanche-3:it-23-ao-06",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-09T23:00:00Z",
       "expiresAt": "2026-12-10T23:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-blanchard-lago-blu"
@@ -33,6 +33,37 @@
         "Lago Blu from Blanchard (Val d’Ayas)"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-09",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Grieskogel Mountains",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-09"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Grieskogel Mountains",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T17:19:05.526Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "oetztal-sattele-runde-ochsengarten"
+      ],
+      "trailNames": [
+        "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm"
+      ]
     },
     {
       "id": "avalanche-euregio:avalanche-3:at-07-21",
@@ -56,7 +87,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -65,6 +96,37 @@
         "From Obergurgl through the stone-pine forest to the Schönwieshütte"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-14-02",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Kühtai - Geigen Ridge",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-14-02"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Kühtai - Geigen Ridge",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
+      "effectiveAt": "2026-12-09T16:00:00Z",
+      "expiresAt": "2026-12-10T16:00:00Z",
+      "firstPublishedAt": "2026-12-10T17:19:05.526Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "oetztal-zwoelferkoepfl-issbruecke"
+      ],
+      "trailNames": [
+        "From the Issbrücke up the steep path to the Zwölferköpfl"
+      ]
     },
     {
       "id": "avalanche-euregio:avalanche-3:at-07-25",
@@ -88,13 +150,15 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
-        "osttirol-rundwanderung-am-staller-sattel"
+        "osttirol-rundwanderung-am-staller-sattel",
+        "osttirol-zunigalm-guggenberg"
       ],
       "trailNames": [
-        "Obersee loop at the Staller Sattel"
+        "Obersee loop at the Staller Sattel",
+        "Zunigalm from Guggenberg"
       ],
       "sourceStatus": "available"
     },
@@ -120,7 +184,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -154,7 +218,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -174,12 +238,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -207,12 +271,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle"
@@ -234,12 +298,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -301,12 +365,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -356,12 +420,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -395,12 +459,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
-      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79619283-53c0-4bfa-9df5-5080ba19a20e",
+      "identifier": "2.49.0.0.250.0.FR.20261210160023.502028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -516,12 +580,12 @@
       "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/d5b07cce-2cf2-422a-ad71-0142c830066d",
-      "identifier": "2.49.0.0.250.0.FR.20261210060019.078025",
-      "effectiveAt": "2026-12-10T05:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/87d47f74-afc5-4250-9bdb-e79bbea41b45",
+      "identifier": "2.49.0.0.250.0.FR.20261210160022.212025",
+      "effectiveAt": "2026-12-10T15:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -583,12 +647,12 @@
       "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/d5b07cce-2cf2-422a-ad71-0142c830066d",
-      "identifier": "2.49.0.0.250.0.FR.20261210060019.078025",
-      "effectiveAt": "2026-12-10T05:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/87d47f74-afc5-4250-9bdb-e79bbea41b45",
+      "identifier": "2.49.0.0.250.0.FR.20261210160022.212025",
+      "effectiveAt": "2026-12-10T15:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T08:25:28.964Z",
+      "lastSeenAt": "2026-12-10T17:19:05.526Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",

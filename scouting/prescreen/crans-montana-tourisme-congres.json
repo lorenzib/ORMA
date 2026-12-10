@@ -1,0 +1,542 @@
+{
+ "publisher": "Crans-Montana Tourisme & Congrès",
+ "slug": "crans-montana-tourisme-congres",
+ "funnel": {
+  "tours": 29,
+  "outOfScope": 0,
+  "size": 8,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 6,
+  "lineRefusedBy": {
+   "OSM paths do not connect": 3,
+   "a fold the board line does not have": 1,
+   "line and board line differ": 2
+  },
+  "heldByRoadsOrGrade": 11,
+  "worthReading": 4
+ },
+ "rows": [
+  {
+   "id": "57739464",
+   "title": "Scoperta delle aree gioco con il passeggino",
+   "url": "https://www.outdooractive.com/it/r/57739464",
+   "step": "drawn",
+   "why": "",
+   "km": 4.6,
+   "up": 50,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.57981994662809,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 38,
+   "mainRoad": 10,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26641580",
+   "title": "Passeggiata degli scoiattoli",
+   "url": "https://www.outdooractive.com/it/r/26641580",
+   "step": "drawn",
+   "why": "",
+   "km": 4.2,
+   "up": 68,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.144101446642921,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 36,
+   "mainRoad": 0,
+   "shade": 52,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26640979",
+   "title": "Grand Bisse de Lens",
+   "url": "https://www.outdooractive.com/it/r/26640979",
+   "step": "size",
+   "why": "one way, doubled 17.6 km / 107 m",
+   "km": 17.6,
+   "up": 107,
+   "time": "2:30",
+   "oneWay": true
+  },
+  {
+   "id": "38227682",
+   "title": "Chemin des Contrées",
+   "url": "https://www.outdooractive.com/it/r/38227682",
+   "step": "size",
+   "why": "one way, doubled 29.6 km / 558 m",
+   "km": 29.6,
+   "up": 558,
+   "time": "4:26",
+   "oneWay": true
+  },
+  {
+   "id": "26691112",
+   "title": "Built Heritage Route",
+   "url": "https://www.outdooractive.com/it/r/26691112",
+   "step": "size",
+   "why": "1.0 km / 9 m published"
+  },
+  {
+   "id": "54821396",
+   "title": "Percorso del villaggio di Mollens con passeggino",
+   "url": "https://www.outdooractive.com/it/r/54821396",
+   "step": "held",
+   "why": "93% on lanes",
+   "km": 3.7,
+   "up": 103,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.702430139275267,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 1.94 (905 m)"
+   ],
+   "boardFold": "km 1.94 (905 m)",
+   "lanes": 93,
+   "mainRoad": 190,
+   "shade": 19,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25168872",
+   "title": "Golf Ballesteros",
+   "url": "https://www.outdooractive.com/it/r/25168872",
+   "step": "line",
+   "why": "oa25168872 is not drawable: the OSM network does not connect the guide between waypoints 5 and 6.",
+   "km": 2.2,
+   "up": 45,
+   "time": "0:35",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "26641594",
+   "title": "Bisse Neuf e Bisse de Varen",
+   "url": "https://www.outdooractive.com/it/r/26641594",
+   "step": "size",
+   "why": "one way, doubled 22.0 km / 532 m",
+   "km": 22,
+   "up": 532,
+   "time": "3:20",
+   "oneWay": true
+  },
+  {
+   "id": "54470918",
+   "title": "Golf Ballesteros con passeggino in inverno",
+   "url": "https://www.outdooractive.com/it/r/54470918",
+   "step": "line",
+   "why": "oa54470918 is not drawable: the OSM network does not connect the guide between waypoints 5 and 6.",
+   "km": 2.2,
+   "up": 44,
+   "time": "0:35",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "26641663",
+   "title": "Chemin du Vignoble - Percorso locale",
+   "url": "https://www.outdooractive.com/it/r/26641663",
+   "step": "held",
+   "why": "1060 m on tertiary or bigger roads",
+   "km": 14.2,
+   "up": 199,
+   "time": "2:05",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.21878464394879,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 73,
+   "mainRoad": 1060,
+   "shade": 2,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "57379963",
+   "title": "Chermignon - Montana-Village con passeggino",
+   "url": "https://www.outdooractive.com/it/r/57379963",
+   "step": "held",
+   "why": "70% on lanes",
+   "km": 4,
+   "up": 71,
+   "time": "0:35",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.8774891599008674,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 70,
+   "mainRoad": 260,
+   "shade": 20,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "54738995",
+   "title": "Percorso del villaggio di Lens con passeggino",
+   "url": "https://www.outdooractive.com/it/r/54738995",
+   "step": "held",
+   "why": "510 m on tertiary or bigger roads",
+   "km": 2.6,
+   "up": 42,
+   "time": "0:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9910714285714286,
+    "lc": 1,
+    "km": 2.5565230430215413,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 65,
+   "mainRoad": 510,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "53336757",
+   "title": "Chemin du Vignoble con passeggino",
+   "url": "https://www.outdooractive.com/it/r/53336757",
+   "step": "held",
+   "why": "340 m on tertiary or bigger roads",
+   "km": 4.6,
+   "up": 58,
+   "time": "0:40",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.676745309188278,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 47,
+   "mainRoad": 340,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26641329",
+   "title": "Passeggiata dei Laghi",
+   "url": "https://www.outdooractive.com/it/r/26641329",
+   "step": "line",
+   "why": "the line goes out and comes straight back 2 times mid-walk, at km 10.26 (289 m), km 12.02 (516 m)",
+   "km": 13.2,
+   "up": 263,
+   "time": "3:48",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9915809167446211,
+    "lc": 0.9801097393689986,
+    "km": 13.55249643442476,
+    "keep": true
+   },
+   "kind": "a fold the board line does not have"
+  },
+  {
+   "id": "26641617",
+   "title": "Chemin du Vignoble - stage from St-Léonard to Loèche/La Souste",
+   "url": "https://www.outdooractive.com/it/r/26641617",
+   "step": "size",
+   "why": "25.5 km / 734 m published"
+  },
+  {
+   "id": "26691429",
+   "title": "Sentiero Mille-Pattes",
+   "url": "https://www.outdooractive.com/it/r/26691429",
+   "step": "drawn",
+   "why": "",
+   "km": 7.6,
+   "up": 170,
+   "time": "2:16",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9845440494590417,
+    "lc": 0.9833546734955185,
+    "km": 7.623518963843871,
+    "keep": true
+   },
+   "flags": [
+    "closed"
+   ],
+   "lanes": 37,
+   "mainRoad": 240,
+   "shade": 45,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "57074764",
+   "title": "Percorso del villaggio di Venthône con passeggino",
+   "url": "https://www.outdooractive.com/it/r/57074764",
+   "step": "held",
+   "why": "97% on lanes",
+   "km": 4.3,
+   "up": 57,
+   "time": "1:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9922077922077922,
+    "lc": 1,
+    "km": 4.158939884847463,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.45 (448 m)"
+   ],
+   "boardFold": "km 3.45 (448 m)",
+   "lanes": 97,
+   "mainRoad": 110,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26691298",
+   "title": "Les Pahiers",
+   "url": "https://www.outdooractive.com/it/r/26691298",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide",
+   "km": 3.9,
+   "up": 70,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9755351681957186,
+    "lc": 0.9435483870967742,
+    "km": 4.044307676933435,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "26691340",
+   "title": "Lens - Statua del Cristo Re",
+   "url": "https://www.outdooractive.com/it/r/26691340",
+   "step": "held",
+   "why": "900 m on tertiary or bigger roads",
+   "km": 4,
+   "up": 155,
+   "time": "0:41",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.045482460460931,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 35,
+   "mainRoad": 900,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26662616",
+   "title": "Crans-Montana, land of faith",
+   "url": "https://www.outdooractive.com/it/r/26662616",
+   "step": "size",
+   "why": "15.9 km / 661 m published"
+  },
+  {
+   "id": "26691250",
+   "title": "The Press Path",
+   "url": "https://www.outdooractive.com/it/r/26691250",
+   "step": "size",
+   "why": "1.1 km / 58 m published"
+  },
+  {
+   "id": "26662348",
+   "title": "Un tratto del Grand Bisse di Lens",
+   "url": "https://www.outdooractive.com/it/r/26662348",
+   "step": "held",
+   "why": "5990 m graded T3 or harder in OSM",
+   "km": 13.8,
+   "up": 206,
+   "time": "2:11",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9667758540009359,
+    "km": 14.460534971509494,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 14,
+   "mainRoad": 1250,
+   "shade": 0,
+   "t2": 0,
+   "t3": 5990
+  },
+  {
+   "id": "56364872",
+   "title": "Sentiero degli scoiattoli con passeggino",
+   "url": "https://www.outdooractive.com/it/r/56364872",
+   "step": "drawn",
+   "why": "",
+   "km": 3.2,
+   "up": 68,
+   "time": "0:25",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.3037753617063377,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 44,
+   "mainRoad": 0,
+   "shade": 42,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25187279",
+   "title": "Crans - Lens",
+   "url": "https://www.outdooractive.com/it/r/25187279",
+   "step": "line",
+   "why": "oa25187279 is not drawable: the OSM network does not connect the guide between waypoints 2 and 3.",
+   "km": 10.2,
+   "up": 335,
+   "time": "1:23",
+   "oneWay": true,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "26691050",
+   "title": "Famiglie benvenute",
+   "url": "https://www.outdooractive.com/it/r/26691050",
+   "step": "line",
+   "why": "only 92% of the line is within 25 m of the guide; the line is 4.21 km against 3.8 km published (11% apart)",
+   "km": 3.8,
+   "up": 49,
+   "time": "0:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9922879177377892,
+    "lc": 0.9242761692650334,
+    "km": 4.208311250630368,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "25187239",
+   "title": "Crans - Montana",
+   "url": "https://www.outdooractive.com/it/r/25187239",
+   "step": "held",
+   "why": "1570 m on tertiary or bigger roads",
+   "km": 7.4,
+   "up": 147,
+   "time": "1:01",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9714656290531777,
+    "km": 8.031305730282751,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 3.69 (95 m), km 4.34 (95 m)",
+    "lift",
+    "winter path"
+   ],
+   "boardFold": "km 3.69 (95 m), km 4.34 (95 m)",
+   "lanes": 39,
+   "mainRoad": 1570,
+   "shade": 18,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26662710",
+   "title": "Sentier viticole",
+   "url": "https://www.outdooractive.com/it/r/26662710",
+   "step": "held",
+   "why": "74% on lanes",
+   "km": 12.6,
+   "up": 331,
+   "time": "1:51",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.807762227547368,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 74,
+   "mainRoad": 150,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "25041321",
+   "title": "Montana - Chermignon",
+   "url": "https://www.outdooractive.com/it/r/25041321",
+   "step": "held",
+   "why": "580 m on tertiary or bigger roads",
+   "km": 6.4,
+   "up": 349,
+   "time": "0:54",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.306543757507154,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 43,
+   "mainRoad": 580,
+   "shade": 52,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "26691269",
+   "title": "Passeggiata nel sito protetto del Bois de Finges",
+   "url": "https://www.outdooractive.com/it/r/26691269",
+   "step": "size",
+   "why": "one way, doubled 17.8 km / 201 m",
+   "km": 17.8,
+   "up": 201,
+   "time": "2:26",
+   "oneWay": true
+  }
+ ]
+}

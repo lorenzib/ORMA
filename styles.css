@@ -2820,6 +2820,24 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   .auth-modal-redesign .modal>h2{margin-top:24px;font-size:26px;}
   .auth-body{padding:18px 16px;}
 }
+/* Sign-up asked for in the middle of something (owner, 10 Dec 2026): a
+   pop-up over the page, not a new page. Card on computers, bottom sheet on
+   phones; the close button sits in the card and the slim bar is hidden. */
+.auth-modal-redesign.auth-modal--popup.modal-overlay{background:rgba(20,30,22,.55);padding:24px;}
+.auth-modal-redesign.auth-modal--popup.modal-overlay:not([hidden]){display:flex;align-items:center;justify-content:center;}
+.auth-modal--popup .auth-bar{display:none;}
+.auth-modal-redesign.auth-modal--popup .modal{position:relative;box-sizing:border-box;width:100%;max-width:440px;max-height:calc(100vh - 48px);overflow-y:auto;margin:0;padding:8px 24px 24px;background:var(--bg);border-radius:16px;box-shadow:0 24px 60px rgba(20,30,22,.35);}
+.auth-modal-redesign.auth-modal--popup .modal>h2{margin:16px 48px 8px 0;}
+.auth-modal--popup .auth-body{padding:0;background:none;border:0;}
+.auth-modal--popup .tf-bar__close{position:absolute;top:10px;right:10px;width:44px;height:44px;min-height:44px;padding:0;justify-content:center;color:var(--ink);}
+.auth-modal--popup .tf-bar__close:hover{background:var(--sage-dim);color:var(--ink);}
+.auth-modal--popup .tf-bar__close>span:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+.auth-modal--popup .tf-bar__close .orma-icon{width:20px;height:20px;}
+@media (max-width:640px){
+  .auth-modal-redesign.auth-modal--popup.modal-overlay{padding:0;}
+  .auth-modal-redesign.auth-modal--popup.modal-overlay:not([hidden]){align-items:flex-end;}
+  .auth-modal-redesign.auth-modal--popup .modal{max-width:none;max-height:92vh;padding:4px 16px calc(20px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0;}
+}
 }
 
 /* ============ DOG MINI-WIZARD ============ */

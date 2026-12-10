@@ -73,24 +73,27 @@ function profileLine(profile, box){
   return smooth(profile.map(p => [box.x + p.km / lastKm * box.w, box.y + box.h - (p.elev - low) / span * box.h]), 1);
 }
 
-function cardSvg(trail){
-  const ridge = profileLine(trail.elevationProfile, { x: -20, y: 230, w: 1080, h: 220 });
+function cardSvg(trail, label = 'ILLUSTRATION'){
+  // The route sits in the middle, large, so a card that crops the picture to a
+  // narrow upright slice still shows the walk's line (owner, 10 December 2026:
+  // a walk with no photo goes live with its map as its picture).
+  const ridge = profileLine(trail.elevationProfile, { x: -20, y: 330, w: 1080, h: 170 });
   let bands = '';
   for(let i = 0; i < 12; i++){
     const line = ridge.map(([x, y]) => [x, y + i * 24]);
     bands += `<path d="${pathData(line)} L1060 700 L-20 700 Z" fill="${i % 2 ? PINE : PINE_LIGHT}"/>` +
       `<path d="${pathData(line)}" fill="none" stroke="${CREAM}" stroke-opacity="${(0.8 - i * 0.05).toFixed(2)}" stroke-width="1.6"/>`;
   }
-  const route = smooth(fitRoute(trail.path, { x: 760, y: 60, w: 220, h: 150 }), 2);
+  const route = smooth(fitRoute(trail.path, { x: 365, y: 62, w: 310, h: 226 }), 2);
   const start = route[0];
   const stats = `${trail.distance} km · ${trail.elevation} m climb`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" width="1040" height="650">
   <rect width="1040" height="650" fill="${CREAM}"/>${bands}
-  <rect x="740" y="40" width="260" height="190" rx="28" fill="${PAPER}" opacity=".96"/>
-  <path d="${pathData(route)}" fill="none" stroke="${PINE}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="${start[0].toFixed(1)}" cy="${start[1].toFixed(1)}" r="6" fill="${BLUE}" stroke="${PINE}" stroke-width="2"/>
+  <rect x="335" y="36" width="370" height="278" rx="32" fill="${PAPER}" opacity=".97"/>
+  <path d="${pathData(route)}" fill="none" stroke="${PINE}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="${start[0].toFixed(1)}" cy="${start[1].toFixed(1)}" r="8" fill="${BLUE}" stroke="${PINE}" stroke-width="2.5"/>
   <rect x="32" y="30" width="136" height="30" rx="15" fill="rgba(46,59,49,.08)"/>
-  <text x="100" y="50" text-anchor="middle" font-family="ORMA Text" font-size="12.5" letter-spacing="1.5" fill="${PINE}">ILLUSTRATION</text>
+  <text x="100" y="50" text-anchor="middle" font-family="ORMA Text" font-size="12.5" letter-spacing="1.5" fill="${PINE}">${escapeXml(label)}</text>
   <image href="${ICON}" x="34" y="560" width="54" height="54"/>
   <text x="100" y="584" font-family="ORMA Display" font-size="22" fill="${CREAM}">ORMA</text>
   <text x="100" y="604" font-family="ORMA Text" font-size="13" fill="${CREAM}" opacity=".8">${escapeXml(stats)}</text>
@@ -147,8 +150,29 @@ async function main(){
   fs.writeFileSync(OVERRIDES, `${JSON.stringify(overrides, null, 2)}\n`);
 }
 
+// Draws the card of each { trail, file } into file (a JPEG path), with one
+// browser for them all. The batch tool (scripts/board-batch.js) uses it for
+// walks built with a route map as their picture (label 'ROUTE MAP').
+async function drawCards(items){
+  if(!items.length) return;
+  const browser = await (await loadPuppeteer()).launch();
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1040, height: 650, deviceScaleFactor: 1.6 });
+    for(const { trail, file, label } of items){
+      if(!Array.isArray(trail.path) || trail.path.length < 2) throw new Error(`${trail.id} has no line to draw`);
+      if(!Array.isArray(trail.elevationProfile) || trail.elevationProfile.length < 2) throw new Error(`${trail.id} has no climb profile to draw`);
+      await page.setContent(`<html><head><style>${FONT_CSS}html,body{margin:0}</style></head><body>${cardSvg(trail, label)}</body></html>`, { waitUntil: 'load' });
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({ path: file, type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 1040, height: 650 } });
+    }
+  } finally {
+    await browser.close();
+  }
+}
+
 if(require.main === module){
   main().catch(error => { console.error(error); process.exit(1); });
 }
 
-module.exports = { cardSvg, SOURCE_TYPE };
+module.exports = { cardSvg, drawCards, SOURCE_TYPE };

@@ -55,6 +55,7 @@ const SOURCES = [
   // Photo checks and resizing, then the pop-ups a trail page opens over itself.
   'trail-photo-prep.js',
   'trail-popups.js',
+  'trail-corrections.js',
   'trail-reports.js',
   'trail-route-refs.js',
   // Says once where the route directions came from; trail-blueprint.js reads it.
@@ -67,6 +68,8 @@ const SOURCES = [
   'trail-season-words.js',
   // Sunset and the latest start in the short-day months; trail-blueprint.js reads it.
   'daylight.js',
+  // The dog lines in walking order and the map's marks; trail.js and trail-blueprint.js read it.
+  'trail-along-the-way.js',
   'trail.js',
   'trail-blueprint.js',
   'trail-detail-ui.js',

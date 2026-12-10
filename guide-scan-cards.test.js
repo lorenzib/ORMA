@@ -3,7 +3,6 @@ const path = require('path');
 
 const GUIDE_FILES = [
   'breed-group-caveats.html',
-  'dogs-at-rifugi.html',
 ];
 
 function read(name) {
@@ -22,21 +21,23 @@ describe('scan-first safety guide layouts', () => {
     expect(document.body.textContent).toContain('Last reviewed 25 August 2026');
   });
 
-  test('rifugio policy is split into terrace, indoor and overnight decisions', () => {
+  test('rifugio guide: call first, then the three spaces; side summary (owner 10 Dec)', () => {
     const html = read('dogs-at-rifugi.html');
     document.body.innerHTML = html;
-    expect(html).toContain('<h2 id="rifugioAccessTitle">Terrace, inside, overnight</h2>');
-    expect(html).toContain('<h3>Terrace</h3>');
-    expect(html).toContain('<h3>Inside</h3>');
-    expect(html).toContain('<h3>Overnight</h3>');
-    expect(document.querySelector('h1').textContent).toBe('Taking your dog to a rifugio');
+    expect(Array.from(document.querySelectorAll('.water-card h2')).map(h => h.textContent)).toEqual([
+      'Call the hut first',
+      'Terrace, inside, overnight',
+    ]);
+    expect(document.querySelectorAll('.water-card__icon svg')).toHaveLength(2);
+    expect(document.querySelector('.rifugio-day').textContent).toMatch(/plan B/);
+    expect(Array.from(document.querySelectorAll('.rifugio-spaces b')).map(b => b.textContent)).toEqual(['Terrace', 'Inside', 'Overnight']);
+    expect(document.querySelector('.rifugio-until').textContent).toMatch(/Until they say yes/);
+    expect(document.querySelector('.guide-quick.guide-quick--side')).not.toBeNull();
+    expect(document.querySelectorAll('.guide-quick li')).toHaveLength(3);
+    expect(document.querySelector('a[href="dogs-on-cable-cars.html"]')).not.toBeNull();
+    expect(document.querySelector('h1').textContent).toBe('Dogs at rifugi');
     expect(document.title).toBe('Dogs at rifugi: taking your dog to a mountain hut | ORMA');
-    expect(document.querySelectorAll('.scan-card')).toHaveLength(6);
-    expect(document.querySelectorAll('.scan-step')).toHaveLength(3);
-    expect(Array.from(document.querySelectorAll('.scan-step-number')).map(n => n.textContent)).toEqual(['1', '2', '3']);
-    expect(html).not.toContain('Use the hut as a checkpoint');
-    expect(html).not.toContain('Four details prevent most surprises');
-    expect(html).not.toContain('<table');
+    expect(document.body.textContent).toContain('Last reviewed 25 August 2026');
   });
 
   test('guardian-dog guidance: three short cards by importance and a side summary (owner 9 Dec)', () => {

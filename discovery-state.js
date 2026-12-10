@@ -7,7 +7,7 @@
 
   const ALLOWED = Object.freeze({
     country: ['italy', 'france', 'austria', 'switzerland', 'germany'],
-    region: ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria'],
+    region: ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines'],
     risk: ['low-risk', 'moderate', 'caution'],
     distance: ['3', '5', '6', '10', '20', 'u5', '5to10', '10p'],
     duration: ['day', 'multi'],
@@ -109,6 +109,7 @@
   function trailHref(trailId, source){
     const browse = browseHref(source);
     const regional = typeof window !== 'undefined' && window.DoloPawsRegionalData;
+    if (regional && regional.trailHref) return regional.trailHref(trailId, { from: browse });
     const name = regional && regional.slugFor ? regional.slugFor(trailId) : trailId;
     return 'trail.html?id=' + encodeURIComponent(name) + '&from=' + encodeURIComponent(browse);
   }

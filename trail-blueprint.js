@@ -97,6 +97,30 @@
         `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
   }
+  // What moved here from the dog card (owner's Your dog layout A, 10 Dec
+  // 2026): the walk's written snow and ice lines, high ground, and today's
+  // sunset with the latest start, October to March.
+  function whenExtraHtml(t) {
+    const out = [];
+    const rows = t.about && Array.isArray(t.about.when) ? t.about.when : [];
+    rows.forEach(row => out.push(`<p><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</p>`));
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    const out_ = seasonWords && t.season && seasonWords.outOfSeason(t.season, month);
+    const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
+    if (!out_ && !rows.length && maxAlt >= 1800) {
+      out.push(`<p><b>${esc(tx('High ground'))}</b> ${esc(tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }))}</p>`);
+    }
+    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
+    if (daylight) {
+      const locale = isItalian() ? 'it-IT' : 'en-GB';
+      out.push(`<p><b>${esc(tx('Short days'))}</b> ${esc(tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
+        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
+        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
+      }))}</p>`);
+    }
+    return out.join('');
+  }
   // A sentence with its source as a quiet link: the text reads as text, the
   // link shows on hover, and the source and date sit in its title (4 Dec).
   function quietHtml(line, sources) {
@@ -178,10 +202,25 @@
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
-    // Render the same pill the browse-trail cards use, not a bespoke inline seal.
-    el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
-      ? window.DoloPawsIcons.badgeHtml(style, label)
-      : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    if (style === 'verified') {
+      // Verified is a green seal right after the title, its words on hover or
+      // tap (owner, 10 Dec). It follows the name if the name is written again.
+      el.className = 'td-title-seal';
+      el.setAttribute('role', 'img');
+      el.setAttribute('tabindex', '0');
+      el.setAttribute('aria-label', label);
+      el.setAttribute('data-tip', label);
+      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>';
+      const title = $('trailName');
+      const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
+      place();
+      if (title && window.MutationObserver) new MutationObserver(place).observe(title, { childList: true });
+    } else {
+      // Render the same pill the browse-trail cards use, not a bespoke inline seal.
+      el.innerHTML = (window.DoloPawsIcons && window.DoloPawsIcons.badgeHtml)
+        ? window.DoloPawsIcons.badgeHtml(style, label)
+        : dpIcon(style) + '<span>' + esc(label) + '</span>';
+    }
     el.hidden = false;
   })();
 
@@ -328,7 +367,7 @@
       return `<svg class="tcard__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${label}"><title>${label}</title><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>`;
     };
     grid.innerHTML = picks.map(o => `
-      <a class="tcard tcard--small near-card" href="trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}" data-near-id="${esc(o.id)}">
+      <a class="tcard tcard--small near-card" href="${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(o.id) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(o.id) : (o.id)))}`}" data-near-id="${esc(o.id)}">
         <span class="tcard__photo"${o.imageIcon ? ` style="background-image:url('${esc(cardPhoto(o.imageIcon))}');"` : ''}><span class="tcard__verdict near-verdict" hidden></span></span>
         <span class="tcard__body">
           <span class="tcard__name">${esc(trailDisplayName(o))}${nearTick(o)}</span>
@@ -393,20 +432,13 @@
     // Breadcrumb: "← Trails · {region} · {valley}"
     const crumb = $('tdBreadcrumb');
     if (crumb && /^browse-trails\.html(?:[?#]|$)/.test(crumb.getAttribute('href') || '')) {
-      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : tx('Dolomites');
+      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : t.region === 'apennines' ? tx('Apennines') : tx('Dolomites');
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
-    // The trail level (trail-level.js): what the ground asks of any dog, in
-    // grey. Colour belongs to the dog's verdict, so the quiet line never says
-    // "Higher risk" in red beside a green "Strong option" (owner, 2 + 7 Dec).
-    const riskLine = $('tdRiskLine');
-    const levelOf = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(t);
-    if (riskLine && levelOf) {
-      const levelWords = { easy: tx('Easy trail'), moderate: tx('Moderate trail'), demanding: tx('Demanding trail') };
-      riskLine.innerHTML = `<span class="dp-badge dp-badge--level" title="${esc(tx('Trail level · the ground, for any dog'))}"><span>${esc(levelWords[levelOf.level] || levelOf.label)}</span></span>`;
-      riskLine.hidden = false;
-    }
+    // The trail level is not shown in the header (owner, 10 Dec): it had no
+    // explanation there and read like the Steepness figure below it. The
+    // score, its Why and the Steepness figure carry the same news.
     // A route that rides an open chairlift says so at the top, to everyone.
     // The recommendation card grades it; this is the plain fact.
     const lift = t.liftAccess || {};
@@ -431,7 +463,15 @@
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
-      tags.insertAdjacentHTML('beforeend', `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>${dog}${sun}`);
+      // Out of season: a clay strip above the title, so nobody plans the
+      // walk for the wrong month (owner, 10 Dec). In season stays a tag.
+      const strip = $('tdSeasonStrip');
+      if (chip.out && strip) {
+        strip.textContent = chip.label;
+        strip.hidden = false;
+      }
+      const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
+      tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
@@ -740,18 +780,21 @@
     // cautions. A walk written for the layout (data/trail-about.json) shows
     // its summary and rows; any other walk shows its description and its
     // notes as plain text, no boxed "Good to know".
-    const descEl = $('matchDescription');
+    // Owner's Overview option B (10 Dec 2026): the summary opens the first
+    // tab, above the dog lines; Route details keeps the rows.
+    const descEl = $('td2OverviewSummary') || $('matchDescription');
+    if ($('td2OverviewSummary') && $('matchDescription')) $('matchDescription').hidden = true;
     const aboutRows = $('td2AboutRows');
     const tipsEl = $('td2GoodToKnow');
     if (t.about && (t.about.summary || (t.about.rows || []).length)) {
-      if (descEl) descEl.textContent = cardCopy(trailWords(t.about.summary || ''));
+      if (descEl) { descEl.textContent = cardCopy(trailWords(t.about.summary || '')); descEl.hidden = !descEl.textContent; }
       if (aboutRows && window.ORMAIcons) {
         aboutRows.innerHTML = (t.about.rows || []).map(row => `<li>${window.ORMAIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
           + `<span><b>${esc(trailWords(row.title))}</b> ${esc(trailWords(row.text))}</span></li>`).join('');
         aboutRows.hidden = !aboutRows.children.length;
       }
     } else {
-      if (descEl && t.desc) descEl.textContent = cardCopy(readerWords(t.desc));
+      if (descEl && t.desc) { descEl.textContent = cardCopy(readerWords(t.desc)); descEl.hidden = false; }
       // The notes that used to sit in the "Good to know" box: the summer road
       // booking, parking rules, cows on the pastures (audit finding 1).
       if (tipsEl && t.tips && t.curated !== false) {
@@ -760,7 +803,7 @@
       }
     }
     const whenCard = $('td2WhenCard');
-    const whenHtml = whenToGoHtml(t);
+    const whenHtml = whenToGoHtml(t) + whenExtraHtml(t);
     if (whenCard && whenHtml) {
       $('td2WhenBody').innerHTML = whenHtml;
       whenCard.hidden = false;
@@ -837,6 +880,24 @@
     const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
     const rows = [];
     const caution = (title, sub, guideId, items, icon) => rows.push({ title, sub, guideId, items: items || [], icon: icon || null });
+    // Owner's Your dog layout A (10 Dec 2026): each fact in one place. A walk
+    // with an About card shows its written dog lines here (rule first, then
+    // what to act on); they were written from the same route facts as the
+    // computed rows, so those are left out. Season and daylight sit in "When
+    // to go"; ground and steepness in About, by the route.
+    const card = t.about && Array.isArray(t.about.dog) ? t.about.dog : null;
+    // Owner's Overview option B (10 Dec 2026): the same lines in walking
+    // order, each stretch with a place on the line showing its km, which
+    // also shows it on the map (trail-along-the-way.js).
+    const along = window.ORMAAlongTheWay;
+    if (card) {
+      const GUIDE = { livestock: 'livestock', water: 'water', heat: 'heat', shade: 'heat', drops: 'exposure', paws: 'paws', steepness: 'steepness' };
+      const ordered = along ? along.lines(t, card, { words: trailWords, num }) : card.map(row => ({ ...row, title: trailWords(row.title), text: trailWords(row.text) }));
+      ordered.forEach(row => rows.push({
+        title: row.title, sub: row.text, guideId: GUIDE[row.icon] || null, items: [], icon: row.icon, plain: !row.care,
+        ranges: row.ranges || null, kind: row.kind || null,
+      }));
+    }
     // An assessment may name its own guide, or none (`guide: null`) when no
     // guide fits, such as cold advice on a page whose guide is about heat.
     // Each row carries an ORMA icon for its topic (3 Dec trail page), in
@@ -848,6 +909,7 @@
       caution(item.title, item.detail, guide, item.items, icon === 'heat' && guide === null ? 'snow' : icon);
     };
 
+    if (!card) {
     addAssessment(trust ? trust.exposureAssessment(t) : (t.exposure
       ? { ok: false, title: tx('Exposure'), detail: tx('Narrow ledges or unprotected drop-offs occur on parts of the route.') }
       : null), 'exposure', 'drops');
@@ -861,45 +923,22 @@
     addAssessment(trust ? trust.waterAssessment(t) : (hasWater
       ? { ok: true, title: tx('Water'), detail: tx('A water source is mapped on this route. Bring a bowl.') }
       : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water', 'water');
-    // This month against the walk's season (trail-season-words.js): outside the
-    // board's months, snowy by the altitude estimate, or a month the ski runs on
-    // the line are likely open. The altitude line stays for the other months.
-    const seasonWords = window.DoloPawsTrailSeasonWords;
-    const month = new Date().getMonth() + 1;
-    if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
-      const words = seasonWords.describe(t.season);
-      const basis = t.season.recommended ? words.line : '';
-      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
-    } else if (maxAlt >= 1800) {
-      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
+    } else {
+      // Heat follows today's forecast, which the written lines cannot know.
+      addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat', 'heat');
     }
-    // Short days (daylight.js): sunset today and the latest start that still
-    // finishes in daylight, October to March.
-    const daylight = window.DoloPawsDaylight ? window.DoloPawsDaylight.daylightFor(t) : null;
-    if (daylight) {
-      const locale = isItalian() ? 'it-IT' : 'en-GB';
-      caution(tx('Short days'), tx('Sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner.', {
-        sunset: window.DoloPawsDaylight.formatTime(daylight.sunset, locale),
-        start: window.DoloPawsDaylight.formatTime(daylight.startBy, locale),
-      }), null);
-    }
+    // Season, high ground and short days are in "When to go" (whenExtraHtml).
     // Seasonal risks to dogs that apply this month (data/dog-seasons.json),
     // each with the months and where they come from.
-    if (seasonWords && t.season && (t.season.dogSeasons || []).length) {
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    const month = new Date().getMonth() + 1;
+    if (!card && seasonWords && t.season && (t.season.dogSeasons || []).length) {
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
         caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
-    // A shady walk in midwinter: where the sun never reaches, the path stays
-    // icy and a short-coated dog gets cold.
-    const sunTag = seasonWords && seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, month) : null;
-    if (sunTag && sunTag.kind === 'shady') {
-      const sun = seasonWords.winterSunLine(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString()));
-      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude', null, 'snow');
-    }
-
     if (!rows.length) {
       box.innerHTML = '<p class="safety-clear">' + tx('No additional route cautions are highlighted. Continue to check live weather and local signs.') + '</p>';
       return;
@@ -920,14 +959,18 @@
       const icons = window.ORMAIcons;
       if (!icons) return '';
       if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
-      return icons.print(r.icon, { mark: 'care' });
+      return icons.print(r.icon, r.plain ? undefined : { mark: 'care' });
     };
     const rowMarkup = r => `
-      <div class="safety-row is-caution"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
-        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${tx('Caution')}</span></span>
-        <span class="safety-row-copy"><b>${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
+      <div class="safety-row ${r.plain ? 'is-note' : 'is-caution'}"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
+        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${r.plain ? '' : tx('Caution')}</span></span>
+        <span class="safety-row-copy"><b>${r.ranges && along ? `<button type="button" class="tp-km" data-stretch="${esc(r.kind || '')}" data-ranges="${esc(JSON.stringify(r.ranges))}" aria-label="${esc(tx('Show on the map'))}: km ${esc(along.kmWords(r.ranges, num))}">km ${esc(along.kmWords(r.ranges, num))}</button> ` : ''}${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');
+    // With a km on any line the card reads as the walk, start to end.
+    const placed = rows.some(r => r.ranges);
+    if ($('td2SafetyKickDog')) $('td2SafetyKickDog').hidden = placed;
+    if ($('td2SafetyKickAlong')) $('td2SafetyKickAlong').hidden = !placed;
     // A repaint drops the guide links trail-recommendation.js added; it adds
     // them again on the same event, and only to rows that lack one.
   }
@@ -938,6 +981,7 @@
      route" cards, which a reader had to match up with each other. ----- */
   (function walkSteps() {
     const card = $('td2ParkingCard'), list = $('td2ParkingGrid'), maps = $('td2MapsLink');
+    const lineIcon = name => (window.ORMAIcons && typeof window.ORMAIcons.line === 'function' ? window.ORMAIcons.line(name) : '');
     if (!card || !list) return;
     const sp = t.startPoint || {};
     const lat = typeof sp.lat === 'number' ? sp.lat : t.lat;
@@ -987,7 +1031,9 @@
     // The turns, from the most specific record the walk has.
     let steps = [];
     if (Array.isArray(t.walkSteps) && t.walkSteps.length) {
-      steps = t.walkSteps.map(step => esc(trailWords(step)));
+      // Written short steps. Named signs are part of the step's sentence
+      // where they begin (owner's option A, 9 Dec): no chip.
+      steps = t.walkSteps.map(step => esc(trailWords(typeof step === 'string' ? step : step.text)));
     } else if (guidanceSteps) {
       steps = guidanceSteps.steps.map(step => step.source
         ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
@@ -1031,9 +1077,14 @@
       look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="td2-route-ref-list" aria-label="${tx('Trail numbers in order')}">${routeRefs.map((ref, index) =>
         `${index ? '<span class="td2-route-ref-arrow" aria-hidden="true">→</span>' : ''}<span class="td2-route-ref">${esc(ref)}</span>`).join('')}</span></div>`;
     } else if (t.signs && t.signs.text) {
-      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${esc(t.signs.kind)}">${esc(trailWords(t.signs.text))}</span></div>`;
+      // Drawn as it looks only once confirmed; else plain words, no chip.
+      const style = t.signs.confirmed ? esc(t.signs.kind) : 'plain';
+      look = `<div class="tp-look"><span class="tp-look-k">${tx('Look for')}</span><span class="tp-sign tp-sign--${style}">${esc(trailWords(t.signs.text))}</span></div>`;
     } else if (!SIGN_WORDS.test(stepText)) {
-      look = `<p class="tp-signs-gap">${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+      // The gap asks to be filled (owner's option B, 9 Dec): a walker who has
+      // seen the signs can send a photo of them.
+      look = `<div class="tp-signs-gap"><p>${tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`
+        + `<button type="button" class="tp-signs-ask" data-fix-topic="signs">${lineIcon('camera')}${esc(tx('Seen them? Send a photo'))}</button></div>`;
     }
 
     // Step one: where to begin. The walk's own place when written for this
@@ -1098,6 +1149,24 @@
     if (status && slot) slot.appendChild(status);
     if (maps) maps.hidden = !hasStartPoint;
     if (hasStartPoint) wireTrailheadDirections(maps, status);
+    // "Something not right? Tell us": a private correction to this card or
+    // the walk's page (trail-corrections.js), checked before anything changes.
+    let fix = card.querySelector('.tp-fix');
+    if (!fix) {
+      fix = document.createElement('p');
+      fix.className = 'tp-fix';
+      list.insertAdjacentElement('afterend', fix);
+    }
+    fix.innerHTML = `${lineIcon('edit')}<span>${esc(tx('Something not right?'))} <button type="button" data-fix-topic="">${esc(tx('Tell us'))}</button></span>`;
+    if (!card.dataset.fixWired) {
+      card.dataset.fixWired = '1';
+      card.addEventListener('click', event => {
+        const button = event.target.closest('[data-fix-topic]');
+        if (!button || !window.OrmaTrailCorrections) return;
+        const topic = button.dataset.fixTopic;
+        window.OrmaTrailCorrections.open({ trail:t, topic, photoFirst:topic === 'signs', returnFocus:button });
+      });
+    }
     card.hidden = false;
   })();
 

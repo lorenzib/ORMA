@@ -48,7 +48,7 @@
       const owner=element('span','bo-owner-chip is-you','Your turn');
       const body=element('div','bo-exec-decision-body');
       body.append(element('small','','Community gate'),element('h3','',`${count} user submission${count===1?'':'s'} need review`),
-        element('p','',`Check ${Array.from(types).map(type=>({flag:'hazards',photo:'photos',review:'reviews',placeDog:'place reports'}[type]||type)).join(', ')} before anything changes on the public site.`));
+        element('p','',`Check ${Array.from(types).map(type=>({flag:'hazards',photo:'photos',review:'reviews',placeDog:'place reports',correction:'page corrections'}[type]||type)).join(', ')} before anything changes on the public site.`));
       const link=element('a','',`Review community queue ↗`);link.href='community-moderation-desk.html';
       card.append(owner,body,link);queue.append(card);
     }

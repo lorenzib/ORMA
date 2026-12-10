@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-berghaus-aussergschloess",
+  "distanceKm": 5.2,
+  "ascentM": 169,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1515
+    },
+    {
+      "km": 0.4,
+      "elev": 1511
+    },
+    {
+      "km": 0.8,
+      "elev": 1533
+    },
+    {
+      "km": 1.2,
+      "elev": 1558
+    },
+    {
+      "km": 1.6,
+      "elev": 1610
+    },
+    {
+      "km": 2,
+      "elev": 1654
+    },
+    {
+      "km": 2.3,
+      "elev": 1727
+    },
+    {
+      "km": 2.4,
+      "elev": 1683
+    },
+    {
+      "km": 2.7,
+      "elev": 1691
+    },
+    {
+      "km": 3.1,
+      "elev": 1648
+    },
+    {
+      "km": 3.5,
+      "elev": 1625
+    },
+    {
+      "km": 3.9,
+      "elev": 1577
+    },
+    {
+      "km": 4.3,
+      "elev": 1540
+    },
+    {
+      "km": 4.7,
+      "elev": 1519
+    },
+    {
+      "km": 4.9,
+      "elev": 1509
+    },
+    {
+      "km": 5.1,
+      "elev": 1517
+    },
+    {
+      "km": 5.2,
+      "elev": 1515
+    }
+  ]
+}

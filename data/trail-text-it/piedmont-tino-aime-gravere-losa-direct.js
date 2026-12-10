@@ -13,5 +13,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Gravere, above Susa, on Via Europa, the start the region gives; Gravere is served by SADEM buses.": "Parti da Gravere, sopra Susa, in via Europa, la partenza indicata dalla Regione; Gravere è servita dai bus SADEM.",
   "Walk out of Gravere along the road to Bastia, the hamlet where the painter Tino Aime lived. From Bastia climb to Alteretto on a white road in good condition, where a Tino Aime panel stands. From Alteretto an old mule track climbs quickly through the woods, past the ruined Case Moranda, to Madonna della Losa, its sanctuary and the old charterhouse, with another panel and a wide view from Susa to the Rocciamelone. Come back the same way.": "Esci da Gravere lungo la strada per Bastia, la borgata dove viveva il pittore Tino Aime. Da Bastia sali ad Alteretto per una strada bianca in buone condizioni, dove c’è un pannello di Tino Aime. Da Alteretto una vecchia mulattiera sale rapidamente nel bosco, oltre le Case Moranda in rovina, fino a Madonna della Losa, al suo santuario e all’antica certosa, con un altro pannello e un ampio panorama da Susa al Rocciamelone. Torna per la stessa via.",
   "Road from Gravere to Bastia; white road up to Alteretto; old mule track through the woods to Madonna della Losa; back the same way.": "Strada da Gravere a Bastia; strada bianca fino ad Alteretto; vecchia mulattiera nel bosco fino a Madonna della Losa; ritorno per la stessa via.",
+  "Stage 2A of the “Sui passi di Tino Aime” trail: the short, steep way from Gravere above Susa by Bastia and Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back the same way.": "Tappa 2A del percorso “Sui passi di Tino Aime”: la via breve e ripida da Gravere sopra Susa per Bastia e Alteretto, poi una vecchia mulattiera nel bosco fino al santuario di Madonna della Losa, e ritorno per la stessa via.",
+  "Steep mule track": "Mulattiera ripida",
+  "Climb up front": "Salita tutta all’inizio",
+  "About 1.6 km of T2, out and back: steep and stony.": "Circa 1,6 km di T2, tra andata e ritorno: ripida e sassosa.",
+  "All 380 m comes in the first 2 km: give your dog breaks and water.": "Tutti i 380 m arrivano nei primi 2 km: concedi al cane pause e acqua.",
+  "Keep close": "Tienilo vicino",
+  "Shady": "Ombreggiato",
+  "The road out of Gravere and the white road to Alteretto carry the odd car.": "La strada che esce da Gravere e la strada bianca per Alteretto hanno qualche auto.",
+  "About 81% of the walk.": "Circa il 81% del percorso.",
+  "Walk out of Gravere along the road to Bastia, the hamlet where the painter Tino Aime lived.": "Esci da Gravere lungo la strada per Bastia, la borgata dove viveva il pittore Tino Aime.",
+  "From Bastia climb to Alteretto on a white road in good condition.": "Da Bastia sali ad Alteretto per una strada bianca in buone condizioni.",
+  "From Alteretto an old mule track climbs quickly through the woods, past the ruined Case Moranda, to Madonna della Losa. Come back the same way.": "Da Alteretto una vecchia mulattiera sale rapidamente nel bosco, oltre le Case Moranda in rovina, fino a Madonna della Losa. Torna per la stessa via.",
   "The ruined Case Moranda, in the woods on the walk": "Le Case Moranda in rovina, nel bosco lungo il percorso"
 });

@@ -12,5 +12,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Reintaler See east car park (Parkplatz Reintalersee Ost) above Kramsach, by the “Reintalersee Halbinsel” regional bus stop (line 621), where Alpbachtal Tourismus starts the walk.": "Parti dal parcheggio est del Reintaler See (Parkplatz Reintalersee Ost) sopra Kramsach, vicino alla fermata dell’autobus regionale “Reintalersee Halbinsel” (linea 621), dove Alpbachtal Tourismus fa partire l’escursione.",
   "Walk past the panorama board and follow the forest road uphill to the Berglsteiner See, past the twelve exercise boards of the “Leichter Lernen” trail. Walk round the lake on the path along its shore, then go back down the same forest road to the car park.": "Passa davanti al pannello panoramico e segui in salita la strada forestale fino al Berglsteiner See, oltre le dodici tabelle di esercizi del sentiero “Leichter Lernen”. Fai il giro del lago sul sentiero lungo la riva, poi torna giù per la stessa strada forestale fino al parcheggio.",
   "The forest road from the Reintaler See east car park up to the Berglsteiner See; the path round the lake; back down the same forest road.": "La strada forestale dal parcheggio est del Reintaler See fino al Berglsteiner See; il sentiero intorno al lago; ritorno per la stessa strada forestale.",
+  "A family walk from the Reintaler See above Kramsach up a steady forest road to the Berglsteiner See, once round it on a lakeshore path, and back down the same road.": "Una passeggiata per famiglie dal Reintaler See sopra Kramsach, su per una strada forestale regolare fino al Berglsteiner See, un giro del lago sul sentiero lungo la riva e ritorno giù per la stessa strada.",
+  "Rooty lake path": "Sentiero del lago con radici",
+  "Slippery when wet or icy: watch your dog’s paws.": "Scivoloso se bagnato o ghiacciato: attento alle zampe del cane.",
+  "Lead or muzzle": "Guinzaglio o museruola",
+  "Keep close": "Tienilo vicino",
+  "Shady": "Ombreggiato",
+  "In the village; a short lead on grazed pasture.": "In paese; guinzaglio corto sui pascoli con bestiame.",
+  "Short lead where the walk crosses and follows the Seen road.": "Guinzaglio corto dove il percorso attraversa e segue la strada dei laghi.",
+  "About 80% of the walk.": "Circa l’80% della passeggiata.",
+  "From the Reintaler See car park walk past the panorama board and follow the forest road uphill, past the exercise boards of the “Leichter Lernen” trail.": "Dal parcheggio del Reintaler See passa davanti al pannello panoramico e segui in salita la strada forestale, oltre le tabelle di esercizi del sentiero “Leichter Lernen”.",
+  "At the Berglsteiner See, walk round the lake on the path along its shore.": "Al Berglsteiner See fai il giro del lago sul sentiero lungo la riva.",
+  "Go back down the same forest road to the car park.": "Torna giù per la stessa strada forestale fino al parcheggio.",
   "The Berglsteiner See from the path round the lake": "Il Berglsteiner See dal sentiero intorno al lago"
 });

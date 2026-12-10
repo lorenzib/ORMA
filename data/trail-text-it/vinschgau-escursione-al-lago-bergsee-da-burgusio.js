@@ -12,6 +12,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the tourist office in Burgeis, the board’s start.": "Parti dall'ufficio turistico di Burgeis, la partenza indicata dalla scheda ufficiale.",
   "Follow sign 3 up to the small lake above the village, with a view over the whole valley. From the other side of the lake, path 4 leads back down to the village and the start.": "Segui il cartello 3 in salita fino al laghetto sopra il paese, con vista su tutta la valle. Dall'altro lato del lago, il sentiero 4 riporta giù al paese e alla partenza.",
   "One change: at the lake leave path 3 for path 4 on the far side.": "Un solo cambio: al lago lascia il sentiero 3 per il sentiero 4 sul lato opposto.",
+  "A short loop from Burgeis up to a small lake above the village, with views over the valley, and back down the other side.": "Un breve anello da Burgeis su fino a un laghetto sopra il paese, con vista sulla valle, e ritorno in discesa dall’altro lato.",
+  "Places to eat": "Dove mangiare",
+  "Schlossbar, Mohrenwirt Plattner Stube and more.": "Schlossbar, Mohrenwirt Plattner Stube e altri.",
+  "On a lead": "Al guinzaglio",
+  "Little shade": "Poca ombra",
   "Drinking water": "Acqua potabile",
+  "1.5 m at most, with a muzzle carried; lead on in the village lanes.": "Al massimo 1,5 m, con la museruola al seguito; guinzaglio nelle stradine del paese.",
+  "About an eighth of the walk, on the open slope.": "Circa un ottavo della passeggiata, sul pendio aperto.",
+  "At the start and at km 0.1.": "Alla partenza e al km 0,1.",
+  "Burgeis tourist office": "Ufficio turistico di Burgeis",
+  "Follow sign 3 up to the small lake above the village, with a view over the whole valley.": "Segui il cartello 3 in salita fino al laghetto sopra il paese, con vista su tutta la valle.",
+  "At the lake leave path 3 for path 4 on the far side.": "Al lago lascia il sentiero 3 per il sentiero 4 sul lato opposto.",
+  "Path 4 leads back down to the village and the start.": "Il sentiero 4 riporta giù al paese e alla partenza.",
   "Burgeis and Marienberg Abbey": "Burgeis e l'abbazia di Marienberg"
 });

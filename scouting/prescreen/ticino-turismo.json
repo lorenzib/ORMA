@@ -1,0 +1,472 @@
+{
+ "publisher": "Ticino Turismo",
+ "slug": "ticino-turismo",
+ "funnel": {
+  "tours": 27,
+  "outOfScope": 0,
+  "size": 10,
+  "noFigures": 0,
+  "grade": 3,
+  "duplicate": 1,
+  "lineRefused": 1,
+  "lineRefusedBy": {
+   "no OSM path under the board line": 1
+  },
+  "heldByRoadsOrGrade": 4,
+  "worthReading": 8
+ },
+ "rows": [
+  {
+   "id": "801413687",
+   "title": "Castel San Pietro - Campora - Monte - Alpe di Caviano - Castel San Pietro",
+   "url": "https://www.outdooractive.com/it/r/801413687",
+   "step": "size",
+   "why": "one way, doubled 20.2 km / 1071 m",
+   "km": 20.2,
+   "up": 1071,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "811934622",
+   "title": "Meride - Arzo - Poncione - Meride",
+   "url": "https://www.outdooractive.com/it/r/811934622",
+   "step": "grade",
+   "why": "published difficulty T3",
+   "km": 11.3,
+   "up": 537,
+   "time": "3:55",
+   "oneWay": false
+  },
+  {
+   "id": "802104345",
+   "title": "Mendrisiotto Parks Route",
+   "url": "https://www.outdooractive.com/it/r/802104345",
+   "step": "size",
+   "why": "19.6 km / 562 m published"
+  },
+  {
+   "id": "801413641",
+   "title": "Val Mara - Muggio Valley",
+   "url": "https://www.outdooractive.com/it/r/801413641",
+   "step": "size",
+   "why": "12.9 km / 1231 m published"
+  },
+  {
+   "id": "813062030",
+   "title": "Giro della Val Mara",
+   "url": "https://www.outdooractive.com/it/r/813062030",
+   "step": "held",
+   "why": "180 m graded T3 or harder in OSM",
+   "km": 15.2,
+   "up": 696,
+   "time": "5:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 15.021060762046114,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.79 (694 m)"
+   ],
+   "boardFold": "km 2.79 (694 m)",
+   "lanes": 35,
+   "mainRoad": 1070,
+   "shade": 0,
+   "t2": 4160,
+   "t3": 180
+  },
+  {
+   "id": "801413644",
+   "title": "Sentiero del Monte Generoso (SvizzeraMobile 635)",
+   "url": "https://www.outdooractive.com/it/r/801413644",
+   "step": "drawn",
+   "why": "",
+   "km": 9.2,
+   "up": 633,
+   "time": "3:25",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9961340206185567,
+    "lc": 1,
+    "km": 9.142801876834751,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 1,
+   "mainRoad": 0,
+   "shade": 14,
+   "t2": 2840,
+   "t3": 0
+  },
+  {
+   "id": "801413636",
+   "title": "Sentiero geo-paleontologico Monte San Giorgio",
+   "url": "https://www.outdooractive.com/it/r/801413636",
+   "step": "drawn",
+   "why": "",
+   "km": 14.6,
+   "up": 553,
+   "time": "4:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.518035064725161,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.58 (692 m)",
+    "lift"
+   ],
+   "boardFold": "km 4.58 (692 m)",
+   "lanes": 12,
+   "mainRoad": 0,
+   "shade": 2,
+   "t2": 970,
+   "t3": 0
+  },
+  {
+   "id": "801413683",
+   "title": "Parco delle Gole della Breggia",
+   "url": "https://www.outdooractive.com/it/r/801413683",
+   "step": "dedupe",
+   "why": "100% on main",
+   "km": 8.2,
+   "up": 257,
+   "time": "1:15",
+   "oneWay": true
+  },
+  {
+   "id": "809158216",
+   "title": "Marble Trail",
+   "url": "https://www.outdooractive.com/it/r/809158216",
+   "step": "size",
+   "why": "1.2 km / 136 m published"
+  },
+  {
+   "id": "801413671",
+   "title": "Il villaggio medievale di Tremona",
+   "url": "https://www.outdooractive.com/it/r/801413671",
+   "step": "line",
+   "why": "only 93% of the guide is within 25 m of the line; only 95% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 800 m, first at km 0.70",
+   "km": 3.6,
+   "up": 204,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9302325581395349,
+    "lc": 0.9479768786127167,
+    "km": 3.425929491808901,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "810920601",
+   "title": "Sentiero del Passo del Bonello",
+   "url": "https://www.outdooractive.com/it/r/810920601",
+   "step": "held",
+   "why": "380 m on tertiary or bigger roads",
+   "km": 14.9,
+   "up": 534,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 0.9969543147208122,
+    "km": 14.907014582916704,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 33,
+   "mainRoad": 380,
+   "shade": 61,
+   "t2": 2300,
+   "t3": 0
+  },
+  {
+   "id": "801413688",
+   "title": "Alla scoperta delle nevère del Monte Generoso",
+   "url": "https://www.outdooractive.com/it/r/801413688",
+   "step": "drawn",
+   "why": "",
+   "km": 4.3,
+   "up": 316,
+   "time": "1:45",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.256115433945559,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 1960,
+   "t3": 0
+  },
+  {
+   "id": "801413675",
+   "title": "Variante Monte Generoso - Sentiero Gianola",
+   "url": "https://www.outdooractive.com/it/r/801413675",
+   "step": "size",
+   "why": "5.6 km / 1247 m published"
+  },
+  {
+   "id": "801413635",
+   "title": "Itinerario tra i vigneti: l'uomo e la vite",
+   "url": "https://www.outdooractive.com/it/r/801413635",
+   "step": "held",
+   "why": "2180 m on tertiary or bigger roads",
+   "km": 13.9,
+   "up": 343,
+   "time": "3:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9972426470588235,
+    "lc": 1,
+    "km": 13.750104889076187,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 0.96 (665 m), km 10.09 (397 m)"
+   ],
+   "boardFold": "km 0.96 (665 m), km 10.09 (397 m)",
+   "lanes": 57,
+   "mainRoad": 2180,
+   "shade": 5,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "801413690",
+   "title": "Sentiero del Monte Bisbino",
+   "url": "https://www.outdooractive.com/it/r/801413690",
+   "step": "drawn",
+   "why": "",
+   "km": 9.1,
+   "up": 570,
+   "time": "3:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 9.100620643923804,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.59 (1154 m)"
+   ],
+   "boardFold": "km 4.59 (1154 m)",
+   "lanes": 9,
+   "mainRoad": 110,
+   "shade": 23,
+   "t2": 380,
+   "t3": 0
+  },
+  {
+   "id": "801413685",
+   "title": "Sentiero del Monte San Giorgio (SvizzeraMobile 636)",
+   "url": "https://www.outdooractive.com/it/r/801413685",
+   "step": "drawn",
+   "why": "",
+   "km": 12.7,
+   "up": 686,
+   "time": "4:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9882926829268293,
+    "lc": 0.9875,
+    "km": 12.876777095824124,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.07 (118 m)",
+    "line goes round a gap in the map: km 0.70 (about 400 m)",
+    "lift"
+   ],
+   "boardFold": "km 4.07 (118 m)",
+   "lanes": 15,
+   "mainRoad": 0,
+   "shade": 2,
+   "t2": 2350,
+   "t3": 0
+  },
+  {
+   "id": "801413625",
+   "title": "Itinerario tra i vigneti: le tecniche viticole",
+   "url": "https://www.outdooractive.com/it/r/801413625",
+   "step": "held",
+   "why": "1420 m on tertiary or bigger roads",
+   "km": 13.1,
+   "up": 511,
+   "time": "4:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9990476190476191,
+    "lc": 0.9991603694374476,
+    "km": 12.918137498184235,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 8.43 (975 m), km 12.68 (155 m)"
+   ],
+   "boardFold": "km 8.43 (975 m), km 12.68 (155 m)",
+   "lanes": 28,
+   "mainRoad": 1420,
+   "shade": 0,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "807576808",
+   "title": "The valleys of Monte Generoso",
+   "url": "https://www.outdooractive.com/it/r/807576808",
+   "step": "size",
+   "why": "15.9 km / 775 m published"
+  },
+  {
+   "id": "801413684",
+   "title": "Bellavista-Vetta Monte Generoso",
+   "url": "https://www.outdooractive.com/it/r/801413684",
+   "step": "grade",
+   "why": "iron ladders, chains or cables on the route (held like T3): via ferrata 1 m; via ferrata",
+   "km": 6.8,
+   "up": 480,
+   "time": "1:30",
+   "oneWay": true
+  },
+  {
+   "id": "805990449",
+   "title": "Scudellate - Alpe di Caviano",
+   "url": "https://www.outdooractive.com/it/r/805990449",
+   "step": "size",
+   "why": "one way, doubled 19.2 km / 721 m",
+   "km": 19.2,
+   "up": 721,
+   "time": "2:53",
+   "oneWay": true
+  },
+  {
+   "id": "807576975",
+   "title": "Sulle tracce dei fossili",
+   "url": "https://www.outdooractive.com/it/r/807576975",
+   "step": "size",
+   "why": "one way, doubled 18.6 km / 659 m",
+   "km": 18.6,
+   "up": 659,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "801413691",
+   "title": "Scudellate - Roncapiano - Muggiasca - Bellavista",
+   "url": "https://www.outdooractive.com/it/r/801413691",
+   "step": "drawn",
+   "why": "",
+   "km": 12,
+   "up": 615,
+   "time": "2:10",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 12.04166804887423,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 46,
+   "mainRoad": 0,
+   "shade": 66,
+   "t2": 4400,
+   "t3": 0
+  },
+  {
+   "id": "807576889",
+   "title": "Lungo il confine sud",
+   "url": "https://www.outdooractive.com/it/r/807576889",
+   "step": "size",
+   "why": "one way, doubled 26.4 km / 631 m",
+   "km": 26.4,
+   "up": 631,
+   "time": "3:45",
+   "oneWay": true
+  },
+  {
+   "id": "801413682",
+   "title": "Melano - Cascata del Botto - Rovio",
+   "url": "https://www.outdooractive.com/it/r/801413682",
+   "step": "drawn",
+   "why": "",
+   "km": 5,
+   "up": 214,
+   "time": "0:55",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 4.975636258229942,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 33,
+   "mainRoad": 0,
+   "shade": 0,
+   "t2": 2320,
+   "t3": 0
+  },
+  {
+   "id": "810920386",
+   "title": "Sentiero del Sighignola",
+   "url": "https://www.outdooractive.com/it/r/810920386",
+   "step": "grade",
+   "why": "published difficulty T5",
+   "km": 7.1,
+   "up": 750,
+   "time": "3:35",
+   "oneWay": false
+  },
+  {
+   "id": "801413676",
+   "title": "Meride - Vetta Monte San Giorgio - Meride",
+   "url": "https://www.outdooractive.com/it/r/801413676",
+   "step": "drawn",
+   "why": "",
+   "km": 9.9,
+   "up": 617,
+   "time": "3:35",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9987654320987654,
+    "lc": 0.9928425357873211,
+    "km": 10.045563328904464,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 2.36 (118 m), km 3.45 (270 m), km 6 (653 m)"
+   ],
+   "boardFold": "km 2.36 (118 m), km 3.45 (270 m), km 6 (653 m)",
+   "lanes": 11,
+   "mainRoad": 0,
+   "shade": 3,
+   "t2": 2600,
+   "t3": 0
+  },
+  {
+   "id": "801413619",
+   "title": "Itinerary among vineyards: viticulture and the territory",
+   "url": "https://www.outdooractive.com/it/r/801413619",
+   "step": "size",
+   "why": "20.0 km / 525 m published"
+  }
+ ]
+}

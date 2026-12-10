@@ -174,7 +174,14 @@
       event.preventDefault();
       const next = window.location.pathname.split('/').pop() + window.location.search + window.location.hash;
       if(window.DoloPawsAuthUI && typeof window.DoloPawsAuthUI.openSignup === 'function'){
-        window.DoloPawsAuthUI.openSignup({ next });
+        // Same words as the Trails page's "Keep {name}'s walks" card.
+        const pending = pendingDogProfile();
+        const i18n = window.DoloPawsI18n;
+        window.DoloPawsAuthUI.openSignup({
+          next,
+          title: pending ? copy('mobile.banner.save', 'Save {name}’s profile', { name: pending.name }) : '',
+          hint: i18n && typeof i18n.phrase === 'function' ? i18n.phrase('Free, and takes a few seconds.') : 'Free, and takes a few seconds.',
+        });
         return;
       }
       const account = document.getElementById('accountBtn');
@@ -267,6 +274,31 @@
         recordLink.after(draw);
       }
 
+      // A guest's column is about what works without an account (owner,
+      // 10 Dec 2026): no My walks (a log-in prompt) and no Saved trails;
+      // Downloaded trails reads Offline maps, and the last line asks them to
+      // log in. syncMemberLinks() switches it when auth state is known.
+      if(walkLinks){
+        groups[3].querySelector(':scope > .hp-footer-h')?.setAttribute('data-member-heading', '');
+        const links = Array.from(walkLinks.querySelectorAll('a[href]'));
+        const byPage = page => links.find(item => (item.getAttribute('href') || '').split(/[?#]/)[0].endsWith(page));
+        const journal = byPage('journal.html');
+        [journal, byPage('saved.html')].forEach(link => link && link.setAttribute('data-member-only', ''));
+        byPage('downloads.html')?.setAttribute('data-downloads-link', '');
+        if(journal && !walkLinks.querySelector('[data-guest-only]')){
+          const login = document.createElement('a');
+          login.href = journal.getAttribute('href') || 'journal.html';
+          login.setAttribute('data-guest-only', '');
+          login.addEventListener('click', event => {
+            const headerLogin = document.getElementById('accountBtn');
+            if(!headerLogin) return;
+            event.preventDefault();
+            headerLogin.click();
+          });
+          walkLinks.appendChild(login);
+        }
+      }
+
       const companyLinks = groups[4]?.querySelector('.hp-footer-links');
 
       const base = footer.querySelector('.hp-footer-base');
@@ -336,6 +368,31 @@
   }
 
   installFocusedFooter();
+
+  // Saved and My walks are a member's links (owner, 10 Dec 2026). The header
+  // decides who is signed in and calls this on every render; the footer and
+  // the phone tab bar follow. `display` rather than `hidden`, because their
+  // own CSS sets a display that would beat the attribute.
+  let memberLinksState = !!authSummary();
+  function syncMemberLinks(member){
+    memberLinksState = !!member;
+    const show = (el, on) => { el.style.display = on ? '' : 'none'; };
+    document.querySelectorAll('footer.hp-footer').forEach(footer => {
+      footer.querySelectorAll('[data-member-only]').forEach(el => show(el, member));
+      footer.querySelectorAll('[data-guest-only]').forEach(el => {
+        show(el, !member);
+        el.textContent = copy('footer.guestLogin', 'Log in to keep your walks');
+      });
+      footer.querySelectorAll('[data-member-heading]').forEach(el => {
+        el.textContent = member ? copy('footer.yourWalks', 'My walks') : copy('footer.guestWalks', 'On the trail');
+      });
+      footer.querySelectorAll('[data-downloads-link]').forEach(el => {
+        el.textContent = member ? copy('footer.downloads', 'Downloaded trails') : copy('footer.offlineMaps', 'Offline maps');
+      });
+    });
+    document.querySelectorAll('.site-tabbar .site-tab--saved').forEach(el => show(el, member));
+  }
+  syncMemberLinks(memberLinksState);
 
   function secureBlankLinks(root){
     const links = [];
@@ -808,7 +865,7 @@
           // Name on one line, the area under it, as on the homepage menu.
           const a = document.createElement('a');
           a.className = 'nav-dogmenu-item nav-dogmenu-recent';
-          a.href = prefix + 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id)));
+          a.href = prefix + (window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(item.id) : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(item.id) : (item.id))));
           const name = document.createElement('span');
           name.className = 'nav-dogmenu-recent-name';
           name.textContent = item.name;
@@ -861,6 +918,7 @@
     }
     function renderHeader(loggedIn, dogName){
       navEl.classList.toggle('nav-authed', !!loggedIn);
+      syncMemberLinks(loggedIn);
       const key = activeKey();
       // Other scripts append their own widgets into .links (i18n.js adds
       // the language toggle on DOMContentLoaded). Rebuilding must not eat
@@ -874,9 +932,9 @@
       linksEl.appendChild(navItem('Collections', 'collections.html', key === 'collections', 'saved.nav.collections'));
       linksEl.appendChild(navItem('Dog safety', 'safety-guide.html', key === 'safety', 'saved.nav.safety'));
       // Saved has its own place: it used to light up Trails in the header
-      // while the footer filed it under My walks, and a guest had no header
-      // link to it at all.
-      linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
+      // while the footer filed it under My walks. It is a member's link: a
+      // guest's header leaves it out (owner, 10 Dec 2026).
+      if(loggedIn) linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
       linksEl.appendChild(navItem('My walks', 'journal.html', key === 'journal', 'saved.nav.journal'));
       if(loggedIn){
         // The one coloured button (owner, 5 Dec). A guest's header never had
@@ -918,7 +976,7 @@
           }
           // i18n first, auth-ui's modal copy calls window.t().
           const script = loadScript('i18n.js?v=20261202-95')
-            .then(() => loadScript('auth-ui.js?v=20261203-31'));
+            .then(() => loadScript('auth-ui.js?v=20261210-1'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
           // the document so ../ prefixes on trail pages work.
@@ -1037,6 +1095,7 @@
         bar.appendChild(link);
       });
       document.body.appendChild(bar);
+      syncMemberLinks(memberLinksState);
       document.body.classList.add('has-site-tabbar');
       // app-shell.css keeps the app's bottom-pinned parts above the bar.
       if(inApp) document.body.classList.add('app-tabs');

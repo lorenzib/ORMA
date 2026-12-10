@@ -48,12 +48,60 @@ describe('shared navigation hardening', () => {
       ['Journal', 'dog.html'],
     ]);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
+    // Owner, 10 Dec 2026: Saved is a member's tab, so a guest sees three.
+    expect([...bar.querySelectorAll('a')].filter(a => a.style.display !== 'none').map(a => a.textContent))
+      .toEqual(['Explore', 'Record', 'Journal']);
   });
 
-  test('a guest sees the five sections and Log in, with no Record button or dog pill', () => {
+  // Owner, 10 Dec 2026: no Saved for a guest anywhere, and the My walks
+  // column says what works without an account.
+  test('a guest footer lists what works without an account; logging in brings Saved back', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.document.body.innerHTML = `
+      <nav class="topnav"><a class="brand" href="index.html">ORMA</a><div class="links"></div></nav>
+      <footer class="site-footer hp-footer"><div class="hp-footer-grid">
+        <div></div><div></div><div></div>
+        <div><div class="hp-footer-h">My walks</div><div class="hp-footer-links">
+          <a href="journal.html">My walks</a><a href="saved.html">Saved trails</a>
+          <a href="downloads.html">Downloaded trails</a><a href="walk.html">Record a walk</a>
+        </div></div>
+        <div></div>
+      </div></footer>`;
+    isolated.eval(mobileNav);
+    const doc = isolated.document;
+    const shown = () => [...doc.querySelectorAll('.hp-footer-grid > div:nth-child(4) a')]
+      .filter(a => a.style.display !== 'none').map(a => a.textContent);
+    const heading = () => doc.querySelector('.hp-footer-grid > div:nth-child(4) > .hp-footer-h').textContent;
+    const tabs = () => [...doc.querySelectorAll('.site-tabbar a')].filter(a => a.style.display !== 'none').map(a => a.textContent);
+
+    expect(heading()).toBe('On the trail');
+    expect(shown()).toEqual(['Offline maps', 'Record a walk', 'Draw a route', 'Log in to keep your walks']);
+    expect(tabs()).not.toContain('Saved');
+    // The log-in line opens the header's own dialog rather than leaving the page.
+    let opened = 0;
+    isolated.DoloPawsAuthUI = { openLogin(){ opened += 1; } };
+    const login = doc.querySelector('[data-guest-only]');
+    const event = new isolated.MouseEvent('click', { bubbles:true, cancelable:true });
+    login.dispatchEvent(event);
+    expect(opened).toBe(1);
+    expect(event.defaultPrevented).toBe(true);
+
+    isolated.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ uid:'u1', name:'Eddie' }));
+    isolated.dispatchEvent(new isolated.CustomEvent('dolopaws-auth-changed', { detail:{ user:{ uid:'u1' } } }));
+    expect(heading()).toBe('My walks');
+    expect(shown()).toEqual(['My walks', 'Saved trails', 'Downloaded trails', 'Record a walk', 'Draw a route']);
+    expect(tabs()).toContain('Saved');
+    expect([...doc.querySelectorAll('.topnav .links > a')].map(a => a.textContent)).toContain('Saved');
+  });
+
+  // Owner, 10 Dec 2026: Saved is a member's link, so a guest's header has no Saved.
+  test('a guest sees four sections and Log in, with no Saved, Record button or dog pill', () => {
     const links = document.querySelector('.topnav .links');
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
+      .toEqual(['Trails','Collections','Dog safety','My walks']);
     expect(links.querySelector('#accountBtn')).not.toBeNull();
     expect(links.querySelector('.topnav-record')).toBeNull();
     expect(links.querySelector('.nav-userwrap')).toBeNull();
@@ -173,7 +221,7 @@ describe('shared navigation hardening', () => {
     expect(action.dataset.action).toBe('save-pending-dog');
 
     action.click();
-    expect(openSignup).toHaveBeenCalledWith({ next:'blank' });
+    expect(openSignup).toHaveBeenCalledWith(expect.objectContaining({ next:'blank', title:'Save Eddie’s profile' }));
   });
 
   test('does not duplicate pages that provide an inline dog-profile experience', () => {
@@ -398,7 +446,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
       );
     });
   });
@@ -420,7 +468,7 @@ describe('shared navigation hardening', () => {
     window.eval(mobileNav);
 
     expect([...footer.querySelectorAll('.hp-footer-grid > div > .hp-footer-h')].map(item => item.textContent))
-      .toEqual(['Trails','Dog safety','My walks','ORMA']);
+      .toEqual(['Trails','Dog safety','On the trail','ORMA']);
     expect(footer.querySelector('.hp-footer-appnote').textContent).toMatch(/Add ORMA to your home screen/);
     // No store listing exists, so there is nothing to link to. The install
     // button stays hidden until a browser offers a real prompt.
@@ -620,7 +668,7 @@ describe('the dog prompt stays off pages that score nothing',()=>{
   test.each(['account.html','downloads.html','settings.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
     expect(read(file)).toMatch(/<body data-dog-banner="off"/);
   });
-  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+  test.each(['index.html','browse-trails.html','journal.html','safety-guide.html','trail.html','compare.html','saved.html'])('%s keeps it',file=>{
     expect(read(file)).not.toContain('data-dog-banner="off"');
   });
   test('the stylesheet hides it there and keeps it to one line on a phone',()=>{

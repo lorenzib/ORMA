@@ -13,5 +13,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Axalp postbus terminus, high above Lake Brienz (postbus from Brienz), where the woodcarvers’ trail begins, the board’s start.": "Parti dal capolinea dell’autopostale dell’Axalp, alto sopra il Lago di Brienz (autopostale da Brienz), dove inizia il sentiero degli intagliatori, la partenza indicata dal portale.",
   "Follow the woodcarvers’ trail with a gentle up and down through alpine pastures and open mountain woods by Farnigen, past dozens of wooden sculptures that carvers from the Brienz region made from stumps left by the storm Lothar and the avalanche winter of 1999. Near the end a steep zigzag path leads down to the Hinterburgseeli, a little lake in a nature reserve, with a barbecue place. Come back the same way to Axalp.": "Segui il sentiero degli intagliatori con un leggero saliscendi tra pascoli alpini e radi boschi di montagna presso Farnigen, oltre decine di sculture in legno che gli intagliatori della regione di Brienz hanno ricavato dai ceppi lasciati dalla tempesta Lothar e dall’inverno delle valanghe del 1999. Verso la fine un ripido sentiero a zigzag scende all’Hinterburgseeli, un laghetto in una riserva naturale, con un’area barbecue. Torna per la stessa via all’Axalp.",
   "From the Axalp terminus along the woodcarvers’ trail; through the pastures by Farnigen among the sculptures; zigzag path down to the Hinterburgseeli, the turning point; back the same way.": "Dal capolinea dell’Axalp lungo il sentiero degli intagliatori; tra i pascoli presso Farnigen fra le sculture; sentiero a zigzag giù fino all’Hinterburgseeli, il punto di ritorno; ritorno per la stessa via.",
+  "Along the woodcarvers’ trail from the Axalp above Lake Brienz, through pastures and open woods past dozens of wooden sculptures, to the Hinterburgseeli mountain lake. Back the same way; a summer walk.": "Lungo il sentiero degli intagliatori dall’Axalp sopra il Lago di Brienz, tra pascoli e radi boschi oltre decine di sculture in legno, fino al laghetto alpino dell’Hinterburgseeli. Ritorno per la stessa via; un percorso estivo.",
+  "Steep zigzag": "Zigzag ripido",
+  "Down to the lake, and the climb back: go slowly with old dogs.": "Giù fino al lago, e in salita al ritorno: vai piano con i cani anziani.",
+  "On a lead": "Al guinzaglio",
+  "Nature reserve": "Riserva naturale",
+  "Some shade": "Un po’ d’ombra",
+  "Near grazing cows on the Axalp pastures in summer: Bern law.": "Vicino alle mucche al pascolo sull’Axalp in estate: legge del canton Berna.",
+  "By the Hinterburgseeli dogs may not run unsupervised; keep out of the lake.": "Presso l’Hinterburgseeli i cani non possono correre senza sorveglianza; fuori dal lago.",
+  "About half the walk.": "Circa metà della passeggiata.",
+  "Follow the woodcarvers’ trail from the Axalp terminus, gently up and down through alpine pastures and open mountain woods.": "Segui il sentiero degli intagliatori dal capolinea dell’Axalp, con un leggero saliscendi tra pascoli alpini e radi boschi di montagna.",
+  "By Farnigen the trail passes dozens of wooden sculptures.": "Presso Farnigen il sentiero passa accanto a decine di sculture in legno.",
+  "Near the end, take the steep zigzag path down to the Hinterburgseeli, a little lake in a nature reserve, with a barbecue place.": "Verso la fine prendi il ripido sentiero a zigzag che scende all’Hinterburgseeli, un laghetto in una riserva naturale, con un’area barbecue.",
+  "Turn back at the lake and come back the same way to Axalp.": "Al lago torna indietro e rientra per la stessa via all’Axalp.",
   "The Hinterburgseeli, at the end of the woodcarvers’ trail": "L’Hinterburgseeli, alla fine del sentiero degli intagliatori"
 });

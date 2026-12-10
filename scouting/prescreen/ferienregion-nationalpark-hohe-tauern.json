@@ -1,0 +1,69 @@
+{
+ "publisher": "Ferienregion Nationalpark Hohe Tauern",
+ "slug": "ferienregion-nationalpark-hohe-tauern",
+ "funnel": {
+  "tours": 5,
+  "outOfScope": 0,
+  "size": 4,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 0,
+  "lineRefusedBy": {},
+  "heldByRoadsOrGrade": 0,
+  "worthReading": 1
+ },
+ "rows": [
+  {
+   "id": "803749887",
+   "title": "Krimml: Alpine hike to the Zittauer Hut",
+   "url": "https://www.outdooractive.com/it/r/803749887",
+   "step": "size",
+   "why": "13.3 km / 920 m published"
+  },
+  {
+   "id": "57947951",
+   "title": "National Park APC Peace Path",
+   "url": "https://www.outdooractive.com/it/r/57947951",
+   "step": "size",
+   "why": "28.8 km / 1715 m published"
+  },
+  {
+   "id": "803754815",
+   "title": "Neukirchen: Into the core zone of the National Park",
+   "url": "https://www.outdooractive.com/it/r/803754815",
+   "step": "size",
+   "why": "17.8 km / 922 m published"
+  },
+  {
+   "id": "803749921",
+   "title": "Krimml: crossing the Seekarscharte",
+   "url": "https://www.outdooractive.com/it/r/803749921",
+   "step": "size",
+   "why": "10.9 km / 1098 m published"
+  },
+  {
+   "id": "803749853",
+   "title": "Krimml: escursione sul Plattenkogel",
+   "url": "https://www.outdooractive.com/it/r/803749853",
+   "step": "drawn",
+   "why": "",
+   "km": 13.5,
+   "up": 731,
+   "time": "6:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.470709474745975,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 38,
+   "t2": 1850,
+   "t3": 0
+  }
+ ]
+}

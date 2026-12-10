@@ -10,6 +10,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Chiusaforte town hall, the board’s start": "Municipio di Chiusaforte, partenza indicata dalla scheda ufficiale",
   "A clear green-blue river over pale stones below a concrete bridge, the yellow and white houses of a village and steep wooded mountains behind under a grey sky": "Un fiume limpido verde-azzurro su sassi chiari sotto un ponte in cemento, le case gialle e bianche di un paese e ripide montagne boscose sullo sfondo sotto un cielo grigio",
   "Well shaded: about four fifths of the loop runs through broadleaf and black pine woods; the cycle path at the end is more open.": "Ben ombreggiato: circa quattro quinti dell'anello passano in boschi di latifoglie e pino nero; la ciclabile alla fine è più aperta.",
+  "A loop from Chiusaforte through the woods to the hamlet of Raunis and the waterfalls of the Belepeit stream, back down to the village and along the Alpe Adria cycle path.": "Un anello da Chiusaforte nel bosco fino al borgo di Raunis e alle cascate del rio Belepeit, poi giù fino al paese e lungo la ciclovia Alpe Adria.",
+  "Steep descent": "Discesa ripida",
+  "Steep steps down from the falls: take it slowly.": "Gradini ripidi scendendo dalle cascate: vai piano.",
+  "On a lead": "Al guinzaglio",
+  "Cycle path": "Ciclopedonale",
+  "Brambles": "Rovi",
+  "Shady": "Ombreggiato",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "Fast bikes on the Alpe Adria path: short lead, keep to the edge.": "Bici veloci sulla ciclovia Alpe Adria: guinzaglio corto, stai sul bordo.",
+  "On the path near the village.": "Sul sentiero vicino al paese.",
+  "About 80% of the walk.": "Circa l’80% della passeggiata.",
   "Signs for Raunis from Chiusaforte town hall: through an underpass and up a steep flight of steps to a small hamlet, then up through broadleaf woods; right at a fork to the hamlet of Raunis. Back to the fork (yellow bench, small ford) and straight on along the slope to join CAI path 425 to the Belepeit waterfalls. After the second fall, at a concrete wall, turn left steeply downhill and keep left at every fork into the village; down steps to the road, right into the woods at the end of the guard rail (red sticker) to the Alpe Adria cycle path, and along it past the Stazione di Chiusaforte bar back to the town hall.": "Cartelli per Raunis dal municipio di Chiusaforte: attraverso un sottopassaggio e su per una ripida scalinata fino a una piccola frazione, poi sali nel bosco di latifoglie; a destra a un bivio fino alla frazione di Raunis. Torna al bivio (panchina gialla, piccolo guado) e prosegui dritto lungo il pendio fino a raggiungere il sentiero CAI 425 per le cascate di Belepeit. Dopo la seconda cascata, a un muro di cemento, svolta a sinistra in ripida discesa e tieni la sinistra a ogni bivio fino al paese; scendi i gradini fino alla strada, a destra nel bosco alla fine del guardrail (adesivo rosso) fino alla ciclabile Alpe Adria, e lungo questa oltre il bar Stazione di Chiusaforte torna al municipio.",
   "Chiusaforte and the Fella river": "Chiusaforte e il fiume Fella"
 });

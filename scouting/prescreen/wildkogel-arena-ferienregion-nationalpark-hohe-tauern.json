@@ -1,0 +1,736 @@
+{
+ "publisher": "Wildkogel-Arena - Ferienregion Nationalpark Hohe Tauern",
+ "slug": "wildkogel-arena-ferienregion-nationalpark-hohe-tauern",
+ "funnel": {
+  "tours": 48,
+  "outOfScope": 0,
+  "size": 20,
+  "noFigures": 0,
+  "grade": 0,
+  "duplicate": 0,
+  "lineRefused": 18,
+  "lineRefusedBy": {
+   "line and board line differ": 6,
+   "no OSM path under the board line": 8,
+   "OSM paths do not connect": 2,
+   "length differs from the published km": 2
+  },
+  "heldByRoadsOrGrade": 3,
+  "worthReading": 7
+ },
+ "rows": [
+  {
+   "id": "809676598",
+   "title": "Neukirchen: Obersulzbachtal winter hiking trail",
+   "url": "https://www.outdooractive.com/it/r/809676598",
+   "step": "drawn",
+   "why": "",
+   "km": 3,
+   "up": 202,
+   "time": "0:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 2.976946712284972,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "variant"
+   ],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 75,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "801808607",
+   "title": "Bramberg: Bramberg lantern trail",
+   "url": "https://www.outdooractive.com/it/r/801808607",
+   "step": "size",
+   "why": "1.1 km / 35 m published"
+  },
+  {
+   "id": "13176719",
+   "title": "Neukirchen: Hopffeldboden - Foisskarsee",
+   "url": "https://www.outdooractive.com/it/r/13176719",
+   "step": "size",
+   "why": "6.5 km / 1072 m published"
+  },
+  {
+   "id": "809914962",
+   "title": "Neukirchen: percorso circolare Sulzau",
+   "url": "https://www.outdooractive.com/it/r/809914962",
+   "step": "held",
+   "why": "830 m on tertiary or bigger roads",
+   "km": 10.6,
+   "up": 115,
+   "time": "2:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 10.567653131923203,
+    "keep": true
+   },
+   "flags": [
+    "board's own out-and-back, owner check: km 4.26 (341 m)",
+    "lift",
+    "winter path",
+    "variant"
+   ],
+   "boardFold": "km 4.26 (341 m)",
+   "lanes": 47,
+   "mainRoad": 830,
+   "shade": 23,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23150117",
+   "title": "Neukirchen: Hopffeldboden - Kürsingerhütte",
+   "url": "https://www.outdooractive.com/it/r/23150117",
+   "step": "size",
+   "why": "13.5 km / 1493 m published"
+  },
+  {
+   "id": "6018857",
+   "title": "Bramberg: New Thüringer Hut",
+   "url": "https://www.outdooractive.com/it/r/6018857",
+   "step": "size",
+   "why": "7.7 km / 854 m published"
+  },
+  {
+   "id": "18597740",
+   "title": "Bramberg: Karalm",
+   "url": "https://www.outdooractive.com/it/r/18597740",
+   "step": "drawn",
+   "why": "",
+   "km": 10.6,
+   "up": 743,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9806529625151149,
+    "lc": 0.9711637487126673,
+    "km": 10.767136542236047,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 3,
+   "mainRoad": 0,
+   "shade": 93,
+   "t2": 1700,
+   "t3": 0
+  },
+  {
+   "id": "13175126",
+   "title": "Neukirchen: percorso delle cappelle",
+   "url": "https://www.outdooractive.com/it/r/13175126",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 80% of the line is within 25 m of the guide; the line is 15.33 km against 11 km published (39% apart)",
+   "km": 11,
+   "up": 290,
+   "time": "4:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9441860465116279,
+    "lc": 0.7967651195499297,
+    "km": 15.326683021006694,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23067593",
+   "title": "Neukirchen: Einödbrücke - Stockeralm - Aschamalm",
+   "url": "https://www.outdooractive.com/it/r/23067593",
+   "step": "size",
+   "why": "9.7 km / 822 m published"
+  },
+  {
+   "id": "19125135",
+   "title": "Neukirchen: Kütsingerhütte - Keeskogel",
+   "url": "https://www.outdooractive.com/it/r/19125135",
+   "step": "line",
+   "why": "only 64% of the guide is within 25 m of the line; only 69% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 400 m, first at km 0.58",
+   "km": 5,
+   "up": 734,
+   "time": "3:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.6363636363636364,
+    "lc": 0.6895674300254453,
+    "km": 4.650577952313836,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "23202498",
+   "title": "Neukirchen: Natura Trail Blausee",
+   "url": "https://www.outdooractive.com/it/r/23202498",
+   "step": "size",
+   "why": "one way, doubled 18.6 km / 636 m",
+   "km": 18.6,
+   "up": 636,
+   "time": "3:00",
+   "oneWay": true
+  },
+  {
+   "id": "5580459",
+   "title": "Bramberg: Smaragdweg",
+   "url": "https://www.outdooractive.com/it/r/5580459",
+   "step": "drawn",
+   "why": "",
+   "km": 14.6,
+   "up": 528,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.998303647158609,
+    "lc": 0.9894815927873779,
+    "km": 14.560269597465405,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 2,
+   "mainRoad": 0,
+   "shade": 41,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "13176566",
+   "title": "Neukirchen: Seebach educational trail",
+   "url": "https://www.outdooractive.com/it/r/13176566",
+   "step": "size",
+   "why": "12.6 km / 1020 m published"
+  },
+  {
+   "id": "6067853",
+   "title": "Neukirchen: valle Dürnbachtal",
+   "url": "https://www.outdooractive.com/it/r/6067853",
+   "step": "line",
+   "why": "only 94% of the line is within 25 m of the guide",
+   "km": 13,
+   "up": 675,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9818731117824774,
+    "lc": 0.9378486055776892,
+    "km": 13.53511966005738,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "12678642",
+   "title": "Bramberg: Larmkogel",
+   "url": "https://www.outdooractive.com/it/r/12678642",
+   "step": "size",
+   "why": "9.1 km / 1649 m published"
+  },
+  {
+   "id": "6032542",
+   "title": "Neukirchen: Bettlersteig",
+   "url": "https://www.outdooractive.com/it/r/6032542",
+   "step": "size",
+   "why": "one way, doubled 12.4 km / 1439 m",
+   "km": 12.4,
+   "up": 1439,
+   "time": "3:30",
+   "oneWay": true
+  },
+  {
+   "id": "18552533",
+   "title": "Bramberg: Habach - Schönbach - Wildalm",
+   "url": "https://www.outdooractive.com/it/r/18552533",
+   "step": "size",
+   "why": "7.6 km / 851 m published"
+  },
+  {
+   "id": "801809706",
+   "title": "Neukirchen: Wildlife Nature Trail Neukirchen",
+   "url": "https://www.outdooractive.com/it/r/801809706",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 58% of the line is within 25 m of the guide; the line is 10.22 km against 4.8 km published (113% apart)",
+   "km": 4.8,
+   "up": 99,
+   "time": "0:45",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.940149625935162,
+    "lc": 0.5821545157780196,
+    "km": 10.21700418355827,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "13176777",
+   "title": "Neukirchen: Kröndlhorn",
+   "url": "https://www.outdooractive.com/it/r/13176777",
+   "step": "size",
+   "why": "10.1 km / 1164 m published"
+  },
+  {
+   "id": "12678251",
+   "title": "Bramberg: Percorso ad anello Elfer",
+   "url": "https://www.outdooractive.com/it/r/12678251",
+   "step": "line",
+   "why": "only 70% of the guide is within 25 m of the line; only 65% of the line is within 25 m of the guide; the line is 9.10 km against 4.2 km published (117% apart); no OSM path within 50 m of the guide for about 1200 m, first ",
+   "km": 4.2,
+   "up": 628,
+   "time": "3:30",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6963788300835655,
+    "lc": 0.6480793060718711,
+    "km": 9.097284393856137,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "7840173",
+   "title": "Neukirchen: Geology Trail \"View into the Tauern Window\"",
+   "url": "https://www.outdooractive.com/it/r/7840173",
+   "step": "line",
+   "why": "oa7840173 is not drawable: the OSM network does not connect the guide between waypoints 3 and 4.",
+   "km": 6.4,
+   "up": 344,
+   "time": "1:00",
+   "oneWay": true,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "9834738",
+   "title": "Neukirchen: Venedigerweg",
+   "url": "https://www.outdooractive.com/it/r/9834738",
+   "step": "line",
+   "why": "only 92% of the line is within 25 m of the guide",
+   "km": 7.2,
+   "up": 532,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9654576856649395,
+    "lc": 0.91701244813278,
+    "km": 7.605083951983646,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "47231624",
+   "title": "Bramberg: percorso ad anello Ambrosius",
+   "url": "https://www.outdooractive.com/it/r/47231624",
+   "step": "line",
+   "why": "only 69% of the guide is within 25 m of the line; only 67% of the line is within 25 m of the guide; the line is 4.37 km against 2.7 km published (62% apart); no OSM path within 50 m of the guide for about 2600 m, first a",
+   "km": 2.7,
+   "up": 177,
+   "time": "1:00",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.6942148760330579,
+    "lc": 0.6658595641646489,
+    "km": 4.365134871952122,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "12678050",
+   "title": "Bramberg: Zwölferkogel",
+   "url": "https://www.outdooractive.com/it/r/12678050",
+   "step": "held",
+   "why": "1690 m graded T3 or harder in OSM",
+   "km": 5,
+   "up": 667,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9668508287292817,
+    "lc": 0.9833610648918469,
+    "km": 5.257538109994981,
+    "keep": true
+   },
+   "flags": [
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 9,
+   "t2": 3560,
+   "t3": 1690
+  },
+  {
+   "id": "12677399",
+   "title": "Neukirchen: Ascham - Wildalm",
+   "url": "https://www.outdooractive.com/it/r/12677399",
+   "step": "size",
+   "why": "6.9 km / 865 m published"
+  },
+  {
+   "id": "801808775",
+   "title": "Neukirchen: Kapellenweg",
+   "url": "https://www.outdooractive.com/it/r/801808775",
+   "step": "line",
+   "why": "only 94% of the guide is within 25 m of the line; only 81% of the line is within 25 m of the guide; the line is 15.07 km against 11 km published (37% apart)",
+   "km": 11,
+   "up": 288,
+   "time": "3:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9416058394160584,
+    "lc": 0.811831789023521,
+    "km": 15.066338948289333,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "23093946",
+   "title": "Neukirchen: Percorso ad anello Cascata di Untersulzbach",
+   "url": "https://www.outdooractive.com/it/r/23093946",
+   "step": "line",
+   "why": "oa23093946 is not drawable: the OSM network does not connect the guide between waypoints 3 and 4.",
+   "km": 2.1,
+   "up": 176,
+   "time": "1:00",
+   "oneWay": false,
+   "kind": "OSM paths do not connect"
+  },
+  {
+   "id": "807039640",
+   "title": "Neukirchen: Adler Toni adventure route",
+   "url": "https://www.outdooractive.com/it/r/807039640",
+   "step": "size",
+   "why": "1.3 km / 1 m published"
+  },
+  {
+   "id": "67717084",
+   "title": "Neukirchen/Bramberg: Light version &quot;Sonnenweg&quot; of the Hohe Tauern Panorama ...",
+   "url": "https://www.outdooractive.com/it/r/67717084",
+   "step": "size",
+   "why": "one way, doubled 26.4 km / 1141 m",
+   "km": 26.4,
+   "up": 1141,
+   "time": "4:15",
+   "oneWay": true
+  },
+  {
+   "id": "23066728",
+   "title": "Neukirchen: Kröndlhorn via Rotwand Grundalm",
+   "url": "https://www.outdooractive.com/it/r/23066728",
+   "step": "size",
+   "why": "14.3 km / 1282 m published"
+  },
+  {
+   "id": "13175877",
+   "title": "Neukirchen: Großvenediger route",
+   "url": "https://www.outdooractive.com/it/r/13175877",
+   "step": "size",
+   "why": "7.2 km / 1237 m published"
+  },
+  {
+   "id": "23108384",
+   "title": "Bramberg: Valley trail Mühlbach - Krimml",
+   "url": "https://www.outdooractive.com/it/r/23108384",
+   "step": "size",
+   "why": "22.2 km / 578 m published"
+  },
+  {
+   "id": "23108041",
+   "title": "Krimml/Bramberg: Sonnenweg Krimml - Mühlbach",
+   "url": "https://www.outdooractive.com/it/r/23108041",
+   "step": "size",
+   "why": "25.1 km / 1202 m published"
+  },
+  {
+   "id": "801809803",
+   "title": "Neukirchen: Natura Trail Blausee",
+   "url": "https://www.outdooractive.com/it/r/801809803",
+   "step": "size",
+   "why": "0.6 km / 43 m published"
+  },
+  {
+   "id": "23301605",
+   "title": "Bramberg: Pomarium fruit teaching trail",
+   "url": "https://www.outdooractive.com/it/r/23301605",
+   "step": "size",
+   "why": "1.2 km / 103 m published"
+  },
+  {
+   "id": "801809472",
+   "title": "Neukirchen/Bramberg: Light variant “Sonnenweg” of the Hohe Tauern Panorama ...",
+   "url": "https://www.outdooractive.com/it/r/801809472",
+   "step": "line",
+   "why": "only 81% of the guide is within 25 m of the line; only 58% of the line is within 25 m of the guide; the line is 20.95 km against 13.1 km published (60% apart); no OSM path within 50 m of the guide for about 6000 m, first",
+   "km": 13.1,
+   "up": 364,
+   "time": "4:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8082474226804124,
+    "lc": 0.5838675213675214,
+    "km": 20.94644345602059,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "801809910",
+   "title": "Neukirchen: Winter hike to Steineralm",
+   "url": "https://www.outdooractive.com/it/r/801809910",
+   "step": "drawn",
+   "why": "",
+   "km": 3.8,
+   "up": 292,
+   "time": "1:20",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 3.8250322009689954,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "variant"
+   ],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 87,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "13175003",
+   "title": "Neukirchen: Glacier educational trail Obersulzbach Valley",
+   "url": "https://www.outdooractive.com/it/r/13175003",
+   "step": "line",
+   "why": "only 74% of the guide is within 25 m of the line; only 77% of the line is within 25 m of the guide; no OSM path within 50 m of the guide for about 4600 m, first at km 0.61",
+   "km": 5.4,
+   "up": 248,
+   "time": "1:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.74373795761079,
+    "lc": 0.7734204793028322,
+    "km": 4.9632635448925395,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "812192481",
+   "title": "Sentiero di Manggei",
+   "url": "https://www.outdooractive.com/it/r/812192481",
+   "step": "drawn",
+   "why": "",
+   "km": 4.2,
+   "up": 281,
+   "time": "1:40",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9745042492917847,
+    "lc": 0.9595959595959596,
+    "km": 4.379510552870245,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 0,
+   "mainRoad": 0,
+   "shade": 42,
+   "t2": 1140,
+   "t3": 0
+  },
+  {
+   "id": "801809553",
+   "title": "Neukirchen/Bramberg: Salzach footpath",
+   "url": "https://www.outdooractive.com/it/r/801809553",
+   "step": "drawn",
+   "why": "",
+   "km": 13,
+   "up": 57,
+   "time": "3:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.9780334728033473,
+    "lc": 0.9795539033457249,
+    "km": 12.87359539943822,
+    "keep": true
+   },
+   "flags": [
+    "winter path",
+    "variant"
+   ],
+   "lanes": 38,
+   "mainRoad": 0,
+   "shade": 8,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "809915285",
+   "title": "Percorso ad anello del Rossberg",
+   "url": "https://www.outdooractive.com/it/r/809915285",
+   "step": "line",
+   "why": "the line is 14.69 km against 7.6 km published (93% apart)",
+   "km": 7.6,
+   "up": 241,
+   "time": "2:10",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 14.692931414101425,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "6067473",
+   "title": "Neukirchen: valle Trattenbach",
+   "url": "https://www.outdooractive.com/it/r/6067473",
+   "step": "drawn",
+   "why": "",
+   "km": 14,
+   "up": 525,
+   "time": "2:00",
+   "oneWay": true,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 13.921304870499611,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 6,
+   "mainRoad": 0,
+   "shade": 44,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "23089694",
+   "title": "Neukirchen: malghe nella valle di Untersulzbach",
+   "url": "https://www.outdooractive.com/it/r/23089694",
+   "step": "line",
+   "why": "the line is 15.67 km against 14.2 km published (10% apart)",
+   "km": 14.2,
+   "up": 532,
+   "time": "2:30",
+   "oneWay": true,
+   "verdict": {
+    "gc": 0.9983122362869198,
+    "lc": 0.9554355165428764,
+    "km": 15.669455723213128,
+    "keep": false
+   },
+   "kind": "length differs from the published km"
+  },
+  {
+   "id": "809674224",
+   "title": "Neukirchen: Wildlife Educational Trail Winter",
+   "url": "https://www.outdooractive.com/it/r/809674224",
+   "step": "line",
+   "why": "only 91% of the guide is within 25 m of the line; only 62% of the line is within 25 m of the guide; the line is 5.25 km against 2.9 km published (81% apart)",
+   "km": 2.9,
+   "up": 68,
+   "time": "0:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.912,
+    "lc": 0.6244725738396625,
+    "km": 5.249670418722516,
+    "keep": false
+   },
+   "kind": "line and board line differ"
+  },
+  {
+   "id": "803224839",
+   "title": "Bramberg: percorso circolare Dorfer Trattn",
+   "url": "https://www.outdooractive.com/it/r/803224839",
+   "step": "held",
+   "why": "62% on lanes",
+   "km": 6.5,
+   "up": 242,
+   "time": "1:55",
+   "oneWay": false,
+   "verdict": {
+    "gc": 1,
+    "lc": 1,
+    "km": 6.3481128942428615,
+    "keep": true
+   },
+   "flags": [],
+   "lanes": 62,
+   "mainRoad": 40,
+   "shade": 36,
+   "t2": 0,
+   "t3": 0
+  },
+  {
+   "id": "803222764",
+   "title": "Bramberg: percorso ad anello Neureith",
+   "url": "https://www.outdooractive.com/it/r/803222764",
+   "step": "line",
+   "why": "only 84% of the guide is within 25 m of the line; the line is 9.07 km against 5.6 km published (62% apart); no OSM path within 50 m of the guide for about 6400 m, first at km 2.13",
+   "km": 5.6,
+   "up": 255,
+   "time": "1:50",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8383838383838383,
+    "lc": 0.9817739975698664,
+    "km": 9.070343018655807,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "809915252",
+   "title": "Neukirchen: circular hike Kochleitkapelle",
+   "url": "https://www.outdooractive.com/it/r/809915252",
+   "step": "line",
+   "why": "only 82% of the guide is within 25 m of the line; only 83% of the line is within 25 m of the guide; the line is 7.65 km against 4.1 km published (86% apart); no OSM path within 50 m of the guide for about 1000 m, first a",
+   "km": 4.1,
+   "up": 66,
+   "time": "1:05",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8153846153846154,
+    "lc": 0.8277945619335347,
+    "km": 7.645955720830598,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  },
+  {
+   "id": "808491090",
+   "title": "Neukirchen: From the Obersulzbachtal to the Untersulzbachtal",
+   "url": "https://www.outdooractive.com/it/r/808491090",
+   "step": "line",
+   "why": "only 87% of the guide is within 25 m of the line; the line is 7.76 km against 5 km published (55% apart); no OSM path within 50 m of the guide for about 1800 m, first at km 0.38",
+   "km": 5,
+   "up": 47,
+   "time": "1:15",
+   "oneWay": false,
+   "verdict": {
+    "gc": 0.8663366336633663,
+    "lc": 0.9636098981077147,
+    "km": 7.762787039276901,
+    "keep": false
+   },
+   "kind": "no OSM path under the board line"
+  }
+ ]
+}

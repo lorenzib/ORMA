@@ -1638,7 +1638,7 @@ function initHikeMode(map, trail, options){
     }
     if(otherTrailId){
       const open = document.createElement('a');
-      open.href = `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(otherTrailId) : (otherTrailId)))}`;
+      open.href = `${window.DoloPawsRegionalData && window.DoloPawsRegionalData.trailHref ? window.DoloPawsRegionalData.trailHref(otherTrailId) : `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(otherTrailId) : (otherTrailId)))}`}`;
       open.textContent = window.t('hike.openTrail');
       open.style.cssText = 'color:#fff;padding:6px 8px;font-weight:800;';
       actions.appendChild(open);

@@ -343,7 +343,7 @@ describe('the app list cards are compact', () => {
 describe('the app trail page', () => {
   const shell = fs.readFileSync(path.join(root, 'app-shell.css'), 'utf8');
   const tabbar = fs.readFileSync(path.join(root, 'app-tabbar.js'), 'utf8');
-  const trail = fs.readFileSync(path.join(root, 'trail.html'), 'utf8');
+  const trail = require('./test-support/trail-page-source')();
 
   test('Directions and Start the walk are pinned above the tab bar', () => {
     for(const id of ['getDirectionsBtn', 'heroStartHike']) expect(trail).toContain(`id="${id}"`);

@@ -15,6 +15,7 @@ const { applyRoadSeasons } = require('./road-seasons');
 const { applyDogSeasons } = require('./dog-seasons');
 const { applyStartAccessPaths } = require('./start-access-paths');
 const { applyTrailAbout } = require('./trail-about');
+const { applyRoadStretches } = require('./road-stretches');
 const { normaliseRouteRef, applyRouteNumberEvidence } = require('./route-number-evidence');
 // The same slug the static page generator names its files after, from the same
 // function and the same trail list, so trails/<slug>.html and
@@ -25,7 +26,7 @@ const { normaliseRouteRef, applyRouteNumberEvidence } = require('./route-number-
 // the audits and, last, the name overrides as the production loader does, so a
 // dynamic page names a trail the way its static page does; the slugs still come
 // from one list. A test asserts every published slug equals its page filename.
-const { assignSlugs } = require('./trail-adapter');
+const { assignSlugs, buildCanonicalCatalog } = require('./trail-adapter');
 const { loadProductionTrails } = require('./load-production-trails');
 const { loadSlugOverrides, applyTrailNameOverrides, allRetiredSlugs, validateSlugOverrides } = require('./trail-slug-overrides');
 
@@ -108,7 +109,8 @@ function loadTrails() {
   const dogSeasons = JSON.parse(fs.readFileSync(path.join(root, 'data', 'dog-seasons.json'), 'utf8'));
   const access = JSON.parse(fs.readFileSync(path.join(root, 'data', 'start-access-paths.json'), 'utf8'));
   const about = JSON.parse(fs.readFileSync(path.join(root, 'data', 'trail-about.json'), 'utf8'));
-  const withOverrides = applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about);
+  const roadStretches = JSON.parse(fs.readFileSync(path.join(root, 'data', 'road-stretches.json'), 'utf8'));
+  const withOverrides = applyRoadStretches(applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about), roadStretches);
   // Last, as load-production-trails does: the regional and detail files fed the
   // dynamic page and the cards the importer's name ("Itinerario \"Raststeinweg\"")
   // while the static page printed the published one.
@@ -249,6 +251,10 @@ const manifest = {
   // a URL must keep resolving forever.
   trailSlug: {},
   slugToId: {},
+  // Walks in the catalogue with no page of their own (not published: a draft,
+  // a held walk). Every other walk's link is its page, trails/<slug>.html;
+  // these keep trail.html?id=<slug> (regional-trails-loader.js trailHref).
+  noPage: [],
 };
 
 {
@@ -265,6 +271,9 @@ const manifest = {
     // An id is also accepted as a slug, so resolution needs no special case.
     if (!manifest.slugToId[slug]) manifest.slugToId[slug] = trail.id;
   });
+  const published = new Set(buildCanonicalCatalog(canonical, { slugOverrides: overrides }).records
+    .filter(record => record.lifecycle === 'published').map(record => record.id));
+  manifest.noPage = Object.keys(manifest.trailSlug).filter(id => !published.has(id)).sort();
   // A retired slug keeps answering. The loader resolves any key through
   // slugToId, so an address somebody shared or Google indexed before a rename
   // still reaches the trail -- without claiming a slug that is somebody's live
