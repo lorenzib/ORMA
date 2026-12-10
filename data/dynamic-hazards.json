@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-10T05:21:09.712Z",
+  "generatedAt": "2026-12-10T08:25:28.964Z",
   "hazards": [
     {
       "id": "avalanche-aineva:avalanche-3:it-23-ao-06",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-09T23:00:00Z",
       "expiresAt": "2026-12-10T23:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T05:21:09.712Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-blanchard-lago-blu"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T05:21:09.712Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T05:21:09.712Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel"
@@ -120,7 +120,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T05:21:09.712Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -154,7 +154,7 @@
       "effectiveAt": "2026-12-09T16:00:00Z",
       "expiresAt": "2026-12-10T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T05:21:09.712Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -174,12 +174,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -193,7 +193,7 @@
         "Les Vistes loop from Fouillouse",
         "Canal de l’Adroit loop from Colmars"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -207,12 +207,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle"
@@ -220,7 +220,7 @@
       "trailNames": [
         "Col d’Anelle from Saint-Dalmas-le-Selvage"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -234,12 +234,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -287,7 +287,7 @@
         "Sentier de Lornaz loop from Verchaix",
         "Châtillon-sur-Cluses down to Cluses and back"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -301,12 +301,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -342,7 +342,7 @@
         "Lac Long and Lac Rond loop from Laval",
         "Lac Lavoir from the Granges de la Vallée Étroite"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -356,12 +356,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -381,7 +381,7 @@
         "Molière plateau loop above Autrans",
         "Fort du Murier loop above Gières"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -395,12 +395,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/0e963d67-ebd1-4782-b4f1-1e723ebb7fb9",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.780028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/c92f023a-0e64-4e7f-8638-f499932a6f83",
+      "identifier": "2.49.0.0.250.0.FR.20261210060021.350028",
       "effectiveAt": "2026-12-09T15:00:00+00:00",
-      "expiresAt": "2026-12-10T23:00:00+00:00",
+      "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -502,7 +502,7 @@
         "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
         "Lac des Cerces and the three lakes from Plan Lachat"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -516,12 +516,12 @@
       "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/77b04534-90c4-49a2-bc61-2cb0596c2289",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.197025",
-      "effectiveAt": "2026-12-09T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/d5b07cce-2cf2-422a-ad71-0142c830066d",
+      "identifier": "2.49.0.0.250.0.FR.20261210060019.078025",
+      "effectiveAt": "2026-12-10T05:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -569,7 +569,7 @@
         "Sentier de Lornaz loop from Verchaix",
         "Châtillon-sur-Cluses down to Cluses and back"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     },
@@ -583,12 +583,12 @@
       "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/77b04534-90c4-49a2-bc61-2cb0596c2289",
-      "identifier": "2.49.0.0.250.0.FR.20261209160135.197025",
-      "effectiveAt": "2026-12-09T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/d5b07cce-2cf2-422a-ad71-0142c830066d",
+      "identifier": "2.49.0.0.250.0.FR.20261210060019.078025",
+      "effectiveAt": "2026-12-10T05:00:00+00:00",
       "expiresAt": "2026-12-10T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T02:26:59.688Z",
+      "lastSeenAt": "2026-12-10T08:25:28.964Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -690,7 +690,7 @@
         "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
         "Lac des Cerces and the three lakes from Plan Lachat"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-10T05:21:09.712Z"
     }
