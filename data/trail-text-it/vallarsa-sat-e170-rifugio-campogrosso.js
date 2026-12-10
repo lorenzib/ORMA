@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Passo Pian delle Fugazze": "Il parcheggio del Passo Pian delle Fugazze",
-  "ORMA illustration of Rifugio Campogrosso from Passo Pian delle Fugazze: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Rifugio Campogrosso da Passo Pian delle Fugazze: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Rifugio Campogrosso from Passo Pian delle Fugazze: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Campogrosso da Passo Pian delle Fugazze: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Passo Pian delle Fugazze (about 1,171 m), where SAT path 170 begins.": "Parti dal parcheggio del Passo Pian delle Fugazze (circa 1.171 m), dove inizia il sentiero SAT 170.",
   "Follow the red and white signs for SAT path 170 towards Rifugio Campogrosso. On the way the path passes Malga Morbi after about 0.4 km and Selletta Nordovest (1,611 m) after about 2.0 km. It reaches Rifugio Campogrosso (about 1,446 m) after 4.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 170 in direzione del Rifugio Campogrosso. Lungo il percorso il sentiero passa per la Malga Morbi dopo circa 0,4 km e per la Selletta Nordovest (1.611 m) dopo circa 2,0 km. Arriva al Rifugio Campogrosso (circa 1.446 m) dopo 4,8 km. Torna per la stessa via.",
   "SAT 170 signs from Passo Pian delle Fugazze; past Malga Morbi; past Selletta Nordovest; on to Rifugio Campogrosso; back the same way.": "Segnavia SAT 170 dal Passo Pian delle Fugazze; oltre la Malga Morbi; oltre la Selletta Nordovest; fino al Rifugio Campogrosso; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

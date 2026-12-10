@@ -1966,7 +1966,21 @@
         "highPoint": 2248
       }
     },
-    "comano-terme-sat-o333-passo-del-gotro": {},
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "highPoint": 1857,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1857
+      }
+    },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "highPoint": 982,
       "snow": {
@@ -3503,7 +3517,20 @@
         "highPoint": 1600
       }
     },
-    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {},
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "highPoint": 1659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1659
+      }
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "highPoint": 1206,
       "snow": {
@@ -5385,7 +5412,20 @@
         "highPoint": 1586
       }
     },
-    "ledro-sat-o435-bocca-di-saval": {},
+    "ledro-sat-o435-bocca-di-saval": {
+      "highPoint": 1790,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1790
+      }
+    },
     "ledro-sat-o452b-baita-vesi": {
       "highPoint": 1511,
       "snow": {
@@ -6414,6 +6454,24 @@
         }
       }
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "highPoint": 2025,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Treasure hunt Ochsengarten Sattele Runde (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/804275822",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "highPoint": 2265,
       "recommended": {
@@ -6445,6 +6503,23 @@
           "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/23693614",
           "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "highPoint": 2209,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/19894752",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -10851,8 +10926,32 @@
         "highPoint": 1008
       }
     },
-    "sella-giudicarie-sat-o223b-ponte-pianone": {},
-    "sella-giudicarie-sat-o262b-malga-maggiasone": {},
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "highPoint": 1390,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1390
+      }
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "highPoint": 1730,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1730
+      }
+    },
     "sella-giudicarie-sat-o264a-ponte-pianone": {
       "highPoint": 1847,
       "snow": {
@@ -11033,7 +11132,18 @@
         "highPoint": 654
       }
     },
-    "storo-sat-o443-fienili-di-spessa": {},
+    "storo-sat-o443-fienili-di-spessa": {
+      "highPoint": 1298,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1298
+      }
+    },
     "surselva-brigels-la-cuorta": {
       "highPoint": 1275,
       "snow": {
@@ -11259,7 +11369,18 @@
         "highPoint": 1586
       }
     },
-    "terragnolo-sat-e148-passo-lucco": {},
+    "terragnolo-sat-e148-passo-lucco": {
+      "highPoint": 1399,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1399
+      }
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -11311,7 +11432,18 @@
         "highPoint": 1826
       }
     },
-    "trambileno-sat-e119-pian-del-cheserle": {},
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "highPoint": 1390,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1390
+      }
+    },
     "traversella-le-miniere": {
       "highPoint": 1154,
       "recommended": {
@@ -13086,7 +13218,18 @@
         "highPoint": 1420
       }
     },
-    "vallarsa-sat-e151-rifugio-campogrosso": {},
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "highPoint": 1457,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1457
+      }
+    },
     "vallarsa-sat-e170-rifugio-campogrosso": {
       "highPoint": 1603,
       "snow": {

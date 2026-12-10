@@ -10,11 +10,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Lenzumo": "Il parcheggio di Lenzumo",
-  "ORMA illustration of Bocca di Trat from Lenzumo: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Bocca di Trat da Lenzumo: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Bocca di Trat from Lenzumo: its line and its climb, drawn by ORMA": "Mappa del percorso Bocca di Trat da Lenzumo: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Lenzumo (about 788 m), where SAT path 403 begins.": "Parti dal parcheggio di Lenzumo (circa 788 m), dove inizia il sentiero SAT 403.",
   "Follow the red and white signs for SAT path 403 towards Bocca di Trat. On the way the path passes Val da Vai after about 1.9 km and Malga Trat after about 3.9 km. It reaches Bocca di Trat (about 1,573 m) after 4.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 403 in direzione della Bocca di Trat. Lungo il percorso il sentiero passa per la Val da Vai dopo circa 1,9 km e per la Malga Trat dopo circa 3,9 km. Arriva alla Bocca di Trat (circa 1.573 m) dopo 4,4 km. Torna per la stessa via.",
   "SAT 403 signs from Lenzumo; past Val da Vai; past Malga Trat; on to Bocca di Trat; back the same way.": "Segnavia SAT 403 da Lenzumo; oltre la Val da Vai; oltre la Malga Trat; fino alla Bocca di Trat; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

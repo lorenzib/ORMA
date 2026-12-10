@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-zwoelferkoepfl-issbruecke",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 520,
+    "highestPointM": 2209,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 47.2243,
+    "lng": 10.978925,
+    "label": "The Issbrücke car park and bus stop on the Kühtai road"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole path is a steep mountain path (T2): sure-footedness needed, keep your dog close, above all on the way down.",
+    "The summit is exposed and the weather turns fast up here: check the forecast and turn back in good time.",
+    "Cattle or sheep may graze round the Issalm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Issbrücke up the steep path to the Zwölferköpfl": "Dall’Issbrücke per il sentiero ripido allo Zwölferköpfl",
+    "The Issbrücke car park and bus stop on the Kühtai road": "Il parcheggio e la fermata dell’autobus Issbrücke sulla strada del Kühtai",
+    "The whole path is a steep mountain path (T2): sure-footedness needed, keep your dog close, above all on the way down.": "Tutto il percorso è un ripido sentiero di montagna (T2): serve passo sicuro, tieni il cane vicino, soprattutto in discesa.",
+    "The summit is exposed and the weather turns fast up here: check the forecast and turn back in good time.": "La cima è esposta e quassù il tempo cambia in fretta: controlla le previsioni e torna indietro per tempo.",
+    "Cattle or sheep may graze round the Issalm in summer: keep your dog on a short lead and give the herd room.": "D’estate mucche o pecore possono pascolare intorno alla Issalm: tieni il cane al guinzaglio corto e lascia spazio al gregge."
+  }
+}

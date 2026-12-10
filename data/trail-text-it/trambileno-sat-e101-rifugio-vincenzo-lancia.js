@@ -10,11 +10,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Giazzera": "Il parcheggio di Giazzera",
-  "ORMA illustration of Rifugio Vincenzo Lancia from Giazzera: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Rifugio Vincenzo Lancia da Giazzera: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Rifugio Vincenzo Lancia from Giazzera: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Vincenzo Lancia da Giazzera: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Giazzera (about 1,085 m), where SAT path 101 begins.": "Parti dal parcheggio di Giazzera (circa 1.085 m), dove inizia il sentiero SAT 101.",
   "Follow the red and white signs for SAT path 101 towards Rifugio Vincenzo Lancia. On the way the path passes Keserle (1,360 m) after about 2.8 km, Sette Albi after about 4.7 km and Pozza Rionda (1,653 m) after about 5.3 km. It reaches Rifugio Vincenzo Lancia (about 1,799 m) after 6.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 101 in direzione del Rifugio Vincenzo Lancia. Lungo il percorso il sentiero passa per Keserle (1.360 m) dopo circa 2,8 km, per Sette Albi dopo circa 4,7 km e per la Pozza Rionda (1.653 m) dopo circa 5,3 km. Arriva al Rifugio Vincenzo Lancia (circa 1.799 m) dopo 6,3 km. Torna per la stessa via.",
   "SAT 101 signs from Giazzera; past Keserle; past Sette Albi; past Pozza Rionda; on to Rifugio Vincenzo Lancia; back the same way.": "Segnavia SAT 101 da Giazzera; oltre Keserle; oltre Sette Albi; oltre la Pozza Rionda; fino al Rifugio Vincenzo Lancia; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

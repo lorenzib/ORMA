@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Tenno - Revedù": "Il parcheggio di Tenno - Revedù",
-  "ORMA illustration of Bosco Monte San Pietro from Tenno - Revedù: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Bosco Monte San Pietro da Tenno - Revedù: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Bosco Monte San Pietro from Tenno - Revedù: its line and its climb, drawn by ORMA": "Mappa del percorso Bosco Monte San Pietro da Tenno - Revedù: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Tenno - Revedù (about 471 m), where SAT path 480 begins.": "Parti dal parcheggio di Tenno - Revedù (circa 471 m), dove inizia il sentiero SAT 480.",
   "Follow the red and white signs for SAT path 480 towards Bosco Monte San Pietro. On the way the path passes Vandrino (470 m) after about 0.7 km, Lanzola (520 m) after about 1.2 km and Pozze (650 m) after about 1.9 km. It reaches Bosco Monte San Pietro (about 1,010 m) after 4.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 480 in direzione Bosco Monte San Pietro. Lungo il percorso il sentiero passa per Vandrino (470 m) dopo circa 0,7 km, per Lanzola (520 m) dopo circa 1,2 km e per le Pozze (650 m) dopo circa 1,9 km. Arriva a Bosco Monte San Pietro (circa 1.010 m) dopo 4,0 km. Torna per la stessa via.",
   "SAT 480 signs from Tenno - Revedù; past Vandrino; past Lanzola; past Pozze; on to Bosco Monte San Pietro; back the same way.": "Segnavia SAT 480 da Tenno - Revedù; oltre Vandrino; oltre Lanzola; oltre le Pozze; fino a Bosco Monte San Pietro; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

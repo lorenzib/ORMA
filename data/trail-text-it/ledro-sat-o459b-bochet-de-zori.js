@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Lenzumo": "Il parcheggio di Lenzumo",
-  "ORMA illustration of Bochet de Zori from Lenzumo: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Bochet de Zori da Lenzumo: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Bochet de Zori from Lenzumo: its line and its climb, drawn by ORMA": "Mappa del percorso Bochet de Zori da Lenzumo: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Lenzumo (about 796 m), where SAT path 459B begins.": "Parti dal parcheggio di Lenzumo (circa 796 m), dove inizia il sentiero SAT 459B.",
   "Follow the red and white signs for SAT path 459B towards Bochet de Zori. On the way the path passes Grotte de Pigole after about 0.8 km. It reaches Bochet de Zori (about 1,171 m) after 2.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 459B in direzione Bochet de Zori. Lungo il percorso il sentiero passa per Grotte de Pigole dopo circa 0,8 km. Arriva a Bochet de Zori (circa 1.171 m) dopo 2,0 km. Torna per la stessa via.",
   "SAT 459B signs from Lenzumo; past Grotte de Pigole; on to Bochet de Zori; back the same way.": "Segnavia SAT 459B da Lenzumo; oltre Grotte de Pigole; fino a Bochet de Zori; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

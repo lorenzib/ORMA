@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Cà d'Austria, where SAT path 122B begins": "Cà d'Austria, dove inizia il sentiero SAT 122B",
-  "ORMA illustration of Sella della Trappola from Cà d'Austria: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Sella della Trappola da Cà d'Austria: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Sella della Trappola from Cà d'Austria: its line and its climb, drawn by ORMA": "Mappa del percorso Sella della Trappola da Cà d'Austria: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Cà d'Austria (about 761 m), where SAT path 122B begins by the road; park with care where parking is allowed.": "Parti da Cà d'Austria (circa 761 m), dove il sentiero SAT 122B inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 122B towards Sella della Trappola. It reaches Sella della Trappola (about 1,415 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 122B in direzione della Sella della Trappola. Arriva alla Sella della Trappola (circa 1.415 m) dopo 2,7 km. Torna per la stessa via.",
   "SAT 122B signs from Cà d'Austria; on to Sella della Trappola; back the same way.": "Segnavia SAT 122B da Cà d'Austria; fino alla Sella della Trappola; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

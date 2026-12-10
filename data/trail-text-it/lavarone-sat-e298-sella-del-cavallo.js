@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Masetti, where SAT path 298 begins": "Masetti, dove inizia il sentiero SAT 298",
-  "ORMA illustration of Sella del Cavallo from Masetti: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Sella del Cavallo da Masetti: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Sella del Cavallo from Masetti: its line and its climb, drawn by ORMA": "Mappa del percorso Sella del Cavallo da Masetti: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Masetti (about 1,154 m), where SAT path 298 begins by the road; park with care where parking is allowed.": "Parti da Masetti (circa 1.154 m), dove il sentiero SAT 298 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 298 towards Sella del Cavallo. It reaches Sella del Cavallo (about 822 m) after 1.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 298 in direzione della Sella del Cavallo. Arriva alla Sella del Cavallo (circa 822 m) dopo 1,5 km. Torna per la stessa via.",
   "SAT 298 signs from Masetti; on to Sella del Cavallo; back the same way.": "Segnavia SAT 298 da Masetti; fino alla Sella del Cavallo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

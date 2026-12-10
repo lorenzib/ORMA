@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Valmorbia, where SAT path 122A begins": "Valmorbia, dove inizia il sentiero SAT 122A",
-  "ORMA illustration of Sella della Trappola from Valmorbia: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Sella della Trappola da Valmorbia: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Sella della Trappola from Valmorbia: its line and its climb, drawn by ORMA": "Mappa del percorso Sella della Trappola da Valmorbia: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Valmorbia (about 652 m), where SAT path 122A begins by the road; park with care where parking is allowed.": "Parti da Valmorbia (circa 652 m), dove il sentiero SAT 122A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 122A towards Sella della Trappola. On the way the path passes Calchera after about 0.9 km and Malga Trappola after about 2.5 km. It reaches Sella della Trappola (about 1,415 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 122A in direzione della Sella della Trappola. Lungo il percorso il sentiero passa per Calchera dopo circa 0,9 km e per la Malga Trappola dopo circa 2,5 km. Arriva alla Sella della Trappola (circa 1.415 m) dopo 2,9 km. Torna per la stessa via.",
   "SAT 122A signs from Valmorbia; past Calchera; past Malga Trappola; on to Sella della Trappola; back the same way.": "Segnavia SAT 122A da Valmorbia; oltre Calchera; oltre la Malga Trappola; fino alla Sella della Trappola; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

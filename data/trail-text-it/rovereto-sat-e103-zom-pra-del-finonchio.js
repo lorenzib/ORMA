@@ -11,11 +11,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Moietto": "Il parcheggio di Moietto",
-  "ORMA illustration of Zom - Prà del Finonchio from Moietto: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Zom - Prà del Finonchio da Moietto: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Zom - Prà del Finonchio from Moietto: its line and its climb, drawn by ORMA": "Mappa del percorso Zom - Prà del Finonchio da Moietto: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Moietto (about 905 m), where SAT path 103 begins.": "Parti dal parcheggio di Moietto (circa 905 m), dove inizia il sentiero SAT 103.",
   "Follow the red and white signs for SAT path 103 towards Zom - Prà del Finonchio. On the way the path passes Malga Finonchio (1,351 m) after about 2.0 km. It reaches Zom - Prà del Finonchio (about 1,570 m) after 3.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 103 in direzione Zom - Prà del Finonchio. Lungo il percorso il sentiero passa per la Malga Finonchio (1.351 m) dopo circa 2,0 km. Arriva a Zom - Prà del Finonchio (circa 1.570 m) dopo 3,9 km. Torna per la stessa via.",
   "SAT 103 signs from Moietto; past Malga Finonchio; on to Zom - Prà del Finonchio; back the same way.": "Segnavia SAT 103 da Moietto; oltre la Malga Finonchio; fino a Zom - Prà del Finonchio; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

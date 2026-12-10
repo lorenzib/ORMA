@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows may graze around Malga Zures in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Zures: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
   "Woodland path": "Sentiero nel bosco",
   "Malga Zures, where SAT path 601B begins": "La Malga Zures, dove inizia il sentiero SAT 601B",
-  "ORMA illustration of Ex Cimitero di Guerra from Malga Zures: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Ex Cimitero di Guerra da Malga Zures: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Ex Cimitero di Guerra from Malga Zures: its line and its climb, drawn by ORMA": "Mappa del percorso Ex Cimitero di Guerra da Malga Zures: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Malga Zures (about 688 m), where SAT path 601B begins by the road; park with care where parking is allowed.": "Parti dalla Malga Zures (circa 688 m), dove il sentiero SAT 601B inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 601B towards Ex Cimitero di Guerra. On the way the path passes Caverna Rossi after about 1.6 km. It reaches Ex Cimitero di Guerra (about 822 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 601B in direzione dell'Ex Cimitero di Guerra. Lungo il percorso il sentiero passa per Caverna Rossi dopo circa 1,6 km. Arriva all'Ex Cimitero di Guerra (circa 822 m) dopo 2,7 km. Torna per la stessa via.",
   "SAT 601B signs from Malga Zures; past Caverna Rossi; on to Ex Cimitero di Guerra; back the same way.": "Segnavia SAT 601B dalla Malga Zures; oltre Caverna Rossi; fino all'Ex Cimitero di Guerra; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

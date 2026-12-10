@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Malga Coel": "Il parcheggio della Malga Coel",
-  "ORMA illustration of Ponte Pianone from Malga Coel: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Ponte Pianone da Malga Coel: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Ponte Pianone from Malga Coel: its line and its climb, drawn by ORMA": "Mappa del percorso Ponte Pianone da Malga Coel: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Malga Coel (about 1,240 m), where SAT path 264A begins.": "Parti dal parcheggio della Malga Coel (circa 1.240 m), dove inizia il sentiero SAT 264A.",
   "Follow the red and white signs for SAT path 264A towards Ponte Pianone. It reaches Ponte Pianone (about 1,829 m) after 1.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 264A in direzione del Ponte Pianone. Arriva al Ponte Pianone (circa 1.829 m) dopo 1,5 km. Torna per la stessa via.",
   "SAT 264A signs from Malga Coel; on to Ponte Pianone; back the same way.": "Segnavia SAT 264A dalla Malga Coel; fino al Ponte Pianone; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

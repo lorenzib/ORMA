@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Parcheggio Rifugio San Pietro at Sella Monte Calino": "Parcheggio Rifugio San Pietro alla Sella Monte Calino",
-  "ORMA illustration of Malga di Tenno from Sella Monte Calino: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Malga di Tenno da Sella Monte Calino: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Malga di Tenno from Sella Monte Calino: its line and its climb, drawn by ORMA": "Mappa del percorso Malga di Tenno da Sella Monte Calino: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Sella Monte Calino (about 967 m), where SAT path 412 begins.": "Parti dal parcheggio della Sella Monte Calino (circa 967 m), dove inizia il sentiero SAT 412.",
   "Follow the red and white signs for SAT path 412 towards Malga di Tenno. On the way the path passes Sella di Castiol (1,346 m) after about 1.3 km. It reaches Malga di Tenno (about 1,554 m) after 3.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 412 in direzione della Malga di Tenno. Lungo il percorso il sentiero passa per la Sella di Castiol (1.346 m) dopo circa 1,3 km. Arriva alla Malga di Tenno (circa 1.554 m) dopo 3,0 km. Torna per la stessa via.",
   "SAT 412 signs from Sella Monte Calino; past Sella di Castiol; on to Malga di Tenno; back the same way.": "Segnavia SAT 412 dalla Sella Monte Calino; oltre la Sella di Castiol; fino alla Malga di Tenno; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

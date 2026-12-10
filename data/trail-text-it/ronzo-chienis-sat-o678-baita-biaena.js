@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Parcheggio Antica Gardumo at Chienis": "Parcheggio Antica Gardumo a Chienis",
-  "ORMA illustration of Baita Biaena from Chienis: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Baita Biaena da Chienis: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Baita Biaena from Chienis: its line and its climb, drawn by ORMA": "Mappa del percorso Baita Biaena da Chienis: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Chienis (about 954 m), where SAT path 678 begins.": "Parti dal parcheggio di Chienis (circa 954 m), dove inizia il sentiero SAT 678.",
   "Follow the red and white signs for SAT path 678 towards Baita Biaena. It reaches Baita Biaena (about 1,548 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 678 in direzione della Baita Biaena. Arriva alla Baita Biaena (circa 1.548 m) dopo 3,5 km. Torna per la stessa via.",
   "SAT 678 signs from Chienis; on to Baita Biaena; back the same way.": "Segnavia SAT 678 da Chienis; fino alla Baita Biaena; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

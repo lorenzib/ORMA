@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Garniga Vecchia": "Il parcheggio di Garniga Vecchia",
-  "ORMA illustration of Sella del Monte Parolet from Garniga Vecchia: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Sella del Monte Parolet da Garniga Vecchia: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Sella del Monte Parolet from Garniga Vecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Sella del Monte Parolet da Garniga Vecchia: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Garniga Vecchia (about 944 m), where SAT path 692 begins.": "Parti dal parcheggio di Garniga Vecchia (circa 944 m), dove inizia il sentiero SAT 692.",
   "Follow the red and white signs for SAT path 692 towards Sella del Monte Parolet. It reaches Sella del Monte Parolet (about 1,548 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 692 in direzione della Sella del Monte Parolet. Arriva alla Sella del Monte Parolet (circa 1.548 m) dopo 3,2 km. Torna per la stessa via.",
   "SAT 692 signs from Garniga Vecchia; on to Sella del Monte Parolet; back the same way.": "Segnavia SAT 692 da Garniga Vecchia; fino alla Sella del Monte Parolet; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

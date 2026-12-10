@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "Ponte Regà, where SAT path 443 begins": "Il Ponte Regà, dove inizia il sentiero SAT 443",
-  "ORMA illustration of Fienili di Spessa from Ponte Regà: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Fienili di Spessa da Ponte Regà: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Fienili di Spessa from Ponte Regà: its line and its climb, drawn by ORMA": "Mappa del percorso Fienili di Spessa da Ponte Regà: il tracciato e la salita, disegnati da ORMA",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Ponte Regà (about 609 m), where SAT path 443 begins by the road; park with care where parking is allowed.": "Parti dal Ponte Regà (circa 609 m), dove il sentiero SAT 443 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 443 towards Fienili di Spessa. On the way the path passes Fastaggio di sotto after about 1.8 km. It reaches Fienili di Spessa (about 1,308 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 443 in direzione dei Fienili di Spessa. Lungo il percorso il sentiero passa per Fastaggio di sotto dopo circa 1,8 km. Arriva ai Fienili di Spessa (circa 1.308 m) dopo 3,5 km. Torna per la stessa via.",
   "SAT 443 signs from Ponte Regà; past Fastaggio di sotto; on to Fienili di Spessa; back the same way.": "Segnavia SAT 443 dal Ponte Regà; oltre Fastaggio di sotto; fino ai Fienili di Spessa; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

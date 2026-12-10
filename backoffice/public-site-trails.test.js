@@ -673,8 +673,15 @@ describe('the existing-site verification boundary',()=>{
     // (the year-round Pian de le Femene loop, the Monte Pezza loop above
     // Valmorel, and the Sentiero delle Creste on the Nevegal to the Col
     // Visentin).
-    expect(catalogue).toHaveLength(874);
-    expect(currentSiteTrails(catalogue)).toHaveLength(872);
+    // Then 876 and 874 with two summer mountain walks off the Kühtai road
+    // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
+    // by Marlstein and the Feldringalm).
+    // Then 908 and 906 with 32 walks from the SAT path register in Trentino
+    // (Vallagarina, Pasubio, Garda Trentino, Ledro, Giudicarie, Vigolana),
+    // drawn from the OSM waymarked line with figures measured by ORMA (OSM
+    // east lane).
+    expect(catalogue).toHaveLength(908);
+    expect(currentSiteTrails(catalogue)).toHaveLength(906);
   });
 
   test('requires the artwork the public trail page needs',()=>{

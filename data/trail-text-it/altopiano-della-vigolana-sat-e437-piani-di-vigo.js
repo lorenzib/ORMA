@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Vigolo Vattaro - Sabbionare": "Il parcheggio di Vigolo Vattaro - Sabbionare",
-  "ORMA illustration of Piani di Vigo from Vigolo Vattaro - Sabbionare: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Piani di Vigo da Vigolo Vattaro - Sabbionare: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Piani di Vigo from Vigolo Vattaro - Sabbionare: its line and its climb, drawn by ORMA": "Mappa del percorso Piani di Vigo da Vigolo Vattaro - Sabbionare: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Vigolo Vattaro - Sabbionare (about 803 m), where SAT path 437 begins.": "Parti dal parcheggio di Vigolo Vattaro - Sabbionare (circa 803 m), dove inizia il sentiero SAT 437.",
   "Follow the red and white signs for SAT path 437 towards Piani di Vigo. On the way the path passes Baito del Gusto after about 2.2 km. It reaches Piani di Vigo (about 1,196 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 437 in direzione dei Piani di Vigo. Lungo il percorso il sentiero passa per il Baito del Gusto dopo circa 2,2 km. Arriva ai Piani di Vigo (circa 1.196 m) dopo 3,2 km. Torna per la stessa via.",
   "SAT 437 signs from Vigolo Vattaro - Sabbionare; past Baito del Gusto; on to Piani di Vigo; back the same way.": "Segnavia SAT 437 da Vigolo Vattaro - Sabbionare; oltre il Baito del Gusto; fino ai Piani di Vigo; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

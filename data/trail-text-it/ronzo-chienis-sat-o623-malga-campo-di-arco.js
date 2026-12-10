@@ -10,10 +10,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Passo Bordala": "Il parcheggio del Passo Bordala",
-  "ORMA illustration of Malga Campo di Arco from Passo Bordala: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Malga Campo di Arco da Passo Bordala: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Malga Campo di Arco from Passo Bordala: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Campo di Arco da Passo Bordala: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Passo Bordala (about 1,267 m), where SAT path 623 begins.": "Parti dal parcheggio del Passo Bordala (circa 1.267 m), dove inizia il sentiero SAT 623.",
   "Follow the red and white signs for SAT path 623 towards Malga Campo di Arco. On the way the path passes Spiaz dal Fen (1,340 m) after about 1.6 km and La Bassa Madonnina (1,684 m) after about 3.1 km. It reaches Malga Campo di Arco (about 1,377 m) after 5.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 623 in direzione della Malga Campo di Arco. Lungo il percorso il sentiero passa per Spiaz dal Fen (1.340 m) dopo circa 1,6 km e per La Bassa Madonnina (1.684 m) dopo circa 3,1 km. Arriva alla Malga Campo di Arco (circa 1.377 m) dopo 5,1 km. Torna per la stessa via.",
   "SAT 623 signs from Passo Bordala; past Spiaz dal Fen; past La Bassa Madonnina; on to Malga Campo di Arco; back the same way.": "Segnavia SAT 623 dal Passo Bordala; oltre Spiaz dal Fen; oltre La Bassa Madonnina; fino alla Malga Campo di Arco; ritorno per la stessa via.",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

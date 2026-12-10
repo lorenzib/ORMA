@@ -1422,6 +1422,7 @@
 <a href="trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">From Ostbach through the Muggenmoos to the Wildmoosalm</a>
 <a href="trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">From Seefeld past the Wildsee to the Hochleithenkopf</a>
 <a href="trails/kleblealm-soelden.html" style="display:block;color:inherit;">From Sölden up the old alpine path to the Kleblealm</a>
+<a href="trails/zwoelferkoepfl-issbruecke.html" style="display:block;color:inherit;">From the Issbrücke up the steep path to the Zwölferköpfl</a>
 <a href="trails/rundwanderung-wildmoos-lottenseehuette.html" style="display:block;color:inherit;">From the Möserer See over the Wildmoos to the Lottenseehütte</a>
 <a href="trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Gail river walk, Maria Luggau</a>
 <a href="trails/genoesns-bruendl-loop-weissensee.html" style="display:block;color:inherit;">Genösn’s Bründl loop, Weissensee</a>
@@ -1452,6 +1453,7 @@
 <a href="trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
 <a href="trails/kultour-burgenweg-alpbachtal.html" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
 <a href="trails/w30-winterwanderung-friedensweg.html" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
+<a href="trails/sattele-runde-ochsengarten.html" style="display:block;color:inherit;">The Sattele round above Ochsengarten, by Marlstein and the Feldringalm</a>
 <a href="trails/tschiernock-hoehenrundweg-sommereggerhuette.html" style="display:block;color:inherit;">The Tschiernock high round from the Sommereggerhütte</a>
 <a href="trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">The Vogelgrand from Passo Stalle</a>
 <a href="trails/archaeologie-pfad-warmbad.html" style="display:block;color:inherit;">The Warmbad archaeology trail over the Tscheltschnigkogel</a>
@@ -1841,7 +1843,7 @@
     // the trail page itself, at the moment it's actually wanted.
     const PER_PAGE = 15;
     const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland', 'germany'];
-    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria'];
+    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines'];
     // A trail's country comes from its region's row in regions-config.js.
     const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland', DE:'germany' };
     function trailCountry(trail){
@@ -2284,6 +2286,7 @@
       { value: 'piedmont', label: bt('browse.geo.piedmont', 'Piedmont'), country:'italy', match: t => t.region === 'piedmont' },
       { value: 'veneto', label: bt('browse.geo.veneto', 'Veneto'), country:'italy', match: t => t.region === 'veneto' },
       { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
+      { value: 'apennines', label: bt('browse.geo.apennines', 'Apennines'), country:'italy', match: t => t.region === 'apennines' },
       { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
       { value: 'bavaria', label: bt('browse.geo.bavaria', 'Bavarian Alps'), country:'germany', match: t => t.region === 'bavaria' },

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Pozzacchio": "Il parcheggio di Pozzacchio",
-  "ORMA illustration of Pian del Cheserle from Pozzacchio: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Pian del Cheserle da Pozzacchio: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Pian del Cheserle from Pozzacchio: its line and its climb, drawn by ORMA": "Mappa del percorso Pian del Cheserle da Pozzacchio: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Pozzacchio (about 779 m), where SAT path 119 begins.": "Parti dal parcheggio di Pozzacchio (circa 779 m), dove inizia il sentiero SAT 119.",
   "Follow the red and white signs for SAT path 119 towards Pian del Cheserle. It reaches Pian del Cheserle (about 1,371 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 119 in direzione del Pian del Cheserle. Arriva al Pian del Cheserle (circa 1.371 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 119 signs from Pozzacchio; on to Pian del Cheserle; back the same way.": "Segnavia SAT 119 da Pozzacchio; fino al Pian del Cheserle; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

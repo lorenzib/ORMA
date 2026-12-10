@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Malga d'Arnò": "Il parcheggio della Malga d'Arnò",
-  "ORMA illustration of Malga Maggiasone from Malga d'Arnò: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA di Malga Maggiasone da Malga d'Arnò: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
+  "Route map of Malga Maggiasone from Malga d'Arnò: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Maggiasone da Malga d'Arnò: il tracciato e la salita, disegnati da ORMA",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Malga d'Arnò (about 1,574 m), where SAT path 262B begins.": "Parti dal parcheggio della Malga d'Arnò (circa 1.574 m), dove inizia il sentiero SAT 262B.",
   "Follow the red and white signs for SAT path 262B towards Malga Maggiasone. It reaches Malga Maggiasone (about 1,722 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 262B in direzione della Malga Maggiasone. Arriva alla Malga Maggiasone (circa 1.722 m) dopo 2,5 km. Torna per la stessa via.",
   "SAT 262B signs from Malga d'Arnò; on to Malga Maggiasone; back the same way.": "Segnavia SAT 262B dalla Malga d'Arnò; fino alla Malga Maggiasone; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });
