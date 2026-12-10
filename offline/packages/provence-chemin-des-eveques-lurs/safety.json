@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chemin-des-eveques-lurs",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 278,
+    "highestPointM": 597,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 43.966515,
+    "lng": 5.887342,
+    "label": "The visitors’ car park opposite the cemetery (Lurs), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The descent through the oaks between the park’s points 2 and 3 has a short rocky step and is hard on the ankles: take it slowly with your dog.",
+    "There is nowhere to get water on the way, as the park warns: carry enough for you and your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chemin des Évêques and Roman bridge loop from Lurs": "Anello del Chemin des Évêques e del ponte romano da Lurs",
+    "The visitors’ car park opposite the cemetery (Lurs), the published start": "Il parcheggio visitatori di fronte al cimitero (Lurs), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The descent through the oaks between the park’s points 2 and 3 has a short rocky step and is hard on the ankles: take it slowly with your dog.": "La discesa tra le querce tra i punti 2 e 3 del parco ha un breve gradino roccioso ed è dura per le caviglie: affrontala con calma insieme al cane.",
+    "There is nowhere to get water on the way, as the park warns: carry enough for you and your dog.": "Lungo il percorso non c’è modo di trovare acqua, come avverte il parco: portane abbastanza per te e per il cane."
+  }
+}

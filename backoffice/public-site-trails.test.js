@@ -679,8 +679,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 896 and 894 with the first walks of the new Provence & Côte
     // d’Azur region, from the regional nature parks of the Verdon,
     // Mont-Ventoux, Sainte-Baume and Préalpes d’Azur.
-    expect(catalogue).toHaveLength(896);
-    expect(currentSiteTrails(catalogue)).toHaveLength(894);
+    // Then 922 and 920 with more walks in Provence & Côte d’Azur: the
+    // Luberon and Alpilles regional parks and the Département du Var’s
+    // walks in the Var hills.
+    expect(catalogue).toHaveLength(922);
+    expect(currentSiteTrails(catalogue)).toHaveLength(920);
   });
 
   test('requires the artwork the public trail page needs',()=>{

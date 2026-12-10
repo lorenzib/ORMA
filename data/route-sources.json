@@ -6977,6 +6977,214 @@
       "quote": "Départ : Au village cours Alexandre Gariel · Boucle · Distance : 14,3 km · Dénivelé positif : 166 m · Durée : 3 h 30 · Difficulté : Moyen",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-dalle-a-empreintes-viens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/131963",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "VIENS - Dalle à empreintes",
+      "quote": "Départ : Délaissé du col de ''La Colle'' entre Caseneuve et Gignac, Viens · Boucle · Distance : 4,5 km · Dénivelé positif : 122 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134547",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste",
+      "quote": "Départ : Parking en contrebas de la mairie, Cabrières-d’Avignon · Boucle · Distance : 6,1 km · Dénivelé positif : 200 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-balade-de-l-observatoire": {
+      "url": "https://www.cheminsdesparcs.fr/trek/34096",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire",
+      "quote": "Départ : parking Bardouin, au sud de la mairie, Saint-Michel l'Observatoire · Boucle · Distance : 11,4 km · Dénivelé positif : 291 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-valmouriane-saint-remy": {
+      "url": "https://www.cheminsdesparcs.fr/trek/52462",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux",
+      "quote": "Départ : Lac du Peirou, Saint-Rémy-de-Provence · Boucle · Distance : 15,5 km · Dénivelé positif : 392 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-les-terriers-les-arcs": {
+      "url": "https://sportnature.var.fr/trek/11646",
+      "publisher": "Département du Var",
+      "name": "Les Terriers",
+      "quote": "Départ : Parking de la Tournavelle · Boucle · Distance : 11,9 km · Dénivelé positif : 363 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cabredor-les-arcs": {
+      "url": "https://sportnature.var.fr/trek/11802",
+      "publisher": "Département du Var",
+      "name": "Cabredor",
+      "quote": "Départ : Parking de la Tournavelle · Boucle · Distance : 8,2 km · Dénivelé positif : 232 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-quatre-freres-le-beausset": {
+      "url": "https://sportnature.var.fr/trek/15878",
+      "publisher": "Département du Var",
+      "name": "Entre plateau et vallons",
+      "quote": "Départ : Parking de la Maison de la nature des Quatre Frères · Boucle · Distance : 5,9 km · Dénivelé positif : 153 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-lachens-la-bastide": {
+      "url": "https://sportnature.var.fr/trek/21273",
+      "publisher": "Département du Var",
+      "name": "Toit du Var",
+      "quote": "Départ : Eglise Sainte-Madeleine à La Bastide · Boucle · Distance : 11,8 km · Dénivelé positif : 697 m · Durée : 4 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ocres-des-blaces": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135294",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "CASENEUVE - Les ocres depuis les Blaces",
+      "quote": "Départ : Parking des Blaces, Caseneuve · Boucle · Distance : 9,2 km · Dénivelé positif : 349 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "url": "https://www.cheminsdesparcs.fr/trek/53347",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "LURS - Chemin des Evêques et pont Romain",
+      "quote": "Départ : Parking visiteurs en face le cimetière, Lurs · Boucle · Distance : 8,8 km · Dénivelé positif : 278 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-gros-cerveau-sanary": {
+      "url": "https://sportnature.var.fr/trek/11709",
+      "publisher": "Département du Var",
+      "name": "Gros Cerveau Est",
+      "quote": "Départ : A proximité du jardin exotique · Boucle · Distance : 11,1 km · Dénivelé positif : 543 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "url": "https://sportnature.var.fr/trek/13538",
+      "publisher": "Département du Var",
+      "name": "L'Eléphant",
+      "quote": "Départ : Parking de l'ENS La Lébrière · Boucle · Distance : 5,0 km · Dénivelé positif : 130 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-quatre-freres-decouverte": {
+      "url": "https://sportnature.var.fr/trek/15949",
+      "publisher": "Département du Var",
+      "name": "Sentier de découverte",
+      "quote": "Départ : Parking de la Maison de la nature des Quatre Frères · Boucle · Distance : 1,6 km · Dénivelé positif : 44 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pont-des-fees-grimaud": {
+      "url": "https://sportnature.var.fr/trek/24169",
+      "publisher": "Département du Var",
+      "name": "Le Vallon du Pont des Fées",
+      "quote": "Départ : Parking du cimetière · Boucle · Distance : 1,9 km · Dénivelé positif : 81 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-saint-amas-viens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132293",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "VIENS - Saint-Amas et la dalle à empreintes",
+      "quote": "Départ : Parking de la mairie, Viens · Boucle · Distance : 13,1 km · Dénivelé positif : 377 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/22398",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "EYGUIÈRES - La Routo : le massif du Défends",
+      "quote": "Départ : Fontaine Gilouse, Eyguières · Boucle · Distance : 7,2 km · Dénivelé positif : 221 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cales-lamanon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/96870",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "LAMANON - Autour de Calès",
+      "quote": "Départ : Parking des sources, Lamanon · Boucle · Distance : 8,0 km · Dénivelé positif : 230 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-moulin-de-gournie-le-muy": {
+      "url": "https://sportnature.var.fr/trek/13580",
+      "publisher": "Département du Var",
+      "name": "L'Endre et le Moulin de Gournié",
+      "quote": "Départ : Parking Vallée de l'Endre · Boucle · Distance : 8,9 km · Dénivelé positif : 275 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "url": "https://sportnature.var.fr/trek/24182",
+      "publisher": "Département du Var",
+      "name": "La chapelle St-Probace",
+      "quote": "Départ : Parking du stade · Boucle · Distance : 7,5 km · Dénivelé positif : 264 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-les-charbonnieres": {
+      "url": "https://sportnature.var.fr/trek/11771",
+      "publisher": "Département du Var",
+      "name": "Les Charbonnières",
+      "quote": "Départ : Bergerie des Cuillerets · Boucle · Distance : 5,9 km · Dénivelé positif : 215 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-la-lebriere": {
+      "url": "https://sportnature.var.fr/trek/13586",
+      "publisher": "Département du Var",
+      "name": "La Lébrière",
+      "quote": "Départ : Parking de l'abri de Siou Blanc · Boucle · Distance : 6,4 km · Dénivelé positif : 199 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-major": {
+      "url": "https://sportnature.var.fr/trek/21035",
+      "publisher": "Département du Var",
+      "name": "Mont Major",
+      "quote": "Départ : Parking - Rians · Aller-retour · Distance : 7,7 km · Dénivelé positif : 271 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "url": "https://www.cheminsdesparcs.fr/trek/31584",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "LAGNES - Sentier découverte",
+      "quote": "Départ : Parking de la Mairie, Lagnes · Boucle · Distance : 3,8 km · Dénivelé positif : 143 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-tete-de-cade": {
+      "url": "https://sportnature.var.fr/trek/11644",
+      "publisher": "Département du Var",
+      "name": "La Tête de Cade",
+      "quote": "Départ : Parking de la Maison de la Nature des Quatre Frères · Boucle · Distance : 9 km · Dénivelé positif : 231 m · Durée : 4 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chateau-de-tourris": {
+      "url": "https://sportnature.var.fr/trek/21106",
+      "publisher": "Département du Var",
+      "name": "Le château de Tourris au départ de la Tourravelle",
+      "quote": "Départ : Parking face la pharmacie du Béal · Boucle · Distance : 9,7 km · Dénivelé positif : 425 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "url": "https://sportnature.var.fr/trek/24205",
+      "publisher": "Département du Var",
+      "name": "Le Défens de la Tour",
+      "quote": "Départ : Espace le Félibrige (complexe sportif) - Puget-Ville · Boucle · Distance : 5,1 km · Dénivelé positif : 179 m · Durée : 2 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }
