@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vigolana-anza-rossa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 132,
+    "highestPointM": 821,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.984089,
+    "lng": 11.239542,
+    "label": "The centre of Campregheri, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9843787,
+      "lng": 11.2384577,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9824514,
+      "lng": 11.2392722,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9825695,
+      "lng": 11.2409367,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9850199,
+      "lng": 11.247962,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The woods here were damaged by the Vaia storm of 2018: follow the signs on the ground for any change of route or danger area.",
+    "The Croz dell’Anza Rossa is a viewpoint on the edge of the slope over the Valsugana: keep your dog close and on its lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Anza Rossa path from Campregheri": "Il sentiero dell’Anza Rossa da Campregheri",
+    "The centre of Campregheri, the published start": "Il centro di Campregheri, la partenza ufficiale",
+    "The woods here were damaged by the Vaia storm of 2018: follow the signs on the ground for any change of route or danger area.": "I boschi della zona sono stati danneggiati dalla tempesta Vaia del 2018: segui i cartelli sul posto per eventuali variazioni di percorso o aree pericolose.",
+    "The Croz dell’Anza Rossa is a viewpoint on the edge of the slope over the Valsugana: keep your dog close and on its lead there.": "Il Croz dell’Anza Rossa è un belvedere sul bordo del pendio verso la Valsugana: lì tieni il cane vicino e al guinzaglio."
+  }
+}

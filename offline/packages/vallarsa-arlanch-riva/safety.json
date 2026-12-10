@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallarsa-arlanch-riva",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 173,
+    "highestPointM": 722,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.789994,
+    "lng": 11.104407,
+    "label": "The hamlet of Arlanch in the Vallarsa, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7903908,
+      "lng": 11.1037442,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7788992,
+      "lng": 11.1053242,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7800716,
+      "lng": 11.1054035,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks about 230 m of the path each way as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Arlanch to Riva di Vallarsa": "Da Arlanch a Riva di Vallarsa",
+    "The hamlet of Arlanch in the Vallarsa, the published start": "La frazione di Arlanch in Vallarsa, la partenza ufficiale",
+    "OSM marks about 230 m of the path each way as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "OSM segna circa 230 m del sentiero, a ogni passaggio, come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}

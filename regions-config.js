@@ -176,6 +176,18 @@
     ['Rifugio Erterle (Roncegno Terme)', 46.0526, 11.3593, 'Valsugana', 'dolomites', 'trentino'],
     ['Val Campelle – Ponte Rio Caserine (Scurelle)', 46.1488, 11.5195, 'Valsugana', 'dolomites', 'trentino'],
     ['Monte Casale – Le Quadre (Comano Terme)', 46.0290, 10.9150, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Arlanch (Vallarsa)', 45.7900, 11.1044, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Parrocchia (Vallarsa)', 45.7771, 11.1242, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Lago di Cei (Villa Lagarina)', 45.9475, 11.0149, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Madonna della Neve (Avio)', 45.7240, 10.8950, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Castel Condino', 45.9163, 10.6019, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Bocenago', 46.1172, 10.7580, 'Val Rendena', 'dolomites', 'trentino'],
+    ['Baselga di Bresimo (Bresimo)', 46.4153, 10.9857, 'Val di Non', 'dolomites', 'trentino'],
+    ['Dambel', 46.4040, 11.0920, 'Val di Non', 'dolomites', 'trentino'],
+    ['Castello Tesino', 46.0630, 11.6310, 'Valsugana', 'dolomites', 'trentino'],
+    ['Folgaria', 45.9160, 11.1720, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Serrada (Folgaria)', 45.8904, 11.1537, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Guardia (Folgaria)', 45.9030, 11.1300, 'Alpe Cimbra', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vigolana-anza-rossa",
+  "distanceKm": 4.4,
+  "ascentM": 132,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 773
+    },
+    {
+      "km": 0.3,
+      "elev": 761
+    },
+    {
+      "km": 0.7,
+      "elev": 752
+    },
+    {
+      "km": 1,
+      "elev": 726
+    },
+    {
+      "km": 1.4,
+      "elev": 735
+    },
+    {
+      "km": 1.7,
+      "elev": 697
+    },
+    {
+      "km": 1.9,
+      "elev": 681
+    },
+    {
+      "km": 2,
+      "elev": 694
+    },
+    {
+      "km": 2.4,
+      "elev": 758
+    },
+    {
+      "km": 2.7,
+      "elev": 813
+    },
+    {
+      "km": 2.9,
+      "elev": 821
+    },
+    {
+      "km": 3,
+      "elev": 805
+    },
+    {
+      "km": 3.4,
+      "elev": 789
+    },
+    {
+      "km": 3.7,
+      "elev": 787
+    },
+    {
+      "km": 4.1,
+      "elev": 788
+    },
+    {
+      "km": 4.4,
+      "elev": 786
+    }
+  ]
+}

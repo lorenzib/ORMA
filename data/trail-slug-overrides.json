@@ -3783,6 +3783,121 @@
       "name": "The Sentiero delle Creste on the Nevegal to the Col Visentin",
       "slug": "sentiero-delle-creste-nevegal",
       "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
+    },
+    "vallarsa-arlanch-riva": {
+      "name": "From Arlanch to Riva di Vallarsa",
+      "slug": "arlanch-riva-di-vallarsa",
+      "gloss": "a short walk in the upper Vallarsa from the stone hamlet of Arlanch and its working mill, up through meadows past the Lago della Busa reservoir and along the upper Leno to Riva di Vallarsa, and back the same way"
+    },
+    "vigolana-anza-rossa": {
+      "name": "Anza Rossa path from Campregheri",
+      "slug": "sentiero-anza-rossa-campregheri",
+      "gloss": "a short loop from the hamlet of Campregheri on the Altopiano della Vigolana to the Croz dell’Anza Rossa viewpoint over the Lago di Caldonazzo, on to the medieval Torre dei Sicconi and back past Maso Piatelle"
+    },
+    "vigolana-torrente-centa": {
+      "name": "Along the Torrente Centa river park",
+      "slug": "torrente-centa-parco-fluviale",
+      "gloss": "an easy out-and-back along the Torrente Centa below the Altopiano della Vigolana, from the Speck Stube at Conci past the ruins of old mills and a sawmill and the Valampach waterfall to the gravel flat above the Po Alt weir"
+    },
+    "cei-caverne-austro-ungariche": {
+      "name": "The Austro-Hungarian caverns above Lago di Cei",
+      "slug": "caverne-austro-ungariche-cei",
+      "gloss": "a short, steep climb from the Lago di Cei above Villa Lagarina through the wood to the caverns and gun tunnel the Austro-Hungarian army dug to defend the fortress city of Trento, and back the same way"
+    },
+    "cei-malga-cimana": {
+      "name": "From Lago di Cei to Malga Cimana",
+      "slug": "lago-di-cei-malga-cimana",
+      "gloss": "an out-and-back from the Lago di Cei above Villa Lagarina along the Costole ridge, past the Capitello di Costole and up through meadows and open wood to the restaurant hut of Malga Cimana di Pedersano"
+    },
+    "vallarsa-sentiero-degli-animali": {
+      "name": "The Animal Trail above Parrocchia",
+      "slug": "sentiero-degli-animali-vallarsa",
+      "gloss": "a short family loop in the wood above Parrocchia in the Vallarsa, out on the forest road towards the Val della Piazza and round a path lined with wooden animal sculptures"
+    },
+    "avio-patriarca-del-baldo": {
+      "name": "From Pian della Cenere to the Patriarca del Baldo",
+      "slug": "patriarca-del-baldo-pian-della-cenere",
+      "gloss": "a short climb on Monte Baldo from the meadows of the Pian della Cenere, above Madonna della Neve, through mixed wood to the Patriarca del Baldo, a monumental silver fir shaped like a candelabra, and back the same way"
+    },
+    "vigolana-maso-pegoretti-valesele": {
+      "name": "From Maso Pegoretti to the Valesele di Mezzo viewpoint",
+      "slug": "maso-pegoretti-valesele-di-mezzo",
+      "gloss": "an easy walk above Vigolo Vattaro on the Altopiano della Vigolana, from the Maso Pegoretti car park along the SAT 429 forest road past the “1958 Fanfani” heart and the Strada per Maranza shrine to the Valesele di Mezzo viewpoint, and back the same way"
+    },
+    "folgaria-guardia-paese-dipinto": {
+      "name": "From Folgaria to Guardia, the painted village",
+      "slug": "guardia-paese-dipinto-folgaria",
+      "gloss": "a forest road from Folgaria down past the Longanorbait riding stables and through the dark Gon forest, over the Rosspach stream to the Stock viewpoint and the Ofentol waterfall, to Guardia, the village painted with murals, and back the same way"
+    },
+    "carbonare-giro-del-diaol": {
+      "name": "Giro del Diaol from Carbonare",
+      "slug": "giro-del-diaol-carbonare",
+      "gloss": "a loop from Carbonare through beech woods to the Guazcòvel viewpoint and up the old Monte Rust ski run to Còti, where the haunted Ca’ dei Còti once stood, past the terraced houses of Pra’ di Sopra and back on a gravel lane"
+    },
+    "serrada-monte-finonchio": {
+      "name": "From Serrada to Monte Finonchio",
+      "slug": "monte-finonchio-serrada-sat-104",
+      "gloss": "the old military road, SAT path 104, from the square of Serrada up through mixed woods and spruce and larch to the Prai del Finonchio meadows and the Rifugio Fratelli Filzi below the top of Monte Finonchio, and back the same way"
+    },
+    "san-sebastiano-giro-del-mulpoch": {
+      "name": "Giro del Mülpoch from San Sebastiano",
+      "slug": "giro-del-mulpoch-san-sebastiano",
+      "gloss": "a short loop from the church of San Sebastiano up an old panoramic path over the Lavarone and Luserna plateaus, through a thick spruce wood down to the Mülpoch, the “mill stream”, and back on a panoramic road"
+    },
+    "folgaria-salt-dela-volp": {
+      "name": "From Folgaria up to the Salt dela Volp",
+      "slug": "salt-dela-volp-folgaria",
+      "gloss": "an old logging track from the centre of Folgaria up the shady Val and through the spruce forest of Monte Cornetto, past the Fontanelle fountain, to the Salt dela Volp viewpoint over the Costa basin and the Pasubio, and back the same way"
+    },
+    "folgaria-sentiero-dei-faggi": {
+      "name": "Sentiero dei Faggi, Folgaria",
+      "slug": "sentiero-dei-faggi-folgaria",
+      "gloss": "a short, easy loop from the west end of Folgaria across the meadows into a beech wood, crossing the Percorso nel Verde on the way back"
+    },
+    "folgaria-giro-dell-orrido": {
+      "name": "Giro dell’Orrido, Folgaria",
+      "slug": "giro-dell-orrido-folgaria",
+      "gloss": "a short loop from the end of Via del Parco in Folgaria up through mixed woods to a viewpoint over the steep slopes of the Val di Gola, round on an old military road and back down a narrow path past First World War trenches"
+    },
+    "guardia-monte-finonchio": {
+      "name": "From Guardia up towards Monte Finonchio",
+      "slug": "monte-finonchio-guardia-sat-104b",
+      "gloss": "a steep old mule track, SAT path 104B, from just above Guardia, the painted village, up through spruce and larch past a spring and an alpine pond to the old military road of Monte Finonchio, and back the same way"
+    },
+    "castel-condino-boniprati": {
+      "name": "From Castel Condino up to the Boniprati plateau",
+      "slug": "castel-condino-boniprati",
+      "gloss": "an old mule track from the village of Castel Condino in the Valle del Chiese, up past the painted Stations of the Cross to the 19th-century Cappella dei Morti, then through the woods to the open meadows of the Boniprati plateau, and back the same way"
+    },
+    "fondo-sentiero-erica-lago-smeraldo": {
+      "name": "The Sentiero dell’Erica above Lago Smeraldo, Fondo",
+      "slug": "sentiero-erica-lago-smeraldo-fondo",
+      "gloss": "a short loop in the wood above Lago Smeraldo at Fondo in the upper Val di Non, up wooden steps past the SAT botanical garden and round through heather and ferns, with viewpoints over the lake and the Brenta Dolomites"
+    },
+    "bocenago-cascata-masanel": {
+      "name": "The Masanel waterfall above Bocenago",
+      "slug": "cascata-masanel-bocenago",
+      "gloss": "a short loop from the old lanes of Bocenago in the Val Rendena, up a cobbled lane into the woods to the Dos dei Salam, across the Rio Acqua Bruna to the Masanel waterfall, and down past the abandoned hamlet of Canisaga and the meadows of Bargiana"
+    },
+    "dambel-lez-di-dambel": {
+      "name": "The Lez di Dambel, from Dambel towards Fondo",
+      "slug": "lez-di-dambel-val-di-non",
+      "gloss": "a level path in the upper Val di Non along the buried irrigation channel of Dambel, built in 1804, through woods and meadows and over little bridges from Dambel towards Fondo, with wide views of the valley, the Maddalene and the Brenta, and back the same way"
+    },
+    "bresimo-castello-altaguardia": {
+      "name": "From Bresimo to the Castello d’Altaguardia",
+      "slug": "bresimo-castello-altaguardia",
+      "gloss": "a forest road from Baselga di Bresimo in the Val di Non up past the Maso Castelbasso to the Castello d’Altaguardia, the highest castle in Trentino, then a level loop on path 149 past mountain farms and across a stream, and down the same road to Bresimo"
+    },
+    "castelfondo-lez-di-dovena": {
+      "name": "The Lez di Dovena from the Rifugio Arnica",
+      "slug": "lez-di-dovena-rifugio-arnica",
+      "gloss": "a level, shady path in the upper Val di Non along the old irrigation channel (lez) above Dovena, from the Regole di Castelfondo near the Rifugio Arnica to the new reservoir on the edge of the Canyon del Mondino, with wide views over the valley, and back the same way"
+    },
+    "castello-tesino-percorso-fradea": {
+      "name": "The Fradea loop above Castello Tesino",
+      "slug": "percorso-fradea-castello-tesino",
+      "gloss": "a loop on the Tesino plateau from Fradea on the road to the Passo Brocon, up an old cattle track through spruce woods and down among meadows, pastures and the mountain houses of Fradea"
     }
   }
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-guardia-paese-dipinto",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 341,
+    "highestPointM": 1118,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.906628,
+    "lng": 11.134612,
+    "label": "The free car park beside the military cemetery on Via Trento in Folgaria, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9066973,
+      "lng": 11.1348388,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9071766,
+      "lng": 11.133412,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9118776,
+      "lng": 11.1577828,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses the SS350 in Folgaria and follows it round one hairpin below the Longanorbait, about 190 m in all there and back: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Folgaria to Guardia, the painted village": "Da Folgaria a Guardia, il paese dipinto",
+    "The free car park beside the military cemetery on Via Trento in Folgaria, the published start": "Il parcheggio libero accanto al cimitero militare in Via Trento a Folgaria, la partenza ufficiale",
+    "The walk crosses the SS350 in Folgaria and follows it round one hairpin below the Longanorbait, about 190 m in all there and back: keep your dog on a short lead there.": "Il percorso attraversa la statale 350 a Folgaria e la segue per un tornante sotto la Longanorbait, circa 190 m in tutto tra andata e ritorno: lì tieni il cane al guinzaglio corto."
+  }
+}
