@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T13:27:33.254Z",
+  "generatedAt": "2026-12-10T16:14:54.388Z",
   "regions": {
     "dolomites": {
-      "trailCount": 483,
-      "trails": "data/regions/dolomites-trails.js?v=ca4c0eae3c12",
+      "trailCount": 486,
+      "trails": "data/regions/dolomites-trails.js?v=52f000a98a1e",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=70260856381e",
         "seceda": "data/trail-details/seceda.js?v=7dee87d5021b",
@@ -488,6 +488,9 @@
         "bresimo-sat-bordolona-passo-alplaner": "data/trail-details/bresimo-sat-bordolona-passo-alplaner.js?v=f0e9ffb559b3",
         "bresimo-sat-preghena-sella-di-zoccolo": "data/trail-details/bresimo-sat-preghena-sella-di-zoccolo.js?v=9218d903eef6",
         "fassa-sat-passo-costalunga-paolina-hirzelweg": "data/trail-details/fassa-sat-passo-costalunga-paolina-hirzelweg.js?v=598589b6ec41",
+        "dmo-belluno-pian-de-le-femene": "data/trail-details/dmo-belluno-pian-de-le-femene.js?v=e69143418b30",
+        "dmo-belluno-anello-monte-pezza": "data/trail-details/dmo-belluno-anello-monte-pezza.js?v=40a136d6af10",
+        "dmo-belluno-sentiero-delle-creste": "data/trail-details/dmo-belluno-sentiero-delle-creste.js?v=23dbc7a04daa",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=cbf6cab0a015"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -827,8 +830,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 65,
-      "trails": "data/regions/tyrol-trails.js?v=69dc5cc9a303",
+      "trailCount": 67,
+      "trails": "data/regions/tyrol-trails.js?v=99bba3381df7",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=8669ae6adbd6",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=f33c1a1457ba",
@@ -894,7 +897,9 @@
         "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=8bcf24cc1ad7",
         "osttirol-zunigalm-guggenberg": "data/trail-details/osttirol-zunigalm-guggenberg.js?v=292df379063e",
         "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
-        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb"
+        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb",
+        "oetztal-zwoelferkoepfl-issbruecke": "data/trail-details/oetztal-zwoelferkoepfl-issbruecke.js?v=b7c9db941cf8",
+        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -917,6 +922,15 @@
       },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
+    "apennines": {
+      "trailCount": 0,
+      "trails": "data/regions/apennines-trails.js?v=5c23f1a8921e",
+      "details": {},
+      "water": "data/regions/apennines-water.geojson",
+      "hutsBars": "data/regions/apennines-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
@@ -1477,6 +1491,9 @@
     "bresimo-sat-bordolona-passo-alplaner": "dolomites",
     "bresimo-sat-preghena-sella-di-zoccolo": "dolomites",
     "fassa-sat-passo-costalunga-paolina-hirzelweg": "dolomites",
+    "dmo-belluno-pian-de-le-femene": "dolomites",
+    "dmo-belluno-anello-monte-pezza": "dolomites",
+    "dmo-belluno-sentiero-delle-creste": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1794,6 +1811,8 @@
     "osttirol-zunigalm-guggenberg": "tyrol",
     "osttirol-tessenberger-see": "tyrol",
     "osttirol-berghaus-aussergschloess": "tyrol",
+    "oetztal-zwoelferkoepfl-issbruecke": "tyrol",
+    "oetztal-sattele-runde-ochsengarten": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2738,6 +2757,11 @@
     "osttirol-zunigalm-guggenberg": "wanderung-zur-zunigalm-1846m",
     "osttirol-tessenberger-see": "wanderung-tessenberger-see-2124m",
     "osttirol-berghaus-aussergschloess": "wanderung-zum-berghaus-aussergschloess-1700m",
+    "dmo-belluno-pian-de-le-femene": "anello-di-pian-de-le-femene",
+    "dmo-belluno-anello-monte-pezza": "anello-del-monte-pezza",
+    "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
+    "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
+    "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3611,6 +3635,11 @@
     "wanderung-zur-zunigalm-1846m": "osttirol-zunigalm-guggenberg",
     "wanderung-tessenberger-see-2124m": "osttirol-tessenberger-see",
     "wanderung-zum-berghaus-aussergschloess-1700m": "osttirol-berghaus-aussergschloess",
+    "anello-di-pian-de-le-femene": "dmo-belluno-pian-de-le-femene",
+    "anello-del-monte-pezza": "dmo-belluno-anello-monte-pezza",
+    "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
+    "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
+    "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

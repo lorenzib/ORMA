@@ -2103,6 +2103,62 @@
         }
       }
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "highPoint": 1453,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Dolomiti Bellunesi, Anello del Monte Pezza (visitdolomitibellunesi.com, recommended period)",
+          "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-del-monte-pezza",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "highPoint": 1190,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Dolomiti Bellunesi, Anello di Pian de le Femene (visitdolomitibellunesi.com, recommended period)",
+          "url": "https://www.visitdolomitibellunesi.com/it/pois/anello-di-pian-de-le-femene",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "highPoint": 1745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1745
+      }
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "highPoint": 1762,
       "recommended": {
@@ -6209,6 +6265,24 @@
         }
       }
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "highPoint": 2025,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Treasure hunt Ochsengarten Sattele Runde (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/804275822",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "highPoint": 2265,
       "recommended": {
@@ -6240,6 +6314,23 @@
           "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/23693614",
           "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "highPoint": 2209,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/19894752",
+          "accessedAt": "2026-12-10"
         }
       }
     },

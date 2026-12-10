@@ -702,6 +702,24 @@
       ],
       "highPoint": 2039
     },
+    "dmo-belluno-anello-monte-pezza": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1453
+    },
+    "dmo-belluno-pian-de-le-femene": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1190
+    },
+    "dmo-belluno-sentiero-delle-creste": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1745
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "regions": [
         "IT-32-BZ-17",
@@ -1799,6 +1817,12 @@
       ],
       "highPoint": 1995
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "regions": [
+        "AT-07-09"
+      ],
+      "highPoint": 2025
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "regions": [
         "AT-07-21"
@@ -1810,6 +1834,13 @@
         "AT-07-22"
       ],
       "highPoint": 1913
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 2209
     },
     "orobie-baita-camplano-colle-zambla": {
       "regions": [
