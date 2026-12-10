@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dmo-belluno-sentiero-delle-creste",
+  "distanceKm": 11.1,
+  "ascentM": 440,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1402
+    },
+    {
+      "km": 0.8,
+      "elev": 1500
+    },
+    {
+      "km": 1.7,
+      "elev": 1588
+    },
+    {
+      "km": 2.6,
+      "elev": 1612
+    },
+    {
+      "km": 3.4,
+      "elev": 1582
+    },
+    {
+      "km": 4.2,
+      "elev": 1611
+    },
+    {
+      "km": 5.1,
+      "elev": 1661
+    },
+    {
+      "km": 5.2,
+      "elev": 1745
+    },
+    {
+      "km": 5.8,
+      "elev": 1733
+    },
+    {
+      "km": 6.6,
+      "elev": 1635
+    },
+    {
+      "km": 7.4,
+      "elev": 1634
+    },
+    {
+      "km": 8.3,
+      "elev": 1611
+    },
+    {
+      "km": 9.1,
+      "elev": 1613
+    },
+    {
+      "km": 10,
+      "elev": 1538
+    },
+    {
+      "km": 10.8,
+      "elev": 1452
+    },
+    {
+      "km": 11.1,
+      "elev": 1402
+    }
+  ]
+}

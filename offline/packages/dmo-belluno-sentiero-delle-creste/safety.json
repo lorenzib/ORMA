@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dmo-belluno-sentiero-delle-creste",
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 440,
+    "highestPointM": 1745,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.093265,
+    "lng": 12.303553,
+    "label": "Car park of the La Casera restaurant on the Nevegal (1,399 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Nearly all of the ridge is open grass with little shade: bring plenty of water for your dog and avoid the hottest hours.",
+    "The walk crosses the Brigata Cadore ski run and passes the Nevegal ski lifts: in summer mountain bikers may come down the runs, so keep your dog close.",
+    "About 190 m each way is on the Via del Col Visentin road: keep your dog on a short lead for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-08"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-08",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero delle Creste on the Nevegal to the Col Visentin": "Il Sentiero delle Creste sul Nevegal fino al Col Visentin",
+    "Car park of the La Casera restaurant on the Nevegal (1,399 m)": "Parcheggio del ristorante La Casera sul Nevegal (1.399 m)",
+    "Nearly all of the ridge is open grass with little shade: bring plenty of water for your dog and avoid the hottest hours.": "Quasi tutta la cresta è un prato aperto con poca ombra: porta molta acqua per il cane ed evita le ore più calde.",
+    "The walk crosses the Brigata Cadore ski run and passes the Nevegal ski lifts: in summer mountain bikers may come down the runs, so keep your dog close.": "Il percorso attraversa la pista Brigata Cadore e passa vicino agli impianti del Nevegal: d’estate i ciclisti possono scendere lungo le piste, quindi tieni il cane vicino.",
+    "About 190 m each way is on the Via del Col Visentin road: keep your dog on a short lead for cars.": "Circa 190 m all’andata e al ritorno sono sulla strada Via del Col Visentin: tieni il cane al guinzaglio corto per le auto."
+  }
+}
