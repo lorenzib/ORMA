@@ -11,23 +11,26 @@ describe('Heat and hydration safety guide', () => {
     window.eval(script.textContent);
   });
 
-  test('presents a concise prevention and emergency structure', () => {
+  test('signs and cooling first, then the check with a side summary (owner 9 Dec)', () => {
     expect(document.querySelector('h1').textContent).toBe('Heat and your dog');
     expect(document.querySelector('main').id).toBe('mainContent');
+    expect(Array.from(document.querySelectorAll('.water-card h2')).map(h => h.textContent)).toEqual([
+      'Overheating? Stop and cool',
+      'Is it cool enough today?',
+    ]);
+    expect(document.querySelector('.water-card--signs h3').textContent).toBe('How to cool your dog');
+    expect(document.querySelectorAll('.water-card__icon svg')).toHaveLength(2);
     expect(document.querySelectorAll('[data-heat-check]')).toHaveLength(4);
-    expect(document.querySelectorAll('[data-heat-level]')).toHaveLength(0);
-    expect(document.querySelectorAll('.hs-observation')).toHaveLength(3);
-    expect(document.body.textContent).toContain('How to cool your dog');
-    expect(document.querySelector('.hs-risk')).toBeNull();
-    expect(document.body.textContent).not.toContain('Emergency boundary');
+    expect(document.querySelectorAll('.guide-quick.guide-quick--side li')).toHaveLength(3);
+    expect(document.querySelector('.ht-note').textContent).toContain('turn back earlier');
     expect(html).not.toContain('wet the belly and paw pads');
     expect(html).not.toContain('not ice-cold');
   });
 
-  test('puts the higher-risk dogs and the wet-towel warning in the quick list', () => {
-    const quick = document.querySelector('.guide-quick');
-    expect(quick.textContent).toContain('turn back earlier');
-    expect(quick.textContent).toContain('Never cover an overheating dog with a wet towel');
+  test('keeps the wet-towel warning in the cooling steps', () => {
+    const steps = [...document.querySelectorAll('.lv-steps b')].map(b => b.textContent);
+    expect(steps).toEqual(['Shade', 'Wet them down', 'Vet']);
+    expect(document.querySelector('.lv-steps').textContent).toContain('Never a wet towel on top');
   });
 
   test('makes the next-guide action prominent', () => {
@@ -35,13 +38,6 @@ describe('Heat and hydration safety guide', () => {
     expect(nextGuide.classList.contains('hs-next-cta')).toBe(false);
     expect(html).toContain('safety-guide-system.css?v=20261209-1');
     expect(nextGuide.getAttribute('href')).toBe('water-for-dogs-on-trail.html');
-  });
-
-  test('aligns cooling-step numbers with their action titles', () => {
-    expect(html).toMatch(/\.hs-action\{[^}]*display:grid;[^}]*grid-template-columns:25px minmax\(0,1fr\)/s);
-    expect(html).toMatch(/\.hs-action::before\{[^}]*grid-row:1;/s);
-    expect(html).toMatch(/\.hs-action strong\{[^}]*grid-row:1;[^}]*min-height:25px;/s);
-    expect(html).toMatch(/\.hs-action span\{[^}]*grid-row:2;/s);
   });
 
   test('updates the pre-walk readiness result as checks are completed', () => {
@@ -56,16 +52,15 @@ describe('Heat and hydration safety guide', () => {
     expect(status.textContent).toContain('Start slowly');
   });
 
-  test('shows every symptom response without requiring a selection', () => {
-    const observations = [...document.querySelectorAll('.hs-observation')];
-    expect(observations.map(card => card.querySelector('h3').textContent)).toEqual([
-      'Breathing and moving normally',
-      'Hard panting, slowing or seeking shade',
-      'Weakness, abnormal gums, confusion or collapse',
+  test('shows every sign and what to do without requiring a selection', () => {
+    const rows = [...document.querySelectorAll('.ht-signs li')];
+    expect(rows.map(row => row.querySelector('b').textContent)).toEqual([
+      'Hard panting, slowing, seeking shade',
+      'Weak, wobbly, odd gums or collapse',
     ]);
     expect(document.getElementById('heatResponse')).toBeNull();
-    expect(observations[1].textContent).toContain('Stop exercise now');
-    expect(observations[2].textContent).toContain('call a veterinarian now');
+    expect(rows[0].textContent).toContain('Stop.');
+    expect(rows[1].textContent).toContain('Emergency: cool now and call a vet');
   });
 
   test('names the consulted veterinary and primary-research sources', () => {
