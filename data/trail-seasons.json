@@ -467,6 +467,30 @@
         }
       }
     },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "highPoint": 1234,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1234
+      }
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "highPoint": 1585,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1585
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -676,6 +700,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1901
+      }
+    },
+    "arco-sat-o609-monte-velo": {
+      "highPoint": 1059,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1059
       }
     },
     "arco-sentiero-dell-olivo": {
@@ -1928,6 +1964,19 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {},
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "highPoint": 982,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 982
       }
     },
     "como-intelvi-rifugio-prabello": {
@@ -3440,6 +3489,21 @@
         }
       }
     },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "highPoint": 1600,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1600
+      }
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {},
     "forte-belvedere-strada-nuova-val-d-astico": {
       "highPoint": 1206,
       "snow": {
@@ -3788,6 +3852,18 @@
           ]
         }
       ]
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "highPoint": 1571,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1571
+      }
     },
     "gemona-piana-silans-scluses": {
       "highPoint": 202,
@@ -4522,6 +4598,18 @@
         "highPoint": 1372
       }
     },
+    "isera-sat-o642-malga-somator": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
     "isere-boucle-du-couzon": {
       "highPoint": 1137,
       "snow": {
@@ -5211,6 +5299,18 @@
         "highPoint": 657
       }
     },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "highPoint": 1151,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1151
+      }
+    },
     "lavaux-cully-epesses-rivaz": {
       "highPoint": 488,
       "snow": {
@@ -5271,6 +5371,43 @@
         ],
         "likelihood": "occasional",
         "highPoint": 763
+      }
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "highPoint": 1586,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1586
+      }
+    },
+    "ledro-sat-o435-bocca-di-saval": {},
+    "ledro-sat-o452b-baita-vesi": {
+      "highPoint": 1511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1511
+      }
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "highPoint": 1189,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1189
       }
     },
     "ledro-trek-low-pieve-mezzolago": {
@@ -6207,6 +6344,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 500
+      }
+    },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "highPoint": 819,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 819
       }
     },
     "nassfeld-ruine-khuenburg": {
@@ -10012,6 +10161,32 @@
         "highPoint": 387
       }
     },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "highPoint": 1684,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1684
+      }
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "highPoint": 1498,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1498
+      }
+    },
     "rovereto-camminando-nella-pace": {
       "highPoint": 362,
       "snow": {
@@ -10022,6 +10197,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 362
+      }
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
       }
     },
     "san-martin-vi-goma": {
@@ -10664,6 +10851,23 @@
         "highPoint": 1008
       }
     },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {},
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {},
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "highPoint": 1847,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1847
+      }
+    },
     "sentiero-del-trenino": {
       "highPoint": 1535,
       "recommended": {
@@ -10829,6 +11033,7 @@
         "highPoint": 654
       }
     },
+    "storo-sat-o443-fienili-di-spessa": {},
     "surselva-brigels-la-cuorta": {
       "highPoint": 1275,
       "snow": {
@@ -11006,6 +11211,30 @@
         "highPoint": 617
       }
     },
+    "tenno-sat-o412-malga-di-tenno": {
+      "highPoint": 1557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1557
+      }
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
+      }
+    },
     "terragnolo-forra-del-lupo": {
       "highPoint": 1488,
       "snow": {
@@ -11018,6 +11247,19 @@
         "highPoint": 1488
       }
     },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "highPoint": 1586,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1586
+      }
+    },
+    "terragnolo-sat-e148-passo-lucco": {},
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -11054,6 +11296,22 @@
         "highPoint": 307
       }
     },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "highPoint": 1826,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1826
+      }
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {},
     "traversella-le-miniere": {
       "highPoint": 1154,
       "recommended": {
@@ -12802,6 +13060,45 @@
           "url": "https://www.valgardena.it/it/outdoor/base/outdoor/val-danna-percorso-kneipp/810054401/",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "highPoint": 1401,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1401
+      }
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "highPoint": 1420,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1420
+      }
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {},
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "highPoint": 1603,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1603
       }
     },
     "valle-gesso-colletto-della-lausa": {

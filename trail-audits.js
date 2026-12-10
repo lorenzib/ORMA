@@ -99216,6 +99216,2166 @@
       ],
       startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
       desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
+    },
+    'storo-sat-o443-fienili-di-spessa': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Ponte Regà – Fienili di Spessa”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Storo. Dog rules: Storo: no commune rule found, national rule; Rete di Riserve Alpi Ledrensi: no dog rule. Protected areas on the line (OSM): Rete di riserve Alpi Ledrensi. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 6.4 km OSM sac_scale mountain_hiking (T2): caution line. Register: O443 PONTE REGÀ - SS 240 km 46,5 pr. FIENILI DI SPESSA, grade E, 3590 m, no equipped stretch. Line: OSM hiking relation 2970284 (reg_ref O443), chained 3460 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 714 m up and 14 m down one way, high point 1308 m. Start access: public road within 200 m (OSM). Shade 19% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte Regà – Fienili di Spessa (Storo, Giudicarie)",
+      distance: 6.9,
+      elevation: 728,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Ponte Regà and Fienili di Spessa (3.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 6.9 km with 728 m of climb, about 4 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ponte Regà (about 609 m), where SAT path 443 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 443 towards Fienili di Spessa. On the way the path passes Fastaggio di sotto after about 1.8 km. It reaches Fienili di Spessa (about 1,308 m) after 3.5 km. Come back the same way.",
+        "switches": "SAT 443 signs from Ponte Regà; past Fastaggio di sotto; on to Fienili di Spessa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 443 (relation 2970284, reg_ref O443), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Ponte Regà, where SAT path 443 begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 443 and Fienili di Spessa from Ponte Regà, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.2 (OSM nodes 4601543398).",
+        elevation: "Official one way: 3.6 km, grade E, between Ponte Regà and Fienili di Spessa (SAT, Catasto dei sentieri al 30.11.2025, path O443). There and back on the same path: 6.9 km with 728 m of climb in all, about 4 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O443 “Ponte Regà – Fienili di Spessa”",
+          "Comune di Storo: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Rete di Riserve Alpi Ledrensi (Provincia di Trento network of reserves): no dog rule of its own",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 6.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet SAT path in the Giudicarie: from Ponte Regà (about 609 m) over open ground, past Fastaggio di sotto, to Fienili di Spessa (about 1,308 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 2.3 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Ponte Regà: 3.5 km and about 714 m of climbing to Fienili di Spessa, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O443 Ponte Regà – Fienili di Spessa", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.844693, lng: 10.610985, label: "Ponte Regà, where SAT path 443 begins" },
+      desc: "SAT path 443 from Ponte Regà over open ground, past Fastaggio di sotto, to Fienili di Spessa at about 1,308 m: 6.9 km there and back with 728 m of climb, about 4 h 45."
+    },
+    'nago-torbole-sat-o601b-ex-cimitero-di-guerra': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Zures – Ex Cimitero di Guerra”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Nago-Torbole, Brentonico. Dog rules: Nago-Torbole: no commune rule found, national rule; Brentonico: Regolamento per la detenzione e circolazione di animali Art. 9 and 11, lead in public places and on walking paths. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.3 km OSM sac_scale mountain_hiking (T2): caution line. Register: O601B MALGA ZÙRES ex CIMITERO DI GUERRA, grade E, 2800 m, no equipped stretch. Line: OSM hiking relation 7634020 (reg_ref O601B), chained 2721 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 228 m up and 95 m down one way, high point 822 m. Start access: public road within 200 m (OSM). Shade 99% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Zures – Ex Cimitero di Guerra (Nago-Torbole, Brentonico, Garda Trentino)",
+      distance: 5.4,
+      elevation: 323,
+      hours: '2.40',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Zures and Ex Cimitero di Guerra (2.8 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.4 km with 323 m of climb, about 2 h 25, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Malga Zures (about 688 m), where SAT path 601B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 601B towards Ex Cimitero di Guerra. On the way the path passes Caverna Rossi after about 1.6 km. It reaches Ex Cimitero di Guerra (about 822 m) after 2.7 km. Come back the same way.",
+        "switches": "SAT 601B signs from Malga Zures; past Caverna Rossi; on to Ex Cimitero di Guerra; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 601B (relation 7634020, reg_ref O601B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Malga Zures, where SAT path 601B begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 601B and Ex Cimitero di Guerra from Malga Zures, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.8 km, grade E, between Malga Zures and Ex Cimitero di Guerra (SAT, Catasto dei sentieri al 30.11.2025, path O601B). There and back on the same path: 5.4 km with 323 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O601B “Malga Zures – Ex Cimitero di Guerra”",
+          "Comune di Nago-Torbole: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (14 May 2009), Art. 9 and 11: in squares, streets and places open to public transit dogs are always kept on a lead; in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Brentonico asks for dogs on a lead in places open to the public and on paths for walking","About 4.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Zures in summer: keep your dog on a short lead near the herd and walk calmly past"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Malga Zures (about 688 m) through the woods, past Caverna Rossi, to Ex Cimitero di Guerra (about 822 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Brentonico’s animal regulation requires one in places open to the public and on paths for walking. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Zures: 2.7 km and about 228 m of climbing to Ex Cimitero di Guerra, then the same way back, about 2 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O601B Malga Zures – Ex Cimitero di Guerra", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.brentonico.tn.it/content/download/1402/27696/1/Regolamento+per+la+detenzione+e+circolazione+di+animali+14.05.2009.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.858493, lng: 10.898545, label: "Malga Zures, where SAT path 601B begins" },
+      desc: "SAT path 601B from Malga Zures through the woods, past Caverna Rossi, to Ex Cimitero di Guerra at about 822 m: 5.4 km there and back with 323 m of climb, about 2 h 25."
+    },
+    'vallarsa-sat-e170-rifugio-campogrosso': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo Pian delle Fugazze – Rifugio Campogrosso”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Vallarsa, Recoaro Terme. Dog rules: Vallarsa: no commune rule found, national rule; Recoaro Terme: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one; N2000 IT3120099: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 262 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 5.1 km OSM sac_scale mountain_hiking (T2): caution line. Register: E170 PASSO PIAN DELLE FUGAZZE RIFUGIO CAMPOGROSSO, grade E, 4940 m, no equipped stretch. Line: OSM hiking relation 273778 (reg_ref E170), chained 4802 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 500 m up and 225 m down one way, high point 1576 m. Start access: car park within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Pian delle Fugazze – Rifugio Campogrosso (Vallarsa, Recoaro Terme, Pasubio – Val Leogra)",
+      distance: 9.6,
+      elevation: 724,
+      hours: '5.06',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Passo Pian delle Fugazze and Rifugio Campogrosso (4.9 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 9.6 km with 724 m of climb, about 5 h 05, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Passo Pian delle Fugazze (about 1,171 m), where SAT path 170 begins.",
+        "sequence": "Follow the red and white signs for SAT path 170 towards Rifugio Campogrosso. On the way the path passes Malga Morbi after about 0.4 km and Selletta Nordovest (1,611 m) after about 2.0 km. It reaches Rifugio Campogrosso (about 1,446 m) after 4.8 km. Come back the same way.",
+        "switches": "SAT 170 signs from Passo Pian delle Fugazze; past Malga Morbi; past Selletta Nordovest; on to Rifugio Campogrosso; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 170 (relation 273778, reg_ref E170), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from The car park at Passo Pian delle Fugazze, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 170 and Rifugio Campogrosso from Passo Pian delle Fugazze, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.9 km, grade E, between Passo Pian delle Fugazze and Rifugio Campogrosso (SAT, Catasto dei sentieri al 30.11.2025, path E170). There and back on the same path: 9.6 km with 724 m of climb in all, about 5 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E170 “Passo Pian delle Fugazze – Rifugio Campogrosso”",
+          "Comune di Vallarsa: no police or animal regulation with a dog rule was found online (none of its published regulations has a dog rule), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Recoaro Terme: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "Natura 2000: the line crosses IT3120099 Piccole Dolomiti; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","The walk crosses or briefly follows a main road (about 262 m in all): keep your dog on a short lead there","Cows may graze around Malga Morbi in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Pasubio – Val Leogra: from Passo Pian delle Fugazze (about 1,171 m) through woods and clearings, past Malga Morbi and Selletta Nordovest (1,611 m), to Rifugio Campogrosso (about 1,446 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Campogrosso serves drinks in its open season.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Passo Pian delle Fugazze: 4.8 km and about 500 m of climbing to Rifugio Campogrosso, then the same way back, about 5 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E170 Passo Pian delle Fugazze – Rifugio Campogrosso", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.760364, lng: 11.172935, label: "The car park at Passo Pian delle Fugazze" },
+      desc: "SAT path 170 from Passo Pian delle Fugazze through woods and clearings, past Malga Morbi and Selletta Nordovest (1,611 m), to Rifugio Campogrosso at about 1,446 m: 9.6 km there and back with 724 m of climb, about 5 h 05."
+    },
+    'rovereto-sat-e103-zom-pra-del-finonchio': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Moietto – Zom - Prà del Finonchio”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Rovereto. Dog rules: Rovereto: lead (town police fines, L’Adige). No park or reserve on the line in OSM. Roads: 234 m of tertiary or bigger road in all, 240 m of quiet lanes in all; 4.5 km OSM sac_scale mountain_hiking (T2): caution line. Register: E103 MOIETTO ZÒM - Pra del Finónchio, grade E, 4020 m, no equipped stretch. Line: OSM hiking relation 356773 (reg_ref E103), chained 3937 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 656 m up and 0 m down one way, high point 1571 m. Start access: car park within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Moietto – Zom - Prà del Finonchio (Rovereto, Vallagarina)",
+      distance: 7.9,
+      elevation: 656,
+      hours: '4.49',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Moietto and Zom - Prà del Finonchio (4.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.9 km with 656 m of climb, about 4 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Moietto (about 905 m), where SAT path 103 begins.",
+        "sequence": "Follow the red and white signs for SAT path 103 towards Zom - Prà del Finonchio. On the way the path passes Malga Finonchio (1,351 m) after about 2.0 km. It reaches Zom - Prà del Finonchio (about 1,570 m) after 3.9 km. Come back the same way.",
+        "switches": "SAT 103 signs from Moietto; past Malga Finonchio; on to Zom - Prà del Finonchio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 103 (relation 356773, reg_ref E103), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The car park at Moietto, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 103 and Zom - Prà del Finonchio from Moietto, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 1.8 (OSM nodes 332781908, 2450971446, 4246947777).",
+        elevation: "Official one way: 4.0 km, grade E, between Moietto and Zom - Prà del Finonchio (SAT, Catasto dei sentieri al 30.11.2025, path E103). There and back on the same path: 7.9 km with 656 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E103 “Moietto – Zom - Prà del Finonchio”",
+          "Comune di Rovereto: the town requires dogs on a lead; L’Adige reports the town police’s fines for dogs off the lead (the regulation’s article number was not found online)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead","About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","The walk crosses or briefly follows a main road (about 234 m in all): keep your dog on a short lead there","About 240 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Finonchio in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Moietto (about 905 m) through woods and clearings, past Malga Finonchio (1,351 m), to Zom - Prà del Finonchio (about 1,570 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.1, 0.2 and 2.0 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Rovereto requires one, and its town police fine owners whose dogs are off the lead. Keep it on a short lead near grazing cows.",
+      tips: "Start at Moietto: 3.9 km and about 656 m of climbing to Zom - Prà del Finonchio, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E103 Moietto – Zom - Prà del Finonchio", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "L’Adige: Rovereto, fines for dogs without a lead", url: "https://www.ladige.it/territori/rovereto/cani-fioccano-le-multe-per-i-guinzagli-mancanti-quasi-1700-interventi-dei-vigili-urbani-apbz9h9w" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.894896, lng: 11.085808, label: "The car park at Moietto" },
+      desc: "SAT path 103 from Moietto through woods and clearings, past Malga Finonchio (1,351 m), to Zom - Prà del Finonchio at about 1,570 m: 7.9 km there and back with 656 m of climb, about 4 h 30."
+    },
+    'trambileno-sat-e101-rifugio-vincenzo-lancia': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Giazzera – Rifugio Vincenzo Lancia”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Trambileno. Dog rules: Trambileno: Regolamento per la detenzione e circolazione di animali Art. 10 and 12, lead in public places and on walking paths; N2000 IT3120100: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 3,426 m of quiet lanes in all; 2.0 km OSM sac_scale mountain_hiking (T2): caution line. Register: E101 GIAZZÈRA RIFUGIO "VINCENZO LANCIA", grade E, 6400 m, no equipped stretch. Line: OSM hiking relation 361132 (reg_ref E101), chained 6339 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 732 m up and 25 m down one way, high point 1799 m. Start access: car park within 200 m (OSM). Shade 76% from OSM forest polygons. Largest overlap with a live walk 3%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Giazzera – Rifugio Vincenzo Lancia (Trambileno, Vallagarina)",
+      distance: 12.7,
+      elevation: 757,
+      hours: '5.62',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Giazzera and Rifugio Vincenzo Lancia (6.4 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 12.7 km with 757 m of climb, about 5 h 35, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Giazzera (about 1,085 m), where SAT path 101 begins.",
+        "sequence": "Follow the red and white signs for SAT path 101 towards Rifugio Vincenzo Lancia. On the way the path passes Keserle (1,360 m) after about 2.8 km, Sette Albi after about 4.7 km and Pozza Rionda (1,653 m) after about 5.3 km. It reaches Rifugio Vincenzo Lancia (about 1,799 m) after 6.3 km. Come back the same way.",
+        "switches": "SAT 101 signs from Giazzera; past Keserle; past Sette Albi; past Pozza Rionda; on to Rifugio Vincenzo Lancia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 101 (relation 361132, reg_ref E101), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.4 km from The car park at Giazzera, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 101 and Rifugio Vincenzo Lancia from Giazzera, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 4.5 (OSM nodes 404508652, 6516589680, 865231653).",
+        elevation: "Official one way: 6.4 km, grade E, between Giazzera and Rifugio Vincenzo Lancia (SAT, Catasto dei sentieri al 30.11.2025, path E101). There and back on the same path: 12.7 km with 757 m of climb in all, about 5 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E101 “Giazzera – Rifugio Vincenzo Lancia”",
+          "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (DCC 15 of 10 August 2023), Art. 10 and 12: in squares, streets and places open to public transit dogs are always kept on a lead; in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "Natura 2000: the line crosses IT3120100 Pasubio; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Trambileno asks for dogs on a lead in places open to the public and on paths for walking","About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 3.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Cheserle in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Giazzera (about 1,085 m) through the woods, past Keserle (1,360 m) and Sette Albi, to Rifugio Vincenzo Lancia (about 1,799 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.1 and 4.7 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Alpe Pozza - Vincenzo Lancia serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Trambileno’s animal regulation requires one in places open to the public and on paths for walking. Keep it on a short lead near grazing cows.",
+      tips: "Start at Giazzera: 6.3 km and about 732 m of climbing to Rifugio Vincenzo Lancia, then the same way back, about 5 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E101 Giazzera – Rifugio Vincenzo Lancia", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (PDF), Art. 10 and 12", url: "https://www.comune.trambileno.tn.it/content/download/854/14120/2/23015_Delibera%2BC_Allegato_Regolamento%2Banimali%2BTrambileno_definitivo.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.854468, lng: 11.098234, label: "The car park at Giazzera" },
+      desc: "SAT path 101 from Giazzera through the woods, past Keserle (1,360 m) and Sette Albi, to Rifugio Vincenzo Lancia at about 1,799 m: 12.7 km there and back with 757 m of climb, about 5 h 35."
+    },
+    'folgaria-sat-e104-rifugio-finonchio-fratelli-filzi': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Serrada – Rifugio Finonchio Fratelli Filzi”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Folgaria, Terragnolo, Rovereto. Dog rules: Folgaria: Regolamento di polizia urbana Art. 36, lead in places open to the public; Terragnolo: lead only on fair and market days in the villages, national rule; Rovereto: lead (town police fines, L’Adige). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 478 m of quiet lanes in all; no T2 or harder grade. Register: E104 SERRADA RIF. FINÓNCHIO "FRATELLI FILZI", grade T, 4430 m, no equipped stretch. Line: OSM hiking relation 1130765 (reg_ref E104), chained 4389 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 344 m up and 21 m down one way, high point 1592 m. Start access: car park within 200 m (OSM). Shade 75% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Serrada – Rifugio Finonchio Fratelli Filzi (Folgaria, Terragnolo, Rovereto, Vallagarina)",
+      distance: 8.8,
+      elevation: 365,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Serrada and Rifugio Finonchio Fratelli Filzi (4.4 km, grade T), with no climb or time. ORMA walks it there and back on the same path: 8.8 km with 365 m of climb, about 3 h 10, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Serrada (about 1,259 m), where SAT path 104 begins.",
+        "sequence": "Follow the red and white signs for SAT path 104 towards Rifugio Finonchio Fratelli Filzi. On the way the path passes Kan Puzen after about 1.1 km. It reaches Rifugio Finonchio Fratelli Filzi (about 1,581 m) after 4.4 km. Come back the same way.",
+        "switches": "SAT 104 signs from Serrada; past Kan Puzen; on to Rifugio Finonchio Fratelli Filzi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 104 (relation 1130765, reg_ref E104), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from The car park at Serrada, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 104 and Rifugio Finonchio Fratelli Filzi from Serrada, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.4 km, grade T, between Serrada and Rifugio Finonchio Fratelli Filzi (SAT, Catasto dei sentieri al 30.11.2025, path E104). There and back on the same path: 8.8 km with 365 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E104 “Serrada – Rifugio Finonchio Fratelli Filzi”",
+          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Rovereto: the town requires dogs on a lead; L’Adige reports the town police’s fines for dogs off the lead (the regulation’s article number was not found online)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Folgaria asks for dogs on a lead in places open to the public","Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead","About 478 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Serrada (about 1,259 m) through the woods, past Kan Puzen, to Rifugio Finonchio Fratelli Filzi (about 1,581 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Finonchio Fratelli Filzi serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public. Keep your dog on a lead: Rovereto requires one, and its town police fine owners whose dogs are off the lead.",
+      tips: "Start at Serrada: 4.4 km and about 344 m of climbing to Rifugio Finonchio Fratelli Filzi, then the same way back, about 3 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E104 Serrada – Rifugio Finonchio Fratelli Filzi", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "L’Adige: Rovereto, fines for dogs without a lead", url: "https://www.ladige.it/territori/rovereto/cani-fioccano-le-multe-per-i-guinzagli-mancanti-quasi-1700-interventi-dei-vigili-urbani-apbz9h9w" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.89044, lng: 11.153737, label: "The car park at Serrada" },
+      desc: "SAT path 104 from Serrada through the woods, past Kan Puzen, to Rifugio Finonchio Fratelli Filzi at about 1,581 m: 8.8 km there and back with 365 m of climb, about 3 h 10."
+    },
+    'ronzo-chienis-sat-o678-baita-biaena': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Chienis – Baita Biaena”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ronzo-Chienis. Dog rules: Ronzo-Chienis: no walk dog rule (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,314 m of quiet lanes in all; no T2 or harder grade. Register: O678 CHIENIS pr. BAITA BIAÉNA, grade E, 3610 m, no equipped stretch. Line: OSM hiking relation 1168054 (reg_ref O678), chained 3525 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 614 m up and 24 m down one way, high point 1548 m. Start access: car park within 200 m (OSM). Shade 69% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chienis – Baita Biaena (Ronzo-Chienis, Vallagarina)",
+      distance: 7,
+      elevation: 638,
+      hours: '4.28',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Chienis and Baita Biaena (3.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.0 km with 638 m of climb, about 4 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Chienis (about 954 m), where SAT path 678 begins.",
+        "sequence": "Follow the red and white signs for SAT path 678 towards Baita Biaena. It reaches Baita Biaena (about 1,548 m) after 3.5 km. Come back the same way.",
+        "switches": "SAT 678 signs from Chienis; on to Baita Biaena; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 678 (relation 1168054, reg_ref O678), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Parcheggio Antica Gardumo at Chienis, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 678 and Baita Biaena from Chienis, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.2 (OSM nodes 1309028368).",
+        elevation: "Official one way: 3.6 km, grade E, between Chienis and Baita Biaena (SAT, Catasto dei sentieri al 30.11.2025, path O678). There and back on the same path: 7.0 km with 638 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O678 “Chienis – Baita Biaena”",
+          "Comune di Ronzo-Chienis, Regolamento di polizia urbana (DCC 30 of 27 June 2002), Art. 23: in all public places dogs of any size must be led on a lead (at most 1 m from the owner); Art. 25: in public parks and gardens only on a lead. BUT Art. 26 “Accesso libero”: in areas open to the public outside the built-up area dogs may go off the lead under their keeper’s watch, the keeper carrying a lead and using it when needed. So the lead rule covers the village, not walks outside it.",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Chienis (about 954 m) through woods and clearings to Baita Biaena (about 1,548 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.3 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Chienis: 3.5 km and about 614 m of climbing to Baita Biaena, then the same way back, about 4 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O678 Chienis – Baita Biaena", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ronzo-Chienis, Regolamento di polizia urbana (PDF), Art. 23 and 26", url: "https://www.comune.ronzo-chienis.tn.it/content/download/499/8720/3/regolamento_di_polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.886453, lng: 10.94588, label: "Parcheggio Antica Gardumo at Chienis" },
+      desc: "SAT path 678 from Chienis through woods and clearings to Baita Biaena at about 1,548 m: 7.0 km there and back with 638 m of climb, about 4 h 15."
+    },
+    'terragnolo-sat-e107-zom-pra-del-finonchio': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Pornal – Zom - Prà del Finonchio”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Terragnolo, Rovereto. Dog rules: Terragnolo: lead only on fair and market days in the villages, national rule; Rovereto: lead (town police fines, L’Adige). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 26 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. Register: E107 PORNÀL - presso Diéneri ZÒM - Pra del Finónchio, grade E, 2390 m, no equipped stretch. Line: OSM hiking relation 2109548 (reg_ref E107), chained 2334 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 426 m up and 0 m down one way, high point 1582 m. Start access: car park within 200 m (OSM). Shade 60% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pornal – Zom - Prà del Finonchio (Terragnolo, Rovereto, Vallagarina)",
+      distance: 4.7,
+      elevation: 426,
+      hours: '2.86',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Pornal and Zom - Prà del Finonchio (2.4 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 4.7 km with 426 m of climb, about 2 h 50, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pornal (about 1,146 m), where SAT path 107 begins.",
+        "sequence": "Follow the red and white signs for SAT path 107 towards Zom - Prà del Finonchio. It reaches Zom - Prà del Finonchio (about 1,570 m) after 2.3 km. Come back the same way.",
+        "switches": "SAT 107 signs from Pornal; on to Zom - Prà del Finonchio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 107 (relation 2109548, reg_ref E107), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from The car park at Pornal, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 107 and Zom - Prà del Finonchio from Pornal, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1035934865).",
+        elevation: "Official one way: 2.4 km, grade E, between Pornal and Zom - Prà del Finonchio (SAT, Catasto dei sentieri al 30.11.2025, path E107). There and back on the same path: 4.7 km with 426 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E107 “Pornal – Zom - Prà del Finonchio”",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Rovereto: the town requires dogs on a lead; L’Adige reports the town police’s fines for dogs off the lead (the regulation’s article number was not found online)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead","About 3.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Pornal (about 1,146 m) through woods and clearings to Zom - Prà del Finonchio (about 1,570 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Rovereto requires one, and its town police fine owners whose dogs are off the lead.",
+      tips: "Start at Pornal: 2.3 km and about 426 m of climbing to Zom - Prà del Finonchio, then the same way back, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E107 Pornal – Zom - Prà del Finonchio", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "L’Adige: Rovereto, fines for dogs without a lead", url: "https://www.ladige.it/territori/rovereto/cani-fioccano-le-multe-per-i-guinzagli-mancanti-quasi-1700-interventi-dei-vigili-urbani-apbz9h9w" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.884685, lng: 11.133755, label: "The car park at Pornal" },
+      desc: "SAT path 107 from Pornal through woods and clearings to Zom - Prà del Finonchio at about 1,570 m: 4.7 km there and back with 426 m of climb, about 2 h 50."
+    },
+    'isera-sat-o642-malga-somator': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Patone – Malga Somator”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Isera, Mori. Dog rules: Isera: no walk dog rule (none); Mori: Regolamento per la detenzione e circolazione di animali Art. 9 and 11, lead in public places and on walking paths. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,000 m of quiet lanes in all; 2.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: O642 PATONE MALGA SOMATÓR, grade E, 3740 m, no equipped stretch. Line: OSM hiking relation 2594878 (reg_ref O642), chained 3640 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 713 m up and 0 m down one way, high point 1340 m. Start access: car park within 200 m (OSM). Shade 79% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Patone – Malga Somator (Isera, Mori, Vallagarina)",
+      distance: 7.3,
+      elevation: 713,
+      hours: '4.71',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Patone and Malga Somator (3.7 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.3 km with 713 m of climb, about 4 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Patone (about 627 m), where SAT path 642 begins.",
+        "sequence": "Follow the red and white signs for SAT path 642 towards Malga Somator. On the way the path passes Poia after about 0.7 km, Nandrom (1,118 m) after about 1.8 km and Bivio dei Laresi (1,277 m) after about 3.0 km. It reaches Malga Somator (about 1,330 m) after 3.6 km. Come back the same way.",
+        "switches": "SAT 642 signs from Patone; past Poia; past Nandrom; past Bivio dei Laresi; on to Malga Somator; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 642 (relation 2594878, reg_ref O642), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The car park at Patone, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 642 and Malga Somator from Patone, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.1, km 2.4 (OSM nodes 307705088, 1822053307, 568483351).",
+        elevation: "Official one way: 3.7 km, grade E, between Patone and Malga Somator (SAT, Catasto dei sentieri al 30.11.2025, path O642). There and back on the same path: 7.3 km with 713 m of climb in all, about 4 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O642 “Patone – Malga Somator”",
+          "Comune di Isera: no police, rural-police or animal regulation with a dog rule was found online (its published regulations list has only the Rovereto e Valli del Leno local-police corps regulation, no police-urbana or animal regulation), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Mori, Regolamento per la detenzione e circolazione di animali (DCC 15 of 21 May 2014), Art. 9 and 11: in squares, streets and places open to public transit dogs are always kept on a lead; in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 79,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Mori asks for dogs on a lead in places open to the public and on paths for walking","About 2.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Somator in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Patone (about 627 m) through the woods, past Poia and Nandrom (1,118 m), to Malga Somator (about 1,330 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 2.5 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Mori’s animal regulation requires one in places open to the public and on paths for walking. Keep it on a short lead near grazing cows.",
+      tips: "Start at Patone: 3.6 km and about 713 m of climbing to Malga Somator, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O642 Patone – Malga Somator", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Mori, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.mori.tn.it/content/download/878/14308/5/regolamento%2Bdetenzione%2Be%2Bcircolazione%2Banimali%2B-%2BDCC_%2B15-2014.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.901806, lng: 10.999341, label: "The car park at Patone" },
+      desc: "SAT path 642 from Patone through the woods, past Poia and Nandrom (1,118 m), to Malga Somator at about 1,330 m: 7.3 km there and back with 713 m of climb, about 4 h 45."
+    },
+    'trambileno-sat-e119-pian-del-cheserle': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Pozzacchio – Pian del Cheserle”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Trambileno. Dog rules: Trambileno: Regolamento per la detenzione e circolazione di animali Art. 10 and 12, lead in public places and on walking paths. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: E119 POZZACCHIO PIAN DEL CHÈSERLE, grade E, 3680 m, no equipped stretch. Line: OSM hiking relation 2728333 (reg_ref E119), chained 3571 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 603 m up and 11 m down one way, high point 1390 m. Start access: car park within 200 m (OSM). Shade 87% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pozzacchio – Pian del Cheserle (Trambileno, Vallagarina)",
+      distance: 7.1,
+      elevation: 614,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Pozzacchio and Pian del Cheserle (3.7 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 7.1 km with 614 m of climb, about 4 h 10, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pozzacchio (about 779 m), where SAT path 119 begins.",
+        "sequence": "Follow the red and white signs for SAT path 119 towards Pian del Cheserle. It reaches Pian del Cheserle (about 1,371 m) after 3.6 km. Come back the same way.",
+        "switches": "SAT 119 signs from Pozzacchio; on to Pian del Cheserle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 119 (relation 2728333, reg_ref E119), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The car park at Pozzacchio, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 119 and Pian del Cheserle from Pozzacchio, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 374200993, 374201043).",
+        elevation: "Official one way: 3.7 km, grade E, between Pozzacchio and Pian del Cheserle (SAT, Catasto dei sentieri al 30.11.2025, path E119). There and back on the same path: 7.1 km with 614 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E119 “Pozzacchio – Pian del Cheserle”",
+          "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (DCC 15 of 10 August 2023), Art. 10 and 12: in squares, streets and places open to public transit dogs are always kept on a lead; in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Trambileno asks for dogs on a lead in places open to the public and on paths for walking","About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Pozzacchio (about 779 m) through the woods to Pian del Cheserle (about 1,371 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Trambileno’s animal regulation requires one in places open to the public and on paths for walking.",
+      tips: "Start at Pozzacchio: 3.6 km and about 603 m of climbing to Pian del Cheserle, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E119 Pozzacchio – Pian del Cheserle", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (PDF), Art. 10 and 12", url: "https://www.comune.trambileno.tn.it/content/download/854/14120/2/23015_Delibera%2BC_Allegato_Regolamento%2Banimali%2BTrambileno_definitivo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.835328, lng: 11.082472, label: "The car park at Pozzacchio" },
+      desc: "SAT path 119 from Pozzacchio through the woods to Pian del Cheserle at about 1,371 m: 7.1 km there and back with 614 m of climb, about 4 h 10."
+    },
+    'terragnolo-sat-e148-passo-lucco': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Borcola – Passo Lucco”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Terragnolo. Dog rules: Terragnolo: lead only on fair and market days in the villages, national rule; N2000 IT3120100: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.8 km OSM sac_scale mountain_hiking (T2): caution line. Register: E148 MALGA BÓRCOLA PASSO LUCCO, grade E, 2580 m, no equipped stretch. Line: OSM hiking relation 2729854 (reg_ref E148), chained 2462 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 347 m up and 143 m down one way, high point 1401 m. Start access: public road within 200 m (OSM). Shade 94% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Borcola – Passo Lucco (Terragnolo, Val Posina – Novegno)",
+      distance: 4.9,
+      elevation: 490,
+      hours: '3.23',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Borcola and Passo Lucco (2.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 4.9 km with 490 m of climb, about 3 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Malga Borcola (about 1,189 m), where SAT path 148 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 148 towards Passo Lucco. On the way the path passes Malga Gulva after about 1.3 km. It reaches Passo Lucco (about 1,401 m) after 2.5 km. Come back the same way.",
+        "switches": "SAT 148 signs from Malga Borcola; past Malga Gulva; on to Passo Lucco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 148 (relation 2729854, reg_ref E148), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Malga Borcola, where SAT path 148 begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 148 and Passo Lucco from Malga Borcola, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.6 km, grade E, between Malga Borcola and Passo Lucco (SAT, Catasto dei sentieri al 30.11.2025, path E148). There and back on the same path: 4.9 km with 490 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E148 “Malga Borcola – Passo Lucco”",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3120100 Pasubio; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Borcola and Malga Gulva in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Val Posina – Novegno: from Malga Borcola (about 1,189 m) through the woods, past Malga Gulva, to Passo Lucco (about 1,401 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Borcola: 2.5 km and about 347 m of climbing to Passo Lucco, then the same way back, about 3 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E148 Malga Borcola – Passo Lucco", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.831872, lng: 11.205017, label: "Malga Borcola, where SAT path 148 begins" },
+      desc: "SAT path 148 from Malga Borcola through the woods, past Malga Gulva, to Passo Lucco at about 1,401 m: 4.9 km there and back with 490 m of climb, about 3 h 15."
+    },
+    'vallarsa-sat-e151-rifugio-campogrosso': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Camposilvano – Rifugio Campogrosso”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Vallarsa, Recoaro Terme. Dog rules: Vallarsa: no commune rule found, national rule; Recoaro Terme: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one; N2000 IT3120099: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,198 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. Register: E151 SP 219 PRESSO CAMPOSILVANO RIFUGIO CAMPOGROSSO, grade E, 5980 m, no equipped stretch. Line: OSM hiking relation 3155910 (reg_ref E151), chained 5894 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 530 m up and 45 m down one way, high point 1458 m. Start access: public road within 200 m (OSM). Shade 65% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Camposilvano – Rifugio Campogrosso (Vallarsa, Recoaro Terme, Piccole Dolomiti – Recoaro)",
+      distance: 11.8,
+      elevation: 575,
+      hours: '4.54',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Camposilvano and Rifugio Campogrosso (6.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 11.8 km with 575 m of climb, about 4 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Camposilvano (about 960 m), where SAT path 151 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 151 towards Rifugio Campogrosso. On the way the path passes Malga Ghegheni (1,317 m) after about 3.7 km, Malga Fondi di Campogrosso after about 5.0 km and Passo di Campogrosso (1,453 m) after about 5.5 km. It reaches Rifugio Campogrosso (about 1,446 m) after 5.9 km. Come back the same way.",
+        "switches": "SAT 151 signs from Camposilvano; past Malga Ghegheni; past Malga Fondi di Campogrosso; past Passo di Campogrosso; on to Rifugio Campogrosso; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 151 (relation 3155910, reg_ref E151), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Camposilvano, where SAT path 151 begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 151 and Rifugio Campogrosso from Camposilvano, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.0 km, grade E, between Camposilvano and Rifugio Campogrosso (SAT, Catasto dei sentieri al 30.11.2025, path E151). There and back on the same path: 11.8 km with 575 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E151 “Camposilvano – Rifugio Campogrosso”",
+          "Comune di Vallarsa: no police or animal regulation with a dog rule was found online (none of its published regulations has a dog rule), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Recoaro Terme: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "Natura 2000: the line crosses IT3120099 Piccole Dolomiti; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Ghegheni and Malga Storta in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Piccole Dolomiti – Recoaro: from Camposilvano (about 960 m) through woods and clearings, past Malga Ghegheni (1,317 m) and Malga Fondi di Campogrosso, to Rifugio Campogrosso (about 1,446 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Campogrosso serves drinks in its open season.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Camposilvano: 5.9 km and about 530 m of climbing to Rifugio Campogrosso, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E151 Camposilvano – Rifugio Campogrosso", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.755776, lng: 11.144215, label: "Camposilvano, where SAT path 151 begins" },
+      desc: "SAT path 151 from Camposilvano through woods and clearings, past Malga Ghegheni (1,317 m) and Malga Fondi di Campogrosso, to Rifugio Campogrosso at about 1,446 m: 11.8 km there and back with 575 m of climb, about 4 h 30."
+    },
+    'folgaria-sat-e136-bus-de-la-nef-de-la-coe': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Serrada – Bus de la Nef de la Coe”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Folgaria, Terragnolo. Dog rules: Folgaria: Regolamento di polizia urbana Art. 36, lead in places open to the public; Terragnolo: lead only on fair and market days in the villages, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 506 m of quiet lanes in all; 4.5 km OSM sac_scale mountain_hiking (T2): caution line. Register: E136 SERRADA BUS DE LA NÈF DE LE COE, grade E, 6000 m, no equipped stretch. Line: OSM hiking relation 3918015 (reg_ref E136), chained 5935 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 436 m up and 88 m down one way, high point 1659 m. Start access: car park within 200 m (OSM). Shade 31% from OSM forest polygons. Largest overlap with a live walk 28%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Serrada – Bus de la Nef de la Coe (Folgaria, Terragnolo, Vallagarina)",
+      distance: 11.9,
+      elevation: 524,
+      hours: '4.37',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Serrada and Bus de la Nef de la Coe (6.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 11.9 km with 524 m of climb, about 4 h 20, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Serrada (about 1,258 m), where SAT path 136 begins.",
+        "sequence": "Follow the red and white signs for SAT path 136 towards Bus de la Nef de la Coe. On the way the path passes Postazione antiaerea after about 0.7 km, Valletta after about 1.3 km, Alpe Cmbra Disc Golf Park after about 2.1 km and Forte Dosso delle Somme (1,670 m) after about 3.8 km. It reaches Bus de la Nef de la Coe (about 1,615 m) after 5.9 km. Come back the same way.",
+        "switches": "SAT 136 signs from Serrada; past Postazione antiaerea; past Valletta; past Alpe Cmbra Disc Golf Park; past Forte Dosso delle Somme; on to Bus de la Nef de la Coe; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 136 (relation 3918015, reg_ref E136), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from The car park at Serrada, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 136 and Bus de la Nef de la Coe from Serrada, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 306489533).",
+        elevation: "Official one way: 6.0 km, grade E, between Serrada and Bus de la Nef de la Coe (SAT, Catasto dei sentieri al 30.11.2025, path E136). There and back on the same path: 11.9 km with 524 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E136 “Serrada – Bus de la Nef de la Coe”",
+          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Folgaria asks for dogs on a lead in places open to the public","About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 506 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Alpe Cmbra Disc Golf Park and Caduti Malga Zonta in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Serrada (about 1,258 m) through woods and open meadows, past Postazione antiaerea and Valletta, to Bus de la Nef de la Coe (about 1,615 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Baita Tonda serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Serrada: 5.9 km and about 436 m of climbing to Bus de la Nef de la Coe, then the same way back, about 4 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E136 Serrada – Bus de la Nef de la Coe", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.890626, lng: 11.153914, label: "The car park at Serrada" },
+      desc: "SAT path 136 from Serrada through woods and open meadows, past Postazione antiaerea and Valletta, to Bus de la Nef de la Coe at about 1,615 m: 11.9 km there and back with 524 m of climb, about 4 h 20."
+    },
+    'vallarsa-sat-e122a-sella-della-trappola': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Valmorbia – Sella della Trappola”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Vallarsa. Dog rules: Vallarsa: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,542 m of quiet lanes in all; 3.0 km OSM sac_scale mountain_hiking (T2): caution line. Register: E122A VALMÒRBIA SELLA DELLA TRAPPOLA, grade E, 3040 m, no equipped stretch. Line: OSM hiking relation 5502479 (reg_ref E122A), chained 2905 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 757 m up and 0 m down one way, high point 1415 m. Start access: bus stop within 200 m (OSM). Shade 69% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valmorbia – Sella della Trappola (Vallarsa, Vallagarina)",
+      distance: 5.8,
+      elevation: 757,
+      hours: '4.76',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Valmorbia and Sella della Trappola (3.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.8 km with 757 m of climb, about 4 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Valmorbia (about 652 m), where SAT path 122A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 122A towards Sella della Trappola. On the way the path passes Calchera after about 0.9 km and Malga Trappola after about 2.5 km. It reaches Sella della Trappola (about 1,415 m) after 2.9 km. Come back the same way.",
+        "switches": "SAT 122A signs from Valmorbia; past Calchera; past Malga Trappola; on to Sella della Trappola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 122A (relation 5502479, reg_ref E122A), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Valmorbia, where SAT path 122A begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 122A and Sella della Trappola from Valmorbia, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.1 (OSM nodes 4999329561, 374273448).",
+        elevation: "Official one way: 3.0 km, grade E, between Valmorbia and Sella della Trappola (SAT, Catasto dei sentieri al 30.11.2025, path E122A). There and back on the same path: 5.8 km with 757 m of climb in all, about 4 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E122A “Valmorbia – Sella della Trappola”",
+          "Comune di Vallarsa: no police or animal regulation with a dog rule was found online (none of its published regulations has a dog rule), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Trappola in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Valmorbia (about 652 m) through woods and clearings, past Calchera and Malga Trappola, to Sella della Trappola (about 1,415 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Valmorbia: 2.9 km and about 757 m of climbing to Sella della Trappola, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E122A Valmorbia – Sella della Trappola", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.816763, lng: 11.09478, label: "Valmorbia, where SAT path 122A begins" },
+      desc: "SAT path 122A from Valmorbia through woods and clearings, past Calchera and Malga Trappola, to Sella della Trappola at about 1,415 m: 5.8 km there and back with 757 m of climb, about 4 h 45."
+    },
+    'vallarsa-sat-e122b-sella-della-trappola': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Cà d'Austria – Sella della Trappola”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Vallarsa. Dog rules: Vallarsa: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.9 km OSM sac_scale mountain_hiking (T2): caution line. Register: E122B CÀ D'AUSTRIA SELLA DELLA TRAPPOLA, grade E, 2850 m, no equipped stretch. Line: OSM hiking relation 7146982 (reg_ref E122B), chained 2742 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 667 m up and 13 m down one way, high point 1415 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cà d'Austria – Sella della Trappola (Vallarsa, Vallagarina)",
+      distance: 5.5,
+      elevation: 680,
+      hours: '4.31',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Cà d'Austria and Sella della Trappola (2.9 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.5 km with 680 m of climb, about 4 h 20, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cà d'Austria (about 761 m), where SAT path 122B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 122B towards Sella della Trappola. It reaches Sella della Trappola (about 1,415 m) after 2.7 km. Come back the same way.",
+        "switches": "SAT 122B signs from Cà d'Austria; on to Sella della Trappola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 122B (relation 7146982, reg_ref E122B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Cà d'Austria, where SAT path 122B begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 122B and Sella della Trappola from Cà d'Austria, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.9 km, grade E, between Cà d'Austria and Sella della Trappola (SAT, Catasto dei sentieri al 30.11.2025, path E122B). There and back on the same path: 5.5 km with 680 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E122B “Cà d'Austria – Sella della Trappola”",
+          "Comune di Vallarsa: no police or animal regulation with a dog rule was found online (none of its published regulations has a dog rule), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Cà d'Austria (about 761 m) through the woods to Sella della Trappola (about 1,415 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Cà d'Austria: 2.7 km and about 667 m of climbing to Sella della Trappola, then the same way back, about 4 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E122B Cà d'Austria – Sella della Trappola", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.794568, lng: 11.119583, label: "Cà d'Austria, where SAT path 122B begins" },
+      desc: "SAT path 122B from Cà d'Austria through the woods to Sella della Trappola at about 1,415 m: 5.5 km there and back with 680 m of climb, about 4 h 20."
+    },
+    'ledro-sat-o403-bocca-di-trat': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Lenzumo – Bocca di Trat”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ledro. Dog rules: Ledro: Regolamento di polizia urbana 2025 Art. 28, lead in places open to the public; Rete di Riserve Alpi Ledrensi: no dog rule; N2000 IT3120093: Trentino measures, no dog rule. Protected areas on the line (OSM): Rete di riserve Alpi Ledrensi. Roads: 0 m of tertiary or bigger road in all, 2,232 m of quiet lanes in all; 3.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: O403 LENZUMO BOCCA DI TRAT, grade E, 4530 m, no equipped stretch. Line: OSM hiking relation 1104557 (reg_ref O403), chained 4402 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 785 m up and 0 m down one way, high point 1575 m. Start access: car park within 200 m (OSM). Shade 85% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lenzumo – Bocca di Trat (Ledro, Garda Trentino)",
+      distance: 8.8,
+      elevation: 785,
+      hours: '5.29',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Lenzumo and Bocca di Trat (4.5 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 8.8 km with 785 m of climb, about 5 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Lenzumo (about 788 m), where SAT path 403 begins.",
+        "sequence": "Follow the red and white signs for SAT path 403 towards Bocca di Trat. On the way the path passes Val da Vai after about 1.9 km and Malga Trat after about 3.9 km. It reaches Bocca di Trat (about 1,573 m) after 4.4 km. Come back the same way.",
+        "switches": "SAT 403 signs from Lenzumo; past Val da Vai; past Malga Trat; on to Bocca di Trat; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 403 (relation 1104557, reg_ref O403), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from The car park at Lenzumo, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 403 and Bocca di Trat from Lenzumo, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.6 (OSM nodes 434490006).",
+        elevation: "Official one way: 4.5 km, grade E, between Lenzumo and Bocca di Trat (SAT, Catasto dei sentieri al 30.11.2025, path O403). There and back on the same path: 8.8 km with 785 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O403 “Lenzumo – Bocca di Trat”",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains",
+          "Rete di Riserve Alpi Ledrensi (Provincia di Trento network of reserves): no dog rule of its own",
+          "Natura 2000: the line crosses IT3120093 Crinale Pichea - Rocchetta; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains","About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Trat in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Lenzumo (about 788 m) through the woods, past Val da Vai and Malga Trat, to Bocca di Trat (about 1,573 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.8 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Ledro’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Lenzumo: 4.4 km and about 785 m of climbing to Bocca di Trat, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O403 Lenzumo – Bocca di Trat", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.912684, lng: 10.730243, label: "The car park at Lenzumo" },
+      desc: "SAT path 403 from Lenzumo through the woods, past Val da Vai and Malga Trat, to Bocca di Trat at about 1,573 m: 8.8 km there and back with 785 m of climb, about 5 h 15."
+    },
+    'tenno-sat-o480-bosco-monte-san-pietro': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Tenno - Revedù – Bosco Monte San Pietro”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Tenno. Dog rules: Tenno: Regolamento di polizia urbana Art. 28, lead in places open to the public. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,462 m of quiet lanes in all; 1.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: O480 REVEDÙ BOSCO MONTE SAN PIETRO, grade E, 4110 m, no equipped stretch. Line: OSM hiking relation 2222853 (reg_ref O480), chained 4034 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 554 m up and 20 m down one way, high point 1010 m. Start access: car park within 200 m (OSM). Shade 75% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tenno - Revedù – Bosco Monte San Pietro (Tenno, Garda Trentino)",
+      distance: 8.1,
+      elevation: 574,
+      hours: '4.07',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Tenno - Revedù and Bosco Monte San Pietro (4.1 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 8.1 km with 574 m of climb, about 4 h 05, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Tenno - Revedù (about 471 m), where SAT path 480 begins.",
+        "sequence": "Follow the red and white signs for SAT path 480 towards Bosco Monte San Pietro. On the way the path passes Vandrino (470 m) after about 0.7 km, Lanzola (520 m) after about 1.2 km and Pozze (650 m) after about 1.9 km. It reaches Bosco Monte San Pietro (about 1,010 m) after 4.0 km. Come back the same way.",
+        "switches": "SAT 480 signs from Tenno - Revedù; past Vandrino; past Lanzola; past Pozze; on to Bosco Monte San Pietro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 480 (relation 2222853, reg_ref O480), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from The car park at Tenno - Revedù, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 8.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 480 and Bosco Monte San Pietro from Tenno - Revedù, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.8 (OSM nodes 300643523).",
+        elevation: "Official one way: 4.1 km, grade E, between Tenno - Revedù and Bosco Monte San Pietro (SAT, Catasto dei sentieri al 30.11.2025, path O480). There and back on the same path: 8.1 km with 574 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O480 “Tenno - Revedù – Bosco Monte San Pietro”",
+          "Comune di Tenno, Regolamento di polizia urbana, Art. 28 “Cani”: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Tenno asks for dogs on a lead of at most 1.5 m in places open to the public","About 1.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Tenno - Revedù (about 471 m) through the woods, past Vandrino (470 m) and Lanzola (520 m), to Bosco Monte San Pietro (about 1,010 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 1.9 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Tenno’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public.",
+      tips: "Start at Tenno - Revedù: 4.0 km and about 554 m of climbing to Bosco Monte San Pietro, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O480 Tenno - Revedù – Bosco Monte San Pietro", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Tenno, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.tenno.tn.it/content/download/2687/37862/file/REGOLAMENTO_POLIZIA_URBANA_F.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.921183, lng: 10.833655, label: "The car park at Tenno - Revedù" },
+      desc: "SAT path 480 from Tenno - Revedù through the woods, past Vandrino (470 m) and Lanzola (520 m), to Bosco Monte San Pietro at about 1,010 m: 8.1 km there and back with 574 m of climb, about 4 h 05."
+    },
+    'tenno-sat-o412-malga-di-tenno': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Sella Monte Calino – Malga di Tenno”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Tenno. Dog rules: Tenno: Regolamento di polizia urbana Art. 28, lead in places open to the public. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. Register: O412 pr. SELLA DEL CALINO MALGA TÉNNO, grade E, 3070 m, no equipped stretch. Line: OSM hiking relation 3148515 (reg_ref O412), chained 2966 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 598 m up and 16 m down one way, high point 1570 m. Start access: car park within 200 m (OSM). Shade 96% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sella Monte Calino – Malga di Tenno (Tenno, Garda Trentino)",
+      distance: 5.9,
+      elevation: 614,
+      hours: '4.02',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Sella Monte Calino and Malga di Tenno (3.1 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.9 km with 614 m of climb, about 4 h, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Sella Monte Calino (about 967 m), where SAT path 412 begins.",
+        "sequence": "Follow the red and white signs for SAT path 412 towards Malga di Tenno. On the way the path passes Sella di Castiol (1,346 m) after about 1.3 km. It reaches Malga di Tenno (about 1,554 m) after 3.0 km. Come back the same way.",
+        "switches": "SAT 412 signs from Sella Monte Calino; past Sella di Castiol; on to Malga di Tenno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 412 (relation 3148515, reg_ref O412), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Parcheggio Rifugio San Pietro at Sella Monte Calino, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 412 and Malga di Tenno from Sella Monte Calino, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.1 km, grade E, between Sella Monte Calino and Malga di Tenno (SAT, Catasto dei sentieri al 30.11.2025, path O412). There and back on the same path: 5.9 km with 614 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O412 “Sella Monte Calino – Malga di Tenno”",
+          "Comune di Tenno, Regolamento di polizia urbana, Art. 28 “Cani”: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Tenno asks for dogs on a lead of at most 1.5 m in places open to the public","About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga di Tenno in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Sella Monte Calino (about 967 m) through the woods, past Sella di Castiol (1,346 m), to Malga di Tenno (about 1,554 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Tenno’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Sella Monte Calino: 3.0 km and about 598 m of climbing to Malga di Tenno, then the same way back, about 4 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O412 Sella Monte Calino – Malga di Tenno", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Tenno, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.tenno.tn.it/content/download/2687/37862/file/REGOLAMENTO_POLIZIA_URBANA_F.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.941085, lng: 10.837006, label: "Parcheggio Rifugio San Pietro at Sella Monte Calino" },
+      desc: "SAT path 412 from Sella Monte Calino through the woods, past Sella di Castiol (1,346 m), to Malga di Tenno at about 1,554 m: 5.9 km there and back with 614 m of climb, about 4 h."
+    },
+    'comano-terme-sat-o410-ex-malga-lomasone': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Calino – Ex Malga Lomasone”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Comano Terme, Tenno. Dog rules: Comano Terme: lead (primary); Tenno: Regolamento di polizia urbana Art. 28, lead in places open to the public. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,156 m of quiet lanes in all; 1.6 km OSM sac_scale mountain_hiking (T2): caution line. Register: O410 ex MALGA LOMASONE CALINO, grade E, 5340 m, no equipped stretch. Line: OSM hiking relation 3186858 (reg_ref O410), chained 5303 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 43 m up and 446 m down one way, high point 977 m. Start access: car park within 200 m (OSM). Shade 87% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Calino – Ex Malga Lomasone (Comano Terme, Tenno, Garda Trentino)",
+      distance: 10.6,
+      elevation: 489,
+      hours: '3.95',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Calino and Ex Malga Lomasone (5.3 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 10.6 km with 489 m of climb, about 3 h 55, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Calino (about 947 m), where SAT path 410 begins.",
+        "sequence": "Follow the red and white signs for SAT path 410 towards Ex Malga Lomasone. On the way the path passes Sella di Calino (966 m) after about 0.4 km, Prà de Vespana (791 m) after about 2.2 km, Maròc del Baco (660 m) after about 2.9 km and Pozza del Prete after about 3.4 km. It reaches Ex Malga Lomasone (about 547 m) after 5.3 km. Come back the same way.",
+        "switches": "SAT 410 signs from Calino; past Sella di Calino; past Prà de Vespana; past Maròc del Baco; past Pozza del Prete; on to Ex Malga Lomasone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 410 (relation 3186858, reg_ref O410), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.3 km from Parcheggio Rifugio San Pietro at Calino, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 410 and Ex Malga Lomasone from Calino, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 3186284746).",
+        elevation: "Official one way: 5.3 km, grade E, between Calino and Ex Malga Lomasone (SAT, Catasto dei sentieri al 30.11.2025, path O410). There and back on the same path: 10.6 km with 489 m of climb in all, about 3 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O410 “Calino – Ex Malga Lomasone”",
+          "Comune di Comano Terme, Regolamento riportante le norme per la detenzione e circolazione di animali (Unione dei Comuni di Bleggio Inferiore e Lomaso, deliberation 26 of 28 December 2007), Art. 9: dogs always on a lead in squares, parks, streets and places open to the public, country and mountain roads included; Art. 11: a lead able to hold the dog (as cited in earlier batches; scripts/rules.py wrongly defaults it to none).",
+          "Comune di Tenno, Regolamento di polizia urbana, Art. 28 “Cani”: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Comano Terme asks for dogs on a lead in places open to the public","Tenno asks for dogs on a lead of at most 1.5 m in places open to the public","About 1.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Lomasone and Ex Malga Lomasone in summer: keep your dog on a short lead near the herd and walk calmly past"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Calino (about 947 m) through the woods, past Sella di Calino (966 m) and Prà de Vespana (791 m), to Ex Malga Lomasone (about 547 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Comano Terme requires one in places open to the public. Keep your dog on a lead: Tenno’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Calino: 5.3 km and about 43 m of climbing to Ex Malga Lomasone, then the same way back, about 3 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O410 Calino – Ex Malga Lomasone", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Comano Terme, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9", url: "https://www.comune.comanoterme.tn.it/content/download/669/11461/file/regolamento_ANIMALI.pdf" },
+        { label: "Comune di Tenno, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.tenno.tn.it/content/download/2687/37862/file/REGOLAMENTO_POLIZIA_URBANA_F.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.938024, lng: 10.837046, label: "Parcheggio Rifugio San Pietro at Calino" },
+      desc: "SAT path 410 from Calino through the woods, past Sella di Calino (966 m) and Prà de Vespana (791 m), to Ex Malga Lomasone at about 547 m: 10.6 km there and back with 489 m of climb, about 3 h 55."
+    },
+    'ledro-sat-o459b-bochet-de-zori': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Lenzumo – Bochet de Zori”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ledro. Dog rules: Ledro: Regolamento di polizia urbana 2025 Art. 28, lead in places open to the public. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 254 m of quiet lanes in all; 3.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: O459B LENZUMO BOCHÉT DE ZORI, grade E, 2040 m, no equipped stretch. Line: OSM hiking relation 3413548 (reg_ref O459B), chained 1976 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 388 m up and 12 m down one way, high point 1186 m. Start access: car park within 200 m (OSM). Shade 88% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lenzumo – Bochet de Zori (Ledro, Garda Trentino)",
+      distance: 4,
+      elevation: 400,
+      hours: '2.63',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Lenzumo and Bochet de Zori (2.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 4.0 km with 400 m of climb, about 2 h 40, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Lenzumo (about 796 m), where SAT path 459B begins.",
+        "sequence": "Follow the red and white signs for SAT path 459B towards Bochet de Zori. On the way the path passes Grotte de Pigole after about 0.8 km. It reaches Bochet de Zori (about 1,171 m) after 2.0 km. Come back the same way.",
+        "switches": "SAT 459B signs from Lenzumo; past Grotte de Pigole; on to Bochet de Zori; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 459B (relation 3413548, reg_ref O459B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from The car park at Lenzumo, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 459B and Bochet de Zori from Lenzumo, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start (OSM nodes 364051691, 2606082892, 11533207287).",
+        elevation: "Official one way: 2.0 km, grade E, between Lenzumo and Bochet de Zori (SAT, Catasto dei sentieri al 30.11.2025, path O459B). There and back on the same path: 4.0 km with 400 m of climb in all, about 2 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O459B “Lenzumo – Bochet de Zori”",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains","About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 254 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Lenzumo (about 796 m) through the woods, past Grotte de Pigole, to Bochet de Zori (about 1,171 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Ledro’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public.",
+      tips: "Start at Lenzumo: 2.0 km and about 388 m of climbing to Bochet de Zori, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O459B Lenzumo – Bochet de Zori", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.913348, lng: 10.726423, label: "The car park at Lenzumo" },
+      desc: "SAT path 459B from Lenzumo through the woods, past Grotte de Pigole, to Bochet de Zori at about 1,171 m: 4.0 km there and back with 400 m of climb, about 2 h 40."
+    },
+    'ledro-sat-o452b-baita-vesi': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Ponte dei Carri – Baita Vesì”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ledro. Dog rules: Ledro: Regolamento di polizia urbana 2025 Art. 28, lead in places open to the public; Rete di Riserve Alpi Ledrensi: no dog rule. Protected areas on the line (OSM): Rete di riserve Alpi Ledrensi. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Register: O452B PONTE DEI CARRI BAITA VESÌ, grade E, 2510 m, no equipped stretch. Line: OSM hiking relation 3438621 (reg_ref O452B), chained 2410 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 606 m up and 0 m down one way, high point 1518 m. Start access: public road within 200 m (OSM). Shade 98% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte dei Carri – Baita Vesì (Ledro, Garda Trentino)",
+      distance: 4.8,
+      elevation: 606,
+      hours: '3.84',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Ponte dei Carri and Baita Vesì (2.5 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 4.8 km with 606 m of climb, about 3 h 50, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ponte dei Carri (about 910 m), where SAT path 452B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 452B towards Baita Vesì. It reaches Baita Vesì (about 1,518 m) after 2.4 km. Come back the same way.",
+        "switches": "SAT 452B signs from Ponte dei Carri; on to Baita Vesì; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 452B (relation 3438621, reg_ref O452B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Ponte dei Carri, where SAT path 452B begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 452B and Baita Vesì from Ponte dei Carri, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.5 km, grade E, between Ponte dei Carri and Baita Vesì (SAT, Catasto dei sentieri al 30.11.2025, path O452B). There and back on the same path: 4.8 km with 606 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O452B “Ponte dei Carri – Baita Vesì”",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains",
+          "Rete di Riserve Alpi Ledrensi (Provincia di Trento network of reserves): no dog rule of its own",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains","Cows may graze around Malga Vesi in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Ponte dei Carri (about 910 m) through the woods to Baita Vesì (about 1,518 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Ledro’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Ponte dei Carri: 2.4 km and about 606 m of climbing to Baita Vesì, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O452B Ponte dei Carri – Baita Vesì", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.934753, lng: 10.735029, label: "Ponte dei Carri, where SAT path 452B begins" },
+      desc: "SAT path 452B from Ponte dei Carri through the woods to Baita Vesì at about 1,518 m: 4.8 km there and back with 606 m of climb, about 3 h 50."
+    },
+    'comano-terme-sat-o333-passo-del-gotro': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Rifugio Ghedina – Passo del Gotro”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Comano Terme. Dog rules: Comano Terme: lead (primary); Parco Naturale Adamello Brenta: Art. 28 c.6 c, lead always; N2000 IT3120159: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 3,164 m of quiet lanes in all; 3.9 km OSM sac_scale mountain_hiking (T2): caution line. Register: O333 RIFUGIO GHEDINA PASSO DEL GOTRO, grade E, 4930 m, no equipped stretch. Line: OSM hiking relation 6449921 (reg_ref O333), chained 4829 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 714 m up and 0 m down one way, high point 1856 m. Start access: car park within 200 m (OSM). Shade 56% from OSM forest polygons. Largest overlap with a live walk 59%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Ghedina – Passo del Gotro (Comano Terme, Val Rendena)",
+      distance: 9.7,
+      elevation: 714,
+      hours: '5.02',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Rifugio Ghedina and Passo del Gotro (4.9 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 9.7 km with 714 m of climb, about 5 h, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Rifugio Ghedina (about 1,137 m), where SAT path 333 begins.",
+        "sequence": "Follow the red and white signs for SAT path 333 towards Passo del Gotro. On the way the path passes Malga Nambi after about 2.5 km. It reaches Passo del Gotro (about 1,856 m) after 4.8 km. Come back the same way.",
+        "switches": "SAT 333 signs from Rifugio Ghedina; past Malga Nambi; on to Passo del Gotro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 333 (relation 6449921, reg_ref O333), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from Parcheggio Ghedina at Rifugio Ghedina, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 333 and Passo del Gotro from Rifugio Ghedina, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.5 (OSM nodes 299927451).",
+        elevation: "Official one way: 4.9 km, grade E, between Rifugio Ghedina and Passo del Gotro (SAT, Catasto dei sentieri al 30.11.2025, path O333). There and back on the same path: 9.7 km with 714 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O333 “Rifugio Ghedina – Passo del Gotro”",
+          "Comune di Comano Terme, Regolamento riportante le norme per la detenzione e circolazione di animali (Unione dei Comuni di Bleggio Inferiore e Lomaso, deliberation 26 of 28 December 2007), Art. 9: dogs always on a lead in squares, parks, streets and places open to the public, country and mountain roads included; Art. 11: a lead able to hold the dog (as cited in earlier batches; scripts/rules.py wrongly defaults it to none).",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park; in zone A (riserve integrali) walkers keep to the marked paths (Art. 36 c.1 b)",
+          "Natura 2000: the line crosses IT3120159 Brenta; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Comano Terme asks for dogs on a lead in places open to the public","The Adamello Brenta nature park asks for dogs on a lead everywhere in the park","About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 3.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Nambi in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Val Rendena: from Rifugio Ghedina (about 1,137 m) through woods and clearings, past Malga Nambi, to Passo del Gotro (about 1,856 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.6 km from the start; check it is flowing, and bring water and a bowl for your dog. Rifugio Ghedina serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Comano Terme requires one in places open to the public. Keep your dog on a lead: the Adamello Brenta park rules require one everywhere in the park. Keep it on a short lead near grazing cows.",
+      tips: "Start at Rifugio Ghedina: 4.8 km and about 714 m of climbing to Passo del Gotro, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O333 Rifugio Ghedina – Passo del Gotro", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Comano Terme, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9", url: "https://www.comune.comanoterme.tn.it/content/download/669/11461/file/regolamento_ANIMALI.pdf" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.115778, lng: 10.808534, label: "Parcheggio Ghedina at Rifugio Ghedina" },
+      desc: "SAT path 333 from Rifugio Ghedina through woods and clearings, past Malga Nambi, to Passo del Gotro at about 1,856 m: 9.7 km there and back with 714 m of climb, about 5 h."
+    },
+    'ledro-sat-o435-bocca-di-saval': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Trat – Bocca di Saval”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ledro. Dog rules: Ledro: Regolamento di polizia urbana 2025 Art. 28, lead in places open to the public; Rete di Riserve Alpi Ledrensi: no dog rule; N2000 IT3120093: Trentino measures, no dog rule. Protected areas on the line (OSM): Rete di riserve Alpi Ledrensi. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. Register: O435 MALGA TRAT BOCCA DE SAVÀL, grade E, 2410 m, no equipped stretch. Line: OSM hiking relation 6585815 (reg_ref O435), chained 2353 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 304 m up and 58 m down one way, high point 1789 m. Start access: car park within 200 m (OSM). Shade 61% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Trat – Bocca di Saval (Ledro, Garda Trentino)",
+      distance: 4.7,
+      elevation: 362,
+      hours: '2.52',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Trat and Bocca di Saval (2.4 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 4.7 km with 362 m of climb, about 2 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga Trat (about 1,504 m), where SAT path 435 begins.",
+        "sequence": "Follow the red and white signs for SAT path 435 towards Bocca di Saval. On the way the path passes Bochét de Carét (1,807 m) after about 2.1 km. It reaches Bocca di Saval (about 1,743 m) after 2.4 km. Come back the same way.",
+        "switches": "SAT 435 signs from Malga Trat; past Bochét de Carét; on to Bocca di Saval; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 435 (relation 6585815, reg_ref O435), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from The car park at Malga Trat, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 435 and Bocca di Saval from Malga Trat, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 434490006).",
+        elevation: "Official one way: 2.4 km, grade E, between Malga Trat and Bocca di Saval (SAT, Catasto dei sentieri al 30.11.2025, path O435). There and back on the same path: 4.7 km with 362 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O435 “Malga Trat – Bocca di Saval”",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains",
+          "Rete di Riserve Alpi Ledrensi (Provincia di Trento network of reserves): no dog rule of its own",
+          "Natura 2000: the line crosses IT3120093 Crinale Pichea - Rocchetta; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains","About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Malga Trat (about 1,504 m) through woods and clearings, past Bochét de Carét (1,807 m), to Bocca di Saval (about 1,743 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Ledro’s police regulation requires one, at most 1.5 m, in urban areas and places open to the public.",
+      tips: "Start at Malga Trat: 2.4 km and about 304 m of climbing to Bocca di Saval, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O435 Malga Trat – Bocca di Saval", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.924015, lng: 10.761572, label: "The car park at Malga Trat" },
+      desc: "SAT path 435 from Malga Trat through woods and clearings, past Bochét de Carét (1,807 m), to Bocca di Saval at about 1,743 m: 4.7 km there and back with 362 m of climb, about 2 h 30."
+    },
+    'sella-giudicarie-sat-o223b-ponte-pianone': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Acquaforta – Ponte Pianone”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sella Giudicarie. Dog rules: Sella Giudicarie: lead (primary); Parco Naturale Adamello Brenta: Art. 28 c.6 c, lead always; N2000 IT3120158: Trentino measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Register: O223B PONTE PIANONE MALGA ACQUAFORTA, grade E, 990 m, no equipped stretch. Line: OSM hiking relation 7422687 (reg_ref O223B), chained 972 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 154 m up and 0 m down one way, high point 1388 m. Start access: car park within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Acquaforta – Ponte Pianone (Sella Giudicarie, Val Rendena)",
+      distance: 1.9,
+      elevation: 154,
+      hours: '1.06',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Acquaforta and Ponte Pianone (1.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 1.9 km with 154 m of climb, about 1 h 05, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga Acquaforta (about 1,235 m), where SAT path 223B begins.",
+        "sequence": "Follow the red and white signs for SAT path 223B towards Ponte Pianone. It reaches Ponte Pianone (about 1,387 m) after 1.0 km. Come back the same way.",
+        "switches": "SAT 223B signs from Malga Acquaforta; on to Ponte Pianone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 223B (relation 7422687, reg_ref O223B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from The car park at Malga Acquaforta, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 223B and Ponte Pianone from Malga Acquaforta, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.4, km 0.8 (OSM nodes 11181550396, 3740388246).",
+        elevation: "Official one way: 1.0 km, grade E, between Malga Acquaforta and Ponte Pianone (SAT, Catasto dei sentieri al 30.11.2025, path O223B). There and back on the same path: 1.9 km with 154 m of climb in all, about 1 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O223B “Malga Acquaforta – Ponte Pianone”",
+          "Comune di Sella Giudicarie, Norme per la detenzione e circolazione di animali (scanned PDF; the approval deliberation is not shown), Art. 7 c.1: in squares, streets and places open to public transit dogs always on a lead, held by a person able to restrain them; c.2: they may be let off, always muzzled and watched, only where they cause no hindrance, danger or nuisance; Art. 10: in public gardens, parks and green areas only on a lead.",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park; in zone A (riserve integrali) walkers keep to the marked paths (Art. 36 c.1 b)",
+          "Natura 2000: the line crosses IT3120158 Adamello Presanella; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Sella Giudicarie asks for dogs on a lead in places open to the public","The Adamello Brenta nature park asks for dogs on a lead everywhere in the park","Cows may graze around Malga Acquaforte in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Val Rendena: from Malga Acquaforta (about 1,235 m) through the woods to Ponte Pianone (about 1,387 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Sella Giudicarie requires one in places open to the public. Keep your dog on a lead: the Adamello Brenta park rules require one everywhere in the park. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Acquaforta: 1.0 km and about 154 m of climbing to Ponte Pianone, then the same way back, about 1 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O223B Malga Acquaforta – Ponte Pianone", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Sella Giudicarie, Regolamento detenzione e circolazione di animali (PDF, scanned), Art. 7 and 10", url: "https://www.comune.sellagiudicarie.tn.it/content/download/537/8017/2/Regolamento+detenzione+e+circolazione+di+animali.pdf" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.039928, lng: 10.63197, label: "The car park at Malga Acquaforta" },
+      desc: "SAT path 223B from Malga Acquaforta through the woods to Ponte Pianone at about 1,387 m: 1.9 km there and back with 154 m of climb, about 1 h 05."
+    },
+    'sella-giudicarie-sat-o262b-malga-maggiasone': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga d'Arnò – Malga Maggiasone”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sella Giudicarie. Dog rules: Sella Giudicarie: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.0 km OSM sac_scale mountain_hiking (T2): caution line. Register: O262B MALGA D'ARNÒ MALGA MAGGIASONE, grade E, 2500 m, no equipped stretch. Line: OSM hiking relation 7457757 (reg_ref O262B), chained 2483 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 147 m up and 0 m down one way, high point 1729 m. Start access: car park within 200 m (OSM). Shade 39% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga d'Arnò – Malga Maggiasone (Sella Giudicarie, Giudicarie)",
+      distance: 5,
+      elevation: 147,
+      hours: '1.63',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga d'Arnò and Malga Maggiasone (2.5 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.0 km with 147 m of climb, about 1 h 40, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga d'Arnò (about 1,574 m), where SAT path 262B begins.",
+        "sequence": "Follow the red and white signs for SAT path 262B towards Malga Maggiasone. It reaches Malga Maggiasone (about 1,722 m) after 2.5 km. Come back the same way.",
+        "switches": "SAT 262B signs from Malga d'Arnò; on to Malga Maggiasone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 262B (relation 7457757, reg_ref O262B), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from The car park at Malga d'Arnò, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 262B and Malga Maggiasone from Malga d'Arnò, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.3 (OSM nodes 2427079982).",
+        elevation: "Official one way: 2.5 km, grade E, between Malga d'Arnò and Malga Maggiasone (SAT, Catasto dei sentieri al 30.11.2025, path O262B). There and back on the same path: 5.0 km with 147 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O262B “Malga d'Arnò – Malga Maggiasone”",
+          "Comune di Sella Giudicarie, Norme per la detenzione e circolazione di animali (scanned PDF; the approval deliberation is not shown), Art. 7 c.1: in squares, streets and places open to public transit dogs always on a lead, held by a person able to restrain them; c.2: they may be let off, always muzzled and watched, only where they cause no hindrance, danger or nuisance; Art. 10: in public gardens, parks and green areas only on a lead.",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 39,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sella Giudicarie asks for dogs on a lead in places open to the public","About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga D'Arnò and Malga Maggiasone in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet SAT path in the Giudicarie: from Malga d'Arnò (about 1,574 m) through woods and open meadows to Malga Maggiasone (about 1,722 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.5 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Sella Giudicarie requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga d'Arnò: 2.5 km and about 147 m of climbing to Malga Maggiasone, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O262B Malga d'Arnò – Malga Maggiasone", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Sella Giudicarie, Regolamento detenzione e circolazione di animali (PDF, scanned), Art. 7 and 10", url: "https://www.comune.sellagiudicarie.tn.it/content/download/537/8017/2/Regolamento+detenzione+e+circolazione+di+animali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.021791, lng: 10.612982, label: "The car park at Malga d'Arnò" },
+      desc: "SAT path 262B from Malga d'Arnò through woods and open meadows to Malga Maggiasone at about 1,722 m: 5.0 km there and back with 147 m of climb, about 1 h 40."
+    },
+    'sella-giudicarie-sat-o264a-ponte-pianone': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Coel – Ponte Pianone”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sella Giudicarie. Dog rules: Sella Giudicarie: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Register: O264A PONTE PIANONE MALGA CÓEL o CÓAL, grade E, 1600 m, no equipped stretch. Line: OSM hiking relation 7458954 (reg_ref O264A), chained 1456 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 589 m up and 0 m down one way, high point 1829 m. Start access: car park within 200 m (OSM). Shade 81% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Coel – Ponte Pianone (Sella Giudicarie, Val Rendena)",
+      distance: 2.9,
+      elevation: 589,
+      hours: '3.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Coel and Ponte Pianone (1.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 2.9 km with 589 m of climb, about 3 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga Coel (about 1,240 m), where SAT path 264A begins.",
+        "sequence": "Follow the red and white signs for SAT path 264A towards Ponte Pianone. It reaches Ponte Pianone (about 1,829 m) after 1.5 km. Come back the same way.",
+        "switches": "SAT 264A signs from Malga Coel; on to Ponte Pianone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 264A (relation 7458954, reg_ref O264A), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from The car park at Malga Coel, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 264A and Ponte Pianone from Malga Coel, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.6 km, grade E, between Malga Coel and Ponte Pianone (SAT, Catasto dei sentieri al 30.11.2025, path O264A). There and back on the same path: 2.9 km with 589 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O264A “Malga Coel – Ponte Pianone”",
+          "Comune di Sella Giudicarie, Norme per la detenzione e circolazione di animali (scanned PDF; the approval deliberation is not shown), Art. 7 c.1: in squares, streets and places open to public transit dogs always on a lead, held by a person able to restrain them; c.2: they may be let off, always muzzled and watched, only where they cause no hindrance, danger or nuisance; Art. 10: in public gardens, parks and green areas only on a lead.",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Sella Giudicarie asks for dogs on a lead in places open to the public","About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Coel in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Val Rendena: from Malga Coel (about 1,240 m) through the woods to Ponte Pianone (about 1,829 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Sella Giudicarie requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Coel: 1.5 km and about 589 m of climbing to Ponte Pianone, then the same way back, about 3 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O264A Malga Coel – Ponte Pianone", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Sella Giudicarie, Regolamento detenzione e circolazione di animali (PDF, scanned), Art. 7 and 10", url: "https://www.comune.sellagiudicarie.tn.it/content/download/537/8017/2/Regolamento+detenzione+e+circolazione+di+animali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.040003, lng: 10.632422, label: "The car park at Malga Coel" },
+      desc: "SAT path 264A from Malga Coel through the woods to Ponte Pianone at about 1,829 m: 2.9 km there and back with 589 m of climb, about 3 h 30."
+    },
+    'ronzo-chienis-sat-o623-malga-campo-di-arco': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo Bordala – Malga Campo di Arco”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ronzo-Chienis, Villa Lagarina, Arco. Dog rules: Ronzo-Chienis: no walk dog rule (primary); Villa Lagarina: lead (primary); Arco: Regolamento intercomunale di polizia urbana Art. 28, lead in the whole commune. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 96 m of quiet lanes in all; 6.9 km OSM sac_scale mountain_hiking (T2): caution line. Register: O623 PASSO BORDALA pr. MALGA CAMPO DI ARCO, grade E, 5220 m, no equipped stretch. Line: OSM hiking relation 949849 (reg_ref O623), chained 5128 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 403 m up and 300 m down one way, high point 1664 m. Start access: car park within 200 m (OSM). Shade 54% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Bordala – Malga Campo di Arco (Ronzo-Chienis, Villa Lagarina, Arco, Vallagarina)",
+      distance: 10.3,
+      elevation: 703,
+      hours: '5.03',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Passo Bordala and Malga Campo di Arco (5.2 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 10.3 km with 703 m of climb, about 5 h, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Passo Bordala (about 1,267 m), where SAT path 623 begins.",
+        "sequence": "Follow the red and white signs for SAT path 623 towards Malga Campo di Arco. On the way the path passes Spiaz dal Fen (1,340 m) after about 1.6 km and La Bassa Madonnina (1,684 m) after about 3.1 km. It reaches Malga Campo di Arco (about 1,377 m) after 5.1 km. Come back the same way.",
+        "switches": "SAT 623 signs from Passo Bordala; past Spiaz dal Fen; past La Bassa Madonnina; on to Malga Campo di Arco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 623 (relation 949849, reg_ref O623), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from The car park at Passo Bordala, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 623 and Malga Campo di Arco from Passo Bordala, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.2 km, grade E, between Passo Bordala and Malga Campo di Arco (SAT, Catasto dei sentieri al 30.11.2025, path O623). There and back on the same path: 10.3 km with 703 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O623 “Passo Bordala – Malga Campo di Arco”",
+          "Comune di Ronzo-Chienis, Regolamento di polizia urbana (DCC 30 of 27 June 2002), Art. 23: in all public places dogs of any size must be led on a lead (at most 1 m from the owner); Art. 25: in public parks and gardens only on a lead. BUT Art. 26 “Accesso libero”: in areas open to the public outside the built-up area dogs may go off the lead under their keeper’s watch, the keeper carrying a lead and using it when needed. So the lead rule covers the village, not walks outside it.",
+          "Comune di Villa Lagarina, Regolamento di polizia urbana (DCC 37 of 1 December 2016, as amended), Art. 38 “Cani”, c.2: dogs may not roam free in streets, squares, parks, gardens or private areas open to public use; c.5 a: always use a lead of at most 1.5 m when walking the dog in urban areas and places open to the public, except the commune’s dog area; c.5 b: carry a muzzle. This largely restates the national rule in the commune’s own regulation (the same wording counted as a lead for Ledro, Levico and Valfloriana).",
+          "Comune di Arco, Regolamento intercomunale di polizia urbana (DCC 50 of 30 December 2024), Art. 28 c.1: dogs must be kept on a lead of at most 1.5 m; c.2: dogs may not drink straight from public fountains; Art. 1: the regulation applies to the whole commune",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Villa Lagarina asks for dogs on a lead in places open to the public","Arco asks for dogs on a lead of at most 1.5 m everywhere in the commune","About 6.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Campo di Arco in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet SAT path in the Vallagarina: from Passo Bordala (about 1,267 m) through woods and clearings, past Spiaz dal Fen (1,340 m) and La Bassa Madonnina (1,684 m), to Malga Campo di Arco (about 1,377 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Villa Lagarina requires one in places open to the public. Keep your dog on a lead: Arco’s police regulation requires one, at most 1.5 m, in the whole commune. Keep it on a short lead near grazing cows.",
+      tips: "Start at Passo Bordala: 5.1 km and about 403 m of climbing to Malga Campo di Arco, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O623 Passo Bordala – Malga Campo di Arco", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Ronzo-Chienis, Regolamento di polizia urbana (PDF), Art. 23 and 26", url: "https://www.comune.ronzo-chienis.tn.it/content/download/499/8720/3/regolamento_di_polizia_urbana.pdf" },
+        { label: "Comune di Villa Lagarina, Regolamento di polizia urbana (PDF), Art. 38", url: "https://www.comune.villalagarina.tn.it/content/download/1137/19913/7/20161221101857.pdf" },
+        { label: "Comune di Arco, Regolamento intercomunale di polizia urbana (PDF), Art. 28", url: "https://www.comune.arco.tn.it/content/download/5638/122700/5/Regolamento_intercomunale_polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.907394, lng: 10.977821, label: "The car park at Passo Bordala" },
+      desc: "SAT path 623 from Passo Bordala through woods and clearings, past Spiaz dal Fen (1,340 m) and La Bassa Madonnina (1,684 m), to Malga Campo di Arco at about 1,377 m: 10.3 km there and back with 703 m of climb, about 5 h."
+    },
+    'garniga-terme-sat-o692-sella-del-monte-parolet': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Garniga Vecchia – Sella del Monte Parolet”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Garniga Terme. Dog rules: Garniga Terme: lead or muzzle along streets and public places (Art. 42 c.1 b). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 400 m of quiet lanes in all; 4.8 km OSM sac_scale mountain_hiking (T2): caution line. Register: O692 GARNIGA VECCHIA SELLA DEL PAROLÉT, grade E, 3330 m, no equipped stretch. Line: OSM hiking relation 2417185 (reg_ref O692), chained 3222 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 603 m up and 0 m down one way, high point 1548 m. Start access: car park within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Garniga Vecchia – Sella del Monte Parolet (Garniga Terme, Trento – Monte Bondone)",
+      distance: 6.4,
+      elevation: 603,
+      hours: '4.02',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Garniga Vecchia and Sella del Monte Parolet (3.3 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 6.4 km with 603 m of climb, about 4 h, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Garniga Vecchia (about 944 m), where SAT path 692 begins.",
+        "sequence": "Follow the red and white signs for SAT path 692 towards Sella del Monte Parolet. It reaches Sella del Monte Parolet (about 1,548 m) after 3.2 km. Come back the same way.",
+        "switches": "SAT 692 signs from Garniga Vecchia; on to Sella del Monte Parolet; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 692 (relation 2417185, reg_ref O692), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The car park at Garniga Vecchia, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 692 and Sella del Monte Parolet from Garniga Vecchia, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1915689893).",
+        elevation: "Official one way: 3.3 km, grade E, between Garniga Vecchia and Sella del Monte Parolet (SAT, Catasto dei sentieri al 30.11.2025, path O692). There and back on the same path: 6.4 km with 603 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O692 “Garniga Vecchia – Sella del Monte Parolet”",
+          "Comune di Garniga Terme, Regolamento di polizia urbana (DCC 15 of 30 June 2006), Art. 42 “Cani”, c.1 b: dogs are led on a lead OR muzzled along streets and other places public or open to the public (lead and muzzle together only in public premises and in crowds); c.2: dogs may enter all public areas, parks included, unless a sign bars them. A lead-or-muzzle rule, not a strict lead rule (compare the Segonzano lead-or-muzzle precedent).",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Garniga Terme asks for dogs on a lead or muzzled along streets and in public places","About 4.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 400 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Trento – Monte Bondone: from Garniga Vecchia (about 944 m) through the woods to Sella del Monte Parolet (about 1,548 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Garniga Terme’s police regulation requires one or the other along streets and in public places.",
+      tips: "Start at Garniga Vecchia: 3.2 km and about 603 m of climbing to Sella del Monte Parolet, then the same way back, about 4 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O692 Garniga Vecchia – Sella del Monte Parolet", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Garniga Terme, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.garnigaterme.tn.it/ocmultibinary/download/1632/23970/2/b0a48170e293ed65ea19f532192caae7.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.013511, lng: 11.083528, label: "The car park at Garniga Vecchia" },
+      desc: "SAT path 692 from Garniga Vecchia through the woods to Sella del Monte Parolet at about 1,548 m: 6.4 km there and back with 603 m of climb, about 4 h."
+    },
+    'arco-sat-o609-monte-velo': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Salve Regina – Monte Velo”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Arco. Dog rules: Arco: Regolamento intercomunale di polizia urbana Art. 28, lead in the whole commune. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 276 m of quiet lanes in all; no T2 or harder grade. Register: O609 SALVE REGINA MONTE VELO - bivio S.P. 48, grade E, 2570 m, no equipped stretch. Line: OSM hiking relation 2582229 (reg_ref O609), chained 2496 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 475 m up and 0 m down one way, high point 1065 m. Start access: car park within 200 m (OSM). Shade 91% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Salve Regina – Monte Velo (Arco, Garda Trentino)",
+      distance: 5,
+      elevation: 475,
+      hours: '3.16',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Salve Regina and Monte Velo (2.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.0 km with 475 m of climb, about 3 h 10, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Salve Regina (about 591 m), where SAT path 609 begins.",
+        "sequence": "Follow the red and white signs for SAT path 609 towards Monte Velo. On the way the path passes Schivazappa after about 2.2 km. It reaches Monte Velo (about 1,065 m) after 2.5 km. Come back the same way.",
+        "switches": "SAT 609 signs from Salve Regina; past Schivazappa; on to Monte Velo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 609 (relation 2582229, reg_ref O609), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The car park at Salve Regina, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 609 and Monte Velo from Salve Regina, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1232926215).",
+        elevation: "Official one way: 2.6 km, grade E, between Salve Regina and Monte Velo (SAT, Catasto dei sentieri al 30.11.2025, path O609). There and back on the same path: 5.0 km with 475 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path O609 “Salve Regina – Monte Velo”",
+          "Comune di Arco, Regolamento intercomunale di polizia urbana (DCC 50 of 30 December 2024), Art. 28 c.1: dogs must be kept on a lead of at most 1.5 m; c.2: dogs may not drink straight from public fountains; Art. 1: the regulation applies to the whole commune",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Arco asks for dogs on a lead of at most 1.5 m everywhere in the commune","About 276 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Garda Trentino: from Salve Regina (about 591 m) through the woods, past Schivazappa, to Monte Velo (about 1,065 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Arco’s police regulation requires one, at most 1.5 m, in the whole commune.",
+      tips: "Start at Salve Regina: 2.5 km and about 475 m of climbing to Monte Velo, then the same way back, about 3 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: O609 Salve Regina – Monte Velo", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Arco, Regolamento intercomunale di polizia urbana (PDF), Art. 28", url: "https://www.comune.arco.tn.it/content/download/5638/122700/5/Regolamento_intercomunale_polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.912104, lng: 10.923961, label: "The car park at Salve Regina" },
+      desc: "SAT path 609 from Salve Regina through the woods, past Schivazappa, to Monte Velo at about 1,065 m: 5.0 km there and back with 475 m of climb, about 3 h 10."
+    },
+    'altopiano-della-vigolana-sat-e438-pra-grant': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Vigolo Vattaro - Sabbionare – Prà Grant”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Altopiano della Vigolana. Dog rules: Altopiano della Vigolana: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 194 m of quiet lanes in all; 4.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: E438 VIGOLO VATTÀRO - Sabbionare PRA GRANT, grade E, 3050 m, no equipped stretch. Line: OSM hiking relation 2703194 (reg_ref E438), chained 2897 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 793 m up and 0 m down one way, high point 1605 m. Start access: car park within 200 m (OSM). Shade 82% from OSM forest polygons. Largest overlap with a live walk 14%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vigolo Vattaro - Sabbionare – Prà Grant (Altopiano della Vigolana, Altopiano della Vigolana)",
+      distance: 5.8,
+      elevation: 793,
+      hours: '4.96',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Vigolo Vattaro - Sabbionare and Prà Grant (3.0 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.8 km with 793 m of climb, about 5 h, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Vigolo Vattaro - Sabbionare (about 803 m), where SAT path 438 begins.",
+        "sequence": "Follow the red and white signs for SAT path 438 towards Prà Grant. It reaches Prà Grant (about 1,605 m) after 2.9 km. Come back the same way.",
+        "switches": "SAT 438 signs from Vigolo Vattaro - Sabbionare; on to Prà Grant; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 438 (relation 2703194, reg_ref E438), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from The car park at Vigolo Vattaro - Sabbionare, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 438 and Prà Grant from Vigolo Vattaro - Sabbionare, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.0 km, grade E, between Vigolo Vattaro - Sabbionare and Prà Grant (SAT, Catasto dei sentieri al 30.11.2025, path E438). There and back on the same path: 5.8 km with 793 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E438 “Vigolo Vattaro - Sabbionare – Prà Grant”",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas (as cited in earlier batches; scripts/rules.py wrongly defaults it to none).",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Altopiano della Vigolana asks for dogs on a lead in places open to the public","About 4.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 194 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Altopiano della Vigolana: from Vigolo Vattaro - Sabbionare (about 803 m) through the woods to Prà Grant (about 1,605 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Altopiano della Vigolana requires one in places open to the public.",
+      tips: "Start at Vigolo Vattaro - Sabbionare: 2.9 km and about 793 m of climbing to Prà Grant, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E438 Vigolo Vattaro - Sabbionare – Prà Grant", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.010791, lng: 11.198569, label: "The car park at Vigolo Vattaro - Sabbionare" },
+      desc: "SAT path 438 from Vigolo Vattaro - Sabbionare through the woods to Prà Grant at about 1,605 m: 5.8 km there and back with 793 m of climb, about 5 h."
+    },
+    'lavarone-sat-e298-sella-del-cavallo': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Masetti – Sella del Cavallo”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Lavarone. Dog rules: Lavarone: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.1 km OSM sac_scale mountain_hiking (T2): caution line. Register: E298 SELLA DEL CAVALLO - bivio 599-CAI MASETTI, grade E, 1610 m, no equipped stretch. Line: OSM hiking relation 7134359 (reg_ref E298), chained 1531 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 0 m up and 327 m down one way, high point 1154 m. Start access: public road within 200 m (OSM). Shade 88% from OSM forest polygons. Largest overlap with a live walk 16%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Masetti – Sella del Cavallo (Lavarone, Alpe Cimbra)",
+      distance: 3.1,
+      elevation: 327,
+      hours: '2.13',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Masetti and Sella del Cavallo (1.6 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 3.1 km with 327 m of climb, about 2 h 10, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Masetti (about 1,154 m), where SAT path 298 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for SAT path 298 towards Sella del Cavallo. It reaches Sella del Cavallo (about 822 m) after 1.5 km. Come back the same way.",
+        "switches": "SAT 298 signs from Masetti; on to Sella del Cavallo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 298 (relation 7134359, reg_ref E298), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Masetti, where SAT path 298 begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 298 and Sella del Cavallo from Masetti, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 7580426014).",
+        elevation: "Official one way: 1.6 km, grade E, between Masetti and Sella del Cavallo (SAT, Catasto dei sentieri al 30.11.2025, path E298). There and back on the same path: 3.1 km with 327 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E298 “Masetti – Sella del Cavallo”",
+          "Comune di Lavarone: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Alpe Cimbra: from Masetti (about 1,154 m) through the woods to Sella del Cavallo (about 822 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Masetti: 1.5 km and about 0 m of climbing to Sella del Cavallo, then the same way back, about 2 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E298 Masetti – Sella del Cavallo", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.934893, lng: 11.308435, label: "Masetti, where SAT path 298 begins" },
+      desc: "SAT path 298 from Masetti through the woods to Sella del Cavallo at about 822 m: 3.1 km there and back with 327 m of climb, about 2 h 10."
+    },
+    'altopiano-della-vigolana-sat-e437-piani-di-vigo': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Vigolo Vattaro - Sabbionare – Piani di Vigo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Altopiano della Vigolana. Dog rules: Altopiano della Vigolana: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,582 m of quiet lanes in all; no T2 or harder grade. Register: E437 VIGOLO VATTÀRO - Sabbionare PIANI DI VIGO (o di Susà), grade E, 3200 m, no equipped stretch. Line: OSM hiking relation 7186608 (reg_ref E437), chained 3156 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 420 m up and 36 m down one way, high point 1207 m. Start access: car park within 200 m (OSM). Shade 85% from OSM forest polygons. Largest overlap with a live walk 17%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vigolo Vattaro - Sabbionare – Piani di Vigo (Altopiano della Vigolana, Altopiano della Vigolana)",
+      distance: 6.3,
+      elevation: 456,
+      hours: '3.22',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Vigolo Vattaro - Sabbionare and Piani di Vigo (3.2 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 6.3 km with 456 m of climb, about 3 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Vigolo Vattaro - Sabbionare (about 803 m), where SAT path 437 begins.",
+        "sequence": "Follow the red and white signs for SAT path 437 towards Piani di Vigo. On the way the path passes Baito del Gusto after about 2.2 km. It reaches Piani di Vigo (about 1,196 m) after 3.2 km. Come back the same way.",
+        "switches": "SAT 437 signs from Vigolo Vattaro - Sabbionare; past Baito del Gusto; on to Piani di Vigo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 437 (relation 7186608, reg_ref E437), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-reviewed',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with ORMA’s drawing of its route and climb until one is added (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from The car park at Vigolo Vattaro - Sabbionare, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 437 and Piani di Vigo from Vigolo Vattaro - Sabbionare, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.2 km, grade E, between Vigolo Vattaro - Sabbionare and Piani di Vigo (SAT, Catasto dei sentieri al 30.11.2025, path E437). There and back on the same path: 6.3 km with 456 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { photo: "No photo on the walk yet; the map picture stands in until one is added." } },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E437 “Vigolo Vattaro - Sabbionare – Piani di Vigo”",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas (as cited in earlier batches; scripts/rules.py wrongly defaults it to none).",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Altopiano della Vigolana asks for dogs on a lead in places open to the public","About 1.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet SAT path in the Altopiano della Vigolana: from Vigolo Vattaro - Sabbionare (about 803 m) through the woods, past Baito del Gusto, to Piani di Vigo (about 1,196 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Altopiano della Vigolana requires one in places open to the public.",
+      tips: "Start at Vigolo Vattaro - Sabbionare: 3.2 km and about 420 m of climbing to Piani di Vigo, then the same way back, about 3 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E437 Vigolo Vattaro - Sabbionare – Piani di Vigo", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.010791, lng: 11.198569, label: "The car park at Vigolo Vattaro - Sabbionare" },
+      desc: "SAT path 437 from Vigolo Vattaro - Sabbionare through the woods, past Baito del Gusto, to Piani di Vigo at about 1,196 m: 6.3 km there and back with 456 m of climb, about 3 h 15."
     }
   };
 

@@ -3783,6 +3783,166 @@
       "name": "The Sentiero delle Creste on the Nevegal to the Col Visentin",
       "slug": "sentiero-delle-creste-nevegal",
       "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "name": "Fienili di Spessa from Ponte Regà",
+      "slug": "fienili-di-spessa-ponte-rega",
+      "gloss": "SAT path 443 from Ponte Regà in the Giudicarie, up over open ground, past Fastaggio di sotto, to Fienili di Spessa, and back the same way"
+    },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "name": "Ex Cimitero di Guerra from Malga Zures",
+      "slug": "ex-cimitero-di-guerra-malga-zures",
+      "gloss": "SAT path 601B from Malga Zures in the Garda Trentino, up through the woods, past Caverna Rossi, to Ex Cimitero di Guerra, and back the same way"
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "name": "Rifugio Campogrosso from Passo Pian delle Fugazze",
+      "slug": "rifugio-campogrosso-passo-pian-delle-fugazze",
+      "gloss": "SAT path 170 from Passo Pian delle Fugazze in the Pasubio – Val Leogra, up through woods and clearings, past Malga Morbi and Selletta Nordovest (1,611 m), to Rifugio Campogrosso, and back the same way"
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "name": "Zom - Prà del Finonchio from Moietto",
+      "slug": "zom-pra-del-finonchio-moietto",
+      "gloss": "SAT path 103 from Moietto in the Vallagarina, up through woods and clearings, past Malga Finonchio (1,351 m), to Zom - Prà del Finonchio, and back the same way"
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "name": "Rifugio Vincenzo Lancia from Giazzera",
+      "slug": "rifugio-vincenzo-lancia-giazzera",
+      "gloss": "SAT path 101 from Giazzera in the Vallagarina, up through the woods, past Keserle (1,360 m) and Sette Albi, to Rifugio Vincenzo Lancia, and back the same way"
+    },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "name": "Rifugio Finonchio Fratelli Filzi from Serrada",
+      "slug": "rifugio-finonchio-fratelli-filzi-serrada",
+      "gloss": "SAT path 104 from Serrada in the Vallagarina, up through the woods, past Kan Puzen, to Rifugio Finonchio Fratelli Filzi, and back the same way"
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "name": "Baita Biaena from Chienis",
+      "slug": "baita-biaena-chienis",
+      "gloss": "SAT path 678 from Chienis in the Vallagarina, up through woods and clearings to Baita Biaena, and back the same way"
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "name": "Zom - Prà del Finonchio from Pornal",
+      "slug": "zom-pra-del-finonchio-pornal",
+      "gloss": "SAT path 107 from Pornal in the Vallagarina, up through woods and clearings to Zom - Prà del Finonchio, and back the same way"
+    },
+    "isera-sat-o642-malga-somator": {
+      "name": "Malga Somator from Patone",
+      "slug": "malga-somator-patone",
+      "gloss": "SAT path 642 from Patone in the Vallagarina, up through the woods, past Poia and Nandrom (1,118 m), to Malga Somator, and back the same way"
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "name": "Pian del Cheserle from Pozzacchio",
+      "slug": "pian-del-cheserle-pozzacchio",
+      "gloss": "SAT path 119 from Pozzacchio in the Vallagarina, up through the woods to Pian del Cheserle, and back the same way"
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "name": "Passo Lucco from Malga Borcola",
+      "slug": "passo-lucco-malga-borcola",
+      "gloss": "SAT path 148 from Malga Borcola in the Val Posina – Novegno, up through the woods, past Malga Gulva, to Passo Lucco, and back the same way"
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "name": "Rifugio Campogrosso from Camposilvano",
+      "slug": "rifugio-campogrosso-camposilvano",
+      "gloss": "SAT path 151 from Camposilvano in the Piccole Dolomiti – Recoaro, up through woods and clearings, past Malga Ghegheni (1,317 m) and Malga Fondi di Campogrosso, to Rifugio Campogrosso, and back the same way"
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "name": "Bus de la Nef de la Coe from Serrada",
+      "slug": "bus-de-la-nef-de-la-coe-serrada",
+      "gloss": "SAT path 136 from Serrada in the Vallagarina, up through woods and open meadows, past Postazione antiaerea and Valletta, to Bus de la Nef de la Coe, and back the same way"
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "name": "Sella della Trappola from Valmorbia",
+      "slug": "sella-della-trappola-valmorbia",
+      "gloss": "SAT path 122A from Valmorbia in the Vallagarina, up through woods and clearings, past Calchera and Malga Trappola, to Sella della Trappola, and back the same way"
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "name": "Sella della Trappola from Cà d'Austria",
+      "slug": "sella-della-trappola-ca-d-austria",
+      "gloss": "SAT path 122B from Cà d'Austria in the Vallagarina, up through the woods to Sella della Trappola, and back the same way"
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "name": "Bocca di Trat from Lenzumo",
+      "slug": "bocca-di-trat-lenzumo",
+      "gloss": "SAT path 403 from Lenzumo in the Garda Trentino, up through the woods, past Val da Vai and Malga Trat, to Bocca di Trat, and back the same way"
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "name": "Bosco Monte San Pietro from Tenno - Revedù",
+      "slug": "bosco-monte-san-pietro-tenno-revedu",
+      "gloss": "SAT path 480 from Tenno - Revedù in the Garda Trentino, up through the woods, past Vandrino (470 m) and Lanzola (520 m), to Bosco Monte San Pietro, and back the same way"
+    },
+    "tenno-sat-o412-malga-di-tenno": {
+      "name": "Malga di Tenno from Sella Monte Calino",
+      "slug": "malga-di-tenno-sella-monte-calino",
+      "gloss": "SAT path 412 from Sella Monte Calino in the Garda Trentino, up through the woods, past Sella di Castiol (1,346 m), to Malga di Tenno, and back the same way"
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "name": "Ex Malga Lomasone from Calino",
+      "slug": "ex-malga-lomasone-calino",
+      "gloss": "SAT path 410 from Calino in the Garda Trentino, down through the woods, past Sella di Calino (966 m) and Prà de Vespana (791 m), to Ex Malga Lomasone, and back the same way"
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "name": "Bochet de Zori from Lenzumo",
+      "slug": "bochet-de-zori-lenzumo",
+      "gloss": "SAT path 459B from Lenzumo in the Garda Trentino, up through the woods, past Grotte de Pigole, to Bochet de Zori, and back the same way"
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "name": "Baita Vesì from Ponte dei Carri",
+      "slug": "baita-vesi-ponte-dei-carri",
+      "gloss": "SAT path 452B from Ponte dei Carri in the Garda Trentino, up through the woods to Baita Vesì, and back the same way"
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "name": "Passo del Gotro from Rifugio Ghedina",
+      "slug": "passo-del-gotro-rifugio-ghedina",
+      "gloss": "SAT path 333 from Rifugio Ghedina in the Val Rendena, up through woods and clearings, past Malga Nambi, to Passo del Gotro, and back the same way"
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "name": "Bocca di Saval from Malga Trat",
+      "slug": "bocca-di-saval-malga-trat",
+      "gloss": "SAT path 435 from Malga Trat in the Garda Trentino, up through woods and clearings, past Bochét de Carét (1,807 m), to Bocca di Saval, and back the same way"
+    },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "name": "Ponte Pianone from Malga Acquaforta",
+      "slug": "ponte-pianone-malga-acquaforta",
+      "gloss": "SAT path 223B from Malga Acquaforta in the Val Rendena, up through the woods to Ponte Pianone, and back the same way"
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "name": "Malga Maggiasone from Malga d'Arnò",
+      "slug": "malga-maggiasone-malga-d-arno",
+      "gloss": "SAT path 262B from Malga d'Arnò in the Giudicarie, up through woods and open meadows to Malga Maggiasone, and back the same way"
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "name": "Ponte Pianone from Malga Coel",
+      "slug": "ponte-pianone-malga-coel",
+      "gloss": "SAT path 264A from Malga Coel in the Val Rendena, up through the woods to Ponte Pianone, and back the same way"
+    },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "name": "Malga Campo di Arco from Passo Bordala",
+      "slug": "malga-campo-di-arco-passo-bordala",
+      "gloss": "SAT path 623 from Passo Bordala in the Vallagarina, up through woods and clearings, past Spiaz dal Fen (1,340 m) and La Bassa Madonnina (1,684 m), to Malga Campo di Arco, and back the same way"
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "name": "Sella del Monte Parolet from Garniga Vecchia",
+      "slug": "sella-del-monte-parolet-garniga-vecchia",
+      "gloss": "SAT path 692 from Garniga Vecchia in the Trento – Monte Bondone, up through the woods to Sella del Monte Parolet, and back the same way"
+    },
+    "arco-sat-o609-monte-velo": {
+      "name": "Monte Velo from Salve Regina",
+      "slug": "monte-velo-salve-regina",
+      "gloss": "SAT path 609 from Salve Regina in the Garda Trentino, up through the woods, past Schivazappa, to Monte Velo, and back the same way"
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "name": "Prà Grant from Vigolo Vattaro - Sabbionare",
+      "slug": "pra-grant-vigolo-vattaro-sabbionare",
+      "gloss": "SAT path 438 from Vigolo Vattaro - Sabbionare in the Altopiano della Vigolana, up through the woods to Prà Grant, and back the same way"
+    },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "name": "Sella del Cavallo from Masetti",
+      "slug": "sella-del-cavallo-masetti",
+      "gloss": "SAT path 298 from Masetti in the Alpe Cimbra, down through the woods to Sella del Cavallo, and back the same way"
+    },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "name": "Piani di Vigo from Vigolo Vattaro - Sabbionare",
+      "slug": "piani-di-vigo-vigolo-vattaro-sabbionare",
+      "gloss": "SAT path 437 from Vigolo Vattaro - Sabbionare in the Altopiano della Vigolana, up through the woods, past Baito del Gusto, to Piani di Vigo, and back the same way"
     }
   }
 }

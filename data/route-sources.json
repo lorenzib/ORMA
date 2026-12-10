@@ -6801,6 +6801,262 @@
       "quote": "“Il Sentiero delle Creste inizia dall’ampio parcheggio del ristorante “La Casera” (q.1399)” · Lunghezza del percorso: 5,6 km · Dislivello: 416 m · Difficoltà: media · Durata: mezza giornata · Stagione: tutte · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-08T23:00:00.000Z"
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ponte Regà – Fienili di Spessa",
+      "quote": "Catasto SAT · O443 · PONTE REGÀ - SS 240 km 46,5 pr. FIENILI DI SPESSA · Difficoltà E · Lunghezza 3590 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Zures – Ex Cimitero di Guerra",
+      "quote": "Catasto SAT · O601B · MALGA ZÙRES ex CIMITERO DI GUERRA · Difficoltà E · Lunghezza 2800 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Pian delle Fugazze – Rifugio Campogrosso",
+      "quote": "Catasto SAT · E170 · PASSO PIAN DELLE FUGAZZE RIFUGIO CAMPOGROSSO · Difficoltà E · Lunghezza 4940 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Moietto – Zom - Prà del Finonchio",
+      "quote": "Catasto SAT · E103 · MOIETTO ZÒM - Pra del Finónchio · Difficoltà E · Lunghezza 4020 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Giazzera – Rifugio Vincenzo Lancia",
+      "quote": "Catasto SAT · E101 · GIAZZÈRA RIFUGIO \"VINCENZO LANCIA\" · Difficoltà E · Lunghezza 6400 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Serrada – Rifugio Finonchio Fratelli Filzi",
+      "quote": "Catasto SAT · E104 · SERRADA RIF. FINÓNCHIO \"FRATELLI FILZI\" · Difficoltà T · Lunghezza 4430 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Chienis – Baita Biaena",
+      "quote": "Catasto SAT · O678 · CHIENIS pr. BAITA BIAÉNA · Difficoltà E · Lunghezza 3610 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pornal – Zom - Prà del Finonchio",
+      "quote": "Catasto SAT · E107 · PORNÀL - presso Diéneri ZÒM - Pra del Finónchio · Difficoltà E · Lunghezza 2390 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "isera-sat-o642-malga-somator": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Patone – Malga Somator",
+      "quote": "Catasto SAT · O642 · PATONE MALGA SOMATÓR · Difficoltà E · Lunghezza 3740 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pozzacchio – Pian del Cheserle",
+      "quote": "Catasto SAT · E119 · POZZACCHIO PIAN DEL CHÈSERLE · Difficoltà E · Lunghezza 3680 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Borcola – Passo Lucco",
+      "quote": "Catasto SAT · E148 · MALGA BÓRCOLA PASSO LUCCO · Difficoltà E · Lunghezza 2580 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Camposilvano – Rifugio Campogrosso",
+      "quote": "Catasto SAT · E151 · SP 219 PRESSO CAMPOSILVANO RIFUGIO CAMPOGROSSO · Difficoltà E · Lunghezza 5980 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Serrada – Bus de la Nef de la Coe",
+      "quote": "Catasto SAT · E136 · SERRADA BUS DE LA NÈF DE LE COE · Difficoltà E · Lunghezza 6000 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Valmorbia – Sella della Trappola",
+      "quote": "Catasto SAT · E122A · VALMÒRBIA SELLA DELLA TRAPPOLA · Difficoltà E · Lunghezza 3040 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Cà d'Austria – Sella della Trappola",
+      "quote": "Catasto SAT · E122B · CÀ D'AUSTRIA SELLA DELLA TRAPPOLA · Difficoltà E · Lunghezza 2850 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lenzumo – Bocca di Trat",
+      "quote": "Catasto SAT · O403 · LENZUMO BOCCA DI TRAT · Difficoltà E · Lunghezza 4530 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Tenno - Revedù – Bosco Monte San Pietro",
+      "quote": "Catasto SAT · O480 · REVEDÙ BOSCO MONTE SAN PIETRO · Difficoltà E · Lunghezza 4110 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "tenno-sat-o412-malga-di-tenno": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sella Monte Calino – Malga di Tenno",
+      "quote": "Catasto SAT · O412 · pr. SELLA DEL CALINO MALGA TÉNNO · Difficoltà E · Lunghezza 3070 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Calino – Ex Malga Lomasone",
+      "quote": "Catasto SAT · O410 · ex MALGA LOMASONE CALINO · Difficoltà E · Lunghezza 5340 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lenzumo – Bochet de Zori",
+      "quote": "Catasto SAT · O459B · LENZUMO BOCHÉT DE ZORI · Difficoltà E · Lunghezza 2040 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ponte dei Carri – Baita Vesì",
+      "quote": "Catasto SAT · O452B · PONTE DEI CARRI BAITA VESÌ · Difficoltà E · Lunghezza 2510 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Rifugio Ghedina – Passo del Gotro",
+      "quote": "Catasto SAT · O333 · RIFUGIO GHEDINA PASSO DEL GOTRO · Difficoltà E · Lunghezza 4930 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Trat – Bocca di Saval",
+      "quote": "Catasto SAT · O435 · MALGA TRAT BOCCA DE SAVÀL · Difficoltà E · Lunghezza 2410 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Acquaforta – Ponte Pianone",
+      "quote": "Catasto SAT · O223B · PONTE PIANONE MALGA ACQUAFORTA · Difficoltà E · Lunghezza 990 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga d'Arnò – Malga Maggiasone",
+      "quote": "Catasto SAT · O262B · MALGA D'ARNÒ MALGA MAGGIASONE · Difficoltà E · Lunghezza 2500 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Coel – Ponte Pianone",
+      "quote": "Catasto SAT · O264A · PONTE PIANONE MALGA CÓEL o CÓAL · Difficoltà E · Lunghezza 1600 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Bordala – Malga Campo di Arco",
+      "quote": "Catasto SAT · O623 · PASSO BORDALA pr. MALGA CAMPO DI ARCO · Difficoltà E · Lunghezza 5220 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Garniga Vecchia – Sella del Monte Parolet",
+      "quote": "Catasto SAT · O692 · GARNIGA VECCHIA SELLA DEL PAROLÉT · Difficoltà E · Lunghezza 3330 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "arco-sat-o609-monte-velo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Salve Regina – Monte Velo",
+      "quote": "Catasto SAT · O609 · SALVE REGINA MONTE VELO - bivio S.P. 48 · Difficoltà E · Lunghezza 2570 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigolo Vattaro - Sabbionare – Prà Grant",
+      "quote": "Catasto SAT · E438 · VIGOLO VATTÀRO - Sabbionare PRA GRANT · Difficoltà E · Lunghezza 3050 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Masetti – Sella del Cavallo",
+      "quote": "Catasto SAT · E298 · SELLA DEL CAVALLO - bivio 599-CAI MASETTI · Difficoltà E · Lunghezza 1610 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigolo Vattaro - Sabbionare – Piani di Vigo",
+      "quote": "Catasto SAT · E437 · VIGOLO VATTÀRO - Sabbionare PIANI DI VIGO (o di Susà) · Difficoltà E · Lunghezza 3200 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }
