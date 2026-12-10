@@ -6818,6 +6818,246 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
     },
+    "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "A9 Belvedere – Colli Alti – Valle di Prato Rosso",
+      "quote": "A9 · Belvedere - Colli Alti - Valle di Prato Rosso · Aperto · Tempo di percorrenza: 2 ore · Difficoltà: E - Escursionistico · Lunghezza: 4.191 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d3-pescasseroli-macchiarvana": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D3 Pescasseroli – Macchiarvana",
+      "quote": "D3 · Pescasseroli - Macchiarvana · Aperto · Partenza: Pescasseroli · Arrivo: Macchiarvana · Tempo di percorrenza: 2 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.065 km · Comuni interessati: Pescasseroli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D6 Bellaveduta – Colli Alti",
+      "quote": "D6 · Bellaveduta - Colli Alti · Aperto · Partenza: Bellaveduta · Arrivo: Colli Alti · Tempo di percorrenza: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.827 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-s4-il-campo-monna-della-rapanella": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "S4 Il Campo – I Morroni",
+      "quote": "S4 · Il Campo - I Morroni · Aperto · Partenza: Il Campo · Arrivo: I Morroni · Tempo di percorrenza: 3 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 5.976 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "Q7 Ponte del Nibbio – Valle Lattara",
+      "quote": "Q7 · Ponte del Nibbio - Valle Lattara · Aperto · Partenza: Ponte del Nibbio · Arrivo: Valle Lattara · Tempo di percorrenza: 3 ore 10 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.042 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-barre-de-cuers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/122954",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "BELGENTIER - Barre de Cuers",
+      "quote": "Départ : La Poste, Belgentier · Aller-retour · Distance : 6,8 km · Dénivelé positif : 472 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-de-cavaillon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132118",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "GAREOULT - Le bois de Cavaillon",
+      "quote": "Départ : Chemin André Malraux - A proximité de la Bastide de Garbelle · Boucle · Distance : 5,4 km · Dénivelé positif : 261 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-combe-de-curnier": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133993",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Combe de Curnier",
+      "quote": "Départ : Parking combe de Curnier, Bédoin · Boucle · Distance : 9,3 km · Dénivelé positif : 647 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-coursegoules-saint-michel": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135384",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Sentier sonore",
+      "quote": "Départ : Coursegoules · Aller-retour · Distance : 2,8 km · Dénivelé positif : 145 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-le-fayet-comps": {
+      "url": "https://www.cheminsdesparcs.fr/trek/39090",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "COMPS-SUR-ARTUBY - Le Fayet",
+      "quote": "Départ : Place de la république devant la mairie, Comps-sur-Artuby · Boucle · Distance : 11,5 km · Dénivelé positif : 314 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pelenc-moissac": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56372",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "MOISSAC-BELLEVUE - Le Pelenc",
+      "quote": "Départ : Au village devant la fontaine, Moissac-Bellevue · Boucle · Distance : 12,2 km · Dénivelé positif : 221 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle": {
+      "url": "https://www.cheminsdesparcs.fr/trek/123760",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "SIGNES - Les Aiguilles de Valbelle",
+      "quote": "Départ : Abri de Siou Blanc, Signes · Boucle · Distance : 9,8 km · Dénivelé positif : 281 m · Durée : 3 h 45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aurel-terre-de-lavande": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132563",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "AUREL - Terre de lavande",
+      "quote": "Départ : Place de la Mairie, Aurel · Boucle · Distance : 13,6 km · Dénivelé positif : 326 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-du-defends-sault": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134598",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "SAULT - Les bois du Défends (iti court)",
+      "quote": "Départ : Parking de l'Hippodrome, Sault · Boucle · Distance : 3,0 km · Dénivelé positif : 26 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-defens-des-colettes": {
+      "url": "https://www.cheminsdesparcs.fr/trek/19829",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SOLEILHAS - Le Défens des Colettes",
+      "quote": "Départ : Rue Saint Roch, Soleilhas · Boucle · Distance : 8,3 km · Dénivelé positif : 438 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-muletiers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54240",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SAINTE-CROIX-DU-VERDON - Le sentier des Muletiers",
+      "quote": "Départ : Devant la mairie, Sainte-Croix-du-Verdon · Boucle · Distance : 4,2 km · Dénivelé positif : 180 m · Durée : 2 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-vial": {
+      "url": "https://www.cheminsdesparcs.fr/trek/62474",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "REVEST-LES-ROCHES - Le Mont-Vial",
+      "quote": "Départ : Revest-Les-Roches · Aller-retour · Distance : 9,5 km · Dénivelé positif : 715 m · Durée : 4 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127212",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "MÉOUNES - Les aiguilles de Valbelle",
+      "quote": "Départ : Parking en bas de Montrieux-le-Jeune · Boucle · Distance : 13,7 km · Dénivelé positif : 490 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cime-du-cheiron": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133881",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "GRÉOLIÈRES-LES-NEIGES - Cime du Cheiron",
+      "quote": "Départ : GREOLIERES-LES-NEIGES · Aller-retour · Distance : 8,4 km · Dénivelé positif : 504 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ferme-brulee-demandolx": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54341",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "DEMANDOLX - La Ferme brûlée",
+      "quote": "Départ : Chemin de Thuveras, Demandolx · Boucle · Distance : 5,9 km · Dénivelé positif : 279 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chemin-d-engardin": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127677",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "LA CELLE - Chemin d'Engardin",
+      "quote": "Départ : Parking du cimetière, La Celle · Boucle · Distance : 4,6 km · Dénivelé positif : 192 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-pitchouns": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133231",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Sentier des Pitchouns",
+      "quote": "Départ : Parking du Jas des Melettes, Bédoin · Boucle · Distance : 2,4 km · Dénivelé positif : 98 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-col-de-coursegoules": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133904",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Circuit de Viériou",
+      "quote": "Départ : Coursegoules · Boucle · Distance : 7,4 km · Dénivelé positif : 435 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-sireniens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/33756",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "CASTELLANE - Le sentier des Siréniens",
+      "quote": "Départ : Col des Léques, Castellane · Aller-retour · Distance : 3,8 km · Dénivelé positif : 112 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-foret-du-pelenc": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56283",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "REGUSSE - Promenade dans le Pélenc",
+      "quote": "Départ : Au village cours Alexandre Gariel · Boucle · Distance : 14,3 km · Dénivelé positif : 166 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fassa-campitello-pian": {
+      "url": "https://www.outdooractive.com/it/r/38063049",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "A Pian, nel solco della cultura dei Ladini",
+      "quote": "Distanza 5,4 km · Durata 1:55 h · Salita 289 m · Discesa 288 m · Difficoltà T1 Facile · “Pian profuma di pane caldo e di cultura ladina d’altri tempi.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-penia-ega-te-cuna": {
+      "url": "https://www.outdooractive.com/it/r/63963436",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "L’ega te cuna (Sèn Jan)",
+      "quote": "Distanza 3,2 km · Durata 0:50 h · Salita 61 m · Discesa 61 m · Difficoltà T1 Facile · “L’ega te cuna, in ladino l’acqua nella culla, è un percorso didattico in 13 tappe nel bosco di Penìa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-pozza-pra-repe": {
+      "url": "https://www.outdooractive.com/it/r/802245755",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "Alla ricerca del “Prato nascosto”",
+      "quote": "Distanza 4,6 km · Durata 1:45 h · Salita 253 m · Discesa 253 m · Difficoltà Facile · “Prà Repe, il prato nascosto, in mezzo al bosco, proprio sopra l’abitato di Pera”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "tegernsee-riederstein": {
+      "url": "https://www.outdooractive.com/de/r/1379455",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Riederstein",
+      "quote": "Wanderung · Mittel · Strecke 8,5 km · Dauer 3:15 h · Aufstieg 472 hm · Abstieg 468 hm · Beste Jahreszeit Apr–Okt · “Auch an heißen Tagen zu empfehlen, da der Großteil des Weges durch den Wald führt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "osttirol-thurn-friedensweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/themenweg-friedensweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Themenweg „Friedensweg“",
+      "quote": "Themenweg · Leicht · Gehzeit 2:30 h · Streckenlänge 4,1 km · Aufstieg 260 hm · Abstieg 250 hm · Beste Jahreszeit Mai–September · “Die insgesamt 10 Stationen auf dem Weg zum Helenenkirchlein … laden zum Verweilen und Nachdenken ein.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
     "aosta-la-palud-rifugio-pavillon": {
       "url": "https://www.openstreetmap.org/relation/12906531",
       "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",

@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261210-1">
+<link rel="stylesheet" href="styles.css?v=20261210-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -347,8 +347,11 @@
      is a compact row: photo left, facts right, four to a screen.
      ============================================================ */
   @media(max-width:700px){
-    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
-    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    /* The dog line sits beside the title when it fits whole; otherwise it
+       takes its own row under it instead of leaving a word alone on a
+       second line (10 Dec). It does not shrink, so it never breaks early. */
+    .browse-design-head{flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{flex:0 0 auto;max-width:100%;margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
     #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
@@ -1286,55 +1289,15 @@
 <a href="trails/piana-di-gemona-silans-spring-to-the-scluses-basin.html" style="display:block;color:inherit;">The plain of Gemona: from the Silans spring to the Sclusés basin</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Valle d'Aosta, Italy</p>
 <a href="trails/alpenzu-walser-villages.html" style="display:block;color:inherit;">Alpenzù Piccolo and Alpenzù Grande</a>
-<a href="trails/arlod-from-issologne.html" style="display:block;color:inherit;">Arlod from Issologne</a>
-<a href="trails/becca-d-aver-from-praz.html" style="display:block;color:inherit;">Becca d'Aver from Praz</a>
-<a href="trails/boussolaz-from-le-cornu.html" style="display:block;color:inherit;">Boussolaz from Le Cornu</a>
-<a href="trails/cappella-di-saint-pantaleon-from-epinel.html" style="display:block;color:inherit;">Cappella di Saint Pantaleon from Epinel</a>
-<a href="trails/cerlogne-from-fossaz.html" style="display:block;color:inherit;">Cerlogne from Fossaz</a>
 <a href="trails/champoluc-mascognaz-waterfall.html" style="display:block;color:inherit;">Champoluc – Mascognaz waterfall</a>
-<a href="trails/chapelle-de-saint-grat-from-rognettaz-desot.html" style="display:block;color:inherit;">Chapelle de Saint-Grat from Rognettaz Désot</a>
-<a href="trails/chateau-from-villair.html" style="display:block;color:inherit;">Château from Villair</a>
-<a href="trails/col-de-cussunaz-from-les-mondanges.html" style="display:block;color:inherit;">Col de Cussunaz from Les Mondanges</a>
-<a href="trails/col-de-saint-pantaleon-from-mongnod.html" style="display:block;color:inherit;">Col de Saint-Pantaléon from Mongnod</a>
-<a href="trails/col-pillonet-from-barmasc.html" style="display:block;color:inherit;">Col Pillonet from Barmasc</a>
-<a href="trails/colle-della-croce-from-buillet.html" style="display:block;color:inherit;">Colle della Croce from Buillet</a>
-<a href="trails/colle-della-croce-from-petosan.html" style="display:block;color:inherit;">Colle della Croce from Petosan</a>
-<a href="trails/colonna-from-montroz.html" style="display:block;color:inherit;">Colonna from Montroz</a>
-<a href="trails/cortinaz-superiore-from-le-moulin.html" style="display:block;color:inherit;">Cortinaz Superiore from Le Moulin</a>
-<a href="trails/costablinaz-desot-from-tirivel.html" style="display:block;color:inherit;">Costablinaz Desot from Tirivel</a>
-<a href="trails/genevrey-from-ayez.html" style="display:block;color:inherit;">Genevrey from Ayez</a>
-<a href="trails/gouffre-des-busserailles-from-plan-de-la-glaea.html" style="display:block;color:inherit;">Gouffre-des-Busserailles from Plan de la Glaea</a>
-<a href="trails/granges-from-moulin.html" style="display:block;color:inherit;">Granges from Moulin</a>
 <a href="trails/lago-blu-blanchard-ayas.html" style="display:block;color:inherit;">Lago Blu from Blanchard (Val d’Ayas)</a>
-<a href="trails/lago-di-joux-from-gerbore.html" style="display:block;color:inherit;">Lago di Joux from Gerbore</a>
 <a href="trails/lago-place-moulin-prarayer-bionaz.html" style="display:block;color:inherit;">Lago di Place Moulin to Prarayer (Bionaz)</a>
-<a href="trails/manda-desot-from-le-loz.html" style="display:block;color:inherit;">Manda Desot from Le Loz</a>
-<a href="trails/nostra-signora-d-oropa-from-le-creton.html" style="display:block;color:inherit;">Nostra Signora d'Oropa from Le Créton</a>
-<a href="trails/oratorio-di-gilliarey-from-triatel.html" style="display:block;color:inherit;">Oratorio di Gilliarey from Triatel</a>
 <a href="trails/periasc-antagnod.html" style="display:block;color:inherit;">Périasc – Antagnod</a>
-<a href="trails/plan-puitz-from-saint-oyen.html" style="display:block;color:inherit;">Plan Puitz from Saint-Oyen</a>
-<a href="trails/plan-puitz-from-thoules.html" style="display:block;color:inherit;">Plan Puitz from Thoules</a>
-<a href="trails/prima-cascata-del-rutor-from-soudara.html" style="display:block;color:inherit;">Prima Cascata del Rutor from Soudara</a>
-<a href="trails/proraye-from-champlong-dessous.html" style="display:block;color:inherit;">Prorayé from Champlong Dessous</a>
-<a href="trails/rifugio-bertone-from-neyron.html" style="display:block;color:inherit;">Rifugio Bertone from Neyron</a>
-<a href="trails/rifugio-del-lys-from-obro-dejelo.html" style="display:block;color:inherit;">Rifugio del Lys from Obrò Dejelò</a>
-<a href="trails/rifugio-pavillon-from-la-palud.html" style="display:block;color:inherit;">Rifugio Pavillon from La Palud</a>
-<a href="trails/ru-cerisey-from-etroubles.html" style="display:block;color:inherit;">Ru Cerisey from Étroubles</a>
 <a href="trails/ru-courtaud-ayas.html" style="display:block;color:inherit;">Rû Courtaud</a>
-<a href="trails/rumiod-from-bachod-dessus.html" style="display:block;color:inherit;">Rumiod from Bachod Dessus</a>
-<a href="trails/san-grato-from-champoluc.html" style="display:block;color:inherit;">San Grato from Champoluc</a>
-<a href="trails/san-grato-from-faucille.html" style="display:block;color:inherit;">San Grato from Faucille</a>
-<a href="trails/santuario-de-notre-dame-de-bon-secours-from-mandrou.html" style="display:block;color:inherit;">Santuario de Notre Dame de Bon Secours from Mandrou</a>
-<a href="trails/santuario-di-clavalite-from-la-barmaz.html" style="display:block;color:inherit;">Santuario di Clavalité from La Barmaz</a>
 <a href="trails/sentiero-della-regina-gressoney.html" style="display:block;color:inherit;">Sentiero della Regina</a>
 <a href="trails/strada-lombarda-gressoney.html" style="display:block;color:inherit;">Strada Lombarda</a>
-<a href="trails/tsavanis-from-gimillan.html" style="display:block;color:inherit;">Tsavanis from Gimillan</a>
-<a href="trails/valtournenche-from-la-servaz.html" style="display:block;color:inherit;">Valtournenche from La Servaz</a>
-<a href="trails/verconey-dessus-from-plante.html" style="display:block;color:inherit;">Verconey-Dessus from Planté</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Piedmont, Italy</p>
 <a href="trails/alice-meugliano-lakes-val-di-chy.html" style="display:block;color:inherit;">Alice and Meugliano Lakes, Val di Chy</a>
-<a href="trails/alpe-colmetto-from-localita-resga.html" style="display:block;color:inherit;">Alpe Colmetto from Località Resga</a>
-<a href="trails/alpe-matli-from-san-michele-tuffald.html" style="display:block;color:inherit;">Alpe Matli from San Michele / Tuffald</a>
 <a href="trails/alpe-toglie-mattie.html" style="display:block;color:inherit;">Alpe Toglie, Mattie</a>
 <a href="trails/ameno-anello-azzurro-mills-of-the-agogna.html" style="display:block;color:inherit;">Ameno Anello Azzurro, the mills of the Agogna</a>
 <a href="trails/bric-berciassa-loop-from-tetto-sales.html" style="display:block;color:inherit;">Bric Berciassa loop from Tetto Sales</a>
@@ -1342,40 +1305,24 @@
 <a href="trails/campello-monti-alpe-fornale.html" style="display:block;color:inherit;">Campello Monti to the Alpe Fornale di Sopra</a>
 <a href="trails/campello-monti-colle-usciolo.html" style="display:block;color:inherit;">Campello Monti to the Colle dell’Usciolo</a>
 <a href="trails/campello-monti-lago-capezzone.html" style="display:block;color:inherit;">Campello Monti to the Lago del Capezzone</a>
-<a href="trails/cappella-di-san-clemente-from-serre-shafaou.html" style="display:block;color:inherit;">Cappella di San Clemente from Serre Shafaou</a>
 <a href="trails/carboneri-frais-sentiero-dei-franchi-tino-aime.html" style="display:block;color:inherit;">Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)</a>
 <a href="trails/cassinelle-to-monte-del-ratto.html" style="display:block;color:inherit;">Cassinelle to Monte del Ratto</a>
 <a href="trails/cervatto-madonna-del-balmone.html" style="display:block;color:inherit;">Cervatto to the Madonna del Balmone</a>
 <a href="trails/carbonaie-path-talucco.html" style="display:block;color:inherit;">Charcoal Kilns Path, Talucco</a>
 <a href="trails/chiotetti-loop-bruzolo.html" style="display:block;color:inherit;">Chiotetti Loop, Bruzolo</a>
 <a href="trails/cima-bossola-valchiusella.html" style="display:block;color:inherit;">Cima Bossola, Valchiusella</a>
-<a href="trails/cima-del-bosco-from-ponte-terribile.html" style="display:block;color:inherit;">Cima del Bosco from Ponte Terribile</a>
-<a href="trails/cima-del-bosco-from-thures.html" style="display:block;color:inherit;">Cima del Bosco from Thures</a>
-<a href="trails/col-de-mary-colle-del-maurin-from-grange-ciarviera.html" style="display:block;color:inherit;">Col de Mary / Colle del Maurin from Grange Ciarviera</a>
-<a href="trails/colle-battaglia-from-giasset.html" style="display:block;color:inherit;">Colle Battaglia from Giasset</a>
 <a href="trails/colle-della-boaria-from-vallone-di-san-giovanni.html" style="display:block;color:inherit;">Colle della Boaria from the Vallone di San Giovanni</a>
-<a href="trails/colle-greguri-from-chiappera.html" style="display:block;color:inherit;">Colle Greguri from Chiappera</a>
-<a href="trails/colletto-della-battagliola-from-genzana.html" style="display:block;color:inherit;">Colletto della Battagliola from Genzana</a>
 <a href="trails/colletto-della-lausa-loop-from-entracque.html" style="display:block;color:inherit;">Colletto della Lausa loop from Entracque</a>
-<a href="trails/colletto-pourachet-from-parou.html" style="display:block;color:inherit;">Colletto Pourachet from Paròu</a>
-<a href="trails/faussimagna-from-soucheres-basses.html" style="display:block;color:inherit;">Faussimagna from Soucheres Basses</a>
 <a href="trails/fondo-tissone-tallorno-loop.html" style="display:block;color:inherit;">Fondo, Tissone and Tallorno Loop, Valchiusella</a>
-<a href="trails/fonte-nera-from-colle-bicocca.html" style="display:block;color:inherit;">Fonte Nera from Colle Bicocca</a>
 <a href="trails/forte-santa-chiara-giaglione.html" style="display:block;color:inherit;">Forte di Santa Chiara, Giaglione</a>
-<a href="trails/gias-del-piz-from-pian-della-regina.html" style="display:block;color:inherit;">Gias del Piz from Pian della Regina</a>
 <a href="trails/giro-del-ginepro-carcoforo.html" style="display:block;color:inherit;">Giro del Ginepro from Carcoforo</a>
-<a href="trails/grance-chiot-from-borgata-superiore.html" style="display:block;color:inherit;">Grance Chiot from Borgata Superiore</a>
-<a href="trails/grangia-d-arpon-from-bar-cenisio.html" style="display:block;color:inherit;">Grangia d'Arpon from Bar Cenisio</a>
-<a href="trails/grangia-d-etiache-from-piano-dei-morti.html" style="display:block;color:inherit;">Grangia d'Etiache from Piano dei Morti</a>
 <a href="trails/gravere-madonna-della-losa-tino-aime.html" style="display:block;color:inherit;">Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)</a>
 <a href="trails/gravere-madonna-della-losa-direct-path-tino-aime.html" style="display:block;color:inherit;">Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)</a>
 <a href="trails/hamlets-loop-from-cappella-dell-olocco.html" style="display:block;color:inherit;">Hamlets loop from the Cappella dell’Olocco</a>
 <a href="trails/colli-pietrosi-loop-alfiano-natta.html" style="display:block;color:inherit;">I Colli Pietrosi loop from Alfiano Natta</a>
 <a href="trails/juniper-trail-foresto.html" style="display:block;color:inherit;">Juniper Trail, Foresto</a>
-<a href="trails/lago-d-envie-from-indiritti.html" style="display:block;color:inherit;">Lago d'Envie from Indiritti</a>
 <a href="trails/balme-lago-afframont.html" style="display:block;color:inherit;">Lake Afframont from Villaggio Albaron</a>
 <a href="trails/lower-owl-trail-venaus.html" style="display:block;color:inherit;">Lower Owl Trail, Venaus</a>
-<a href="trails/madonna-degli-angeli-from-grange-mouchecuite.html" style="display:block;color:inherit;">Madonna degli Angeli from Grange Mouchecuite</a>
 <a href="trails/madonna-della-losa-meana-di-susa-tino-aime.html" style="display:block;color:inherit;">Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)</a>
 <a href="trails/mergozzo-to-montorfano-sentiero-azzurro.html" style="display:block;color:inherit;">Mergozzo to Montorfano along the Sentiero Azzurro</a>
 <a href="trails/monte-galero-loop-from-bocchino-delle-meraviglie.html" style="display:block;color:inherit;">Monte Galero loop from the Bocchino delle Meraviglie</a>
@@ -1383,13 +1330,10 @@
 <a href="trails/mulino-turcin-loop-lanzo.html" style="display:block;color:inherit;">Mulino Turcin Loop, Lanzo Torinese</a>
 <a href="trails/old-val-di-chy-lugnacco.html" style="display:block;color:inherit;">Old Val di Chy, Lugnacco</a>
 <a href="trails/orrido-chouque-margrit-chianocco.html" style="display:block;color:inherit;">Orrido and Chouqué di Margrit, Chianocco</a>
-<a href="trails/passo-di-variola-from-alpe-paione.html" style="display:block;color:inherit;">Passo di Variola from Alpe Paione</a>
 <a href="trails/pergolas-chestnut-woods-settimo-vittone.html" style="display:block;color:inherit;">Pergolas and Chestnut Woods, Settimo Vittone</a>
 <a href="trails/villar-focchiardo-pian-dell-orso.html" style="display:block;color:inherit;">Pian dell’Orso from Alpe Fumavecchia</a>
 <a href="trails/rifugio-alpetto-vallone-bule-loop-meire-dacant.html" style="display:block;color:inherit;">Rifugio Alpetto and Vallone Bulé loop from Meire Dacant</a>
-<a href="trails/rifugio-becchi-rossi-from-villaggio-primavera.html" style="display:block;color:inherit;">Rifugio Becchi Rossi from Villaggio Primavera</a>
 <a href="trails/geat-montebenedetto-loop-san-giorio.html" style="display:block;color:inherit;">Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio</a>
-<a href="trails/rifugio-meira-garneri-from-borgata-grangiasse.html" style="display:block;color:inherit;">Rifugio Meira Garneri from Borgata Grangiasse</a>
 <a href="trails/rifugio-soria-ellena-from-san-giacomo-di-entracque.html" style="display:block;color:inherit;">Rifugio Soria Ellena from San Giacomo di Entracque</a>
 <a href="trails/rocchetta-tanaro-natural-park-loop.html" style="display:block;color:inherit;">Rocchetta Tanaro natural park loop</a>
 <a href="trails/san-mauro-torinese-basilica-di-superga.html" style="display:block;color:inherit;">San Mauro Torinese to the Basilica di Superga</a>
@@ -1398,7 +1342,6 @@
 <a href="trails/sentiero-del-gioco-santo-stefano-roero.html" style="display:block;color:inherit;">Sentiero del Gioco, Santo Stefano Roero</a>
 <a href="trails/sentiero-del-redio-corio.html" style="display:block;color:inherit;">Sentiero del Redìo, Corio</a>
 <a href="trails/sentiero-delle-anime-traversella.html" style="display:block;color:inherit;">Sentiero delle Anime, Traversella</a>
-<a href="trails/tachier-from-jouvenceaux.html" style="display:block;color:inherit;">Tachier from Jouvenceaux</a>
 <a href="trails/villar-dora-gir-dla-seja.html" style="display:block;color:inherit;">The Gir d’la Seja round the Seja hill</a>
 <a href="trails/mines-of-traversella.html" style="display:block;color:inherit;">The Mines of Traversella</a>
 <a href="trails/sacra-di-san-michele-sant-ambrogio-mulattiera.html" style="display:block;color:inherit;">The old mule track from Sant’Ambrogio to the Sacra di San Michele</a>
@@ -1653,7 +1596,8 @@
 <script src="scoring.js?v=20260815-4"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
-<script src="trail-card-visual.js?v=20260902-1" defer></script>
+<script src="trail-photo-provenance.js?v=20261210-1" defer></script>
+<script src="trail-card-visual.js?v=20261210-1" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>

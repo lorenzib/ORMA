@@ -856,6 +856,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fassa-campitello-pian": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "fassa-ciajeole-malga-roncac": {
       "hours": 4.3,
       "noSunShare": 0,
@@ -903,6 +908,16 @@
     },
     "fassa-pastori-erranti": {
       "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fassa-penia-ega-te-cuna": {
+      "hours": 0.2,
+      "noSunShare": 0.86,
+      "points": 14
+    },
+    "fassa-pozza-pra-repe": {
+      "hours": 5.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -1996,6 +2011,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2025,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -2856,6 +2881,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "osttirol-thurn-friedensweg": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 18
+    },
     "osttirol-tristachersee-runde": {
       "hours": 0,
       "noSunShare": 1,
@@ -3100,6 +3130,106 @@
       "hours": 5.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-aiguilles-de-valbelle": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "hours": 4.5,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-aurel-terre-de-lavande": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-barre-de-cuers": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-bois-de-cavaillon": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-bois-du-defends-sault": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "provence-chemin-d-engardin": {
+      "hours": 5.8,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-cime-du-cheiron": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-col-de-coursegoules": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-combe-de-curnier": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-coursegoules-saint-michel": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "provence-defens-des-colettes": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-ferme-brulee-demandolx": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-foret-du-pelenc": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-le-fayet-comps": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-vial": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pelenc-moissac": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sentier-des-muletiers": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "provence-sentier-des-pitchouns": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "provence-sentier-des-sireniens": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 17
     },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
@@ -3423,6 +3553,11 @@
     },
     "tegernsee-baumgartenschneid": {
       "hours": 3.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "tegernsee-riederstein": {
+      "hours": 4.8,
       "noSunShare": 0.15,
       "points": 20
     },
@@ -4310,16 +4445,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }

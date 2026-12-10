@@ -3480,6 +3480,21 @@
       }
     },
     {
+      "id": "fassa-campitello-pian",
+      "approvedReviewId": "orma-route-map-fassa-campitello-pian",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-campitello-pian-route-map.jpg",
+        "heroImage": "images/trails/fassa-campitello-pian-route-map.jpg",
+        "imageAlt": "Route map of Pian above Campitello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fassa-ciajeole-malga-roncac",
       "approvedReviewId": "mapillary-fassa-ciajeole-malga-roncac-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -3647,6 +3662,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1815410369676938",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-penia-ega-te-cuna",
+      "approvedReviewId": "orma-route-map-fassa-penia-ega-te-cuna",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-penia-ega-te-cuna-route-map.jpg",
+        "heroImage": "images/trails/fassa-penia-ega-te-cuna-route-map.jpg",
+        "imageAlt": "Route map of L’ega te cuna water trail at Penìa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fassa-pozza-pra-repe",
+      "approvedReviewId": "orma-route-map-fassa-pozza-pra-repe",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-pozza-pra-repe-route-map.jpg",
+        "heroImage": "images/trails/fassa-pozza-pra-repe-route-map.jpg",
+        "imageAlt": "Route map of Prà Repe, the hidden meadow above Pera: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -10286,6 +10331,23 @@
       }
     },
     {
+      "id": "osttirol-thurn-friedensweg",
+      "approvedReviewId": "commons-osttirol-thurn-friedensweg-on-route",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/thurn-friedensweg-linde.jpg",
+        "heroImage": "images/trails/thurn-friedensweg-linde.jpg",
+        "imageAlt": "A huge, tall linden tree in full leaf beside the white wall of a small church with a pointed window, with wooden benches on a grassy terrace",
+        "imageCredit": "The linden beside the church of St. Helena at Oberdrum, the goal of the walk, in June",
+        "imageCreditText": "The linden beside the church of St. Helena at Oberdrum, the goal of the walk, in June by Barbara Brandstätter",
+        "imageCreator": "Barbara Brandstätter",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Linde_bei_der_Helenenkirche_in_Oberdrum.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-tristachersee-runde",
       "approvedReviewId": "commons-osttirol-tristachersee-runde-on-route",
       "approvedAt": "2026-12-04T18:00:00.000Z",
@@ -11041,6 +11103,81 @@
       }
     },
     {
+      "id": "pnalm-a9-pescasseroli-valle-di-prato-rosso",
+      "approvedReviewId": "orma-route-map-pnalm-a9-pescasseroli-valle-di-prato-rosso",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-a9-pescasseroli-valle-di-prato-rosso-route-map.jpg",
+        "heroImage": "images/trails/pnalm-a9-pescasseroli-valle-di-prato-rosso-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path A9 into the Valle di Prato Rosso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-d3-pescasseroli-macchiarvana",
+      "approvedReviewId": "orma-route-map-pnalm-d3-pescasseroli-macchiarvana",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-d3-pescasseroli-macchiarvana-route-map.jpg",
+        "heroImage": "images/trails/pnalm-d3-pescasseroli-macchiarvana-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path D3 to the plateau of Macchiarvana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+      "approvedReviewId": "orma-route-map-pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-d6-pescasseroli-bellaveduta-colli-alti-route-map.jpg",
+        "heroImage": "images/trails/pnalm-d6-pescasseroli-bellaveduta-colli-alti-route-map.jpg",
+        "imageAlt": "Route map of From Pescasseroli up park path D6 to the meadows of the Colli Alti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-q7-ponte-del-nibbio-valle-lattara",
+      "approvedReviewId": "orma-route-map-pnalm-q7-ponte-del-nibbio-valle-lattara",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-q7-ponte-del-nibbio-valle-lattara-route-map.jpg",
+        "heroImage": "images/trails/pnalm-q7-ponte-del-nibbio-valle-lattara-route-map.jpg",
+        "imageAlt": "Route map of From the Ponte del Nibbio up park path Q7 to the Valle Lattara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "pnalm-s4-il-campo-monna-della-rapanella",
+      "approvedReviewId": "orma-route-map-pnalm-s4-il-campo-monna-della-rapanella",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pnalm-s4-il-campo-monna-della-rapanella-route-map.jpg",
+        "heroImage": "images/trails/pnalm-s4-il-campo-monna-della-rapanella-route-map.jpg",
+        "imageAlt": "Route map of From Il Campo above Lecce nei Marsi up park path S4 to the Monna della Rapanella pass: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "pomarolo-savignano",
       "approvedReviewId": "commons-pomarolo-savignano-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -11463,6 +11600,306 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1312574056239622",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "provence-aiguilles-de-valbelle",
+      "approvedReviewId": "orma-route-map-provence-aiguilles-de-valbelle",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-aiguilles-de-valbelle-route-map.jpg",
+        "heroImage": "images/trails/provence-aiguilles-de-valbelle-route-map.jpg",
+        "imageAlt": "Route map of Aiguilles de Valbelle loop from the Abri de Siou Blanc: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-aiguilles-de-valbelle-montrieux",
+      "approvedReviewId": "orma-route-map-provence-aiguilles-de-valbelle-montrieux",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-aiguilles-de-valbelle-montrieux-route-map.jpg",
+        "heroImage": "images/trails/provence-aiguilles-de-valbelle-montrieux-route-map.jpg",
+        "imageAlt": "Route map of Aiguilles de Valbelle loop from Montrieux-le-Jeune: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-aurel-terre-de-lavande",
+      "approvedReviewId": "orma-route-map-provence-aurel-terre-de-lavande",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-aurel-terre-de-lavande-route-map.jpg",
+        "heroImage": "images/trails/provence-aurel-terre-de-lavande-route-map.jpg",
+        "imageAlt": "Route map of Lavender country loop from Aurel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-barre-de-cuers",
+      "approvedReviewId": "orma-route-map-provence-barre-de-cuers",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-barre-de-cuers-route-map.jpg",
+        "heroImage": "images/trails/provence-barre-de-cuers-route-map.jpg",
+        "imageAlt": "Route map of Barre de Cuers from Belgentier: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-bois-de-cavaillon",
+      "approvedReviewId": "orma-route-map-provence-bois-de-cavaillon",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-bois-de-cavaillon-route-map.jpg",
+        "heroImage": "images/trails/provence-bois-de-cavaillon-route-map.jpg",
+        "imageAlt": "Route map of Bois de Cavaillon loop from Garéoult: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-bois-du-defends-sault",
+      "approvedReviewId": "orma-route-map-provence-bois-du-defends-sault",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-bois-du-defends-sault-route-map.jpg",
+        "heroImage": "images/trails/provence-bois-du-defends-sault-route-map.jpg",
+        "imageAlt": "Route map of Bois du Défends loop from Sault: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-chemin-d-engardin",
+      "approvedReviewId": "orma-route-map-provence-chemin-d-engardin",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chemin-d-engardin-route-map.jpg",
+        "heroImage": "images/trails/provence-chemin-d-engardin-route-map.jpg",
+        "imageAlt": "Route map of Chemin d’Engardin loop from La Celle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-cime-du-cheiron",
+      "approvedReviewId": "orma-route-map-provence-cime-du-cheiron",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-cime-du-cheiron-route-map.jpg",
+        "heroImage": "images/trails/provence-cime-du-cheiron-route-map.jpg",
+        "imageAlt": "Route map of Cime du Cheiron from Gréolières-les-Neiges: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-coursegoules",
+      "approvedReviewId": "orma-route-map-provence-col-de-coursegoules",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-coursegoules-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-coursegoules-route-map.jpg",
+        "imageAlt": "Route map of Baisse de Viériou and Col de Coursegoules loop from Coursegoules: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-combe-de-curnier",
+      "approvedReviewId": "orma-route-map-provence-combe-de-curnier",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-combe-de-curnier-route-map.jpg",
+        "heroImage": "images/trails/provence-combe-de-curnier-route-map.jpg",
+        "imageAlt": "Route map of Combe de Curnier loop from Bédoin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-coursegoules-saint-michel",
+      "approvedReviewId": "orma-route-map-provence-coursegoules-saint-michel",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-coursegoules-saint-michel-route-map.jpg",
+        "heroImage": "images/trails/provence-coursegoules-saint-michel-route-map.jpg",
+        "imageAlt": "Route map of Chapelle Saint-Michel from Coursegoules: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-defens-des-colettes",
+      "approvedReviewId": "orma-route-map-provence-defens-des-colettes",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-defens-des-colettes-route-map.jpg",
+        "heroImage": "images/trails/provence-defens-des-colettes-route-map.jpg",
+        "imageAlt": "Route map of Défens des Colettes loop from Soleilhas: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-ferme-brulee-demandolx",
+      "approvedReviewId": "orma-route-map-provence-ferme-brulee-demandolx",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-ferme-brulee-demandolx-route-map.jpg",
+        "heroImage": "images/trails/provence-ferme-brulee-demandolx-route-map.jpg",
+        "imageAlt": "Route map of Ferme brûlée loop from Demandolx: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-foret-du-pelenc",
+      "approvedReviewId": "orma-route-map-provence-foret-du-pelenc",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-foret-du-pelenc-route-map.jpg",
+        "heroImage": "images/trails/provence-foret-du-pelenc-route-map.jpg",
+        "imageAlt": "Route map of Forêt du Pélenc loop from Régusse: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-le-fayet-comps",
+      "approvedReviewId": "orma-route-map-provence-le-fayet-comps",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-le-fayet-comps-route-map.jpg",
+        "heroImage": "images/trails/provence-le-fayet-comps-route-map.jpg",
+        "imageAlt": "Route map of Le Fayet loop from Comps-sur-Artuby: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-mont-vial",
+      "approvedReviewId": "orma-route-map-provence-mont-vial",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-mont-vial-route-map.jpg",
+        "heroImage": "images/trails/provence-mont-vial-route-map.jpg",
+        "imageAlt": "Route map of Mont-Vial from Revest-les-Roches: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-pelenc-moissac",
+      "approvedReviewId": "orma-route-map-provence-pelenc-moissac",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-pelenc-moissac-route-map.jpg",
+        "heroImage": "images/trails/provence-pelenc-moissac-route-map.jpg",
+        "imageAlt": "Route map of Forêt du Pélenc loop from Moissac-Bellevue: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sentier-des-muletiers",
+      "approvedReviewId": "orma-route-map-provence-sentier-des-muletiers",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sentier-des-muletiers-route-map.jpg",
+        "heroImage": "images/trails/provence-sentier-des-muletiers-route-map.jpg",
+        "imageAlt": "Route map of Sentier des Muletiers loop from Sainte-Croix-du-Verdon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sentier-des-pitchouns",
+      "approvedReviewId": "orma-route-map-provence-sentier-des-pitchouns",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sentier-des-pitchouns-route-map.jpg",
+        "heroImage": "images/trails/provence-sentier-des-pitchouns-route-map.jpg",
+        "imageAlt": "Route map of Sentier des Pitchouns loop from the Jas des Melettes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sentier-des-sireniens",
+      "approvedReviewId": "orma-route-map-provence-sentier-des-sireniens",
+      "approvedAt": "2026-12-10T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sentier-des-sireniens-route-map.jpg",
+        "heroImage": "images/trails/provence-sentier-des-sireniens-route-map.jpg",
+        "imageAlt": "Route map of Sentier des Siréniens from the Col des Lèques: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -12567,6 +13004,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wanderung-.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tegernsee-riederstein",
+      "approvedReviewId": "commons-tegernsee-riederstein-on-route",
+      "approvedAt": "2026-12-10T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-riederstein-chapel.jpg",
+        "heroImage": "images/trails/tegernsee-riederstein-chapel.jpg",
+        "imageAlt": "A small white chapel with a pointed spire on top of a steep grey rock pinnacle rising out of a fresh green forest, under a blue sky",
+        "imageCredit": "The Riederstein chapel on its rock, seen from the Berggasthaus Galaun on the walk, in May",
+        "imageCreditText": "The Riederstein chapel on its rock, seen from the Berggasthaus Galaun on the walk, in May by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riedersteinkapelle_vom_Berggasthaus_Riederstein_am_Galaun_aus_2024-05-20.jpg",
         "imageSourceType": "licensed-source"
       }
     },
