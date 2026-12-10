@@ -5,6 +5,14 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "compacted gravel (76%), paved (18%), grass (5%), from OSM surface data": "ghiaia compatta (76%), asfalto (18%), erba (5%), da dati OSM sul fondo",
   "Vinouve chairlift lower station, Les Karellis": "Stazione a valle della seggiovia di Vinouve, Les Karellis",
   "Lac de Pramol in June, its stone-edged shore below a rail fence and a log shelter among larches, with a wooded slope behind": "Il Lac de Pramol a giugno, con la riva bordata di pietre sotto una staccionata e un riparo in tronchi tra i larici, e un pendio boscoso alle spalle",
+  "An out-and-back walk from Les Karellis to the Lac de Pramol at Albanne, with a short loop round the lake. Almost all of it is on the wide Route du Lac track, a green ski piste in winter.": "Un percorso di andata e ritorno da Les Karellis al Lac de Pramol, ad Albanne, con un breve giro del lago. Quasi tutto sulla larga pista della Route du Lac, d’inverno una pista da sci verde.",
+  "Cars": "Auto",
   "Drinking water": "Acqua potabile",
+  "Chairlift": "Seggiovia",
+  "Le Mélèze": "Le Mélèze",
+  "The track is not closed to cars, and about 100 m is on the lake road.": "La pista non è chiusa alle auto, e circa 100 m sono sulla strada del lago.",
+  "Mapped at the start and by the lake.": "Segnata sulla mappa alla partenza e vicino al lago.",
+  "The Vinouve chairlift runs alongside in summer.": "D’estate la seggiovia Vinouve corre accanto al percorso.",
+  "Mapped near the walk.": "Segnato sulla mappa vicino al percorso.",
   "Lac de Pramol in June": "Il Lac de Pramol a giugno"
 });

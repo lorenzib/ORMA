@@ -19,7 +19,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At Palua, go down into the centre of Soraga along the street of the same name, past the Decrestina wooden-toy workshop.": "A Palua scendi nel centro di Soraga lungo la via omonima, oltre il laboratorio di giocattoli in legno Decrestina.",
   "Carry on past the Hotel Miravalle towards “Vischia de Sach” and cross the covered footbridge into the riverside park, home to cormorants, herons and ducks. Come back the same way.": "Prosegui oltre l'Hotel Miravalle verso “Vischia de Sach” e attraversa la passerella coperta fino al parco sul fiume, dove vivono cormorani, aironi e anatre. Ritorna per la stessa via.",
   "Drinking fountain at the start": "Fontanella alla partenza",
-  "Drinking fountain": "Fontanella",
+  "Drinking fountain": "Fontana",
   "Drinking fountain in Soraga": "Fontanella a Soraga",
   "Soraga and the Catinaccio": "Soraga e il Catinaccio"
 });

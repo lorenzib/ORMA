@@ -11,5 +11,16 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the chapel of Sogn Giacun (St. James) at the top of Brigels, the board’s start: the walk sets off with the chapel on your left.": "Parti dalla cappella di Sogn Giacun (San Giacomo) nella parte alta di Brigels, la partenza indicata dal portale: il percorso parte con la cappella sulla sinistra.",
   "Follow the Via Ignius farm track: after a few metres there is a paddock on the left, where donkeys and sheep graze. After the paddock, take the track to the right into the woods, where squirrels play in the trees. Just before you leave the woods, two benches invite a rest: this is the turning point. Come back the same way to the chapel.": "Segui la strada agricola Via Ignius: dopo pochi metri c’è un recinto sulla sinistra, dove pascolano asini e pecore. Dopo il recinto, prendi la strada a destra nel bosco, dove gli scoiattoli giocano sugli alberi. Poco prima di uscire dal bosco, due panchine invitano a una sosta: è il punto di ritorno. Torna per la stessa via alla cappella.",
   "Via Ignius past the donkey and sheep paddock; track right into the Naul woods; two benches before the edge of the woods, the turning point; back the same way.": "Via Ignius oltre il recinto di asini e pecore; strada a destra nel bosco di Naul; due panchine prima del margine del bosco, il punto di ritorno; ritorno per la stessa via.",
+  "A very short, almost flat walk from the Sogn Giacun chapel at the top of Brigels, past a donkey paddock into the Naul woods, and back the same way.": "Una passeggiata brevissima e quasi in piano dalla cappella di Sogn Giacun, nella parte alta di Brigels, oltre un recinto di asini fino al bosco di Naul, e ritorno per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Donkeys and sheep": "Asini e pecore",
+  "Some shade": "Un po’ d’ombra",
+  "The whole walk: Breil/Brigels rule.": "Per tutta la passeggiata: regola di Breil/Brigels.",
+  "Paddock by the track at the start: short lead, away from the fence.": "Recinto lungo la strada alla partenza: guinzaglio corto, lontano dalla recinzione.",
+  "Over half the walk.": "Più di metà della passeggiata.",
+  "With the chapel on your left, follow the Via Ignius farm track past a paddock on the left, where donkeys and sheep graze.": "Con la cappella sulla sinistra, segui la strada agricola Via Ignius oltre un recinto sulla sinistra, dove pascolano asini e pecore.",
+  "After the paddock, take the track to the right into the Naul woods.": "Dopo il recinto prendi la strada a destra nel bosco di Naul.",
+  "Just before you leave the woods, two benches invite a rest: this is the turning point.": "Poco prima di uscire dal bosco, due panchine invitano a una sosta: è il punto di ritorno.",
+  "Come back the same way to the chapel.": "Torna per la stessa via alla cappella.",
   "The chapel of Sogn Giacun, the start of the walk": "La cappella di Sogn Giacun, la partenza della passeggiata"
 });

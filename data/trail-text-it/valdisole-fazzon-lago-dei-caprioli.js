@@ -11,6 +11,17 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lago dei Caprioli from the east": "Il Lago dei Caprioli da est",
   "Lago dei Caprioli and the forest around it": "Il Lago dei Caprioli e il bosco intorno",
   "Mostly open: about 31% runs under trees, with open meadow by the lake.": "Per lo più aperto: circa il 31% corre sotto gli alberi, con prato aperto vicino al lago.",
+  "A very short walk on the Fazzon plain above Pellizzano, from Rifugio Fazzon to the Lago dei Caprioli, a green lake among larches, and back the same way.": "Una passeggiata brevissima sulla piana di Fazzon sopra Pellizzano, dal Rifugio Fazzon al Lago dei Caprioli, un lago verde tra i larici, e ritorno per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Keep close": "Tienilo vicino",
+  "Bring water": "Porta acqua",
+  "Some shade": "Un po’ d’ombra",
+  "Places to eat": "Dove mangiare",
+  "Pellizzano’s rule: in every public place, small dogs too.": "Regola di Pellizzano: in ogni luogo pubblico, anche i cani piccoli.",
+  "Tarmac lanes used by cars, and a lake shore busy with families in summer.": "Stradine asfaltate percorse dalle auto e, d’estate, una riva del lago piena di famiglie.",
+  "No fountain mapped; the rifugio and the lake chalet serve drinks.": "Nessuna fontana segnata; il rifugio e lo chalet del lago servono da bere.",
+  "About a third of the walk.": "Circa un terzo della passeggiata.",
+  "Rifugio Alpino Fazzon, Agritur Malga Bassa, Chalet Ristorante Lago dei Caprioli.": "Rifugio Alpino Fazzon, Agritur Malga Bassa, Chalet Ristorante Lago dei Caprioli.",
   "Not a numbered route: from Rifugio Fazzon (1,250 m) on the Fazzon plain past Agritur Malga Bassa to the Lago dei Caprioli and its chalet, and back the same way to the rifugio. The APT notes the rifugio can also be reached on foot from Pellizzano on the Sentiero degli Gnomi.": "Percorso non numerato: dal Rifugio Fazzon (1.250 m) nella piana di Fazzon oltre l'Agritur Malga Bassa fino al Lago dei Caprioli e al suo chalet, e ritorno per la stessa strada fino al rifugio. L'APT segnala che il rifugio si può raggiungere a piedi anche da Pellizzano sul Sentiero degli Gnomi.",
   "Lago dei Caprioli from the north": "Il Lago dei Caprioli da nord"
 });

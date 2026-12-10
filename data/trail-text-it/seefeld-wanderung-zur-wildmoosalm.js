@@ -12,5 +12,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Seekirchl, the small round chapel at the edge of Seefeld on the road to Mösern, ten minutes’ walk from Seefeld station, where the Tourismusverband Seefeld starts the walk.": "Parti dal Seekirchl, la piccola cappella rotonda al margine di Seefeld sulla strada per Mösern, a dieci minuti a piedi dalla stazione di Seefeld, dove il Tourismusverband Seefeld fa partire l’escursione.",
   "Walk through the Kirchwald houses towards the Brunschkopf (path no. 2), climbing gently, and soon join the Hörmannweg, which runs through the forest. At a fork keep right towards the Wildmoosalm and follow the path, still climbing gently, with views back over Seefeld, up to the Wildmoosalm. Come back the same way to the Seekirchl.": "Attraversa le case del Kirchwald in direzione del Brunschkopf (sentiero n. 2), in leggera salita, e poco dopo prendi l’Hörmannweg, che attraversa il bosco. A un bivio tieni la destra verso la Wildmoosalm e segui il sentiero, sempre in leggera salita, con vista su Seefeld, fino alla Wildmoosalm. Torna per la stessa via al Seekirchl.",
   "Through the Kirchwald houses towards the Brunschkopf (path 2); onto the Hörmannweg through the forest; right at the fork towards the Wildmoosalm; back the same way.": "Attraverso le case del Kirchwald verso il Brunschkopf (sentiero 2); sull’Hörmannweg nel bosco; a destra al bivio verso la Wildmoosalm; ritorno per la stessa via.",
+  "An easy forest walk from the Seekirchl in Seefeld along the Hörmannweg up to the Wildmoosalm, with views back over Seefeld, and back the same way.": "Una facile passeggiata nel bosco dal Seekirchl di Seefeld lungo l’Hörmannweg fino alla Wildmoosalm, con vista su Seefeld, e ritorno per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Road to Mösern": "Strada per Mösern",
+  "Cattle grazing": "Bovini al pascolo",
+  "Shady": "Ombreggiato",
+  "Whole walk: Telfs asks for a lead of 2 m at most; carry a muzzle.": "Tutta la passeggiata: Telfs chiede un guinzaglio di al massimo 2 m; porta la museruola.",
+  "Followed and crossed by the Seekirchl at the start: short lead.": "Percorsa e attraversata vicino al Seekirchl alla partenza: guinzaglio corto.",
+  "Round the Wildmoosalm in summer: short lead, give the herd room.": "Intorno alla Wildmoosalm d’estate: guinzaglio corto, lascia spazio alla mandria.",
+  "About 60% of the walk.": "Circa il 60% della passeggiata.",
+  "Walk through the Kirchwald houses towards the Brunschkopf (path no. 2), climbing gently.": "Attraversa le case del Kirchwald in direzione del Brunschkopf (sentiero n. 2), in leggera salita.",
+  "Soon join the Hörmannweg, which runs through the forest.": "Poco dopo prendi l’Hörmannweg, che attraversa il bosco.",
+  "At a fork, keep right towards the Wildmoosalm and follow the path, still climbing gently, up to the hut.": "A un bivio tieni la destra verso la Wildmoosalm e segui il sentiero, sempre in leggera salita, fino alla malga.",
+  "Come back the same way to the Seekirchl.": "Torna per la stessa via al Seekirchl.",
   "The Wildmoosalm in winter": "La Wildmoosalm d’inverno"
 });

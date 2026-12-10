@@ -656,7 +656,11 @@ function walkStepsSection(t) {
   const guidance = t.routeNumberGuidance && typeof t.routeNumberGuidance === 'object' ? t.routeNumberGuidance : null;
   const stepped = guidance ? routeGuidanceSources.landmarkSteps(guidance) : null;
   let steps = [];
-  if (Array.isArray(t.walkSteps) && t.walkSteps.length) steps = t.walkSteps.map(step => escapeHtml(tr(step)));
+  const written = Array.isArray(t.walkSteps) && t.walkSteps.length
+    ? t.walkSteps.map(step => (typeof step === 'string' ? { text:step } : step))
+    : null;
+  // Named signs are part of the step's sentence (owner's option A, 9 Dec).
+  if (written) steps = written.map(step => escapeHtml(tr(step.text)));
   else if (stepped) steps = stepped.steps.map(step => escapeHtml(tr(step.text)));
   else if (guidance) {
     const given = [['Route', guidance.sequence], ['Turns', guidance.switches]].filter(([, text]) => String(text || '').trim());
@@ -671,14 +675,17 @@ function walkStepsSection(t) {
     ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-route-refs" aria-label="${L('Trail numbers in order')}">${numbers.map((ref, index) =>
       `${index ? '<span class="sp-route-ref-arrow" aria-hidden="true">\u2192</span>' : ''}<span class="sp-route-ref">${escapeHtml(ref)}</span>`).join('')}</span></div>`
     : t.signs
-      ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-sign sp-sign--${escapeHtml(t.signs.kind)}">${escapeHtml(tr(t.signs.text))}</span></div>`
-      : `<p class="sp-signs-gap">${L('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
+      // Drawn as it looks only once confirmed; else words in a plain chip.
+      ? `<div class="sp-look"><span class="sp-look-k">${L('Look for')}</span><span class="sp-sign${t.signs.confirmed ? ` sp-sign--${escapeHtml(t.signs.kind)}` : ''}">${escapeHtml(tr(t.signs.text))}</span></div>`
+      : written && written.some(step => /\b(?:signs?|signposts?|waymarks?)\b/i.test(step.text))
+        ? ''
+        : `<p class="sp-signs-gap">${L('We haven’t recorded the signs on this walk yet. Follow the line on the map.')}</p>`;
   const place = t.startDetails ? tr(t.startDetails.place) : displayStartLabel(t, (t.startPoint && t.startPoint.label) || '');
   const lines = t.startDetails ? (t.startDetails.lines || []).map(line => `<p class="sp-start-line"><b>${escapeHtml(tr(line.label))}</b> ${escapeHtml(tr(line.text))}</p>`).join('') : '';
-  return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:14px;padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
+  return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:15px;}.sp-sign--waymark{padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding:6px 12px;padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
     <h2>${L('Your walk, step by step')}</h2>
     <ol class="sp-walk"><li><p class="sp-step-k">${escapeHtml(L('Start at {place}', { place }))}</p>${lines}${accessStartLine(t)}</li>
-    <li class="sp-walk-look">${look}</li>${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
+    ${look ? `<li class="sp-walk-look">${look}</li>` : ''}${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
 }
 
 // The audit note is trail-route-refs.js's sentence; the page carries its

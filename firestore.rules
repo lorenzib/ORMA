@@ -316,6 +316,34 @@ service cloud.firestore {
         && data.createdAt is timestamp;
     }
 
+    // A walker's private correction to a trail page (start, signs, route,
+    // dog rules). Only its author and moderators ever read it.
+    function validTrailCorrection(data) {
+      return data.keys().hasOnly([
+          'trailId', 'trailName', 'topic', 'text', 'uid', 'status', 'createdAt',
+          'moderatedAt', 'moderatedBy'
+        ])
+        && isShortString(data.trailId, 120)
+        && isShortString(data.trailName, 160)
+        && data.topic in ['start', 'signs', 'route', 'rules', 'other']
+        && data.text is string
+        && data.text.size() >= 10 && data.text.size() <= 600
+        && isShortString(data.uid, 128)
+        && isCommunityState(data.status)
+        && data.createdAt is timestamp;
+    }
+
+    function moderatorTrailCorrectionUpdate() {
+      return isModerator()
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.trailId == resource.data.trailId
+        && request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['status', 'moderatedAt', 'moderatedBy'])
+        && validModeratorTransition(resource.data.status, request.resource.data.status)
+        && request.resource.data.moderatedAt == request.time
+        && request.resource.data.moderatedBy == request.auth.uid;
+    }
+
     function validPlaceDogReport(data) {
       return data.keys().hasOnly([
           'placeId', 'placeName', 'placeType', 'coordinates', 'uid',
@@ -407,7 +435,7 @@ service cloud.firestore {
           'contentType', 'contentId', 'targetId', 'trailId', 'authorUid', 'fromStatus',
           'toStatus', 'moderatorUid', 'reason', 'createdAt'
         ])
-        && data.contentType in ['flag', 'review', 'photo', 'placeDog']
+        && data.contentType in ['flag', 'review', 'photo', 'placeDog', 'correction']
         && isShortString(data.contentId, 100)
         && isShortString(data.targetId, 120)
         && (!data.keys().hasAny(['trailId']) || isTrailId(data.trailId))
@@ -910,6 +938,20 @@ service cloud.firestore {
         && !request.resource.data.keys().hasAny(['verdict', 'sourceCount', 'hazardId', 'vettedAt'])
         && validTrailHazardReport(request.resource.data);
       allow update, delete: if isModerator();
+    }
+
+    match /trailCorrections/{correctionId} {
+      allow get: if isModerator() || isOwner(resource.data.uid);
+      allow list: if isModerator();
+      allow create: if isContributor()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt == request.time
+        && !request.resource.data.keys().hasAny(['moderatedAt', 'moderatedBy'])
+        && validTrailCorrection(request.resource.data);
+      allow update: if validTrailCorrection(request.resource.data)
+        && moderatorTrailCorrectionUpdate();
+      allow delete: if isOwner(resource.data.uid) || isModerator();
     }
 
     match /placeDogReports/{reportId} {
