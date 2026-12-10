@@ -12,5 +12,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Vico Morcote, by the Al Böcc restaurant on the Strada da Carona (postbus Lugano – Morcote to Olivella, then Olivella – Vico Morcote), the board’s start.": "Parti da Vico Morcote, presso il ristorante Al Böcc sulla Strada da Carona (autopostale Lugano – Morcote fino a Olivella, poi Olivella – Vico Morcote), la partenza indicata dal portale.",
   "Walk 90 m along the Strada da Carona and turn onto the Sentée du Botin, a path that climbs gently into the woods. Join the Sentiero dei sensi by the Grande Macigno, a huge erratic boulder, and follow its numbered stations past the Grande Quercia, an old oak, another erratic boulder and an oak grove, with glimpses of the lake through the trees. The loop curves round and drops back to the Sentée du Botin and the road into Vico Morcote.": "Percorri 90 m della Strada da Carona e svolta sulla Sentée du Botin, un sentiero che sale dolcemente nel bosco. Raggiungi il Sentiero dei sensi presso il Grande Macigno, un enorme masso erratico, e segui le postazioni numerate oltre la Grande Quercia, un altro masso erratico e un querceto, con scorci sul lago tra gli alberi. L’anello gira e ridiscende sulla Sentée du Botin e sulla strada fino a Vico Morcote.",
   "Strada da Carona; Sentée du Botin up into the woods; Sentiero dei sensi by the Grande Macigno, the Grande Quercia and the Masso Erratico; back on the Sentée du Botin to the Strada da Carona.": "Strada da Carona; Sentée du Botin in salita nel bosco; Sentiero dei sensi presso il Grande Macigno, la Grande Quercia e il Masso Erratico; di nuovo sulla Sentée du Botin fino alla Strada da Carona.",
+  "A short loop in the woods above Vico Morcote along the Sentiero dei sensi, past erratic boulders and an old oak, with glimpses of Lake Lugano. Short, shady and low: good all year.": "Un breve anello nel bosco sopra Vico Morcote lungo il Sentiero dei sensi, oltre massi erratici e una vecchia quercia, con scorci sul Lago di Lugano. Breve, ombreggiato e basso: va bene tutto l’anno.",
+  "On a lead": "Al guinzaglio",
+  "Narrow road": "Strada stretta",
+  "Rocky bits": "Tratti rocciosi",
+  "Shady": "Ombreggiato",
+  "Wherever there are people or other animals: Ticino law.": "Dove ci sono persone o altri animali: legge ticinese.",
+  "Strada da Carona at the start and end, with traffic: short lead.": "Strada da Carona alla partenza e all’arrivo, con traffico: guinzaglio corto.",
+  "Part of the path is rough and rocky: keep close.": "Una parte del sentiero è accidentata e rocciosa: tienilo vicino.",
+  "Nearly three quarters of the loop.": "Quasi tre quarti dell’anello.",
+  "Walk 90 m along the Strada da Carona and turn onto the Sentée du Botin, a path that climbs gently into the woods.": "Percorri 90 m della Strada da Carona e svolta sulla Sentée du Botin, un sentiero che sale dolcemente nel bosco.",
+  "Join the Sentiero dei sensi by the Grande Macigno, a huge erratic boulder.": "Raggiungi il Sentiero dei sensi presso il Grande Macigno, un enorme masso erratico.",
+  "Follow its numbered stations past the Grande Quercia, an old oak, the Masso Erratico and an oak grove.": "Segui le postazioni numerate oltre la Grande Quercia, una vecchia quercia, il Masso Erratico e un querceto.",
+  "The loop curves round and drops back to the Sentée du Botin and the Strada da Carona into Vico Morcote.": "L’anello gira e ridiscende sulla Sentée du Botin e sulla Strada da Carona fino a Vico Morcote.",
   "A station of the Sentiero dei sensi in the woods above Vico Morcote": "Una postazione del Sentiero dei sensi nel bosco sopra Vico Morcote"
 });

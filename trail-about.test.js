@@ -32,7 +32,7 @@ describe('data/trail-about.json', () => {
       if(entry.summary) expect(trail.about.summary).toBe(entry.summary);
       if(entry.start) expect(trail.startDetails.place).toBe(entry.start.place);
       if(entry.signs) expect(trail.signs).toEqual(entry.signs);
-      if(entry.steps) expect(trail.walkSteps).toEqual(entry.steps);
+      if(entry.steps) expect(trail.walkSteps).toEqual(entry.steps.map(step => ({ text:step })));
     }
   });
 
@@ -48,11 +48,7 @@ describe('data/trail-about.json', () => {
       require('vm').runInNewContext(read(`data/trail-text-it/${id}.js`), context);
     }
     const table = context.window.ORMA_TRAIL_TEXT_IT;
-    const sentences = Object.values(data.trails).flatMap(entry => [
-      entry.summary, ...(entry.rows || []).flatMap(row => [row.title, row.text]),
-      entry.start && entry.start.place, ...((entry.start && entry.start.lines) || []).flatMap(line => [line.label, line.text]),
-      entry.signs && entry.signs.text, ...(entry.steps || []),
-    ]).filter(Boolean);
+    const sentences = Object.values(data.trails).flatMap(require('./scripts/trail-about').sentencesOf);
     expect(sentences.filter(sentence => !table[sentence])).toEqual([]);
   });
 });
@@ -88,6 +84,30 @@ describe('the trail page draws the two cards', () => {
     expect(blueprint).toContain('<li class="tp-step tp-step--start">');
     expect(blueprint).toContain("tx('Look for')");
     expect(blueprint).toContain("tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')");
+  });
+
+  test('signs are plain words until confirmed, and steps name signs in their sentence', () => {
+    expect(blueprint).toContain("const style = t.signs.confirmed ? esc(t.signs.kind) : 'plain';");
+    expect(blueprint).not.toContain('From here, follow');
+    expect(html).toContain('.tp-sign--plain{color:#2E4034;font-size:15px;}');
+    const { validate } = require('./scripts/trail-about');
+    expect(validate({ trails:{ x:{ signs:{ kind:'landmark', text:'Keep the lake on your right' } } } })).toHaveLength(1);
+    expect(validate({ trails:{ x:{ steps:[{ text:'Cross the road.', follow:'Signposts for Faigo' }] } } })).toHaveLength(1);
+    expect(validate({ trails:{ x:{ steps:['Follow the signs for Faigo. Cross the road.'] } } })).toEqual([]);
+    // A walk with written steps says its signs in them, not in a chip on top.
+    expect(Object.entries(data.trails).filter(([, entry]) => entry.signs && entry.steps).map(([id]) => id)).toEqual([]);
+    expect(validate({ trails:{ x:{ steps:['x'.repeat(261)] } } })[0]).toMatch(/over 260/);
+    // Nothing is confirmed by a photo yet: no yellow board on any walk.
+    expect(Object.values(data.trails).filter(entry => entry.signs && entry.signs.confirmed)).toEqual([]);
+  });
+
+  test('a short step keeps every turn of its source, and adds nothing', () => {
+    const { checkSteps } = require('./scripts/trail-about-draft');
+    const guidance = { sequence:'Take the path left to Faigo, then right at the shrine to San Michele.', switches:'left to Faigo; right at the shrine; San Michele' };
+    expect(checkSteps(['Take the path left to Faigo, then right at the shrine to San Michele.'], guidance)).toEqual([]);
+    expect(checkSteps(['Take the path left to Faigo.'], guidance).join(' ')).toMatch(/San Michele/);
+    expect(checkSteps(['Take the path left to Faigo and Malcesine, right at the shrine to San Michele.'], guidance).join(' ')).toMatch(/"Malcesine" is not in the source/);
+    expect(checkSteps(['Take the path left to Faigo, then right at the shrine to San Michele; no footbridge.'], guidance).join(' ')).toMatch(/no footbridge/);
   });
 
   test('the bundle the browser runs carries the new card', () => {

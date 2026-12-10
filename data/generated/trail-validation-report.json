@@ -12,15 +12,15 @@
   "totals": {
     "sourceRecords": 871,
     "canonicalRecords": 871,
-    "published": 862,
-    "draft": 9,
+    "published": 859,
+    "draft": 12,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
       "total": 724,
-      "published": 722,
-      "draft": 2
+      "published": 719,
+      "draft": 5
     },
     "osm": {
       "total": 147,
@@ -90,6 +90,27 @@
       "slug": "da-moena-a-soraga-dove-l-acqua-ha-segnato-la-storia",
       "reasons": [
         "withdrawn pending review: road-rule"
+      ]
+    },
+    {
+      "id": "weissensee-nordic-2-urschitz",
+      "slug": "urschitz-loop-weissensee",
+      "reasons": [
+        "withdrawn pending review: t3-rule"
+      ]
+    },
+    {
+      "id": "weissensee-nordic-8-naggler-alm",
+      "slug": "climb-to-the-naggler-alm-weissensee",
+      "reasons": [
+        "withdrawn pending review: t3-rule"
+      ]
+    },
+    {
+      "id": "weissensee-techendorf-tschabitscher-kreuzwirt",
+      "slug": "techendorf-to-the-kreuzwirt-weissensee",
+      "reasons": [
+        "withdrawn pending review: t3-rule"
       ]
     }
   ],

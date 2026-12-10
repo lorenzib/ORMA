@@ -10,6 +10,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Malga Confin, on the southern slopes of Monte Plauris, the board’s start": "Malga Confin, sui versanti meridionali del Monte Plauris, partenza indicata dalla scheda ufficiale",
   "Two farm buildings with bright green roofs on a steep grassy mountainside, rocky ridges and autumn-tinted woods above under a blue sky": "Due edifici rurali con i tetti verde brillante su un ripido versante erboso, creste rocciose e boschi dai colori autunnali sopra, sotto un cielo azzurro",
   "No shade: the loop crosses open pastures and grassy ridges.": "Nessuna ombra: l'anello attraversa pascoli aperti e creste erbose.",
+  "A short loop over the flowery high pastures of Monte Plauris between Malga Confin and Malga Ungarina, with views of the Tagliamento valley. Malga Confin sells its cheese and serves food.": "Un breve anello sui pascoli fioriti del Monte Plauris tra Malga Confin e Malga Ungarina, con vista sulla valle del Tagliamento. Malga Confin vende il suo formaggio e fa da mangiare.",
+  "On a lead": "Al guinzaglio",
+  "Cows grazing": "Mucche al pascolo",
+  "No shade": "Niente ombra",
+  "Chamois": "Camosci",
+  "Always, in the Prealpi Giulie park; a muzzle carried.": "Sempre, nel parco delle Prealpi Giulie; museruola al seguito.",
+  "Round Malga Confin in summer: short lead, give the herd room.": "Intorno a Malga Confin d’estate: guinzaglio corto, lascia spazio alla mandria.",
+  "Bring water and avoid hot afternoons.": "Porta acqua ed evita i pomeriggi caldi.",
+  "On the upper slopes.": "Sui pendii più alti.",
+  "Malga Confin": "Malga Confin",
+  "Where": "Dove",
+  "Southern slopes of Monte Plauris": "Versante sud del Monte Plauris",
   "Paths CAI 702a and 702: from Malga Confin across the wide pastures and gentle ridges on the southern side of Monte Plauris to Malga Ungarina, and back round to Malga Confin. (The continuation to the summit of the Plauris, with sections graded EE, is not part of this walk.)": "Sentieri CAI 702a e 702: da Malga Confin attraverso gli ampi pascoli e i dolci crinali del versante meridionale del Monte Plauris fino a Malga Ungarina, e ritorno ad anello a Malga Confin. (La prosecuzione fino alla vetta del Plauris, con tratti di grado EE, non fa parte di questa passeggiata.)",
   "A malga on Monte Plauris": "Una malga sul Monte Plauris"
 });

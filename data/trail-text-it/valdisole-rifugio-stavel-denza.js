@@ -10,6 +10,21 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Pozzi Alti car park, Val di Stavel, the APT’s start": "Parcheggio Pozzi Alti, Val di Stavel, partenza indicata dall'APT",
   "The stone Rifugio Denza with its wooden upper floor on a rocky alpine meadow, the glaciers and grey peaks of the Presanella behind under a blue sky": "Il Rifugio Denza in pietra con il piano superiore in legno su un prato alpino roccioso, i ghiacciai e le cime grigie della Presanella dietro sotto un cielo azzurro",
   "Part shade: about 66% runs under trees, in larch and stone pine lower down; the cirque around the hut is open.": "In parte all'ombra: circa il 66% corre sotto gli alberi, tra larici e pini cembri più in basso; la conca intorno al rifugio è aperta.",
-  "Mountain paths (T2): from the car park by the Forte Pozzi Alti (1,856 m) up the Val di Stavel on First World War paths, through a short tunnel at km 0.7, to Rifugio Denza (2,296 m, km 3.4) at the foot of the north face of Cima Presanella; the little Lago Denza is five minutes beyond. Back down the same way to the car park. The climb to Cima Presanella beyond the hut is mountaineering and not part of this walk.": "Sentieri di montagna (T2): dal parcheggio presso il Forte Pozzi Alti (1.856 m) sali per la Val di Stavel su sentieri della Prima guerra mondiale, attraverso una breve galleria al km 0,7, fino al Rifugio Denza (2.296 m, km 3,4) ai piedi della parete nord della Cima Presanella; il piccolo Lago Denza è cinque minuti più avanti. Ritorno per la stessa strada fino al parcheggio. La salita alla Cima Presanella oltre il rifugio è alpinismo e non fa parte di questa camminata.",
-  "Rifugio Denza": "Rifugio Denza"
+  "A high walk in the Val di Stavel above Vermiglio, on First World War paths to Rifugio Denza under the north face and glaciers of the Presanella, and back the same way. For fit dogs used to mountain paths.": "Un’escursione in quota in Val di Stavel sopra Vermiglio, su sentieri della Prima guerra mondiale, fino al Rifugio Denza sotto la parete nord e i ghiacciai della Presanella; ritorno per la stessa via. Per cani allenati e abituati ai sentieri di montagna.",
+  "On a lead": "Al guinzaglio",
+  "Rocky path": "Sentiero roccioso",
+  "Short tunnel": "Breve galleria",
+  "Late snow": "Neve tardiva",
+  "Mostly shady": "Per lo più all’ombra",
+  "Rifugio Denza": "Rifugio Denza",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "T2 mountain paths above 1,850 m.": "Sentieri di montagna T2 sopra i 1.850 m.",
+  "Low and dark, about 17 m long, at km 0.7: keep close.": "Bassa e buia, lunga circa 17 m, al km 0,7: tienilo vicino.",
+  "Snow can linger near the hut into early summer.": "Vicino al rifugio la neve può restare fino a inizio estate.",
+  "About two thirds; none in the cirque by the hut, so bring water.": "Circa due terzi; nessuna nella conca del rifugio, quindi porta acqua.",
+  "Ask before taking your dog inside.": "Chiedi prima di entrare con il cane.",
+  "Pozzi Alti car park": "Parcheggio Pozzi Alti",
+  "Where": "Dove",
+  "Val di Stavel, above Vermiglio": "Val di Stavel, sopra Vermiglio",
+  "Mountain paths (T2): from the car park by the Forte Pozzi Alti (1,856 m) up the Val di Stavel on First World War paths, through a short tunnel at km 0.7, to Rifugio Denza (2,296 m, km 3.4) at the foot of the north face of Cima Presanella; the little Lago Denza is five minutes beyond. Back down the same way to the car park. The climb to Cima Presanella beyond the hut is mountaineering and not part of this walk.": "Sentieri di montagna (T2): dal parcheggio presso il Forte Pozzi Alti (1.856 m) sali per la Val di Stavel su sentieri della Prima guerra mondiale, attraverso una breve galleria al km 0,7, fino al Rifugio Denza (2.296 m, km 3,4) ai piedi della parete nord della Cima Presanella; il piccolo Lago Denza è cinque minuti più avanti. Ritorno per la stessa strada fino al parcheggio. La salita alla Cima Presanella oltre il rifugio è alpinismo e non fa parte di questa camminata."
 });

@@ -13,6 +13,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Ponte della Fosina, the bridge over the Noce between Mezzolombardo and Mezzocorona in the Piana Rotaliana.": "Parti dal Ponte della Fosina, il ponte sul Noce tra Mezzolombardo e Mezzocorona nella Piana Rotaliana.",
   "Walk along the right bank of the Noce, on the Mezzolombardo side, to the Ponte della Retta. Cross the bridge and come back upstream along the Mezzocorona bank to the Ponte della Fosina.": "Inizia il cammino lungo l’argine destro del torrente Noce, dal lato di Mezzolombardo, fino a raggiungere il Ponte della Retta. Dopo aver attraversato il ponte, torna indietro “controcorrente” lungo il lato di Mezzocorona fino al Ponte della Fosina.",
   "Downstream on the Mezzolombardo bank from the Ponte della Fosina; across the Ponte della Retta; upstream on the Mezzocorona bank back to the start.": "A valle sull’argine di Mezzolombardo dal Ponte della Fosina; attraverso il Ponte della Retta; a monte sull’argine di Mezzocorona fino alla partenza.",
+  "A short, flat loop on the paved cycle path along both banks of the Noce between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back. Good all year.": "Un breve anello in piano sulla ciclabile asfaltata lungo le due sponde del Noce tra Mezzolombardo e Mezzocorona, dal Ponte della Fosina al Ponte della Retta e ritorno. Bello tutto l’anno.",
+  "Cycle path": "Ciclopedonale",
+  "Bridge by the road": "Ponte sulla strada",
+  "Cold river": "Fiume freddo",
+  "No shade": "Niente ombra",
+  "Busy with bikes: short lead, and step aside when they pass.": "Molto frequentata dalle bici: guinzaglio corto, e fatti da parte quando passano.",
+  "About 90 m beside the SS43 on the Ponte della Retta.": "Circa 90 m accanto alla SS43 sul Ponte della Retta.",
+  "The Noce is fast and cold: keep your dog out of the water.": "Il Noce è veloce e freddo: tieni il cane fuori dall’acqua.",
+  "Go early in summer.": "D’estate vai presto.",
+  "Walk downstream along the right bank of the Noce, on the Mezzolombardo side, to the Ponte della Retta.": "Cammina lungo l’argine destro del Noce, dal lato di Mezzolombardo, fino al Ponte della Retta.",
+  "Cross the bridge.": "Attraversa il ponte.",
+  "Come back upstream along the Mezzocorona bank to the Ponte della Fosina.": "Torna indietro controcorrente lungo l’argine di Mezzocorona fino al Ponte della Fosina.",
   "Drinking water": "Acqua potabile",
   "The Noce near Mezzolombardo, beside the walk": "Il Noce vicino a Mezzolombardo, accanto al percorso"
 });

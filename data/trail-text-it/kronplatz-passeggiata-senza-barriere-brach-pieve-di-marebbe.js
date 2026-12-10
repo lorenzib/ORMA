@@ -13,6 +13,18 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From Brach along the quiet tarred road to the village of Pieve di Marebbe.": "Da Brach lungo la strada asfaltata tranquilla fino al paese di Pieve di Marebbe.",
   "None: the walk stays on the one road.": "Nessuno: la passeggiata resta sempre sulla stessa strada.",
   "From the small hamlet of Brach follow the quiet tarred road to the village of Pieve di Marebbe (La Pli de Mareo).": "Dalla piccola frazione di Brach segui la strada asfaltata tranquilla fino al paese di Pieve di Marebbe (La Pli de Mareo).",
+  "A short, barrier-free walk on a quiet road from the hamlet of Brach into Pieve di Marebbe, with views over San Vigilio, then back the same way.": "Una breve passeggiata senza barriere su una strada tranquilla dalla frazione di Brach fino a Pieve di Marebbe, con vista su San Vigilio; si torna per la stessa via.",
+  "On a lead": "Al guinzaglio",
+  "Hay meadows": "Prati da sfalcio",
+  "Keep close": "Tienilo vicino",
+  "No shade": "Niente ombra",
+  "Cafés": "Caffè",
+  "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
+  "Keep off the meadows beside the road in summer.": "In estate stai fuori dai prati lungo la strada.",
+  "Quiet tarred road the whole way, no pavement: watch for the odd car.": "Strada asfaltata tranquilla per tutto il percorso, senza marciapiede: attenzione a qualche auto.",
+  "Almost none.": "Quasi nessuna.",
+  "In Pieve di Marebbe, at the end.": "A Pieve di Marebbe, all’arrivo.",
+  "From Brach follow the quiet tarred road to the village of Pieve di Marebbe.": "Da Brach segui la strada asfaltata tranquilla fino al paese di Pieve di Marebbe.",
   "Drinking water": "Acqua potabile",
   "The Moregg house in Pieve di Marebbe": "La casa Moregg a Pieve di Marebbe"
 });

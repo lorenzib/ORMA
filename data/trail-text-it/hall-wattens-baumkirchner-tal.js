@@ -12,5 +12,16 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Walderkapelle, the chapel on the road between Absam and Gnadenwald, with parking beside it and the line 3 bus from Hall station (towards Gnadenwald Wiesenhof), where the Tourismusverband Region Hall-Wattens starts the walk.": "Parti dalla Walderkapelle, la cappella sulla strada tra Absam e Gnadenwald, con parcheggio accanto e l’autobus della linea 3 dalla stazione di Hall (direzione Gnadenwald Wiesenhof), dove il Tourismusverband Region Hall-Wattens fa partire l’escursione.",
   "Walk to the Bogner Aste, then turn left down through the Baumkirchner Tal to Baumkirchen. Follow the forest edge west towards Mils. At the Bergäcker take the branch north to the Mooskreuz, then go back to the Bogner Aste and on the same way to the Walderkapelle.": "Cammina fino alla Bogner Aste, poi gira a sinistra e scendi per il Baumkirchner Tal fino a Baumkirchen. Segui il margine del bosco verso ovest in direzione di Mils. Al Bergäcker prendi la diramazione verso nord fino al Mooskreuz, poi torna alla Bogner Aste e per la stessa via alla Walderkapelle.",
   "From the Walderkapelle to the Bogner Aste; left down the Baumkirchner Tal to Baumkirchen; west along the forest edge towards Mils; north at the Bergäcker to the Mooskreuz; back to the Bogner Aste and the Walderkapelle.": "Dalla Walderkapelle alla Bogner Aste; a sinistra giù per il Baumkirchner Tal fino a Baumkirchen; verso ovest lungo il margine del bosco in direzione di Mils; verso nord al Bergäcker fino al Mooskreuz; ritorno alla Bogner Aste e alla Walderkapelle.",
+  "An easy walk on the terrace above Hall, from the Walderkapelle through the Baumkirchner Tal to Baumkirchen, along the forest edge towards Mils and back past the Mooskreuz. Recommended all year.": "Una passeggiata facile sul terrazzo sopra Hall, dalla Walderkapelle attraverso il Baumkirchner Tal fino a Baumkirchen, lungo il margine del bosco verso Mils e ritorno passando per il Mooskreuz. Consigliata tutto l’anno.",
+  "On a lead": "Al guinzaglio",
+  "Roads": "Strade",
+  "Shady": "Ombreggiato",
+  "Near Absam’s houses, at most 2 m; lead or muzzle in villages.": "Vicino alle case di Absam, al massimo 2 m; guinzaglio o museruola in paese.",
+  "One crossing of the L225, and minor roads into Baumkirchen.": "Un attraversamento della L225 e strade secondarie fino a Baumkirchen.",
+  "About three quarters of the walk.": "Circa tre quarti della passeggiata.",
+  "Walk to the Bogner Aste, then turn left down through the Baumkirchner Tal to Baumkirchen.": "Cammina fino alla Bogner Aste, poi gira a sinistra e scendi per il Baumkirchner Tal fino a Baumkirchen.",
+  "Follow the forest edge west towards Mils.": "Segui il margine del bosco verso ovest in direzione di Mils.",
+  "At the Bergäcker take the branch north to the Mooskreuz.": "Al Bergäcker prendi la diramazione verso nord fino al Mooskreuz.",
+  "Go back to the Bogner Aste and on the same way to the Walderkapelle.": "Torna alla Bogner Aste e per la stessa via alla Walderkapelle.",
   "Baumkirchen and the Kellerjoch from the path above the village": "Baumkirchen e il Kellerjoch dal sentiero sopra il paese"
 });

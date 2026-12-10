@@ -6,6 +6,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Partially mapped: natural ground (67%), compacted gravel (20%), unpaved (13%), from OSM surface data": "Mappato in parte: terreno naturale (67%), ghiaia compatta (20%), non asfaltato (13%), dai dati OSM sul fondo",
   "Start here — Parking, 56 m from the route (OSM-verified access point)": "Parti da qui — Parcheggio, a 56 m dal percorso (punto di accesso verificato su OSM)",
   "The Pale di San Martino group in summer": "Il gruppo delle Pale di San Martino d'estate",
+  "A short loop near San Martino di Castrozza.": "Un breve anello vicino a San Martino di Castrozza.",
+  "Climb": "Salita",
+  "About 290 m up on a short loop.": "Circa 290 m di salita su un anello breve.",
+  "Car park": "Parcheggio",
+  "Where": "Dove",
+  "56 m from the route": "A 56 m dal percorso",
   "Drinking water": "Acqua potabile",
   "Gruppo delle Pale in estate": "Gruppo delle Pale in estate"
 });
