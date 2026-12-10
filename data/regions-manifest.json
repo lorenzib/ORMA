@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:47:05.273Z",
+  "generatedAt": "2026-12-10T12:18:16.617Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -830,8 +830,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 62,
-      "trails": "data/regions/tyrol-trails.js?v=4c521573fcf8",
+      "trailCount": 65,
+      "trails": "data/regions/tyrol-trails.js?v=db79ae0513f3",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=7dc56a301c8b",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=9989252b3640",
@@ -894,7 +894,10 @@
         "osttirol-karlsbader-huette-normalweg": "data/trail-details/osttirol-karlsbader-huette-normalweg.js?v=f563102fcbb9",
         "oetztal-stallwiesalm-winter": "data/trail-details/oetztal-stallwiesalm-winter.js?v=f10565499bb4",
         "oetztal-schoenwieshuette-obergurgl": "data/trail-details/oetztal-schoenwieshuette-obergurgl.js?v=19ebb9524538",
-        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161"
+        "oetztal-kleblealm-soelden": "data/trail-details/oetztal-kleblealm-soelden.js?v=a565736a2161",
+        "osttirol-zunigalm-guggenberg": "data/trail-details/osttirol-zunigalm-guggenberg.js?v=292df379063e",
+        "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
+        "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1794,6 +1797,9 @@
     "oetztal-stallwiesalm-winter": "tyrol",
     "oetztal-schoenwieshuette-obergurgl": "tyrol",
     "oetztal-kleblealm-soelden": "tyrol",
+    "osttirol-zunigalm-guggenberg": "tyrol",
+    "osttirol-tessenberger-see": "tyrol",
+    "osttirol-berghaus-aussergschloess": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2735,6 +2741,9 @@
     "oetztal-stallwiesalm-winter": "stallwiesalm-winter-walk-soelden",
     "oetztal-schoenwieshuette-obergurgl": "schoenwieshuette-obergurgl",
     "oetztal-kleblealm-soelden": "kleblealm-soelden",
+    "osttirol-zunigalm-guggenberg": "wanderung-zur-zunigalm-1846m",
+    "osttirol-tessenberger-see": "wanderung-tessenberger-see-2124m",
+    "osttirol-berghaus-aussergschloess": "wanderung-zum-berghaus-aussergschloess-1700m",
     "dmo-belluno-pian-de-le-femene": "anello-di-pian-de-le-femene",
     "dmo-belluno-anello-monte-pezza": "anello-del-monte-pezza",
     "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
@@ -3608,6 +3617,9 @@
     "stallwiesalm-winter-walk-soelden": "oetztal-stallwiesalm-winter",
     "schoenwieshuette-obergurgl": "oetztal-schoenwieshuette-obergurgl",
     "kleblealm-soelden": "oetztal-kleblealm-soelden",
+    "wanderung-zur-zunigalm-1846m": "osttirol-zunigalm-guggenberg",
+    "wanderung-tessenberger-see-2124m": "osttirol-tessenberger-see",
+    "wanderung-zum-berghaus-aussergschloess-1700m": "osttirol-berghaus-aussergschloess",
     "anello-di-pian-de-le-femene": "dmo-belluno-pian-de-le-femene",
     "anello-del-monte-pezza": "dmo-belluno-anello-monte-pezza",
     "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",

@@ -2592,6 +2592,12 @@
       ],
       "highPoint": 1340
     },
+    "osttirol-berghaus-aussergschloess": {
+      "regions": [
+        "AT-07-24"
+      ],
+      "highPoint": 1727
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "regions": [
         "AT-07-29",
@@ -2653,6 +2659,12 @@
       ],
       "highPoint": 1032
     },
+    "osttirol-tessenberger-see": {
+      "regions": [
+        "AT-07-27"
+      ],
+      "highPoint": 2126
+    },
     "osttirol-themenweg-kreuzweg-virgen": {
       "regions": [
         "AT-07-24",
@@ -2687,6 +2699,12 @@
         "AT-07-25"
       ],
       "highPoint": 1197
+    },
+    "osttirol-zunigalm-guggenberg": {
+      "regions": [
+        "AT-07-25"
+      ],
+      "highPoint": 1840
     },
     "paganella-andalo-tana-ermellino": {
       "regions": [

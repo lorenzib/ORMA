@@ -9495,6 +9495,23 @@
       }
     },
     {
+      "id": "osttirol-berghaus-aussergschloess",
+      "approvedReviewId": "commons-osttirol-berghaus-aussergschloess-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-aussergschloess-almhuette.jpg",
+        "heroImage": "images/trails/osttirol-aussergschloess-almhuette.jpg",
+        "imageAlt": "A dark wooden alm hut with red geraniums on its balcony and a big grey boulder beside a gravel track, below steep green slopes and spruce forest",
+        "imageCredit": "An old alm hut beside the Gschlöss track at Außergschlöß",
+        "imageCreditText": "An old alm hut beside the Gschlöss track at Außergschlöß by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fergschl%C3%B6%C3%9F_-_Almh%C3%BCtte_Au%C3%9Fergschl%C3%B6%C3%9F_1_a.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-karlsbader-huette-normalweg",
       "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
       "approvedAt": "2026-12-07T20:00:00.000Z",
@@ -9631,6 +9648,23 @@
       }
     },
     {
+      "id": "osttirol-tessenberger-see",
+      "approvedReviewId": "commons-osttirol-tessenberger-see-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-tessenberg-widum.jpg",
+        "heroImage": "images/trails/osttirol-tessenberg-widum.jpg",
+        "imageAlt": "A white three-storey farmhouse with yellow window frames on a steep green meadow, with dark barns and forest behind",
+        "imageCredit": "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts",
+        "imageCreditText": "The old parsonage in Tessenberg, where the walk to the Tessenberger See starts by Haeferl",
+        "imageCreator": "Haeferl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Heinfels-Tessenberg_-_Widum_-_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-themenweg-kreuzweg-virgen",
       "approvedReviewId": "commons-osttirol-themenweg-kreuzweg-virgen-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -9712,6 +9746,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Virgen_-_Weg_der_Sinne.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-zunigalm-guggenberg",
+      "approvedReviewId": "commons-osttirol-zunigalm-guggenberg-on-route",
+      "approvedAt": "2026-12-08T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-zunigalm-muehle-ganz.jpg",
+        "heroImage": "images/trails/osttirol-zunigalm-muehle-ganz.jpg",
+        "imageAlt": "An old wooden mill with a waterwheel and a yellow trail signpost beside a narrow road, in a shady spruce forest",
+        "imageCredit": "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts",
+        "imageCreditText": "The old Ganz grain mill by the Guggenberg car park, where the path to the Zunigalm starts by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Getreidem%C3%BChle_Ganz_b.jpg",
         "imageSourceType": "licensed-source"
       }
     },

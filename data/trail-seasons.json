@@ -8891,6 +8891,23 @@
         }
       ]
     },
+    "osttirol-berghaus-aussergschloess": {
+      "highPoint": 1727,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zum Berghaus Außergschlöß 1.700m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-berghaus-aussergschloess-1700m",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "highPoint": 2173,
       "recommended": {
@@ -9014,6 +9031,23 @@
         "highPoint": 1032
       }
     },
+    "osttirol-tessenberger-see": {
+      "highPoint": 2126,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung Tessenberger See 2.124m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-tessenberger-see-2124m",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "osttirol-themenweg-kreuzweg-virgen": {
       "highPoint": 1299,
       "snow": {
@@ -9079,6 +9113,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1197
+      }
+    },
+    "osttirol-zunigalm-guggenberg": {
+      "highPoint": 1840,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zur Zunigalm 1.846m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-zunigalm-1846m",
+          "accessedAt": "2026-12-08"
+        }
       }
     },
     "paganella-andalo-tana-ermellino": {
