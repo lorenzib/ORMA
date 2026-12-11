@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the car park at Salve Regina (about 591 m), where SAT path 609 begins.": "Parti dal parcheggio di Salve Regina (circa 591 m), dove inizia il sentiero SAT 609.",
   "Follow the red and white signs for SAT path 609 towards Monte Velo. On the way the path passes Schivazappa after about 2.2 km. It reaches Monte Velo (about 1,065 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 609 in direzione del Monte Velo. Lungo il percorso il sentiero passa per Schivazappa dopo circa 2,2 km. Arriva al Monte Velo (circa 1.065 m) dopo 2,5 km. Torna per la stessa via.",
   "SAT 609 signs from Salve Regina; past Schivazappa; on to Monte Velo; back the same way.": "Segnavia SAT 609 da Salve Regina; oltre Schivazappa; fino al Monte Velo; ritorno per la stessa via.",
+  "Salve Regina": "Salve Regina",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

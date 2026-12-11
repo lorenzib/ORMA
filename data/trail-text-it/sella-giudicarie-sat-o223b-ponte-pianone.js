@@ -14,6 +14,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the car park at Malga Acquaforta (about 1,235 m), where SAT path 223B begins.": "Parti dal parcheggio della Malga Acquaforta (circa 1.235 m), dove inizia il sentiero SAT 223B.",
   "Follow the red and white signs for SAT path 223B towards Ponte Pianone. It reaches Ponte Pianone (about 1,387 m) after 1.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 223B in direzione del Ponte Pianone. Arriva al Ponte Pianone (circa 1.387 m) dopo 1,0 km. Torna per la stessa via.",
   "SAT 223B signs from Malga Acquaforta; on to Ponte Pianone; back the same way.": "Segnavia SAT 223B dalla Malga Acquaforta; fino al Ponte Pianone; ritorno per la stessa via.",
+  "Fonte Ferrugginosa": "Fonte Ferrugginosa",
   "Drinking water": "Acqua potabile",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

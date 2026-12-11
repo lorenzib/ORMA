@@ -16,5 +16,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the red and white signs for SAT path 101 towards Rifugio Vincenzo Lancia. On the way the path passes Keserle (1,360 m) after about 2.8 km, Sette Albi after about 4.7 km and Pozza Rionda (1,653 m) after about 5.3 km. It reaches Rifugio Vincenzo Lancia (about 1,799 m) after 6.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 101 in direzione del Rifugio Vincenzo Lancia. Lungo il percorso il sentiero passa per Keserle (1.360 m) dopo circa 2,8 km, per Sette Albi dopo circa 4,7 km e per la Pozza Rionda (1.653 m) dopo circa 5,3 km. Arriva al Rifugio Vincenzo Lancia (circa 1.799 m) dopo 6,3 km. Torna per la stessa via.",
   "SAT 101 signs from Giazzera; past Keserle; past Sette Albi; past Pozza Rionda; on to Rifugio Vincenzo Lancia; back the same way.": "Segnavia SAT 101 da Giazzera; oltre Keserle; oltre Sette Albi; oltre la Pozza Rionda; fino al Rifugio Vincenzo Lancia; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Sette Albi": "Sette Albi",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });
