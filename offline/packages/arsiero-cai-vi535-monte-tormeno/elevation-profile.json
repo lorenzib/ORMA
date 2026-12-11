@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arsiero-cai-vi535-monte-tormeno",
+  "distanceKm": 7.1,
+  "ascentM": 810,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 517
+    },
+    {
+      "km": 0.6,
+      "elev": 633
+    },
+    {
+      "km": 1.1,
+      "elev": 782
+    },
+    {
+      "km": 1.6,
+      "elev": 940
+    },
+    {
+      "km": 2.2,
+      "elev": 1127
+    },
+    {
+      "km": 2.7,
+      "elev": 1167
+    },
+    {
+      "km": 3.3,
+      "elev": 1236
+    },
+    {
+      "km": 3.8,
+      "elev": 1245
+    },
+    {
+      "km": 4.4,
+      "elev": 1167
+    },
+    {
+      "km": 4.9,
+      "elev": 1133
+    },
+    {
+      "km": 5.4,
+      "elev": 967
+    },
+    {
+      "km": 6,
+      "elev": 797
+    },
+    {
+      "km": 6.5,
+      "elev": 648
+    },
+    {
+      "km": 7,
+      "elev": 541
+    },
+    {
+      "km": 7.1,
+      "elev": 517
+    }
+  ]
+}

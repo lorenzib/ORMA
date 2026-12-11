@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz",
+  "distanceKm": 6.7,
+  "ascentM": 397,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1706
+    },
+    {
+      "km": 0.5,
+      "elev": 1815
+    },
+    {
+      "km": 1,
+      "elev": 1955
+    },
+    {
+      "km": 1.5,
+      "elev": 2031
+    },
+    {
+      "km": 2.1,
+      "elev": 2077
+    },
+    {
+      "km": 2.5,
+      "elev": 2093
+    },
+    {
+      "km": 2.6,
+      "elev": 2096
+    },
+    {
+      "km": 3,
+      "elev": 2071
+    },
+    {
+      "km": 3.5,
+      "elev": 2072
+    },
+    {
+      "km": 4,
+      "elev": 2094
+    },
+    {
+      "km": 4.5,
+      "elev": 2081
+    },
+    {
+      "km": 5,
+      "elev": 2049
+    },
+    {
+      "km": 5.5,
+      "elev": 1967
+    },
+    {
+      "km": 6,
+      "elev": 1881
+    },
+    {
+      "km": 6.5,
+      "elev": 1749
+    },
+    {
+      "km": 6.7,
+      "elev": 1706
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piovene-rocchette-cai-vi460-santuario-madonna",
+  "distanceKm": 8.8,
+  "ascentM": 644,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 563
+    },
+    {
+      "km": 0.7,
+      "elev": 658
+    },
+    {
+      "km": 1.4,
+      "elev": 782
+    },
+    {
+      "km": 2,
+      "elev": 893
+    },
+    {
+      "km": 2.7,
+      "elev": 1011
+    },
+    {
+      "km": 3.4,
+      "elev": 1092
+    },
+    {
+      "km": 3.9,
+      "elev": 1174
+    },
+    {
+      "km": 4.5,
+      "elev": 1203
+    },
+    {
+      "km": 4.6,
+      "elev": 1195
+    },
+    {
+      "km": 5.3,
+      "elev": 1113
+    },
+    {
+      "km": 5.9,
+      "elev": 1036
+    },
+    {
+      "km": 6.6,
+      "elev": 928
+    },
+    {
+      "km": 7.3,
+      "elev": 814
+    },
+    {
+      "km": 7.9,
+      "elev": 720
+    },
+    {
+      "km": 8.6,
+      "elev": 594
+    },
+    {
+      "km": 8.8,
+      "elev": 563
+    }
+  ]
+}

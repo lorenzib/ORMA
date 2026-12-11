@@ -18,6 +18,12 @@
     "CH"
   ],
   "trails": {
+    "agordo-cai-bl553-case-campon": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1231
+    },
     "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
       "regions": [
         "IT-32-BZ-05",
@@ -537,6 +543,18 @@
       ],
       "highPoint": 250
     },
+    "arsiero-cai-vi535-monte-tormeno": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1245
+    },
+    "arsiero-cai-vi544-baito-smaniotto": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1047
+    },
     "aschau-bankerlweg": {
       "regions": [
         "DE-BY-50",
@@ -742,6 +760,13 @@
         "IT-32-TN-02"
       ],
       "highPoint": 1453
+    },
+    "borca-di-cadore-cai-bl476-malga-ciauta": {
+      "regions": [
+        "IT-34-BL-02",
+        "IT-34-BL-04"
+      ],
+      "highPoint": 1482
     },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
       "regions": [
@@ -1119,6 +1144,24 @@
       ],
       "highPoint": 1034
     },
+    "cibiana-di-cadore-cai-bl454-casera-de-le-ronces": {
+      "regions": [
+        "IT-34-BL-04"
+      ],
+      "highPoint": 1592
+    },
+    "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite": {
+      "regions": [
+        "IT-34-BL-04"
+      ],
+      "highPoint": 2043
+    },
+    "cibiana-di-cadore-cai-bl494-rifugio-g-talamini": {
+      "regions": [
+        "IT-34-BL-04"
+      ],
+      "highPoint": 1749
+    },
     "cimirlo-chegul": {
       "regions": [
         "IT-32-TN-10"
@@ -1156,6 +1199,31 @@
       ],
       "highPoint": 982
     },
+    "comelico-superiore-cai-bl150-casera-ciampobon": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 1897
+    },
+    "comelico-superiore-cai-bl151-col-dei-bagni": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 1714
+    },
+    "comelico-superiore-cai-bl155-passo-monte-croce-comelico": {
+      "regions": [
+        "IT-32-BZ-20",
+        "IT-34-BL-03"
+      ],
+      "highPoint": 1643
+    },
+    "comelico-superiore-cai-bl171-forcella-pian-della-biscia": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 1928
+    },
     "como-intelvi-rifugio-prabello": {
       "regions": [
         "CH-6132",
@@ -1189,6 +1257,31 @@
         "IT-34-BL-02"
       ],
       "highPoint": 1488
+    },
+    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 2051
+    },
+    "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1532
+    },
+    "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau": {
+      "regions": [
+        "IT-34-BL-01",
+        "IT-34-BL-02"
+      ],
+      "highPoint": 2505
+    },
+    "cortina-d-ampezzo-cai-bl451-campo-di-sotto": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1530
     },
     "cortina-forcella-lerosa": {
       "regions": [
@@ -1761,6 +1854,12 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1206
+    },
+    "foza-cai-vi778-casera-lobba": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 940
     },
     "fvg-anello-casera-vas-monte-buoi": {
       "regions": [
@@ -2486,6 +2585,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 213
+    },
+    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 2096
     },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
@@ -4459,6 +4564,12 @@
       ],
       "highPoint": 1162
     },
+    "pieve-di-cadore-cai-bl254-forcella-antracisa": {
+      "regions": [
+        "IT-34-BL-04"
+      ],
+      "highPoint": 1700
+    },
     "pieve-tesino-sat-e330-monte-lefre": {
       "regions": [
         "IT-32-TN-08"
@@ -4520,6 +4631,18 @@
         "IT-25-SO-03"
       ],
       "highPoint": 1878
+    },
+    "posina-cai-vi499-colletto-di-posina": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1055
+    },
+    "posina-cai-vi505-passo-del-colombo": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1366
     },
     "prato-piazza": {
       "regions": [
@@ -4674,6 +4797,12 @@
       ],
       "highPoint": 1031
     },
+    "recoaro-terme-cai-vi133-monte-spitz": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1105
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
         "IT-32-TN-01",
@@ -4712,6 +4841,12 @@
       ],
       "highPoint": 1498
     },
+    "rotzo-cai-vi802-curva-del-tellale": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1440
+    },
     "rovereto-camminando-nella-pace": {
       "regions": [
         "IT-32-TN-14"
@@ -4745,6 +4880,18 @@
         "IT-32-TN-14"
       ],
       "highPoint": 1744
+    },
+    "schio-cai-vi415-malga-ronchetta": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1428
+    },
+    "schio-cai-vi435-monte-priafora": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1586
     },
     "seceda": {
       "regions": [
@@ -5148,6 +5295,18 @@
       ],
       "highPoint": 643
     },
+    "tonezza-del-cimone-cai-vi536-monte-cimone": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1197
+    },
+    "tonezza-del-cimone-cai-vi547-monte-cimone": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1201
+    },
     "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
       "regions": [
         "IT-32-TN-08",
@@ -5480,6 +5639,18 @@
       ],
       "highPoint": 1711
     },
+    "val-di-zoldo-cai-bl491-casera-del-mugon": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1072
+    },
+    "val-di-zoldo-cai-bl559-bivacco-grisetti": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1985
+    },
     "val-genova-nardis-lares": {
       "regions": [
         "IT-32-TN-01"
@@ -5525,6 +5696,12 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1412
+    },
+    "valdastico-cai-vi635-forte-corbin": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1067
     },
     "valdisole-bivacco-malga-baselga": {
       "regions": [
@@ -5870,6 +6047,18 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1426
+    },
+    "valli-del-pasubio-cai-vi311-ponte-verde": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1354
+    },
+    "valli-del-pasubio-cai-vi401-monte-rione": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1654
     },
     "valposchiavo-alp-grum-cavaglia-via-palu": {
       "regions": [
@@ -6257,6 +6446,18 @@
         "IT-32-BZ-15"
       ],
       "highPoint": 772
+    },
+    "vodo-di-cadore-cai-bl478-forti-di-monte-rite": {
+      "regions": [
+        "IT-34-BL-04"
+      ],
+      "highPoint": 2159
+    },
+    "voltago-agordino-cai-bl772-malga-luna": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1652
     },
     "weissensee-nordic-2-urschitz": {
       "regions": [

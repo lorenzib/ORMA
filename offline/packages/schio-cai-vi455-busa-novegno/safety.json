@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schio-cai-vi455-busa-novegno",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 781,
+    "highestPointM": 1551,
+    "expectedDuration": "5 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 45.770065,
+    "lng": 11.353465,
+    "label": "Colletto Piccolo di Velo, where CAI path 455 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 8.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Malga Campedello in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Busa Novegno from Colletto Piccolo di Velo": "Busa Novegno da Colletto Piccolo di Velo",
+    "Colletto Piccolo di Velo, where CAI path 455 begins": "Colletto Piccolo di Velo, dove inizia il sentiero CAI 455",
+    "About 8.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 8,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Malga Campedello in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Campedello: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

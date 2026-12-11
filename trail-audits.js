@@ -117898,6 +117898,2707 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'schio-cai-vi435-monte-priafora': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Cerbaro – Monte Priaforà”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schio, Velo d'Astico. Dog rules: Schio: no commune rule found, national rule; Velo d’Astico: Art. 40, lead in the whole commune (owner call 30 Nov); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.9 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 673): VI 435 “Novegno Schio - Velo d'Astico Cerbaro di S. Caterina del Tretto da sent. 433 Monte Priaforà”, grade E. OSM tags: cai_scale E, operator C.A.I. Schio. Line: OSM hiking relation 1144143 (ref 435), chained 4914 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 688 m up and 18 m down one way, high point 1587 m. Start access: car park within 200 m (OSM). Shade 73% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cerbaro – Monte Priaforà (Schio, Velo d'Astico, Alto Vicentino)",
+      distance: 9.8,
+      elevation: 706,
+      hours: '4.99',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 435 one way, between Cerbaro and Monte Priaforà (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 9.8 km with 706 m of climb, about 5 h, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cerbaro (about 917 m), where CAI path 435 begins.",
+        "sequence": "Follow the red and white signs for CAI path 435 towards Monte Priaforà. On the way the path passes Casara Vecchia after about 0.9 km. It reaches Monte Priaforà (about 1,587 m) after 4.9 km. Come back the same way.",
+        "switches": "CAI 435 signs from Cerbaro; past Casara Vecchia; on to Monte Priaforà; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 435 (relation 1144143), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from The car park at Cerbaro, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 435 and Monte Priaforà from Cerbaro, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Cerbaro and Monte Priaforà (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 435, province VI). There and back on the same path: 9.8 km with 706 m of climb in all, about 5 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 435 (province VI) “Cerbaro – Monte Priaforà”",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (DCC 43 of 28 November 2016), Art. 40: in the whole commune, in places public or open to the public, dogs may not roam free and must be led on a lead; owner call 30 Nov 2026: build with a lead line",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Velo d’Astico asks for dogs on a lead everywhere public in the commune","About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alto Vicentino: from Cerbaro (about 917 m) through woods and clearings, past Casara Vecchia, to Monte Priaforà (about 1,587 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Velo d’Astico’s police regulation requires one everywhere public in the commune.",
+      tips: "Start at Cerbaro: 4.9 km and about 688 m of climbing to Monte Priaforà, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 435 Cerbaro – Monte Priaforà", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (PDF), Art. 40", url: "https://www.comune.velodastico.vi.it/alfstreaming-servlet/streamer/resourceId/51f12f52-92d4-424c-bad9-cff11b6b1c1b/REGOLAMENTO%20DI%20POLIZIA%20URBANA.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.753637, lng: 11.324931, label: "The car park at Cerbaro" },
+      desc: "CAI path 435 from Cerbaro through woods and clearings, past Casara Vecchia, to Monte Priaforà at about 1,587 m: 9.8 km there and back with 706 m of climb, about 5 h."
+    },
+    'schio-cai-vi400-pozza-lunga-in-busa-novegno': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Pozza Lunga in Busa Novegno”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Schio. Dog rules: Schio: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 667): VI 400 “Novegno Schio Pozza Lunga in Busa Novegno Pozza Lunga in Busa Novegno”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 1144169 (ref 400), chained 2860 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 87 m up and 87 m down one way, high point 1585 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pozza Lunga in Busa Novegno (Schio, Alto Vicentino)",
+      distance: 2.9,
+      elevation: 87,
+      hours: '0.95',
+      routeShape: 'loop',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 400 as a loop from Pozza Lunga in Busa Novegno (grade T), with no length, climb or time. ORMA measured them on its line: 2.9 km with 87 m of climb, about 0 h 55.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pozza Lunga in Busa Novegno (about 1,510 m), where CAI path 400 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 400 towards Pozza Lunga in Busa Novegno. On the way the path passes Ex Cimitero Militare di Busa Novegno after about 2.0 km. The path comes back round to Pozza Lunga in Busa Novegno after 2.9 km.",
+        "switches": "CAI 400 signs from Pozza Lunga in Busa Novegno; past Ex Cimitero Militare di Busa Novegno; round to Pozza Lunga in Busa Novegno.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 400 (relation 1144169), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.9 km from Pozza Lunga in Busa Novegno, where CAI path 400 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it; the stored line is drawn on 6 OSM ways along the published line, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 400 from Pozza Lunga in Busa Novegno, round the loop past Ex Cimitero Militare di Busa Novegno and back to Pozza Lunga in Busa Novegno, as the Veneto list of alpine paths numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: grade T (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 400, province VI). Measured by ORMA on the line: 2.9 km with 87 m of climb, about 0 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 400 (province VI) “Pozza Lunga in Busa Novegno”",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI loop in the Alto Vicentino: from Pozza Lunga in Busa Novegno (about 1,510 m) over open ground, past Ex Cimitero Militare di Busa Novegno,, up to about 1,585 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Pozza Lunga in Busa Novegno: the loop is 2.9 km with about 87 m of climbing, about 0 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 400 Pozza Lunga in Busa Novegno", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.764406, lng: 11.306433, label: "Pozza Lunga in Busa Novegno, where CAI path 400 begins" },
+      desc: "CAI path 400, a loop from Pozza Lunga in Busa Novegno over open ground: 2.9 km with 87 m of climb, about 0 h 55."
+    },
+    'velo-d-astico-cai-vi464-passo-colletto-piccolo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Contrà Anzolone di Velo d'Astico – Passo Colletto Piccolo”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Velo d'Astico. Dog rules: Velo d’Astico: Art. 40, lead in the whole commune (owner call 30 Nov); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.7 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 689): VI 464 “Novegno Velo d'Astico Contrà Anzolone di Velo d'Astico Passo Colletto Piccolo di Velo”, grade T. OSM tags: cai_scale E, operator CAI Schio. Line: OSM hiking relation 1600932 (ref 464), chained 2772 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 320 m up and 29 m down one way, high point 919 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Anzolone di Velo d'Astico – Passo Colletto Piccolo (Velo d'Astico, Val d’Astico)",
+      distance: 5.5,
+      elevation: 348,
+      hours: '2.55',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 464 one way, between Contrà Anzolone di Velo d'Astico and Passo Colletto Piccolo (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.5 km with 348 m of climb, about 2 h 35, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Anzolone di Velo d'Astico (about 609 m), where CAI path 464 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 464 towards Passo Colletto Piccolo. On the way the path passes Vallarsa after about 0.7 km and Soglio Prasalbo after about 1.8 km. It reaches Passo Colletto Piccolo (about 896 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 464 signs from Contrà Anzolone di Velo d'Astico; past Vallarsa; past Soglio Prasalbo; on to Passo Colletto Piccolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 464 (relation 1600932), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Contrà Anzolone di Velo d'Astico, where CAI path 464 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 464 and Passo Colletto Piccolo from Contrà Anzolone di Velo d'Astico, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 745898795).",
+        elevation: "Official one way: grade T, between Contrà Anzolone di Velo d'Astico and Passo Colletto Piccolo (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 464, province VI). There and back on the same path: 5.5 km with 348 m of climb in all, about 2 h 35, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 464 (province VI) “Contrà Anzolone di Velo d'Astico – Passo Colletto Piccolo”",
+          "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (DCC 43 of 28 November 2016), Art. 40: in the whole commune, in places public or open to the public, dogs may not roam free and must be led on a lead; owner call 30 Nov 2026: build with a lead line",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Velo d’Astico asks for dogs on a lead everywhere public in the commune","About 2.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val d’Astico: from Contrà Anzolone di Velo d'Astico (about 609 m) through the woods, past Vallarsa and Soglio Prasalbo, to Passo Colletto Piccolo (about 896 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Velo d’Astico’s police regulation requires one everywhere public in the commune.",
+      tips: "Start at Contrà Anzolone di Velo d'Astico: 2.8 km and about 320 m of climbing to Passo Colletto Piccolo, then the same way back, about 2 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 464 Contrà Anzolone di Velo d'Astico – Passo Colletto Piccolo", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (PDF), Art. 40", url: "https://www.comune.velodastico.vi.it/alfstreaming-servlet/streamer/resourceId/51f12f52-92d4-424c-bad9-cff11b6b1c1b/REGOLAMENTO%20DI%20POLIZIA%20URBANA.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.778675, lng: 11.363191, label: "Contrà Anzolone di Velo d'Astico, where CAI path 464 begins" },
+      desc: "CAI path 464 from Contrà Anzolone di Velo d'Astico through the woods, past Vallarsa and Soglio Prasalbo, to Passo Colletto Piccolo at about 896 m: 5.5 km there and back with 348 m of climb, about 2 h 35."
+    },
+    'schio-cai-vi433-ex-cimitero-militare-di-busa-novegno': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Busa Novegno – Ex Cimitero Militare di Busa Novegno”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schio. Dog rules: Schio: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.1 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 672): VI 433 “Novegno Schio Cerbaro di S. Caterina del Tretto Busa Novegno - inn. sent. 400”, grade T. OSM tags: cai_scale T, operator C.A.I. Schio. Line: OSM hiking relation 1738399 (ref 433), chained 3790 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 673 m up and 80 m down one way, high point 1514 m. Start access: car park within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Busa Novegno – Ex Cimitero Militare di Busa Novegno (Schio, Alto Vicentino)",
+      distance: 7.6,
+      elevation: 754,
+      hours: '4.97',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 433 one way, between Busa Novegno and Ex Cimitero Militare di Busa Novegno (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 7.6 km with 754 m of climb, about 5 h, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Busa Novegno (about 917 m), where CAI path 433 begins.",
+        "sequence": "Follow the red and white signs for CAI path 433 towards Ex Cimitero Militare di Busa Novegno. On the way the path passes Casara Vecchia after about 0.9 km. It reaches Ex Cimitero Militare di Busa Novegno (about 1,510 m) after 3.8 km. Come back the same way.",
+        "switches": "CAI 433 signs from Busa Novegno; past Casara Vecchia; on to Ex Cimitero Militare di Busa Novegno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 433 (relation 1738399), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from The car park at Busa Novegno, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 433 and Ex Cimitero Militare di Busa Novegno from Busa Novegno, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Busa Novegno and Ex Cimitero Militare di Busa Novegno (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 433, province VI). There and back on the same path: 7.6 km with 754 m of climb in all, about 5 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 433 (province VI) “Busa Novegno – Ex Cimitero Militare di Busa Novegno”",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alto Vicentino: from Busa Novegno (about 917 m) through the woods, past Casara Vecchia, to Ex Cimitero Militare di Busa Novegno (about 1,510 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Busa Novegno: 3.8 km and about 673 m of climbing to Ex Cimitero Militare di Busa Novegno, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 433 Busa Novegno – Ex Cimitero Militare di Busa Novegno", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.753637, lng: 11.324931, label: "The car park at Busa Novegno" },
+      desc: "CAI path 433 from Busa Novegno through the woods, past Casara Vecchia, to Ex Cimitero Militare di Busa Novegno at about 1,510 m: 7.6 km there and back with 754 m of climb, about 5 h."
+    },
+    'rotzo-cai-vi802-curva-del-tellale': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Curva del Tellale”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Rotzo. Dog rules: Rotzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 729 m of quiet lanes in all; 1.8 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 782): VI 802 “Altopiano dei 7 comuni Rotzo Rotzo - Curva del Tellale Altar Knotto e ritorno a Tellale per IV° Strada”, grade E. OSM tags: cai_scale E, operator -. Line: OSM hiking relation 2769134 (ref 802), chained 4916 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 308 m up and 307 m down one way, high point 1439 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Curva del Tellale (Rotzo, Altopiano dei Sette Comuni)",
+      distance: 4.9,
+      elevation: 308,
+      hours: '2.26',
+      routeShape: 'loop',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 802 as a loop from Curva del Tellale (grade E), with no length, climb or time. ORMA measured them on its line: 4.9 km with 308 m of climb, about 2 h 15.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Curva del Tellale (about 1,147 m), where CAI path 802 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 802 towards Curva del Tellale. On the way the path passes Alta Kugela after about 3.1 km. The path comes back round to Curva del Tellale after 4.9 km.",
+        "switches": "CAI 802 signs from Curva del Tellale; past Alta Kugela; round to Curva del Tellale.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 802 (relation 2769134), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.9 km from Curva del Tellale, where CAI path 802 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it; the stored line is drawn on 10 OSM ways along the published line, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 802 from Curva del Tellale, round the loop past Alta Kugela and back to Curva del Tellale, as the Veneto list of alpine paths numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: grade E (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 802, province VI). Measured by ORMA on the line: 4.9 km with 308 m of climb, about 2 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 802 (province VI) “Curva del Tellale”",
+          "Comune di Rotzo, Regolamento comunale di Polizia Urbana (council deliberation of 14 October 2002; number not legible in the scan), Art. 57 c.2: in public places or places open to public transit dogs may not go about unless on a lead and wearing a suitable muzzle (“se non assicurati al guinzaglio e muniti di idonea museruola”); Art. 44 c.1 a: in public avenues and gardens dogs always on a lead and muzzled.",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Rotzo asks for dogs on a lead in places open to the public","About 1.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 729 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI loop in the Altopiano dei Sette Comuni: from Curva del Tellale (about 1,147 m) through the woods, past Alta Kugela,, up to about 1,439 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Rotzo requires one in places open to the public.",
+      tips: "Start at Curva del Tellale: the loop is 4.9 km with about 308 m of climbing, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 802 Curva del Tellale", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Rotzo, Regolamento di Polizia Urbana (PDF, scanned), Art. 57", url: "https://servizionline.comune.rotzo.vi.it/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/3" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.871057, lng: 11.403175, label: "Curva del Tellale, where CAI path 802 begins" },
+      desc: "CAI path 802, a loop from Curva del Tellale through the woods: 4.9 km with 308 m of climb, about 2 h 15."
+    },
+    'valdastico-cai-vi635-forte-corbin': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Pedescala – Forte Corbin”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Valdastico, Cogollo del Cengio, Roana. Dog rules: Valdastico: no walk dog rule (none); Cogollo del Cengio: no walk dog rule (none); Roana: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 6.2 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 741): VI 635 “Altopiano dei 7 comuni Valdastico - Cogollo del Cengio Pedescala Ex Forte Corbin”, grade E. OSM tags: cai_scale E, operator -. Line: OSM hiking relation 2769320 (ref 635), chained 3204 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 769 m up and 30 m down one way, high point 1075 m. Start access: public road within 200 m (OSM). Shade 97% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pedescala – Forte Corbin (Valdastico, Cogollo del Cengio, Roana, Val d’Astico)",
+      distance: 6.4,
+      elevation: 799,
+      hours: '5.06',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 635 one way, between Pedescala and Forte Corbin (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 6.4 km with 799 m of climb, about 5 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pedescala (about 330 m), where CAI path 635 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 635 towards Forte Corbin. It reaches Forte Corbin (about 1,075 m) after 3.2 km. Come back the same way.",
+        "switches": "CAI 635 signs from Pedescala; on to Forte Corbin; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 635 (relation 2769320), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Pedescala, where CAI path 635 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 635 and Forte Corbin from Pedescala, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1344255983).",
+        elevation: "Official one way: grade E, between Pedescala and Forte Corbin (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 635, province VI). There and back on the same path: 6.4 km with 799 m of climb in all, about 5 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 635 (province VI) “Pedescala – Forte Corbin”",
+          "Comune di Valdastico: no police, rural-police or animal regulation with a dog rule was found online (its Regolamento di Polizia Rurale, DCC 10 of 30 March 2006, has no dog article; no police-urbana or animal regulation is published), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Cogollo del Cengio: no police, rural-police or animal regulation with a dog rule was found online (its published general acts list only a kennel regulation and a manure-spreading regulation; no police-urbana or rural-police regulation is published), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Roana, Regolamento comunale di Polizia Urbana (Delibera CC 69 of 8 October 1997, last amended by CC 8 of 24 February 2004), Art. 58 c.2: in public places or places open to public transit dogs may not go about unless on a lead and wearing a suitable muzzle; Art. 44 c.1 a: in public avenues and gardens always on a lead and muzzled; Art. 68 c.2: large breeds also on a lead.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Roana asks for dogs on a lead in places open to the public","About 6.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val d’Astico: from Pedescala (about 330 m) through the woods to Forte Corbin (about 1,075 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Roana requires one in places open to the public.",
+      tips: "Start at Pedescala: 3.2 km and about 769 m of climbing to Forte Corbin, then the same way back, about 5 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 635 Pedescala – Forte Corbin", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Roana, Regolamento di Polizia Urbana (PDF), Art. 58", url: "https://www.comune.roana.vi.it/wp-content/uploads/2023/05/22-regolamenti-regolamento-di-polizia-urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.84621, lng: 11.372828, label: "Pedescala, where CAI path 635 begins" },
+      desc: "CAI path 635 from Pedescala through the woods to Forte Corbin at about 1,075 m: 6.4 km there and back with 799 m of climb, about 5 h 05."
+    },
+    'recoaro-terme-cai-vi133-monte-spitz': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Recoaro Terme – Monte Spitz”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Recoaro Terme. Dog rules: Recoaro Terme: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 26 m of tertiary or bigger road in all, 584 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 617): VI 133 “Piccole Dolomiti - Tre Croci Recoaro Terme Recoaro Terme - Fonti centrali Monte Spitz”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 2800133 (ref 133), chained 4250 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 643 m up and 76 m down one way, high point 1105 m. Start access: car park within 200 m (OSM). Shade 90% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Recoaro Terme – Monte Spitz (Recoaro Terme, Piccole Dolomiti)",
+      distance: 8.5,
+      elevation: 719,
+      hours: '4.90',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 133 one way, between Recoaro Terme and Monte Spitz (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 8.5 km with 719 m of climb, about 4 h 55, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Recoaro Terme (about 494 m), where CAI path 133 begins.",
+        "sequence": "Follow the red and white signs for CAI path 133 towards Monte Spitz. It reaches Monte Spitz (about 1,062 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI 133 signs from Recoaro Terme; on to Monte Spitz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 133 (relation 2800133), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from The car park at Recoaro Terme, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 133 and Monte Spitz from Recoaro Terme, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5, km 1.7, km 1.9 (OSM nodes 11582090608, 11245915711, 11582090607).",
+        elevation: "Official one way: grade T, between Recoaro Terme and Monte Spitz (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 133, province VI). There and back on the same path: 8.5 km with 719 m of climb in all, about 4 h 55, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 133 (province VI) “Recoaro Terme – Monte Spitz”",
+          "Comune di Recoaro Terme: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk crosses or briefly follows a main road (about 26 m in all): keep your dog on a short lead there","About 584 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Piccole Dolomiti: from Recoaro Terme (about 494 m) through the woods to Monte Spitz (about 1,062 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.7 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Recoaro Terme: 4.2 km and about 643 m of climbing to Monte Spitz, then the same way back, about 4 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 133 Recoaro Terme – Monte Spitz", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.700992, lng: 11.218401, label: "The car park at Recoaro Terme" },
+      desc: "CAI path 133 from Recoaro Terme through the woods to Monte Spitz at about 1,062 m: 8.5 km there and back with 719 m of climb, about 4 h 55."
+    },
+    'posina-cai-vi499-colletto-di-posina': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Posina – Colletto di Posina”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Posina, Valli del Pasubio. Dog rules: Posina: no commune rule found, national rule; Valli del Pasubio: lead on all paths (2021 ordinance, news source; owner call 30 Nov); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 234 m of quiet lanes in all; 5.1 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 697): VI 499 “Novegno Posina Posina - torrente Colletto di Posina”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 3150931 (ref 499), chained 2653 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 514 m up and 0 m down one way, high point 1056 m. Start access: car park within 200 m (OSM). Shade 70% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Posina – Colletto di Posina (Posina, Valli del Pasubio, Val Posina)",
+      distance: 5.3,
+      elevation: 514,
+      hours: '3.40',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 499 one way, between Posina and Colletto di Posina (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.3 km with 514 m of climb, about 3 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Posina (about 537 m), where CAI path 499 begins.",
+        "sequence": "Follow the red and white signs for CAI path 499 towards Colletto di Posina. It reaches Colletto di Posina (about 1,056 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 499 signs from Posina; on to Colletto di Posina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 499 (relation 3150931), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Posina, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 499 and Colletto di Posina from Posina, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 849678963, 2862312634).",
+        elevation: "Official one way: grade T, between Posina and Colletto di Posina (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 499, province VI). There and back on the same path: 5.3 km with 514 m of climb in all, about 3 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 499 (province VI) “Posina – Colletto di Posina”",
+          "Comune di Posina: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Valli del Pasubio: a mayor’s ordinance requires dogs “al guinzaglio lungo tutti i sentieri” (on a lead along all paths), as the mayor reminded owners in May 2021 (AltoVicentinOnline, 11 May 2021; the ordinance number and date were not found online); owner call 30 Nov 2026: build with a lead line",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Valli del Pasubio asks for dogs on a lead along all its paths","About 5.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 234 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Val Posina: from Posina (about 537 m) through woods and clearings to Colletto di Posina (about 1,056 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one along all paths.",
+      tips: "Start at Posina: 2.7 km and about 514 m of climbing to Colletto di Posina, then the same way back, about 3 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 499 Posina – Colletto di Posina", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor’s appeal (dogs on a lead along all paths)", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.78933, lng: 11.261489, label: "The car park at Posina" },
+      desc: "CAI path 499 from Posina through woods and clearings to Colletto di Posina at about 1,056 m: 5.3 km there and back with 514 m of climb, about 3 h 25."
+    },
+    'valli-del-pasubio-cai-vi401-monte-rione': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Colle Xomo – Monte Rione”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Valli del Pasubio, Schio. Dog rules: Valli del Pasubio: lead on all paths (2021 ordinance, news source; owner call 30 Nov); Schio: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 8.8 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 668): VI 401 “Novegno Valli del Pasubio - Schio Da strada S.Caterina Tretto - Colle Xomo Dopo Monte Rione - inn. sent. 400”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 3779460 (ref 401), chained 5949 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 726 m up and 62 m down one way, high point 1653 m. Start access: public road within 200 m (OSM). Shade 54% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colle Xomo – Monte Rione (Valli del Pasubio, Schio, Pasubio)",
+      distance: 11.9,
+      elevation: 788,
+      hours: '5.69',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 401 one way, between Colle Xomo and Monte Rione (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 11.9 km with 788 m of climb, about 5 h 40, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Colle Xomo (about 921 m), where CAI path 401 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 401 towards Monte Rione. On the way the path passes Monte Cogolo after about 4.3 km and Forte Rione after about 4.8 km. It reaches Monte Rione (about 1,586 m) after 5.9 km. Come back the same way.",
+        "switches": "CAI 401 signs from Colle Xomo; past Monte Cogolo; past Forte Rione; on to Monte Rione; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 401 (relation 3779460), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.9 km from Colle Xomo, where CAI path 401 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 401 and Monte Rione from Colle Xomo, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.8, km 1.9 (OSM nodes 791142226, 569687907, 6340089766).",
+        elevation: "Official one way: grade E, between Colle Xomo and Monte Rione (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 401, province VI). There and back on the same path: 11.9 km with 788 m of climb in all, about 5 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 401 (province VI) “Colle Xomo – Monte Rione”",
+          "Comune di Valli del Pasubio: a mayor’s ordinance requires dogs “al guinzaglio lungo tutti i sentieri” (on a lead along all paths), as the mayor reminded owners in May 2021 (AltoVicentinOnline, 11 May 2021; the ordinance number and date were not found online); owner call 30 Nov 2026: build with a lead line",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Valli del Pasubio asks for dogs on a lead along all its paths","About 8.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Pasubio: from Colle Xomo (about 921 m) through woods and clearings, past Monte Cogolo and Forte Rione, to Monte Rione (about 1,586 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.1 km and springs at about 0.0 and 2.0 km from the start; check they are flowing, and bring water and a bowl for your dog. Forte Rione serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one along all paths.",
+      tips: "Start at Colle Xomo: 5.9 km and about 726 m of climbing to Monte Rione, then the same way back, about 5 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 401 Colle Xomo – Monte Rione", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor’s appeal (dogs on a lead along all paths)", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.767482, lng: 11.272636, label: "Colle Xomo, where CAI path 401 begins" },
+      desc: "CAI path 401 from Colle Xomo through woods and clearings, past Monte Cogolo and Forte Rione, to Monte Rione at about 1,586 m: 11.9 km there and back with 788 m of climb, about 5 h 40."
+    },
+    'arsiero-cai-vi544-baito-smaniotto': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Arsiero – Baito Smaniotto”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Arsiero. Dog rules: Arsiero: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.5 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 721): VI 544 “Altopiano di Tonezza Arsiero Arsiero  - da strada per Tonezza Monte Cimone”, grade E. OSM tags: cai_scale E, operator CAI Thiene. Line: OSM hiking relation 4799579 (ref 544), chained 2273 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 658 m up and 37 m down one way, high point 1042 m. Start access: public road within 200 m (OSM). Shade 94% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arsiero – Baito Smaniotto (Arsiero, Val d’Astico)",
+      distance: 4.5,
+      elevation: 695,
+      hours: '4.28',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 544 one way, between Arsiero and Baito Smaniotto (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 4.5 km with 695 m of climb, about 4 h 15, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Arsiero (about 397 m), where CAI path 544 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 544 towards Baito Smaniotto. On the way the path passes Cavioio after about 1.9 km. It reaches Baito Smaniotto (about 1,019 m) after 2.3 km. Come back the same way.",
+        "switches": "CAI 544 signs from Arsiero; past Cavioio; on to Baito Smaniotto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 544 (relation 4799579), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Arsiero, where CAI path 544 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 544 and Baito Smaniotto from Arsiero, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Arsiero and Baito Smaniotto (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 544, province VI). There and back on the same path: 4.5 km with 695 m of climb in all, about 4 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 544 (province VI) “Arsiero – Baito Smaniotto”",
+          "Comune di Arsiero: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val d’Astico: from Arsiero (about 397 m) through the woods, past Cavioio, to Baito Smaniotto (about 1,019 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Arsiero: 2.3 km and about 658 m of climbing to Baito Smaniotto, then the same way back, about 4 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 544 Arsiero – Baito Smaniotto", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.808323, lng: 11.356375, label: "Arsiero, where CAI path 544 begins" },
+      desc: "CAI path 544 from Arsiero through the woods, past Cavioio, to Baito Smaniotto at about 1,019 m: 4.5 km there and back with 695 m of climb, about 4 h 15."
+    },
+    'piovene-rocchette-cai-vi460-santuario-madonna': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Chiesa dell'Angelo – Santuario Madonna”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Piovene Rocchette, Santorso. Dog rules: Piovene Rocchette: no walk dog rule (primary); Santorso: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 682): VI 460 “Summano Piovene Rocchette Piovene Rocchette - Chiesa dell'Angelo Santuario Madonna - inn. sent. 457”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 4804645 (ref 460), chained 4410 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 632 m up and 11 m down one way, high point 1206 m. Start access: public road within 200 m (OSM). Shade 81% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chiesa dell'Angelo – Santuario Madonna (Piovene Rocchette, Santorso, Alto Vicentino)",
+      distance: 8.8,
+      elevation: 644,
+      hours: '4.54',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 460 one way, between Chiesa dell'Angelo and Santuario Madonna (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 8.8 km with 644 m of climb, about 4 h 30, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chiesa dell'Angelo (about 563 m), where CAI path 460 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 460 towards Santuario Madonna. It reaches Santuario Madonna (about 1,192 m) after 4.4 km. Come back the same way.",
+        "switches": "CAI 460 signs from Chiesa dell'Angelo; on to Santuario Madonna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 460 (relation 4804645), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from Chiesa dell'Angelo, where CAI path 460 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 460 and Santuario Madonna from Chiesa dell'Angelo, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Chiesa dell'Angelo and Santuario Madonna (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 460, province VI). There and back on the same path: 8.8 km with 644 m of climb in all, about 4 h 30, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 460 (province VI) “Chiesa dell'Angelo – Santuario Madonna”",
+          "Comune di Piovene Rocchette, Regolamento di Polizia Urbana e Rurale (Delibera CC 38 of 20 October 2015), Art. 48: a lead of at most 1.5 m “nelle aree urbane o nei luoghi aperti al pubblico” and a muzzle carried, copied word for word from the 2013 ministerial ordinance, which the article cites. It only repeats the national rule (treated as none, like Torrebelvicino and Tonezza), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315). Read from a Wayback Machine copy of the commune’s own file.",
+          "Comune di Santorso: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alto Vicentino: from Chiesa dell'Angelo (about 563 m) through the woods to Santuario Madonna (about 1,192 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Chiesa dell'Angelo: 4.4 km and about 632 m of climbing to Santuario Madonna, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 460 Chiesa dell'Angelo – Santuario Madonna", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Piovene Rocchette, Regolamento di Polizia Urbana e Rurale (PDF, Wayback copy), Art. 48", url: "https://web.archive.org/web/20160301224509id_/http://www.comune.piovene-rocchette.vi.it:80/cms/files/4f9a2a8d-97d5-4564-8cc5-d030d19dd29c" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.759419, lng: 11.416162, label: "Chiesa dell'Angelo, where CAI path 460 begins" },
+      desc: "CAI path 460 from Chiesa dell'Angelo through the woods to Santuario Madonna at about 1,192 m: 8.8 km there and back with 644 m of climb, about 4 h 30."
+    },
+    'velo-d-astico-cai-vi463-passo-colletto-grande-di-velo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Contrà Burini – Passo Colletto Grande di Velo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Velo d'Astico, Schio. Dog rules: Velo d’Astico: Art. 40, lead in the whole commune (owner call 30 Nov); Schio: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 672 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 687): VI 463 “Summano Velo d'Astico Burini di Velo d'Astico Passo Colletto Grande di Velo”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano sezione di Malo. Line: OSM hiking relation 4806325 (ref 463), chained 1983 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 321 m up and 0 m down one way, high point 875 m. Start access: public road within 200 m (OSM). Shade 94% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Burini – Passo Colletto Grande di Velo (Velo d'Astico, Schio, Val d’Astico)",
+      distance: 4,
+      elevation: 321,
+      hours: '2.21',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 463 one way, between Contrà Burini and Passo Colletto Grande di Velo (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 4.0 km with 321 m of climb, about 2 h 15, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Burini (about 555 m), where CAI path 463 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 463 towards Passo Colletto Grande di Velo. It reaches Passo Colletto Grande di Velo (about 875 m) after 2.0 km. Come back the same way.",
+        "switches": "CAI 463 signs from Contrà Burini; on to Passo Colletto Grande di Velo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 463 (relation 4806325), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from Contrà Burini, where CAI path 463 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 463 and Passo Colletto Grande di Velo from Contrà Burini, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.5 (OSM nodes 745897859, 2006931635).",
+        elevation: "Official one way: grade T, between Contrà Burini and Passo Colletto Grande di Velo (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 463, province VI). There and back on the same path: 4.0 km with 321 m of climb in all, about 2 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 463 (province VI) “Contrà Burini – Passo Colletto Grande di Velo”",
+          "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (DCC 43 of 28 November 2016), Art. 40: in the whole commune, in places public or open to the public, dogs may not roam free and must be led on a lead; owner call 30 Nov 2026: build with a lead line",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Velo d’Astico asks for dogs on a lead everywhere public in the commune","About 672 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val d’Astico: from Contrà Burini (about 555 m) through the woods to Passo Colletto Grande di Velo (about 875 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 0.6 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Velo d’Astico’s police regulation requires one everywhere public in the commune.",
+      tips: "Start at Contrà Burini: 2.0 km and about 321 m of climbing to Passo Colletto Grande di Velo, then the same way back, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 463 Contrà Burini – Passo Colletto Grande di Velo", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Velo d’Astico, Regolamento di Polizia Urbana e Rurale (PDF), Art. 40", url: "https://www.comune.velodastico.vi.it/alfstreaming-servlet/streamer/resourceId/51f12f52-92d4-424c-bad9-cff11b6b1c1b/REGOLAMENTO%20DI%20POLIZIA%20URBANA.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.776196, lng: 11.367752, label: "Contrà Burini, where CAI path 463 begins" },
+      desc: "CAI path 463 from Contrà Burini through the woods to Passo Colletto Grande di Velo at about 875 m: 4.0 km there and back with 321 m of climb, about 2 h 15."
+    },
+    'schio-cai-vi455-busa-novegno': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Colletto Piccolo di Velo – Busa Novegno”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schio. Dog rules: Schio: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 8.4 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 676): VI 455 “Novegno Schio Colletto Piccolo di Velo Busa Novegno - inn. sent. 400”, grade E. OSM tags: cai_scale E, operator C.A.I. Schio. Line: OSM hiking relation 4816137 (ref 455), chained 5972 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 707 m up and 74 m down one way, high point 1549 m. Start access: public road within 200 m (OSM). Shade 47% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colletto Piccolo di Velo – Busa Novegno (Schio, Alto Vicentino)",
+      distance: 11.9,
+      elevation: 781,
+      hours: '5.66',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 455 one way, between Colletto Piccolo di Velo and Busa Novegno (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 11.9 km with 781 m of climb, about 5 h 40, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Colletto Piccolo di Velo (about 882 m), where CAI path 455 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 455 towards Busa Novegno. On the way the path passes Monte Rozzo Covole after about 2.2 km, Pozza Vaccaresse after about 4.8 km and Baita Baretela after about 5.3 km. It reaches Busa Novegno (about 1,521 m) after 6.0 km. Come back the same way.",
+        "switches": "CAI 455 signs from Colletto Piccolo di Velo; past Monte Rozzo Covole; past Pozza Vaccaresse; past Baita Baretela; on to Busa Novegno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 455 (relation 4816137), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Colletto Piccolo di Velo, where CAI path 455 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 455 and Busa Novegno from Colletto Piccolo di Velo, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Colletto Piccolo di Velo and Busa Novegno (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 455, province VI). There and back on the same path: 11.9 km with 781 m of climb in all, about 5 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 455 (province VI) “Colletto Piccolo di Velo – Busa Novegno”",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 8.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Campedello in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Alto Vicentino: from Colletto Piccolo di Velo (about 882 m) through woods and open meadows, past Monte Rozzo Covole and Pozza Vaccaresse, to Busa Novegno (about 1,521 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Colletto Piccolo di Velo: 6.0 km and about 707 m of climbing to Busa Novegno, then the same way back, about 5 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 455 Colletto Piccolo di Velo – Busa Novegno", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.770065, lng: 11.353465, label: "Colletto Piccolo di Velo, where CAI path 455 begins" },
+      desc: "CAI path 455 from Colletto Piccolo di Velo through woods and open meadows, past Monte Rozzo Covole and Pozza Vaccaresse, to Busa Novegno at about 1,521 m: 11.9 km there and back with 781 m of climb, about 5 h 40."
+    },
+    'posina-cai-vi505-passo-del-colombo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Contrà Ganna – Passo del Colombo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Posina. Dog rules: Posina: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 698): VI 505 “Maio - Maggio Posina Posina - Contrà Ganna Passo del Colombo - inn. sent. 511”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 5751737 (ref 505), chained 2585 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 707 m up and 0 m down one way, high point 1363 m. Start access: public road within 200 m (OSM). Shade 91% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Ganna – Passo del Colombo (Posina, Val Posina)",
+      distance: 5.2,
+      elevation: 707,
+      hours: '4.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 505 one way, between Contrà Ganna and Passo del Colombo (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 5.2 km with 707 m of climb, about 4 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Ganna (about 646 m), where CAI path 505 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 505 towards Passo del Colombo. It reaches Passo del Colombo (about 1,363 m) after 2.6 km. Come back the same way.",
+        "switches": "CAI 505 signs from Contrà Ganna; on to Passo del Colombo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 505 (relation 5751737), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Contrà Ganna, where CAI path 505 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 505 and Passo del Colombo from Contrà Ganna, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.4 (OSM nodes 1638779177).",
+        elevation: "Official one way: grade E, between Contrà Ganna and Passo del Colombo (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 505, province VI). There and back on the same path: 5.2 km with 707 m of climb in all, about 4 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 505 (province VI) “Contrà Ganna – Passo del Colombo”",
+          "Comune di Posina: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val Posina: from Contrà Ganna (about 646 m) through the woods to Passo del Colombo (about 1,363 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.5 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Contrà Ganna: 2.6 km and about 707 m of climbing to Passo del Colombo, then the same way back, about 4 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 505 Contrà Ganna – Passo del Colombo", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.801193, lng: 11.234718, label: "Contrà Ganna, where CAI path 505 begins" },
+      desc: "CAI path 505 from Contrà Ganna through the woods to Passo del Colombo at about 1,363 m: 5.2 km there and back with 707 m of climb, about 4 h 25."
+    },
+    'arsiero-cai-vi535-monte-tormeno': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Contrà Scattolari – Monte Tormeno”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Arsiero. Dog rules: Arsiero: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 74 m of quiet lanes in all; 3.0 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 712): VI 535 “Altopiano di Tonezza Arsiero Contrà Scattolari in Val Riofreddo Monte Tòrmeno”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 5902558 (ref 535), chained 3559 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 727 m up and 83 m down one way, high point 1245 m. Start access: public road within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Scattolari – Monte Tormeno (Arsiero, Val d’Astico)",
+      distance: 7.1,
+      elevation: 810,
+      hours: '5.21',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 535 one way, between Contrà Scattolari and Monte Tormeno (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 7.1 km with 810 m of climb, about 5 h 15, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Scattolari (about 518 m), where CAI path 535 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 535 towards Monte Tormeno. On the way the path passes Busati Pasquali after about 0.7 km. It reaches Monte Tormeno (about 1,162 m) after 3.6 km. Come back the same way.",
+        "switches": "CAI 535 signs from Contrà Scattolari; past Busati Pasquali; on to Monte Tormeno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 535 (relation 5902558), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Contrà Scattolari, where CAI path 535 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 535 and Monte Tormeno from Contrà Scattolari, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.9, km 1.8 (OSM nodes 7140078673, 7140078674, 3901178958, 2966350437).",
+        elevation: "Official one way: grade E, between Contrà Scattolari and Monte Tormeno (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 535, province VI). There and back on the same path: 7.1 km with 810 m of climb in all, about 5 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 535 (province VI) “Contrà Scattolari – Monte Tormeno”",
+          "Comune di Arsiero: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val d’Astico: from Contrà Scattolari (about 518 m) through the woods, past Busati Pasquali, to Monte Tormeno (about 1,162 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0, 0.0 and 1.1 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Contrà Scattolari: 3.6 km and about 727 m of climbing to Monte Tormeno, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 535 Contrà Scattolari – Monte Tormeno", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.839543, lng: 11.324976, label: "Contrà Scattolari, where CAI path 535 begins" },
+      desc: "CAI path 535 from Contrà Scattolari through the woods, past Busati Pasquali, to Monte Tormeno at about 1,162 m: 7.1 km there and back with 810 m of climb, about 5 h 15."
+    },
+    'tonezza-del-cimone-cai-vi536-monte-cimone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Contrà Valle – Monte Cimone”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Tonezza del Cimone. Dog rules: Tonezza del Cimone: no walk dog rule (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 372 m of quiet lanes in all; 2.4 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 713): VI 536 “Altopiano di Tonezza Tonezza del Cimone Contrà Valle - Baito Tedetta - La Pontara Monte Cimone”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 6027442 (ref 536), chained 5013 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 265 m up and 150 m down one way, high point 1196 m. Start access: car park within 200 m (OSM). Shade 97% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Valle – Monte Cimone (Tonezza del Cimone, Altopiano di Tonezza)",
+      distance: 10,
+      elevation: 415,
+      hours: '3.61',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 536 one way, between Contrà Valle and Monte Cimone (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 10.0 km with 415 m of climb, about 3 h 35, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Contrà Valle (about 1,082 m), where CAI path 536 begins.",
+        "sequence": "Follow the red and white signs for CAI path 536 towards Monte Cimone. On the way the path passes La Spada nella Roccia after about 1.1 km. It reaches Monte Cimone (about 1,196 m) after 5.0 km. Come back the same way.",
+        "switches": "CAI 536 signs from Contrà Valle; past La Spada nella Roccia; on to Monte Cimone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 536 (relation 6027442), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from Tonezza Walking at Contrà Valle, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 536 and Monte Cimone from Contrà Valle, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Contrà Valle and Monte Cimone (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 536, province VI). There and back on the same path: 10.0 km with 415 m of climb in all, about 3 h 35, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 536 (province VI) “Contrà Valle – Monte Cimone”",
+          "Comune di Tonezza del Cimone (VI), Regolamento di polizia urbana (DCC 20 of 22 May 2023), Art. 31 “Cani”, c.3: when dogs are led in urban areas or places open to the public, a lead of at most 1.5 m and a muzzle carried. This only repeats the national rule (treated as no commune rule, like Torrebelvicino in scripts/rules.py), so the national rule applies.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 372 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Altopiano di Tonezza: from Contrà Valle (about 1,082 m) through the woods, past La Spada nella Roccia, to Monte Cimone (about 1,196 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Contrà Valle: 5.0 km and about 265 m of climbing to Monte Cimone, then the same way back, about 3 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 536 Contrà Valle – Monte Cimone", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Tonezza del Cimone, Regolamento di polizia urbana (PDF), Art. 31", url: "https://www.comune.tonezzadelcimone.vi.it/wp-content/uploads/2024/04/21-regolamenti-regolamento-di-polizia-urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.859931, lng: 11.32679, label: "Tonezza Walking at Contrà Valle" },
+      desc: "CAI path 536 from Contrà Valle through the woods, past La Spada nella Roccia, to Monte Cimone at about 1,196 m: 10.0 km there and back with 415 m of climb, about 3 h 35."
+    },
+    'tonezza-del-cimone-cai-vi547-monte-cimone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Tonezza – Monte Cimone”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Tonezza del Cimone. Dog rules: Tonezza del Cimone: no walk dog rule (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,084 m of quiet lanes in all; 4.7 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 722): VI 547 “Altopiano di Tonezza Arsiero - Tonezza del Cimone Arsiero - Contrà Scalini Monte Cimone”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 6027452 (ref 547), chained 5714 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 302 m up and 101 m down one way, high point 1199 m. Start access: car park within 200 m (OSM). Shade 88% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tonezza – Monte Cimone (Tonezza del Cimone, Altopiano di Tonezza)",
+      distance: 11.4,
+      elevation: 403,
+      hours: '3.93',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 547 one way, between Tonezza and Monte Cimone (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 11.4 km with 403 m of climb, about 3 h 55, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Tonezza (about 986 m), where CAI path 547 begins.",
+        "sequence": "Follow the red and white signs for CAI path 547 towards Monte Cimone. On the way the path passes Cimitero Militare Austro-Ungarico dei Crosati after about 1.9 km and Osservatorio Valeda after about 4.8 km. It reaches Monte Cimone (about 1,182 m) after 5.7 km. Come back the same way.",
+        "switches": "CAI 547 signs from Tonezza; past Cimitero Militare Austro-Ungarico dei Crosati; past Osservatorio Valeda; on to Monte Cimone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 547 (relation 6027452), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.7 km from The car park at Tonezza, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 547 and Monte Cimone from Tonezza, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1384037906).",
+        elevation: "Official one way: grade E, between Tonezza and Monte Cimone (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 547, province VI). There and back on the same path: 11.4 km with 403 m of climb in all, about 3 h 55, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 547 (province VI) “Tonezza – Monte Cimone”",
+          "Comune di Tonezza del Cimone (VI), Regolamento di polizia urbana (DCC 20 of 22 May 2023), Art. 31 “Cani”, c.3: when dogs are led in urban areas or places open to the public, a lead of at most 1.5 m and a muzzle carried. This only repeats the national rule (treated as no commune rule, like Torrebelvicino in scripts/rules.py), so the national rule applies.",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Altopiano di Tonezza: from Tonezza (about 986 m) through the woods, past Cimitero Militare Austro-Ungarico dei Crosati and Osservatorio Valeda, to Monte Cimone (about 1,182 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Tonezza: 5.7 km and about 302 m of climbing to Monte Cimone, then the same way back, about 3 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 547 Tonezza – Monte Cimone", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Tonezza del Cimone, Regolamento di polizia urbana (PDF), Art. 31", url: "https://www.comune.tonezzadelcimone.vi.it/wp-content/uploads/2024/04/21-regolamenti-regolamento-di-polizia-urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.857126, lng: 11.345273, label: "The car park at Tonezza" },
+      desc: "CAI path 547 from Tonezza through the woods, past Cimitero Militare Austro-Ungarico dei Crosati and Osservatorio Valeda, to Monte Cimone at about 1,182 m: 11.4 km there and back with 403 m of climb, about 3 h 55."
+    },
+    'valli-del-pasubio-cai-vi311-ponte-verde': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Val Canale – Ponte Verde”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Valli del Pasubio. Dog rules: Valli del Pasubio: lead on all paths (2021 ordinance, news source; owner call 30 Nov); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.6 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 652): VI 311 “Pasubio Valli del Pasubio Ponte Verde - da S.P. 46 Val Canale - inn. sent. 300”, grade E. OSM tags: cai_scale E, operator -. Line: OSM hiking relation 7406121 (ref 311), chained 1320 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 443 m up and 0 m down one way, high point 1362 m. Start access: car park within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Canale – Ponte Verde (Valli del Pasubio, Pasubio)",
+      distance: 2.6,
+      elevation: 443,
+      hours: '2.70',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 311 one way, between Val Canale and Ponte Verde (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 2.6 km with 443 m of climb, about 2 h 40, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Val Canale (about 915 m), where CAI path 311 begins.",
+        "sequence": "Follow the red and white signs for CAI path 311 towards Ponte Verde. It reaches Ponte Verde (about 1,362 m) after 1.3 km. Come back the same way.",
+        "switches": "CAI 311 signs from Val Canale; on to Ponte Verde; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 311 (relation 7406121), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from The car park at Val Canale, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 311 and Ponte Verde from Val Canale, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Val Canale and Ponte Verde (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 311, province VI). There and back on the same path: 2.6 km with 443 m of climb in all, about 2 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 311 (province VI) “Val Canale – Ponte Verde”",
+          "Comune di Valli del Pasubio: a mayor’s ordinance requires dogs “al guinzaglio lungo tutti i sentieri” (on a lead along all paths), as the mayor reminded owners in May 2021 (AltoVicentinOnline, 11 May 2021; the ordinance number and date were not found online); owner call 30 Nov 2026: build with a lead line",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Valli del Pasubio asks for dogs on a lead along all its paths","About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Pasubio: from Val Canale (about 915 m) through the woods to Ponte Verde (about 1,362 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one along all paths.",
+      tips: "Start at Val Canale: 1.3 km and about 443 m of climbing to Ponte Verde, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 311 Val Canale – Ponte Verde", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor’s appeal (dogs on a lead along all paths)", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.763534, lng: 11.194035, label: "The car park at Val Canale" },
+      desc: "CAI path 311 from Val Canale through the woods to Ponte Verde at about 1,362 m: 2.6 km there and back with 443 m of climb, about 2 h 40."
+    },
+    'schio-cai-vi415-malga-ronchetta': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Sotto Malga Pianeti – Malga Ronchetta”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schio, Valli del Pasubio. Dog rules: Schio: no commune rule found, national rule; Valli del Pasubio: lead on all paths (2021 ordinance, news source; owner call 30 Nov); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.7 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 670): VI 415 “Novegno Schio - Valli del Pasubio Sotto Malga Pianeti - da sent. 422 Sopra Malga Ronchetta - inn. sent. 411”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 7721390 (ref 415), chained 2780 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 203 m up and 91 m down one way, high point 1427 m. Start access: public road within 200 m (OSM). Shade 51% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sotto Malga Pianeti – Malga Ronchetta (Schio, Valli del Pasubio, Alto Vicentino)",
+      distance: 5.6,
+      elevation: 294,
+      hours: '2.26',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 415 one way, between Sotto Malga Pianeti and Malga Ronchetta (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.6 km with 294 m of climb, about 2 h 15, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sotto Malga Pianeti (about 1,283 m), where CAI path 415 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 415 towards Malga Ronchetta. It reaches Malga Ronchetta (about 1,398 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 415 signs from Sotto Malga Pianeti; on to Malga Ronchetta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 415 (relation 7721390), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Sotto Malga Pianeti, where CAI path 415 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 415 and Malga Ronchetta from Sotto Malga Pianeti, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.9 (OSM nodes 463430929).",
+        elevation: "Official one way: grade T, between Sotto Malga Pianeti and Malga Ronchetta (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 415, province VI). There and back on the same path: 5.6 km with 294 m of climb in all, about 2 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 415 (province VI) “Sotto Malga Pianeti – Malga Ronchetta”",
+          "Comune di Schio: no police or animal regulation with a dog rule was found online (its Regolamento di Polizia Urbana, Art. 44, defers to the national rules), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Valli del Pasubio: a mayor’s ordinance requires dogs “al guinzaglio lungo tutti i sentieri” (on a lead along all paths), as the mayor reminded owners in May 2021 (AltoVicentinOnline, 11 May 2021; the ordinance number and date were not found online); owner call 30 Nov 2026: build with a lead line",
+          "Natura 2000: the line crosses IT3210040 Monti Lessini - Pasubio - Piccole Dolomiti Vicentine; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Valli del Pasubio asks for dogs on a lead along all its paths","About 4.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Pianeti and Malga Ronchetta in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alto Vicentino: from Sotto Malga Pianeti (about 1,283 m) through woods and clearings to Malga Ronchetta (about 1,398 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 1.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one along all paths. Keep it on a short lead near grazing cows.",
+      tips: "Start at Sotto Malga Pianeti: 2.8 km and about 203 m of climbing to Malga Ronchetta, then the same way back, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 415 Sotto Malga Pianeti – Malga Ronchetta", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor’s appeal (dogs on a lead along all paths)", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.757285, lng: 11.309068, label: "Sotto Malga Pianeti, where CAI path 415 begins" },
+      desc: "CAI path 415 from Sotto Malga Pianeti through woods and clearings to Malga Ronchetta at about 1,398 m: 5.6 km there and back with 294 m of climb, about 2 h 15."
+    },
+    'foza-cai-vi778-casera-lobba': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Lebo di Valstagna – Casera Lobba”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Foza, Valbrenta. Dog rules: Foza: no walk dog rule (primary); Valbrenta: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 769): VI 778 “Altopiano dei 7 comuni Valstagna Lebo di Valstagna - da S.P. 73 Casara Lobba - inn. sent. 800”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 5481168 (ref 778), chained 3413 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 741 m up and 35 m down one way, high point 941 m. Start access: car park within 200 m (OSM). Shade 63% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lebo di Valstagna – Casera Lobba (Foza, Valbrenta, Altopiano dei Sette Comuni)",
+      distance: 6.8,
+      elevation: 776,
+      hours: '4.99',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 778 one way, between Lebo di Valstagna and Casera Lobba (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 6.8 km with 776 m of climb, about 5 h, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Lebo di Valstagna (about 229 m), where CAI path 778 begins.",
+        "sequence": "Follow the red and white signs for CAI path 778 towards Casera Lobba. On the way the path passes Calá del Sasso after about 1.0 km, Valle del Sasso after about 1.6 km, Sant'Antonio after about 2.4 km and Camin after about 2.9 km. It reaches Casera Lobba (about 941 m) after 3.4 km. Come back the same way.",
+        "switches": "CAI 778 signs from Lebo di Valstagna; past Calá del Sasso; past Valle del Sasso; past Sant'Antonio; past Camin; on to Casera Lobba; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 778 (relation 5481168), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from The car park at Lebo di Valstagna, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 778 and Casera Lobba from Lebo di Valstagna, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7 (OSM nodes 10731202636).",
+        elevation: "Official one way: grade T, between Lebo di Valstagna and Casera Lobba (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 778, province VI). There and back on the same path: 6.8 km with 776 m of climb in all, about 5 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 778 (province VI) “Lebo di Valstagna – Casera Lobba”",
+          "Comune di Foza, Nuovo Regolamento di Polizia Urbana (Delibera CC 6 of 1 February 2013), Art. 21: in equipped green areas and playgrounds only dogs on a fixed lead and muzzled; Art. 28 points back to DPR 320/1954 and the ministerial ordinances (lead or muzzle in streets and public places). No rule for paths, woods or pastures, so on walks the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Valbrenta: no police, rural-police or animal regulation with a dog rule was found online (its published general acts include polizia mortuaria, trade, noise and Cismon common-land rules, but no police-urbana, rural-police or animal regulation; the former communes’ old regulations are not online), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows may graze around Casera Lobba in summer: keep your dog on a short lead near the herd and walk calmly past"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Altopiano dei Sette Comuni: from Lebo di Valstagna (about 229 m) through woods and clearings, past Calá del Sasso and Valle del Sasso, to Casera Lobba (about 941 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 0.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Lebo di Valstagna: 3.4 km and about 741 m of climbing to Casera Lobba, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 778 Lebo di Valstagna – Casera Lobba", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Foza, Regolamento di Polizia Urbana (PDF), Art. 21 and 28", url: "https://www.comune.foza.vi.it/wp-content/uploads/2023/02/16-regolamenti-regolamento-di-polizia-urbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.866805, lng: 11.64653, label: "The car park at Lebo di Valstagna" },
+      desc: "CAI path 778 from Lebo di Valstagna through woods and clearings, past Calá del Sasso and Valle del Sasso, to Casera Lobba at about 941 m: 6.8 km there and back with 776 m of climb, about 5 h."
+    },
+    'bassano-del-grappa-cai-vi763-monte-caina': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Campese – Monte Caina”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Bassano del Grappa. Dog rules: Bassano del Grappa: lead or muzzle in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 234 m of quiet lanes in all; 6.2 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 763): VI 763 “Altopiano dei 7 comuni Bassano del Grappa Campese Monte Caina - inn. sent. 762”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano Sezione Marostica. Line: OSM hiking relation 7226027 (ref 763), chained 4211 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 808 m up and 0 m down one way, high point 974 m. Start access: car park within 200 m (OSM). Shade 90% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campese – Monte Caina (Bassano del Grappa, Monte Grappa)",
+      distance: 8.4,
+      elevation: 808,
+      hours: '5.36',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 763 one way, between Campese and Monte Caina (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 8.4 km with 808 m of climb, about 5 h 20, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Campese (about 166 m), where CAI path 763 begins.",
+        "sequence": "Follow the red and white signs for CAI path 763 towards Monte Caina. On the way the path passes Casa Valvecchia after about 0.3 km. It reaches Monte Caina (about 974 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI 763 signs from Campese; past Casa Valvecchia; on to Monte Caina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 763 (relation 7226027), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from The car park at Campese, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 763 and Monte Caina from Campese, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Campese and Monte Caina (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 763, province VI). There and back on the same path: 8.4 km with 808 m of climb in all, about 5 h 20, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 763 (province VI) “Campese – Monte Caina”",
+          "Comune di Bassano del Grappa, Regolamento comunale per la tutela ed il benessere degli animali (Delibera CC 93 of 25 November 2010, amended CC 37 of 10 April 2014), Art. 19 c.2: in public places dogs “condotti al guinzaglio, oppure, se lasciati liberi, muniti di idonea museruola” (lead OR muzzle), then repeats the national 1.5 m rule; Art. 19 c.3: dogs may use all public areas, gardens and parks except marked children’s play areas. Regolamento di Polizia Urbana (CC 45 of 30 May 2013, last amended CC 22 of 26 March 2026), Art. 6 c.1 i: no animals in children’s play areas or flower beds. No rule for paths, woods, the Brenta banks or Monte Grappa, so on walks the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Bassano del Grappa asks for dogs on a lead or muzzled in public places","About 6.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 234 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monte Grappa: from Campese (about 166 m) through the woods, past Casa Valvecchia, to Monte Caina (about 974 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Bassano del Grappa’s regulation requires one or the other in public places.",
+      tips: "Start at Campese: 4.2 km and about 808 m of climbing to Monte Caina, then the same way back, about 5 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: VI 763 Campese – Monte Caina", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Bassano del Grappa, Regolamento per la tutela ed il benessere degli animali (PDF), Art. 19", url: "https://www.comune.bassano.vi.it/myportal/C_A703/api/content/download?id=5cb843e4f8fd8c00e53c429f" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.806199, lng: 11.709849, label: "The car park at Campese" },
+      desc: "CAI path 763 from Campese through the woods, past Casa Valvecchia, to Monte Caina at about 974 m: 8.4 km there and back with 808 m of climb, about 5 h 20."
+    },
+    'voltago-agordino-cai-bl772-malga-luna': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Frassenè – Malga Luna”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Voltago Agordino. Dog rules: Voltago Agordino: lead or muzzle in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 996 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 466): BL 772 “Pale di San Martino meridionali Voltago Agordino Frassenè - strada per Domadore Sopra Malga Luna - inn. sent. 773”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 8035559 (ref 772), chained 3089 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 500 m up and 0 m down one way, high point 1660 m. Start access: car park within 200 m (OSM). Shade 91% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Frassenè – Malga Luna (Voltago Agordino, Agordino)",
+      distance: 6.2,
+      elevation: 500,
+      hours: '3.44',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 772 one way, between Frassenè and Malga Luna (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 6.2 km with 500 m of climb, about 3 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Frassenè (about 1,160 m), where CAI path 772 begins.",
+        "sequence": "Follow the red and white signs for CAI path 772 towards Malga Luna. On the way the path passes Capitel de San Gabriele after about 0.5 km. It reaches Malga Luna (about 1,660 m) after 3.1 km. Come back the same way.",
+        "switches": "CAI 772 signs from Frassenè; past Capitel de San Gabriele; on to Malga Luna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 772 (relation 8035559), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from The car park at Frassenè, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 772 and Malga Luna from Frassenè, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 3 (OSM nodes 6362162629, 5902764758).",
+        elevation: "Official one way: grade T, between Frassenè and Malga Luna (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 772, province BL). There and back on the same path: 6.2 km with 500 m of climb in all, about 3 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 772 (province BL) “Frassenè – Malga Luna”",
+          "Comune di Voltago Agordino, Regolamento comunale relativo alla popolazione canina (Delibera CC 19 of 1 August 2007), Art. 1 c.2: applies to all public areas and areas open to the public, rural roads with public access included (“la viabilità rurale di pubblico passaggio”); Art. 3 c.1: “gli accompagnatori sono tenuti ad applicare sempre la museruola o il guinzaglio” (lead OR muzzle); hunting dogs in open country, sheepdogs, police and guide dogs exempt. A lead-or-muzzle rule, not a strict lead rule (Garniga Terme precedent: lead-or-muzzle line). Art. 5 c.5 lets the mayor bar dogs from marked areas; no such ordinance found.",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Voltago Agordino asks for dogs on a lead or muzzled in public places","About 996 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Luna in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Agordino: from Frassenè (about 1,160 m) through the woods, past Capitel de San Gabriele, to Malga Luna (about 1,660 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Voltago Agordino’s regulation requires one or the other in public places. Keep it on a short lead near grazing cows.",
+      tips: "Start at Frassenè: 3.1 km and about 500 m of climbing to Malga Luna, then the same way back, about 3 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 772 Frassenè – Malga Luna", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Voltago Agordino, Regolamento sulla popolazione canina (PDF), Art. 1 and 3", url: "https://www.comune.voltagoagordino.bl.it/myportal/C_M124/api/content/download?id=687616ad0fe556008c38196a" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.252796, lng: 11.97851, label: "The car park at Frassenè" },
+      desc: "CAI path 772 from Frassenè through the woods, past Capitel de San Gabriele, to Malga Luna at about 1,660 m: 6.2 km there and back with 500 m of climb, about 3 h 25."
+    },
+    'agordo-cai-bl553-case-campon': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Taibon - San Cipriano – Case Campon”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Agordo. Dog rules: Agordo: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 373): BL 553 “Moiazza Taibon Agordino  - Agordo Taibon - San Cipriano Campon - inn. sent. 548”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 18585929 (ref 553), chained 4263 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 627 m up and 52 m down one way, high point 1231 m. Start access: bus stop within 200 m (OSM). Shade 96% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Taibon - San Cipriano – Case Campon (Agordo, Agordino)",
+      distance: 8.5,
+      elevation: 679,
+      hours: '4.69',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 553 one way, between Taibon - San Cipriano and Case Campon (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 8.5 km with 679 m of climb, about 4 h 40, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Taibon - San Cipriano (about 617 m), where CAI path 553 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 553 towards Case Campon. It reaches Case Campon (about 1,192 m) after 4.3 km. Come back the same way.",
+        "switches": "CAI 553 signs from Taibon - San Cipriano; on to Case Campon; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 553 (relation 18585929), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Taibon - San Cipriano, where CAI path 553 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 553 and Case Campon from Taibon - San Cipriano, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Taibon - San Cipriano and Case Campon (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 553, province BL). There and back on the same path: 8.5 km with 679 m of climb in all, about 4 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 553 (province BL) “Taibon - San Cipriano – Case Campon”",
+          "Comune di Agordo: no police, rural-police or animal regulation with a dog rule was found online (its Amministrazione trasparente “Atti generali” list (six pages) and site list only the statute; no police-urbana, decoro or animal regulation is published), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Agordino: from Taibon - San Cipriano (about 617 m) through the woods to Case Campon (about 1,192 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Taibon - San Cipriano: 4.3 km and about 627 m of climbing to Case Campon, then the same way back, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 553 Taibon - San Cipriano – Case Campon", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.297182, lng: 12.018607, label: "Taibon - San Cipriano, where CAI path 553 begins" },
+      desc: "CAI path 553 from Taibon - San Cipriano through the woods to Case Campon at about 1,192 m: 8.5 km there and back with 679 m of climb, about 4 h 40."
+    },
+    'livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Varda – Rifugio Cherz”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Livinallongo del Col di Lana. Dog rules: Livinallongo del Col di Lana: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 18): BL 22 “Col di Lana Livinallongo del Col di Lana Varda  Rifugio Cherz”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 19266004 (ref 022), chained 3345 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 380 m up and 17 m down one way, high point 2096 m. Start access: car park within 200 m (OSM). Shade 37% from OSM forest polygons. Largest overlap with a live walk 48%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Varda – Rifugio Cherz (Livinallongo del Col di Lana, Fodom (Livinallongo))",
+      distance: 6.7,
+      elevation: 397,
+      hours: '2.95',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 22 one way, between Varda and Rifugio Cherz (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 6.7 km with 397 m of climb, about 2 h 55, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Varda (about 1,706 m), where CAI path 22 begins.",
+        "sequence": "Follow the red and white signs for CAI path 22 towards Rifugio Cherz. It reaches Rifugio Cherz (about 2,075 m) after 3.3 km. Come back the same way.",
+        "switches": "CAI 22 signs from Varda; on to Rifugio Cherz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 22 (relation 19266004), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The car park at Varda, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 22 and Rifugio Cherz from Varda, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Varda and Rifugio Cherz (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 22, province BL). There and back on the same path: 6.7 km with 397 m of climb in all, about 2 h 55, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 22 (province BL) “Varda – Rifugio Cherz”",
+          "Comune di Livinallongo del Col di Lana / Fodom: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Fodom (Livinallongo): from Varda (about 1,706 m) through woods and open meadows to Rifugio Cherz (about 2,075 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Varda: 3.3 km and about 380 m of climbing to Rifugio Cherz, then the same way back, about 2 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 22 Varda – Rifugio Cherz", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.501478, lng: 11.886784, label: "The car park at Varda" },
+      desc: "CAI path 22 from Varda through woods and open meadows to Rifugio Cherz at about 2,075 m: 6.7 km there and back with 397 m of climb, about 2 h 55."
+    },
+    'vodo-di-cadore-cai-bl478-forti-di-monte-rite': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Ciandolada – Forti di Monte Rite”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Vodo di Cadore, Valle di Cadore, Cibiana di Cadore. Dog rules: Vodo di Cadore: lead (primary); Valle di Cadore: no walk dog rule (none); Cibiana di Cadore: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 880 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 300): BL 478 “Pelmo Valle - Vodo di Cadore Ciandolada - strada per Rif. Talamini Forti di Monte Rite”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 1703915 (ref 478), chained 5423 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 746 m up and 10 m down one way, high point 2157 m. Start access: public road within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ciandolada – Forti di Monte Rite (Vodo di Cadore, Valle di Cadore, Cibiana di Cadore, Cadore)",
+      distance: 10.8,
+      elevation: 756,
+      hours: '5.39',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 478 one way, between Ciandolada and Forti di Monte Rite (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 10.8 km with 756 m of climb, about 5 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ciandolada (about 1,420 m), where CAI path 478 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 478 towards Forti di Monte Rite. On the way the path passes Monte Pera after about 2.6 km, Forte Rite after about 4.8 km and Monte Rite after about 5.2 km. It reaches Forti di Monte Rite (about 2,157 m) after 5.4 km. Come back the same way.",
+        "switches": "CAI 478 signs from Ciandolada; past Monte Pera; past Forte Rite; past Monte Rite; on to Forti di Monte Rite; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 478 (relation 1703915), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Ciandolada, where CAI path 478 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 478 and Forti di Monte Rite from Ciandolada, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Ciandolada and Forti di Monte Rite (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 478, province BL). There and back on the same path: 10.8 km with 756 m of climb in all, about 5 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 478 (province BL) “Ciandolada – Forti di Monte Rite”",
+          "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (Delibera CC n. 6 of 31 March 2016, amended by CC 37/2017, 5/2018 and 9/2025), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Comune di Valle di Cadore: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (common text of the Unione Montana Valle del Boite communes; the file is labelled 'Regolamento Polizia Urbana 2017 - ALL. C.C. 26-2019', i.e. attached to Cibiana council deliberation 26/2019), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit. The Regolamento di Polizia Rurale (Delibera CC 18/2015 of 16 December 2015, amended by CC 4/2017), Art. 51, also says: “È vietata la libera circolazione dei cani”; dogs must be kept in fenced places or “condotti a guinzaglio” (working sheepdogs and hunting dogs in season exempt).",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Vodo di Cadore asks for dogs on a lead in places open to the public","Cibiana di Cadore asks for dogs on a lead in places open to the public","About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 880 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Ciandolada (about 1,420 m) through woods and clearings, past Monte Pera and Forte Rite, to Forti di Monte Rite (about 2,157 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Dolomites Monte Rite serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Vodo di Cadore requires one in places open to the public. Keep your dog on a lead: Cibiana di Cadore requires one in places open to the public.",
+      tips: "Start at Ciandolada: 5.4 km and about 746 m of climbing to Forti di Monte Rite, then the same way back, about 5 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 478 Ciandolada – Forti di Monte Rite", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.vodocadore.bl.it/s3/8017/allegati/documenti-e-dati/regolamento-polizia-urbana-comune-di-vodo-di-cadore.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.cibianadicadore.bl.it/myportal/C_C672/api/content/download?id=5e01f0f553925b010f6792bc" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.397169, lng: 12.218363, label: "Ciandolada, where CAI path 478 begins" },
+      desc: "CAI path 478 from Ciandolada through woods and clearings, past Monte Pera and Forte Rite, to Forti di Monte Rite at about 2,157 m: 10.8 km there and back with 756 m of climb, about 5 h 25."
+    },
+    'cibiana-di-cadore-cai-bl454-casera-de-le-ronces': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Cibiana - Località Ciarezarego – Casera de le Ronces”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cibiana di Cadore. Dog rules: Cibiana di Cadore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 5.5 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 278): BL 454 “Bosconero Cibiana di Cadore Presso fienili di Fraina - S.P. 347 Casera de la Ronces - inn. sent. 481”, grade E. OSM tags: cai_scale E, operator CAI Pieve di Cadore - Comune Cibiana di Cadore. Line: OSM hiking relation 1706869 (ref 454), chained 2770 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 453 m up and 13 m down one way, high point 1597 m. Start access: public road within 200 m (OSM). Shade 76% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cibiana - Località Ciarezarego – Casera de le Ronces (Cibiana di Cadore, Cadore)",
+      distance: 5.5,
+      elevation: 466,
+      hours: '3.18',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 454 one way, between Cibiana - Località Ciarezarego and Casera de le Ronces (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 5.5 km with 466 m of climb, about 3 h 10, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cibiana - Località Ciarezarego (about 1,157 m), where CAI path 454 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 454 towards Casera de le Ronces. On the way the path passes Casera de la Ronces after about 2.0 km. It reaches Casera de le Ronces (about 1,597 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 454 signs from Cibiana - Località Ciarezarego; past Casera de la Ronces; on to Casera de le Ronces; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 454 (relation 1706869), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Cibiana - Località Ciarezarego, where CAI path 454 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 454 and Casera de le Ronces from Cibiana - Località Ciarezarego, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Cibiana - Località Ciarezarego and Casera de le Ronces (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 454, province BL). There and back on the same path: 5.5 km with 466 m of climb in all, about 3 h 10, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 454 (province BL) “Cibiana - Località Ciarezarego – Casera de le Ronces”",
+          "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (common text of the Unione Montana Valle del Boite communes; the file is labelled 'Regolamento Polizia Urbana 2017 - ALL. C.C. 26-2019', i.e. attached to Cibiana council deliberation 26/2019), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit. The Regolamento di Polizia Rurale (Delibera CC 18/2015 of 16 December 2015, amended by CC 4/2017), Art. 51, also says: “È vietata la libera circolazione dei cani”; dogs must be kept in fenced places or “condotti a guinzaglio” (working sheepdogs and hunting dogs in season exempt).",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cibiana di Cadore asks for dogs on a lead in places open to the public","About 5.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Casera de la Ronces and Casera de le Ronces in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Cibiana - Località Ciarezarego (about 1,157 m) through the woods, past Casera de la Ronces, to Casera de le Ronces (about 1,597 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cibiana di Cadore requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Cibiana - Località Ciarezarego: 2.8 km and about 453 m of climbing to Casera de le Ronces, then the same way back, about 3 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 454 Cibiana - Località Ciarezarego – Casera de le Ronces", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.cibianadicadore.bl.it/myportal/C_C672/api/content/download?id=5e01f0f553925b010f6792bc" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.380241, lng: 12.282601, label: "Cibiana - Località Ciarezarego, where CAI path 454 begins" },
+      desc: "CAI path 454 from Cibiana - Località Ciarezarego through the woods, past Casera de la Ronces, to Casera de le Ronces at about 1,597 m: 5.5 km there and back with 466 m of climb, about 3 h 10."
+    },
+    'cortina-d-ampezzo-cai-bl439-rifugio-nuvolau': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Cian Zopè – Rifugio Nuvolau”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,066 m of quiet lanes in all; 3.7 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 266): BL 439 “Nuvolau Cortina d'Ampezzo Cian Zopè - S.R. 48 km 112 Rifugio Nuvolau”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 3170143 (ref 439), chained 5035 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 780 m up and 11 m down one way, high point 2505 m. Start access: car park within 200 m (OSM). Shade 35% from OSM forest polygons. Largest overlap with a live walk 49%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cian Zopè – Rifugio Nuvolau (Cortina d'Ampezzo, Ampezzo)",
+      distance: 10.1,
+      elevation: 791,
+      hours: '5.48',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 439 one way, between Cian Zopè and Rifugio Nuvolau (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 10.1 km with 791 m of climb, about 5 h 30, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cian Zopè (about 1,726 m), where CAI path 439 begins.",
+        "sequence": "Follow the red and white signs for CAI path 439 towards Rifugio Nuvolau. On the way the path passes Rifugio Cinque Torri after about 2.8 km. It reaches Rifugio Nuvolau (about 2,494 m) after 5.0 km. Come back the same way.",
+        "switches": "CAI 439 signs from Cian Zopè; past Rifugio Cinque Torri; on to Rifugio Nuvolau; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 439 (relation 3170143), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from The car park at Cian Zopè, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 439 and Rifugio Nuvolau from Cian Zopè, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.6, km 2.6, km 2.8 (OSM nodes 3666908226, 13019435818, 7881391197).",
+        elevation: "Official one way: grade T, between Cian Zopè and Rifugio Nuvolau (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 439, province BL). There and back on the same path: 10.1 km with 791 m of climb in all, about 5 h 30, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 439 (province BL) “Cian Zopè – Rifugio Nuvolau”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Cian Zopè (about 1,726 m) through woods and open meadows, past Rifugio Cinque Torri, to Rifugio Nuvolau (about 2,494 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.7 km and a spring at about 2.7 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Nuvolau serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Cian Zopè: 5.0 km and about 780 m of climbing to Rifugio Nuvolau, then the same way back, about 5 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 439 Cian Zopè – Rifugio Nuvolau", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.522273, lng: 12.06669, label: "The car park at Cian Zopè" },
+      desc: "CAI path 439 from Cian Zopè through woods and open meadows, past Rifugio Cinque Torri, to Rifugio Nuvolau at about 2,494 m: 10.1 km there and back with 791 m of climb, about 5 h 30."
+    },
+    'cortina-d-ampezzo-cai-bl204-ristoro-col-tondo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Alta Val Padeon – Ristoro Col Tondo”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.7 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 115): BL 204 “Pomagagnon Cortina d'Ampezzo Ristoro Col Tondo Alta Val Padeon - inn. sent. 203”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 3949127 (ref 204), chained 3525 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 604 m up and 175 m down one way, high point 2045 m. Start access: car park within 200 m (OSM). Shade 28% from OSM forest polygons. Largest overlap with a live walk 66%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alta Val Padeon – Ristoro Col Tondo (Cortina d'Ampezzo, Ampezzo)",
+      distance: 7,
+      elevation: 779,
+      hours: '5.03',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 204 one way, between Alta Val Padeon and Ristoro Col Tondo (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 7.0 km with 779 m of climb, about 5 h, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Alta Val Padeon (about 1,436 m), where CAI path 204 begins.",
+        "sequence": "Follow the red and white signs for CAI path 204 towards Ristoro Col Tondo. On the way the path passes Cason del Milar after about 1.1 km and Pale de Zumeles after about 2.6 km. It reaches Ristoro Col Tondo (about 1,867 m) after 3.5 km. Come back the same way.",
+        "switches": "CAI 204 signs from Alta Val Padeon; past Cason del Milar; past Pale de Zumeles; on to Ristoro Col Tondo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 204 (relation 3949127), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from The car park at Alta Val Padeon, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 204 and Ristoro Col Tondo from Alta Val Padeon, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade E, between Alta Val Padeon and Ristoro Col Tondo (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 204, province BL). There and back on the same path: 7.0 km with 779 m of climb in all, about 5 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 204 (province BL) “Alta Val Padeon – Ristoro Col Tondo”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Alta Val Padeon (about 1,436 m) through woods and open meadows, past Cason del Milar and Pale de Zumeles, to Ristoro Col Tondo (about 1,867 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Alta Val Padeon: 3.5 km and about 604 m of climbing to Ristoro Col Tondo, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 204 Alta Val Padeon – Ristoro Col Tondo", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.553655, lng: 12.146735, label: "The car park at Alta Val Padeon" },
+      desc: "CAI path 204 from Alta Val Padeon through woods and open meadows, past Cason del Milar and Pale de Zumeles, to Ristoro Col Tondo at about 1,867 m: 7.0 km there and back with 779 m of climb, about 5 h."
+    },
+    'cibiana-di-cadore-cai-bl494-rifugio-g-talamini': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Quattro Tabià – Rifugio G. Talamini”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cibiana di Cadore, Vodo di Cadore. Dog rules: Cibiana di Cadore: lead (primary); Vodo di Cadore: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 7.0 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 316): BL 494 “Pelmo Cibiana di Cadore - Vodo di Cadore Quattro Tabià - S.P. 347 km 62 Rifugio Talamini”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 5490672 (ref 494), chained 5451 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 368 m up and 264 m down one way, high point 1748 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Quattro Tabià – Rifugio G. Talamini (Cibiana di Cadore, Vodo di Cadore, Cadore)",
+      distance: 10.9,
+      elevation: 631,
+      hours: '4.73',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 494 one way, between Quattro Tabià and Rifugio G. Talamini (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 10.9 km with 631 m of climb, about 4 h 45, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Quattro Tabià (about 1,468 m), where CAI path 494 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 494 towards Rifugio G. Talamini. On the way the path passes Val Lumele after about 1.4 km. It reaches Rifugio G. Talamini (about 1,581 m) after 5.5 km. Come back the same way.",
+        "switches": "CAI 494 signs from Quattro Tabià; past Val Lumele; on to Rifugio G. Talamini; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 494 (relation 5490672), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.5 km from Quattro Tabià, where CAI path 494 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 494 and Rifugio G. Talamini from Quattro Tabià, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.7, km 4.4 (OSM nodes 5763003675, 5764290941).",
+        elevation: "Official one way: grade E, between Quattro Tabià and Rifugio G. Talamini (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 494, province BL). There and back on the same path: 10.9 km with 631 m of climb in all, about 4 h 45, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 494 (province BL) “Quattro Tabià – Rifugio G. Talamini”",
+          "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (common text of the Unione Montana Valle del Boite communes; the file is labelled 'Regolamento Polizia Urbana 2017 - ALL. C.C. 26-2019', i.e. attached to Cibiana council deliberation 26/2019), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit. The Regolamento di Polizia Rurale (Delibera CC 18/2015 of 16 December 2015, amended by CC 4/2017), Art. 51, also says: “È vietata la libera circolazione dei cani”; dogs must be kept in fenced places or “condotti a guinzaglio” (working sheepdogs and hunting dogs in season exempt).",
+          "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (Delibera CC n. 6 of 31 March 2016, amended by CC 37/2017, 5/2018 and 9/2025), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cibiana di Cadore asks for dogs on a lead in places open to the public","Vodo di Cadore asks for dogs on a lead in places open to the public","About 7.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Quattro Tabià (about 1,468 m) through the woods, past Val Lumele, to Rifugio G. Talamini (about 1,581 m).",
+      waterDescription: "OpenStreetMap shows springs at about 3.8 and 4.6 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Giampietro Talamini serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Cibiana di Cadore requires one in places open to the public. Keep your dog on a lead: Vodo di Cadore requires one in places open to the public.",
+      tips: "Start at Quattro Tabià: 5.5 km and about 368 m of climbing to Rifugio G. Talamini, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 494 Quattro Tabià – Rifugio G. Talamini", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.cibianadicadore.bl.it/myportal/C_C672/api/content/download?id=5e01f0f553925b010f6792bc" },
+        { label: "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.vodocadore.bl.it/s3/8017/allegati/documenti-e-dati/regolamento-polizia-urbana-comune-di-vodo-di-cadore.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.374521, lng: 12.247153, label: "Quattro Tabià, where CAI path 494 begins" },
+      desc: "CAI path 494 from Quattro Tabià through the woods, past Val Lumele, to Rifugio G. Talamini at about 1,581 m: 10.9 km there and back with 631 m of climb, about 4 h 45."
+    },
+    'val-di-zoldo-cai-bl491-casera-del-mugon': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Ciamber – Casera del Mugòn”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Val di Zoldo. Dog rules: Val di Zoldo: no walk dog rule (none); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 0.4 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 313): BL 491 “Bosconero Val di Zoldo Scussiel - da S.P. 347 Casera del Mugon - inn. sent. 490”, grade T. OSM tags: cai_scale T, operator CAI Val di Zoldo - Comune Val di Zoldo. Line: OSM hiking relation 5490834 (ref 491), chained 3907 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 320 m up and 72 m down one way, high point 1074 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 13%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ciamber – Casera del Mugòn (Val di Zoldo, Val di Zoldo)",
+      distance: 7.8,
+      elevation: 392,
+      hours: '3.07',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 491 one way, between Ciamber and Casera del Mugòn (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 7.8 km with 392 m of climb, about 3 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ciamber (about 817 m), where CAI path 491 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 491 towards Casera del Mugòn. It reaches Casera del Mugòn (about 1,065 m) after 3.9 km. Come back the same way.",
+        "switches": "CAI 491 signs from Ciamber; on to Casera del Mugòn; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 491 (relation 5490834), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from Ciamber, where CAI path 491 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 491 and Casera del Mugòn from Ciamber, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.6, km 3.5 (OSM nodes 1397073352, 12212624258).",
+        elevation: "Official one way: grade T, between Ciamber and Casera del Mugòn (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 491, province BL). There and back on the same path: 7.8 km with 392 m of climb in all, about 3 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 491 (province BL) “Ciamber – Casera del Mugòn”",
+          "Comune di Val di Zoldo: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Casera del Mugòn in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val di Zoldo: from Ciamber (about 817 m) through the woods to Casera del Mugòn (about 1,065 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 1.7 and 3.7 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Ciamber: 3.9 km and about 320 m of climbing to Casera del Mugòn, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 491 Ciamber – Casera del Mugòn", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.347183, lng: 12.192103, label: "Ciamber, where CAI path 491 begins" },
+      desc: "CAI path 491 from Ciamber through the woods to Casera del Mugòn at about 1,065 m: 7.8 km there and back with 392 m of climb, about 3 h 05."
+    },
+    'borca-di-cadore-cai-bl476-malga-ciauta': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Borca - Ponte di Cancia – Malga Ciauta”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Borca di Cadore, Vodo di Cadore. Dog rules: Borca di Cadore: no walk dog rule (none); Vodo di Cadore: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,500 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 298): BL 476 “Pelmo Borca di Cadore - Vodo di Cadore Borca - Ponte di Cancia Malga Ciauta - inn. sent. 475”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 5568385 (ref 476), chained 3613 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 584 m up and 0 m down one way, high point 1482 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Borca - Ponte di Cancia – Malga Ciauta (Borca di Cadore, Vodo di Cadore, Cadore)",
+      distance: 7.2,
+      elevation: 584,
+      hours: '4.02',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 476 one way, between Borca - Ponte di Cancia and Malga Ciauta (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 7.2 km with 584 m of climb, about 4 h, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Borca - Ponte di Cancia (about 897 m), where CAI path 476 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 476 towards Malga Ciauta. It reaches Malga Ciauta (about 1,482 m) after 3.6 km. Come back the same way.",
+        "switches": "CAI 476 signs from Borca - Ponte di Cancia; on to Malga Ciauta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 476 (relation 5568385), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Borca - Ponte di Cancia, where CAI path 476 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 476 and Malga Ciauta from Borca - Ponte di Cancia, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Borca - Ponte di Cancia and Malga Ciauta (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 476, province BL). There and back on the same path: 7.2 km with 584 m of climb in all, about 4 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 476 (province BL) “Borca - Ponte di Cancia – Malga Ciauta”",
+          "Comune di Borca di Cadore: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (Delibera CC n. 6 of 31 March 2016, amended by CC 37/2017, 5/2018 and 9/2025), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Vodo di Cadore asks for dogs on a lead in places open to the public","About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Ciauta in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Borca - Ponte di Cancia (about 897 m) through the woods to Malga Ciauta (about 1,482 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Vodo di Cadore requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Borca - Ponte di Cancia: 3.6 km and about 584 m of climbing to Malga Ciauta, then the same way back, about 4 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 476 Borca - Ponte di Cancia – Malga Ciauta", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Vodo di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.vodocadore.bl.it/s3/8017/allegati/documenti-e-dati/regolamento-polizia-urbana-comune-di-vodo-di-cadore.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.431491, lng: 12.220713, label: "Borca - Ponte di Cancia, where CAI path 476 begins" },
+      desc: "CAI path 476 from Borca - Ponte di Cancia through the woods to Malga Ciauta at about 1,482 m: 7.2 km there and back with 584 m of climb, about 4 h."
+    },
+    'cortina-d-ampezzo-cai-bl430-lago-de-pianozes': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Ra Sapada – Lago de Pianozes”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 188 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 259): BL 430 “Croda da Lago Cortina d'Ampezzo Lago de Pianozes - da sent. 432 Ra Sapada - S.P. 638”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 6260166 (ref 430), chained 2713 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 310 m up and 11 m down one way, high point 1531 m. Start access: car park within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ra Sapada – Lago de Pianozes (Cortina d'Ampezzo, Ampezzo)",
+      distance: 5.4,
+      elevation: 321,
+      hours: '2.39',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 430 one way, between Ra Sapada and Lago de Pianozes (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.4 km with 321 m of climb, about 2 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Ra Sapada (about 1,221 m), where CAI path 430 begins.",
+        "sequence": "Follow the red and white signs for CAI path 430 towards Lago de Pianozes. On the way the path passes Lago Pian del Conte after about 1.9 km. It reaches Lago de Pianozes (about 1,522 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 430 signs from Ra Sapada; past Lago Pian del Conte; on to Lago de Pianozes; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 430 (relation 6260166), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Ra Sapada, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 430 and Lago de Pianozes from Ra Sapada, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Ra Sapada and Lago de Pianozes (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 430, province BL). There and back on the same path: 5.4 km with 321 m of climb in all, about 2 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 430 (province BL) “Ra Sapada – Lago de Pianozes”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 188 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Ra Sapada (about 1,221 m) through the woods, past Lago Pian del Conte, to Lago de Pianozes (about 1,522 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Lago d'Ajal serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Ra Sapada: 2.7 km and about 310 m of climbing to Lago de Pianozes, then the same way back, about 2 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 430 Ra Sapada – Lago de Pianozes", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.5148, lng: 12.131203, label: "The car park at Ra Sapada" },
+      desc: "CAI path 430 from Ra Sapada through the woods, past Lago Pian del Conte, to Lago de Pianozes at about 1,522 m: 5.4 km there and back with 321 m of climb, about 2 h 25."
+    },
+    'pieve-di-cadore-cai-bl254-forcella-antracisa': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Nebbiù, Chiesa Vecchia – Forcella Antracisa”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Pieve di Cadore. Dog rules: Pieve di Cadore: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 792 m of quiet lanes in all; 5.4 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 158): BL 254 “Antelao Pieve di Cadore Nebbiù - chiesa vecchia Forcella Antracisa - inn. sent. 250”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 7499877 (ref 254), chained 2696 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 705 m up and 0 m down one way, high point 1700 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nebbiù, Chiesa Vecchia – Forcella Antracisa (Pieve di Cadore, Cadore)",
+      distance: 5.4,
+      elevation: 705,
+      hours: '4.43',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 254 one way, between Nebbiù, Chiesa Vecchia and Forcella Antracisa (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 5.4 km with 705 m of climb, about 4 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Nebbiù, Chiesa Vecchia (about 995 m), where CAI path 254 begins.",
+        "sequence": "Follow the red and white signs for CAI path 254 towards Forcella Antracisa. On the way the path passes Salto del Mus after about 0.9 km. It reaches Forcella Antracisa (about 1,700 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 254 signs from Nebbiù, Chiesa Vecchia; past Salto del Mus; on to Forcella Antracisa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 254 (relation 7499877), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Nebbiù, Chiesa Vecchia, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 254 and Forcella Antracisa from Nebbiù, Chiesa Vecchia, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.6 (OSM nodes 2313007545, 2972947365).",
+        elevation: "Official one way: grade E, between Nebbiù, Chiesa Vecchia and Forcella Antracisa (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 254, province BL). There and back on the same path: 5.4 km with 705 m of climb in all, about 4 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 254 (province BL) “Nebbiù, Chiesa Vecchia – Forcella Antracisa”",
+          "Comune di Pieve di Cadore: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 792 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Nebbiù, Chiesa Vecchia (about 995 m) through the woods, past Salto del Mus, to Forcella Antracisa (about 1,700 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.7 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Nebbiù, Chiesa Vecchia: 2.7 km and about 705 m of climbing to Forcella Antracisa, then the same way back, about 4 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 254 Nebbiù, Chiesa Vecchia – Forcella Antracisa", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.429054, lng: 12.341658, label: "The car park at Nebbiù, Chiesa Vecchia" },
+      desc: "CAI path 254 from Nebbiù, Chiesa Vecchia through the woods, past Salto del Mus, to Forcella Antracisa at about 1,700 m: 5.4 km there and back with 705 m of climb, about 4 h 25."
+    },
+    'val-di-zoldo-cai-bl559-bivacco-grisetti': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Le Vare – Bivacco Grisetti”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Val di Zoldo. Dog rules: Val di Zoldo: no walk dog rule (none); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 5.3 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 379): BL 559 “Civetta Val di Zoldo Le Vare - da S.P. 347 Bivacco Grisetti”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 8841683 (ref 559), chained 3223 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 735 m up and 0 m down one way, high point 1990 m. Start access: public road within 200 m (OSM). Shade 32% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Vare – Bivacco Grisetti (Val di Zoldo, Val di Zoldo)",
+      distance: 6.4,
+      elevation: 735,
+      hours: '4.72',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 559 one way, between Le Vare and Bivacco Grisetti (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 6.4 km with 735 m of climb, about 4 h 45, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Vare (about 1,254 m), where CAI path 559 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 559 towards Bivacco Grisetti. It reaches Bivacco Grisetti (about 1,990 m) after 3.2 km. Come back the same way.",
+        "switches": "CAI 559 signs from Le Vare; on to Bivacco Grisetti; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 559 (relation 8841683), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Le Vare, where CAI path 559 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 559 and Bivacco Grisetti from Le Vare, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.6 (OSM nodes 1261959221).",
+        elevation: "Official one way: grade T, between Le Vare and Bivacco Grisetti (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 559, province BL). There and back on the same path: 6.4 km with 735 m of climb in all, about 4 h 45, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 559 (province BL) “Le Vare – Bivacco Grisetti”",
+          "Comune di Val di Zoldo: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Natura 2000: the line crosses IT3230084 Civetta - Cime di San Sebastiano; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Val di Zoldo: from Le Vare (about 1,254 m) through woods and open meadows to Bivacco Grisetti (about 1,990 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.8 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Le Vare: 3.2 km and about 735 m of climbing to Bivacco Grisetti, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 559 Le Vare – Bivacco Grisetti", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.343907, lng: 12.099813, label: "Le Vare, where CAI path 559 begins" },
+      desc: "CAI path 559 from Le Vare through woods and open meadows to Bivacco Grisetti at about 1,990 m: 6.4 km there and back with 735 m of climb, about 4 h 45."
+    },
+    'cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Forcella Cibiana - Rifugio Remauro – Forcella Deona o de Rite”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cibiana di Cadore. Dog rules: Cibiana di Cadore: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,882 m of quiet lanes in all; 5.0 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 301): BL 479 “Pelmo Cibiana di Cadore Forcella Cibiana - Rifugio Remauro Forcella Deona o de Rite - inn. sent. 478”, grade T. OSM tags: cai_scale E, operator -. Line: OSM hiking relation 10220929 (ref 479), chained 3419 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 487 m up and 0 m down one way, high point 2044 m. Start access: car park within 200 m (OSM). Shade 22% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Forcella Cibiana - Rifugio Remauro – Forcella Deona o de Rite (Cibiana di Cadore, Cadore)",
+      distance: 6.8,
+      elevation: 487,
+      hours: '3.45',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 479 one way, between Forcella Cibiana - Rifugio Remauro and Forcella Deona o de Rite (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 6.8 km with 487 m of climb, about 3 h 25, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Forcella Cibiana - Rifugio Remauro (about 1,556 m), where CAI path 479 begins.",
+        "sequence": "Follow the red and white signs for CAI path 479 towards Forcella Deona o de Rite. On the way the path passes Col d'Orlando after about 2.4 km. It reaches Forcella Deona o de Rite (about 2,042 m) after 3.4 km. Come back the same way.",
+        "switches": "CAI 479 signs from Forcella Cibiana - Rifugio Remauro; past Col d'Orlando; on to Forcella Deona o de Rite; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 479 (relation 10220929), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Parcheggio Museo Monte Rite at Forcella Cibiana - Rifugio Remauro, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 479 and Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Forcella Cibiana - Rifugio Remauro and Forcella Deona o de Rite (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 479, province BL). There and back on the same path: 6.8 km with 487 m of climb in all, about 3 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 479 (province BL) “Forcella Cibiana - Rifugio Remauro – Forcella Deona o de Rite”",
+          "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (common text of the Unione Montana Valle del Boite communes; the file is labelled 'Regolamento Polizia Urbana 2017 - ALL. C.C. 26-2019', i.e. attached to Cibiana council deliberation 26/2019), Art. 39 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit. The Regolamento di Polizia Rurale (Delibera CC 18/2015 of 16 December 2015, amended by CC 4/2017), Art. 51, also says: “È vietata la libera circolazione dei cani”; dogs must be kept in fenced places or “condotti a guinzaglio” (working sheepdogs and hunting dogs in season exempt).",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Cibiana di Cadore asks for dogs on a lead in places open to the public","About 5.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path over open pastures and slopes, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open, much of it above the tree line.",
+      terrainDescription: "A quiet CAI path in the Cadore: from Forcella Cibiana - Rifugio Remauro (about 1,556 m) over open pastures and slopes, past Col d'Orlando, to Forcella Deona o de Rite (about 2,042 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Remauro serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Cibiana di Cadore requires one in places open to the public.",
+      tips: "Start at Forcella Cibiana - Rifugio Remauro: 3.4 km and about 487 m of climbing to Forcella Deona o de Rite, then the same way back, about 3 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 479 Forcella Cibiana - Rifugio Remauro – Forcella Deona o de Rite", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cibiana di Cadore, Regolamento di Polizia Urbana (PDF), Art. 39", url: "https://www.comune.cibianadicadore.bl.it/myportal/C_C672/api/content/download?id=5e01f0f553925b010f6792bc" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.375073, lng: 12.259978, label: "Parcheggio Museo Monte Rite at Forcella Cibiana - Rifugio Remauro" },
+      desc: "CAI path 479 from Forcella Cibiana - Rifugio Remauro over open pastures and slopes, past Col d'Orlando, to Forcella Deona o de Rite at about 2,042 m: 6.8 km there and back with 487 m of climb, about 3 h 25."
+    },
+    'cortina-d-ampezzo-cai-bl451-campo-di-sotto': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Pocol – Campo di Sotto”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 276): BL 451 “Croda da Lago/Cernera Cortina d'Ampezzo Campo di Sotto Pocol - s.s. n.48”, grade T. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 16693028 (ref 451), chained 1627 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 367 m up and 0 m down one way, high point 1527 m. Start access: bus stop within 200 m (OSM). Shade 97% from OSM forest polygons. Largest overlap with a live walk 38%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pocol – Campo di Sotto (Cortina d'Ampezzo, Ampezzo)",
+      distance: 3.3,
+      elevation: 367,
+      hours: '2.37',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 451 one way, between Pocol and Campo di Sotto (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 3.3 km with 367 m of climb, about 2 h 20, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pocol (about 1,154 m), where CAI path 451 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 451 towards Campo di Sotto. It reaches Campo di Sotto (about 1,527 m) after 1.6 km. Come back the same way.",
+        "switches": "CAI 451 signs from Pocol; on to Campo di Sotto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 451 (relation 16693028), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Pocol, where CAI path 451 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 451 and Campo di Sotto from Pocol, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Pocol and Campo di Sotto (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 451, province BL). There and back on the same path: 3.3 km with 367 m of climb in all, about 2 h 20, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 451 (province BL) “Pocol – Campo di Sotto”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Pocol (about 1,154 m) through the woods to Campo di Sotto (about 1,527 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Pocol: 1.6 km and about 367 m of climbing to Campo di Sotto, then the same way back, about 2 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 451 Pocol – Campo di Sotto", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.519793, lng: 12.128907, label: "Pocol, where CAI path 451 begins" },
+      desc: "CAI path 451 from Pocol through the woods to Campo di Sotto at about 1,527 m: 3.3 km there and back with 367 m of climb, about 2 h 20."
+    },
+    'comelico-superiore-cai-bl171-forcella-pian-della-biscia': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Bagni di Valgrande – Forcella Pian della Biscia”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 754 m of quiet lanes in all; 5.1 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 99): BL 171 “Popèra Comelico Superiore Bagni di Valgrande Forcella Pian della Biscia - inn. sent. 124”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 8484316 (ref 171), chained 4791 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 634 m up and 0 m down one way, high point 1928 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bagni di Valgrande – Forcella Pian della Biscia (Comelico Superiore, Comelico)",
+      distance: 9.6,
+      elevation: 634,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 171 one way, between Bagni di Valgrande and Forcella Pian della Biscia (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 9.6 km with 634 m of climb, about 4 h 35, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Bagni di Valgrande (about 1,287 m), where CAI path 171 begins.",
+        "sequence": "Follow the red and white signs for CAI path 171 towards Forcella Pian della Biscia. On the way the path passes Rifugio Italo Lunelli after about 3.4 km. It reaches Forcella Pian della Biscia (about 1,928 m) after 4.8 km. Come back the same way.",
+        "switches": "CAI 171 signs from Bagni di Valgrande; past Rifugio Italo Lunelli; on to Forcella Pian della Biscia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 171 (relation 8484316), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from The car park at Bagni di Valgrande, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 171 and Forcella Pian della Biscia from Bagni di Valgrande, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.1, km 3.2 (OSM nodes 13941767101, 13941767201).",
+        elevation: "Official one way: grade E, between Bagni di Valgrande and Forcella Pian della Biscia (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 171, province BL). There and back on the same path: 9.6 km with 634 m of climb in all, about 4 h 35, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 171 (province BL) “Bagni di Valgrande – Forcella Pian della Biscia”",
+          "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","About 5.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 754 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Comelico: from Bagni di Valgrande (about 1,287 m) through the woods, past Rifugio Italo Lunelli, to Forcella Pian della Biscia (about 1,928 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 3.5 and 3.5 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Italo Lunelli serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public.",
+      tips: "Start at Bagni di Valgrande: 4.8 km and about 634 m of climbing to Forcella Pian della Biscia, then the same way back, about 4 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 171 Bagni di Valgrande – Forcella Pian della Biscia", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.629875, lng: 12.453685, label: "The car park at Bagni di Valgrande" },
+      desc: "CAI path 171 from Bagni di Valgrande through the woods, past Rifugio Italo Lunelli, to Forcella Pian della Biscia at about 1,928 m: 9.6 km there and back with 634 m of climb, about 4 h 35."
+    },
+    'comelico-superiore-cai-bl151-col-dei-bagni': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Padola - Lago di Campo – Col dei Bagni”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 81): BL 151 “Popèra Comelico Superiore Padola - Lago di Campo Col dei Bagni - inn. sent. 126”, grade T. OSM tags: cai_scale T, operator Club Alpino Italiano. Line: OSM hiking relation 8487900 (ref 151), chained 3015 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 418 m up and 18 m down one way, high point 1718 m. Start access: public road within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Padola - Lago di Campo – Col dei Bagni (Comelico Superiore, Comelico)",
+      distance: 6,
+      elevation: 436,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 151 one way, between Padola - Lago di Campo and Col dei Bagni (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 6.0 km with 436 m of climb, about 3 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Padola - Lago di Campo (about 1,318 m), where CAI path 151 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 151 towards Col dei Bagni. It reaches Col dei Bagni (about 1,718 m) after 3.0 km. Come back the same way.",
+        "switches": "CAI 151 signs from Padola - Lago di Campo; on to Col dei Bagni; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 151 (relation 8487900), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Padola - Lago di Campo, where CAI path 151 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 151 and Col dei Bagni from Padola - Lago di Campo, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: grade T, between Padola - Lago di Campo and Col dei Bagni (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 151, province BL). There and back on the same path: 6.0 km with 436 m of climb in all, about 3 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 151 (province BL) “Padola - Lago di Campo – Col dei Bagni”",
+          "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Comelico: from Padola - Lago di Campo (about 1,318 m) through woods and clearings to Col dei Bagni (about 1,718 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public.",
+      tips: "Start at Padola - Lago di Campo: 3.0 km and about 418 m of climbing to Col dei Bagni, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 151 Padola - Lago di Campo – Col dei Bagni", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.611524, lng: 12.468907, label: "Padola - Lago di Campo, where CAI path 151 begins" },
+      desc: "CAI path 151 from Padola - Lago di Campo through woods and clearings to Col dei Bagni at about 1,718 m: 6.0 km there and back with 436 m of climb, about 3 h 05."
+    },
+    'comelico-superiore-cai-bl155-passo-monte-croce-comelico': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Rifugio Lunelli A Selvapiana – Passo Monte Croce Comelico”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,790 m of quiet lanes in all; 2.0 km OSM sac_scale mountain_hiking (T2): caution line. Regional list (DGR 952/2016 Allegato A, row 86): BL 155 “Popèra Comelico Superiore Rifugio Lunelli a Selvapiana Passo Monte Croce Comelico”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 8490449 (ref 155), chained 4342 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 207 m up and 145 m down one way, high point 1644 m. Start access: car park within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Lunelli A Selvapiana – Passo Monte Croce Comelico (Comelico Superiore, Comelico)",
+      distance: 8.7,
+      elevation: 352,
+      hours: '3.11',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 155 one way, between Rifugio Lunelli A Selvapiana and Passo Monte Croce Comelico (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 8.7 km with 352 m of climb, about 3 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Rifugio Lunelli A Selvapiana (about 1,566 m), where CAI path 155 begins.",
+        "sequence": "Follow the red and white signs for CAI path 155 towards Passo Monte Croce Comelico. It reaches Passo Monte Croce Comelico (about 1,636 m) after 4.3 km. Come back the same way.",
+        "switches": "CAI 155 signs from Rifugio Lunelli A Selvapiana; on to Passo Monte Croce Comelico; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 155 (relation 8490449), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from The car park at Rifugio Lunelli A Selvapiana, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 155 and Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 13941767101, 13941767201).",
+        elevation: "Official one way: grade E, between Rifugio Lunelli A Selvapiana and Passo Monte Croce Comelico (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 155, province BL). There and back on the same path: 8.7 km with 352 m of climb in all, about 3 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 155 (province BL) “Rifugio Lunelli A Selvapiana – Passo Monte Croce Comelico”",
+          "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Comelico: from Rifugio Lunelli A Selvapiana (about 1,566 m) through woods and clearings to Passo Monte Croce Comelico (about 1,636 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 0.1 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Italo Lunelli serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public.",
+      tips: "Start at Rifugio Lunelli A Selvapiana: 4.3 km and about 207 m of climbing to Passo Monte Croce Comelico, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 155 Rifugio Lunelli A Selvapiana – Passo Monte Croce Comelico", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.633547, lng: 12.418476, label: "The car park at Rifugio Lunelli A Selvapiana" },
+      desc: "CAI path 155 from Rifugio Lunelli A Selvapiana through woods and clearings to Passo Monte Croce Comelico at about 1,636 m: 8.7 km there and back with 352 m of climb, about 3 h 05."
+    },
+    'comelico-superiore-cai-bl150-casera-ciampobon': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Veneto, OSM east lane CAI batch 1).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Dosoledo - Nellere – Casera Ciampobon”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,198 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 80): BL 150 “Costa Spina - Quaternà Comelico Superiore Dosoledo - Nellere Casera Ciampobon - inn. sent. 149”, grade E. OSM tags: cai_scale E, operator Club Alpino Italiano. Line: OSM hiking relation 13956616 (ref 150), chained 5112 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 664 m up and 0 m down one way, high point 1899 m. Start access: car park within 200 m (OSM). Shade 80% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Dosoledo - Nellere – Casera Ciampobon (Comelico Superiore, Comelico)",
+      distance: 10.2,
+      elevation: 664,
+      hours: '4.82',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 150 one way, between Dosoledo - Nellere and Casera Ciampobon (grade E), with no length, climb or time. ORMA walks it there and back on the same path: 10.2 km with 664 m of climb, about 4 h 50, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Dosoledo - Nellere (about 1,235 m), where CAI path 150 begins.",
+        "sequence": "Follow the red and white signs for CAI path 150 towards Casera Ciampobon. On the way the path passes Crepa Spìza after about 3.5 km. It reaches Casera Ciampobon (about 1,899 m) after 5.1 km. Come back the same way.",
+        "switches": "CAI 150 signs from Dosoledo - Nellere; past Crepa Spìza; on to Casera Ciampobon; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 150 (relation 13956616), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.1 km from The car park at Dosoledo - Nellere, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 150 and Casera Ciampobon from Dosoledo - Nellere, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 2180710395, 2389828305, 2389828307, 11020688851).",
+        elevation: "Official one way: grade E, between Dosoledo - Nellere and Casera Ciampobon (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 150, province BL). There and back on the same path: 10.2 km with 664 m of climb in all, about 4 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 150 (province BL) “Dosoledo - Nellere – Casera Ciampobon”",
+          "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Casera Ciampobon in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Comelico: from Dosoledo - Nellere (about 1,235 m) through the woods, past Crepa Spìza, to Casera Ciampobon (about 1,899 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0, 0.0 and 0.1 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Dosoledo - Nellere: 5.1 km and about 664 m of climbing to Casera Ciampobon, then the same way back, about 4 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: BL 150 Dosoledo - Nellere – Casera Ciampobon", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.599998, lng: 12.490988, label: "The car park at Dosoledo - Nellere" },
+      desc: "CAI path 150 from Dosoledo - Nellere through the woods, past Crepa Spìza, to Casera Ciampobon at about 1,899 m: 10.2 km there and back with 664 m of climb, about 4 h 50."
     }
   };
 

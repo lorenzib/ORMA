@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite",
+  "distanceKm": 6.8,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1556
+    },
+    {
+      "km": 0.5,
+      "elev": 1600
+    },
+    {
+      "km": 1,
+      "elev": 1663
+    },
+    {
+      "km": 1.6,
+      "elev": 1722
+    },
+    {
+      "km": 2.1,
+      "elev": 1810
+    },
+    {
+      "km": 2.5,
+      "elev": 1886
+    },
+    {
+      "km": 3,
+      "elev": 1988
+    },
+    {
+      "km": 3.4,
+      "elev": 2043
+    },
+    {
+      "km": 3.6,
+      "elev": 2024
+    },
+    {
+      "km": 4,
+      "elev": 1934
+    },
+    {
+      "km": 4.6,
+      "elev": 1828
+    },
+    {
+      "km": 5.1,
+      "elev": 1766
+    },
+    {
+      "km": 5.6,
+      "elev": 1683
+    },
+    {
+      "km": 6.1,
+      "elev": 1602
+    },
+    {
+      "km": 6.6,
+      "elev": 1573
+    },
+    {
+      "km": 6.8,
+      "elev": 1556
+    }
+  ]
+}

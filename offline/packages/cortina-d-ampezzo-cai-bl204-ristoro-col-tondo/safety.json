@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 779,
+    "highestPointM": 2051,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 46.553655,
+    "lng": 12.146735,
+    "label": "The car park at Alta Val Padeon"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.",
+    "About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ristoro Col Tondo from Alta Val Padeon": "Ristoro Col Tondo da Alta Val Padeon",
+    "The car park at Alta Val Padeon": "Il parcheggio di Alta Val Padeon",
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

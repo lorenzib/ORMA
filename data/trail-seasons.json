@@ -10,6 +10,18 @@
     }
   },
   "trails": {
+    "agordo-cai-bl553-case-campon": {
+      "highPoint": 1231,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1231
+      }
+    },
     "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
       "highPoint": 2549,
       "recommended": {
@@ -1317,6 +1329,30 @@
         "highPoint": 250
       }
     },
+    "arsiero-cai-vi535-monte-tormeno": {
+      "highPoint": 1245,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1245
+      }
+    },
+    "arsiero-cai-vi544-baito-smaniotto": {
+      "highPoint": 1047,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1047
+      }
+    },
     "aschau-baernsee-naturerlebnisweg": {
       "highPoint": 610,
       "recommended": {
@@ -1605,6 +1641,18 @@
         }
       }
     },
+    "bassano-del-grappa-cai-vi763-monte-caina": {
+      "highPoint": 972,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 972
+      }
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "highPoint": 1225,
       "recommended": {
@@ -1842,6 +1890,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1453
+      }
+    },
+    "borca-di-cadore-cai-bl476-malga-ciauta": {
+      "highPoint": 1482,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1482
       }
     },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
@@ -2855,6 +2915,48 @@
         }
       }
     },
+    "cibiana-di-cadore-cai-bl454-casera-de-le-ronces": {
+      "highPoint": 1592,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1592
+      }
+    },
+    "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite": {
+      "highPoint": 2043,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2043
+      }
+    },
+    "cibiana-di-cadore-cai-bl494-rifugio-g-talamini": {
+      "highPoint": 1749,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1749
+      }
+    },
     "cimirlo-chegul": {
       "highPoint": 1346,
       "snow": {
@@ -2922,6 +3024,64 @@
         "highPoint": 982
       }
     },
+    "comelico-superiore-cai-bl150-casera-ciampobon": {
+      "highPoint": 1897,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1897
+      }
+    },
+    "comelico-superiore-cai-bl151-col-dei-bagni": {
+      "highPoint": 1714,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1714
+      }
+    },
+    "comelico-superiore-cai-bl155-passo-monte-croce-comelico": {
+      "highPoint": 1643,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1643
+      }
+    },
+    "comelico-superiore-cai-bl171-forcella-pian-della-biscia": {
+      "highPoint": 1928,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1928
+      }
+    },
     "como-intelvi-rifugio-prabello": {
       "highPoint": 1190,
       "snow": {
@@ -2980,6 +3140,62 @@
           "url": "https://www.outdooractive.com/it/r/805071171",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
+      "highPoint": 2051,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2051
+      }
+    },
+    "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
+      "highPoint": 1532,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1532
+      }
+    },
+    "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau": {
+      "highPoint": 2505,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2505
+      }
+    },
+    "cortina-d-ampezzo-cai-bl451-campo-di-sotto": {
+      "highPoint": 1530,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1530
       }
     },
     "cortina-malga-ra-stua": {
@@ -4558,6 +4774,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1206
+      }
+    },
+    "foza-cai-vi778-casera-lobba": {
+      "highPoint": 940,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 940
       }
     },
     "fvg-anello-casera-vas-monte-buoi": {
@@ -6941,6 +7169,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 213
+      }
+    },
+    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
+      "highPoint": 2096,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2096
       }
     },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
@@ -12301,6 +12545,20 @@
         "highPoint": 1162
       }
     },
+    "pieve-di-cadore-cai-bl254-forcella-antracisa": {
+      "highPoint": 1700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1700
+      }
+    },
     "pieve-tesino-sat-e330-monte-lefre": {
       "highPoint": 1407,
       "snow": {
@@ -12383,6 +12641,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1668
+      }
+    },
+    "piovene-rocchette-cai-vi460-santuario-madonna": {
+      "highPoint": 1203,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1203
       }
     },
     "plazze-di-tret-giro-del-lago": {
@@ -12506,6 +12776,30 @@
           "url": "https://www.outdooractive.com/it/r/803136742",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "posina-cai-vi499-colletto-di-posina": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
+      }
+    },
+    "posina-cai-vi505-passo-del-colombo": {
+      "highPoint": 1366,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1366
       }
     },
     "prato-piazza": {
@@ -13228,6 +13522,18 @@
         "highPoint": 1228
       }
     },
+    "recoaro-terme-cai-vi133-monte-spitz": {
+      "highPoint": 1105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1105
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -13343,6 +13649,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1498
+      }
+    },
+    "rotzo-cai-vi802-curva-del-tellale": {
+      "highPoint": 1440,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1440
       }
     },
     "rovereto-camminando-nella-pace": {
@@ -13576,6 +13894,66 @@
         ],
         "likelihood": "likely",
         "highPoint": 2002
+      }
+    },
+    "schio-cai-vi400-pozza-lunga-in-busa-novegno": {
+      "highPoint": 1585,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1585
+      }
+    },
+    "schio-cai-vi415-malga-ronchetta": {
+      "highPoint": 1428,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1428
+      }
+    },
+    "schio-cai-vi433-ex-cimitero-militare-di-busa-novegno": {
+      "highPoint": 1514,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1514
+      }
+    },
+    "schio-cai-vi435-monte-priafora": {
+      "highPoint": 1586,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1586
+      }
+    },
+    "schio-cai-vi455-busa-novegno": {
+      "highPoint": 1551,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1551
       }
     },
     "seceda": {
@@ -14560,6 +14938,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 643
+      }
+    },
+    "tonezza-del-cimone-cai-vi536-monte-cimone": {
+      "highPoint": 1197,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1197
+      }
+    },
+    "tonezza-del-cimone-cai-vi547-monte-cimone": {
+      "highPoint": 1201,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1201
       }
     },
     "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
@@ -15577,6 +15979,33 @@
         "highPoint": 1711
       }
     },
+    "val-di-zoldo-cai-bl491-casera-del-mugon": {
+      "highPoint": 1072,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1072
+      }
+    },
+    "val-di-zoldo-cai-bl559-bivacco-grisetti": {
+      "highPoint": 1985,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1985
+      }
+    },
     "val-genova-nardis-lares": {
       "highPoint": 1133,
       "snow": {
@@ -15699,6 +16128,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1412
+      }
+    },
+    "valdastico-cai-vi635-forte-corbin": {
+      "highPoint": 1067,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1067
       }
     },
     "valdisole-bivacco-malga-baselga": {
@@ -16568,6 +17009,32 @@
         "highPoint": 1426
       }
     },
+    "valli-del-pasubio-cai-vi311-ponte-verde": {
+      "highPoint": 1354,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1354
+      }
+    },
+    "valli-del-pasubio-cai-vi401-monte-rione": {
+      "highPoint": 1654,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1654
+      }
+    },
     "valposchiavo-alp-grum-cavaglia-via-palu": {
       "highPoint": 2092,
       "snow": {
@@ -17175,6 +17642,30 @@
         }
       }
     },
+    "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
+      "highPoint": 867,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 867
+      }
+    },
+    "velo-d-astico-cai-vi464-passo-colletto-piccolo": {
+      "highPoint": 920,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 920
+      }
+    },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {
       "highPoint": 1526,
       "snow": {
@@ -17591,6 +18082,36 @@
           "url": "https://www.outdooractive.com/it/r/805506819",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "vodo-di-cadore-cai-bl478-forti-di-monte-rite": {
+      "highPoint": 2159,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2159
+      }
+    },
+    "voltago-agordino-cai-bl772-malga-luna": {
+      "highPoint": 1652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1652
       }
     },
     "weissensee-nordic-2-urschitz": {

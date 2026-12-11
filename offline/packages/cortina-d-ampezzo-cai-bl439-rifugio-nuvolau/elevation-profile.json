@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau",
+  "distanceKm": 10,
+  "ascentM": 791,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1726
+    },
+    {
+      "km": 0.8,
+      "elev": 1824
+    },
+    {
+      "km": 1.6,
+      "elev": 1955
+    },
+    {
+      "km": 2.3,
+      "elev": 2078
+    },
+    {
+      "km": 3.1,
+      "elev": 2186
+    },
+    {
+      "km": 3.8,
+      "elev": 2302
+    },
+    {
+      "km": 4.6,
+      "elev": 2428
+    },
+    {
+      "km": 5,
+      "elev": 2505
+    },
+    {
+      "km": 5.2,
+      "elev": 2482
+    },
+    {
+      "km": 6,
+      "elev": 2339
+    },
+    {
+      "km": 6.7,
+      "elev": 2235
+    },
+    {
+      "km": 7.5,
+      "elev": 2120
+    },
+    {
+      "km": 8.3,
+      "elev": 1998
+    },
+    {
+      "km": 9,
+      "elev": 1875
+    },
+    {
+      "km": 9.8,
+      "elev": 1727
+    },
+    {
+      "km": 9.9,
+      "elev": 1720
+    },
+    {
+      "km": 10,
+      "elev": 1726
+    }
+  ]
+}

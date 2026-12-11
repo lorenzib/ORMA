@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 321,
+    "highestPointM": 1532,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.5148,
+    "lng": 12.131203,
+    "label": "The car park at Ra Sapada"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.",
+    "About 188 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago de Pianozes from Ra Sapada": "Lago de Pianozes da Ra Sapada",
+    "The car park at Ra Sapada": "Il parcheggio di Ra Sapada",
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 188 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 188 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

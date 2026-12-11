@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comelico-superiore-cai-bl150-casera-ciampobon",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 664,
+    "highestPointM": 1897,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.599998,
+    "lng": 12.490988,
+    "label": "The car park at Dosoledo - Nellere"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5993686,
+      "lng": 12.492077,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5987529,
+      "lng": 12.4917125,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5999282,
+      "lng": 12.4929182,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.599824,
+      "lng": 12.4908972,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.6003046,
+      "lng": 12.4915787,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.6005478,
+      "lng": 12.4909388,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.6013762,
+      "lng": 12.4892215,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Comelico Superiore asks for dogs on a lead in places open to the public.",
+    "About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Casera Ciampobon in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Ciampobon from Dosoledo - Nellere": "Casera Ciampobon da Dosoledo - Nellere",
+    "The car park at Dosoledo - Nellere": "Il parcheggio di Dosoledo - Nellere",
+    "Comelico Superiore asks for dogs on a lead in places open to the public.": "Comelico Superiore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Casera Ciampobon in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera Ciampobon: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

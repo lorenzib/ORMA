@@ -3,6 +3,21 @@
   "updatedAt": "2026-10-24T12:17:31.000Z",
   "trails": [
     {
+      "id": "agordo-cai-bl553-case-campon",
+      "approvedReviewId": "orma-route-map-agordo-cai-bl553-case-campon",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/agordo-cai-bl553-case-campon-route-map.jpg",
+        "heroImage": "images/trails/agordo-cai-bl553-case-campon-route-map.jpg",
+        "imageAlt": "Route map of Case Campon from Taibon - San Cipriano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "ahrntal-escursione-rifugio-ponte-di-ghiaccio",
       "approvedReviewId": "commons-ahrntal-escursione-rifugio-ponte-di-ghiaccio-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -1396,6 +1411,36 @@
       }
     },
     {
+      "id": "arsiero-cai-vi535-monte-tormeno",
+      "approvedReviewId": "orma-route-map-arsiero-cai-vi535-monte-tormeno",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/arsiero-cai-vi535-monte-tormeno-route-map.jpg",
+        "heroImage": "images/trails/arsiero-cai-vi535-monte-tormeno-route-map.jpg",
+        "imageAlt": "Route map of Monte Tormeno from Contrà Scattolari: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "arsiero-cai-vi544-baito-smaniotto",
+      "approvedReviewId": "orma-route-map-arsiero-cai-vi544-baito-smaniotto",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/arsiero-cai-vi544-baito-smaniotto-route-map.jpg",
+        "heroImage": "images/trails/arsiero-cai-vi544-baito-smaniotto-route-map.jpg",
+        "imageAlt": "Route map of Baito Smaniotto from Arsiero: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "aschau-baernsee-naturerlebnisweg",
       "approvedReviewId": "commons-aschau-baernsee-naturerlebnisweg-on-route",
       "approvedAt": "2026-12-06T15:00:00.000Z",
@@ -1682,6 +1727,21 @@
       }
     },
     {
+      "id": "bassano-del-grappa-cai-vi763-monte-caina",
+      "approvedReviewId": "orma-route-map-bassano-del-grappa-cai-vi763-monte-caina",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bassano-del-grappa-cai-vi763-monte-caina-route-map.jpg",
+        "heroImage": "images/trails/bassano-del-grappa-cai-vi763-monte-caina-route-map.jpg",
+        "imageAlt": "Route map of Monte Caina from Campese: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "bayrischzell-bayrischzeller-hoehenweg",
       "approvedReviewId": "mapillary-bayrischzell-bayrischzeller-hoehenweg-on-route",
       "approvedAt": "2026-12-04T23:00:00.000Z",
@@ -1949,6 +2009,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=204936877881100",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "borca-di-cadore-cai-bl476-malga-ciauta",
+      "approvedReviewId": "orma-route-map-borca-di-cadore-cai-bl476-malga-ciauta",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/borca-di-cadore-cai-bl476-malga-ciauta-route-map.jpg",
+        "heroImage": "images/trails/borca-di-cadore-cai-bl476-malga-ciauta-route-map.jpg",
+        "imageAlt": "Route map of Malga Ciauta from Borca - Ponte di Cancia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -2971,6 +3046,51 @@
       }
     },
     {
+      "id": "cibiana-di-cadore-cai-bl454-casera-de-le-ronces",
+      "approvedReviewId": "orma-route-map-cibiana-di-cadore-cai-bl454-casera-de-le-ronces",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cibiana-di-cadore-cai-bl454-casera-de-le-ronces-route-map.jpg",
+        "heroImage": "images/trails/cibiana-di-cadore-cai-bl454-casera-de-le-ronces-route-map.jpg",
+        "imageAlt": "Route map of Casera de le Ronces from Cibiana - Località Ciarezarego: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite",
+      "approvedReviewId": "orma-route-map-cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite-route-map.jpg",
+        "heroImage": "images/trails/cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite-route-map.jpg",
+        "imageAlt": "Route map of Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cibiana-di-cadore-cai-bl494-rifugio-g-talamini",
+      "approvedReviewId": "orma-route-map-cibiana-di-cadore-cai-bl494-rifugio-g-talamini",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cibiana-di-cadore-cai-bl494-rifugio-g-talamini-route-map.jpg",
+        "heroImage": "images/trails/cibiana-di-cadore-cai-bl494-rifugio-g-talamini-route-map.jpg",
+        "imageAlt": "Route map of Rifugio G. Talamini from Quattro Tabià: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "cimirlo-chegul",
       "approvedReviewId": "commons-cimirlo-chegul-on-route",
       "approvedAt": "2026-12-03T13:00:00.000Z",
@@ -3042,6 +3162,66 @@
         "imageIcon": "images/trails/comano-terme-sat-o410-ex-malga-lomasone-route-map.jpg",
         "heroImage": "images/trails/comano-terme-sat-o410-ex-malga-lomasone-route-map.jpg",
         "imageAlt": "Route map of Ex Malga Lomasone from Calino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "comelico-superiore-cai-bl150-casera-ciampobon",
+      "approvedReviewId": "orma-route-map-comelico-superiore-cai-bl150-casera-ciampobon",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/comelico-superiore-cai-bl150-casera-ciampobon-route-map.jpg",
+        "heroImage": "images/trails/comelico-superiore-cai-bl150-casera-ciampobon-route-map.jpg",
+        "imageAlt": "Route map of Casera Ciampobon from Dosoledo - Nellere: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "comelico-superiore-cai-bl151-col-dei-bagni",
+      "approvedReviewId": "orma-route-map-comelico-superiore-cai-bl151-col-dei-bagni",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/comelico-superiore-cai-bl151-col-dei-bagni-route-map.jpg",
+        "heroImage": "images/trails/comelico-superiore-cai-bl151-col-dei-bagni-route-map.jpg",
+        "imageAlt": "Route map of Col dei Bagni from Padola - Lago di Campo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "comelico-superiore-cai-bl155-passo-monte-croce-comelico",
+      "approvedReviewId": "orma-route-map-comelico-superiore-cai-bl155-passo-monte-croce-comelico",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/comelico-superiore-cai-bl155-passo-monte-croce-comelico-route-map.jpg",
+        "heroImage": "images/trails/comelico-superiore-cai-bl155-passo-monte-croce-comelico-route-map.jpg",
+        "imageAlt": "Route map of Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "comelico-superiore-cai-bl171-forcella-pian-della-biscia",
+      "approvedReviewId": "orma-route-map-comelico-superiore-cai-bl171-forcella-pian-della-biscia",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/comelico-superiore-cai-bl171-forcella-pian-della-biscia-route-map.jpg",
+        "heroImage": "images/trails/comelico-superiore-cai-bl171-forcella-pian-della-biscia-route-map.jpg",
+        "imageAlt": "Route map of Forcella Pian della Biscia from Bagni di Valgrande: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -3132,6 +3312,66 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castello_di_Botestagno1.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-cai-bl204-ristoro-col-tondo",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-cai-bl204-ristoro-col-tondo-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-cai-bl204-ristoro-col-tondo-route-map.jpg",
+        "imageAlt": "Route map of Ristoro Col Tondo from Alta Val Padeon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-cai-bl430-lago-de-pianozes-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-cai-bl430-lago-de-pianozes-route-map.jpg",
+        "imageAlt": "Route map of Lago de Pianozes from Ra Sapada: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-cai-bl439-rifugio-nuvolau",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-cai-bl439-rifugio-nuvolau-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-cai-bl439-rifugio-nuvolau-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Nuvolau from Cian Zopè: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-cai-bl451-campo-di-sotto",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-cai-bl451-campo-di-sotto",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-cai-bl451-campo-di-sotto-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-cai-bl451-campo-di-sotto-route-map.jpg",
+        "imageAlt": "Route map of Campo di Sotto from Pocol: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -4648,6 +4888,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone-view_of_Valdastico_from_Forte_Belvedere.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "foza-cai-vi778-casera-lobba",
+      "approvedReviewId": "orma-route-map-foza-cai-vi778-casera-lobba",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/foza-cai-vi778-casera-lobba-route-map.jpg",
+        "heroImage": "images/trails/foza-cai-vi778-casera-lobba-route-map.jpg",
+        "imageAlt": "Route map of Casera Lobba from Lebo di Valstagna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -7416,6 +7671,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ciclopista_del_Garda_03.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz",
+      "approvedReviewId": "orma-route-map-livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz-route-map.jpg",
+        "heroImage": "images/trails/livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Cherz from Varda: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -13053,6 +13323,21 @@
       }
     },
     {
+      "id": "pieve-di-cadore-cai-bl254-forcella-antracisa",
+      "approvedReviewId": "orma-route-map-pieve-di-cadore-cai-bl254-forcella-antracisa",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pieve-di-cadore-cai-bl254-forcella-antracisa-route-map.jpg",
+        "heroImage": "images/trails/pieve-di-cadore-cai-bl254-forcella-antracisa-route-map.jpg",
+        "imageAlt": "Route map of Forcella Antracisa from Nebbiù, Chiesa Vecchia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "pieve-tesino-sat-e330-monte-lefre",
       "approvedReviewId": "orma-route-map-pieve-tesino-sat-e330-monte-lefre",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -13135,6 +13420,21 @@
         "imageIcon": "images/trails/pinzolo-sat-o355-malga-scale-ruderi-route-map.jpg",
         "heroImage": "images/trails/pinzolo-sat-o355-malga-scale-ruderi-route-map.jpg",
         "imageAlt": "Route map of Malga Scale - Ruderi from Malga Prà del Maza: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piovene-rocchette-cai-vi460-santuario-madonna",
+      "approvedReviewId": "orma-route-map-piovene-rocchette-cai-vi460-santuario-madonna",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piovene-rocchette-cai-vi460-santuario-madonna-route-map.jpg",
+        "heroImage": "images/trails/piovene-rocchette-cai-vi460-santuario-madonna-route-map.jpg",
+        "imageAlt": "Route map of Santuario Madonna from Chiesa dell'Angelo: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -13283,6 +13583,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pirli_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "posina-cai-vi499-colletto-di-posina",
+      "approvedReviewId": "orma-route-map-posina-cai-vi499-colletto-di-posina",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/posina-cai-vi499-colletto-di-posina-route-map.jpg",
+        "heroImage": "images/trails/posina-cai-vi499-colletto-di-posina-route-map.jpg",
+        "imageAlt": "Route map of Colletto di Posina from Posina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "posina-cai-vi505-passo-del-colombo",
+      "approvedReviewId": "orma-route-map-posina-cai-vi505-passo-del-colombo",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/posina-cai-vi505-passo-del-colombo-route-map.jpg",
+        "heroImage": "images/trails/posina-cai-vi505-passo-del-colombo-route-map.jpg",
+        "imageAlt": "Route map of Passo del Colombo from Contrà Ganna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -14005,6 +14335,21 @@
       }
     },
     {
+      "id": "recoaro-terme-cai-vi133-monte-spitz",
+      "approvedReviewId": "orma-route-map-recoaro-terme-cai-vi133-monte-spitz",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/recoaro-terme-cai-vi133-monte-spitz-route-map.jpg",
+        "heroImage": "images/trails/recoaro-terme-cai-vi133-monte-spitz-route-map.jpg",
+        "imageAlt": "Route map of Monte Spitz from Recoaro Terme: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "rendena-ciclabile-javre-dare-vigo-pelugo",
       "approvedReviewId": "commons-rendena-ciclabile-javre-dare-vigo-pelugo-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -14112,6 +14457,21 @@
         "imageIcon": "images/trails/ronzo-chienis-sat-o678-baita-biaena-route-map.jpg",
         "heroImage": "images/trails/ronzo-chienis-sat-o678-baita-biaena-route-map.jpg",
         "imageAlt": "Route map of Baita Biaena from Chienis: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "rotzo-cai-vi802-curva-del-tellale",
+      "approvedReviewId": "orma-route-map-rotzo-cai-vi802-curva-del-tellale",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/rotzo-cai-vi802-curva-del-tellale-route-map.jpg",
+        "heroImage": "images/trails/rotzo-cai-vi802-curva-del-tellale-route-map.jpg",
+        "imageAlt": "Route map of Altar Knotto loop from Curva del Tellale: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -14387,6 +14747,81 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentier_Grande_Montagne_d'Arvillard_direction_Val_Pelouse_(août_2024).JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "schio-cai-vi400-pozza-lunga-in-busa-novegno",
+      "approvedReviewId": "orma-route-map-schio-cai-vi400-pozza-lunga-in-busa-novegno",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schio-cai-vi400-pozza-lunga-in-busa-novegno-route-map.jpg",
+        "heroImage": "images/trails/schio-cai-vi400-pozza-lunga-in-busa-novegno-route-map.jpg",
+        "imageAlt": "Route map of Anello di Busa Novegno from Pozza Lunga in Busa Novegno: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "schio-cai-vi415-malga-ronchetta",
+      "approvedReviewId": "orma-route-map-schio-cai-vi415-malga-ronchetta",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schio-cai-vi415-malga-ronchetta-route-map.jpg",
+        "heroImage": "images/trails/schio-cai-vi415-malga-ronchetta-route-map.jpg",
+        "imageAlt": "Route map of Malga Ronchetta from Sotto Malga Pianeti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "schio-cai-vi433-ex-cimitero-militare-di-busa-novegno",
+      "approvedReviewId": "orma-route-map-schio-cai-vi433-ex-cimitero-militare-di-busa-novegno",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schio-cai-vi433-ex-cimitero-militare-di-busa-novegno-route-map.jpg",
+        "heroImage": "images/trails/schio-cai-vi433-ex-cimitero-militare-di-busa-novegno-route-map.jpg",
+        "imageAlt": "Route map of Ex Cimitero Militare di Busa Novegno from Busa Novegno: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "schio-cai-vi435-monte-priafora",
+      "approvedReviewId": "orma-route-map-schio-cai-vi435-monte-priafora",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schio-cai-vi435-monte-priafora-route-map.jpg",
+        "heroImage": "images/trails/schio-cai-vi435-monte-priafora-route-map.jpg",
+        "imageAlt": "Route map of Monte Priaforà from Cerbaro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "schio-cai-vi455-busa-novegno",
+      "approvedReviewId": "orma-route-map-schio-cai-vi455-busa-novegno",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schio-cai-vi455-busa-novegno-route-map.jpg",
+        "heroImage": "images/trails/schio-cai-vi455-busa-novegno-route-map.jpg",
+        "imageAlt": "Route map of Busa Novegno from Colletto Piccolo di Velo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -15437,6 +15872,36 @@
       }
     },
     {
+      "id": "tonezza-del-cimone-cai-vi536-monte-cimone",
+      "approvedReviewId": "orma-route-map-tonezza-del-cimone-cai-vi536-monte-cimone",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tonezza-del-cimone-cai-vi536-monte-cimone-route-map.jpg",
+        "heroImage": "images/trails/tonezza-del-cimone-cai-vi536-monte-cimone-route-map.jpg",
+        "imageAlt": "Route map of Monte Cimone from Contrà Valle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tonezza-del-cimone-cai-vi547-monte-cimone",
+      "approvedReviewId": "orma-route-map-tonezza-del-cimone-cai-vi547-monte-cimone",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tonezza-del-cimone-cai-vi547-monte-cimone-route-map.jpg",
+        "heroImage": "images/trails/tonezza-del-cimone-cai-vi547-monte-cimone-route-map.jpg",
+        "imageAlt": "Route map of Monte Cimone from Tonezza: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "torcegno-sat-e311-forcella-delle-conelle-sensattel",
       "approvedReviewId": "orma-route-map-torcegno-sat-e311-forcella-delle-conelle-sensattel",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -16307,6 +16772,36 @@
       }
     },
     {
+      "id": "val-di-zoldo-cai-bl491-casera-del-mugon",
+      "approvedReviewId": "orma-route-map-val-di-zoldo-cai-bl491-casera-del-mugon",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-di-zoldo-cai-bl491-casera-del-mugon-route-map.jpg",
+        "heroImage": "images/trails/val-di-zoldo-cai-bl491-casera-del-mugon-route-map.jpg",
+        "imageAlt": "Route map of Casera del Mugòn from Ciamber: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "val-di-zoldo-cai-bl559-bivacco-grisetti",
+      "approvedReviewId": "orma-route-map-val-di-zoldo-cai-bl559-bivacco-grisetti",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-di-zoldo-cai-bl559-bivacco-grisetti-route-map.jpg",
+        "heroImage": "images/trails/val-di-zoldo-cai-bl559-bivacco-grisetti-route-map.jpg",
+        "imageAlt": "Route map of Bivacco Grisetti from Le Vare: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "val-genova-nardis-lares",
       "approvedReviewId": "commons-val-genova-nardis-lares-on-route",
       "approvedAt": "2026-12-02T18:00:00.000Z",
@@ -16423,6 +16918,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=712100761852109",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valdastico-cai-vi635-forte-corbin",
+      "approvedReviewId": "orma-route-map-valdastico-cai-vi635-forte-corbin",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdastico-cai-vi635-forte-corbin-route-map.jpg",
+        "heroImage": "images/trails/valdastico-cai-vi635-forte-corbin-route-map.jpg",
+        "imageAlt": "Route map of Forte Corbin from Pedescala: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -17300,6 +17810,36 @@
       }
     },
     {
+      "id": "valli-del-pasubio-cai-vi311-ponte-verde",
+      "approvedReviewId": "orma-route-map-valli-del-pasubio-cai-vi311-ponte-verde",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valli-del-pasubio-cai-vi311-ponte-verde-route-map.jpg",
+        "heroImage": "images/trails/valli-del-pasubio-cai-vi311-ponte-verde-route-map.jpg",
+        "imageAlt": "Route map of Ponte Verde from Val Canale: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "valli-del-pasubio-cai-vi401-monte-rione",
+      "approvedReviewId": "orma-route-map-valli-del-pasubio-cai-vi401-monte-rione",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valli-del-pasubio-cai-vi401-monte-rione-route-map.jpg",
+        "heroImage": "images/trails/valli-del-pasubio-cai-vi401-monte-rione-route-map.jpg",
+        "imageAlt": "Route map of Monte Rione from Colle Xomo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "valposchiavo-alp-grum-cavaglia-via-palu",
       "approvedReviewId": "commons-valposchiavo-alp-grum-cavaglia-via-palu-on-route",
       "approvedAt": "2026-11-04T12:00:00.000Z",
@@ -17927,6 +18467,36 @@
       }
     },
     {
+      "id": "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo",
+      "approvedReviewId": "orma-route-map-velo-d-astico-cai-vi463-passo-colletto-grande-di-velo",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/velo-d-astico-cai-vi463-passo-colletto-grande-di-velo-route-map.jpg",
+        "heroImage": "images/trails/velo-d-astico-cai-vi463-passo-colletto-grande-di-velo-route-map.jpg",
+        "imageAlt": "Route map of Passo Colletto Grande di Velo from Contrà Burini: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "velo-d-astico-cai-vi464-passo-colletto-piccolo",
+      "approvedReviewId": "orma-route-map-velo-d-astico-cai-vi464-passo-colletto-piccolo",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/velo-d-astico-cai-vi464-passo-colletto-piccolo-route-map.jpg",
+        "heroImage": "images/trails/velo-d-astico-cai-vi464-passo-colletto-piccolo-route-map.jpg",
+        "imageAlt": "Route map of Passo Colletto Piccolo from Contrà Anzolone di Velo d'Astico: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "veneto-anello-del-muccion",
       "approvedReviewId": "mapillary-veneto-anello-del-muccion-on-route",
       "approvedAt": "2026-11-19T23:00:00.000Z",
@@ -18345,6 +18915,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=2843964542586862",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "vodo-di-cadore-cai-bl478-forti-di-monte-rite",
+      "approvedReviewId": "orma-route-map-vodo-di-cadore-cai-bl478-forti-di-monte-rite",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vodo-di-cadore-cai-bl478-forti-di-monte-rite-route-map.jpg",
+        "heroImage": "images/trails/vodo-di-cadore-cai-bl478-forti-di-monte-rite-route-map.jpg",
+        "imageAlt": "Route map of Forti di Monte Rite from Ciandolada: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "voltago-agordino-cai-bl772-malga-luna",
+      "approvedReviewId": "orma-route-map-voltago-agordino-cai-bl772-malga-luna",
+      "approvedAt": "2026-12-11T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/voltago-agordino-cai-bl772-malga-luna-route-map.jpg",
+        "heroImage": "images/trails/voltago-agordino-cai-bl772-malga-luna-route-map.jpg",
+        "imageAlt": "Route map of Malga Luna from Frassenè: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

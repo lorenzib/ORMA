@@ -710,8 +710,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1185 and 1183 with 40 walks on CAI paths from Veneto's regional
+    // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
+    // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
+    // waymarked line with figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(1185);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1183);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vodo-di-cadore-cai-bl478-forti-di-monte-rite",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 756,
+    "highestPointM": 2159,
+    "expectedDuration": "5 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 46.397169,
+    "lng": 12.218363,
+    "label": "Ciandolada, where CAI path 478 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Vodo di Cadore asks for dogs on a lead in places open to the public.",
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.",
+    "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forti di Monte Rite from Ciandolada": "Forti di Monte Rite da Ciandolada",
+    "Ciandolada, where CAI path 478 begins": "Ciandolada, dove inizia il sentiero CAI 478",
+    "Vodo di Cadore asks for dogs on a lead in places open to the public.": "Vodo di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.": "Cibiana di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valli-del-pasubio-cai-vi401-monte-rione",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 788,
+    "highestPointM": 1654,
+    "expectedDuration": "5 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 45.767482,
+    "lng": 11.272636,
+    "label": "Colle Xomo, where CAI path 401 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.766973,
+      "lng": 11.2726922,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7716179,
+      "lng": 11.2781107,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7714186,
+      "lng": 11.278608,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Valli del Pasubio asks for dogs on a lead along all its paths.",
+    "About 8.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Rione from Colle Xomo": "Monte Rione da Colle Xomo",
+    "Colle Xomo, where CAI path 401 begins": "Il Colle Xomo, dove inizia il sentiero CAI 401",
+    "Valli del Pasubio asks for dogs on a lead along all its paths.": "Valli del Pasubio chiede i cani al guinzaglio lungo tutti i sentieri.",
+    "About 8.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 8,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

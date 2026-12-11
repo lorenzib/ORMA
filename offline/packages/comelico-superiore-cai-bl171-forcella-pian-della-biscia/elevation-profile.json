@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comelico-superiore-cai-bl171-forcella-pian-della-biscia",
+  "distanceKm": 9.5,
+  "ascentM": 634,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1287
+    },
+    {
+      "km": 0.7,
+      "elev": 1324
+    },
+    {
+      "km": 1.4,
+      "elev": 1365
+    },
+    {
+      "km": 2.2,
+      "elev": 1446
+    },
+    {
+      "km": 2.9,
+      "elev": 1504
+    },
+    {
+      "km": 3.6,
+      "elev": 1594
+    },
+    {
+      "km": 4.3,
+      "elev": 1787
+    },
+    {
+      "km": 4.7,
+      "elev": 1928
+    },
+    {
+      "km": 5,
+      "elev": 1887
+    },
+    {
+      "km": 5.7,
+      "elev": 1636
+    },
+    {
+      "km": 6.4,
+      "elev": 1537
+    },
+    {
+      "km": 7.1,
+      "elev": 1462
+    },
+    {
+      "km": 7.8,
+      "elev": 1396
+    },
+    {
+      "km": 8.6,
+      "elev": 1335
+    },
+    {
+      "km": 9.3,
+      "elev": 1293
+    },
+    {
+      "km": 9.5,
+      "elev": 1287
+    }
+  ]
+}
