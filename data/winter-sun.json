@@ -1766,6 +1766,476 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-acquabianca-ca-batin": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "liguria-osm-acquasanta-cappellina-baiarda": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-bric-agnellino": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-bric-schenasso": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-casa-forestale": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-pianfieno": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bastia-bric-ciappe-loop": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "liguria-osm-bavastrelli-monte-antola": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bavastri-passo-del-colletto": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-beverone-rocchetta-vara": {
+      "hours": 3.2,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "liguria-osm-bormida-madonna-della-neve": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-cabanne-passo-del-bozale": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-caffarena-cappella-di-san-rocco": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-osm-caffarena-lago-del-brugneto": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "liguria-osm-campo-ligure-monte-bellavista": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-campori-monte-bregaceto": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-camposilvano-monte-penello": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-carpasio-passo-del-maro": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-carpeneto-rondanina": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-osm-casali-prato": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-casanova-di-rovegno-monte-montarlone": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-cascina-gargassina-monte-calvo": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-case-il-pirolo-fontana-del-ratto": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-case-peroni-colli-di-valletti": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-cerisola-lago-delle-lame": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "liguria-osm-chiappa-colletta-delle-cianazze": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-codeglia-monte-bermego": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-corniglia-la-cigoletta": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-corsiglia-passo-di-stre-biurche": {
+      "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-cravasco-monte-figne": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-curlo-passo-della-gava": {
+      "hours": 6.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-dolceacqua-cima-tramontina": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-due-ponti-passo-della-rocca": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-evigno-la-colla": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-fascia-pian-della-cavalla": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "liguria-osm-foce-di-vaggi-colle-gruzze": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-fontanigorda-monte-roccabruna": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-giogo-di-toirano-bardineto": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "liguria-osm-l-ago-monte-pistone-loop": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "liguria-osm-levanto-campodonia": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-lisorno-groppo": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-lorsica-passo-ventarola-nord": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-mallare-colla-di-san-giacomo": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-masone-pratorondanino": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-montoggio-casa-teitin": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-nervi-monte-cordona": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pannesi-colle-del-bado": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "liguria-osm-parazzuolo-monte-ramaceto": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-dell-incisa-monte-buio": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-della-cappelletta-monte-gottero": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pian-sottano-tre-abeti": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pignone-prato-di-corno": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-ponteacqua-pian-di-reste": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pra-cappellina-baiarda": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-priosa-monte-pagliaro": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-quinto-monte-fasce": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-ronco-scrivia-monte-reale": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-rondanina-cassingheno": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-rondanina-fascia": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-roviasca-cascina-sarasino": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-roviasca-colle-del-baraccone": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-roviasca-colle-del-termine": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-bernardo-di-mendatica-mendatica": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-carlo-di-cese-monte-penello": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-carlo-di-cese-monte-proratado": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-giacomo-costa-di-san-giacomo": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "liguria-osm-san-gottardo-forte-diamante": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-martino-di-paravanico-colle-canile": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-rocco-pietre-strette": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-sottocolle-bragalla": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-suvero-casoni": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-terisso-gambatesa": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-tonno-piancassina": {
+      "hours": 5.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-torpiana-costa-cavallara-loop": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "liguria-osm-torpiana-foce-di-cavagina": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-torre-di-vobbia-castello-della-pietra": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-torriglia-cappella-di-garaventa": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-traso-monte-croce-dei-fo": {
+      "hours": 4.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "liguria-osm-tre-fontane-monte-bano": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-upega-colla-bassa": {
+      "hours": 3.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-valico-della-foce-grata": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "liguria-osm-ventarola-sella-nord-del-monte-roncazi": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-viga-molino-acerbi": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "liguria-osm-villanoce-re-di-coppe": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-vobbietta-bric-delle-camere": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
       "noSunShare": 0.05,
@@ -1996,6 +2466,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2480,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -4310,16 +4790,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
