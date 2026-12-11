@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ambriola-chiesa-di-san-pietro-apostolo-e-martire",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 228,
+    "highestPointM": 698,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.81574,
+    "lng": 9.740969,
+    "label": "Ambriola, Costa Serina, where waymarked path H52 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Pietro Apostolo e Martire from Ambriola": "Da Ambriola alla Chiesa di San Pietro Apostolo e Martire",
+    "Ambriola, Costa Serina, where waymarked path H52 starts": "Ambriola, Costa Serina, dove parte il sentiero H52",
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 27% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

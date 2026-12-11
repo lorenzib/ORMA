@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mergozzo-mont-orfano",
+  "distanceKm": 10.1,
+  "ascentM": 628,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 210
+    },
+    {
+      "km": 0.8,
+      "elev": 233
+    },
+    {
+      "km": 1.5,
+      "elev": 222
+    },
+    {
+      "km": 2.3,
+      "elev": 253
+    },
+    {
+      "km": 2.9,
+      "elev": 347
+    },
+    {
+      "km": 3.7,
+      "elev": 471
+    },
+    {
+      "km": 4.5,
+      "elev": 653
+    },
+    {
+      "km": 5,
+      "elev": 772
+    },
+    {
+      "km": 5.2,
+      "elev": 766
+    },
+    {
+      "km": 6,
+      "elev": 578
+    },
+    {
+      "km": 6.8,
+      "elev": 402
+    },
+    {
+      "km": 7.5,
+      "elev": 310
+    },
+    {
+      "km": 8.3,
+      "elev": 244
+    },
+    {
+      "km": 9.1,
+      "elev": 246
+    },
+    {
+      "km": 9.8,
+      "elev": 218
+    },
+    {
+      "km": 10.1,
+      "elev": 210
+    }
+  ]
+}

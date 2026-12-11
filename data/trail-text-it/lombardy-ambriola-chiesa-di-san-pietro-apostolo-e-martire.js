@@ -1,0 +1,16 @@
+// lombardy-ambriola-chiesa-di-san-pietro-apostolo-e-martire in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path H52 from Ambriola up across open slopes and pastures past Grumello and Sambusita to Chiesa di San Pietro Apostolo e Martire, and back the same way": "il sentiero H52 da Ambriola su pendii aperti e pascoli passando per Grumello e Sambusita fino alla Chiesa di San Pietro Apostolo e Martire, e ritorno per la stessa via",
+  "Waymarked path H52 from Ambriola up across open slopes and pastures past Grumello and Sambusita to Chiesa di San Pietro Apostolo e Martire, and back the same way: 3.4 km there and back with 228 m of climb, about 1 h 40.": "Il sentiero H52 da Ambriola su pendii aperti e pascoli passando per Grumello e Sambusita fino alla Chiesa di San Pietro Apostolo e Martire, e ritorno per la stessa via: 3,4 km andata e ritorno con 228 m di dislivello, circa 1 h 40.",
+  "Start at Ambriola: 1.7 km and about 200 m up to Chiesa di San Pietro Apostolo e Martire, then the same way back, about 1 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Ambriola: 1,7 km e circa 200 m di salita fino alla Chiesa di San Pietro Apostolo e Martire, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 27% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Ambriola, Costa Serina, where waymarked path H52 starts": "Ambriola, Costa Serina, dove parte il sentiero H52",
+  "Route map of Chiesa di San Pietro Apostolo e Martire from Ambriola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ambriola alla Chiesa di San Pietro Apostolo e Martire: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Ambriola (Costa Serina), at about 496 m. The red and white signs for waymarked path H52 start here.": "Parti da Ambriola (Costa Serina), a circa 496 m. Qui partono i segnavia bianco-rossi del sentiero H52.",
+  "Follow the signs for waymarked path H52 past Grumello and Sambusita to Chiesa di San Pietro Apostolo e Martire. Come back the same way.": "Segui i segnavia del sentiero H52 passando per Grumello e Sambusita fino alla Chiesa di San Pietro Apostolo e Martire. Torna per la stessa via.",
+  "Waymarked path H52 signs at Ambriola; Grumello; Sambusita; Chiesa di San Pietro Apostolo e Martire; back the same way.": "Segnavia del sentiero H52 ad Ambriola; Grumello; Sambusita; Chiesa di San Pietro Apostolo e Martire; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

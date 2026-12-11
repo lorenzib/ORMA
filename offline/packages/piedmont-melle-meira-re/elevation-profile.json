@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-melle-meira-re",
+  "distanceKm": 10.3,
+  "ascentM": 644,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 688
+    },
+    {
+      "km": 0.8,
+      "elev": 771
+    },
+    {
+      "km": 1.6,
+      "elev": 806
+    },
+    {
+      "km": 2.4,
+      "elev": 903
+    },
+    {
+      "km": 3.1,
+      "elev": 971
+    },
+    {
+      "km": 3.9,
+      "elev": 1023
+    },
+    {
+      "km": 4.7,
+      "elev": 1094
+    },
+    {
+      "km": 5.1,
+      "elev": 1145
+    },
+    {
+      "km": 5.4,
+      "elev": 1126
+    },
+    {
+      "km": 6.1,
+      "elev": 1045
+    },
+    {
+      "km": 6.9,
+      "elev": 980
+    },
+    {
+      "km": 7.7,
+      "elev": 913
+    },
+    {
+      "km": 8.5,
+      "elev": 855
+    },
+    {
+      "km": 9.3,
+      "elev": 779
+    },
+    {
+      "km": 10,
+      "elev": 696
+    },
+    {
+      "km": 10.3,
+      "elev": 688
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-echarlod-superiore-cappella-di-santa-maria-maddalena",
+  "distanceKm": 9.5,
+  "ascentM": 743,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1012
+    },
+    {
+      "km": 0.7,
+      "elev": 1098
+    },
+    {
+      "km": 1.4,
+      "elev": 1177
+    },
+    {
+      "km": 2.2,
+      "elev": 1354
+    },
+    {
+      "km": 2.9,
+      "elev": 1522
+    },
+    {
+      "km": 3.6,
+      "elev": 1626
+    },
+    {
+      "km": 4.3,
+      "elev": 1667
+    },
+    {
+      "km": 5,
+      "elev": 1640
+    },
+    {
+      "km": 5.2,
+      "elev": 1668
+    },
+    {
+      "km": 5.7,
+      "elev": 1637
+    },
+    {
+      "km": 6.4,
+      "elev": 1571
+    },
+    {
+      "km": 7.1,
+      "elev": 1408
+    },
+    {
+      "km": 7.8,
+      "elev": 1231
+    },
+    {
+      "km": 8.5,
+      "elev": 1104
+    },
+    {
+      "km": 9.3,
+      "elev": 1044
+    },
+    {
+      "km": 9.5,
+      "elev": 1012
+    }
+  ]
+}

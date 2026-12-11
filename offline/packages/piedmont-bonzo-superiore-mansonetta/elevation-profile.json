@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bonzo-superiore-mansonetta",
+  "distanceKm": 3.9,
+  "ascentM": 495,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1013
+    },
+    {
+      "km": 0.3,
+      "elev": 1094
+    },
+    {
+      "km": 0.6,
+      "elev": 1170
+    },
+    {
+      "km": 0.9,
+      "elev": 1220
+    },
+    {
+      "km": 1.2,
+      "elev": 1299
+    },
+    {
+      "km": 1.5,
+      "elev": 1358
+    },
+    {
+      "km": 1.8,
+      "elev": 1487
+    },
+    {
+      "km": 1.9,
+      "elev": 1517
+    },
+    {
+      "km": 2,
+      "elev": 1509
+    },
+    {
+      "km": 2.3,
+      "elev": 1398
+    },
+    {
+      "km": 2.6,
+      "elev": 1333
+    },
+    {
+      "km": 2.9,
+      "elev": 1240
+    },
+    {
+      "km": 3.2,
+      "elev": 1194
+    },
+    {
+      "km": 3.5,
+      "elev": 1113
+    },
+    {
+      "km": 3.8,
+      "elev": 1035
+    },
+    {
+      "km": 3.9,
+      "elev": 1013
+    }
+  ]
+}

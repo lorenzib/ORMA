@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fargosa-sopra-alpe-del-vella",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 268,
+    "highestPointM": 997,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 64
+  },
+  "trailhead": {
+    "lat": 45.806759,
+    "lng": 8.309303,
+    "label": "Fargosa Sopra, Civiasco, where waymarked path 635 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe del Vella from Fargosa Sopra": "Da Fargosa Sopra all’Alpe del Vella",
+    "Fargosa Sopra, Civiasco, where waymarked path 635 starts": "Fargosa Sopra, Civiasco, dove parte il sentiero 635",
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

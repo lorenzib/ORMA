@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-val-della-torre-burlera",
+  "distanceKm": 11.1,
+  "ascentM": 310,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.8,
+      "elev": 441
+    },
+    {
+      "km": 1.7,
+      "elev": 455
+    },
+    {
+      "km": 2.5,
+      "elev": 538
+    },
+    {
+      "km": 3.4,
+      "elev": 582
+    },
+    {
+      "km": 4.2,
+      "elev": 600
+    },
+    {
+      "km": 5,
+      "elev": 638
+    },
+    {
+      "km": 5.5,
+      "elev": 680
+    },
+    {
+      "km": 5.8,
+      "elev": 663
+    },
+    {
+      "km": 6.6,
+      "elev": 620
+    },
+    {
+      "km": 7.4,
+      "elev": 579
+    },
+    {
+      "km": 8.3,
+      "elev": 573
+    },
+    {
+      "km": 9.1,
+      "elev": 467
+    },
+    {
+      "km": 10,
+      "elev": 446
+    },
+    {
+      "km": 10.8,
+      "elev": 484
+    },
+    {
+      "km": 11.1,
+      "elev": 510
+    }
+  ]
+}

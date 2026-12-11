@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gotrosio-baite-presure",
+  "distanceKm": 3.7,
+  "ascentM": 180,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1397
+    },
+    {
+      "km": 0.2,
+      "elev": 1390
+    },
+    {
+      "km": 0.3,
+      "elev": 1402
+    },
+    {
+      "km": 0.6,
+      "elev": 1441
+    },
+    {
+      "km": 0.9,
+      "elev": 1480
+    },
+    {
+      "km": 1.1,
+      "elev": 1539
+    },
+    {
+      "km": 1.4,
+      "elev": 1566
+    },
+    {
+      "km": 1.7,
+      "elev": 1568
+    },
+    {
+      "km": 1.8,
+      "elev": 1580
+    },
+    {
+      "km": 1.9,
+      "elev": 1577
+    },
+    {
+      "km": 2.2,
+      "elev": 1567
+    },
+    {
+      "km": 2.5,
+      "elev": 1543
+    },
+    {
+      "km": 2.8,
+      "elev": 1493
+    },
+    {
+      "km": 3,
+      "elev": 1433
+    },
+    {
+      "km": 3.3,
+      "elev": 1409
+    },
+    {
+      "km": 3.6,
+      "elev": 1402
+    },
+    {
+      "km": 3.7,
+      "elev": 1397
+    }
+  ]
+}

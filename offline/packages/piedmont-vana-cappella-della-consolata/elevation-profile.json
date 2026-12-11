@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vana-cappella-della-consolata",
+  "distanceKm": 4.4,
+  "ascentM": 413,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 663
+    },
+    {
+      "km": 0.3,
+      "elev": 687
+    },
+    {
+      "km": 0.7,
+      "elev": 771
+    },
+    {
+      "km": 1,
+      "elev": 873
+    },
+    {
+      "km": 1.4,
+      "elev": 898
+    },
+    {
+      "km": 1.7,
+      "elev": 976
+    },
+    {
+      "km": 2,
+      "elev": 1051
+    },
+    {
+      "km": 2.2,
+      "elev": 1072
+    },
+    {
+      "km": 2.4,
+      "elev": 1044
+    },
+    {
+      "km": 2.7,
+      "elev": 987
+    },
+    {
+      "km": 3,
+      "elev": 898
+    },
+    {
+      "km": 3.4,
+      "elev": 880
+    },
+    {
+      "km": 3.7,
+      "elev": 783
+    },
+    {
+      "km": 4,
+      "elev": 698
+    },
+    {
+      "km": 4.4,
+      "elev": 665
+    }
+  ]
+}
