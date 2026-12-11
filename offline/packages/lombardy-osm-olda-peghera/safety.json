@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-olda-peghera",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.18,
+    "ascentM": 352,
+    "highestPointM": 798,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 45.887049,
+    "lng": 9.559699,
+    "label": "Olda, where path 570B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.4 km of path 570B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Olda to Peghera": "Da Olda a Peghera",
+    "Olda, where path 570B starts": "Olda, dove parte il sentiero 570B",
+    "About 0.4 km of path 570B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,4 km del sentiero 570B sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

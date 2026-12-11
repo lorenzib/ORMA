@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-selvino-trevasco-nembro",
+  "distanceKm": 10.6,
+  "ascentM": 809,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 948
+    },
+    {
+      "km": 0.8,
+      "elev": 954
+    },
+    {
+      "km": 1.6,
+      "elev": 992
+    },
+    {
+      "km": 2.4,
+      "elev": 799
+    },
+    {
+      "km": 3.2,
+      "elev": 593
+    },
+    {
+      "km": 4,
+      "elev": 456
+    },
+    {
+      "km": 4.8,
+      "elev": 371
+    },
+    {
+      "km": 5.3,
+      "elev": 330
+    },
+    {
+      "km": 5.5,
+      "elev": 345
+    },
+    {
+      "km": 6.3,
+      "elev": 422
+    },
+    {
+      "km": 7.1,
+      "elev": 551
+    },
+    {
+      "km": 7.9,
+      "elev": 765
+    },
+    {
+      "km": 8.7,
+      "elev": 903
+    },
+    {
+      "km": 9.2,
+      "elev": 999
+    },
+    {
+      "km": 9.5,
+      "elev": 964
+    },
+    {
+      "km": 10.3,
+      "elev": 959
+    },
+    {
+      "km": 10.6,
+      "elev": 948
+    }
+  ]
+}

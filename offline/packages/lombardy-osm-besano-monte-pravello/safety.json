@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-besano-monte-pravello",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.03,
+    "ascentM": 751,
+    "highestPointM": 930,
+    "expectedDuration": "5 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.888143,
+    "lng": 8.892844,
+    "label": "Besano, where path 461 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.1 km of path 461 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Besano to Monte Pravello": "Da Besano al Monte Pravello",
+    "Besano, where path 461 starts": "Besano, dove parte il sentiero 461",
+    "About 5.1 km of path 461 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 5,1 km del sentiero 461 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

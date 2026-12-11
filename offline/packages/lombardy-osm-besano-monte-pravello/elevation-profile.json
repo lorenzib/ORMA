@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-besano-monte-pravello",
+  "distanceKm": 12.9,
+  "ascentM": 751,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 347
+    },
+    {
+      "km": 1,
+      "elev": 517
+    },
+    {
+      "km": 2,
+      "elev": 487
+    },
+    {
+      "km": 2.9,
+      "elev": 569
+    },
+    {
+      "km": 3.9,
+      "elev": 647
+    },
+    {
+      "km": 4.9,
+      "elev": 749
+    },
+    {
+      "km": 5.9,
+      "elev": 874
+    },
+    {
+      "km": 6.4,
+      "elev": 930
+    },
+    {
+      "km": 6.7,
+      "elev": 893
+    },
+    {
+      "km": 7.7,
+      "elev": 808
+    },
+    {
+      "km": 8.7,
+      "elev": 670
+    },
+    {
+      "km": 9.7,
+      "elev": 566
+    },
+    {
+      "km": 10.6,
+      "elev": 522
+    },
+    {
+      "km": 11.6,
+      "elev": 477
+    },
+    {
+      "km": 12.6,
+      "elev": 393
+    },
+    {
+      "km": 12.9,
+      "elev": 347
+    }
+  ]
+}

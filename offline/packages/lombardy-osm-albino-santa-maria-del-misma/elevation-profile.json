@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-albino-santa-maria-del-misma",
+  "distanceKm": 8.9,
+  "ascentM": 761,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 335
+    },
+    {
+      "km": 0.7,
+      "elev": 427
+    },
+    {
+      "km": 1.4,
+      "elev": 561
+    },
+    {
+      "km": 2,
+      "elev": 651
+    },
+    {
+      "km": 2.7,
+      "elev": 764
+    },
+    {
+      "km": 3.4,
+      "elev": 910
+    },
+    {
+      "km": 3.6,
+      "elev": 960
+    },
+    {
+      "km": 4.1,
+      "elev": 905
+    },
+    {
+      "km": 4.6,
+      "elev": 849
+    },
+    {
+      "km": 5.3,
+      "elev": 949
+    },
+    {
+      "km": 6,
+      "elev": 824
+    },
+    {
+      "km": 6.6,
+      "elev": 708
+    },
+    {
+      "km": 7.3,
+      "elev": 570
+    },
+    {
+      "km": 8,
+      "elev": 472
+    },
+    {
+      "km": 8.7,
+      "elev": 373
+    },
+    {
+      "km": 8.9,
+      "elev": 335
+    }
+  ]
+}

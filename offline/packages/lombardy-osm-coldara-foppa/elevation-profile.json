@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-coldara-foppa",
+  "distanceKm": 10.7,
+  "ascentM": 635,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 918
+    },
+    {
+      "km": 0.4,
+      "elev": 942
+    },
+    {
+      "km": 0.8,
+      "elev": 901
+    },
+    {
+      "km": 1.6,
+      "elev": 884
+    },
+    {
+      "km": 2.3,
+      "elev": 757
+    },
+    {
+      "km": 3.1,
+      "elev": 617
+    },
+    {
+      "km": 3.9,
+      "elev": 559
+    },
+    {
+      "km": 4.1,
+      "elev": 556
+    },
+    {
+      "km": 4.8,
+      "elev": 639
+    },
+    {
+      "km": 5.6,
+      "elev": 693
+    },
+    {
+      "km": 6.4,
+      "elev": 612
+    },
+    {
+      "km": 7.2,
+      "elev": 582
+    },
+    {
+      "km": 8,
+      "elev": 650
+    },
+    {
+      "km": 8.8,
+      "elev": 827
+    },
+    {
+      "km": 9.6,
+      "elev": 892
+    },
+    {
+      "km": 10.5,
+      "elev": 938
+    },
+    {
+      "km": 10.7,
+      "elev": 918
+    }
+  ]
+}

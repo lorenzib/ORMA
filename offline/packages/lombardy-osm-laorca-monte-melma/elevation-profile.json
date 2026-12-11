@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-laorca-monte-melma",
+  "distanceKm": 3.8,
+  "ascentM": 437,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 441
+    },
+    {
+      "km": 0.3,
+      "elev": 472
+    },
+    {
+      "km": 0.6,
+      "elev": 544
+    },
+    {
+      "km": 0.9,
+      "elev": 650
+    },
+    {
+      "km": 1.2,
+      "elev": 689
+    },
+    {
+      "km": 1.5,
+      "elev": 788
+    },
+    {
+      "km": 1.7,
+      "elev": 856
+    },
+    {
+      "km": 1.9,
+      "elev": 878
+    },
+    {
+      "km": 2,
+      "elev": 865
+    },
+    {
+      "km": 2.3,
+      "elev": 801
+    },
+    {
+      "km": 2.6,
+      "elev": 701
+    },
+    {
+      "km": 2.8,
+      "elev": 668
+    },
+    {
+      "km": 3.1,
+      "elev": 565
+    },
+    {
+      "km": 3.4,
+      "elev": 482
+    },
+    {
+      "km": 3.8,
+      "elev": 440
+    }
+  ]
+}

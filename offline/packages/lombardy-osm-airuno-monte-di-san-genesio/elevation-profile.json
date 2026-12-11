@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-airuno-monte-di-san-genesio",
+  "distanceKm": 9.4,
+  "ascentM": 594,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 251
+    },
+    {
+      "km": 0.7,
+      "elev": 317
+    },
+    {
+      "km": 1.4,
+      "elev": 428
+    },
+    {
+      "km": 2.1,
+      "elev": 500
+    },
+    {
+      "km": 2.9,
+      "elev": 509
+    },
+    {
+      "km": 3.6,
+      "elev": 609
+    },
+    {
+      "km": 4.3,
+      "elev": 800
+    },
+    {
+      "km": 4.6,
+      "elev": 841
+    },
+    {
+      "km": 4.9,
+      "elev": 827
+    },
+    {
+      "km": 5.6,
+      "elev": 642
+    },
+    {
+      "km": 6.3,
+      "elev": 540
+    },
+    {
+      "km": 7,
+      "elev": 505
+    },
+    {
+      "km": 7.7,
+      "elev": 462
+    },
+    {
+      "km": 8.4,
+      "elev": 364
+    },
+    {
+      "km": 9.2,
+      "elev": 267
+    },
+    {
+      "km": 9.4,
+      "elev": 251
+    }
+  ]
+}

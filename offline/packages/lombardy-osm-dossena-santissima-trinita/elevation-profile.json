@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-dossena-santissima-trinita",
+  "distanceKm": 3.2,
+  "ascentM": 74,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1037
+    },
+    {
+      "km": 0.3,
+      "elev": 1047
+    },
+    {
+      "km": 0.5,
+      "elev": 1057
+    },
+    {
+      "km": 0.7,
+      "elev": 1051
+    },
+    {
+      "km": 1,
+      "elev": 1046
+    },
+    {
+      "km": 1.2,
+      "elev": 1019
+    },
+    {
+      "km": 1.5,
+      "elev": 995
+    },
+    {
+      "km": 1.6,
+      "elev": 991
+    },
+    {
+      "km": 1.7,
+      "elev": 993
+    },
+    {
+      "km": 1.9,
+      "elev": 1004
+    },
+    {
+      "km": 2.1,
+      "elev": 1039
+    },
+    {
+      "km": 2.4,
+      "elev": 1052
+    },
+    {
+      "km": 2.6,
+      "elev": 1058
+    },
+    {
+      "km": 2.9,
+      "elev": 1051
+    },
+    {
+      "km": 3.1,
+      "elev": 1037
+    },
+    {
+      "km": 3.2,
+      "elev": 1037
+    }
+  ]
+}

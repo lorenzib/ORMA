@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-costa-imagna-ponte-giurino",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.02,
+    "ascentM": 670,
+    "highestPointM": 1004,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 45.794642,
+    "lng": 9.519525,
+    "label": "Costa Imagna, where path 572 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.3 km of path 572 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Costa Imagna to Ponte Giurino": "Da Costa Imagna al Ponte Giurino",
+    "Costa Imagna, where path 572 starts": "Costa Imagna, dove parte il sentiero 572",
+    "About 1.3 km of path 572 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,3 km del sentiero 572 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

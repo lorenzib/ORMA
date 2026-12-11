@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-costa-imagna-ponte-giurino",
+  "distanceKm": 10,
+  "ascentM": 670,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1004
+    },
+    {
+      "km": 0.8,
+      "elev": 860
+    },
+    {
+      "km": 1.5,
+      "elev": 701
+    },
+    {
+      "km": 2.3,
+      "elev": 554
+    },
+    {
+      "km": 3,
+      "elev": 507
+    },
+    {
+      "km": 3.8,
+      "elev": 479
+    },
+    {
+      "km": 4.6,
+      "elev": 375
+    },
+    {
+      "km": 5.1,
+      "elev": 367
+    },
+    {
+      "km": 5.2,
+      "elev": 373
+    },
+    {
+      "km": 6,
+      "elev": 440
+    },
+    {
+      "km": 6.7,
+      "elev": 505
+    },
+    {
+      "km": 7.5,
+      "elev": 528
+    },
+    {
+      "km": 8.2,
+      "elev": 653
+    },
+    {
+      "km": 9,
+      "elev": 802
+    },
+    {
+      "km": 9.7,
+      "elev": 975
+    },
+    {
+      "km": 10,
+      "elev": 1004
+    }
+  ]
+}

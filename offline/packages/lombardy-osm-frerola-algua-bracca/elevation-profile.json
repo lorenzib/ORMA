@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-frerola-algua-bracca",
+  "distanceKm": 12.2,
+  "ascentM": 772,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 649
+    },
+    {
+      "km": 0.9,
+      "elev": 787
+    },
+    {
+      "km": 1.9,
+      "elev": 962
+    },
+    {
+      "km": 2.8,
+      "elev": 980
+    },
+    {
+      "km": 3.7,
+      "elev": 936
+    },
+    {
+      "km": 4.6,
+      "elev": 978
+    },
+    {
+      "km": 5.6,
+      "elev": 898
+    },
+    {
+      "km": 6.3,
+      "elev": 856
+    },
+    {
+      "km": 7.3,
+      "elev": 948
+    },
+    {
+      "km": 8.2,
+      "elev": 947
+    },
+    {
+      "km": 9,
+      "elev": 997
+    },
+    {
+      "km": 9.1,
+      "elev": 992
+    },
+    {
+      "km": 10,
+      "elev": 985
+    },
+    {
+      "km": 11,
+      "elev": 864
+    },
+    {
+      "km": 11.9,
+      "elev": 712
+    },
+    {
+      "km": 12.2,
+      "elev": 649
+    }
+  ]
+}

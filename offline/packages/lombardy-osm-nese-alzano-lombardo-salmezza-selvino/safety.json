@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-nese-alzano-lombardo-salmezza-selvino",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.3,
+    "ascentM": 794,
+    "highestPointM": 1005,
+    "expectedDuration": "5 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 45.740377,
+    "lng": 9.720675,
+    "label": "Nese (Alzano Lombardo), where path 534 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Nese (Alzano Lombardo) to Salmezza (Selvino)": "Da Nese (Alzano Lombardo) a Salmezza (Selvino)",
+    "Nese (Alzano Lombardo), where path 534 starts": "Nese (Alzano Lombardo), dove parte il sentiero 534",
+    "About 3.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 3,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

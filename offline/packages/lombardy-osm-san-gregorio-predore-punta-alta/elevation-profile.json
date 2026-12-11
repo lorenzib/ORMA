@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-san-gregorio-predore-punta-alta",
+  "distanceKm": 3.9,
+  "ascentM": 600,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 340
+    },
+    {
+      "km": 0.3,
+      "elev": 428
+    },
+    {
+      "km": 0.6,
+      "elev": 529
+    },
+    {
+      "km": 0.9,
+      "elev": 624
+    },
+    {
+      "km": 1.2,
+      "elev": 647
+    },
+    {
+      "km": 1.5,
+      "elev": 754
+    },
+    {
+      "km": 1.8,
+      "elev": 894
+    },
+    {
+      "km": 2,
+      "elev": 918
+    },
+    {
+      "km": 2.3,
+      "elev": 798
+    },
+    {
+      "km": 2.6,
+      "elev": 669
+    },
+    {
+      "km": 2.9,
+      "elev": 623
+    },
+    {
+      "km": 3.2,
+      "elev": 561
+    },
+    {
+      "km": 3.5,
+      "elev": 467
+    },
+    {
+      "km": 3.9,
+      "elev": 334
+    }
+  ]
+}

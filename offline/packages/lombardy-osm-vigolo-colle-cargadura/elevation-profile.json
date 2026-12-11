@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-vigolo-colle-cargadura",
+  "distanceKm": 9.4,
+  "ascentM": 546,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 638
+    },
+    {
+      "km": 0.7,
+      "elev": 716
+    },
+    {
+      "km": 1.4,
+      "elev": 853
+    },
+    {
+      "km": 2.2,
+      "elev": 901
+    },
+    {
+      "km": 2.9,
+      "elev": 877
+    },
+    {
+      "km": 3.6,
+      "elev": 940
+    },
+    {
+      "km": 4.3,
+      "elev": 959
+    },
+    {
+      "km": 4.8,
+      "elev": 1011
+    },
+    {
+      "km": 4.9,
+      "elev": 1004
+    },
+    {
+      "km": 5.7,
+      "elev": 930
+    },
+    {
+      "km": 6.4,
+      "elev": 896
+    },
+    {
+      "km": 7.1,
+      "elev": 876
+    },
+    {
+      "km": 7.8,
+      "elev": 883
+    },
+    {
+      "km": 8.5,
+      "elev": 762
+    },
+    {
+      "km": 9.2,
+      "elev": 665
+    },
+    {
+      "km": 9.4,
+      "elev": 638
+    }
+  ]
+}

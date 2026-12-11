@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-san-bartolomeo-santuario-di-salzana",
+  "distanceKm": 2.8,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 877
+    },
+    {
+      "km": 0.2,
+      "elev": 879
+    },
+    {
+      "km": 0.3,
+      "elev": 890
+    },
+    {
+      "km": 0.4,
+      "elev": 864
+    },
+    {
+      "km": 0.6,
+      "elev": 863
+    },
+    {
+      "km": 0.9,
+      "elev": 853
+    },
+    {
+      "km": 1.1,
+      "elev": 862
+    },
+    {
+      "km": 1.3,
+      "elev": 873
+    },
+    {
+      "km": 1.5,
+      "elev": 871
+    },
+    {
+      "km": 1.7,
+      "elev": 857
+    },
+    {
+      "km": 1.9,
+      "elev": 864
+    },
+    {
+      "km": 2,
+      "elev": 846
+    },
+    {
+      "km": 2.1,
+      "elev": 861
+    },
+    {
+      "km": 2.3,
+      "elev": 880
+    },
+    {
+      "km": 2.5,
+      "elev": 886
+    },
+    {
+      "km": 2.7,
+      "elev": 872
+    },
+    {
+      "km": 2.8,
+      "elev": 877
+    }
+  ]
+}

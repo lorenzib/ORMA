@@ -1,0 +1,16 @@
+// lombardy-osm-lorentino-calolziocorte-passo-della-pertulena in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 812 from Lorentino (Calolziocorte) up through the woods and open slopes of the Bergamo pre-Alps to Passo della Pertulena, and back the same way": "il sentiero 812 da Lorentino (Calolziocorte) sale tra i boschi e i pendii aperti delle Prealpi bergamasche al Passo della Pertulena, e ritorno per la stessa via",
+  "Path 812 from Lorentino (Calolziocorte) to Passo della Pertulena, through the woods and open slopes of the Bergamo pre-Alps: 8.3 km there and back with 652 m of climb, about 4 h 30.": "Il sentiero 812 da Lorentino (Calolziocorte) al Passo della Pertulena, tra i boschi e i pendii aperti delle Prealpi bergamasche: 8,3 km andata e ritorno con 652 m di dislivello, circa 4 h 30.",
+  "Start at Lorentino (Calolziocorte): 4.2 km and about 650 m up to Passo della Pertulena, then the same way back, about 4 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.": "Parti da Lorentino (Calolziocorte): 4,2 km e circa 650 m di salita fino al Passo della Pertulena, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurate da ORMA. Di solito percorribile anche d’inverno, salvo dopo una nevicata; d’estate parti presto.",
+  "About 2.1 km of path 812 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,1 km del sentiero 812 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
+  "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
+  "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
+  "Lorentino (Calolziocorte), where path 812 starts": "Lorentino (Calolziocorte), dove parte il sentiero 812",
+  "Route map of Lorentino (Calolziocorte) to Passo della Pertulena: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lorentino (Calolziocorte) al Passo della Pertulena: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Start at Lorentino (Calolziocorte). Path 812 starts here: follow its red and white waymarks.": "Parti da Lorentino (Calolziocorte). Il sentiero 812 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 812 to Passo della Pertulena. Come back the same way.": "Segui i segnavia del sentiero 812 fino al Passo della Pertulena. Torna per la stessa via.",
+  "Path 812 waymarks from Lorentino (Calolziocorte); Passo della Pertulena; back the same way.": "Segnavia del sentiero 812 da Lorentino (Calolziocorte); Passo della Pertulena; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
