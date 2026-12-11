@@ -6943,6 +6943,642 @@
         "highPoint": 213
       }
     },
+    "lombardy-osm-airuno-monte-di-san-genesio": {
+      "highPoint": 841,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 841
+      }
+    },
+    "lombardy-osm-albino-santa-maria-del-misma": {
+      "highPoint": 960,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 960
+      }
+    },
+    "lombardy-osm-algua-pradai": {
+      "highPoint": 954,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 954
+      }
+    },
+    "lombardy-osm-ama-aviatico-albino": {
+      "highPoint": 1022,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1022
+      }
+    },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "highPoint": 905,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 905
+      }
+    },
+    "lombardy-osm-ballabio-monte-melma": {
+      "highPoint": 840,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 840
+      }
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "highPoint": 1014,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1014
+      }
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "highPoint": 786,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 786
+      }
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "highPoint": 930,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 930
+      }
+    },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
+      }
+    },
+    "lombardy-osm-brembilla-forcella-di-berbenno": {
+      "highPoint": 765,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 765
+      }
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "highPoint": 1014,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1014
+      }
+    },
+    "lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno": {
+      "highPoint": 772,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 772
+      }
+    },
+    "lombardy-osm-campsirago-eremo-di-san-genesio": {
+      "highPoint": 838,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 838
+      }
+    },
+    "lombardy-osm-carenno-torre-de-busi": {
+      "highPoint": 797,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 797
+      }
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "highPoint": 1038,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1038
+      }
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "highPoint": 758,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 758
+      }
+    },
+    "lombardy-osm-catremerio-brembilla": {
+      "highPoint": 1007,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1007
+      }
+    },
+    "lombardy-osm-coldara-foppa": {
+      "highPoint": 942,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 942
+      }
+    },
+    "lombardy-osm-comenduno-ganda-loop": {
+      "highPoint": 965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 965
+      }
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "highPoint": 837,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 837
+      }
+    },
+    "lombardy-osm-costa-imagna-ponte-giurino": {
+      "highPoint": 1004,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1004
+      }
+    },
+    "lombardy-osm-cusato-passo-della-croce-di-zone": {
+      "highPoint": 997,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 997
+      }
+    },
+    "lombardy-osm-dossena-santissima-trinita": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
+      }
+    },
+    "lombardy-osm-frerola-algua-bracca": {
+      "highPoint": 997,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 997
+      }
+    },
+    "lombardy-osm-gronfaleggio-col-pedrino": {
+      "highPoint": 811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 811
+      }
+    },
+    "lombardy-osm-i-ciar-bossico": {
+      "highPoint": 1042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1042
+      }
+    },
+    "lombardy-osm-laorca-monte-melma": {
+      "highPoint": 878,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 878
+      }
+    },
+    "lombardy-osm-lorentino-calolziocorte-passo-della-pertulena": {
+      "highPoint": 1032,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1032
+      }
+    },
+    "lombardy-osm-luzzana-loop": {
+      "highPoint": 790,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 790
+      }
+    },
+    "lombardy-osm-marconaga-monte-di-san-genesio": {
+      "highPoint": 843,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 843
+      }
+    },
+    "lombardy-osm-medega-capizzone-passo-del-canto": {
+      "highPoint": 843,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 843
+      }
+    },
+    "lombardy-osm-monte-di-nese-olera-alzano-lombardo": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
+      }
+    },
+    "lombardy-osm-nese-alzano-lombardo-salmezza-selvino": {
+      "highPoint": 1005,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1005
+      }
+    },
+    "lombardy-osm-olda-peghera": {
+      "highPoint": 798,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 798
+      }
+    },
+    "lombardy-osm-pilzone-punta-dell-orto": {
+      "highPoint": 964,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 964
+      }
+    },
+    "lombardy-osm-poscante-forcella-di-monte-di-nese": {
+      "highPoint": 873,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 873
+      }
+    },
+    "lombardy-osm-predore-colle-di-oregia": {
+      "highPoint": 909,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 909
+      }
+    },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "highPoint": 821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 821
+      }
+    },
+    "lombardy-osm-san-bartolomeo-santuario-di-salzana": {
+      "highPoint": 890,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 890
+      }
+    },
+    "lombardy-osm-san-gregorio-predore-punta-alta": {
+      "highPoint": 918,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 918
+      }
+    },
+    "lombardy-osm-sant-antonio-di-grone-col-croce": {
+      "highPoint": 926,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 926
+      }
+    },
+    "lombardy-osm-selvino-masu-albino": {
+      "highPoint": 1023,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1023
+      }
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "highPoint": 999,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 999
+      }
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "highPoint": 1046,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1046
+      }
+    },
+    "lombardy-osm-tavernola-bergamasca-punta-alta": {
+      "highPoint": 913,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 913
+      }
+    },
+    "lombardy-osm-torre-de-busi-sopracornola": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
+    "lombardy-osm-tremonte-monte-di-san-genesio": {
+      "highPoint": 845,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 845
+      }
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "highPoint": 749,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 749
+      }
+    },
+    "lombardy-osm-trevasco-nembro-monte-cereto": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
+      }
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "highPoint": 884,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 884
+      }
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "highPoint": 1011,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1011
+      }
+    },
+    "lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato": {
+      "highPoint": 982,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 982
+      }
+    },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
       "highPoint": 2042,
       "snow": {

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-olda-peghera",
+  "distanceKm": 5,
+  "ascentM": 352,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 773
+    },
+    {
+      "km": 0.4,
+      "elev": 715
+    },
+    {
+      "km": 0.8,
+      "elev": 643
+    },
+    {
+      "km": 1.2,
+      "elev": 612
+    },
+    {
+      "km": 1.4,
+      "elev": 599
+    },
+    {
+      "km": 1.5,
+      "elev": 604
+    },
+    {
+      "km": 1.9,
+      "elev": 691
+    },
+    {
+      "km": 2.3,
+      "elev": 764
+    },
+    {
+      "km": 2.5,
+      "elev": 798
+    },
+    {
+      "km": 2.6,
+      "elev": 774
+    },
+    {
+      "km": 3,
+      "elev": 705
+    },
+    {
+      "km": 3.4,
+      "elev": 624
+    },
+    {
+      "km": 3.8,
+      "elev": 602
+    },
+    {
+      "km": 4.1,
+      "elev": 647
+    },
+    {
+      "km": 4.5,
+      "elev": 691
+    },
+    {
+      "km": 4.9,
+      "elev": 749
+    },
+    {
+      "km": 5,
+      "elev": 773
+    }
+  ]
+}

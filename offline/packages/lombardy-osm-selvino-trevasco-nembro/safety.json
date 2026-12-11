@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-selvino-trevasco-nembro",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.67,
+    "ascentM": 809,
+    "highestPointM": 999,
+    "expectedDuration": "5 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 45.782426,
+    "lng": 9.757021,
+    "label": "Selvino, where path 536 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.8 km of path 536 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Selvino to Trevasco (Nembro)": "Da Selvino a Trevasco (Nembro)",
+    "Selvino, where path 536 starts": "Selvino, dove parte il sentiero 536",
+    "About 2.8 km of path 536 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,8 km del sentiero 536 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

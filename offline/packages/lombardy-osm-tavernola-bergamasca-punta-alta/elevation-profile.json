@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-tavernola-bergamasca-punta-alta",
+  "distanceKm": 8,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 186
+    },
+    {
+      "km": 0.6,
+      "elev": 289
+    },
+    {
+      "km": 1.2,
+      "elev": 377
+    },
+    {
+      "km": 1.8,
+      "elev": 501
+    },
+    {
+      "km": 2.4,
+      "elev": 623
+    },
+    {
+      "km": 3.1,
+      "elev": 734
+    },
+    {
+      "km": 3.7,
+      "elev": 862
+    },
+    {
+      "km": 4.1,
+      "elev": 913
+    },
+    {
+      "km": 4.3,
+      "elev": 862
+    },
+    {
+      "km": 4.9,
+      "elev": 743
+    },
+    {
+      "km": 5.5,
+      "elev": 635
+    },
+    {
+      "km": 6.1,
+      "elev": 520
+    },
+    {
+      "km": 6.7,
+      "elev": 387
+    },
+    {
+      "km": 7.3,
+      "elev": 299
+    },
+    {
+      "km": 7.9,
+      "elev": 194
+    },
+    {
+      "km": 8,
+      "elev": 186
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-pilzone-punta-dell-orto",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.11,
+    "ascentM": 757,
+    "highestPointM": 964,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 45.67357,
+    "lng": 10.0805,
+    "label": "Pilzone, where path 242 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km of path 242 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pilzone to Punta dell’Orto": "Da Pilzone alla Punta dell’Orto",
+    "Pilzone, where path 242 starts": "Pilzone, dove parte il sentiero 242",
+    "About 0.6 km of path 242 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,6 km del sentiero 242 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-campsirago-eremo-di-san-genesio",
+  "distanceKm": 3.3,
+  "ascentM": 153,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 684
+    },
+    {
+      "km": 0.3,
+      "elev": 685
+    },
+    {
+      "km": 0.5,
+      "elev": 709
+    },
+    {
+      "km": 0.7,
+      "elev": 737
+    },
+    {
+      "km": 1,
+      "elev": 785
+    },
+    {
+      "km": 1.2,
+      "elev": 805
+    },
+    {
+      "km": 1.5,
+      "elev": 837
+    },
+    {
+      "km": 1.6,
+      "elev": 838
+    },
+    {
+      "km": 1.7,
+      "elev": 835
+    },
+    {
+      "km": 1.9,
+      "elev": 817
+    },
+    {
+      "km": 2.2,
+      "elev": 799
+    },
+    {
+      "km": 2.4,
+      "elev": 745
+    },
+    {
+      "km": 2.7,
+      "elev": 710
+    },
+    {
+      "km": 2.9,
+      "elev": 687
+    },
+    {
+      "km": 3.2,
+      "elev": 692
+    },
+    {
+      "km": 3.3,
+      "elev": 684
+    }
+  ]
+}

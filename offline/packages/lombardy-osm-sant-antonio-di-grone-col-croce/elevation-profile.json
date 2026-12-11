@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-sant-antonio-di-grone-col-croce",
+  "distanceKm": 8.1,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 781
+    },
+    {
+      "km": 0.6,
+      "elev": 878
+    },
+    {
+      "km": 1.2,
+      "elev": 920
+    },
+    {
+      "km": 1.9,
+      "elev": 903
+    },
+    {
+      "km": 2.5,
+      "elev": 873
+    },
+    {
+      "km": 3.1,
+      "elev": 803
+    },
+    {
+      "km": 3.7,
+      "elev": 725
+    },
+    {
+      "km": 4,
+      "elev": 666
+    },
+    {
+      "km": 4.2,
+      "elev": 704
+    },
+    {
+      "km": 4.8,
+      "elev": 791
+    },
+    {
+      "km": 5.4,
+      "elev": 858
+    },
+    {
+      "km": 6,
+      "elev": 901
+    },
+    {
+      "km": 6.5,
+      "elev": 926
+    },
+    {
+      "km": 6.6,
+      "elev": 917
+    },
+    {
+      "km": 7.2,
+      "elev": 892
+    },
+    {
+      "km": 7.9,
+      "elev": 799
+    },
+    {
+      "km": 8.1,
+      "elev": 781
+    }
+  ]
+}

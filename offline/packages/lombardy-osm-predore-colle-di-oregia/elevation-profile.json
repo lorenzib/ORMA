@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-predore-colle-di-oregia",
+  "distanceKm": 8.8,
+  "ascentM": 657,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 274
+    },
+    {
+      "km": 0.7,
+      "elev": 460
+    },
+    {
+      "km": 1.4,
+      "elev": 536
+    },
+    {
+      "km": 2,
+      "elev": 601
+    },
+    {
+      "km": 2.7,
+      "elev": 745
+    },
+    {
+      "km": 3.3,
+      "elev": 851
+    },
+    {
+      "km": 3.7,
+      "elev": 909
+    },
+    {
+      "km": 4,
+      "elev": 895
+    },
+    {
+      "km": 4.6,
+      "elev": 890
+    },
+    {
+      "km": 5.3,
+      "elev": 884
+    },
+    {
+      "km": 5.9,
+      "elev": 767
+    },
+    {
+      "km": 6.5,
+      "elev": 639
+    },
+    {
+      "km": 7.2,
+      "elev": 547
+    },
+    {
+      "km": 7.9,
+      "elev": 477
+    },
+    {
+      "km": 8.5,
+      "elev": 340
+    },
+    {
+      "km": 8.8,
+      "elev": 274
+    }
+  ]
+}

@@ -7453,6 +7453,801 @@
       }
     },
     {
+      "id": "lombardy-osm-airuno-monte-di-san-genesio",
+      "approvedReviewId": "orma-route-map-lombardy-osm-airuno-monte-di-san-genesio",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-airuno-monte-di-san-genesio-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-airuno-monte-di-san-genesio-route-map.jpg",
+        "imageAlt": "Route map of Airuno to Monte di San Genesio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-albino-santa-maria-del-misma",
+      "approvedReviewId": "orma-route-map-lombardy-osm-albino-santa-maria-del-misma",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-albino-santa-maria-del-misma-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-albino-santa-maria-del-misma-route-map.jpg",
+        "imageAlt": "Route map of Albino to Santa Maria del Misma: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-algua-pradai",
+      "approvedReviewId": "orma-route-map-lombardy-osm-algua-pradai",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-algua-pradai-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-algua-pradai-route-map.jpg",
+        "imageAlt": "Route map of Algua to Pradai: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-ama-aviatico-albino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-ama-aviatico-albino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-ama-aviatico-albino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-ama-aviatico-albino-route-map.jpg",
+        "imageAlt": "Route map of Ama (Aviatico) to Albino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-ambria-pizzo-di-spino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-ambria-pizzo-di-spino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-ambria-pizzo-di-spino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-ambria-pizzo-di-spino-route-map.jpg",
+        "imageAlt": "Route map of Ambria to Pizzo di Spino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-ballabio-monte-melma",
+      "approvedReviewId": "orma-route-map-lombardy-osm-ballabio-monte-melma",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-ballabio-monte-melma-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-ballabio-monte-melma-route-map.jpg",
+        "imageAlt": "Route map of Ballabio to Monte Melma: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-bedero-valcuvia-monte-martica",
+      "approvedReviewId": "orma-route-map-lombardy-osm-bedero-valcuvia-monte-martica",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-bedero-valcuvia-monte-martica-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-bedero-valcuvia-monte-martica-route-map.jpg",
+        "imageAlt": "Route map of Bedero Valcuvia to Monte Martica: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-bedero-valcuvia-monte-scerre",
+      "approvedReviewId": "orma-route-map-lombardy-osm-bedero-valcuvia-monte-scerre",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-bedero-valcuvia-monte-scerre-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-bedero-valcuvia-monte-scerre-route-map.jpg",
+        "imageAlt": "Route map of Bedero Valcuvia to Monte Scerre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-besano-monte-pravello",
+      "approvedReviewId": "orma-route-map-lombardy-osm-besano-monte-pravello",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-besano-monte-pravello-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-besano-monte-pravello-route-map.jpg",
+        "imageAlt": "Route map of Besano to Monte Pravello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-bregazzana-monte-martica",
+      "approvedReviewId": "orma-route-map-lombardy-osm-bregazzana-monte-martica",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-bregazzana-monte-martica-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-bregazzana-monte-martica-route-map.jpg",
+        "imageAlt": "Route map of Bregazzana to Monte Martica: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-brembilla-forcella-di-berbenno",
+      "approvedReviewId": "orma-route-map-lombardy-osm-brembilla-forcella-di-berbenno",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-brembilla-forcella-di-berbenno-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-brembilla-forcella-di-berbenno-route-map.jpg",
+        "imageAlt": "Route map of Brembilla to Forcella di Berbenno: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-brinzio-monte-martica",
+      "approvedReviewId": "orma-route-map-lombardy-osm-brinzio-monte-martica",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-brinzio-monte-martica-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-brinzio-monte-martica-route-map.jpg",
+        "imageAlt": "Route map of Brinzio to Monte Martica: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno",
+      "approvedReviewId": "orma-route-map-lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno-route-map.jpg",
+        "imageAlt": "Route map of Cadelfoglia to Madonna dell’Assunta (Berbenno): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-campsirago-eremo-di-san-genesio",
+      "approvedReviewId": "orma-route-map-lombardy-osm-campsirago-eremo-di-san-genesio",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-campsirago-eremo-di-san-genesio-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-campsirago-eremo-di-san-genesio-route-map.jpg",
+        "imageAlt": "Route map of Campsirago to Eremo di San Genesio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-carenno-torre-de-busi",
+      "approvedReviewId": "orma-route-map-lombardy-osm-carenno-torre-de-busi",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-carenno-torre-de-busi-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-carenno-torre-de-busi-route-map.jpg",
+        "imageAlt": "Route map of Carenno to Torre de’ Busi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-casere-piana-sasso-del-ferro",
+      "approvedReviewId": "orma-route-map-lombardy-osm-casere-piana-sasso-del-ferro",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-casere-piana-sasso-del-ferro-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-casere-piana-sasso-del-ferro-route-map.jpg",
+        "imageAlt": "Route map of Casere to Piana-Sasso del Ferro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-catene-sorisole-forcella-del-sorriso",
+      "approvedReviewId": "orma-route-map-lombardy-osm-catene-sorisole-forcella-del-sorriso",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-catene-sorisole-forcella-del-sorriso-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-catene-sorisole-forcella-del-sorriso-route-map.jpg",
+        "imageAlt": "Route map of Catene (Sorisole) to Forcella del Sorriso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-catremerio-brembilla",
+      "approvedReviewId": "orma-route-map-lombardy-osm-catremerio-brembilla",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-catremerio-brembilla-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-catremerio-brembilla-route-map.jpg",
+        "imageAlt": "Route map of Catremerio to Brembilla: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-coldara-foppa",
+      "approvedReviewId": "orma-route-map-lombardy-osm-coldara-foppa",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-coldara-foppa-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-coldara-foppa-route-map.jpg",
+        "imageAlt": "Route map of Coldara to Foppa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-comenduno-ganda-loop",
+      "approvedReviewId": "orma-route-map-lombardy-osm-comenduno-ganda-loop",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-comenduno-ganda-loop-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-comenduno-ganda-loop-route-map.jpg",
+        "imageAlt": "Route map of Comenduno and Ganda loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-corna-imagna-loop",
+      "approvedReviewId": "orma-route-map-lombardy-osm-corna-imagna-loop",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-corna-imagna-loop-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-corna-imagna-loop-route-map.jpg",
+        "imageAlt": "Route map of Corna Imagna loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-costa-imagna-ponte-giurino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-costa-imagna-ponte-giurino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-costa-imagna-ponte-giurino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-costa-imagna-ponte-giurino-route-map.jpg",
+        "imageAlt": "Route map of Costa Imagna to Ponte Giurino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-cusato-passo-della-croce-di-zone",
+      "approvedReviewId": "orma-route-map-lombardy-osm-cusato-passo-della-croce-di-zone",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-cusato-passo-della-croce-di-zone-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-cusato-passo-della-croce-di-zone-route-map.jpg",
+        "imageAlt": "Route map of Cusato to Passo della Croce di Zone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-dossena-santissima-trinita",
+      "approvedReviewId": "orma-route-map-lombardy-osm-dossena-santissima-trinita",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-dossena-santissima-trinita-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-dossena-santissima-trinita-route-map.jpg",
+        "imageAlt": "Route map of Dossena to Santissima Trinità: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-frerola-algua-bracca",
+      "approvedReviewId": "orma-route-map-lombardy-osm-frerola-algua-bracca",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-frerola-algua-bracca-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-frerola-algua-bracca-route-map.jpg",
+        "imageAlt": "Route map of Frerola (Algua) to Bracca: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-gronfaleggio-col-pedrino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-gronfaleggio-col-pedrino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-gronfaleggio-col-pedrino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-gronfaleggio-col-pedrino-route-map.jpg",
+        "imageAlt": "Route map of Gronfaleggio to Col Pedrino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-i-ciar-bossico",
+      "approvedReviewId": "orma-route-map-lombardy-osm-i-ciar-bossico",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-i-ciar-bossico-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-i-ciar-bossico-route-map.jpg",
+        "imageAlt": "Route map of I Ciar to Bossico: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-laorca-monte-melma",
+      "approvedReviewId": "orma-route-map-lombardy-osm-laorca-monte-melma",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-laorca-monte-melma-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-laorca-monte-melma-route-map.jpg",
+        "imageAlt": "Route map of Laorca to Monte Melma: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-lorentino-calolziocorte-passo-della-pertulena",
+      "approvedReviewId": "orma-route-map-lombardy-osm-lorentino-calolziocorte-passo-della-pertulena",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-lorentino-calolziocorte-passo-della-pertulena-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-lorentino-calolziocorte-passo-della-pertulena-route-map.jpg",
+        "imageAlt": "Route map of Lorentino (Calolziocorte) to Passo della Pertulena: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-luzzana-loop",
+      "approvedReviewId": "orma-route-map-lombardy-osm-luzzana-loop",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-luzzana-loop-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-luzzana-loop-route-map.jpg",
+        "imageAlt": "Route map of Luzzana loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-marconaga-monte-di-san-genesio",
+      "approvedReviewId": "orma-route-map-lombardy-osm-marconaga-monte-di-san-genesio",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-marconaga-monte-di-san-genesio-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-marconaga-monte-di-san-genesio-route-map.jpg",
+        "imageAlt": "Route map of Marconaga to Monte di San Genesio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-medega-capizzone-passo-del-canto",
+      "approvedReviewId": "orma-route-map-lombardy-osm-medega-capizzone-passo-del-canto",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-medega-capizzone-passo-del-canto-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-medega-capizzone-passo-del-canto-route-map.jpg",
+        "imageAlt": "Route map of Medega (Capizzone) to Passo del Canto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-monte-di-nese-olera-alzano-lombardo",
+      "approvedReviewId": "orma-route-map-lombardy-osm-monte-di-nese-olera-alzano-lombardo",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-monte-di-nese-olera-alzano-lombardo-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-monte-di-nese-olera-alzano-lombardo-route-map.jpg",
+        "imageAlt": "Route map of Monte di Nese to Olera (Alzano Lombardo): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-nese-alzano-lombardo-salmezza-selvino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-nese-alzano-lombardo-salmezza-selvino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-nese-alzano-lombardo-salmezza-selvino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-nese-alzano-lombardo-salmezza-selvino-route-map.jpg",
+        "imageAlt": "Route map of Nese (Alzano Lombardo) to Salmezza (Selvino): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-olda-peghera",
+      "approvedReviewId": "orma-route-map-lombardy-osm-olda-peghera",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-olda-peghera-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-olda-peghera-route-map.jpg",
+        "imageAlt": "Route map of Olda to Peghera: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-pilzone-punta-dell-orto",
+      "approvedReviewId": "orma-route-map-lombardy-osm-pilzone-punta-dell-orto",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-pilzone-punta-dell-orto-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-pilzone-punta-dell-orto-route-map.jpg",
+        "imageAlt": "Route map of Pilzone to Punta dell’Orto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-poscante-forcella-di-monte-di-nese",
+      "approvedReviewId": "orma-route-map-lombardy-osm-poscante-forcella-di-monte-di-nese",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-poscante-forcella-di-monte-di-nese-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-poscante-forcella-di-monte-di-nese-route-map.jpg",
+        "imageAlt": "Route map of Poscante to Forcella di Monte di Nese: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-predore-colle-di-oregia",
+      "approvedReviewId": "orma-route-map-lombardy-osm-predore-colle-di-oregia",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-predore-colle-di-oregia-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-predore-colle-di-oregia-route-map.jpg",
+        "imageAlt": "Route map of Predore to Colle di Oregia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-rasa-di-varese-santa-maria-del-monte",
+      "approvedReviewId": "orma-route-map-lombardy-osm-rasa-di-varese-santa-maria-del-monte",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-rasa-di-varese-santa-maria-del-monte-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-rasa-di-varese-santa-maria-del-monte-route-map.jpg",
+        "imageAlt": "Route map of Rasa di Varese to Santa Maria del Monte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-san-bartolomeo-santuario-di-salzana",
+      "approvedReviewId": "orma-route-map-lombardy-osm-san-bartolomeo-santuario-di-salzana",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-san-bartolomeo-santuario-di-salzana-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-san-bartolomeo-santuario-di-salzana-route-map.jpg",
+        "imageAlt": "Route map of San Bartolomeo to Santuario di Salzana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-san-gregorio-predore-punta-alta",
+      "approvedReviewId": "orma-route-map-lombardy-osm-san-gregorio-predore-punta-alta",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-san-gregorio-predore-punta-alta-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-san-gregorio-predore-punta-alta-route-map.jpg",
+        "imageAlt": "Route map of San Gregorio (Predore) to Punta Alta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-sant-antonio-di-grone-col-croce",
+      "approvedReviewId": "orma-route-map-lombardy-osm-sant-antonio-di-grone-col-croce",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-sant-antonio-di-grone-col-croce-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-sant-antonio-di-grone-col-croce-route-map.jpg",
+        "imageAlt": "Route map of Sant’Antonio di Grone to Col Croce: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-selvino-masu-albino",
+      "approvedReviewId": "orma-route-map-lombardy-osm-selvino-masu-albino",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-selvino-masu-albino-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-selvino-masu-albino-route-map.jpg",
+        "imageAlt": "Route map of Selvino (Masu) to Albino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-selvino-trevasco-nembro",
+      "approvedReviewId": "orma-route-map-lombardy-osm-selvino-trevasco-nembro",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-selvino-trevasco-nembro-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-selvino-trevasco-nembro-route-map.jpg",
+        "imageAlt": "Route map of Selvino to Trevasco (Nembro): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-sottochiesa-fraggio",
+      "approvedReviewId": "orma-route-map-lombardy-osm-sottochiesa-fraggio",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-sottochiesa-fraggio-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-sottochiesa-fraggio-route-map.jpg",
+        "imageAlt": "Route map of Sottochiesa to Fraggio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-tavernola-bergamasca-punta-alta",
+      "approvedReviewId": "orma-route-map-lombardy-osm-tavernola-bergamasca-punta-alta",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-tavernola-bergamasca-punta-alta-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-tavernola-bergamasca-punta-alta-route-map.jpg",
+        "imageAlt": "Route map of Tavernola Bergamasca to Punta Alta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-torre-de-busi-sopracornola",
+      "approvedReviewId": "orma-route-map-lombardy-osm-torre-de-busi-sopracornola",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-torre-de-busi-sopracornola-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-torre-de-busi-sopracornola-route-map.jpg",
+        "imageAlt": "Route map of Torre de’ Busi to Sopracornola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-tremonte-monte-di-san-genesio",
+      "approvedReviewId": "orma-route-map-lombardy-osm-tremonte-monte-di-san-genesio",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-tremonte-monte-di-san-genesio-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-tremonte-monte-di-san-genesio-route-map.jpg",
+        "imageAlt": "Route map of Tremonte to Monte di San Genesio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-trescore-balneario-pizzo-casgnola",
+      "approvedReviewId": "orma-route-map-lombardy-osm-trescore-balneario-pizzo-casgnola",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-trescore-balneario-pizzo-casgnola-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-trescore-balneario-pizzo-casgnola-route-map.jpg",
+        "imageAlt": "Route map of Trescore Balneario to Pizzo Casgnola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-trevasco-nembro-monte-cereto",
+      "approvedReviewId": "orma-route-map-lombardy-osm-trevasco-nembro-monte-cereto",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-trevasco-nembro-monte-cereto-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-trevasco-nembro-monte-cereto-route-map.jpg",
+        "imageAlt": "Route map of Trevasco (Nembro) to Monte Cereto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-vall-alta-albino-loop",
+      "approvedReviewId": "orma-route-map-lombardy-osm-vall-alta-albino-loop",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-vall-alta-albino-loop-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-vall-alta-albino-loop-route-map.jpg",
+        "imageAlt": "Route map of Vall’Alta (Albino) loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-vigolo-colle-cargadura",
+      "approvedReviewId": "orma-route-map-lombardy-osm-vigolo-colle-cargadura",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-vigolo-colle-cargadura-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-vigolo-colle-cargadura-route-map.jpg",
+        "imageAlt": "Route map of Vigolo to Colle Cargadura: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato",
+      "approvedReviewId": "orma-route-map-lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato-route-map.jpg",
+        "heroImage": "images/trails/lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato-route-map.jpg",
+        "imageAlt": "Route map of Zogno (via Sottocorna) to Sant’Antonio Abbandonato: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "lona-lases-sat-e470-ponte-dei-vasoni",
       "approvedReviewId": "orma-route-map-lona-lases-sat-e470-ponte-dei-vasoni",
       "approvedAt": "2026-12-10T21:00:00.000Z",

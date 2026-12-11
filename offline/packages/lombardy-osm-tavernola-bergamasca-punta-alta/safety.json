@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-tavernola-bergamasca-punta-alta",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.01,
+    "ascentM": 714,
+    "highestPointM": 913,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 45.710728,
+    "lng": 10.047822,
+    "label": "Tavernola Bergamasca, where path 730 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tavernola Bergamasca to Punta Alta": "Da Tavernola Bergamasca alla Punta Alta",
+    "Tavernola Bergamasca, where path 730 starts": "Tavernola Bergamasca, dove parte il sentiero 730",
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -2500,6 +2500,288 @@
       ],
       "highPoint": 1585
     },
+    "lombardy-osm-albino-santa-maria-del-misma": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 960
+    },
+    "lombardy-osm-algua-pradai": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 954
+    },
+    "lombardy-osm-ama-aviatico-albino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1022
+    },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 905
+    },
+    "lombardy-osm-ballabio-monte-melma": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 840
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1014
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 786
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 930
+    },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1018
+    },
+    "lombardy-osm-brembilla-forcella-di-berbenno": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 765
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1014
+    },
+    "lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 772
+    },
+    "lombardy-osm-carenno-torre-de-busi": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 797
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1038
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 758
+    },
+    "lombardy-osm-catremerio-brembilla": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1007
+    },
+    "lombardy-osm-coldara-foppa": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 942
+    },
+    "lombardy-osm-comenduno-ganda-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 965
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 837
+    },
+    "lombardy-osm-costa-imagna-ponte-giurino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1004
+    },
+    "lombardy-osm-cusato-passo-della-croce-di-zone": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 997
+    },
+    "lombardy-osm-dossena-santissima-trinita": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1058
+    },
+    "lombardy-osm-frerola-algua-bracca": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 997
+    },
+    "lombardy-osm-gronfaleggio-col-pedrino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 811
+    },
+    "lombardy-osm-i-ciar-bossico": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1042
+    },
+    "lombardy-osm-laorca-monte-melma": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 878
+    },
+    "lombardy-osm-luzzana-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 790
+    },
+    "lombardy-osm-medega-capizzone-passo-del-canto": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 843
+    },
+    "lombardy-osm-monte-di-nese-olera-alzano-lombardo": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 816
+    },
+    "lombardy-osm-nese-alzano-lombardo-salmezza-selvino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1005
+    },
+    "lombardy-osm-olda-peghera": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 798
+    },
+    "lombardy-osm-poscante-forcella-di-monte-di-nese": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 873
+    },
+    "lombardy-osm-predore-colle-di-oregia": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 909
+    },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 821
+    },
+    "lombardy-osm-san-bartolomeo-santuario-di-salzana": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 890
+    },
+    "lombardy-osm-san-gregorio-predore-punta-alta": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 918
+    },
+    "lombardy-osm-sant-antonio-di-grone-col-croce": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 926
+    },
+    "lombardy-osm-selvino-masu-albino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1023
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 999
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1046
+    },
+    "lombardy-osm-tavernola-bergamasca-punta-alta": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 913
+    },
+    "lombardy-osm-torre-de-busi-sopracornola": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 763
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 749
+    },
+    "lombardy-osm-trevasco-nembro-monte-cereto": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 912
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 884
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1011
+    },
+    "lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 982
+    },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
       "regions": [
         "IT-32-TN-15"

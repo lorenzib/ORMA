@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno",
+  "distanceKm": 4.6,
+  "ascentM": 324,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 444
+    },
+    {
+      "km": 0.3,
+      "elev": 468
+    },
+    {
+      "km": 0.7,
+      "elev": 543
+    },
+    {
+      "km": 1,
+      "elev": 585
+    },
+    {
+      "km": 1.4,
+      "elev": 670
+    },
+    {
+      "km": 1.7,
+      "elev": 709
+    },
+    {
+      "km": 2.1,
+      "elev": 737
+    },
+    {
+      "km": 2.3,
+      "elev": 772
+    },
+    {
+      "km": 2.4,
+      "elev": 753
+    },
+    {
+      "km": 2.7,
+      "elev": 729
+    },
+    {
+      "km": 3.1,
+      "elev": 673
+    },
+    {
+      "km": 3.4,
+      "elev": 605
+    },
+    {
+      "km": 3.8,
+      "elev": 568
+    },
+    {
+      "km": 4.1,
+      "elev": 492
+    },
+    {
+      "km": 4.5,
+      "elev": 448
+    },
+    {
+      "km": 4.6,
+      "elev": 444
+    }
+  ]
+}

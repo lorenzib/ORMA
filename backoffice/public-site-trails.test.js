@@ -710,8 +710,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1198 and 1196 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    expect(catalogue).toHaveLength(1198);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1196);
   });
 
   test('requires the artwork the public trail page needs',()=>{

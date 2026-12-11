@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato",
+  "distanceKm": 7.4,
+  "ascentM": 681,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 324
+    },
+    {
+      "km": 0.6,
+      "elev": 423
+    },
+    {
+      "km": 1.1,
+      "elev": 515
+    },
+    {
+      "km": 1.7,
+      "elev": 622
+    },
+    {
+      "km": 2.3,
+      "elev": 732
+    },
+    {
+      "km": 2.8,
+      "elev": 787
+    },
+    {
+      "km": 3.4,
+      "elev": 906
+    },
+    {
+      "km": 3.7,
+      "elev": 982
+    },
+    {
+      "km": 3.8,
+      "elev": 959
+    },
+    {
+      "km": 4.4,
+      "elev": 809
+    },
+    {
+      "km": 5,
+      "elev": 748
+    },
+    {
+      "km": 5.5,
+      "elev": 654
+    },
+    {
+      "km": 6.1,
+      "elev": 527
+    },
+    {
+      "km": 6.7,
+      "elev": 442
+    },
+    {
+      "km": 7.2,
+      "elev": 355
+    },
+    {
+      "km": 7.4,
+      "elev": 324
+    }
+  ]
+}

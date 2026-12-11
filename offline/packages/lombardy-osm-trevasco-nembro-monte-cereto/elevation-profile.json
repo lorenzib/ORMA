@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-trevasco-nembro-monte-cereto",
+  "distanceKm": 4.6,
+  "ascentM": 560,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 353
+    },
+    {
+      "km": 0.3,
+      "elev": 424
+    },
+    {
+      "km": 0.7,
+      "elev": 499
+    },
+    {
+      "km": 1,
+      "elev": 546
+    },
+    {
+      "km": 1.4,
+      "elev": 637
+    },
+    {
+      "km": 1.7,
+      "elev": 732
+    },
+    {
+      "km": 2.1,
+      "elev": 819
+    },
+    {
+      "km": 2.3,
+      "elev": 912
+    },
+    {
+      "km": 2.4,
+      "elev": 877
+    },
+    {
+      "km": 2.7,
+      "elev": 762
+    },
+    {
+      "km": 3.1,
+      "elev": 660
+    },
+    {
+      "km": 3.4,
+      "elev": 580
+    },
+    {
+      "km": 3.8,
+      "elev": 511
+    },
+    {
+      "km": 4.1,
+      "elev": 452
+    },
+    {
+      "km": 4.5,
+      "elev": 370
+    },
+    {
+      "km": 4.6,
+      "elev": 353
+    }
+  ]
+}

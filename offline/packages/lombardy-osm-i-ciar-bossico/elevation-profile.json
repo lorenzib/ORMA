@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-i-ciar-bossico",
+  "distanceKm": 7.9,
+  "ascentM": 366,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 815
+    },
+    {
+      "km": 0.6,
+      "elev": 882
+    },
+    {
+      "km": 1.2,
+      "elev": 963
+    },
+    {
+      "km": 1.8,
+      "elev": 1039
+    },
+    {
+      "km": 2,
+      "elev": 1042
+    },
+    {
+      "km": 2.4,
+      "elev": 1019
+    },
+    {
+      "km": 3.1,
+      "elev": 996
+    },
+    {
+      "km": 3.6,
+      "elev": 950
+    },
+    {
+      "km": 4.1,
+      "elev": 920
+    },
+    {
+      "km": 4.7,
+      "elev": 990
+    },
+    {
+      "km": 5.3,
+      "elev": 1020
+    },
+    {
+      "km": 5.9,
+      "elev": 1041
+    },
+    {
+      "km": 6.5,
+      "elev": 982
+    },
+    {
+      "km": 7.1,
+      "elev": 895
+    },
+    {
+      "km": 7.7,
+      "elev": 838
+    },
+    {
+      "km": 7.8,
+      "elev": 813
+    },
+    {
+      "km": 7.9,
+      "elev": 815
+    }
+  ]
+}

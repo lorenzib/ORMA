@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-comenduno-ganda-loop",
+  "distanceKm": 4,
+  "ascentM": 580,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 379
+    },
+    {
+      "km": 0.3,
+      "elev": 438
+    },
+    {
+      "km": 0.6,
+      "elev": 494
+    },
+    {
+      "km": 0.9,
+      "elev": 564
+    },
+    {
+      "km": 1.2,
+      "elev": 590
+    },
+    {
+      "km": 1.5,
+      "elev": 609
+    },
+    {
+      "km": 1.8,
+      "elev": 631
+    },
+    {
+      "km": 2.1,
+      "elev": 691
+    },
+    {
+      "km": 2.5,
+      "elev": 766
+    },
+    {
+      "km": 2.7,
+      "elev": 857
+    },
+    {
+      "km": 3,
+      "elev": 884
+    },
+    {
+      "km": 3.3,
+      "elev": 886
+    },
+    {
+      "km": 3.7,
+      "elev": 934
+    },
+    {
+      "km": 4,
+      "elev": 965
+    }
+  ]
+}

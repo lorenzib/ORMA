@@ -2096,6 +2096,271 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-osm-airuno-monte-di-san-genesio": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-albino-santa-maria-del-misma": {
+      "hours": 2.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-algua-pradai": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-ama-aviatico-albino": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-ballabio-monte-melma": {
+      "hours": 3.1,
+      "noSunShare": 0.4,
+      "points": 15
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brembilla-forcella-di-berbenno": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-cadelfoglia-madonna-dell-assunta-berbenno": {
+      "hours": 3.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-campsirago-eremo-di-san-genesio": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "lombardy-osm-carenno-torre-de-busi": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "hours": 5.2,
+      "noSunShare": 0.22,
+      "points": 18
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "hours": 6.3,
+      "noSunShare": 0.14,
+      "points": 14
+    },
+    "lombardy-osm-catremerio-brembilla": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-coldara-foppa": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-comenduno-ganda-loop": {
+      "hours": 6.1,
+      "noSunShare": 0.06,
+      "points": 18
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-costa-imagna-ponte-giurino": {
+      "hours": 3.1,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "lombardy-osm-cusato-passo-della-croce-di-zone": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-dossena-santissima-trinita": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-osm-frerola-algua-bracca": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-gronfaleggio-col-pedrino": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-i-ciar-bossico": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-laorca-monte-melma": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lombardy-osm-lorentino-calolziocorte-passo-della-pertulena": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-luzzana-loop": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-marconaga-monte-di-san-genesio": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-medega-capizzone-passo-del-canto": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-monte-di-nese-olera-alzano-lombardo": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "lombardy-osm-nese-alzano-lombardo-salmezza-selvino": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-olda-peghera": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-pilzone-punta-dell-orto": {
+      "hours": 2.9,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "lombardy-osm-poscante-forcella-di-monte-di-nese": {
+      "hours": 2.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-osm-predore-colle-di-oregia": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "lombardy-osm-san-bartolomeo-santuario-di-salzana": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "lombardy-osm-san-gregorio-predore-punta-alta": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lombardy-osm-sant-antonio-di-grone-col-croce": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-selvino-masu-albino": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-tavernola-bergamasca-punta-alta": {
+      "hours": 2.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-osm-torre-de-busi-sopracornola": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-tremonte-monte-di-san-genesio": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-trevasco-nembro-monte-cereto": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-zogno-via-sottocorna-sant-antonio-abbandonato": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,
