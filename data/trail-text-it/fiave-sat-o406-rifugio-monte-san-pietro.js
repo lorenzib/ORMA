@@ -15,5 +15,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the red and white signs for SAT path 406 towards Rifugio Monte San Pietro. On the way the path passes Castil (794 m) after about 0.6 km, Laghisoi (790 m) after about 1.1 km, Terra Rossa (690 m) after about 2.5 km and Frioc after about 4.5 km. It reaches Rifugio Monte San Pietro (about 967 m) after 7.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 406 in direzione del Rifugio Monte San Pietro. Lungo il percorso il sentiero passa per Castil (794 m) dopo circa 0,6 km, per Laghisoi (790 m) dopo circa 1,1 km, per Terra Rossa (690 m) dopo circa 2,5 km e per Frioc dopo circa 4,5 km. Arriva al Rifugio Monte San Pietro (circa 967 m) dopo 7,3 km. Torna per la stessa via.",
   "SAT 406 signs from Ballino - Chiesa; past Castil; past Laghisoi; past Terra Rossa; past Frioc; on to Rifugio Monte San Pietro; back the same way.": "Segnavia SAT 406 da Ballino - Chiesa; oltre Castil; oltre Laghisoi; oltre Terra Rossa; oltre Frioc; fino al Rifugio Monte San Pietro; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Sorgente le Fontane": "Sorgente le Fontane",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

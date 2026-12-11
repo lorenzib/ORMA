@@ -15,5 +15,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the red and white signs for SAT path 117 towards Passo Buole. On the way the path passes Bisele (1,312 m) after about 3.0 km. It reaches Passo Buole (about 1,447 m) after 4.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 117 in direzione del Passo Buole. Lungo il percorso il sentiero passa per Bisele (1.312 m) dopo circa 3,0 km. Arriva al Passo Buole (circa 1.447 m) dopo 4,0 km. Torna per la stessa via.",
   "SAT 117 signs from Riva di Vallarsa; past Bisele; on to Passo Buole; back the same way.": "Segnavia SAT 117 da Riva di Vallarsa; oltre Bisele; fino al Passo Buole; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Fonte dell'Astea": "Fonte dell'Astea",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });
