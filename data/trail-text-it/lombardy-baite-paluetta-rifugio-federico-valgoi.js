@@ -1,0 +1,15 @@
+// lombardy-baite-paluetta-rifugio-federico-valgoi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 291 from Baite Paluetta up across open slopes and pastures past Baite Orsa and Cascata Dosde' to Rifugio Federico Valgoi, and back the same way": "il sentiero 291 dalle Baite Paluetta su pendii aperti e pascoli passando per Baite Orsa e Cascata Dosde' fino al Rifugio Federico Valgoi, e ritorno per la stessa via",
+  "Waymarked path 291 from Baite Paluetta up across open slopes and pastures past Baite Orsa and Cascata Dosde' to Rifugio Federico Valgoi, and back the same way: 7.2 km there and back with 227 m of climb, about 2 h 25.": "Il sentiero 291 dalle Baite Paluetta su pendii aperti e pascoli passando per Baite Orsa e Cascata Dosde' fino al Rifugio Federico Valgoi, e ritorno per la stessa via: 7,2 km andata e ritorno con 227 m di dislivello, circa 2 h 25.",
+  "Start at Baite Paluetta: 3.6 km and about 227 m up to Rifugio Federico Valgoi, then the same way back, about 2 h 25 in all, measured by ORMA. The top is at about 2,127 m, where snow lies late: a walk for summer and early autumn.": "Parti dalle Baite Paluetta: 3,6 km e circa 227 m di salita fino al Rifugio Federico Valgoi, poi ritorno per la stessa via, circa 2 h 25 in tutto, misurati da ORMA. Il punto più alto è a circa 2.127 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Baite Paluetta, Valdidentro, where waymarked path 291 starts": "Baite Paluetta, Valdidentro, dove parte il sentiero 291",
+  "Route map of Rifugio Federico Valgoi from Baite Paluetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Baite Paluetta al Rifugio Federico Valgoi: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Baite Paluetta (Valdidentro), at about 1,891 m. The red and white signs for waymarked path 291 start here.": "Parti dalle Baite Paluetta (Valdidentro), a circa 1.891 m. Qui partono i segnavia bianco-rossi del sentiero 291.",
+  "Follow the signs for waymarked path 291 past Baite Orsa and Cascata Dosde' to Rifugio Federico Valgoi. Come back the same way.": "Segui i segnavia del sentiero 291 passando per Baite Orsa e Cascata Dosde' fino al Rifugio Federico Valgoi. Torna per la stessa via.",
+  "Waymarked path 291 signs at Baite Paluetta; Baite Orsa; Cascata Dosde'; Rifugio Federico Valgoi; back the same way.": "Segnavia del sentiero 291 alle Baite Paluetta; Baite Orsa; Cascata Dosde'; Rifugio Federico Valgoi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

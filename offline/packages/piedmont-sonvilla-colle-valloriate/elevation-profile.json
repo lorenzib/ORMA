@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sonvilla-colle-valloriate",
+  "distanceKm": 12.5,
+  "ascentM": 719,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 862
+    },
+    {
+      "km": 0.2,
+      "elev": 853
+    },
+    {
+      "km": 1,
+      "elev": 960
+    },
+    {
+      "km": 1.9,
+      "elev": 1042
+    },
+    {
+      "km": 2.9,
+      "elev": 1041
+    },
+    {
+      "km": 3.8,
+      "elev": 1085
+    },
+    {
+      "km": 4.7,
+      "elev": 1138
+    },
+    {
+      "km": 5.8,
+      "elev": 1171
+    },
+    {
+      "km": 6.2,
+      "elev": 1280
+    },
+    {
+      "km": 6.5,
+      "elev": 1228
+    },
+    {
+      "km": 7.4,
+      "elev": 1140
+    },
+    {
+      "km": 8.4,
+      "elev": 1116
+    },
+    {
+      "km": 9.3,
+      "elev": 1051
+    },
+    {
+      "km": 10.3,
+      "elev": 1004
+    },
+    {
+      "km": 11.2,
+      "elev": 985
+    },
+    {
+      "km": 12.2,
+      "elev": 889
+    },
+    {
+      "km": 12.5,
+      "elev": 862
+    }
+  ]
+}

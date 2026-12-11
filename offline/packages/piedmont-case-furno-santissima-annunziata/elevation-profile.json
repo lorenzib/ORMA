@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-furno-santissima-annunziata",
+  "distanceKm": 13.9,
+  "ascentM": 388,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 497
+    },
+    {
+      "km": 1.1,
+      "elev": 528
+    },
+    {
+      "km": 2.1,
+      "elev": 581
+    },
+    {
+      "km": 3.2,
+      "elev": 632
+    },
+    {
+      "km": 4.2,
+      "elev": 626
+    },
+    {
+      "km": 5.3,
+      "elev": 686
+    },
+    {
+      "km": 6.3,
+      "elev": 782
+    },
+    {
+      "km": 6.9,
+      "elev": 838
+    },
+    {
+      "km": 7.2,
+      "elev": 817
+    },
+    {
+      "km": 8.3,
+      "elev": 719
+    },
+    {
+      "km": 9.3,
+      "elev": 668
+    },
+    {
+      "km": 10.3,
+      "elev": 622
+    },
+    {
+      "km": 11.4,
+      "elev": 614
+    },
+    {
+      "km": 12.5,
+      "elev": 542
+    },
+    {
+      "km": 13.5,
+      "elev": 503
+    },
+    {
+      "km": 13.9,
+      "elev": 497
+    }
+  ]
+}

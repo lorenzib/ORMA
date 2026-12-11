@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-rocco-baite-val-rogna",
+  "distanceKm": 5.4,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 930
+    },
+    {
+      "km": 0.4,
+      "elev": 1010
+    },
+    {
+      "km": 0.8,
+      "elev": 1123
+    },
+    {
+      "km": 1.2,
+      "elev": 1181
+    },
+    {
+      "km": 1.6,
+      "elev": 1238
+    },
+    {
+      "km": 2,
+      "elev": 1319
+    },
+    {
+      "km": 2.5,
+      "elev": 1434
+    },
+    {
+      "km": 2.7,
+      "elev": 1472
+    },
+    {
+      "km": 2.9,
+      "elev": 1446
+    },
+    {
+      "km": 3.3,
+      "elev": 1331
+    },
+    {
+      "km": 3.7,
+      "elev": 1243
+    },
+    {
+      "km": 4.1,
+      "elev": 1197
+    },
+    {
+      "km": 4.5,
+      "elev": 1130
+    },
+    {
+      "km": 4.9,
+      "elev": 1016
+    },
+    {
+      "km": 5.3,
+      "elev": 943
+    },
+    {
+      "km": 5.4,
+      "elev": 930
+    }
+  ]
+}

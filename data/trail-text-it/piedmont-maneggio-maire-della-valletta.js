@@ -1,0 +1,16 @@
+// piedmont-maneggio-maire-della-valletta in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L24 from Maneggio up through the woods past Tetti Astegiani, Madonnina del Cros and Maire Savoia to Maire della Valletta, and back the same way": "il sentiero L24 da Maneggio nel bosco passando per Tetti Astegiani, Madonnina del Cros e Maire Savoia fino a Maire della Valletta, e ritorno per la stessa via",
+  "Waymarked path L24 from Maneggio up through the woods past Tetti Astegiani, Madonnina del Cros and Maire Savoia to Maire della Valletta, and back the same way: 9.2 km there and back with 525 m of climb, about 3 h 55.": "Il sentiero L24 da Maneggio nel bosco passando per Tetti Astegiani, Madonnina del Cros e Maire Savoia fino a Maire della Valletta, e ritorno per la stessa via: 9,2 km andata e ritorno con 525 m di dislivello, circa 3 h 55.",
+  "Start at Maneggio: 4.6 km and about 460 m up to Maire della Valletta, then the same way back, about 3 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Maneggio: 4,6 km e circa 460 m di salita fino a Maire della Valletta, poi ritorno per la stessa via, circa 3 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 5.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Maneggio, Limone Piemonte, where waymarked path L24 starts": "Maneggio, Limone Piemonte, dove parte il sentiero L24",
+  "Route map of Maire della Valletta from Maneggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Maneggio a Maire della Valletta: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Maneggio (Limone Piemonte), at about 1,120 m. The red and white signs for waymarked path L24 start here.": "Parti da Maneggio (Limone Piemonte), a circa 1.120 m. Qui partono i segnavia bianco-rossi del sentiero L24.",
+  "Follow the signs for waymarked path L24 past Tetti Astegiani, Madonnina del Cros and Maire Savoia to Maire della Valletta. Come back the same way.": "Segui i segnavia del sentiero L24 passando per Tetti Astegiani, Madonnina del Cros e Maire Savoia fino a Maire della Valletta. Torna per la stessa via.",
+  "Waymarked path L24 signs at Maneggio; Tetti Astegiani; Madonnina del Cros; Maire Savoia; Maire della Valletta; back the same way.": "Segnavia del sentiero L24 a Maneggio; Tetti Astegiani; Madonnina del Cros; Maire Savoia; Maire della Valletta; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

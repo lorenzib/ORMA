@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cravagliana-alpe-saccora",
+  "distanceKm": 8.2,
+  "ascentM": 633,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 624
+    },
+    {
+      "km": 0.6,
+      "elev": 763
+    },
+    {
+      "km": 1.3,
+      "elev": 875
+    },
+    {
+      "km": 1.9,
+      "elev": 975
+    },
+    {
+      "km": 2.5,
+      "elev": 834
+    },
+    {
+      "km": 3.1,
+      "elev": 813
+    },
+    {
+      "km": 3.8,
+      "elev": 849
+    },
+    {
+      "km": 4.3,
+      "elev": 849
+    },
+    {
+      "km": 4.9,
+      "elev": 797
+    },
+    {
+      "km": 5.5,
+      "elev": 827
+    },
+    {
+      "km": 6.1,
+      "elev": 920
+    },
+    {
+      "km": 6.5,
+      "elev": 988
+    },
+    {
+      "km": 6.8,
+      "elev": 904
+    },
+    {
+      "km": 7.4,
+      "elev": 787
+    },
+    {
+      "km": 8,
+      "elev": 657
+    },
+    {
+      "km": 8.2,
+      "elev": 624
+    }
+  ]
+}

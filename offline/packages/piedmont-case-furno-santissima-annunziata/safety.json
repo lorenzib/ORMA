@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-furno-santissima-annunziata",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.8,
+    "ascentM": 388,
+    "highestPointM": 838,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 45.281221,
+    "lng": 7.476328,
+    "label": "Case Furno, Lanzo Torinese, where CAI path 420 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santissima Annunziata from Case Furno": "Dalle Case Furno a Santissima Annunziata",
+    "Case Furno, Lanzo Torinese, where CAI path 420 starts": "Case Furno, Lanzo Torinese, dove parte il sentiero CAI 420",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

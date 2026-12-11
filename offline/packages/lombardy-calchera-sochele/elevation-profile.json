@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-calchera-sochele",
+  "distanceKm": 12.6,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1263
+    },
+    {
+      "km": 1,
+      "elev": 1127
+    },
+    {
+      "km": 1.9,
+      "elev": 978
+    },
+    {
+      "km": 2.9,
+      "elev": 906
+    },
+    {
+      "km": 3.8,
+      "elev": 893
+    },
+    {
+      "km": 4.8,
+      "elev": 832
+    },
+    {
+      "km": 5.8,
+      "elev": 782
+    },
+    {
+      "km": 6.6,
+      "elev": 829
+    },
+    {
+      "km": 7.2,
+      "elev": 769
+    },
+    {
+      "km": 7.5,
+      "elev": 788
+    },
+    {
+      "km": 8.5,
+      "elev": 863
+    },
+    {
+      "km": 9.4,
+      "elev": 856
+    },
+    {
+      "km": 10.4,
+      "elev": 967
+    },
+    {
+      "km": 11.3,
+      "elev": 1091
+    },
+    {
+      "km": 12.3,
+      "elev": 1261
+    },
+    {
+      "km": 12.6,
+      "elev": 1263
+    }
+  ]
+}

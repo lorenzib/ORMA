@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pratolungo-forest-balota",
+  "distanceKm": 2.4,
+  "ascentM": 328,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 908
+    },
+    {
+      "km": 0.2,
+      "elev": 912
+    },
+    {
+      "km": 0.4,
+      "elev": 944
+    },
+    {
+      "km": 0.6,
+      "elev": 1007
+    },
+    {
+      "km": 0.8,
+      "elev": 1061
+    },
+    {
+      "km": 0.9,
+      "elev": 1114
+    },
+    {
+      "km": 1.1,
+      "elev": 1219
+    },
+    {
+      "km": 1.2,
+      "elev": 1237
+    },
+    {
+      "km": 1.3,
+      "elev": 1219
+    },
+    {
+      "km": 1.5,
+      "elev": 1130
+    },
+    {
+      "km": 1.7,
+      "elev": 1061
+    },
+    {
+      "km": 1.9,
+      "elev": 1010
+    },
+    {
+      "km": 2.1,
+      "elev": 944
+    },
+    {
+      "km": 2.2,
+      "elev": 912
+    },
+    {
+      "km": 2.4,
+      "elev": 910
+    }
+  ]
+}
