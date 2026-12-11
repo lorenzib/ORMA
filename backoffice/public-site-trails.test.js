@@ -691,13 +691,32 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    // Then 1057 and 1055 with 14 photo-held Veneto and Dolomites walks
+    // Then 1044 and 1042 with one summer walk from Sölden (the Mooserstegle
+    // irrigation channel in the Windachtal).
+    // Then 1059 and 1057 with fifteen photo-held Piedmont walks (Turin
+    // valleys, Pinerolese, Val Susa, Canavese) published with their route
+    // map (owner, 10 Dec).
+    // Then 1068 and 1066 with nine walks round Ellmau, Going, Scheffau and
+    // Söll below the Wilder Kaiser (one winter walk; seven with the map
+    // picture until a photo comes).
+    // Then 1100 and 1098 with 32 walks from the SAT path register in
+    // Trentino (Vallagarina, Pasubio, Garda Trentino, Ledro, Giudicarie,
+    // Vigolana), drawn from the OSM waymarked line with figures measured by
+    // ORMA (OSM east lane).
+    // Then 1139 and 1137 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
+    // at the foot of the Karwendel (all with the map picture until a photo
+    // comes).
+    // Then 1159 and 1157 with 14 photo-held Veneto and Dolomites walks
     // built with their route map (holds-veneto-2): four in the Vicenza
     // prealps, two on the Asiago plateau, one in the Catena delle Tre
     // Croci, two in Val di Zoldo, four under the Marmolada and one at
     // Arabba.
-    expect(catalogue).toHaveLength(1057);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1055);
+    expect(catalogue).toHaveLength(1159);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1157);
   });
 
   test('requires the artwork the public trail page needs',()=>{

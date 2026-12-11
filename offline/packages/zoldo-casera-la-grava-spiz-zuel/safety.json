@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-casera-la-grava-spiz-zuel",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 394,
+    "highestPointM": 2014,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.363007,
+    "lng": 12.090508,
+    "label": "Casera della Grava (about 1,627 m), reached by car from Chiesa in the Val di Goima, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3634526,
+      "lng": 12.0899193,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3580262,
+      "lng": 12.1035942,
+      "label": "Fontana de Duèl",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The last metres to the top are mountain path (T2 on OSM): keep your dog close near the posts and the edges of the ridge.",
+    "Keep out of the wartime tunnels with your dog.",
+    "Cows and horses graze on the Spiz Zuel in summer: keep your dog on the lead and give them room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Spiz Zuel from Casera della Grava": "Lo Spiz Zuel da Casera della Grava",
+    "Casera della Grava (about 1,627 m), reached by car from Chiesa in the Val di Goima, the published start": "Casera della Grava (circa 1.627 m), raggiungibile in auto da Chiesa in Val di Goima, la partenza indicata",
+    "The last metres to the top are mountain path (T2 on OSM): keep your dog close near the posts and the edges of the ridge.": "Gli ultimi metri fino alla cima sono sentiero di montagna (T2 su OSM): tieni il cane vicino accanto alle postazioni e ai bordi della dorsale.",
+    "Keep out of the wartime tunnels with your dog.": "Non entrare con il cane nelle gallerie di guerra.",
+    "Cows and horses graze on the Spiz Zuel in summer: keep your dog on the lead and give them room.": "D’estate mucche e cavalli pascolano sullo Spiz Zuel: tieni il cane al guinzaglio e lascia loro spazio."
+  }
+}

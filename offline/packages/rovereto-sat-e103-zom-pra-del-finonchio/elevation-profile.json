@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rovereto-sat-e103-zom-pra-del-finonchio",
+  "distanceKm": 7.8,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 896
+    },
+    {
+      "km": 0.6,
+      "elev": 1001
+    },
+    {
+      "km": 1.2,
+      "elev": 1130
+    },
+    {
+      "km": 1.8,
+      "elev": 1282
+    },
+    {
+      "km": 2.4,
+      "elev": 1432
+    },
+    {
+      "km": 3,
+      "elev": 1488
+    },
+    {
+      "km": 3.6,
+      "elev": 1551
+    },
+    {
+      "km": 3.9,
+      "elev": 1578
+    },
+    {
+      "km": 4.1,
+      "elev": 1551
+    },
+    {
+      "km": 4.7,
+      "elev": 1513
+    },
+    {
+      "km": 5.3,
+      "elev": 1462
+    },
+    {
+      "km": 5.9,
+      "elev": 1328
+    },
+    {
+      "km": 6.4,
+      "elev": 1185
+    },
+    {
+      "km": 7.1,
+      "elev": 1039
+    },
+    {
+      "km": 7.6,
+      "elev": 926
+    },
+    {
+      "km": 7.8,
+      "elev": 896
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "garniga-terme-sat-o692-sella-del-monte-parolet",
+  "distanceKm": 6.4,
+  "ascentM": 603,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 952
+    },
+    {
+      "km": 0.1,
+      "elev": 950
+    },
+    {
+      "km": 0.5,
+      "elev": 1009
+    },
+    {
+      "km": 1,
+      "elev": 1124
+    },
+    {
+      "km": 1.5,
+      "elev": 1195
+    },
+    {
+      "km": 1.9,
+      "elev": 1287
+    },
+    {
+      "km": 2.4,
+      "elev": 1451
+    },
+    {
+      "km": 2.9,
+      "elev": 1571
+    },
+    {
+      "km": 3.3,
+      "elev": 1557
+    },
+    {
+      "km": 3.8,
+      "elev": 1519
+    },
+    {
+      "km": 4.3,
+      "elev": 1333
+    },
+    {
+      "km": 4.8,
+      "elev": 1221
+    },
+    {
+      "km": 5.3,
+      "elev": 1132
+    },
+    {
+      "km": 5.8,
+      "elev": 1043
+    },
+    {
+      "km": 6.3,
+      "elev": 952
+    },
+    {
+      "km": 6.4,
+      "elev": 952
+    }
+  ]
+}
