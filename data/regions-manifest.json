@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T13:20:17.595Z",
+  "generatedAt": "2026-12-11T17:23:58.986Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -927,7 +927,7 @@
     },
     "apennines": {
       "trailCount": 12,
-      "trails": "data/regions/apennines-trails.js?v=d0ca9a194e59",
+      "trails": "data/regions/apennines-trails.js?v=7dd65a5df98c",
       "details": {
         "sibillini-n4-amandola-garulla-fragili-equilibri": "data/trail-details/sibillini-n4-amandola-garulla-fragili-equilibri.js?v=86be1ad7a011",
         "sibillini-n5-montefortino-colori-del-vento": "data/trail-details/sibillini-n5-montefortino-colori-del-vento.js?v=f6b6f35ed0dc",
@@ -936,7 +936,7 @@
         "sibillini-n15-san-ginesio-san-liberato-faggio": "data/trail-details/sibillini-n15-san-ginesio-san-liberato-faggio.js?v=4894f6d28fdf",
         "sibillini-n16-cessapalombo-tribbio-antico-bosco": "data/trail-details/sibillini-n16-cessapalombo-tribbio-antico-bosco.js?v=2342be3718a8",
         "emilia-727-lagdei-sella-del-braiola": "data/trail-details/emilia-727-lagdei-sella-del-braiola.js?v=5a803085f1e8",
-        "emilia-723b-cancelli-lago-santo": "data/trail-details/emilia-723b-cancelli-lago-santo.js?v=c721cd752923",
+        "emilia-723b-cancelli-lago-santo": "data/trail-details/emilia-723b-cancelli-lago-santo.js?v=4f5bd080563e",
         "emilia-730-schia-monte-nocellara": "data/trail-details/emilia-730-schia-monte-nocellara.js?v=0edd6822f6cf",
         "emilia-736-capriglio-monte-di-botta": "data/trail-details/emilia-736-capriglio-monte-di-botta.js?v=baeeec6ce6ac",
         "emilia-677a-ramiseto-monte-segalari": "data/trail-details/emilia-677a-ramiseto-monte-segalari.js?v=3b09c493d83e",

@@ -160,7 +160,7 @@
     'eisacktal-raas-raiermoos': "From Raas to the Raiermoos biotope",
     'emilia-667a-borra-scura-lago-calamone': "From Borra Scura up CAI path 667A through the beech woods to the Lago Calamone below Monte Ventasso",
     'emilia-677a-ramiseto-monte-segalari': "From Ramiseto up CAI path 677A to Monte Segalari and the Bandita",
-    'emilia-723b-cancelli-lago-santo': "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense",
+    'emilia-723b-cancelli-lago-santo': "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense",
     'emilia-727-lagdei-sella-del-braiola': "From the Rifugio Lagdei up CAI path 727 to the Capanna and Sella del Braiola",
     'emilia-730-schia-monte-nocellara': "From Schia along path 730 over the Monte Caio slopes to Monte Nocellara",
     'emilia-736-capriglio-monte-di-botta': "From Capriglio over Monte Lasarino on path 736 to the Croce del Cardinale and Monte di Botta",

@@ -73,7 +73,7 @@ const walks = [
   },
   {
     id: 'emilia-723b-cancelli-lago-santo', code: '723B', reer: 'CAIPRMHPRO723B', keeper: 'CAI Parma', n2000: true,
-    name: 'From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense',
+    name: 'From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense',
     slug: 'corniglio-cancelli-sentiero-723b-lago-santo-parmense',
     gloss: 'CAI path 723B in the Parma Apennines, the “Sentiero delle Carbonaie”, from the Cancelli car park above Lagdei up a mountain path past old charcoal burners’ hearths to the outlet of the Lago Santo Parmense, the largest natural lake of the northern Apennines, and back the same way',
     pageName: '723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie)', loop: false,

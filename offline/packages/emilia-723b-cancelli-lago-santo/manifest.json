@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-723b-cancelli-lago-santo",
-  "name": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:03:31.166Z",
+  "name": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T17:23:45.918Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 362481,
+  "packageBytes": 362357,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.39708,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense OSM offline map",
+      "label": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense OSM offline map",
       "url": "map.svg",
-      "bytes": 148569,
-      "sha256": "2fd666862b411c2cd48e62fcc3b9bd7d6a377f6f80b8df0ce9d2b2a169624ea6"
+      "bytes": 148507,
+      "sha256": "d673fbf7b0077ed743beb2e94170cce6817306b1398066eb60fc993d6c7c2534"
     },
     {
       "role": "route",
       "required": true,
-      "label": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense route",
+      "label": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense route",
       "url": "route.geojson",
-      "bytes": 21109,
-      "sha256": "7b75c05bec453696289ab6931e53235736ee309dd2f64fc21155e9ce26a0522e"
+      "bytes": 21078,
+      "sha256": "62b7de8c81c179bd6310ec6ef08762a29734ab10810c5835fbf485676b34bdab"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense routable footpath corridor",
+      "label": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 67919,
       "sha256": "578abc457df9c857ed6b1780d3ee861c240f0db04cd8e27dba453f0fbcbfb489"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense stored route elevation profile",
+      "label": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "0b090cdbfe42551c0614aa44edc32c635fe78c3be87fdbe1c31f8c28251724e5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense safety information",
+      "label": "From the Cancelli above Lagdei up CAI path 723B to the Lago Santo Parmense safety information",
       "url": "safety.json",
-      "bytes": 2705,
-      "sha256": "ae8e56d078516cb77b74a41554787abac1f4467ca24703a83795a7ecaae8f961"
+      "bytes": 2674,
+      "sha256": "65423568bcb9b2cdfe67269031bfc235666f6112f6510738465b9b8ff0f40975"
     }
   ]
 }
