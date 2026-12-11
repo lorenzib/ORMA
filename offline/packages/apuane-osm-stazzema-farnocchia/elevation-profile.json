@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-stazzema-farnocchia",
+  "distanceKm": 7.5,
+  "ascentM": 637,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 509
+    },
+    {
+      "km": 0.6,
+      "elev": 442
+    },
+    {
+      "km": 1.1,
+      "elev": 326
+    },
+    {
+      "km": 1.7,
+      "elev": 255
+    },
+    {
+      "km": 2.3,
+      "elev": 371
+    },
+    {
+      "km": 2.9,
+      "elev": 482
+    },
+    {
+      "km": 3.4,
+      "elev": 590
+    },
+    {
+      "km": 3.7,
+      "elev": 626
+    },
+    {
+      "km": 4,
+      "elev": 603
+    },
+    {
+      "km": 4.5,
+      "elev": 480
+    },
+    {
+      "km": 5.1,
+      "elev": 378
+    },
+    {
+      "km": 5.7,
+      "elev": 255
+    },
+    {
+      "km": 5.8,
+      "elev": 254
+    },
+    {
+      "km": 6.2,
+      "elev": 291
+    },
+    {
+      "km": 6.8,
+      "elev": 430
+    },
+    {
+      "km": 7.4,
+      "elev": 503
+    },
+    {
+      "km": 7.5,
+      "elev": 509
+    }
+  ]
+}

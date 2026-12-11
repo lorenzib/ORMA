@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-gramolazzo-poggio-baldozzana",
+  "distanceKm": 9.1,
+  "ascentM": 626,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 654
+    },
+    {
+      "km": 0.7,
+      "elev": 667
+    },
+    {
+      "km": 1.4,
+      "elev": 695
+    },
+    {
+      "km": 2.1,
+      "elev": 780
+    },
+    {
+      "km": 2.8,
+      "elev": 875
+    },
+    {
+      "km": 3.5,
+      "elev": 1028
+    },
+    {
+      "km": 4.2,
+      "elev": 1201
+    },
+    {
+      "km": 4.6,
+      "elev": 1273
+    },
+    {
+      "km": 4.9,
+      "elev": 1208
+    },
+    {
+      "km": 5.5,
+      "elev": 1062
+    },
+    {
+      "km": 6.2,
+      "elev": 895
+    },
+    {
+      "km": 6.9,
+      "elev": 792
+    },
+    {
+      "km": 7.6,
+      "elev": 713
+    },
+    {
+      "km": 8.3,
+      "elev": 664
+    },
+    {
+      "km": 9,
+      "elev": 648
+    },
+    {
+      "km": 9.1,
+      "elev": 654
+    }
+  ]
+}

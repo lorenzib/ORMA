@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-basati-minazzana",
+  "distanceKm": 4,
+  "ascentM": 197,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 422
+    },
+    {
+      "km": 0.3,
+      "elev": 475
+    },
+    {
+      "km": 0.7,
+      "elev": 533
+    },
+    {
+      "km": 0.9,
+      "elev": 556
+    },
+    {
+      "km": 1.2,
+      "elev": 560
+    },
+    {
+      "km": 1.5,
+      "elev": 564
+    },
+    {
+      "km": 1.6,
+      "elev": 535
+    },
+    {
+      "km": 1.8,
+      "elev": 514
+    },
+    {
+      "km": 2.1,
+      "elev": 496
+    },
+    {
+      "km": 2.4,
+      "elev": 526
+    },
+    {
+      "km": 2.8,
+      "elev": 560
+    },
+    {
+      "km": 3,
+      "elev": 554
+    },
+    {
+      "km": 3.3,
+      "elev": 547
+    },
+    {
+      "km": 3.6,
+      "elev": 496
+    },
+    {
+      "km": 3.9,
+      "elev": 443
+    },
+    {
+      "km": 4,
+      "elev": 422
+    }
+  ]
+}

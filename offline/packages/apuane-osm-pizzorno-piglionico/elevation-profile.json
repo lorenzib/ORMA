@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-pizzorno-piglionico",
+  "distanceKm": 8,
+  "ascentM": 683,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 483
+    },
+    {
+      "km": 0.6,
+      "elev": 470
+    },
+    {
+      "km": 1.2,
+      "elev": 518
+    },
+    {
+      "km": 1.8,
+      "elev": 630
+    },
+    {
+      "km": 2.5,
+      "elev": 734
+    },
+    {
+      "km": 3.1,
+      "elev": 883
+    },
+    {
+      "km": 3.7,
+      "elev": 1003
+    },
+    {
+      "km": 4,
+      "elev": 1097
+    },
+    {
+      "km": 4.2,
+      "elev": 1053
+    },
+    {
+      "km": 4.8,
+      "elev": 957
+    },
+    {
+      "km": 5.4,
+      "elev": 762
+    },
+    {
+      "km": 6,
+      "elev": 645
+    },
+    {
+      "km": 6.6,
+      "elev": 537
+    },
+    {
+      "km": 7.2,
+      "elev": 471
+    },
+    {
+      "km": 7.9,
+      "elev": 445
+    },
+    {
+      "km": 8,
+      "elev": 483
+    }
+  ]
+}

@@ -1347,6 +1347,426 @@
       }
     },
     {
+      "id": "apuane-osm-basati-minazzana",
+      "approvedReviewId": "orma-route-map-apuane-osm-basati-minazzana",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-basati-minazzana-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-basati-minazzana-route-map.jpg",
+        "imageAlt": "Route map of Basati to Minazzana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-basati-terrinca",
+      "approvedReviewId": "orma-route-map-apuane-osm-basati-terrinca",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-basati-terrinca-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-basati-terrinca-route-map.jpg",
+        "imageAlt": "Route map of Basati to Terrinca: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-colle-della-tecchia-passo-della-greppia",
+      "approvedReviewId": "orma-route-map-apuane-osm-colle-della-tecchia-passo-della-greppia",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-colle-della-tecchia-passo-della-greppia-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-colle-della-tecchia-passo-della-greppia-route-map.jpg",
+        "imageAlt": "Route map of Colle della Tecchia to Passo della Greppia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-equi-terme-ugliancaldo",
+      "approvedReviewId": "orma-route-map-apuane-osm-equi-terme-ugliancaldo",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-equi-terme-ugliancaldo-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-equi-terme-ugliancaldo-route-map.jpg",
+        "imageAlt": "Route map of Equi Terme to Ugliancaldo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-fabbiano-minazzana",
+      "approvedReviewId": "orma-route-map-apuane-osm-fabbiano-minazzana",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-fabbiano-minazzana-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-fabbiano-minazzana-route-map.jpg",
+        "imageAlt": "Route map of Fabbiano to Minazzana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-farnocchia-sant-anna-di-stazzema",
+      "approvedReviewId": "orma-route-map-apuane-osm-farnocchia-sant-anna-di-stazzema",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-farnocchia-sant-anna-di-stazzema-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-farnocchia-sant-anna-di-stazzema-route-map.jpg",
+        "imageAlt": "Route map of Farnocchia to Sant’Anna di Stazzema: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-fornovolasco-foce-di-valli",
+      "approvedReviewId": "orma-route-map-apuane-osm-fornovolasco-foce-di-valli",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-fornovolasco-foce-di-valli-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-fornovolasco-foce-di-valli-route-map.jpg",
+        "imageAlt": "Route map of Fornovolasco to Foce di Valli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-fornovolasco-le-rocchette",
+      "approvedReviewId": "orma-route-map-apuane-osm-fornovolasco-le-rocchette",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-fornovolasco-le-rocchette-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-fornovolasco-le-rocchette-route-map.jpg",
+        "imageAlt": "Route map of Fornovolasco to Le Rocchette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-gabellaccia-case-respettolo",
+      "approvedReviewId": "orma-route-map-apuane-osm-gabellaccia-case-respettolo",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-gabellaccia-case-respettolo-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-gabellaccia-case-respettolo-route-map.jpg",
+        "imageAlt": "Route map of Gabellaccia to Case Respettolo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-gramolazzo-poggio-baldozzana",
+      "approvedReviewId": "orma-route-map-apuane-osm-gramolazzo-poggio-baldozzana",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-gramolazzo-poggio-baldozzana-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-gramolazzo-poggio-baldozzana-route-map.jpg",
+        "imageAlt": "Route map of Gramolazzo to Poggio Baldozzana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-groppa-foce-del-crocione",
+      "approvedReviewId": "orma-route-map-apuane-osm-groppa-foce-del-crocione",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-groppa-foce-del-crocione-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-groppa-foce-del-crocione-route-map.jpg",
+        "imageAlt": "Route map of Groppa to Foce del Crocione: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-isola-santa-foce-di-mosceta",
+      "approvedReviewId": "orma-route-map-apuane-osm-isola-santa-foce-di-mosceta",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-route-map.jpg",
+        "imageAlt": "Route map of Isola Santa to Foce di Mosceta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-levigliani-foce-di-mosceta",
+      "approvedReviewId": "orma-route-map-apuane-osm-levigliani-foce-di-mosceta",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-levigliani-foce-di-mosceta-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-levigliani-foce-di-mosceta-route-map.jpg",
+        "imageAlt": "Route map of Levigliani to Foce di Mosceta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-mazzola-turlago",
+      "approvedReviewId": "orma-route-map-apuane-osm-mazzola-turlago",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-mazzola-turlago-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-mazzola-turlago-route-map.jpg",
+        "imageAlt": "Route map of Mazzola to Turlago: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-palagnana-foce-del-pallone",
+      "approvedReviewId": "orma-route-map-apuane-osm-palagnana-foce-del-pallone",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-palagnana-foce-del-pallone-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-palagnana-foce-del-pallone-route-map.jpg",
+        "imageAlt": "Route map of Palagnana to Foce del Pallone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-pascoso-casoli",
+      "approvedReviewId": "orma-route-map-apuane-osm-pascoso-casoli",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-pascoso-casoli-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-pascoso-casoli-route-map.jpg",
+        "imageAlt": "Route map of Pascoso to Casoli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-pizzorno-piglionico",
+      "approvedReviewId": "orma-route-map-apuane-osm-pizzorno-piglionico",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-pizzorno-piglionico-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-pizzorno-piglionico-route-map.jpg",
+        "imageAlt": "Route map of Pizzorno to Piglionico: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-ponte-merletti-fociomboli",
+      "approvedReviewId": "orma-route-map-apuane-osm-ponte-merletti-fociomboli",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-ponte-merletti-fociomboli-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-ponte-merletti-fociomboli-route-map.jpg",
+        "imageAlt": "Route map of Ponte Merletti to Fociomboli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-pruno-passo-dell-alpino",
+      "approvedReviewId": "orma-route-map-apuane-osm-pruno-passo-dell-alpino",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-pruno-passo-dell-alpino-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-pruno-passo-dell-alpino-route-map.jpg",
+        "imageAlt": "Route map of Pruno to Passo dell’Alpino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-retignano-levigliani",
+      "approvedReviewId": "orma-route-map-apuane-osm-retignano-levigliani",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-retignano-levigliani-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-retignano-levigliani-route-map.jpg",
+        "imageAlt": "Route map of Retignano to Levigliani: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-stazzema-alpe-della-grotta",
+      "approvedReviewId": "orma-route-map-apuane-osm-stazzema-alpe-della-grotta",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-stazzema-alpe-della-grotta-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-stazzema-alpe-della-grotta-route-map.jpg",
+        "imageAlt": "Route map of Stazzema to Alpe della Grotta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-stazzema-farnocchia",
+      "approvedReviewId": "orma-route-map-apuane-osm-stazzema-farnocchia",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-stazzema-farnocchia-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-stazzema-farnocchia-route-map.jpg",
+        "imageAlt": "Route map of Stazzema to Farnocchia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-terrinca-levigliani",
+      "approvedReviewId": "orma-route-map-apuane-osm-terrinca-levigliani",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-terrinca-levigliani-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-terrinca-levigliani-route-map.jpg",
+        "imageAlt": "Route map of Terrinca to Levigliani: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-turlago-fivizzano",
+      "approvedReviewId": "orma-route-map-apuane-osm-turlago-fivizzano",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-turlago-fivizzano-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-turlago-fivizzano-route-map.jpg",
+        "imageAlt": "Route map of Turlago to Fivizzano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-val-seranaia-orto-di-donna",
+      "approvedReviewId": "orma-route-map-apuane-osm-val-seranaia-orto-di-donna",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-val-seranaia-orto-di-donna-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-val-seranaia-orto-di-donna-route-map.jpg",
+        "imageAlt": "Route map of Val Seranaia to Orto di Donna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-vergemoli-le-rocchette-loop",
+      "approvedReviewId": "orma-route-map-apuane-osm-vergemoli-le-rocchette-loop",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-vergemoli-le-rocchette-loop-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-vergemoli-le-rocchette-loop-route-map.jpg",
+        "imageAlt": "Route map of Vergemoli and Le Rocchette loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-vinca-foce-di-giovo",
+      "approvedReviewId": "orma-route-map-apuane-osm-vinca-foce-di-giovo",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-vinca-foce-di-giovo-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-vinca-foce-di-giovo-route-map.jpg",
+        "imageAlt": "Route map of Vinca to Foce di Giovo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-virolo-chiesina-tergagliana",
+      "approvedReviewId": "orma-route-map-apuane-osm-virolo-chiesina-tergagliana",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apuane-osm-virolo-chiesina-tergagliana-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-virolo-chiesina-tergagliana-route-map.jpg",
+        "imageAlt": "Route map of Virolo to Chiesina Tergagliana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "arabba-castello-di-andraz-passeggiata-per-famiglie",
       "approvedReviewId": "mapillary-arabba-castello-di-andraz-passeggiata-per-famiglie-on-route",
       "approvedAt": "2026-11-12T18:00:00.000Z",

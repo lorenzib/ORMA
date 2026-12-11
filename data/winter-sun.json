@@ -411,6 +411,146 @@
       "noSunShare": 0,
       "points": 13
     },
+    "apuane-osm-basati-minazzana": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "apuane-osm-basati-terrinca": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-colle-della-tecchia-passo-della-greppia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "apuane-osm-equi-terme-ugliancaldo": {
+      "hours": 2.7,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "apuane-osm-fabbiano-minazzana": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-farnocchia-sant-anna-di-stazzema": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-fornovolasco-foce-di-valli": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-fornovolasco-le-rocchette": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-gabellaccia-case-respettolo": {
+      "hours": 3.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "apuane-osm-gramolazzo-poggio-baldozzana": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-groppa-foce-del-crocione": {
+      "hours": 5.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-isola-santa-foce-di-mosceta": {
+      "hours": 3.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-levigliani-foce-di-mosceta": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-mazzola-turlago": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-palagnana-foce-del-pallone": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pascoso-casoli": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pizzorno-piglionico": {
+      "hours": 1.2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "apuane-osm-ponte-merletti-fociomboli": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pruno-passo-dell-alpino": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-retignano-levigliani": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-stazzema-alpe-della-grotta": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "apuane-osm-stazzema-farnocchia": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-terrinca-levigliani": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "apuane-osm-turlago-fivizzano": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-val-seranaia-orto-di-donna": {
+      "hours": 1.4,
+      "noSunShare": 0.32,
+      "points": 19
+    },
+    "apuane-osm-vergemoli-le-rocchette-loop": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "apuane-osm-vinca-foce-di-giovo": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-virolo-chiesina-tergagliana": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 18
+    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "hours": 5.9,
       "noSunShare": 0,

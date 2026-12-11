@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-isola-santa-foce-di-mosceta",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.52,
+    "ascentM": 715,
+    "highestPointM": 1184,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.066401,
+    "lng": 10.315036,
+    "label": "Isola Santa, where path 9 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.6 km of path 9 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Isola Santa to Foce di Mosceta": "Da Isola Santa alla Foce di Mosceta",
+    "Isola Santa, where path 9 starts": "Isola Santa, dove parte il sentiero 9",
+    "About 4.6 km of path 9 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,6 km del sentiero 9 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

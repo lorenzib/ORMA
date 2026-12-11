@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-ponte-merletti-fociomboli",
+  "distanceKm": 5.2,
+  "ascentM": 486,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 818
+    },
+    {
+      "km": 0.4,
+      "elev": 898
+    },
+    {
+      "km": 0.8,
+      "elev": 927
+    },
+    {
+      "km": 1.2,
+      "elev": 1052
+    },
+    {
+      "km": 1.6,
+      "elev": 1072
+    },
+    {
+      "km": 2,
+      "elev": 1126
+    },
+    {
+      "km": 2.3,
+      "elev": 1246
+    },
+    {
+      "km": 2.6,
+      "elev": 1281
+    },
+    {
+      "km": 2.7,
+      "elev": 1271
+    },
+    {
+      "km": 3.1,
+      "elev": 1180
+    },
+    {
+      "km": 3.5,
+      "elev": 1082
+    },
+    {
+      "km": 3.9,
+      "elev": 1056
+    },
+    {
+      "km": 4.2,
+      "elev": 966
+    },
+    {
+      "km": 4.6,
+      "elev": 896
+    },
+    {
+      "km": 5,
+      "elev": 851
+    },
+    {
+      "km": 5.2,
+      "elev": 818
+    }
+  ]
+}

@@ -5138,6 +5138,146 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "apuane-osm-val-seranaia-orto-di-donna": {
+      "name": "Val Seranaia to Orto di Donna",
+      "slug": "val-seranaia-to-orto-di-donna",
+      "gloss": "path 180 from Val Seranaia up through the woods and open slopes of the Apuan Alps to Orto di Donna, and back the same way"
+    },
+    "apuane-osm-vinca-foce-di-giovo": {
+      "name": "Vinca to Foce di Giovo",
+      "slug": "vinca-to-foce-di-giovo",
+      "gloss": "path 175 from Vinca up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Foce di Giovo, and back the same way"
+    },
+    "apuane-osm-ponte-merletti-fociomboli": {
+      "name": "Ponte Merletti to Fociomboli",
+      "slug": "ponte-merletti-to-fociomboli",
+      "gloss": "path 129 from Ponte Merletti up through the woods and open slopes of the Alta Versilia to Fociomboli, and back the same way"
+    },
+    "apuane-osm-gramolazzo-poggio-baldozzana": {
+      "name": "Gramolazzo to Poggio Baldozzana",
+      "slug": "gramolazzo-to-poggio-baldozzana",
+      "gloss": "path 189 from Gramolazzo up through the woods and open slopes of the Apuan Alps to Poggio Baldozzana, and back the same way"
+    },
+    "apuane-osm-fornovolasco-foce-di-valli": {
+      "name": "Fornovolasco to Foce di Valli",
+      "slug": "fornovolasco-to-foce-di-valli",
+      "gloss": "path 130 from Fornovolasco up through the woods and open slopes of the Garfagnana side of the Apuan Alps to Foce di Valli, and back the same way"
+    },
+    "apuane-osm-colle-della-tecchia-passo-della-greppia": {
+      "name": "Colle della Tecchia to Passo della Greppia",
+      "slug": "colle-della-tecchia-to-passo-della-greppia",
+      "gloss": "path 188 from Colle della Tecchia up through the woods and open slopes of the Apuan Alps to Passo della Greppia, and back the same way"
+    },
+    "apuane-osm-levigliani-foce-di-mosceta": {
+      "name": "Levigliani to Foce di Mosceta",
+      "slug": "levigliani-to-foce-di-mosceta",
+      "gloss": "path 119 from Levigliani up through the woods and open slopes of the Alta Versilia to Foce di Mosceta, past Passo dell’Alpino, and back the same way"
+    },
+    "apuane-osm-isola-santa-foce-di-mosceta": {
+      "name": "Isola Santa to Foce di Mosceta",
+      "slug": "isola-santa-to-foce-di-mosceta",
+      "gloss": "path 9 from Isola Santa up through the woods and open slopes of the Alta Versilia to Foce di Mosceta, and back the same way"
+    },
+    "apuane-osm-gabellaccia-case-respettolo": {
+      "name": "Gabellaccia to Case Respettolo",
+      "slug": "gabellaccia-to-case-respettolo",
+      "gloss": "path 184 from Gabellaccia up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Case Respettolo, and back the same way"
+    },
+    "apuane-osm-pizzorno-piglionico": {
+      "name": "Pizzorno to Piglionico",
+      "slug": "pizzorno-to-piglionico",
+      "gloss": "path 138 from Pizzorno up through the woods and open slopes of the Garfagnana side of the Apuan Alps to Piglionico, and back the same way"
+    },
+    "apuane-osm-pruno-passo-dell-alpino": {
+      "name": "Pruno to Passo dell’Alpino",
+      "slug": "pruno-to-passo-dell-alpino",
+      "gloss": "path 122 from Pruno up through the woods and open slopes of the Alta Versilia to Passo dell’Alpino, and back the same way"
+    },
+    "apuane-osm-palagnana-foce-del-pallone": {
+      "name": "Palagnana to Foce del Pallone",
+      "slug": "palagnana-to-foce-del-pallone",
+      "gloss": "path 113 from Palagnana up through the woods and open slopes of the Alta Versilia to Foce del Pallone, and back the same way"
+    },
+    "apuane-osm-groppa-foce-del-crocione": {
+      "name": "Groppa to Foce del Crocione",
+      "slug": "groppa-to-foce-del-crocione",
+      "gloss": "path 103 from Groppa up through the woods and open slopes of the southern Apuan Alps to Foce del Crocione, and back the same way"
+    },
+    "apuane-osm-fornovolasco-le-rocchette": {
+      "name": "Fornovolasco to Le Rocchette",
+      "slug": "fornovolasco-to-le-rocchette",
+      "gloss": "path 134 from Fornovolasco up through the woods and open slopes of the Garfagnana side of the Apuan Alps to Le Rocchette, and back the same way"
+    },
+    "apuane-osm-vergemoli-le-rocchette-loop": {
+      "name": "Vergemoli and Le Rocchette loop",
+      "slug": "vergemoli-le-rocchette-loop",
+      "gloss": "a loop on path 132 from Vergemoli, through the woods and open slopes of the Garfagnana side of the Apuan Alps"
+    },
+    "apuane-osm-pascoso-casoli": {
+      "name": "Pascoso to Casoli",
+      "slug": "pascoso-to-casoli",
+      "gloss": "path 2 from Pascoso up through the woods and open slopes of the southern Apuan Alps to Casoli, and back the same way"
+    },
+    "apuane-osm-stazzema-alpe-della-grotta": {
+      "name": "Stazzema to Alpe della Grotta",
+      "slug": "stazzema-to-alpe-della-grotta",
+      "gloss": "path 5a from Stazzema up through the woods and open slopes of the Alta Versilia to Alpe della Grotta, and back the same way"
+    },
+    "apuane-osm-farnocchia-sant-anna-di-stazzema": {
+      "name": "Farnocchia to Sant’Anna di Stazzema",
+      "slug": "farnocchia-to-sant-anna-di-stazzema",
+      "gloss": "path SAV T10 from Farnocchia up through the woods and open slopes of the Alta Versilia to Sant’Anna di Stazzema, and back the same way"
+    },
+    "apuane-osm-retignano-levigliani": {
+      "name": "Retignano to Levigliani",
+      "slug": "retignano-to-levigliani",
+      "gloss": "path SAV T06 from Retignano up through the woods and open slopes of the Alta Versilia to Levigliani, and back the same way"
+    },
+    "apuane-osm-equi-terme-ugliancaldo": {
+      "name": "Equi Terme to Ugliancaldo",
+      "slug": "equi-terme-to-ugliancaldo",
+      "gloss": "path 176 from Equi Terme up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Ugliancaldo, and back the same way"
+    },
+    "apuane-osm-mazzola-turlago": {
+      "name": "Mazzola to Turlago",
+      "slug": "mazzola-to-turlago",
+      "gloss": "the waymarked path from Mazzola up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Turlago, and back the same way"
+    },
+    "apuane-osm-turlago-fivizzano": {
+      "name": "Turlago to Fivizzano",
+      "slug": "turlago-to-fivizzano",
+      "gloss": "the waymarked path from Turlago down through the woods and open slopes of the Lunigiana side of the Apuan Alps to Fivizzano, and back the same way"
+    },
+    "apuane-osm-stazzema-farnocchia": {
+      "name": "Stazzema to Farnocchia",
+      "slug": "stazzema-to-farnocchia",
+      "gloss": "path SAV T09 from Stazzema up through the woods and open slopes of the Alta Versilia to Farnocchia, past Le Mulina, and back the same way"
+    },
+    "apuane-osm-virolo-chiesina-tergagliana": {
+      "name": "Virolo to Chiesina Tergagliana",
+      "slug": "virolo-to-chiesina-tergagliana",
+      "gloss": "path 184A from Virolo up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Chiesina Tergagliana, and back the same way"
+    },
+    "apuane-osm-terrinca-levigliani": {
+      "name": "Terrinca to Levigliani",
+      "slug": "terrinca-to-levigliani",
+      "gloss": "path SAV T05 from Terrinca up through the woods and open slopes of the Alta Versilia to Levigliani, and back the same way"
+    },
+    "apuane-osm-basati-minazzana": {
+      "name": "Basati to Minazzana",
+      "slug": "basati-to-minazzana",
+      "gloss": "path SAV T03 from Basati up through the woods and open slopes of the Alta Versilia to Minazzana, and back the same way"
+    },
+    "apuane-osm-basati-terrinca": {
+      "name": "Basati to Terrinca",
+      "slug": "basati-to-terrinca",
+      "gloss": "path SAV T04 from Basati up through the woods and open slopes of the Alta Versilia to Terrinca, past Cave del Giardino, and back the same way"
+    },
+    "apuane-osm-fabbiano-minazzana": {
+      "name": "Fabbiano to Minazzana",
+      "slug": "fabbiano-to-minazzana",
+      "gloss": "path SAV T02 from Fabbiano up through the woods and open slopes of the Alta Versilia to Minazzana, past La Cappella, and back the same way"
     }
   }
 }

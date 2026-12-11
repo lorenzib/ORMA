@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-retignano-levigliani",
+  "distanceKm": 8.4,
+  "ascentM": 644,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 450
+    },
+    {
+      "km": 0.8,
+      "elev": 553
+    },
+    {
+      "km": 1.3,
+      "elev": 629
+    },
+    {
+      "km": 2,
+      "elev": 742
+    },
+    {
+      "km": 2.6,
+      "elev": 716
+    },
+    {
+      "km": 3.2,
+      "elev": 658
+    },
+    {
+      "km": 3.7,
+      "elev": 615
+    },
+    {
+      "km": 4.4,
+      "elev": 602
+    },
+    {
+      "km": 5,
+      "elev": 633
+    },
+    {
+      "km": 5.7,
+      "elev": 737
+    },
+    {
+      "km": 5.8,
+      "elev": 767
+    },
+    {
+      "km": 6.3,
+      "elev": 753
+    },
+    {
+      "km": 7,
+      "elev": 665
+    },
+    {
+      "km": 7.6,
+      "elev": 571
+    },
+    {
+      "km": 8.2,
+      "elev": 462
+    },
+    {
+      "km": 8.4,
+      "elev": 444
+    }
+  ]
+}

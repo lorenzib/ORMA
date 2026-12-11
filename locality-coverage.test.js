@@ -273,6 +273,27 @@ describe('The Apennines are central Italy, and take no Alpine or Ligurian trail 
   });
 });
 
+describe('The Apuan Alps and the Garfagnana are in the Apennines region, and take no Ligurian trail with them', () => {
+  const regions = loadRegions();
+  test.each([
+    ['Pania della Croce from Piglionico', 44.0300, 10.3300, 'Apuan Alps – Garfagnana'],
+    ['Monte Forato from Fornovolasco', 44.0300, 10.3450, 'Apuan Alps – Garfagnana'],
+    ['Campocecina', 44.0990, 10.1100, 'Apuan Alps – Massa and Carrara'],
+    ['Monte Matanna from Palagnana', 44.0000, 10.3450, 'Apuan Alps – Versilia'],
+  ])('%s is labelled in its own valley, in Italy', (name, lat, lng, valley) => {
+    const n = regions.nearestLocality(lat, lng);
+    expect(n.valley).toBe(valley);
+    expect(n.region).toBe('apennines');
+    expect(regions.countryForRegion(n.region)).toBe('IT');
+  });
+  test.each([
+    ['Colle del Telegrafo', 44.0930, 9.7667],
+    ['Biassa', 44.0954, 9.7753],
+  ])('%s, on the Ligurian side, stays in Liguria', (name, lat, lng) => {
+    expect(regions.nearestLocality(lat, lng).region).toBe('liguria');
+  });
+});
+
 describe('Provence & Côte d’Azur is its own French region, and the Alpine valleys stay French Alps', () => {
   const regions = loadRegions();
   test.each([

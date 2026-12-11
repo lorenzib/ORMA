@@ -710,8 +710,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1173 and 1171 with walks on the CAI paths of the Apuan Alps and
+    // the Garfagnana.
+    expect(catalogue).toHaveLength(1173);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1171);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -1,0 +1,58 @@
+{
+ "Seravezza": {
+  "lead": true,
+  "en": "Keep your dog on a lead: Seravezza’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+  "it": "Tieni il cane al guinzaglio: il Regolamento di Polizia Urbana del Comune di Seravezza lo richiede nei luoghi pubblici, sentieri compresi.",
+  "source": "Regolamento di Polizia Urbana (DCC 44/1998, mod. DCC 4/99, 34/2004, 21/2005, 16/2006, 8/2009); also Regolamento comunale tutela animali (Art. 28, lead in all public areas incl. parks; amended DCC 11 of 07/03/2017), PU Art. 41 (Animali); Tutela animali Art. 28: “Nelle pubbliche vie o in altri luoghi aperti al pubblico devono essere condotti al guinzaglio.”",
+  "link": {
+   "label": "Comune di Seravezza: Regolamento di Polizia Urbana",
+   "url": "https://www.comune.seravezza.lucca.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_54.html"
+  }
+ },
+ "Camaiore": {
+  "lead": true,
+  "en": "Keep your dog on a lead: Camaiore’s regolamento sugli animali requires a lead in public places, paths included.",
+  "it": "Tieni il cane al guinzaglio: il regolamento sugli animali del Comune di Camaiore lo richiede nei luoghi pubblici, sentieri compresi.",
+  "source": "Regolamento comunale per la tutela degli animali (DCC n. 10 of 17/03/2022, in force 16/04/2022), Art. 27 c. 2: “E' fatto obbligo di utilizzare il guinzaglio, e la museruola qualora, tenuto conto delle caratteristiche comportamentali degli animali, questi possano determinare danni”",
+  "link": {
+   "label": "Comune di Camaiore: regolamento sugli animali",
+   "url": "https://comune.camaiore.lu.it/wp-content/uploads/2024/09/REGOLAMENTO-COMUNALE-PER-LA-TUTELA-DEGLI-ANIMALI.pdf"
+  }
+ },
+ "Fosdinovo": {
+  "lead": true,
+  "en": "Keep your dog on a lead: Fosdinovo’s regolamento sugli animali requires a lead in public places, paths included.",
+  "it": "Tieni il cane al guinzaglio: il regolamento sugli animali del Comune di Fosdinovo lo richiede nei luoghi pubblici, sentieri compresi.",
+  "source": "Regolamento comunale sulla tutela degli animali (deliberation not shown); also Regolamento di Polizia Urbana DCC 40/25 of 28/11/2019, Tutela animali Art. 22 c. 2; PU Art. 39 b) (lead in 'altre aree verdi') and Art. 63 (lead/muzzle per Ministry categories): “E' fatto obbligo di utilizzare il guinzaglio e, ove sia necessario, anche la apposita museruola qualora gli animali possano determinare danni”",
+  "link": {
+   "label": "Comune di Fosdinovo: regolamento sugli animali",
+   "url": "https://comune.fosdinovo.ms.it/wp-content/uploads/sites/127/2021/07/regolamento-comunale-sulla-tutela-degli-animalib33b.pdf"
+  }
+ },
+ "Casola in Lunigiana": {
+  "lead": true,
+  "en": "Keep your dog on a lead: Casola in Lunigiana’s Regolamento di igiene requires a lead in public places, paths included.",
+  "it": "Tieni il cane al guinzaglio: il Regolamento di igiene del Comune di Casola in Lunigiana lo richiede nei luoghi pubblici, sentieri compresi.",
+  "source": "Regolamento di Igiene e Sanità (DCC 47 of 27/05/1992, mod. DCC 57/1994, 15/2010, 34/2010), Art. 13 Misure antirabbiche: “i cani, nei luoghi pubblici e nei mezzi di trasporto pubblico, devono portare la museruola e devono essere tenuti al guinzaglio”",
+  "link": {
+   "label": "Comune di Casola in Lunigiana: Regolamento di igiene",
+   "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasolalunigiana/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?CP=5&CDOC=18"
+  }
+ },
+ "Pescaglia": {
+  "lead": true,
+  "en": "Keep your dog on a lead: Pescaglia’s animal regulation requires a lead of at most 1.5 m in places open to the public (art. 27).",
+  "it": "Tieni il cane al guinzaglio: il regolamento sugli animali del Comune di Pescaglia richiede un guinzaglio di al massimo 1,5 m nei luoghi aperti al pubblico (art. 27).",
+  "source": "Regolamento comunale sulla tutela degli animali (DCC n. 28 of 20/05/2016); scanned PDF, read by OCR, Art. 27 c. 6 a)-b): “utilizzare sempre il guinzaglio ad una misura non superiore a mt 1,50 durante la conduzione dell'animale nelle aree urbane e nei luoghi aperti al pubblico”",
+  "link": {
+   "label": "Comune di Pescaglia: regolamento sugli animali",
+   "url": "https://www.comune.pescaglia.lu.it/wp-content/uploads/2024/10/regolamento-tutela-animali.pdf"
+  }
+ },
+ "Pietrasanta": {
+  "hold": true
+ },
+ "Carrara": {
+  "hold": true
+ }
+}
