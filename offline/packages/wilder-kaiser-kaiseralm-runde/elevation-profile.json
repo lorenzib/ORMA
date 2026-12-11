@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-kaiseralm-runde",
+  "distanceKm": 5,
+  "ascentM": 250,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.4,
+      "elev": 970
+    },
+    {
+      "km": 0.8,
+      "elev": 952
+    },
+    {
+      "km": 1.1,
+      "elev": 996
+    },
+    {
+      "km": 1.5,
+      "elev": 1061
+    },
+    {
+      "km": 1.9,
+      "elev": 1112
+    },
+    {
+      "km": 2.1,
+      "elev": 1148
+    },
+    {
+      "km": 2.2,
+      "elev": 1142
+    },
+    {
+      "km": 2.6,
+      "elev": 1144
+    },
+    {
+      "km": 3,
+      "elev": 1130
+    },
+    {
+      "km": 3.4,
+      "elev": 1065
+    },
+    {
+      "km": 3.7,
+      "elev": 1033
+    },
+    {
+      "km": 4.1,
+      "elev": 953
+    },
+    {
+      "km": 4.5,
+      "elev": 962
+    },
+    {
+      "km": 4.8,
+      "elev": 907
+    },
+    {
+      "km": 5,
+      "elev": 900
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-du-faucon-puget-ville",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 179,
+    "highestPointM": 360,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 43.292824,
+    "lng": 6.135771,
+    "label": "The Espace le Félibrige sports ground opposite the Salle Jean Latour (Puget-Ville), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The climb up the Colline du Défens has very steep stretches over 800 m, as the signpost warns, and the way down along the water pipe ends in a steep descent: take them slowly with your dog.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tour du Faucon loop from Puget-Ville": "Anello della Tour du Faucon da Puget-Ville",
+    "The Espace le Félibrige sports ground opposite the Salle Jean Latour (Puget-Ville), the published start": "Il centro sportivo Espace le Félibrige di fronte alla Salle Jean Latour (Puget-Ville), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The climb up the Colline du Défens has very steep stretches over 800 m, as the signpost warns, and the way down along the water pipe ends in a steep descent: take them slowly with your dog.": "La salita sulla Colline du Défens ha tratti molto ripidi per 800 m, come avverte la palina, e la discesa lungo la condotta dell’acqua finisce con un tratto ripido: affrontali con calma insieme al cane.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

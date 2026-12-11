@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "trailId": "feltre-castelli-perduti",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 250,
+    "highestPointM": 940,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.12874,
+    "lng": 12.03595,
+    "label": "Case Balest at Roncoi di Dentro, above San Gregorio nelle Alpi, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1266751,
+      "lng": 12.0430858,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1255041,
+      "lng": 12.0389384,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1153446,
+      "lng": 12.0304325,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.115259,
+      "lng": 12.029704,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1163951,
+      "lng": 12.0271401,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1187846,
+      "lng": 12.0260706,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1183875,
+      "lng": 12.0244127,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Over a third of the loop is on quiet village lanes in Roncoi: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero dei castelli perduti at Roncoi": "Il sentiero dei castelli perduti a Roncoi",
+    "Case Balest at Roncoi di Dentro, above San Gregorio nelle Alpi, the published start": "Case Balest a Roncoi di Dentro, sopra San Gregorio nelle Alpi, la partenza indicata",
+    "Over a third of the loop is on quiet village lanes in Roncoi: keep your dog on a short lead there.": "Più di un terzo dell’anello è su tranquille strade di paese a Roncoi: lì tieni il cane al guinzaglio corto."
+  }
+}

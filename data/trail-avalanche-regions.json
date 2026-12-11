@@ -187,6 +187,24 @@
       ],
       "highPoint": 182
     },
+    "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1081
+    },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1234
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1585
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "regions": [
         "CH-4124"
@@ -244,12 +262,6 @@
         "IT-23-AO-25"
       ],
       "highPoint": 2210
-    },
-    "aosta-brengon-lago-pilaz": {
-      "regions": [
-        "IT-23-AO-05"
-      ],
-      "highPoint": 1965
     },
     "aosta-buillet-colle-della-croce": {
       "regions": [
@@ -434,25 +446,12 @@
       ],
       "highPoint": 1968
     },
-    "aosta-praitou-colle-ranzola": {
-      "regions": [
-        "IT-23-AO-07"
-      ],
-      "highPoint": 2147
-    },
     "aosta-praz-becca-d-aver": {
       "regions": [
         "IT-23-AO-03",
         "IT-23-AO-05"
       ],
       "highPoint": 2442
-    },
-    "aosta-praz-col-fenetre": {
-      "regions": [
-        "IT-23-AO-03",
-        "IT-23-AO-05"
-      ],
-      "highPoint": 2167
     },
     "aosta-rognettaz-desot-chapelle-de-saint-grat": {
       "regions": [
@@ -520,17 +519,17 @@
       ],
       "highPoint": 1176
     },
-    "aosta-vollon-salomon": {
-      "regions": [
-        "IT-23-AO-07"
-      ],
-      "highPoint": 1663
-    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "regions": [
         "IT-34-BL-01"
       ],
       "highPoint": 1805
+    },
+    "arco-sat-o609-monte-velo": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1059
     },
     "arco-sentiero-dell-olivo": {
       "regions": [
@@ -662,6 +661,12 @@
       ],
       "highPoint": 1095
     },
+    "bedollo-sat-e443b-malga-stramaiolo-bassa": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1689
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "regions": [
         "AT-02-09"
@@ -737,6 +742,18 @@
         "IT-32-TN-02"
       ],
       "highPoint": 1453
+    },
+    "borgo-valsugana-sat-e208a-baite-lanzola": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1369
+    },
+    "borgo-valsugana-sat-e210-eremo-di-san-lorenzo-al-monte": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1172
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
@@ -841,6 +858,13 @@
         "IT-34-BL-04"
       ],
       "highPoint": 1943
+    },
+    "caldonazzo-sat-e220-monte-cimone": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1512
     },
     "camonica-rifugio-bozzi": {
       "regions": [
@@ -959,6 +983,33 @@
         "IT-32-TN-04"
       ],
       "highPoint": 506
+    },
+    "canavese-oa-305312972": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 778
+    },
+    "capriana-sat-e482-malga-monte-corno": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1715
+    },
+    "capriana-sat-e483-monte-corno": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1762
+    },
+    "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
+      "regions": [
+        "IT-32-TN-07"
+      ],
+      "highPoint": 2150
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "regions": [
@@ -1080,11 +1131,30 @@
       ],
       "highPoint": 2248
     },
+    "civezzano-sat-e471-montepiano": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 940
+    },
     "colle-passeggiata-intorno-al-colle": {
       "regions": [
         "IT-34-BL-01"
       ],
       "highPoint": 1460
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1857
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 982
     },
     "como-intelvi-rifugio-prabello": {
       "regions": [
@@ -1560,6 +1630,12 @@
       ],
       "highPoint": 1876
     },
+    "fiave-sat-o406-rifugio-monte-san-pietro": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 969
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "regions": [
         "IT-32-TN-07"
@@ -1664,6 +1740,20 @@
         "IT-32-TN-09"
       ],
       "highPoint": 1200
+    },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1600
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1659
     },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "regions": [
@@ -1816,6 +1906,12 @@
       ],
       "highPoint": 1910
     },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1571
+    },
     "gionghi-baita-belem-belvedere": {
       "regions": [
         "IT-32-TN-06",
@@ -1885,6 +1981,47 @@
       ],
       "highPoint": 838
     },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 924
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 941
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "regions": [
+        "AT-07-15"
+      ],
+      "highPoint": 864
+    },
+    "hall-wattens-runstboden-runde": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 925
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1288
+    },
+    "hall-wattens-walderalm-krokus": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1505
+    },
     "hausham-huberspitz-gindelalm": {
       "regions": [
         "DE-BY-40",
@@ -1934,6 +2071,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 706
+    },
+    "imer-sat-e346-chiesa-di-san-gottardo": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 999
     },
     "interlaken-axalp-woodcarvers-trail": {
       "regions": [
@@ -1989,6 +2132,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 476
+    },
+    "isera-sat-o642-malga-somator": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1372
     },
     "katschberg-herzerlweg": {
       "regions": [
@@ -2225,6 +2374,13 @@
       ],
       "highPoint": 657
     },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1151
+    },
     "lavaux-cully-epesses-rivaz": {
       "regions": [
         "CH-9111"
@@ -2242,6 +2398,30 @@
         "IT-32-TN-18"
       ],
       "highPoint": 763
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1586
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1790
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1511
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1189
     },
     "ledro-trek-low-pieve-mezzolago": {
       "regions": [
@@ -2280,6 +2460,13 @@
       ],
       "highPoint": 495
     },
+    "levico-terme-sat-e235-busa-delle-scandole": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1457
+    },
     "lienz-ederplan-runde-stronach": {
       "regions": [
         "AT-07-29",
@@ -2313,124 +2500,17 @@
       ],
       "highPoint": 1585
     },
-    "lombardy-alpe-piazza-alpe-di-mezzo": {
+    "lona-lases-sat-e470-ponte-dei-vasoni": {
       "regions": [
-        "IT-25-SO-01"
+        "IT-32-TN-15"
       ],
-      "highPoint": 1639
+      "highPoint": 2042
     },
-    "lombardy-baite-paluetta-baita-caricc": {
+    "lona-lases-sat-e474a-pian-del-gacc": {
       "regions": [
-        "IT-25-SO-03"
+        "IT-32-TN-15"
       ],
-      "highPoint": 2009
-    },
-    "lombardy-ca-donzelli-rifugio-lupi-di-brembilla": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1133
-    },
-    "lombardy-campaccio-passo-foscagno": {
-      "regions": [
-        "IT-25-SO-03"
-      ],
-      "highPoint": 2287
-    },
-    "lombardy-capanna-bruno-bocchetta-d-orimento": {
-      "regions": [
-        "IT-25-CO-01",
-        "IT-25-LC-01"
-      ],
-      "highPoint": 1330
-    },
-    "lombardy-casone-giardino-alpino-valcava": {
-      "regions": [
-        "IT-25-SO-01"
-      ],
-      "highPoint": 1899
-    },
-    "lombardy-cavallaro-piazz": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-SO-04"
-      ],
-      "highPoint": 712
-    },
-    "lombardy-cortivazzo-gatera": {
-      "regions": [
-        "IT-25-BS-02"
-      ],
-      "highPoint": 609
-    },
-    "lombardy-crandola-valsassina-chiesa-della-madonna-degli-alpini": {
-      "regions": [
-        "IT-25-LC-01"
-      ],
-      "highPoint": 1473
-    },
-    "lombardy-dosso-di-plai-pozza-di-guccione": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BS-02"
-      ],
-      "highPoint": 1423
-    },
-    "lombardy-fontane-i-puzz": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-SO-04"
-      ],
-      "highPoint": 1598
-    },
-    "lombardy-monte-alpe-zandila-passo-zandila": {
-      "regions": [
-        "IT-25-SO-03"
-      ],
-      "highPoint": 2006
-    },
-    "lombardy-pila-sette-colli": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 987
-    },
-    "lombardy-ponte-frera-lago-verde": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-SO-04"
-      ],
-      "highPoint": 2088
-    },
-    "lombardy-prescedont-bivacco-p-ferrario": {
-      "regions": [
-        "IT-25-SO-03"
-      ],
-      "highPoint": 2311
-    },
-    "lombardy-rucca-cornella": {
-      "regions": [
-        "IT-25-BS-02"
-      ],
-      "highPoint": 1005
-    },
-    "lombardy-san-michele-torre-de-busi": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 797
-    },
-    "lombardy-tagliata-passo-barbata": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1307
-    },
-    "lombardy-val-palot-malghe-in-rete-anello-5-val-palot": {
-      "regions": [
-        "IT-25-BS-02"
-      ],
-      "highPoint": 1566
+      "highPoint": 1012
     },
     "luesen-panoramaweg": {
       "regions": [
@@ -2605,12 +2685,24 @@
       ],
       "highPoint": 1629
     },
+    "mezzano-sat-e358b-capitello-di-sant-antonio": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1521
+    },
     "mezzolombardo-giro-dei-ponti": {
       "regions": [
         "IT-32-TN-11",
         "IT-32-TN-15"
       ],
       "highPoint": 223
+    },
+    "mezzolombardo-sat-o602c-al-monte-val-del-ri": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 731
     },
     "mezzolombardo-val-del-ri": {
       "regions": [
@@ -2642,6 +2734,12 @@
         "IT-32-TN-03"
       ],
       "highPoint": 500
+    },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 819
     },
     "nassfeld-ruine-khuenburg": {
       "regions": [
@@ -2686,6 +2784,13 @@
         "AT-07-22"
       ],
       "highPoint": 1913
+    },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "regions": [
+        "AT-07-20",
+        "AT-07-22"
+      ],
+      "highPoint": 1631
     },
     "oetztal-zwoelferkoepfl-issbruecke": {
       "regions": [
@@ -3457,6 +3562,12 @@
       ],
       "highPoint": 1340
     },
+    "ossana-sat-o204-lago-di-barco": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 1912
+    },
     "osttirol-berghaus-aussergschloess": {
       "regions": [
         "AT-07-24"
@@ -3626,6 +3737,12 @@
       ],
       "highPoint": 1978
     },
+    "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1673
+    },
     "palu-del-fersina-rifugio-sette-selle": {
       "regions": [
         "IT-32-TN-21"
@@ -3663,26 +3780,6 @@
       ],
       "highPoint": 1358
     },
-    "piedmont-airetta-alboni": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1452
-    },
-    "piedmont-alleve-rif": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1888
-    },
-    "piedmont-alpe-camasca-alpe-scopello": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1218
-    },
     "piedmont-alpe-colletto-rifugio-camparient": {
       "regions": [
         "IT-21-VC-01"
@@ -3695,38 +3792,11 @@
       ],
       "highPoint": 1660
     },
-    "piedmont-alpe-fluh-alpe-bill": {
-      "regions": [
-        "IT-21-VB-01"
-      ],
-      "highPoint": 1690
-    },
     "piedmont-alpe-paione-passo-di-variola": {
       "regions": [
         "IT-21-VB-01"
       ],
       "highPoint": 2226
-    },
-    "piedmont-alpetto-alpe-di-garda": {
-      "regions": [
-        "IT-21-VB-01",
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1693
-    },
-    "piedmont-ambruna-coste": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 828
-    },
-    "piedmont-angrogna-rifugio-vaccera": {
-      "regions": [
-        "IT-21-TO-01",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1491
     },
     "piedmont-arboerio-alpe-piano": {
       "regions": [
@@ -3802,13 +3872,6 @@
       ],
       "highPoint": 1813
     },
-    "piedmont-borgata-ruata-rifugio-mario-bergeretti": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1371
-    },
     "piedmont-borgata-superiore-grance-chiot": {
       "regions": [
         "IT-21-CN-03",
@@ -3829,13 +3892,6 @@
       ],
       "highPoint": 1559
     },
-    "piedmont-calcinere-meire": {
-      "regions": [
-        "IT-21-CN-03",
-        "IT-21-CN-05"
-      ],
-      "highPoint": 1092
-    },
     "piedmont-carello-santuario-della-madonna-della-bassa": {
       "regions": [
         "IT-21-TO-02",
@@ -3850,12 +3906,6 @@
       ],
       "highPoint": 1378
     },
-    "piedmont-casate-cappella-del-vago": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 695
-    },
     "piedmont-cascina-cucherna-bocchetta-di-pontiggie": {
       "regions": [
         "IT-21-VC-01"
@@ -3867,13 +3917,6 @@
         "IT-21-VC-01"
       ],
       "highPoint": 1520
-    },
-    "piedmont-cascina-san-rocco-san-costanzo": {
-      "regions": [
-        "IT-21-CN-03",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 921
     },
     "piedmont-case-cota-pilone-del-merlo": {
       "regions": [
@@ -3888,13 +3931,6 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1271
-    },
-    "piedmont-case-preus-pugnetto": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 822
     },
     "piedmont-case-roccreus-colle-matteo": {
       "regions": [
@@ -3947,38 +3983,12 @@
       ],
       "highPoint": 1033
     },
-    "piedmont-cottarone-colletto-souiran": {
-      "regions": [
-        "IT-21-TO-01",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1820
-    },
-    "piedmont-cravegna-alpe-agaru": {
-      "regions": [
-        "IT-21-VB-02"
-      ],
-      "highPoint": 1373
-    },
     "piedmont-curdumpero-colle-san-giacomo": {
       "regions": [
         "IT-21-TO-03",
         "IT-21-TO-04"
       ],
       "highPoint": 1446
-    },
-    "piedmont-dreuza-alpe-dai": {
-      "regions": [
-        "IT-21-VB-02"
-      ],
-      "highPoint": 1021
-    },
-    "piedmont-essimonte-piccolo-pian-gelassa": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1570
     },
     "piedmont-exilles-serre-la-garde": {
       "regions": [
@@ -3987,27 +3997,6 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1220
-    },
-    "piedmont-fau-sea-di-torre": {
-      "regions": [
-        "IT-21-TO-01",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1298
-    },
-    "piedmont-favella-colle-arponetto": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1394
-    },
-    "piedmont-ferrere-bassa-di-colombart": {
-      "regions": [
-        "IT-21-CN-02",
-        "IT-21-CN-03"
-      ],
-      "highPoint": 2452
     },
     "piedmont-garessio-2000-gias-del-roccassone": {
       "regions": [
@@ -4094,18 +4083,6 @@
       ],
       "highPoint": 1332
     },
-    "piedmont-la-piana-chiesa-di-sant-agostino": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1235
-    },
-    "piedmont-lanciano-tre-fontane": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 676
-    },
     "piedmont-langer-colle-dell-arpione": {
       "regions": [
         "IT-21-CN-02",
@@ -4119,13 +4096,6 @@
         "IT-21-VC-01"
       ],
       "highPoint": 1976
-    },
-    "piedmont-macra-sentiero-dei-ciclamini": {
-      "regions": [
-        "IT-21-CN-03",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 1113
     },
     "piedmont-madonna-della-neve-san-bernardo-di-mares": {
       "regions": [
@@ -4154,13 +4124,6 @@
       ],
       "highPoint": 1223
     },
-    "piedmont-molar-del-lupo-colle-lunella": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1398
-    },
     "piedmont-montata-il-palazzo": {
       "regions": [
         "IT-21-VC-01"
@@ -4173,6 +4136,97 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1248
+    },
+    "piedmont-oa-803866943": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 830
+    },
+    "piedmont-oa-804380804": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 868
+    },
+    "piedmont-oa-804474832": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1134
+    },
+    "piedmont-oa-804474838": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 915
+    },
+    "piedmont-oa-804474855": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1232
+    },
+    "piedmont-oa-804506000": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1840
+    },
+    "piedmont-oa-804949059": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1362
+    },
+    "piedmont-oa-805363206": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1522
+    },
+    "piedmont-oa-806631087": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1619
+    },
+    "piedmont-oa-808939455": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1039
+    },
+    "piedmont-oa-809202167": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1502
+    },
+    "piedmont-oa-809848066": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1963
+    },
+    "piedmont-oa-811967766": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1404
     },
     "piedmont-parou-colletto-pourachet": {
       "regions": [
@@ -4187,26 +4241,12 @@
       ],
       "highPoint": 1779
     },
-    "piedmont-perini-colle-lunelle": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1323
-    },
     "piedmont-pessinea-tornetti": {
       "regions": [
         "IT-21-TO-03",
         "IT-21-TO-04"
       ],
       "highPoint": 1235
-    },
-    "piedmont-pestarena-bivacco-amici-della-val-moriana": {
-      "regions": [
-        "IT-21-VB-01",
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1782
     },
     "piedmont-pian-della-regina-gias-del-piz": {
       "regions": [
@@ -4234,12 +4274,6 @@
       ],
       "highPoint": 1407
     },
-    "piedmont-pioda-chiesa-di-santa-marta": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 688
-    },
     "piedmont-ponte-dei-baulei-sella-vaneccio": {
       "regions": [
         "IT-21-VC-01"
@@ -4251,13 +4285,6 @@
         "IT-21-VB-02"
       ],
       "highPoint": 1152
-    },
-    "piedmont-ponte-rosso-colle-della-croce-nera": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 859
     },
     "piedmont-ponte-terribile-cima-del-bosco": {
       "regions": [
@@ -4272,13 +4299,6 @@
         "IT-21-CN-03"
       ],
       "highPoint": 1575
-    },
-    "piedmont-quarti-sella-del-gavo": {
-      "regions": [
-        "IT-21-CN-01",
-        "IT-21-CN-05"
-      ],
-      "highPoint": 1660
     },
     "piedmont-rimasco-alpe-le-teste": {
       "regions": [
@@ -4313,23 +4333,11 @@
       ],
       "highPoint": 1612
     },
-    "piedmont-rovegro-erfo": {
-      "regions": [
-        "IT-21-VB-03"
-      ],
-      "highPoint": 681
-    },
     "piedmont-ruspesso-monte-faie": {
       "regions": [
         "IT-21-VB-03"
       ],
       "highPoint": 1324
-    },
-    "piedmont-sagliano-micca-cascina-san-martino": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 973
     },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "regions": [
@@ -4343,13 +4351,6 @@
         "IT-21-VB-02"
       ],
       "highPoint": 1995
-    },
-    "piedmont-san-pietro-alpe-cavallo": {
-      "regions": [
-        "IT-21-VB-01",
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1360
     },
     "piedmont-sant-antonio-raso": {
       "regions": [
@@ -4371,21 +4372,6 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1829
-    },
-    "piedmont-tetti-pra-del-soglio-tetto-luchinet": {
-      "regions": [
-        "IT-21-CN-02",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 1149
-    },
-    "piedmont-tetto-croce-passo-ceresole": {
-      "regions": [
-        "IT-21-CN-02",
-        "IT-21-CN-04",
-        "IT-21-CN-05"
-      ],
-      "highPoint": 1595
     },
     "piedmont-tetto-rivoira-tetto-fustin": {
       "regions": [
@@ -4452,12 +4438,6 @@
       ],
       "highPoint": 1723
     },
-    "piedmont-vigino-oratorio-della-madonna-del-carmine": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 825
-    },
     "piedmont-villaggio-albaron-chios": {
       "regions": [
         "IT-21-TO-01",
@@ -4478,6 +4458,42 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1162
+    },
+    "pieve-tesino-sat-e330-monte-lefre": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1407
+    },
+    "pieve-tesino-sat-e365-malga-ravetta-di-sotto": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1837
+    },
+    "pieve-tesino-sat-e367-malga-val-del-lago": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1828
+    },
+    "pieve-tesino-sat-e397b-pra-castellana": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1207
+    },
+    "pinzolo-sat-o277-lago-ritort": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 2060
+    },
+    "pinzolo-sat-o355-malga-scale-ruderi": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 1668
     },
     "plazze-di-tret-giro-del-lago": {
       "regions": [
@@ -4510,6 +4526,13 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 2298
+    },
+    "predaia-sat-o533-sella-di-favogna": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1583
     },
     "pregasina-punta-larici": {
       "regions": [
@@ -4609,6 +4632,18 @@
       ],
       "highPoint": 1666
     },
+    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1964
+    },
+    "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1301
+    },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "regions": [
         "IT-32-TN-13"
@@ -4665,11 +4700,30 @@
       ],
       "highPoint": 306
     },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1684
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1498
+    },
     "rovereto-camminando-nella-pace": {
       "regions": [
         "IT-32-TN-14"
       ],
       "highPoint": 362
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1578
     },
     "san-martin-vi-goma": {
       "regions": [
@@ -4858,6 +4912,24 @@
       ],
       "highPoint": 1008
     },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1390
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1730
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1847
+    },
     "sentiero-del-trenino": {
       "regions": [
         "IT-32-BZ-18",
@@ -4883,6 +4955,12 @@
         "CH-4121"
       ],
       "highPoint": 1032
+    },
+    "sover-sat-e469-baita-monte-pat": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1500
     },
     "spitzingsee-barrierefreier-wanderweg": {
       "regions": [
@@ -4910,6 +4988,20 @@
         "IT-32-TN-18"
       ],
       "highPoint": 654
+    },
+    "storo-sat-o259b-passo-delle-cornelle": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-BS-02",
+        "IT-32-TN-02"
+      ],
+      "highPoint": 2008
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1298
     },
     "surselva-brigels-la-cuorta": {
       "regions": [
@@ -4988,6 +5080,13 @@
       ],
       "highPoint": 1197
     },
+    "telve-sat-e310a-malga-cadinello-alta": {
+      "regions": [
+        "IT-32-TN-07",
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1958
+    },
     "tenna-anello-del-colle": {
       "regions": [
         "IT-32-TN-10"
@@ -5000,11 +5099,41 @@
       ],
       "highPoint": 617
     },
+    "tenno-sat-o412-malga-di-tenno": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1557
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1024
+    },
     "terragnolo-forra-del-lupo": {
       "regions": [
         "IT-32-TN-14"
       ],
       "highPoint": 1488
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1586
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1399
+    },
+    "terre-d-adige-sat-o681-molinel": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 838
     },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "regions": [
@@ -5019,11 +5148,30 @@
       ],
       "highPoint": 643
     },
+    "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
+      "regions": [
+        "IT-32-TN-08",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 2185
+    },
     "trambileno-eremo-lago-san-colombano": {
       "regions": [
         "IT-32-TN-14"
       ],
       "highPoint": 307
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1826
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1390
     },
     "traversella-le-miniere": {
       "regions": [
@@ -5237,6 +5385,31 @@
         "IT-32-TN-10"
       ],
       "highPoint": 1713
+    },
+    "trento-sat-e403a-sella-di-val-mistai": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1032
+    },
+    "trento-sat-e419a-sella-del-celvet": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 673
+    },
+    "trento-sat-e431b-maso-dei-cucchi": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 805
+    },
+    "trento-sat-e441-rifugio-maranza": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1078
     },
     "tret-cascata-punto-panoramico": {
       "regions": [
@@ -5618,6 +5791,38 @@
       ],
       "highPoint": 1374
     },
+    "vallarsa-sat-e117-passo-buole": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1449
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1401
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1420
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "regions": [
+        "IT-32-TN-14",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1457
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "regions": [
+        "IT-32-TN-14",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1603
+    },
     "valle-gesso-colletto-della-lausa": {
       "regions": [
         "IT-21-CN-02",
@@ -5818,6 +6023,13 @@
       ],
       "highPoint": 991
     },
+    "valsusa-rifugio-toesca": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1696
+    },
     "valsusa-san-giorio-geat-montebenedetto": {
       "regions": [
         "IT-21-TO-02",
@@ -5928,6 +6140,12 @@
       ],
       "highPoint": 2052
     },
+    "vermiglio-sat-o111a-passo-del-tonale": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 1974
+    },
     "viamala-lueschersee-glaspass": {
       "regions": [
         "CH-5214",
@@ -5952,6 +6170,12 @@
         "AT-02-13"
       ],
       "highPoint": 552
+    },
+    "ville-d-anaunia-sat-o311-malga-tassulla": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 2085
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "regions": [
@@ -6101,6 +6325,66 @@
         "AT-02-12-02"
       ],
       "highPoint": 1018
+    },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1235
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 729
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 935
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1138
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1009
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1148
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1028
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1334
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 737
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [
