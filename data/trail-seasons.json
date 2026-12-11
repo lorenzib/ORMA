@@ -10785,6 +10785,78 @@
         }
       }
     },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "highPoint": 903,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 903
+      }
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "highPoint": 1314,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1314
+      }
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
+      }
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "highPoint": 707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 707
+      }
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
+      }
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "highPoint": 1071,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1071
+      }
+    },
     "sierre-miege-bisse-neuf-venthone": {
       "highPoint": 1032,
       "recommended": {

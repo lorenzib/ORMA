@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:10:22.792Z",
+  "generatedAt": "2026-12-10T23:27:27.430Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -926,9 +926,16 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 0,
-      "trails": "data/regions/apennines-trails.js?v=5c23f1a8921e",
-      "details": {},
+      "trailCount": 6,
+      "trails": "data/regions/apennines-trails.js?v=6b644605e044",
+      "details": {
+        "sibillini-n4-amandola-garulla-fragili-equilibri": "data/trail-details/sibillini-n4-amandola-garulla-fragili-equilibri.js?v=86be1ad7a011",
+        "sibillini-n5-montefortino-colori-del-vento": "data/trail-details/sibillini-n5-montefortino-colori-del-vento.js?v=f6b6f35ed0dc",
+        "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": "data/trail-details/sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste.js?v=172bbb8090b4",
+        "sibillini-n14-bolognola-fra-i-camosci": "data/trail-details/sibillini-n14-bolognola-fra-i-camosci.js?v=635132b32240",
+        "sibillini-n15-san-ginesio-san-liberato-faggio": "data/trail-details/sibillini-n15-san-ginesio-san-liberato-faggio.js?v=4894f6d28fdf",
+        "sibillini-n16-cessapalombo-tribbio-antico-bosco": "data/trail-details/sibillini-n16-cessapalombo-tribbio-antico-bosco.js?v=2342be3718a8"
+      },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
@@ -1822,6 +1829,12 @@
     "aschau-baernsee-naturerlebnisweg": "bavaria",
     "aschau-bankerlweg": "bavaria",
     "unternogg-hohe-bleick": "bavaria",
+    "sibillini-n4-amandola-garulla-fragili-equilibri": "apennines",
+    "sibillini-n5-montefortino-colori-del-vento": "apennines",
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": "apennines",
+    "sibillini-n14-bolognola-fra-i-camosci": "apennines",
+    "sibillini-n15-san-ginesio-san-liberato-faggio": "apennines",
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": "apennines",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2762,6 +2775,12 @@
     "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
     "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
     "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
+    "sibillini-n4-amandola-garulla-fragili-equilibri": "amandola-garulla-sentiero-natura-n4",
+    "sibillini-n5-montefortino-colori-del-vento": "montefortino-sentiero-natura-n5-colori-del-vento",
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": "castelsantangelo-sul-nera-nocelleto-sentiero-natura-n11",
+    "sibillini-n14-bolognola-fra-i-camosci": "bolognola-sentiero-natura-n14-camosci",
+    "sibillini-n15-san-ginesio-san-liberato-faggio": "san-ginesio-san-liberato-sentiero-natura-n15",
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": "cessapalombo-tribbio-sentiero-natura-n16",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3640,6 +3659,12 @@
     "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
     "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
     "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
+    "amandola-garulla-sentiero-natura-n4": "sibillini-n4-amandola-garulla-fragili-equilibri",
+    "montefortino-sentiero-natura-n5-colori-del-vento": "sibillini-n5-montefortino-colori-del-vento",
+    "castelsantangelo-sul-nera-nocelleto-sentiero-natura-n11": "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste",
+    "bolognola-sentiero-natura-n14-camosci": "sibillini-n14-bolognola-fra-i-camosci",
+    "san-ginesio-san-liberato-sentiero-natura-n15": "sibillini-n15-san-ginesio-san-liberato-faggio",
+    "cessapalombo-tribbio-sentiero-natura-n16": "sibillini-n16-cessapalombo-tribbio-antico-bosco",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

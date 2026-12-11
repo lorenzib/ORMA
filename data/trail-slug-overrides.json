@@ -3793,6 +3793,36 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "name": "Sentiero Natura N4 “Fragili Equilibri”: a loop from Garulla Superiore above Amandola",
+      "slug": "amandola-garulla-sentiero-natura-n4",
+      "gloss": "Sentiero Natura N4 of the Monti Sibillini National Park, “Fragili Equilibri”, a loop from the hamlet of Garulla Superiore above Amandola on tracks and paths through coppice woods and past the scattered hamlets of the hills, a landscape shaped by farming and forestry"
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "name": "Sentiero Natura N5 “I Colori del Vento”: a loop near Isola San Biagio below Montefortino",
+      "slug": "montefortino-sentiero-natura-n5-colori-del-vento",
+      "gloss": "Sentiero Natura N5 of the Monti Sibillini National Park, “I Colori del Vento”, a loop near Isola San Biagio in the commune of Montefortino on tracks and dirt roads through holm oak and beech woods and open hillsides, known for its colours in autumn"
+    },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "name": "Sentiero Natura N11 “Presenze Nascoste”: a woodland loop from Nocelleto (Castelsantangelo sul Nera)",
+      "slug": "castelsantangelo-sul-nera-nocelleto-sentiero-natura-n11",
+      "gloss": "Sentiero Natura N11 of the Monti Sibillini National Park, “Presenze Nascoste”, a short woodland loop from the hamlet of Nocelleto in the commune of Castelsantangelo sul Nera, in woods where with luck you may glimpse the animals that shelter there"
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "name": "Sentiero Natura N14 “Passeggiando fra i Camosci”: a loop through the woods above Bolognola",
+      "slug": "bolognola-sentiero-natura-n14-camosci",
+      "gloss": "Sentiero Natura N14 of the Monti Sibillini National Park, “Passeggiando fra i Camosci”, a loop from the village of Bolognola up through the woods along the chamois enclosure on the crags above the village, where the chamois brought back to the Sibillini in 2006 can be watched"
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "name": "Sentiero Natura N15 “Il Faggio”: a short woodland loop at San Liberato (San Ginesio)",
+      "slug": "san-ginesio-san-liberato-sentiero-natura-n15",
+      "gloss": "Sentiero Natura N15 of the Monti Sibillini National Park, “Il Faggio: il Signore dei Boschi”, a short loop by the hamlet of San Liberato in the commune of San Ginesio, through coppice woods shaped by centuries of farming and forestry"
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "name": "Sentiero Natura N16 “Un Antico Bosco che si Rinnova”: a loop from Tribbio (Cessapalombo)",
+      "slug": "cessapalombo-tribbio-sentiero-natura-n16",
+      "gloss": "Sentiero Natura N16 of the Monti Sibillini National Park, “Un Antico Bosco che si Rinnova”, a loop from the hamlet of Tribbio in the commune of Cessapalombo, between hill and mountain through thick woods of downy oak, hornbeam and manna ash"
     }
   }
 }
