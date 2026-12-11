@@ -847,6 +847,118 @@
         "highPoint": 1095
       }
     },
+    "belalp-kugelbahnenweg-rischinerwald": {
+      "highPoint": 1516,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Kugelbahnenweg Rischinerwald (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/57020848",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "belalp-mund-finnen": {
+      "highPoint": 1633,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Rundwanderung Mund - Finnen (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/55656483",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "belalp-mund-kapelle-gstein": {
+      "highPoint": 1206,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Mund - Kapelle Gstein (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/55772806",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "belalp-salwald-brischeru": {
+      "highPoint": 2066,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Rundwanderung Salwald-Brischeru (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/55668767",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "belalp-veronikas-urwald": {
+      "highPoint": 1516,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Veronikas Urwald (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/29488845",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "belalp-veros-hexenweg-blindtal": {
+      "highPoint": 1335,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Blatten-Belalp Tourismus, Veros Hexenweg Blindtal (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/25944603",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "highPoint": 748,
       "recommended": {

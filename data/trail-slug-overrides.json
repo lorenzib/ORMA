@@ -3793,6 +3793,36 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "belalp-salwald-brischeru": {
+      "name": "Up to the Brischeru alp from the Salwald above Mund",
+      "slug": "salwald-brischeru-mund",
+      "gloss": "a loop from the Salwald above Mund by the hamlet of Chaschtler, up a steep slope to the Brischeru alp at about 2,000 m with a wide view of the Valais Alps, and down its east side"
+    },
+    "belalp-kugelbahnenweg-rischinerwald": {
+      "name": "The marble-run path through the Rischinerwald at Blatten",
+      "slug": "kugelbahnenweg-rischinerwald-blatten",
+      "gloss": "a short family loop from Blatten bei Naters through the Rischinerwald forest past six marble runs carved from fallen trees"
+    },
+    "belalp-veros-hexenweg-blindtal": {
+      "name": "Down into the Blindtal on Vero’s witch path from Blatten",
+      "slug": "veros-hexenweg-blindtal",
+      "gloss": "a there-and-back walk from Blatten bei Naters down a themed forest path into the wild little Blindtal valley, with puzzles for children and picnic spots by the Bruchji stream"
+    },
+    "belalp-mund-kapelle-gstein": {
+      "name": "From Mund down to the rock chapel of Gstein",
+      "slug": "mund-kapelle-gstein",
+      "gloss": "a loop from the saffron village of Mund down by the hamlet of Warbflie to the pilgrimage chapel of Gstein, hidden under a huge overhanging boulder, and back up"
+    },
+    "belalp-mund-finnen": {
+      "name": "From Mund over the Chastler to Finnen",
+      "slug": "mund-finnen-rundwanderung",
+      "gloss": "a loop from the saffron village of Mund through meadows and old hamlets up to the Chastler and down to the larch pastures of Finnen, out to an old gallows viewpoint and back lower down"
+    },
+    "belalp-veronikas-urwald": {
+      "name": "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten",
+      "slug": "veronikas-urwald-blatten",
+      "gloss": "a short loop from Blatten bei Naters through the Chastelwald, an old-growth forest reserve left to grow wild, out to the Burgen viewpoint above the village"
     }
   }
 }

@@ -6817,6 +6817,54 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "belalp-salwald-brischeru": {
+      "url": "https://www.outdooractive.com/de/r/55668767",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Rundwanderung Salwald-Brischeru",
+      "quote": "Mittel · Strecke 5,7 km · Dauer 2:15 h · Aufstieg 471 hm · Abstieg 470 hm · Höchster Punkt 2.063 m · Tiefster Punkt 1.592 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
+    },
+    "belalp-kugelbahnenweg-rischinerwald": {
+      "url": "https://www.outdooractive.com/de/r/57020848",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Kugelbahnenweg Rischinerwald",
+      "quote": "Mittel · Strecke 3,4 km · Dauer 1:20 h · Aufstieg 186 hm · Abstieg 188 hm · Höchster Punkt 1.513 m · Tiefster Punkt 1.327 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
+    },
+    "belalp-veros-hexenweg-blindtal": {
+      "url": "https://www.outdooractive.com/de/r/25944603",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Veros Hexenweg Blindtal",
+      "quote": "Leicht · Strecke 2,2 km · Dauer 0:40 h · Aufstieg 0 hm · Abstieg 268 hm · Höchster Punkt 1.327 m · Tiefster Punkt 1.059 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
+    },
+    "belalp-mund-kapelle-gstein": {
+      "url": "https://www.outdooractive.com/de/r/55772806",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Mund - Kapelle Gstein",
+      "quote": "Mittel · Strecke 5,6 km · Dauer 2:15 h · Aufstieg 404 hm · Abstieg 404 hm · Höchster Punkt 1.186 m · Tiefster Punkt 783 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
+    },
+    "belalp-mund-finnen": {
+      "url": "https://www.outdooractive.com/de/r/55656483",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Rundwanderung Mund - Finnen",
+      "quote": "Mittel · Strecke 9,3 km · Dauer 3:15 h · Aufstieg 435 hm · Abstieg 437 hm · Höchster Punkt 1.625 m · Tiefster Punkt 1.188 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
+    },
+    "belalp-veronikas-urwald": {
+      "url": "https://www.outdooractive.com/de/r/29488845",
+      "publisher": "Blatten-Belalp Tourismus (the Blatten-Belalp tourist board, on Outdooractive)",
+      "name": "Veronikas Urwald",
+      "quote": "Leicht · Strecke 2,6 km · Dauer 1:10 h · Aufstieg 208 hm · Abstieg 206 hm · Höchster Punkt 1.519 m · Tiefster Punkt 1.327 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:00:00.000Z"
     }
   }
 }

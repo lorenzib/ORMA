@@ -99351,6 +99351,410 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'belalp-salwald-brischeru': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Rundwanderung Salwald-Brischeru”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 5.7 km, 471 m up and 470 m down, 2:15 h, Mittel. Drawn 5.77 km on 27 OSM ways, clean loop. Commune: Naters (Mund). Roads: none; lanes 7%. OSM: about 2.9 km mountain_hiking: T2 caution line. Board months April to October. Map picture.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Salwald – Chaschtler – Brischeru (Mund, Naters)",
+      distance: 5.7,
+      elevation: 471,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Salwald restaurant above Mund (car park; Mund is reached from Brig or Visp, PostBus to Mund).",
+        "sequence": "From the Salwald walk gently to the hamlet of Chaschtler. From there the real climb begins, up the steep slope to the Brischeru alp at about 2,000 m; look back often over the Valais peaks. At Brischeru the view opens from the Dents du Midi to the Goms, with the Fletschhorn, the Mischabel, the Matterhorn and the Weisshorn. Come down on the east side of Brischeru back to the Salwald.",
+        "switches": "Salwald; level to Chaschtler; steep climb to the Brischeru alp; down the east side back to the Salwald.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Rundwanderung Salwald-Brischeru",
+            "url": "https://www.outdooractive.com/de/r/55668767",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Brischeru alp above Mund with the Valais peaks): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.7 km from The Salwald restaurant above Mund, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 5.8 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Salwald by Chaschtler up to the Brischeru alp and down its east side, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.7 km, 471 m up and down, 2:15 h (Blatten-Belalp Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Rundwanderung Salwald-Brischeru”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb to Brischeru is steep, and about 2.9 km is a narrow mountain path (graded T2): wear proper shoes and keep your dog close","Cattle may graze the Brischeru alp in summer: Valais law asks for a lead near livestock"],
+      terrainType: "Mountain paths and forest tracks",
+      shadeDescription: "Mostly shaded by larch forest, open at the Brischeru alp.",
+      terrainDescription: "A short but steep mountain loop high above the Rhône valley: forest paths to a hamlet, a steep climb on a narrow path to an alp at 2,000 m, and a descent on its other side.",
+      waterDescription: "The Salwald restaurant is at the start. No water on the climb: bring plenty and a bowl.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start at the Salwald above Mund: a 5.7 km loop with 471 m of climb, about 2 h 15.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Rundwanderung Salwald-Brischeru", url: "https://www.outdooractive.com/de/r/55668767" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.317632, lng: 7.917394, label: "The Salwald restaurant above Mund" },
+      desc: "A steep loop from the Salwald above Mund to the Brischeru alp at 2,000 m, with a view from the Dents du Midi to the Matterhorn, and back down. 5.7 km, about 2 h 15."
+    },
+    'belalp-kugelbahnenweg-rischinerwald': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Kugelbahnenweg Rischinerwald”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 3.4 km, 186 m up and 188 m down, 1:20 h. Drawn 3.35 km on 29 OSM ways, clean loop. A forest walk past six wooden marble runs made from fallen trees by the Massa forest service: a nature walk. Commune: Naters (Blatten). Roads: none for through traffic; lanes 21% (Rischinustrasse and the Reka holiday-village access). Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Blatten bei Naters – Rischinerwald",
+      distance: 3.4,
+      elevation: 186,
+      hours: '1.33',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the trailhead in Blatten bei Naters, near the valley station of the Belalp cable car (PostBus from Brig to Blatten; car park).",
+        "sequence": "From Blatten follow the marble-run path into the Rischinerwald. The path climbs steadily but gently through the forest past six marble runs built from fallen trunks and deadwood, and loops back down to Blatten.",
+        "switches": "From Blatten into the Rischinerwald; past the six marble runs; back down to Blatten.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Kugelbahnenweg Rischinerwald",
+            "url": "https://www.outdooractive.com/de/r/57020848",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of a wooden marble run in the Rischinerwald above Blatten): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.4 km from The trailhead in Blatten bei Naters, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The marble-run path from Blatten up through the Rischinerwald past six marble runs and back down, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.4 km, 186 m up and down, 1:20 h (Blatten-Belalp Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Kugelbahnenweg Rischinerwald”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Children play with wooden marbles at the runs: keep your dog close and on a lead there"],
+      terrainType: "Forest paths and quiet lanes",
+      shadeDescription: "Mostly shaded by the Rischinerwald.",
+      terrainDescription: "A gentle forest loop above the mountain village of Blatten, on paths through the Rischinerwald past wooden marble runs, with short stretches of quiet lane.",
+      waterDescription: "Restaurants in Blatten. Bring water and a bowl.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start in Blatten bei Naters: a 3.4 km loop with 186 m of climb, about 1 h 20. Wooden marbles are sold at the tourist office.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Kugelbahnenweg Rischinerwald", url: "https://www.outdooractive.com/de/r/57020848" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.35865, lng: 7.983903, label: "The trailhead in Blatten bei Naters" },
+      desc: "A short family loop through the forest above Blatten past six marble runs made from fallen trees. 3.4 km, about 1 h 20."
+    },
+    'belalp-veros-hexenweg-blindtal': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Veros Hexenweg Blindtal”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way downhill: 2.2 km, 268 m down, 0:40 h, Leicht; built there and back (4.4 km, 268 m up and down, 2:00 h by DIN 33466). Drawn 2.23 km on 15 OSM ways, clean line. A themed forest path down into the Blindtal valley with picnic and barbecue spots: a nature walk. Commune: Naters. Roads: none. Board months June to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Blatten bei Naters – Blindtal",
+      distance: 4.4,
+      elevation: 268,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Blatten-Belalp Tourismus publishes this path one way on Outdooractive (2.2 km, 268 m down, 40 minutes) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 4.4 km with 268 m down and 268 m back up. The time, about 2 h, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Blatten bei Naters, by the tourist office (PostBus from Brig; car park at the Belalp cable car).",
+        "sequence": "From Blatten find the first clue with the telescope, then follow the witch path down through the forest into the Blindtal, a wild little valley between Naters and Blatten, solving puzzles along the way. Cool your feet in the Bruchji stream at the bottom, then climb back up the same path to Blatten.",
+        "switches": "From Blatten down the witch path into the Blindtal; the Bruchji stream at the bottom; back up the same way.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Veros Hexenweg Blindtal",
+            "url": "https://www.outdooractive.com/de/r/25944603",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest path in the Blindtal below Blatten): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from Blatten bei Naters, by the tourist office, as Blatten-Belalp Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Vero’s witch path from Blatten down through the forest into the Blindtal and back up, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 268 m down, 40 minutes (Blatten-Belalp Tourismus on Outdooractive). There and back on the same path: 4.4 km with 268 m down and 268 m back up, between 1,059 m in the Blindtal and 1,327 m in Blatten; about 2 h measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Veros Hexenweg Blindtal”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The way back climbs 268 m: give your dog a rest and a drink at the stream first"],
+      terrainType: "Forest path",
+      shadeDescription: "Almost all shaded by the forest.",
+      terrainDescription: "A forest path that drops steadily from the mountain village of Blatten into a wild side valley with a stream, picnic tables and barbecue spots; the way back is the same climb.",
+      waterDescription: "The Bruchji stream runs through the Blindtal. Bring a bowl.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start in Blatten bei Naters: about 4.4 km there and back with 268 m of climb on the way back, about 2 h. The puzzle sheets are at the Blatten tourist office.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Veros Hexenweg Blindtal", url: "https://www.outdooractive.com/de/r/25944603" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.358411, lng: 7.984145, label: "Blatten bei Naters, by the tourist office" },
+      desc: "A forest path from Blatten down into the wild little Blindtal, with puzzles for children and a stream at the bottom, and back up. 4.4 km, about 2 h."
+    },
+    'belalp-mund-kapelle-gstein': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Mund - Kapelle Gstein”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // A lollipop as the board draws it: 5.6 km, 404 m up and down, 2:15 h, Mittel. Drawn 5.55 km on 24 OSM ways, 17% walked twice (the first and last 400 m out of Mund) and a 51 m dip into the hamlet of Unner Warbflie at km 4.66 (declared as a side trip). Down by the hamlet of Warbflie to the rock chapel of Gstein, under an overhanging boulder: the path runs through dry slopes and forest, a nature walk. Commune: Naters (Mund). Roads: none for through traffic; lanes 21% (Warbflie, Unner Warbflie). OSM: 840 m mountain_hiking: T2 caution line. Board months April to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mund – Warbflie – Gstein (Naters)",
+      distance: 5.6,
+      elevation: 404,
+      hours: '2.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Mund down to the Gstein chapel and back, with the first and last 400 m on the same path, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village centre of Mund, the saffron village above Brig (PostBus from Brig or Visp to Mund).",
+        "sequence": "From Mund walk down by the hamlet of Warbflie to the Gstein, where the pilgrimage chapel hides beneath a huge overhanging boulder topped by an eight-metre wooden cross. Then climb back up through the hamlets to Mund.",
+        "switches": "From Mund down by Warbflie to the Gstein chapel; back up through Unner Warbflie to Mund.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Mund - Kapelle Gstein",
+            "url": "https://www.outdooractive.com/de/r/55772806",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Gstein rock chapel under its boulder below Mund): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.6 km from The village centre of Mund, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 24 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Mund by Warbflie to the Gstein chapel and back, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.6 km, 404 m up and down, 2:15 h (Blatten-Belalp Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Mund - Kapelle Gstein”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The slopes face south and are hot in summer: walk early or in spring and autumn, and carry water for your dog","About 840 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close"],
+      terrainType: "Paths and hamlet lanes",
+      shadeDescription: "Mostly open on the sunny slopes, with some forest near Gstein.",
+      terrainDescription: "A loop on the sunny slopes above the Rhône: down paths and old hamlet lanes to a rock chapel under a boulder, and a steady climb back, partly on a narrow path.",
+      waterDescription: "No water on the way outside Mund: bring plenty and a bowl, especially in summer.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start in Mund: a 5.6 km loop with 404 m of climb, about 2 h 15. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Mund - Kapelle Gstein", url: "https://www.outdooractive.com/de/r/55772806" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.66,"note":"A few metres into the hamlet of Unner Warbflie and back, as the board’s own line goes."}],
+      walkedTwice: [
+        { from: 0, to: 0.4, note: "The path out of Mund, on the way out, as the board’s own line goes." },
+        { from: 5.12, to: 5.54, note: "The same path back up into Mund at the end." }
+      ],
+      startPoint: { lat: 46.314634, lng: 7.941562, label: "The village centre of Mund" },
+      desc: "A loop from the saffron village of Mund down to a pilgrimage chapel hidden under a huge boulder, and back up through old hamlets. 5.6 km, about 2 h 15."
+    },
+    'belalp-mund-finnen': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Rundwanderung Mund - Finnen”, drawn on 54 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 9.3 km, 435 m up and 437 m down, 3:15 h, Mittel. Drawn 9.21 km on 54 OSM ways, clean loop; a 99 m spur at km 4.85 out to the cross and gallows viewpoint at Finnen (declared as a side trip, named by the board). Through meadows and old hamlets to the Chastler and the larch pastures of Finnen: a nature walk. Communes: Naters (Mund) and Eggerberg (Finnen). Roads: none for through traffic; hamlet lanes about 21% (Färchu, Brich, Tähischinu), under half. OSM: 570 m mountain_hiking: T2 caution line. Board months April to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mund – Chastler – Finnen (Naters, Eggerberg)",
+      distance: 9.3,
+      elevation: 435,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village centre of Mund (PostBus from Brig or Visp).",
+        "sequence": "From Mund climb through meadows and old hamlets to the Chastler, with views over the Rhône valley and the Valais peaks. Go down a little to Finnen, an alpine pasture of Eggerberg recorded since 1275, and walk out to the cross and the old gallows for a rest above the Rhône valley and the Mischabel. Come back below the way you came, by Oberi Brich and Färchu, to Mund.",
+        "switches": "Up from Mund to the Chastler; down to Finnen; out to the cross and gallows viewpoint; back by Oberi Brich and Färchu to Mund.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Rundwanderung Mund - Finnen",
+            "url": "https://www.outdooractive.com/de/r/55656483",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the larch pastures of Finnen or the view over the Rhône valley from the Finnen gallows): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from The village centre of Mund, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 54 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Mund to the Chastler and Finnen, out to the cross and gallows, back by Oberi Brich and Färchu, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.3 km, 435 m up and down, 3:15 h (Blatten-Belalp Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Rundwanderung Mund - Finnen”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (54 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 570 m is a narrower mountain path (graded T2): keep your dog close","Cattle may graze round Finnen in summer: Valais law asks for a lead near livestock"],
+      terrainType: "Paths, larch pastures and hamlet lanes",
+      shadeDescription: "Partly shaded: larch woods round Finnen, open meadows near Mund.",
+      terrainDescription: "A long loop on the sunny slopes above the Rhône, through hay meadows, old wooden hamlets and larch pastures, on paths and short stretches of hamlet lane; golden in autumn.",
+      waterDescription: "The Finnubiel mountain restaurant is at Finnen. Bring water and a bowl.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start in Mund: a 9.3 km loop with 435 m of climb, about 3 h 15. Most beautiful in autumn, when the larches turn gold.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Rundwanderung Mund - Finnen", url: "https://www.outdooractive.com/de/r/55656483" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.85,"note":"Out to the cross and old gallows viewpoint at Finnen and back, as the board describes it."}],
+      startPoint: { lat: 46.314767, lng: 7.941394, label: "The village centre of Mund" },
+      desc: "A loop from Mund through meadows and old hamlets to the larch pastures of Finnen and an old gallows viewpoint over the Rhône valley, and back. 9.3 km, about 3 h 15."
+    },
+    'belalp-veronikas-urwald': {
+      // Hand audit: 10 December 2026, verified on arrival (Blatten-Belalp Tourismus on Outdooractive, queue row 56, screened 10 December 2026; Valais dog law art. 30 and the Naters police regulation).
+      // Blatten-Belalp Tourismus on Outdooractive: “Veronikas Urwald”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 2.6 km, 208 m up and 206 m down, 1:10 h, Leicht. Drawn 2.56 km on 18 OSM ways, clean loop; a 105 m spur at km 1.2 out to the Burgen viewpoint (declared as a side trip, named by the board). Through the Chastelwald natural forest reserve (about 60 ha left to grow wild): the board asks walkers to stay on the paths. Commune: Naters (Blatten). Roads: none for through traffic; lanes 22% (Rischinustrasse, Reka holiday-village access). Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Blatten bei Naters – Chastelwald – Burgen",
+      distance: 2.6,
+      elevation: 208,
+      hours: '1.17',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Blatten bei Naters (PostBus from Brig; car park at the Belalp cable car).",
+        "sequence": "From Blatten climb into the Chastelwald, a natural forest left to grow wild right at the edge of the village, with fallen trees, small bogs and plenty of forest life. Go out to the Burgen viewpoint above Blatten, come back to the fork, and return to Blatten on the path on the other side of the forest.",
+        "switches": "From Blatten up into the Chastelwald; out to the Burgen viewpoint and back to the fork; down the other side of the forest to Blatten.",
+        "sources": [
+          {
+            "label": "Blatten-Belalp Tourismus, Veronikas Urwald",
+            "url": "https://www.outdooractive.com/de/r/29488845",
+            "authority": "Blatten-Belalp Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Chastelwald forest or the Burgen viewpoint above Blatten): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.6 km from Blatten bei Naters, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 2.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Blatten through the Chastelwald to the Burgen viewpoint and back on the other side of the forest, as Blatten-Belalp Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.6 km, 208 m up and down, 1:10 h (Blatten-Belalp Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Blatten-Belalp Tourismus, “Veronikas Urwald”",
+          "Gemeinde Naters, Polizeireglement (Urversammlung 27 November 2013), art. 7 lit. e: a fine for not following the lead order inside the perimeter the commune council defines; the perimeter is not published online (naters.ch, 10 December 2026), so ORMA says lead throughout",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Chastelwald natural forest reserve at Blatten (about 60 ha): stay on the paths, the board asks; no dog ban found",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest is shady and damp and the roots are slippery when wet: wear good shoes","The Chastelwald is a natural forest reserve: stay on the paths, as the board asks, and keep your dog with you"],
+      terrainType: "Forest paths",
+      shadeDescription: "Mostly shaded: the Chastelwald is dark and damp.",
+      terrainDescription: "A short forest loop through an untouched natural forest reserve at the edge of Blatten, on shady paths with wet roots, to a rocky viewpoint over the village.",
+      waterDescription: "Restaurants in Blatten. Bring water and a bowl.",
+      dogNotes: "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk. Valais law also asks for a lead in villages, at bus stops and near livestock.",
+      tips: "Start in Blatten bei Naters: a 2.6 km loop with 208 m of climb, about 1 h 10.",
+      sourceLinks: [
+        { label: "Blatten-Belalp Tourismus, Veronikas Urwald", url: "https://www.outdooractive.com/de/r/29488845" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.2,"note":"Out to the Burgen viewpoint and back to the fork, as the board describes it."}],
+      startPoint: { lat: 46.358502, lng: 7.983817, label: "Blatten bei Naters" },
+      desc: "A short loop from Blatten through a wild old-growth forest with fallen trees and small bogs to the Burgen viewpoint. 2.6 km, about 1 h 10."
     }
   };
 

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-veronikas-urwald",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 208,
+    "highestPointM": 1516,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 46.358502,
+    "lng": 7.983817,
+    "label": "Blatten bei Naters"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest is shady and damp and the roots are slippery when wet: wear good shoes.",
+    "The Chastelwald is a natural forest reserve: stay on the paths, as the board asks, and keep your dog with you.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten": "Nella foresta vergine di Veronika fino al belvedere di Burgen a Blatten",
+    "The forest is shady and damp and the roots are slippery when wet: wear good shoes.": "Il bosco è ombroso e umido e le radici sono scivolose col bagnato: porta buone scarpe.",
+    "The Chastelwald is a natural forest reserve: stay on the paths, as the board asks, and keep your dog with you.": "Il Chastelwald è una riserva forestale: resta sui sentieri, come chiede l’ente turistico, e tieni il cane con te."
+  }
+}

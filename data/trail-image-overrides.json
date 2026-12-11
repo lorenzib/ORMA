@@ -938,6 +938,96 @@
       }
     },
     {
+      "id": "belalp-kugelbahnenweg-rischinerwald",
+      "approvedReviewId": "orma-route-map-belalp-kugelbahnenweg-rischinerwald",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-kugelbahnenweg-rischinerwald-route-map.jpg",
+        "heroImage": "images/trails/belalp-kugelbahnenweg-rischinerwald-route-map.jpg",
+        "imageAlt": "Route map of The marble-run path through the Rischinerwald at Blatten: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "belalp-mund-finnen",
+      "approvedReviewId": "orma-route-map-belalp-mund-finnen",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-mund-finnen-route-map.jpg",
+        "heroImage": "images/trails/belalp-mund-finnen-route-map.jpg",
+        "imageAlt": "Route map of From Mund over the Chastler to Finnen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "belalp-mund-kapelle-gstein",
+      "approvedReviewId": "orma-route-map-belalp-mund-kapelle-gstein",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-mund-kapelle-gstein-route-map.jpg",
+        "heroImage": "images/trails/belalp-mund-kapelle-gstein-route-map.jpg",
+        "imageAlt": "Route map of From Mund down to the rock chapel of Gstein: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "belalp-salwald-brischeru",
+      "approvedReviewId": "orma-route-map-belalp-salwald-brischeru",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-salwald-brischeru-route-map.jpg",
+        "heroImage": "images/trails/belalp-salwald-brischeru-route-map.jpg",
+        "imageAlt": "Route map of Up to the Brischeru alp from the Salwald above Mund: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "belalp-veronikas-urwald",
+      "approvedReviewId": "orma-route-map-belalp-veronikas-urwald",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-veronikas-urwald-route-map.jpg",
+        "heroImage": "images/trails/belalp-veronikas-urwald-route-map.jpg",
+        "imageAlt": "Route map of Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "belalp-veros-hexenweg-blindtal",
+      "approvedReviewId": "orma-route-map-belalp-veros-hexenweg-blindtal",
+      "approvedAt": "2026-12-10T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/belalp-veros-hexenweg-blindtal-route-map.jpg",
+        "heroImage": "images/trails/belalp-veros-hexenweg-blindtal-route-map.jpg",
+        "imageAlt": "Route map of Down into the Blindtal on Vero’s witch path from Blatten: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "berg-drautal-17-kraeuter-rundweg",
       "approvedReviewId": "commons-berg-drautal-17-kraeuter-rundweg-on-route",
       "approvedAt": "2026-12-07T12:00:00.000Z",

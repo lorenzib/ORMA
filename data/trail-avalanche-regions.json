@@ -337,6 +337,42 @@
       ],
       "highPoint": 1095
     },
+    "belalp-kugelbahnenweg-rischinerwald": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1516
+    },
+    "belalp-mund-finnen": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1633
+    },
+    "belalp-mund-kapelle-gstein": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1206
+    },
+    "belalp-salwald-brischeru": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 2066
+    },
+    "belalp-veronikas-urwald": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1516
+    },
+    "belalp-veros-hexenweg-blindtal": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1335
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "regions": [
         "AT-02-09"

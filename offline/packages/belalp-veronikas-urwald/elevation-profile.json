@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-veronikas-urwald",
+  "distanceKm": 2.6,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1335
+    },
+    {
+      "km": 0.2,
+      "elev": 1335
+    },
+    {
+      "km": 0.4,
+      "elev": 1354
+    },
+    {
+      "km": 0.6,
+      "elev": 1348
+    },
+    {
+      "km": 0.8,
+      "elev": 1486
+    },
+    {
+      "km": 0.9,
+      "elev": 1516
+    },
+    {
+      "km": 1,
+      "elev": 1516
+    },
+    {
+      "km": 1.2,
+      "elev": 1498
+    },
+    {
+      "km": 1.4,
+      "elev": 1510
+    },
+    {
+      "km": 1.5,
+      "elev": 1463
+    },
+    {
+      "km": 1.7,
+      "elev": 1455
+    },
+    {
+      "km": 1.9,
+      "elev": 1426
+    },
+    {
+      "km": 2.1,
+      "elev": 1373
+    },
+    {
+      "km": 2.3,
+      "elev": 1366
+    },
+    {
+      "km": 2.5,
+      "elev": 1335
+    },
+    {
+      "km": 2.6,
+      "elev": 1335
+    }
+  ]
+}
