@@ -1,0 +1,16 @@
+// piedmont-fervento-di-sopra-alpe-le-teste in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 382 from Fervento di Sopra up through the woods past Addolorata, Madonna di Oropa, Alpe Pisse and Alpe Becco to Alpe le Teste, and back the same way": "il sentiero 382 da Fervento di Sopra nel bosco passando per Addolorata, Madonna di Oropa, Alpe Pisse e Alpe Becco fino all’Alpe le Teste, e ritorno per la stessa via",
+  "Waymarked path 382 from Fervento di Sopra up through the woods past Addolorata, Madonna di Oropa, Alpe Pisse and Alpe Becco to Alpe le Teste, and back the same way: 6.1 km there and back with 642 m of climb, about 4 h 10.": "Il sentiero 382 da Fervento di Sopra nel bosco passando per Addolorata, Madonna di Oropa, Alpe Pisse e Alpe Becco fino all’Alpe le Teste, e ritorno per la stessa via: 6,1 km andata e ritorno con 642 m di dislivello, circa 4 h 10.",
+  "Start at Fervento di Sopra: 3.0 km and about 614 m up to Alpe le Teste, then the same way back, about 4 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Fervento di Sopra: 3,0 km e circa 614 m di salita fino all’Alpe le Teste, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Fervento di Sopra, Boccioleto, where waymarked path 382 starts": "Fervento di Sopra, Boccioleto, dove parte il sentiero 382",
+  "Route map of Alpe le Teste from Fervento di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fervento di Sopra all’Alpe le Teste: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Fervento di Sopra (Boccioleto), at about 828 m; there is a car park. The red and white signs for waymarked path 382 start here.": "Parti da Fervento di Sopra (Boccioleto), a circa 828 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 382.",
+  "Follow the signs for waymarked path 382 past Addolorata, Madonna di Oropa, Alpe Pisse and Alpe Becco to Alpe le Teste. Come back the same way.": "Segui i segnavia del sentiero 382 passando per Addolorata, Madonna di Oropa, Alpe Pisse e Alpe Becco fino all’Alpe le Teste. Torna per la stessa via.",
+  "Waymarked path 382 signs at Fervento di Sopra; Addolorata; Madonna di Oropa; Alpe Pisse; Alpe Becco; Alpe le Teste; back the same way.": "Segnavia del sentiero 382 a Fervento di Sopra; Addolorata; Madonna di Oropa; Alpe Pisse; Alpe Becco; Alpe le Teste; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,16 @@
+// piedmont-pagliero-colle-birrone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T02 from Pagliero up across open slopes and pastures past San Giovanni Battista, Paschero and Sasia to Colle Birrone, and back the same way": "il sentiero T02 da Pagliero su pendii aperti e pascoli passando per San Giovanni Battista, Paschero e Sasia fino al Colle Birrone, e ritorno per la stessa via",
+  "Waymarked path T02 from Pagliero up across open slopes and pastures past San Giovanni Battista, Paschero and Sasia to Colle Birrone, and back the same way: 10.7 km there and back with 763 m of climb, about 5 h 25.": "Il sentiero T02 da Pagliero su pendii aperti e pascoli passando per San Giovanni Battista, Paschero e Sasia fino al Colle Birrone, e ritorno per la stessa via: 10,7 km andata e ritorno con 763 m di dislivello, circa 5 h 25.",
+  "Start at Pagliero: 5.4 km and about 722 m up to Colle Birrone, then the same way back, about 5 h 25 in all, measured by ORMA. The top is at about 1,727 m, where snow lies late: a walk for summer and early autumn.": "Parti da Pagliero: 5,4 km e circa 722 m di salita fino al Colle Birrone, poi ritorno per la stessa via, circa 5 h 25 in tutto, misurati da ORMA. Il punto più alto è a circa 1.727 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Pagliero, San Damiano Macra, where waymarked path T02 starts": "Pagliero, San Damiano Macra, dove parte il sentiero T02",
+  "Route map of Colle Birrone from Pagliero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pagliero al Colle Birrone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pagliero (San Damiano Macra), at about 1,017 m; there is a car park. The red and white signs for waymarked path T02 start here.": "Parti da Pagliero (San Damiano Macra), a circa 1.017 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T02.",
+  "Follow the signs for waymarked path T02 past San Giovanni Battista, Paschero and Sasia to Colle Birrone. Come back the same way.": "Segui i segnavia del sentiero T02 passando per San Giovanni Battista, Paschero e Sasia fino al Colle Birrone. Torna per la stessa via.",
+  "Waymarked path T02 signs at Pagliero; San Giovanni Battista; Paschero; Sasia; Colle Birrone; back the same way.": "Segnavia del sentiero T02 a Pagliero; San Giovanni Battista; Paschero; Sasia; Colle Birrone; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

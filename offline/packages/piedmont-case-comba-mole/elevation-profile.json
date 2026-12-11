@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-comba-mole",
+  "distanceKm": 14.4,
+  "ascentM": 790,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 938
+    },
+    {
+      "km": 1.1,
+      "elev": 906
+    },
+    {
+      "km": 2.2,
+      "elev": 831
+    },
+    {
+      "km": 3.3,
+      "elev": 820
+    },
+    {
+      "km": 4.4,
+      "elev": 852
+    },
+    {
+      "km": 5.5,
+      "elev": 888
+    },
+    {
+      "km": 6.6,
+      "elev": 741
+    },
+    {
+      "km": 7.1,
+      "elev": 729
+    },
+    {
+      "km": 7.5,
+      "elev": 758
+    },
+    {
+      "km": 8.6,
+      "elev": 893
+    },
+    {
+      "km": 9.7,
+      "elev": 829
+    },
+    {
+      "km": 10.8,
+      "elev": 867
+    },
+    {
+      "km": 11.9,
+      "elev": 824
+    },
+    {
+      "km": 13,
+      "elev": 879
+    },
+    {
+      "km": 14.1,
+      "elev": 965
+    },
+    {
+      "km": 14.4,
+      "elev": 938
+    }
+  ]
+}

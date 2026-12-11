@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-molino-monte-di-santa-cristina",
+  "distanceKm": 5.1,
+  "ascentM": 593,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 725
+    },
+    {
+      "km": 0.4,
+      "elev": 791
+    },
+    {
+      "km": 0.8,
+      "elev": 886
+    },
+    {
+      "km": 1.2,
+      "elev": 984
+    },
+    {
+      "km": 1.6,
+      "elev": 1109
+    },
+    {
+      "km": 1.9,
+      "elev": 1193
+    },
+    {
+      "km": 2.3,
+      "elev": 1248
+    },
+    {
+      "km": 2.5,
+      "elev": 1282
+    },
+    {
+      "km": 2.7,
+      "elev": 1253
+    },
+    {
+      "km": 3.1,
+      "elev": 1217
+    },
+    {
+      "km": 3.5,
+      "elev": 1131
+    },
+    {
+      "km": 3.9,
+      "elev": 985
+    },
+    {
+      "km": 4.3,
+      "elev": 899
+    },
+    {
+      "km": 4.7,
+      "elev": 806
+    },
+    {
+      "km": 5,
+      "elev": 728
+    },
+    {
+      "km": 5.1,
+      "elev": 725
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-neyron-lechey-damon",
+  "distanceKm": 7.6,
+  "ascentM": 418,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1617
+    },
+    {
+      "km": 0.1,
+      "elev": 1616
+    },
+    {
+      "km": 0.6,
+      "elev": 1668
+    },
+    {
+      "km": 1.2,
+      "elev": 1780
+    },
+    {
+      "km": 1.7,
+      "elev": 1881
+    },
+    {
+      "km": 2.3,
+      "elev": 1940
+    },
+    {
+      "km": 2.8,
+      "elev": 1987
+    },
+    {
+      "km": 2.9,
+      "elev": 1973
+    },
+    {
+      "km": 3.5,
+      "elev": 1933
+    },
+    {
+      "km": 4,
+      "elev": 1941
+    },
+    {
+      "km": 4.6,
+      "elev": 1967
+    },
+    {
+      "km": 5.1,
+      "elev": 1959
+    },
+    {
+      "km": 5.7,
+      "elev": 1929
+    },
+    {
+      "km": 6.3,
+      "elev": 1797
+    },
+    {
+      "km": 6.8,
+      "elev": 1705
+    },
+    {
+      "km": 7.4,
+      "elev": 1619
+    },
+    {
+      "km": 7.6,
+      "elev": 1617
+    }
+  ]
+}
