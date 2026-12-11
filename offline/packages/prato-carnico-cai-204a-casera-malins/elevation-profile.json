@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "prato-carnico-cai-204a-casera-malins",
+  "distanceKm": 12.1,
+  "ascentM": 647,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1152
+    },
+    {
+      "km": 1,
+      "elev": 1098
+    },
+    {
+      "km": 1.1,
+      "elev": 1090
+    },
+    {
+      "km": 1.8,
+      "elev": 1184
+    },
+    {
+      "km": 2.8,
+      "elev": 1273
+    },
+    {
+      "km": 3.7,
+      "elev": 1417
+    },
+    {
+      "km": 4.6,
+      "elev": 1565
+    },
+    {
+      "km": 5.5,
+      "elev": 1642
+    },
+    {
+      "km": 6,
+      "elev": 1691
+    },
+    {
+      "km": 6.3,
+      "elev": 1683
+    },
+    {
+      "km": 7.2,
+      "elev": 1598
+    },
+    {
+      "km": 8.1,
+      "elev": 1457
+    },
+    {
+      "km": 9,
+      "elev": 1332
+    },
+    {
+      "km": 9.9,
+      "elev": 1209
+    },
+    {
+      "km": 10.9,
+      "elev": 1102
+    },
+    {
+      "km": 11.8,
+      "elev": 1163
+    },
+    {
+      "km": 12.1,
+      "elev": 1152
+    }
+  ]
+}
