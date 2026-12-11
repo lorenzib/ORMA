@@ -10,10 +10,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A high loop from the top of the Vinouve chairlift above Les Karellis, with a plunging view over the resort, cairns along the ridge and Mont Blanc on a clear day. For regular walkers.": "Un anello in quota dall’arrivo della seggiovia Vinouve sopra Les Karellis, con una vista a picco sulla stazione, ometti di pietra lungo la cresta e il Monte Bianco nelle giornate limpide. Per escursionisti abituali.",
   "Chairlift up": "Seggiovia per salire",
   "Sharp stones": "Sassi taglienti",
-  "No water": "Niente acqua",
-  "No shade": "Niente ombra",
   "Early July to late August, Mon, Tue, Wed and Fri: ask if your dog may ride.": "Da inizio luglio a fine agosto, lun, mar, mer e ven: chiedi se il cane può salire.",
   "Rock and loose stones underfoot: watch your dog’s paws.": "Roccia e sassi smossi: attento alle zampe del cane.",
+  "No water": "Niente acqua",
+  "No shade": "Niente ombra",
   "Carry all the water you both need.": "Porta tutta l’acqua che serve a entrambi.",
   "Open ground above 2,100 m: avoid the hottest hours.": "Terreno aperto sopra i 2.100 m: evita le ore più calde.",
   "Stony track on the Crêt de Talière loop": "Sentiero sassoso sull'anello del Crêt de Talière"

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-casavento",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 47,
+    "highestPointM": 983,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.272154,
+    "lng": 12.590183,
+    "label": "The car park at Pian de Cea above Claut, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts with a ford across the gravel bed of the Grave da Giere, and the Ciol de Ciasavent is crossed on boulders: after heavy rain the water can be high, so turn back if the crossings are not easy, and keep your dog on the lead there.",
+    "The access road to Pian de Cea is not always open: check it before you go, as the board advises.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Casavento and the dinosaur footprints": "Casera Casavento sulle orme del dinosauro",
+    "The car park at Pian de Cea above Claut, the published start": "Il parcheggio di Pian de Cea sopra Claut, la partenza indicata",
+    "The walk starts with a ford across the gravel bed of the Grave da Giere, and the Ciol de Ciasavent is crossed on boulders: after heavy rain the water can be high, so turn back if the crossings are not easy, and keep your dog on the lead there.": "La passeggiata inizia con un guado sul greto delle Grave da Giere, e il Ciol de Ciasavent si supera sui massi: dopo forti piogge l’acqua può essere alta, quindi torna indietro se i passaggi non sono facili, e lì tieni il cane al guinzaglio.",
+    "The access road to Pian de Cea is not always open: check it before you go, as the board advises.": "La strada di accesso a Pian de Cea non è sempre aperta: verificala prima di partire, come consiglia l’ente."
+  }
+}

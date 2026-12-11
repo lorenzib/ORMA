@@ -141,7 +141,18 @@ function openPrs() {
   return light
     .filter(pr => !/^merge-train\//.test(pr.headRefName || '')
       && ((pr.labels || []).some(l => (l.name || l) === LABEL) || pr.autoMergeRequest))
-    .map(pr => ghJson(['pr', 'view', String(pr.number), '--repo', REPO, '--json', PR_FIELDS]));
+    .map(pr => withAllFiles(ghJson(['pr', 'view', String(pr.number), '--repo', REPO, '--json', PR_FIELDS])));
+}
+
+// `gh pr view --json files` stops at 100 files, and a batch with its pages and
+// offline maps changes far more, so the spec can sit past the cut. Above 100,
+// read the whole list from the REST API, page by page.
+function withAllFiles(pr) {
+  if (!pr || (pr.files || []).length < 100) return pr;
+  const res = gh(['api', '--paginate', `repos/${REPO}/pulls/${pr.number}/files?per_page=100`, '--jq', '.[].filename'], { allowFail: true });
+  if (!res.ok) return pr;
+  const paths = res.out.split('\n').map(s => s.trim()).filter(Boolean);
+  return paths.length > pr.files.length ? { ...pr, files: paths.map(path => ({ path })) } : pr;
 }
 
 // ---------------------------------------------------------------- building
@@ -305,4 +316,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[train] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { batchSpecOf, gateOf, pickRiders, trainTitle, trainBody, ridersOfBody, sh, SETTLE_STEPS, REBUILD_STEPS, main };
+module.exports = { batchSpecOf, withAllFiles, gateOf, pickRiders, trainTitle, trainBody, ridersOfBody, sh, SETTLE_STEPS, REBUILD_STEPS, main };

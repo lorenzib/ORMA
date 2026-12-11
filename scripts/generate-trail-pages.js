@@ -38,6 +38,7 @@ const routeGuidanceSources = require('../route-guidance-sources.js');
 const ormaIcons = require('../orma-icons.js');
 // The same season sentences the app shows, from data/trail-seasons.json.
 const seasonWords = require('../trail-season-words.js');
+const alongTheWay = require('../trail-along-the-way.js');
 const readerVoice = require('../trail-reader-voice.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -454,7 +455,7 @@ function displayStartLabel(t, label) {
   return L('Suggested start from map data, {label}. Check current access before travelling.', { label: tr(plainStartLabel(tr(label))) });
 }
 
-const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany', apennines: 'Apennines, Italy' };
+const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany', apennines: 'Apennines, Italy', provence: 'Provence & Côte d’Azur, France' };
 const REGION_COUNTRY = { savoy: 'FR', tyrol: 'AT', switzerland: 'CH', bavaria: 'DE' };
 
 // REGION_LABEL in the page's language (the browse index stays English).
@@ -468,6 +469,7 @@ function regionLabelText(region) {
     case 'veneto': return L('Veneto, Italy');
     case 'liguria': return L('Liguria, Italy');
     case 'frenchalps': return L('French Alps, France');
+    case 'provence': return L('Provence & Côte d’Azur, France');
     case 'tyrol': return L('Austrian Alps, Austria');
     case 'switzerland': return L('Switzerland');
     case 'bavaria': return L('Bavarian Alps, Germany');
@@ -644,9 +646,20 @@ function directionsSection(t) {
  */
 function aboutHtml(t) {
   if (!t.about) return '';
-  const rows = (t.about.rows || []).map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
-    + `<span><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</span></li>`).join('');
-  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}${rows ? `\n  <ul class="sp-about-rows">${rows}</ul>` : ''}`;
+  const li = row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+    + `<span><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</span></li>`;
+  // Owner's Overview option B (10 Dec 2026): the summary, then the dog lines
+  // in walking order with the km of each stretch (trail-along-the-way.js),
+  // then the route's own rows. Snow and ice lines are in "When to go".
+  const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
+  const placed = dogLines.some(row => row.ranges);
+  const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmWords(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
+  const routeRows = (t.about.rows || []).map(li).join('');
+  const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
+  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
+    + section(placed ? 'For your dog, along the way' : 'Important for your dog', dogRows)
+    + section('Route details', routeRows);
 }
 
 function hasWalkSteps(t) {
@@ -801,7 +814,7 @@ function photoCreditHtml(t){
   // Creator and licence stay, as the licence asks.
   const quiet=(href,text,rel)=>`<a class="q-src" href="${escapeHtml(href)}" rel="${rel}">${escapeHtml(text)}</a>`;
   let content=credit.url?quiet(credit.url,credit.label,'noopener nofollow'):escapeHtml(credit.label);
-  if(t.imageCreator&&t.imageLicence&&!credit.isIllustration){
+  if(t.imageCreator&&t.imageLicence&&!credit.notAPhoto){
     const creator=credit.url?quiet(credit.url,t.imageCreator,'noopener nofollow'):escapeHtml(t.imageCreator);
     const licence=t.imageLicenceUrl?quiet(t.imageLicenceUrl,t.imageLicence,'license noopener'):escapeHtml(t.imageLicence);
     content=`${L('Photo:')} ${creator} <span aria-hidden="true">·</span> ${licence}`;
@@ -904,7 +917,13 @@ function quietHtml(line, sources) {
 
 function seasonHtml(t) {
   const words = seasonWords.describe(t.season, num);
-  if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) return '';
+  if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) {
+    const rows = (t.about && t.about.when) || [];
+    return rows.length ? `<section class="sp-season" id="season">
+    <h2>${L('When to go')}</h2>
+    ${rows.map((row) => `<p><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</p>`).join('\n    ')}
+  </section>` : '';
+  }
   const notes = seasonWords.MONTH_NAMES.map((_, i) => seasonWords.nowNote(t.season, i + 1));
   const warn = seasonWords.MONTH_NAMES.map((_, i) => (seasonWords.outOfSeason(t.season, i + 1) ? 1 : 0));
   const strip = words.strip.length
@@ -920,6 +939,7 @@ function seasonHtml(t) {
   const winterSun = words.winterSun
     ? `<p>${escapeHtml(L('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>`
     : '';
+  const written = ((t.about && t.about.when) || []).map((row) => `<p><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</p>`).join('\n    ');
   const dog = words.dogSeasons.length
     ? `<h3 class="sp-season-dog">${L('For your dog')}</h3>
     ${words.dogSeasons.map((risk) => `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('\n    ')}`
@@ -931,6 +951,7 @@ function seasonHtml(t) {
     ${strip}
     ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : ''}
     ${lifts}
+    ${written}
     ${winter}
     ${winterSun}
     ${dog}
@@ -1300,7 +1321,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261210-1">
+<link rel="stylesheet" href="${up}styles.css?v=20261210-2">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1538,7 +1559,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261210-2"></script>
 </body>
 </html>
 `;
@@ -1599,11 +1620,11 @@ function updateBrowseIndex(entries) {
   const b = html.indexOf(END);
   if (a === -1 || b === -1) return console.warn('Index markers not found in browse-trails.html, skipping.');
 
-  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [], apennines: [] };
+  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [], apennines: [], provence: [] };
   for (const e of entries) (byRegion[e.region] || byRegion.dolomites).push(e);
   for (const k of Object.keys(byRegion)) byRegion[k].sort((x, y) => x.name.localeCompare(y.name));
 
-  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines']
+  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines', 'provence']
     .filter((r) => byRegion[r].length)
     .map(
       (r) =>
