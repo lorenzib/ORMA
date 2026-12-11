@@ -3445,6 +3445,136 @@
         }
       ]
     },
+    "entlebuch-bramboden-napf": {
+      "highPoint": 1395,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Bramboden-Napf (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/28888453",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-chaes-chessi-weg-tannigsboden": {
+      "highPoint": 1457,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Chäs-Chessi-Weg Tannigsboden (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/60977394",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-eremitenweg-gfellen-bruedere": {
+      "highPoint": 1087,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/29557347",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-fluehli-chessiloch": {
+      "highPoint": 1149,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Flühli - Wasserfall Chessiloch (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/29369426",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-heiligkreuz-farneren-first": {
+      "highPoint": 1555,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Rundwanderung Heiligkreuz-Farnere-First (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/24954411",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-hirsegg-bodenhuetten": {
+      "highPoint": 1516,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Hirsegg - Bodenhütte - Hirsegg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/807997037",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "entlebuch-soerenberg-rossweid": {
+      "highPoint": 1464,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "UNESCO Biosphäre Entlebuch, Sörenberg-Rossweid-Sörenberg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/807956198",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "erterle-malga-masi-fravort": {
       "highPoint": 1981,
       "snow": {

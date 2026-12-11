@@ -3571,6 +3571,111 @@
       }
     },
     {
+      "id": "entlebuch-bramboden-napf",
+      "approvedReviewId": "orma-route-map-entlebuch-bramboden-napf",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-bramboden-napf-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-bramboden-napf-route-map.jpg",
+        "imageAlt": "Route map of Along the ridges from Bramboden up to the Napf: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-chaes-chessi-weg-tannigsboden",
+      "approvedReviewId": "orma-route-map-entlebuch-chaes-chessi-weg-tannigsboden",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-chaes-chessi-weg-tannigsboden-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-chaes-chessi-weg-tannigsboden-route-map.jpg",
+        "imageAlt": "Route map of The Chäs-Chessi path from the Mürebach bridge up to the Tannigsboden alp: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-eremitenweg-gfellen-bruedere",
+      "approvedReviewId": "orma-route-map-entlebuch-eremitenweg-gfellen-bruedere",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-eremitenweg-gfellen-bruedere-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-eremitenweg-gfellen-bruedere-route-map.jpg",
+        "imageAlt": "Route map of The hermits’ path from Gfellen along the Grosse Entle to the Brüedere alp: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-fluehli-chessiloch",
+      "approvedReviewId": "orma-route-map-entlebuch-fluehli-chessiloch",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-fluehli-chessiloch-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-fluehli-chessiloch-route-map.jpg",
+        "imageAlt": "Route map of From Flühli to the Chessiloch waterfall and back along the Waldemme: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-heiligkreuz-farneren-first",
+      "approvedReviewId": "orma-route-map-entlebuch-heiligkreuz-farneren-first",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-heiligkreuz-farneren-first-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-heiligkreuz-farneren-first-route-map.jpg",
+        "imageAlt": "Route map of From Heiligkreuz over the Farneren to the First and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-hirsegg-bodenhuetten",
+      "approvedReviewId": "orma-route-map-entlebuch-hirsegg-bodenhuetten",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-hirsegg-bodenhuetten-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-hirsegg-bodenhuetten-route-map.jpg",
+        "imageAlt": "Route map of Below the Schrattenflue from Hirsegg to the Bodenhütten and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "entlebuch-soerenberg-rossweid",
+      "approvedReviewId": "orma-route-map-entlebuch-soerenberg-rossweid",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/entlebuch-soerenberg-rossweid-route-map.jpg",
+        "heroImage": "images/trails/entlebuch-soerenberg-rossweid-route-map.jpg",
+        "imageAlt": "Route map of Through forest and moor from Sörenberg up to the Rossweid and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "erterle-malga-masi-fravort",
       "approvedReviewId": "mapillary-erterle-malga-masi-fravort-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",

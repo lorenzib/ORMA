@@ -1347,6 +1347,49 @@
       ],
       "highPoint": 1922
     },
+    "entlebuch-bramboden-napf": {
+      "regions": [
+        "CH-1212",
+        "CH-2112"
+      ],
+      "highPoint": 1395
+    },
+    "entlebuch-chaes-chessi-weg-tannigsboden": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1457
+    },
+    "entlebuch-eremitenweg-gfellen-bruedere": {
+      "regions": [
+        "CH-2111"
+      ],
+      "highPoint": 1087
+    },
+    "entlebuch-fluehli-chessiloch": {
+      "regions": [
+        "CH-2121"
+      ],
+      "highPoint": 1149
+    },
+    "entlebuch-heiligkreuz-farneren-first": {
+      "regions": [
+        "CH-2112"
+      ],
+      "highPoint": 1555
+    },
+    "entlebuch-hirsegg-bodenhuetten": {
+      "regions": [
+        "CH-2121"
+      ],
+      "highPoint": 1516
+    },
+    "entlebuch-soerenberg-rossweid": {
+      "regions": [
+        "CH-2121"
+      ],
+      "highPoint": 1464
+    },
     "erterle-malga-masi-fravort": {
       "regions": [
         "IT-32-TN-08",

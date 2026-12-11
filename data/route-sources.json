@@ -8153,6 +8153,62 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "entlebuch-soerenberg-rossweid": {
+      "url": "https://www.outdooractive.com/de/r/807956198",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Sörenberg-Rossweid-Sörenberg",
+      "quote": "Leicht · Strecke 6,1 km · Dauer 2:05 h · Aufstieg 324 hm · Abstieg 324 hm · Höchster Punkt 1.464 m · Tiefster Punkt 1.140 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-chaes-chessi-weg-tannigsboden": {
+      "url": "https://www.outdooractive.com/de/r/60977394",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Chäs-Chessi-Weg Tannigsboden",
+      "quote": "Mittel · Strecke 3,1 km · Dauer 1:10 h · Aufstieg 341 hm · Abstieg 2 hm · Höchster Punkt 1.476 m · Tiefster Punkt 1.135 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-bramboden-napf": {
+      "url": "https://www.outdooractive.com/de/r/28888453",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Bramboden-Napf",
+      "quote": "Mittel · Strecke 7 km · Dauer 2:15 h · Aufstieg 383 hm · Abstieg 31 hm · Höchster Punkt 1.405 m · Tiefster Punkt 1.053 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-hirsegg-bodenhuetten": {
+      "url": "https://www.outdooractive.com/de/r/807997037",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Hirsegg - Bodenhütte - Hirsegg",
+      "quote": "Mittel · Strecke 7,2 km · Dauer 2:35 h · Aufstieg 402 hm · Abstieg 402 hm · Höchster Punkt 1.469 m · Tiefster Punkt 1.070 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-eremitenweg-gfellen-bruedere": {
+      "url": "https://www.outdooractive.com/de/r/29557347",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere",
+      "quote": "Leicht · Strecke 3,7 km · Dauer 1:15 h · Aufstieg 93 hm · Abstieg 92 hm · Höchster Punkt 1.082 m · Tiefster Punkt 989 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-heiligkreuz-farneren-first": {
+      "url": "https://www.outdooractive.com/de/r/24954411",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Rundwanderung Heiligkreuz-Farnere-First",
+      "quote": "Mittel · Strecke 7,8 km · Dauer 2:45 h · Aufstieg 456 hm · Abstieg 456 hm · Höchster Punkt 1.572 m · Tiefster Punkt 1.116 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "entlebuch-fluehli-chessiloch": {
+      "url": "https://www.outdooractive.com/de/r/29369426",
+      "publisher": "UNESCO Biosphäre Entlebuch (the biosphere reserve’s management, on Outdooractive; pages by Sörenberg Flühli Tourismus and the Biosphäre)",
+      "name": "Flühli - Wasserfall Chessiloch",
+      "quote": "Mittel · Strecke 8,6 km · Dauer 2:35 h · Aufstieg 259 hm · Abstieg 259 hm · Höchster Punkt 1.092 m · Tiefster Punkt 882 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
     }
   }
 }

@@ -4628,6 +4628,41 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "entlebuch-soerenberg-rossweid": {
+      "name": "Through forest and moor from Sörenberg up to the Rossweid and back",
+      "slug": "soerenberg-rossweid",
+      "gloss": "a loop from the resort village of Sörenberg up through shady forest and protected moorland to the Rossweid alp, and back down past the Alp Schwand"
+    },
+    "entlebuch-chaes-chessi-weg-tannigsboden": {
+      "name": "The Chäs-Chessi path from the Mürebach bridge up to the Tannigsboden alp",
+      "slug": "chaes-chessi-weg-tannigsboden",
+      "gloss": "a there-and-back walk from the Mürebach bridge up through flowering alp meadows to the Tannigsboden alp, on a themed path about alpine cheese-making"
+    },
+    "entlebuch-bramboden-napf": {
+      "name": "Along the ridges from Bramboden up to the Napf",
+      "slug": "bramboden-napf",
+      "gloss": "a there-and-back ridge walk from the hamlet of Bramboden through the forested Napf hills, past deep ravines, to the Napf summit and its wide view over the Emmental and the Entlebuch"
+    },
+    "entlebuch-hirsegg-bodenhuetten": {
+      "name": "Below the Schrattenflue from Hirsegg to the Bodenhütten and back",
+      "slug": "hirsegg-bodenhuetten",
+      "gloss": "a loop from Hirsegg through pastures, open forest and alps at the foot of the Schrattenflue limestone ridge to the Bodenhütten alp"
+    },
+    "entlebuch-eremitenweg-gfellen-bruedere": {
+      "name": "The hermits’ path from Gfellen along the Grosse Entle to the Brüedere alp",
+      "slug": "eremitenweg-gfellen-bruedere",
+      "gloss": "a short loop from Gfellen along the Grosse Entle river through forest to the Brüedere alp, a hermits’ settlement with the oldest alp chapel in the canton of Lucerne"
+    },
+    "entlebuch-heiligkreuz-farneren-first": {
+      "name": "From Heiligkreuz over the Farneren to the First and back",
+      "slug": "heiligkreuz-farneren-first",
+      "gloss": "a loop from the pilgrimage village of Heiligkreuz up through protection forest to the Farneren summit and along an open ridge to the Berghaus First, with wide views over the Entlebuch"
+    },
+    "entlebuch-fluehli-chessiloch": {
+      "name": "From Flühli to the Chessiloch waterfall and back along the Waldemme",
+      "slug": "fluehli-chessiloch",
+      "gloss": "a loop from the village of Flühli past a Kneipp pond and up a wooded gorge to the roaring Chessiloch waterfall and the longest suspension bridge in the Entlebuch"
     }
   }
 }
