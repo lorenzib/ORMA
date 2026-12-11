@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiave-sat-o406-rifugio-monte-san-pietro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.7,
+    "ascentM": 716,
+    "highestPointM": 969,
+    "expectedDuration": "5 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 45.965362,
+    "lng": 10.811422,
+    "label": "parcheggio Via Ferrata at Ballino - Chiesa"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.965291,
+      "lng": 10.8111247,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9619155,
+      "lng": 10.8146345,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9409656,
+      "lng": 10.8178693,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9303213,
+      "lng": 10.8258166,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9296385,
+      "lng": 10.8267322,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.929291,
+      "lng": 10.8270392,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9290001,
+      "lng": 10.8263921,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9347874,
+      "lng": 10.8323665,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9363139,
+      "lng": 10.8373521,
+      "label": "Sorgente le Fontane",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9391405,
+      "lng": 10.836213,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9332358,
+      "lng": 10.8361448,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Fiavè asks for dogs on a lead in places open to the public.",
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.",
+    "About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Monte San Pietro from Ballino - Chiesa": "Rifugio Monte San Pietro da Ballino - Chiesa",
+    "parcheggio Via Ferrata at Ballino - Chiesa": "parcheggio Via Ferrata a Ballino - Chiesa",
+    "Fiavè asks for dogs on a lead in places open to the public.": "Fiavè chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.": "Tenno chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico.",
+    "About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

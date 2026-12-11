@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-soerenberg-rossweid",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 324,
+    "highestPointM": 1464,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 46.822154,
+    "lng": 8.031648,
+    "label": "The village centre of Sörenberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.8 km of the climb to the Rossweid is a mountain path (graded T2), with 60 m of steps: wear proper shoes and keep your dog close.",
+    "Cattle graze the alps above Sörenberg in summer: keep your dog on a lead near the herds.",
+    "The moor paths are wet and muddy after rain: keep your dog on the path and out of the bog pools.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through forest and moor from Sörenberg up to the Rossweid and back": "Tra bosco e torbiera da Sörenberg alla Rossweid e ritorno",
+    "The village centre of Sörenberg": "Il centro del paese di Sörenberg",
+    "About 1.8 km of the climb to the Rossweid is a mountain path (graded T2), with 60 m of steps: wear proper shoes and keep your dog close.": "Circa 1,8 km della salita alla Rossweid sono un sentiero di montagna (grado T2), con 60 m di gradini: indossa scarpe adatte e tieni il cane vicino.",
+    "Cattle graze the alps above Sörenberg in summer: keep your dog on a lead near the herds.": "D’estate le mucche pascolano sugli alpeggi sopra Sörenberg: vicino alle mandrie tieni il cane al guinzaglio.",
+    "The moor paths are wet and muddy after rain: keep your dog on the path and out of the bog pools.": "Dopo la pioggia i sentieri nella torbiera sono bagnati e fangosi: tieni il cane sul sentiero e lontano dalle pozze."
+  }
+}

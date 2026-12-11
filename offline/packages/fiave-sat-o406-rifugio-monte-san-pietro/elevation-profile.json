@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiave-sat-o406-rifugio-monte-san-pietro",
+  "distanceKm": 14.7,
+  "ascentM": 716,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 757
+    },
+    {
+      "km": 1.1,
+      "elev": 797
+    },
+    {
+      "km": 2.2,
+      "elev": 738
+    },
+    {
+      "km": 3.4,
+      "elev": 612
+    },
+    {
+      "km": 4.5,
+      "elev": 615
+    },
+    {
+      "km": 5.6,
+      "elev": 742
+    },
+    {
+      "km": 6.7,
+      "elev": 945
+    },
+    {
+      "km": 7.6,
+      "elev": 969
+    },
+    {
+      "km": 8.7,
+      "elev": 831
+    },
+    {
+      "km": 9.8,
+      "elev": 597
+    },
+    {
+      "km": 10.6,
+      "elev": 586
+    },
+    {
+      "km": 10.9,
+      "elev": 604
+    },
+    {
+      "km": 12.1,
+      "elev": 709
+    },
+    {
+      "km": 13.2,
+      "elev": 795
+    },
+    {
+      "km": 14.3,
+      "elev": 791
+    },
+    {
+      "km": 14.7,
+      "elev": 757
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-831-passo-del-chiodo-sella-del-penna",
+  "distanceKm": 4,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1461
+    },
+    {
+      "km": 0.1,
+      "elev": 1460
+    },
+    {
+      "km": 0.3,
+      "elev": 1487
+    },
+    {
+      "km": 0.6,
+      "elev": 1511
+    },
+    {
+      "km": 0.9,
+      "elev": 1540
+    },
+    {
+      "km": 1.2,
+      "elev": 1554
+    },
+    {
+      "km": 1.5,
+      "elev": 1518
+    },
+    {
+      "km": 1.8,
+      "elev": 1540
+    },
+    {
+      "km": 2,
+      "elev": 1572
+    },
+    {
+      "km": 2.1,
+      "elev": 1540
+    },
+    {
+      "km": 2.4,
+      "elev": 1518
+    },
+    {
+      "km": 2.7,
+      "elev": 1544
+    },
+    {
+      "km": 3,
+      "elev": 1536
+    },
+    {
+      "km": 3.3,
+      "elev": 1499
+    },
+    {
+      "km": 3.6,
+      "elev": 1476
+    },
+    {
+      "km": 3.9,
+      "elev": 1460
+    },
+    {
+      "km": 4,
+      "elev": 1461
+    }
+  ]
+}

@@ -691,11 +691,72 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    // Then 1047 and 1045 with four walks in the Gantrisch park: the
+    // Then 1044 and 1042 with one summer walk from Sölden (the Mooserstegle
+    // irrigation channel in the Windachtal).
+    // Then 1059 and 1057 with fifteen photo-held Piedmont walks (Turin
+    // valleys, Pinerolese, Val Susa, Canavese) published with their route
+    // map (owner, 10 Dec).
+    // Then 1068 and 1066 with nine walks round Ellmau, Going, Scheffau and
+    // Söll below the Wilder Kaiser (one winter walk; seven with the map
+    // picture until a photo comes).
+    // Then 1100 and 1098 with 32 walks from the SAT path register in
+    // Trentino (Vallagarina, Pasubio, Garda Trentino, Ledro, Giudicarie,
+    // Vigolana), drawn from the OSM waymarked line with figures measured by
+    // ORMA (OSM east lane).
+    // Then 1139 and 1137 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
+    // at the foot of the Karwendel (all with the map picture until a photo
+    // comes).
+    // Then 1190 and 1188 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1216 and 1214 with more walks in Provence & Côte d’Azur: the
+    // Luberon and Alpilles regional parks and the Département du Var’s
+    // walks in the Var hills.
+    // Then 1222 and 1220 with the first walks in the Monti Sibillini
+    // National Park, six of the park’s own Sentieri Natura loops: Garulla,
+    // Montefortino, Nocelleto, Bolognola, San Liberato and Tribbio.
+    // Then 1236 and 1234 with fourteen walks round Saas-Fee, Saas-Grund,
+    // Saas-Almagell and Saas-Balen (all with the map picture until a photo
+    // comes).
+    // Then 1242 and 1240 with six walks round Blatten bei Naters and Mund
+    // above Brig (all with the map picture until a photo comes).
+    // Then 1302 and 1300 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 8).
+    // Then 1308 and 1306 with 6 photo-held Veneto walks built with their
+    // route map (holds-veneto-1): four UM.PASUBIO paths in the Vicenza
+    // prealps and two walks above Feltre.
+    // Then 1311 and 1309 with three walks round Visp, Unterbäch and Bürchen
+    // above the Rhône (all with the map picture until a photo comes).
+    // Then 1371 and 1369 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 9).
+    // Then 1374 and 1372 with the first Majella walks, on park paths the
+    // Majella National Park opens to dogs on a lead: Bolognano, Macchia
+    // Metola and the Rifugio Il Majo.
+    // Then 1377 and 1375 with the first walks in the Modena Apennines,
+    // three paths of the Emilia-Romagna path register: Ospitale to the
+    // Passo della Croce Arcana and to the Passo del Colombino, and
+    // Barigazzo to Monte Cantiere.
+    // Then 1437 and 1435 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 10).
+    // Then 1439 and 1437 with the first walks in the Piacenza Apennines,
+    // two paths of the Emilia-Romagna path register in the upper Nure
+    // valley: Gambaro to Monte Carevolo and Selva to Pertuso past the Selva
+    // waterfalls.
+    // Then 1443 and 1441 with four more paths of the Emilia-Romagna path
+    // register in the western Parma Apennines: Lagdei to the Bocchetta del
+    // Tavola, the Passo del Chiodo to the Sella del Penna, Careno to Monte
+    // Santa Cristina and Corchia to the Termine del Gatto.
+    // Then 1450 and 1448 with seven walks in the UNESCO Biosphäre Entlebuch
+    // round Sörenberg, Flühli, Bramboden, Gfellen and Heiligkreuz (all with
+    // the map picture until a photo comes).
+    // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1047);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1045);
+    expect(catalogue).toHaveLength(1454);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
   });
 
   test('requires the artwork the public trail page needs',()=>{

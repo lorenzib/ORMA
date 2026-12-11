@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-albera-ligure-costa-vendersi",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 270,
+    "highestPointM": 701,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.702491,
+    "lng": 9.065738,
+    "label": "Albera Ligure, where waymarked path 211 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 50% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 150 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Costa Vendersi from Albera Ligure": "Da Albera Ligure alla Costa Vendersi",
+    "Albera Ligure, where waymarked path 211 starts": "Albera Ligure, dove parte il sentiero 211",
+    "About 50% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 50% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 150 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-heiligkreuz-farneren-first",
+  "distanceKm": 7.7,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1120
+    },
+    {
+      "km": 0.4,
+      "elev": 1113
+    },
+    {
+      "km": 0.6,
+      "elev": 1148
+    },
+    {
+      "km": 1.2,
+      "elev": 1178
+    },
+    {
+      "km": 1.8,
+      "elev": 1220
+    },
+    {
+      "km": 2.3,
+      "elev": 1259
+    },
+    {
+      "km": 2.9,
+      "elev": 1409
+    },
+    {
+      "km": 3.4,
+      "elev": 1555
+    },
+    {
+      "km": 4,
+      "elev": 1446
+    },
+    {
+      "km": 4.6,
+      "elev": 1456
+    },
+    {
+      "km": 5.2,
+      "elev": 1449
+    },
+    {
+      "km": 5.7,
+      "elev": 1331
+    },
+    {
+      "km": 6.3,
+      "elev": 1275
+    },
+    {
+      "km": 6.9,
+      "elev": 1198
+    },
+    {
+      "km": 7.5,
+      "elev": 1131
+    },
+    {
+      "km": 7.7,
+      "elev": 1120
+    }
+  ]
+}

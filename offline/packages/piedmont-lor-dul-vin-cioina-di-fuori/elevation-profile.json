@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lor-dul-vin-cioina-di-fuori",
+  "distanceKm": 3.3,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 718
+    },
+    {
+      "km": 0.3,
+      "elev": 761
+    },
+    {
+      "km": 0.5,
+      "elev": 824
+    },
+    {
+      "km": 0.7,
+      "elev": 880
+    },
+    {
+      "km": 1,
+      "elev": 909
+    },
+    {
+      "km": 1.2,
+      "elev": 970
+    },
+    {
+      "km": 1.5,
+      "elev": 994
+    },
+    {
+      "km": 1.6,
+      "elev": 996
+    },
+    {
+      "km": 1.7,
+      "elev": 996
+    },
+    {
+      "km": 1.9,
+      "elev": 979
+    },
+    {
+      "km": 2.2,
+      "elev": 929
+    },
+    {
+      "km": 2.4,
+      "elev": 891
+    },
+    {
+      "km": 2.7,
+      "elev": 847
+    },
+    {
+      "km": 2.9,
+      "elev": 775
+    },
+    {
+      "km": 3.2,
+      "elev": 731
+    },
+    {
+      "km": 3.3,
+      "elev": 718
+    }
+  ]
+}

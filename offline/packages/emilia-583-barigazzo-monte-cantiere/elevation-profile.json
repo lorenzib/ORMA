@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-583-barigazzo-monte-cantiere",
+  "distanceKm": 5.8,
+  "ascentM": 446,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1222
+    },
+    {
+      "km": 0.5,
+      "elev": 1283
+    },
+    {
+      "km": 0.9,
+      "elev": 1295
+    },
+    {
+      "km": 1.3,
+      "elev": 1363
+    },
+    {
+      "km": 1.8,
+      "elev": 1427
+    },
+    {
+      "km": 2.2,
+      "elev": 1514
+    },
+    {
+      "km": 2.7,
+      "elev": 1548
+    },
+    {
+      "km": 2.9,
+      "elev": 1595
+    },
+    {
+      "km": 3.1,
+      "elev": 1567
+    },
+    {
+      "km": 3.6,
+      "elev": 1516
+    },
+    {
+      "km": 4,
+      "elev": 1452
+    },
+    {
+      "km": 4.5,
+      "elev": 1395
+    },
+    {
+      "km": 4.9,
+      "elev": 1313
+    },
+    {
+      "km": 5.3,
+      "elev": 1295
+    },
+    {
+      "km": 5.8,
+      "elev": 1229
+    }
+  ]
+}

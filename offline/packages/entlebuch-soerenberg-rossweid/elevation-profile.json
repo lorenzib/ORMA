@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-soerenberg-rossweid",
+  "distanceKm": 6.1,
+  "ascentM": 324,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1142
+    },
+    {
+      "km": 0.5,
+      "elev": 1194
+    },
+    {
+      "km": 0.9,
+      "elev": 1321
+    },
+    {
+      "km": 1.4,
+      "elev": 1374
+    },
+    {
+      "km": 1.8,
+      "elev": 1435
+    },
+    {
+      "km": 2.1,
+      "elev": 1464
+    },
+    {
+      "km": 2.4,
+      "elev": 1448
+    },
+    {
+      "km": 2.7,
+      "elev": 1427
+    },
+    {
+      "km": 3.2,
+      "elev": 1387
+    },
+    {
+      "km": 3.6,
+      "elev": 1338
+    },
+    {
+      "km": 4.1,
+      "elev": 1275
+    },
+    {
+      "km": 4.5,
+      "elev": 1217
+    },
+    {
+      "km": 5,
+      "elev": 1169
+    },
+    {
+      "km": 5.5,
+      "elev": 1161
+    },
+    {
+      "km": 5.9,
+      "elev": 1146
+    },
+    {
+      "km": 6,
+      "elev": 1140
+    },
+    {
+      "km": 6.1,
+      "elev": 1142
+    }
+  ]
+}

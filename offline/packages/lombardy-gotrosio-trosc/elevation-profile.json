@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gotrosio-trosc",
+  "distanceKm": 3.6,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1333
+    },
+    {
+      "km": 0.3,
+      "elev": 1397
+    },
+    {
+      "km": 0.6,
+      "elev": 1456
+    },
+    {
+      "km": 0.8,
+      "elev": 1509
+    },
+    {
+      "km": 1.1,
+      "elev": 1558
+    },
+    {
+      "km": 1.4,
+      "elev": 1637
+    },
+    {
+      "km": 1.7,
+      "elev": 1685
+    },
+    {
+      "km": 1.8,
+      "elev": 1702
+    },
+    {
+      "km": 2,
+      "elev": 1690
+    },
+    {
+      "km": 2.2,
+      "elev": 1637
+    },
+    {
+      "km": 2.5,
+      "elev": 1558
+    },
+    {
+      "km": 2.8,
+      "elev": 1509
+    },
+    {
+      "km": 3.1,
+      "elev": 1456
+    },
+    {
+      "km": 3.3,
+      "elev": 1403
+    },
+    {
+      "km": 3.6,
+      "elev": 1336
+    }
+  ]
+}

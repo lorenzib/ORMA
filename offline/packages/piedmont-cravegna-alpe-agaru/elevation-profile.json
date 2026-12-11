@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cravegna-alpe-agaru",
+  "distanceKm": 12.8,
+  "ascentM": 674,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 839
+    },
+    {
+      "km": 1,
+      "elev": 950
+    },
+    {
+      "km": 2,
+      "elev": 1099
+    },
+    {
+      "km": 2.9,
+      "elev": 1117
+    },
+    {
+      "km": 3.9,
+      "elev": 1178
+    },
+    {
+      "km": 4.9,
+      "elev": 1293
+    },
+    {
+      "km": 5.8,
+      "elev": 1340
+    },
+    {
+      "km": 6.4,
+      "elev": 1373
+    },
+    {
+      "km": 6.6,
+      "elev": 1347
+    },
+    {
+      "km": 7.6,
+      "elev": 1341
+    },
+    {
+      "km": 8.6,
+      "elev": 1173
+    },
+    {
+      "km": 9.6,
+      "elev": 1075
+    },
+    {
+      "km": 10.6,
+      "elev": 1104
+    },
+    {
+      "km": 11.5,
+      "elev": 979
+    },
+    {
+      "km": 12.5,
+      "elev": 876
+    },
+    {
+      "km": 12.7,
+      "elev": 837
+    },
+    {
+      "km": 12.8,
+      "elev": 839
+    }
+  ]
+}

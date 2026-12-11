@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-835-corchia-termine-del-gatto",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.8,
+    "ascentM": 769,
+    "highestPointM": 1307,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.499308,
+    "lng": 9.930259,
+    "label": "The village of Corchia in the Manubiola valley (Berceto), where path 835 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Corchia up path 835 over the Groppo dell’Asino and the Pian della Faggeta to the Termine del Gatto": "Da Corchia al Termine del Gatto per il Groppo dell’Asino, sentiero 835",
+    "The village of Corchia in the Manubiola valley (Berceto), where path 835 starts": "Il borgo di Corchia in Val Manubiola (Berceto), dove parte il sentiero 835",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms.": "Alcuni tratti sono un sentiero di montagna più accidentato (T2 in OSM): serve passo sicuro; torna indietro con nebbia, neve o temporali."
+  }
+}

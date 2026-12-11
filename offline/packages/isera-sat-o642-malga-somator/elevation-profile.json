@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isera-sat-o642-malga-somator",
+  "distanceKm": 7.3,
+  "ascentM": 713,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 631
+    },
+    {
+      "km": 0.6,
+      "elev": 764
+    },
+    {
+      "km": 1.1,
+      "elev": 942
+    },
+    {
+      "km": 1.7,
+      "elev": 1111
+    },
+    {
+      "km": 2.2,
+      "elev": 1195
+    },
+    {
+      "km": 2.8,
+      "elev": 1265
+    },
+    {
+      "km": 3.3,
+      "elev": 1346
+    },
+    {
+      "km": 3.8,
+      "elev": 1372
+    },
+    {
+      "km": 3.9,
+      "elev": 1346
+    },
+    {
+      "km": 4.4,
+      "elev": 1279
+    },
+    {
+      "km": 5,
+      "elev": 1221
+    },
+    {
+      "km": 5.5,
+      "elev": 1146
+    },
+    {
+      "km": 6.1,
+      "elev": 973
+    },
+    {
+      "km": 6.6,
+      "elev": 799
+    },
+    {
+      "km": 7.2,
+      "elev": 651
+    },
+    {
+      "km": 7.3,
+      "elev": 631
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-calma-casa-alpina-sergio-pagliero",
+  "distanceKm": 6.4,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 894
+    },
+    {
+      "km": 0.5,
+      "elev": 939
+    },
+    {
+      "km": 1,
+      "elev": 938
+    },
+    {
+      "km": 1.1,
+      "elev": 972
+    },
+    {
+      "km": 1.5,
+      "elev": 959
+    },
+    {
+      "km": 1.9,
+      "elev": 939
+    },
+    {
+      "km": 2.4,
+      "elev": 933
+    },
+    {
+      "km": 2.9,
+      "elev": 916
+    },
+    {
+      "km": 3.3,
+      "elev": 919
+    },
+    {
+      "km": 3.8,
+      "elev": 912
+    },
+    {
+      "km": 4.3,
+      "elev": 953
+    },
+    {
+      "km": 4.8,
+      "elev": 937
+    },
+    {
+      "km": 5.3,
+      "elev": 968
+    },
+    {
+      "km": 5.7,
+      "elev": 956
+    },
+    {
+      "km": 6.2,
+      "elev": 903
+    },
+    {
+      "km": 6.4,
+      "elev": 894
+    }
+  ]
+}

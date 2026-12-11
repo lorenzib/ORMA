@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804380804",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 118,
+    "highestPointM": 867,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.052333,
+    "lng": 7.295387,
+    "label": "Piazza Gramsci, Coazze, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start and end are on village streets in Coazze: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Path of Love and the Pirandello Path, Coazze": "Il Sentiero dell’Amore e il Sentiero Pirandello, Coazze",
+    "Piazza Gramsci, Coazze, the published start": "Piazza Gramsci, Coazze, la partenza ufficiale",
+    "The start and end are on village streets in Coazze: keep your dog on a short lead there.": "L’inizio e la fine sono sulle vie di Coazze: lì tieni il cane al guinzaglio corto."
+  }
+}

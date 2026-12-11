@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nago-torbole-sat-o601b-ex-cimitero-di-guerra",
+  "distanceKm": 5.4,
+  "ascentM": 323,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 686
+    },
+    {
+      "km": 0.4,
+      "elev": 712
+    },
+    {
+      "km": 0.8,
+      "elev": 752
+    },
+    {
+      "km": 1.2,
+      "elev": 655
+    },
+    {
+      "km": 1.6,
+      "elev": 735
+    },
+    {
+      "km": 2.1,
+      "elev": 736
+    },
+    {
+      "km": 2.5,
+      "elev": 758
+    },
+    {
+      "km": 2.7,
+      "elev": 819
+    },
+    {
+      "km": 2.9,
+      "elev": 790
+    },
+    {
+      "km": 3.3,
+      "elev": 786
+    },
+    {
+      "km": 3.7,
+      "elev": 753
+    },
+    {
+      "km": 4.1,
+      "elev": 681
+    },
+    {
+      "km": 4.5,
+      "elev": 738
+    },
+    {
+      "km": 4.9,
+      "elev": 748
+    },
+    {
+      "km": 5.3,
+      "elev": 697
+    },
+    {
+      "km": 5.4,
+      "elev": 686
+    }
+  ]
+}

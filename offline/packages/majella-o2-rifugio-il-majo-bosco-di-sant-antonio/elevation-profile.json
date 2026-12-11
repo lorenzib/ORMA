@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "majella-o2-rifugio-il-majo-bosco-di-sant-antonio",
+  "distanceKm": 6.6,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1125
+    },
+    {
+      "km": 0.5,
+      "elev": 1177
+    },
+    {
+      "km": 1,
+      "elev": 1245
+    },
+    {
+      "km": 1.5,
+      "elev": 1304
+    },
+    {
+      "km": 2,
+      "elev": 1328
+    },
+    {
+      "km": 2.5,
+      "elev": 1329
+    },
+    {
+      "km": 2.7,
+      "elev": 1353
+    },
+    {
+      "km": 3,
+      "elev": 1317
+    },
+    {
+      "km": 3.5,
+      "elev": 1316
+    },
+    {
+      "km": 3.9,
+      "elev": 1353
+    },
+    {
+      "km": 4.5,
+      "elev": 1331
+    },
+    {
+      "km": 4.9,
+      "elev": 1326
+    },
+    {
+      "km": 5.5,
+      "elev": 1273
+    },
+    {
+      "km": 6,
+      "elev": 1199
+    },
+    {
+      "km": 6.5,
+      "elev": 1128
+    },
+    {
+      "km": 6.6,
+      "elev": 1125
+    }
+  ]
+}
