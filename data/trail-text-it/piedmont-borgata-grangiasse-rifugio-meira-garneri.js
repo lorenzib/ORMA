@@ -1,0 +1,16 @@
+// piedmont-borgata-grangiasse-rifugio-meira-garneri in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path U37A from Borgata Grangiasse up across open slopes and pastures past Meire di Fiour to Rifugio Meira Garneri, and back the same way": "il sentiero U37A da Borgata Grangiasse su pendii aperti e pascoli passando per Meire di Fiour fino al Rifugio Meira Garneri, e ritorno per la stessa via",
+  "Waymarked path U37A from Borgata Grangiasse up across open slopes and pastures past Meire di Fiour to Rifugio Meira Garneri, and back the same way: 2.4 km there and back with 198 m of climb, about 1 h 20.": "Il sentiero U37A da Borgata Grangiasse su pendii aperti e pascoli passando per Meire di Fiour fino al Rifugio Meira Garneri, e ritorno per la stessa via: 2,4 km andata e ritorno con 198 m di dislivello, circa 1 h 20.",
+  "Start at Borgata Grangiasse: 1.2 km and about 198 m up to Rifugio Meira Garneri, then the same way back, about 1 h 20 in all, measured by ORMA. The top is at about 1,815 m, where snow lies late: a walk for summer and early autumn.": "Parti da Borgata Grangiasse: 1,2 km e circa 198 m di salita fino al Rifugio Meira Garneri, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurati da ORMA. Il punto più alto è a circa 1.815 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Borgata Grangiasse, Sampeyre, where waymarked path U37A starts": "Borgata Grangiasse, Sampeyre, dove parte il sentiero U37A",
+  "Route map of Rifugio Meira Garneri from Borgata Grangiasse: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Grangiasse al Rifugio Meira Garneri: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Borgata Grangiasse (Sampeyre), at about 1,612 m. The red and white signs for waymarked path U37A start here.": "Parti da Borgata Grangiasse (Sampeyre), a circa 1.612 m. Qui partono i segnavia bianco-rossi del sentiero U37A.",
+  "Follow the signs for waymarked path U37A past Meire di Fiour to Rifugio Meira Garneri. Come back the same way.": "Segui i segnavia del sentiero U37A passando per Meire di Fiour fino al Rifugio Meira Garneri. Torna per la stessa via.",
+  "Waymarked path U37A signs at Borgata Grangiasse; Meire di Fiour; Rifugio Meira Garneri; back the same way.": "Segnavia del sentiero U37A a Borgata Grangiasse; Meire di Fiour; Rifugio Meira Garneri; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

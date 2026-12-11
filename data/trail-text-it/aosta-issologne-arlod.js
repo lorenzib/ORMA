@@ -1,0 +1,17 @@
+// aosta-issologne-arlod in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 4 from Issologne up across open slopes and pastures past Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy and Clémensod to Arlod, and back the same way": "il sentiero 4 da Issologne su pendii aperti e pascoli passando per Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy e Clémensod fino ad Arlod, e ritorno per la stessa via",
+  "Waymarked path 4 from Issologne up across open slopes and pastures past Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy and Clémensod to Arlod, and back the same way: 8.5 km there and back with 508 m of climb, about 3 h 45.": "Il sentiero 4 da Issologne su pendii aperti e pascoli passando per Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy e Clémensod fino ad Arlod, e ritorno per la stessa via: 8,5 km andata e ritorno con 508 m di dislivello, circa 3 h 45.",
+  "Start at Issologne: 4.3 km and about 315 m up to Arlod, then the same way back, about 3 h 45 in all, measured by ORMA. The top is at about 1,672 m, where snow lies late: a walk for summer and early autumn.": "Parti da Issologne: 4,3 km e circa 315 m di salita fino ad Arlod, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 1.672 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Issologne, Nus, where waymarked path 4 starts": "Issologne, Nus, dove parte il sentiero 4",
+  "Route map of Arlod from Issologne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Issologne ad Arlod: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Issologne (Nus), at about 1,438 m. The red and white signs for waymarked path 4 start here.": "Parti da Issologne (Nus), a circa 1.438 m. Qui partono i segnavia bianco-rossi del sentiero 4.",
+  "Follow the signs for waymarked path 4 past Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy and Clémensod to Arlod. Come back the same way.": "Segui i segnavia del sentiero 4 passando per Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy e Clémensod fino ad Arlod. Torna per la stessa via.",
+  "Waymarked path 4 signs at Issologne; Chiesa di San Bartolomeo; Lignan - Saint-Barthélemy; Clémensod; Arlod; back the same way.": "Segnavia del sentiero 4 a Issologne; Chiesa di San Bartolomeo; Lignan - Saint-Barthélemy; Clémensod; Arlod; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -91,8 +91,21 @@ runs only when dispatched, with a budget in trails per run.
 Each authoritative source declares its own shape rather than all of them being
 assumed to be one feed. A connector states the documents to try, how to parse
 them, how to tell a whole body from a truncated one, and the months it publishes
-at all. Four are registered: MeteoAlarm Italy and France, and the Tyrol/South
-Tyrol/Trentino avalanche service for the provinces of Bolzano and Trento.
+at all. Twelve are registered (`backoffice/workflows/hazard-sources.js`).
+Weather warnings: MeteoAlarm Italy, France, Austria and Germany; Italy and
+France warn by region or department, Austria and Germany by district, matched
+to a walk's province by the district's whole name in its own country's feed.
+Avalanche bulletins: the Euregio service (South Tyrol, Trentino, Tyrol), AINEVA
+(Veneto, Friuli, Lombardy, Piedmont, Aosta), Carinthia, Salzburg, Styria,
+Vorarlberg, Bavaria, and the SLF for Switzerland. The SLF puts no height on its
+rating, so its level starts where the bulletin's lowest avalanche problem does.
+
+Not read, and why: the French avalanche bulletins (Météo-France asks for an API
+key; France's avalanche vigilance still arrives by department through
+MeteoAlarm), the Apennines and Liguria (the Carabinieri Meteomont bulletin is
+open, but no public outlines of its sectors exist to match a walk to), and
+Swiss weather warnings (the MeteoAlarm feed for Switzerland answers with an
+error, and its areas are small warning regions rather than cantons).
 
 **Out of season is not a source failure.** An avalanche bulletin does not exist
 in October, and reporting that every three hours would teach an operator to

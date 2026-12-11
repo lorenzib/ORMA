@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-piates",
+  "distanceKm": 2.8,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 921
+    },
+    {
+      "km": 0.2,
+      "elev": 990
+    },
+    {
+      "km": 0.4,
+      "elev": 1018
+    },
+    {
+      "km": 0.7,
+      "elev": 1042
+    },
+    {
+      "km": 0.8,
+      "elev": 1045
+    },
+    {
+      "km": 0.9,
+      "elev": 1045
+    },
+    {
+      "km": 1.1,
+      "elev": 976
+    },
+    {
+      "km": 1.3,
+      "elev": 935
+    },
+    {
+      "km": 1.5,
+      "elev": 935
+    },
+    {
+      "km": 1.7,
+      "elev": 976
+    },
+    {
+      "km": 1.9,
+      "elev": 999
+    },
+    {
+      "km": 2.1,
+      "elev": 1042
+    },
+    {
+      "km": 2.4,
+      "elev": 1018
+    },
+    {
+      "km": 2.6,
+      "elev": 990
+    },
+    {
+      "km": 2.8,
+      "elev": 921
+    }
+  ]
+}
