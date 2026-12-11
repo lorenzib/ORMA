@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsusa-rifugio-toesca",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 489,
+    "highestPointM": 1696,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.102797,
+    "lng": 7.165405,
+    "label": "Cortavetto, by the Paradiso delle Rane, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation.",
+    "About 3 km of mountain path (T2), with a few steeper stretches above Alpe Balmetta: watch your dog’s footing.",
+    "Frogs breed in the Paradiso delle Rane ponds: keep your dog out of the water there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Toesca from Cortavetto": "Il Rifugio Toesca da Cortavetto",
+    "Cortavetto, by the Paradiso delle Rane, the published start": "Cortavetto, presso il Paradiso delle Rane, la partenza ufficiale",
+    "Most of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation.": "Gran parte della gita è nel Parco naturale Orsiera-Rocciavrè: cani solo al guinzaglio, per regolamento del parco.",
+    "About 3 km of mountain path (T2), with a few steeper stretches above Alpe Balmetta: watch your dog’s footing.": "Circa 3 km di sentiero di montagna (T2), con alcuni tratti più ripidi sopra l’Alpe Balmetta: attenzione all’appoggio del cane.",
+    "Frogs breed in the Paradiso delle Rane ponds: keep your dog out of the water there.": "Nei laghetti del Paradiso delle Rane si riproducono le rane: tieni il cane fuori dall’acqua."
+  }
+}
