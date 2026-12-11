@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-gorges-du-caramy-tourves",
   "name": "Gorges du Caramy and Chapelle Saint-Probace loop from Tourves",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:10.526Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:17:23.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 783494,
@@ -217,7 +217,7 @@
       "label": "Gorges du Caramy and Chapelle Saint-Probace loop from Tourves routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 210842,
-      "sha256": "3c00a0940990b61439a347fd6f794e8ae8f4b503144ee5ab9fc7c10a5c5e8826"
+      "sha256": "213f8454cbff0a4504b4e4aeaf679b18a1960c5578869a05c0924666e7478977"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Gorges du Caramy and Chapelle Saint-Probace loop from Tourves safety information",
       "url": "safety.json",
       "bytes": 3136,
-      "sha256": "dca1cdf08a2b4c744b79c4781dac64e8a853f8e7c243ee48bdf1bcee79d23e51"
+      "sha256": "b8f8dfa18d6c45fea1064229bf138f2ef1dbb5bd3688dd29d9929231f9af1545"
     }
   ]
 }

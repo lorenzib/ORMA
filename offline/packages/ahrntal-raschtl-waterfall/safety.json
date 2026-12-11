@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ahrntal-raschtl-waterfall",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 241,
+    "highestPointM": 1406,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.891454,
+    "lng": 11.870886,
+    "label": "The Lago di Selva dei Molini (Meggima), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.888604,
+      "lng": 11.853385,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Keep your dog on the lead at the waterfall: the rocks are wet and slippery and the water below the falls is fast.",
+    "The forest road is used by forestry vehicles: keep your dog close there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Raschtl waterfall above Mühlwald": "Alla cascata di Raschtl sopra Selva dei Molini",
+    "The Lago di Selva dei Molini (Meggima), the published start": "Il Lago di Selva dei Molini (Meggima), la partenza indicata",
+    "Keep your dog on the lead at the waterfall: the rocks are wet and slippery and the water below the falls is fast.": "Alla cascata tieni il cane al guinzaglio: le rocce sono bagnate e scivolose e l’acqua sotto la cascata è veloce.",
+    "The forest road is used by forestry vehicles: keep your dog close there.": "La strada forestale è percorsa da mezzi forestali: lì tieni il cane vicino."
+  }
+}

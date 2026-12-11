@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-elephant-de-pierre-siou-blanc",
   "name": "Éléphant de pierre loop from La Lébrière",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:01.790Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:25:33.739Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 304878,
@@ -217,7 +217,7 @@
       "label": "Éléphant de pierre loop from La Lébrière routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68748,
-      "sha256": "9d41136c298aa3c3c5756c4aae5db761590fbb57d8eb7b381e35a0b18638987e"
+      "sha256": "864f0882f90ceadd04acb70906d2d01babef83d6aea3fa3a6f8d990033c07b41"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Éléphant de pierre loop from La Lébrière safety information",
       "url": "safety.json",
       "bytes": 3373,
-      "sha256": "d24ce3fdddcf1a361e4a084dd53b7384f4864489e93a11e970e016d0538146df"
+      "sha256": "4ef95167fd0c3370879fb4713913b4cf8ca76869bdc7be096197fe213ad351ba"
     }
   ]
 }

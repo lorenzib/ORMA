@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-de-pelicier-manosque",
   "name": "Forêt de Pélicier loop from the Col de la Mort d’Imbert",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:18.472Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:27:19.447Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 310822,
@@ -217,7 +217,7 @@
       "label": "Forêt de Pélicier loop from the Col de la Mort d’Imbert routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 80284,
-      "sha256": "41d645fa02faa5e9987fc04c857d485cb2efb2986ebc0a7fee92d598e2139b12"
+      "sha256": "4355f73d0e96a3a2c2aab36e489ed0520943c8b027187f0baac743dbaae92037"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Forêt de Pélicier loop from the Col de la Mort d’Imbert safety information",
       "url": "safety.json",
       "bytes": 2525,
-      "sha256": "c86684b0fc0bd607bc191995958e5a11dabd771df87fdf9c02123850162f2c0f"
+      "sha256": "282c2ac4fc3c2e0c21342750054c67e315768a4afc29df5514860bfd4b22c5ae"
     }
   ]
 }

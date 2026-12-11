@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-d6-pescasseroli-bellaveduta-colli-alti",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.6,
+    "ascentM": 344,
+    "highestPointM": 1462,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 4
+  },
+  "trailhead": {
+    "lat": 41.810481,
+    "lng": 13.791652,
+    "label": "The birthplace of Benedetto Croce in the centre of Pescasseroli, where park path D6 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Almost no shade: on warm days start early, and bring plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Pescasseroli up park path D6 to the meadows of the Colli Alti": "Da Pescasseroli ai prati dei Colli Alti, sentiero D6",
+    "The birthplace of Benedetto Croce in the centre of Pescasseroli, where park path D6 starts": "La casa natale di Benedetto Croce nel centro di Pescasseroli, dove parte il sentiero D6 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Almost no shade: on warm days start early, and bring plenty of water for your dog.": "Quasi senza ombra: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}

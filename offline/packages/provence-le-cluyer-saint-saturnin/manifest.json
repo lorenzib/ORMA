@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-le-cluyer-saint-saturnin",
   "name": "Le Cluyer loop from below the Col de La Liguière",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:19.973Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:34:16.940Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 418718,
@@ -217,7 +217,7 @@
       "label": "Le Cluyer loop from below the Col de La Liguière routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 94617,
-      "sha256": "271d1fc032ec4219b94a81944951e6a7a3992d837f452ed0602e67b8f9f869e7"
+      "sha256": "1c5fb06fe4154265cd7eda9e12ebf74ea575712603a27acba9b5ffba7eb7678a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Le Cluyer loop from below the Col de La Liguière safety information",
       "url": "safety.json",
       "bytes": 3482,
-      "sha256": "15a27c4fcc90e30e3691429d273887a1bb133e2a28684e8da8b3c1f74d0bff06"
+      "sha256": "e05b8f4010b0a6f04dd2900eecc712d1923c2c118753d7ca234da200a6437d66"
     }
   ]
 }

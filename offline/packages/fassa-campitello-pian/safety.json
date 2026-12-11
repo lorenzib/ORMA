@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-campitello-pian",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 289,
+    "highestPointM": 1742,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.476279,
+    "lng": 11.740848,
+    "label": "Campitello di Fassa, the tourist office, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4769723,
+      "lng": 11.7411849,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4777444,
+      "lng": 11.7406223,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4764809,
+      "lng": 11.7375058,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The Via Crucis path up to Pian is short but steep: the board recommends trekking poles; take it slowly with older dogs.",
+    "A short stretch follows the road up from Campitello before the forest road: keep your dog on a short lead there.",
+    "Cows may graze the Cherpei meadows in summer: keep your dog close and give the herds room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian above Campitello": "A Pian sopra Campitello",
+    "Campitello di Fassa, the tourist office, the published start": "Campitello di Fassa, l’ufficio turistico, la partenza indicata",
+    "The Via Crucis path up to Pian is short but steep: the board recommends trekking poles; take it slowly with older dogs.": "Il sentiero della Via Crucis fino a Pian è breve ma ripido: l’APT consiglia i bastoncini; vai piano con i cani anziani.",
+    "A short stretch follows the road up from Campitello before the forest road: keep your dog on a short lead there.": "Un breve tratto segue la strada che sale da Campitello prima della forestale: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze the Cherpei meadows in summer: keep your dog close and give the herds room.": "D’estate sui prati di Cherpei possono pascolare le mucche: tieni il cane vicino e lascia spazio alle mandrie."
+  }
+}

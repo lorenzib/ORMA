@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-major",
   "name": "Mont Major from Rians",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:16.379Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:45:52.244Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 384470,
@@ -217,7 +217,7 @@
       "label": "Mont Major from Rians routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 125634,
-      "sha256": "d5481b639e4577b2905f60ae2ed85eea191415a9e7bf430dff7e4cfd9a5c2073"
+      "sha256": "dfbfc77713cf65ccb2f2c275cd6146bedfdad62a8735eb9a6d667a0c8273a204"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Mont Major from Rians safety information",
       "url": "safety.json",
       "bytes": 3096,
-      "sha256": "c2857b69ea98edc6de34bbb112a9c8b94c704aabf2a6b3b0dce47a4798302b5a"
+      "sha256": "fbf85be6b8ca5f71a36eb6a7d5eea652573a750035b45a469f76d7169504a8f4"
     }
   ]
 }

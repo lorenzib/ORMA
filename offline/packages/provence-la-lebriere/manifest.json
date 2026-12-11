@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-la-lebriere",
   "name": "La Lébrière loop from the Abri de Siou Blanc",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:14.992Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:44:59.624Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 330354,
@@ -217,7 +217,7 @@
       "label": "La Lébrière loop from the Abri de Siou Blanc routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 88338,
-      "sha256": "1058537ea77e808565b33cc3882b40c5be167e0ad17972c12cc7a63324f09da9"
+      "sha256": "86b990ac2dbb86b404a43d0026bc637b8b3042aa22d7ca689259dd74fa878310"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "La Lébrière loop from the Abri de Siou Blanc safety information",
       "url": "safety.json",
       "bytes": 3580,
-      "sha256": "9b81c54fc2e5a8c2c0ea2fc8d2af6d5c7af9569aa5dc72286acae1cfe68377e9"
+      "sha256": "5e6b8213fb73ef20e1cd307fb8dd12a92cfae417a4e7deb13c3f485f928646b8"
     }
   ]
 }

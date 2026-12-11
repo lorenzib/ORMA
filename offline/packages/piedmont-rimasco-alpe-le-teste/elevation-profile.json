@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rimasco-alpe-le-teste",
+  "distanceKm": 4.3,
+  "ascentM": 544,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 913
+    },
+    {
+      "km": 0.3,
+      "elev": 932
+    },
+    {
+      "km": 0.7,
+      "elev": 1051
+    },
+    {
+      "km": 1,
+      "elev": 1167
+    },
+    {
+      "km": 1.3,
+      "elev": 1292
+    },
+    {
+      "km": 1.6,
+      "elev": 1370
+    },
+    {
+      "km": 2,
+      "elev": 1437
+    },
+    {
+      "km": 2.1,
+      "elev": 1458
+    },
+    {
+      "km": 2.2,
+      "elev": 1456
+    },
+    {
+      "km": 2.6,
+      "elev": 1388
+    },
+    {
+      "km": 2.9,
+      "elev": 1305
+    },
+    {
+      "km": 3.2,
+      "elev": 1187
+    },
+    {
+      "km": 3.6,
+      "elev": 1093
+    },
+    {
+      "km": 3.9,
+      "elev": 971
+    },
+    {
+      "km": 4.1,
+      "elev": 903
+    },
+    {
+      "km": 4.2,
+      "elev": 909
+    },
+    {
+      "km": 4.3,
+      "elev": 913
+    }
+  ]
+}
