@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 365,
+    "highestPointM": 1600,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.89044,
+    "lng": 11.153737,
+    "label": "The car park at Serrada"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Folgaria asks for dogs on a lead in places open to the public.",
+    "Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead.",
+    "About 478 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Finonchio Fratelli Filzi from Serrada": "Rifugio Finonchio Fratelli Filzi da Serrada",
+    "The car park at Serrada": "Il parcheggio di Serrada",
+    "Folgaria asks for dogs on a lead in places open to the public.": "Folgaria chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead.": "Rovereto chiede i cani al guinzaglio, e la polizia locale multa chi lascia il cane libero.",
+    "About 478 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 478 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

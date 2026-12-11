@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-massif-du-defends-eyguieres",
+  "distanceKm": 7.3,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 112
+    },
+    {
+      "km": 0.6,
+      "elev": 151
+    },
+    {
+      "km": 1.1,
+      "elev": 173
+    },
+    {
+      "km": 1.7,
+      "elev": 202
+    },
+    {
+      "km": 2.2,
+      "elev": 273
+    },
+    {
+      "km": 2.5,
+      "elev": 300
+    },
+    {
+      "km": 2.8,
+      "elev": 297
+    },
+    {
+      "km": 3.3,
+      "elev": 257
+    },
+    {
+      "km": 3.8,
+      "elev": 213
+    },
+    {
+      "km": 4.4,
+      "elev": 152
+    },
+    {
+      "km": 5,
+      "elev": 155
+    },
+    {
+      "km": 5.5,
+      "elev": 147
+    },
+    {
+      "km": 6,
+      "elev": 127
+    },
+    {
+      "km": 6.6,
+      "elev": 119
+    },
+    {
+      "km": 7.1,
+      "elev": 108
+    },
+    {
+      "km": 7.3,
+      "elev": 112
+    }
+  ]
+}

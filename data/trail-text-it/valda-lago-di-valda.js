@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the church of Valda: 11.4 km round with 650 m of climb, about 4 h 30. Visit Le Bornie on the way up or on the way back.": "Parti dalla chiesa di Valda: 11,4 km ad anello con 650 m di dislivello, circa 4 h 30. Visita le Bornie all’andata o al ritorno.",
   "Valda’s main street is the SS612 valley road: keep your dog on a short lead for the first and last few minutes in the village": "La via principale di Valda è la statale SS612 della valle: tieni il cane al guinzaglio corto nei primi e negli ultimi minuti in paese",
   "The Lago di Valda is a fragile peat bog inside a nature reserve: keep your dog on its lead and out of the bog and the water": "Il Lago di Valda è una delicata torbiera dentro una riserva naturale: tieni il cane al guinzaglio e fuori dalla torbiera e dall’acqua",
-  "Woodland paths and forest tracks": "Sentieri nel bosco e strade forestali",
+  "Woodland paths and forest tracks": "Sentieri nel bosco e piste forestali",
   "The church of Valda (Altavalle), the published start": "La chiesa di Valda (Altavalle), la partenza ufficiale",
   "A mown grassy path runs between wooden posts beside a rail fence, with a russet bog meadow and a fir wood beyond": "Un sentiero erboso falciato passa tra paletti di legno accanto a una staccionata, con un prato di torbiera rossiccio e un bosco di abeti sullo sfondo",
   "Larch and fir woods for much of the way; the meadows of Le Bornie and the bog are open.": "Lariceti e abetaie per buona parte del giro; i prati delle Bornie e la torbiera sono scoperti.",

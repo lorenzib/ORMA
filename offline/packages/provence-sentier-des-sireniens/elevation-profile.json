@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-des-sireniens",
+  "distanceKm": 3.8,
+  "ascentM": 112,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1148
+    },
+    {
+      "km": 0.3,
+      "elev": 1154
+    },
+    {
+      "km": 0.6,
+      "elev": 1164
+    },
+    {
+      "km": 0.9,
+      "elev": 1176
+    },
+    {
+      "km": 1.2,
+      "elev": 1175
+    },
+    {
+      "km": 1.4,
+      "elev": 1213
+    },
+    {
+      "km": 1.5,
+      "elev": 1228
+    },
+    {
+      "km": 1.7,
+      "elev": 1190
+    },
+    {
+      "km": 2,
+      "elev": 1190
+    },
+    {
+      "km": 2.3,
+      "elev": 1224
+    },
+    {
+      "km": 2.6,
+      "elev": 1175
+    },
+    {
+      "km": 2.9,
+      "elev": 1176
+    },
+    {
+      "km": 3.1,
+      "elev": 1164
+    },
+    {
+      "km": 3.4,
+      "elev": 1140
+    },
+    {
+      "km": 3.7,
+      "elev": 1148
+    },
+    {
+      "km": 3.8,
+      "elev": 1148
+    }
+  ]
+}

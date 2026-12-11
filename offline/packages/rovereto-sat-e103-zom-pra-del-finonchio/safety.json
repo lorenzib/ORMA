@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rovereto-sat-e103-zom-pra-del-finonchio",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 656,
+    "highestPointM": 1578,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 45.894896,
+    "lng": 11.085808,
+    "label": "The car park at Moietto"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8956126,
+      "lng": 11.0860063,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8954837,
+      "lng": 11.0875141,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8965081,
+      "lng": 11.1044928,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead.",
+    "About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "The walk crosses or briefly follows a main road (about 234 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Zom - Prà del Finonchio from Moietto": "Zom - Prà del Finonchio da Moietto",
+    "The car park at Moietto": "Il parcheggio di Moietto",
+    "Rovereto asks for dogs on a lead, and its town police fine owners whose dogs are off the lead.": "Rovereto chiede i cani al guinzaglio, e la polizia locale multa chi lascia il cane libero.",
+    "About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "The walk crosses or briefly follows a main road (about 234 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 234 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-pospiza",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 55,
+    "highestPointM": 931,
+    "expectedDuration": "35 min",
+    "difficulty": "Easy",
+    "shadePercent": 48
+  },
+  "trailhead": {
+    "lat": 46.562293,
+    "lng": 12.421327,
+    "label": "The start of the path at the end of Via Ambata in Reane, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board warns that a landslide has closed paths 7 and CAI 123 between the Regina Pacis shrine and Ambata: do not go on beyond Pospiza towards the shrine, and come back the way you came.",
+    "Via Ambata to the start is a village street: keep your dog on a short lead there.",
+    "OSM marks about 0.6 km of the narrow path near Pospiza as a T2 mountain path: wear proper shoes and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 7a from Ambata to Pospiza": "7a - Pospiza (Auronzo)",
+    "The start of the path at the end of Via Ambata in Reane, the published start": "L’inizio del sentiero al fondo di via Ambata a Reane, la partenza indicata",
+    "The board warns that a landslide has closed paths 7 and CAI 123 between the Regina Pacis shrine and Ambata: do not go on beyond Pospiza towards the shrine, and come back the way you came.": "L’ente segnala che una frana ha reso inagibili i sentieri 7 e CAI 123 tra il capitello di Regina Pacis e Ambata: non proseguire oltre Pospiza verso il capitello e torna per la via dell’andata.",
+    "Via Ambata to the start is a village street: keep your dog on a short lead there.": "Via Ambata fino alla partenza è una strada di paese: lì tieni il cane al guinzaglio corto.",
+    "OSM marks about 0.6 km of the narrow path near Pospiza as a T2 mountain path: wear proper shoes and keep your dog close.": "OSM classifica circa 0,6 km dello stretto sentiero vicino a Pospiza come sentiero di montagna T2: indossa scarpe adatte e tieni il cane vicino."
+  }
+}

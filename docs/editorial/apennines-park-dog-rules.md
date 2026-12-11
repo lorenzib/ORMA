@@ -22,6 +22,10 @@ Where a park's text is only a draft, the walk follows the draft's stricter readi
   - E15
   - E17, Capanna Ghezzi – Foce di Montemonaco. This is the way past the Lago di Pilato.
 - **What scouts do:** build a walk only if its line stays outside zone A or on an open E route. Lago di Pilato walks are held.
+- **Official routes only (checked 10 Dec 2026):** the park's 2023 leaflet "I Percorsi Ufficiali del Parco" (https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf) says the park keeps and signs about 900 km of official routes: Sentieri Natura (N1–N16, NT1–NT2), Percorsi Escursionistici (E1–E17), the Grande Anello (GAS) and bike routes. It calls the other CAI-numbered paths "wilderness": not kept by the park and advised for experienced hikers only. Scouts build only on the official routes.
+  - Route pages: `https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/` and `.../escursionistici/E14/` (grade, length, time).
+  - The park grades E2, E4, E5, E9, E10, E11, E14 and E16 as EE. Walks on those routes, or on CAI paths that follow them, are held for an owner call.
+  - Zone A geometry: the park's QGIS map server (cartografia.sibillini.net, theme "Zonizzazione") serves zone A as an image only. ORMA traced it from a high-resolution image (about 10 m, erring outward).
 
 ## Parco Nazionale del Gran Sasso e Monti della Laga
 

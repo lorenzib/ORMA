@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca",
+  "distanceKm": 10,
+  "ascentM": 744,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.8,
+      "elev": 1103
+    },
+    {
+      "km": 1.5,
+      "elev": 1207
+    },
+    {
+      "km": 2.3,
+      "elev": 1324
+    },
+    {
+      "km": 3.1,
+      "elev": 1504
+    },
+    {
+      "km": 3.8,
+      "elev": 1586
+    },
+    {
+      "km": 4.5,
+      "elev": 1715
+    },
+    {
+      "km": 5.1,
+      "elev": 1760
+    },
+    {
+      "km": 5.2,
+      "elev": 1753
+    },
+    {
+      "km": 6,
+      "elev": 1591
+    },
+    {
+      "km": 6.7,
+      "elev": 1549
+    },
+    {
+      "km": 7.5,
+      "elev": 1393
+    },
+    {
+      "km": 8.3,
+      "elev": 1233
+    },
+    {
+      "km": 9,
+      "elev": 1136
+    },
+    {
+      "km": 9.8,
+      "elev": 1038
+    },
+    {
+      "km": 10,
+      "elev": 1010
+    }
+  ]
+}

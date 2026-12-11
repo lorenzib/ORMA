@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bavastri-passo-del-colletto",
+  "distanceKm": 5.4,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 886
+    },
+    {
+      "km": 0.4,
+      "elev": 955
+    },
+    {
+      "km": 0.8,
+      "elev": 1017
+    },
+    {
+      "km": 1.2,
+      "elev": 1117
+    },
+    {
+      "km": 1.7,
+      "elev": 1180
+    },
+    {
+      "km": 2.1,
+      "elev": 1210
+    },
+    {
+      "km": 2.5,
+      "elev": 1301
+    },
+    {
+      "km": 2.7,
+      "elev": 1316
+    },
+    {
+      "km": 2.8,
+      "elev": 1308
+    },
+    {
+      "km": 3.2,
+      "elev": 1234
+    },
+    {
+      "km": 3.7,
+      "elev": 1189
+    },
+    {
+      "km": 4.1,
+      "elev": 1136
+    },
+    {
+      "km": 4.5,
+      "elev": 1041
+    },
+    {
+      "km": 4.9,
+      "elev": 970
+    },
+    {
+      "km": 5.3,
+      "elev": 897
+    },
+    {
+      "km": 5.4,
+      "elev": 886
+    }
+  ]
+}
