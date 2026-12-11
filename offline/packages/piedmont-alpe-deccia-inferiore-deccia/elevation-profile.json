@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-deccia-inferiore-deccia",
+  "distanceKm": 4.9,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1616
+    },
+    {
+      "km": 0.3,
+      "elev": 1660
+    },
+    {
+      "km": 0.4,
+      "elev": 1646
+    },
+    {
+      "km": 0.8,
+      "elev": 1621
+    },
+    {
+      "km": 1.1,
+      "elev": 1528
+    },
+    {
+      "km": 1.5,
+      "elev": 1445
+    },
+    {
+      "km": 1.9,
+      "elev": 1382
+    },
+    {
+      "km": 2.2,
+      "elev": 1338
+    },
+    {
+      "km": 2.5,
+      "elev": 1306
+    },
+    {
+      "km": 2.6,
+      "elev": 1323
+    },
+    {
+      "km": 2.9,
+      "elev": 1375
+    },
+    {
+      "km": 3.3,
+      "elev": 1437
+    },
+    {
+      "km": 3.7,
+      "elev": 1499
+    },
+    {
+      "km": 4.1,
+      "elev": 1593
+    },
+    {
+      "km": 4.4,
+      "elev": 1631
+    },
+    {
+      "km": 4.8,
+      "elev": 1620
+    },
+    {
+      "km": 4.9,
+      "elev": 1616
+    }
+  ]
+}

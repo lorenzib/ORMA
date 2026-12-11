@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-terme-sat-e235-busa-delle-scandole",
+  "distanceKm": 15,
+  "ascentM": 385,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1336
+    },
+    {
+      "km": 1.2,
+      "elev": 1450
+    },
+    {
+      "km": 2.3,
+      "elev": 1424
+    },
+    {
+      "km": 3.4,
+      "elev": 1423
+    },
+    {
+      "km": 4.6,
+      "elev": 1441
+    },
+    {
+      "km": 4.9,
+      "elev": 1457
+    },
+    {
+      "km": 5.7,
+      "elev": 1380
+    },
+    {
+      "km": 6.8,
+      "elev": 1402
+    },
+    {
+      "km": 7.8,
+      "elev": 1395
+    },
+    {
+      "km": 8.9,
+      "elev": 1378
+    },
+    {
+      "km": 10.1,
+      "elev": 1454
+    },
+    {
+      "km": 11.2,
+      "elev": 1418
+    },
+    {
+      "km": 12.3,
+      "elev": 1436
+    },
+    {
+      "km": 13.5,
+      "elev": 1422
+    },
+    {
+      "km": 14.6,
+      "elev": 1390
+    },
+    {
+      "km": 15,
+      "elev": 1336
+    }
+  ]
+}

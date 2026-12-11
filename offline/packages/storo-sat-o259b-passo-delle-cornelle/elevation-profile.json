@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "storo-sat-o259b-passo-delle-cornelle",
+  "distanceKm": 9.8,
+  "ascentM": 563,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1808
+    },
+    {
+      "km": 0.8,
+      "elev": 1786
+    },
+    {
+      "km": 1.5,
+      "elev": 1817
+    },
+    {
+      "km": 2.2,
+      "elev": 1719
+    },
+    {
+      "km": 3,
+      "elev": 1709
+    },
+    {
+      "km": 3.7,
+      "elev": 1803
+    },
+    {
+      "km": 4.5,
+      "elev": 1928
+    },
+    {
+      "km": 4.9,
+      "elev": 2008
+    },
+    {
+      "km": 5.1,
+      "elev": 1976
+    },
+    {
+      "km": 5.8,
+      "elev": 1843
+    },
+    {
+      "km": 6.6,
+      "elev": 1757
+    },
+    {
+      "km": 7,
+      "elev": 1693
+    },
+    {
+      "km": 7.3,
+      "elev": 1702
+    },
+    {
+      "km": 8.1,
+      "elev": 1827
+    },
+    {
+      "km": 8.8,
+      "elev": 1778
+    },
+    {
+      "km": 9.6,
+      "elev": 1806
+    },
+    {
+      "km": 9.8,
+      "elev": 1808
+    }
+  ]
+}

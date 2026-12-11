@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-michiardi-colle-rivalsa",
+  "distanceKm": 7.6,
+  "ascentM": 736,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 746
+    },
+    {
+      "km": 0.6,
+      "elev": 762
+    },
+    {
+      "km": 1.2,
+      "elev": 843
+    },
+    {
+      "km": 1.7,
+      "elev": 1015
+    },
+    {
+      "km": 2.3,
+      "elev": 1102
+    },
+    {
+      "km": 2.9,
+      "elev": 1095
+    },
+    {
+      "km": 3.5,
+      "elev": 1230
+    },
+    {
+      "km": 3.8,
+      "elev": 1325
+    },
+    {
+      "km": 4,
+      "elev": 1290
+    },
+    {
+      "km": 4.5,
+      "elev": 1112
+    },
+    {
+      "km": 5.1,
+      "elev": 1084
+    },
+    {
+      "km": 5.7,
+      "elev": 1071
+    },
+    {
+      "km": 6.3,
+      "elev": 901
+    },
+    {
+      "km": 6.8,
+      "elev": 769
+    },
+    {
+      "km": 7.4,
+      "elev": 776
+    },
+    {
+      "km": 7.6,
+      "elev": 746
+    }
+  ]
+}

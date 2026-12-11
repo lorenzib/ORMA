@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hall-wattens-gnadenwald-baumpfad",
+  "distanceKm": 4.3,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 903
+    },
+    {
+      "km": 0.3,
+      "elev": 931
+    },
+    {
+      "km": 0.7,
+      "elev": 896
+    },
+    {
+      "km": 1,
+      "elev": 914
+    },
+    {
+      "km": 1.3,
+      "elev": 937
+    },
+    {
+      "km": 1.7,
+      "elev": 920
+    },
+    {
+      "km": 2,
+      "elev": 939
+    },
+    {
+      "km": 2.3,
+      "elev": 916
+    },
+    {
+      "km": 2.6,
+      "elev": 920
+    },
+    {
+      "km": 2.9,
+      "elev": 937
+    },
+    {
+      "km": 3.3,
+      "elev": 914
+    },
+    {
+      "km": 3.6,
+      "elev": 896
+    },
+    {
+      "km": 3.9,
+      "elev": 931
+    },
+    {
+      "km": 4.2,
+      "elev": 911
+    },
+    {
+      "km": 4.3,
+      "elev": 903
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-rondanina-cassingheno",
+  "distanceKm": 8.9,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 902
+    },
+    {
+      "km": 0.7,
+      "elev": 812
+    },
+    {
+      "km": 1.4,
+      "elev": 736
+    },
+    {
+      "km": 2,
+      "elev": 753
+    },
+    {
+      "km": 2.7,
+      "elev": 888
+    },
+    {
+      "km": 3.4,
+      "elev": 900
+    },
+    {
+      "km": 4.1,
+      "elev": 942
+    },
+    {
+      "km": 4.5,
+      "elev": 993
+    },
+    {
+      "km": 4.6,
+      "elev": 979
+    },
+    {
+      "km": 5.3,
+      "elev": 911
+    },
+    {
+      "km": 6,
+      "elev": 893
+    },
+    {
+      "km": 6.7,
+      "elev": 817
+    },
+    {
+      "km": 7.1,
+      "elev": 714
+    },
+    {
+      "km": 7.4,
+      "elev": 719
+    },
+    {
+      "km": 8,
+      "elev": 814
+    },
+    {
+      "km": 8.7,
+      "elev": 867
+    },
+    {
+      "km": 8.9,
+      "elev": 902
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-massif-du-defends-eyguieres",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 221,
+    "highestPointM": 300,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 43.699079,
+    "lng": 5.038108,
+    "label": "The Fontaine Gilouse car park (Eyguières), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.",
+    "Shortly after the first pylon there is a short awkward step by the IGN marker, as the park warns: help your dog over it.",
+    "The small yellow-waymarked path down from the ridge is slippery, the park warns: take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Massif du Défends loop from Eyguières": "Anello del Massif du Défends da Eyguières",
+    "The Fontaine Gilouse car park (Eyguières), the published start": "Il parcheggio della Fontaine Gilouse (Eyguières), la partenza ufficiale",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.": "Dal 1° giugno al 30 settembre la prefettura delle Bouches-du-Rhône chiude i massicci nei giorni di forte rischio incendi (rosso): controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/bouches-du-rhone prima di partire.",
+    "Shortly after the first pylon there is a short awkward step by the IGN marker, as the park warns: help your dog over it.": "Poco dopo il primo traliccio c’è un breve passaggio difficile vicino al caposaldo IGN, come avverte il parco: aiuta il cane a superarlo.",
+    "The small yellow-waymarked path down from the ridge is slippery, the park warns: take it slowly with your dog.": "Il sentierino segnato in giallo che scende dalla cresta è scivoloso, avverte il parco: percorrilo con calma insieme al cane."
+  }
+}

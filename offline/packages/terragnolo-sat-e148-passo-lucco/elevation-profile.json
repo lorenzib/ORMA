@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terragnolo-sat-e148-passo-lucco",
+  "distanceKm": 4.9,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1189
+    },
+    {
+      "km": 0.4,
+      "elev": 1116
+    },
+    {
+      "km": 0.8,
+      "elev": 1038
+    },
+    {
+      "km": 1.1,
+      "elev": 1072
+    },
+    {
+      "km": 1.5,
+      "elev": 1148
+    },
+    {
+      "km": 1.9,
+      "elev": 1243
+    },
+    {
+      "km": 2.2,
+      "elev": 1330
+    },
+    {
+      "km": 2.4,
+      "elev": 1399
+    },
+    {
+      "km": 2.5,
+      "elev": 1378
+    },
+    {
+      "km": 2.9,
+      "elev": 1282
+    },
+    {
+      "km": 3.3,
+      "elev": 1174
+    },
+    {
+      "km": 3.7,
+      "elev": 1098
+    },
+    {
+      "km": 4,
+      "elev": 1050
+    },
+    {
+      "km": 4.4,
+      "elev": 1123
+    },
+    {
+      "km": 4.8,
+      "elev": 1170
+    },
+    {
+      "km": 4.9,
+      "elev": 1189
+    }
+  ]
+}

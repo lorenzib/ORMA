@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-suonenrundweg-saas-fee",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 138,
+    "highestPointM": 1962,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 46.108818,
+    "lng": 7.929224,
+    "label": "The Postrondell, the bus terminal of Saas-Fee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there.",
+    "A short stretch beside a channel is narrow: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The water-channel round of Saas-Fee": "Il giro delle suonen di Saas-Fee",
+    "The Postrondell, the bus terminal of Saas-Fee": "Il Postrondell, il terminal degli autobus di Saas-Fee",
+    "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there.": "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto.",
+    "A short stretch beside a channel is narrow: keep your dog close.": "Un breve tratto accanto a un canale è stretto: tieni il cane vicino."
+  }
+}
