@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-roviasca-colle-del-baraccone",
+  "distanceKm": 7.3,
+  "ascentM": 425,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 227
+    },
+    {
+      "km": 0.6,
+      "elev": 319
+    },
+    {
+      "km": 1.1,
+      "elev": 379
+    },
+    {
+      "km": 1.7,
+      "elev": 458
+    },
+    {
+      "km": 2.2,
+      "elev": 516
+    },
+    {
+      "km": 2.8,
+      "elev": 576
+    },
+    {
+      "km": 3.3,
+      "elev": 625
+    },
+    {
+      "km": 3.6,
+      "elev": 658
+    },
+    {
+      "km": 3.8,
+      "elev": 640
+    },
+    {
+      "km": 4.3,
+      "elev": 598
+    },
+    {
+      "km": 4.9,
+      "elev": 541
+    },
+    {
+      "km": 5.4,
+      "elev": 476
+    },
+    {
+      "km": 6,
+      "elev": 405
+    },
+    {
+      "km": 6.6,
+      "elev": 341
+    },
+    {
+      "km": 7.1,
+      "elev": 256
+    },
+    {
+      "km": 7.3,
+      "elev": 227
+    }
+  ]
+}

@@ -4018,6 +4018,251 @@
       "name": "Lorsica to Passo Ventarola Nord",
       "slug": "lorsica-to-passo-ventarola-nord",
       "gloss": "path 255C from Lorsica up through the woods and open slopes of the hills to Passo Ventarola Nord, and back the same way"
+    },
+    "liguria-osm-cabanne-passo-del-bozale": {
+      "name": "Cabanne to Passo del Bozale",
+      "slug": "cabanne-to-passo-del-bozale",
+      "gloss": "path 350C from Cabanne up through the woods and open slopes of the Val d’Aveto to Passo del Bozale, and back the same way"
+    },
+    "liguria-osm-cerisola-lago-delle-lame": {
+      "name": "Cerisola to Lago delle Lame",
+      "slug": "cerisola-to-lago-delle-lame",
+      "gloss": "path 301C from Cerisola up through the woods and open slopes of the Val d’Aveto to Lago delle Lame, and back the same way"
+    },
+    "liguria-osm-bormida-madonna-della-neve": {
+      "name": "Bormida to Madonna della Neve",
+      "slug": "bormida-to-madonna-della-neve",
+      "gloss": "path 456 from Bormida up through the woods and open slopes of the hills to Madonna della Neve, past Via della Regina, and back the same way"
+    },
+    "liguria-osm-san-carlo-di-cese-monte-proratado": {
+      "name": "San Carlo di Cese to Monte Proratado",
+      "slug": "san-carlo-di-cese-to-monte-proratado",
+      "gloss": "path 204 from San Carlo di Cese up through the woods and open slopes of the hills above Genoa to Monte Proratado, and back the same way"
+    },
+    "liguria-osm-montoggio-casa-teitin": {
+      "name": "Montoggio to Casa Teitin",
+      "slug": "montoggio-to-casa-teitin",
+      "gloss": "path QZ4 from Montoggio up through the woods and open slopes of the Valle Scrivia to Casa Teitin, and back the same way"
+    },
+    "liguria-osm-pian-sottano-tre-abeti": {
+      "name": "Pian Sottano to Tre Abeti",
+      "slug": "pian-sottano-to-tre-abeti",
+      "gloss": "path 458C from Pian Sottano up through the woods and open slopes of the hills to Tre Abeti, past Delfini, and back the same way"
+    },
+    "liguria-osm-san-martino-di-paravanico-colle-canile": {
+      "name": "San Martino di Paravanico to Colle Canile",
+      "slug": "san-martino-di-paravanico-to-colle-canile",
+      "gloss": "path 254C from San Martino di Paravanico up through the woods and open slopes of the Val Polcevera to Colle Canile, and back the same way"
+    },
+    "liguria-osm-ronco-scrivia-monte-reale": {
+      "name": "Ronco Scrivia to Monte Reale",
+      "slug": "ronco-scrivia-to-monte-reale",
+      "gloss": "path 506 from Ronco Scrivia up through the woods and open slopes of the hills to Monte Reale, and back the same way"
+    },
+    "liguria-osm-giogo-di-toirano-bardineto": {
+      "name": "Giogo di Toirano to Bardineto",
+      "slug": "giogo-di-toirano-to-bardineto",
+      "gloss": "path 355C from Giogo di Toirano down through the woods and open slopes of the upper Val Bormida to Bardineto, and back the same way"
+    },
+    "liguria-osm-quinto-monte-fasce": {
+      "name": "Quinto to Monte Fasce",
+      "slug": "quinto-to-monte-fasce",
+      "gloss": "path 405 from Quinto up through the woods and open slopes of the hills above Genoa to Monte Fasce, and back the same way"
+    },
+    "liguria-osm-mallare-colla-di-san-giacomo": {
+      "name": "Mallare to Colla di San Giacomo",
+      "slug": "mallare-to-colla-di-san-giacomo",
+      "gloss": "path 460C from Mallare up through the woods and open slopes of the hills to Colla di San Giacomo, and back the same way"
+    },
+    "liguria-osm-campo-ligure-monte-bellavista": {
+      "name": "Campo Ligure to Monte Bellavista",
+      "slug": "campo-ligure-to-monte-bellavista",
+      "gloss": "path 207C from Campo Ligure up through the woods and open slopes of the hills to Monte Bellavista, and back the same way"
+    },
+    "liguria-osm-ponteacqua-pian-di-reste": {
+      "name": "Ponteacqua to Pian di Reste",
+      "slug": "ponteacqua-to-pian-di-reste",
+      "gloss": "path 222 from Ponteacqua up through the woods and open slopes of the Val Polcevera to Pian di Reste, and back the same way"
+    },
+    "liguria-osm-case-peroni-colli-di-valletti": {
+      "name": "Case Peroni to Colli di Valletti",
+      "slug": "case-peroni-to-colli-di-valletti",
+      "gloss": "path 611 from Case Peroni up through the woods and open slopes of the upper Val di Vara to Colli di Valletti, and back the same way"
+    },
+    "liguria-osm-evigno-la-colla": {
+      "name": "Evigno to La Colla",
+      "slug": "evigno-to-la-colla",
+      "gloss": "path 213 from Evigno up through the woods and open slopes of the hills to La Colla, and back the same way"
+    },
+    "liguria-osm-bastia-bric-ciappe-loop": {
+      "name": "Bastia and Bric Ciappe loop",
+      "slug": "bastia-bric-ciappe-loop",
+      "gloss": "a loop on path 501C from Bastia, through the woods and open slopes of the hills"
+    },
+    "liguria-osm-sottocolle-bragalla": {
+      "name": "Sottocolle to Bragalla",
+      "slug": "sottocolle-to-bragalla",
+      "gloss": "path 401C from Sottocolle across through the woods and open slopes of the hills to Bragalla, and back the same way"
+    },
+    "liguria-osm-nervi-monte-cordona": {
+      "name": "Nervi to Monte Cordona",
+      "slug": "nervi-to-monte-cordona",
+      "gloss": "path 406 from Nervi up through the woods and open slopes of the hills above Genoa to Monte Cordona, and back the same way"
+    },
+    "liguria-osm-pannesi-colle-del-bado": {
+      "name": "Pannesi to Colle del Bado",
+      "slug": "pannesi-to-colle-del-bado",
+      "gloss": "path 418 from Pannesi up through the woods and open slopes of the hills to Colle del Bado, and back the same way"
+    },
+    "liguria-osm-lisorno-groppo": {
+      "name": "Lisorno to Groppo",
+      "slug": "lisorno-to-groppo",
+      "gloss": "path 117C from Lisorno down through the woods and open slopes of the Val di Vara to Groppo, and back the same way"
+    },
+    "liguria-osm-masone-pratorondanino": {
+      "name": "Masone to Pratorondanino",
+      "slug": "masone-to-pratorondanino",
+      "gloss": "path 218 from Masone up through the woods and open slopes of the hills to Pratorondanino, past Passo della Scisa, and back the same way"
+    },
+    "liguria-osm-curlo-passo-della-gava": {
+      "name": "Curlo to Passo della Gava",
+      "slug": "curlo-to-passo-della-gava",
+      "gloss": "path 117 from Curlo up through the woods and open slopes of the hills above Arenzano to Passo della Gava, and back the same way"
+    },
+    "liguria-osm-dolceacqua-cima-tramontina": {
+      "name": "Dolceacqua to Cima Tramontina",
+      "slug": "dolceacqua-to-cima-tramontina",
+      "gloss": "path 103 from Dolceacqua up through the woods and open slopes of the hills to Cima Tramontina, and back the same way"
+    },
+    "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma": {
+      "name": "San Pietro di Masone to Sella ovest del Bric del Terma",
+      "slug": "san-pietro-di-masone-to-sella-ovest-del-bric-del-terma",
+      "gloss": "path 209C from San Pietro di Masone up through the woods and open slopes of the hills to Sella ovest del Bric del Terma, and back the same way"
+    },
+    "liguria-osm-casali-prato": {
+      "name": "Casali to Prato",
+      "slug": "casali-to-prato",
+      "gloss": "path 407 from Casali up through the woods and open slopes of the hills behind Moneglia to Prato, and back the same way"
+    },
+    "liguria-osm-pra-cappellina-baiarda": {
+      "name": "Prà to Cappellina Baiarda",
+      "slug": "pra-to-cappellina-baiarda",
+      "gloss": "path 225 from Prà up through the woods and open slopes of the hills above Genoa to Cappellina Baiarda, and back the same way"
+    },
+    "liguria-osm-cascina-gargassina-monte-calvo": {
+      "name": "Cascina Gargassina to Monte Calvo",
+      "slug": "cascina-gargassina-to-monte-calvo",
+      "gloss": "path 108 from Cascina Gargassina up through the woods and open slopes of the Apennine ridge above Genoa to Monte Calvo, and back the same way"
+    },
+    "liguria-osm-valico-della-foce-grata": {
+      "name": "Valico della Foce to Grata",
+      "slug": "valico-della-foce-to-grata",
+      "gloss": "path 623C from Valico della Foce down through the woods and open slopes of the coast and hills of the Riviera spezzina to Grata, and back the same way"
+    },
+    "liguria-osm-acquasanta-cappellina-baiarda": {
+      "name": "Acquasanta to Cappellina Baiarda",
+      "slug": "acquasanta-to-cappellina-baiarda",
+      "gloss": "path 224 from Acquasanta up through the woods and open slopes of the hills above Genoa to Cappellina Baiarda, and back the same way"
+    },
+    "liguria-osm-pignone-prato-di-corno": {
+      "name": "Pignone to Prato di Corno",
+      "slug": "pignone-to-prato-di-corno",
+      "gloss": "path 556 from Pignone up through the woods and open slopes of the hills to Prato di Corno, past Monte Castellaro and Monte Cravadora, and back the same way"
+    },
+    "liguria-osm-acquabianca-ca-batin": {
+      "name": "Acquabianca to Ca’ Batin",
+      "slug": "acquabianca-to-ca-batin",
+      "gloss": "path 605C from Acquabianca up through the woods and open slopes of the hills to Ca’ Batin, and back the same way"
+    },
+    "liguria-osm-beverone-rocchetta-vara": {
+      "name": "Beverone to Rocchetta Vara",
+      "slug": "beverone-to-rocchetta-vara",
+      "gloss": "path 157 from Beverone down through the woods and open slopes of the Val di Vara to Rocchetta Vara, and back the same way"
+    },
+    "liguria-osm-l-ago-monte-pistone-loop": {
+      "name": "Monte Pistone loop from L’Ago",
+      "slug": "monte-pistone-loop-from-l-ago",
+      "gloss": "a loop on path 547 from L’Ago, through the woods and open slopes of the lower Val di Vara"
+    },
+    "liguria-osm-roviasca-colle-del-termine": {
+      "name": "Roviasca to Colle del Termine",
+      "slug": "roviasca-to-colle-del-termine",
+      "gloss": "path 461C from Roviasca up through the woods and open slopes of the hills to Colle del Termine, and back the same way"
+    },
+    "liguria-osm-terisso-gambatesa": {
+      "name": "Terisso to Gambatesa",
+      "slug": "terisso-to-gambatesa",
+      "gloss": "path 311 from Terisso up through the woods and open slopes of the Val Graveglia to Gambatesa, past Pontori, and back the same way"
+    },
+    "liguria-osm-roviasca-colle-del-baraccone": {
+      "name": "Roviasca to Colle del Baraccone",
+      "slug": "roviasca-to-colle-del-baraccone",
+      "gloss": "path 462C from Roviasca up through the woods and open slopes of the hills to Colle del Baraccone, and back the same way"
+    },
+    "liguria-osm-codeglia-monte-bermego": {
+      "name": "Codeglia to Monte Bermego",
+      "slug": "codeglia-to-monte-bermego",
+      "gloss": "path 567 from Codeglia up through the woods and open slopes of the lower Val di Vara to Monte Bermego, and back the same way"
+    },
+    "liguria-osm-san-giacomo-costa-di-san-giacomo": {
+      "name": "San Giacomo to Costa di San Giacomo",
+      "slug": "san-giacomo-to-costa-di-san-giacomo",
+      "gloss": "path 428 from San Giacomo up through the woods and open slopes of the hills above the Tigullio to Costa di San Giacomo, and back the same way"
+    },
+    "liguria-osm-viga-molino-acerbi": {
+      "name": "Vigà to Molino Acerbi",
+      "slug": "viga-to-molino-acerbi",
+      "gloss": "path 134C from Vigà down through the woods and open slopes of the Val di Vara to Molino Acerbi, and back the same way"
+    },
+    "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
+      "name": "Passo dei Giovi to Pendici ovest del Bric Montaldo",
+      "slug": "passo-dei-giovi-to-pendici-ovest-del-bric-montaldo",
+      "gloss": "path 211C from Passo dei Giovi up through the woods and open slopes of the Val Polcevera to Pendici ovest del Bric Montaldo, and back the same way"
+    },
+    "liguria-osm-corniglia-la-cigoletta": {
+      "name": "Corniglia to La Cigoletta",
+      "slug": "corniglia-to-la-cigoletta",
+      "gloss": "path 587 from Corniglia up through the woods and open slopes of the Cinque Terre to La Cigoletta, past C.se Pianca, and back the same way"
+    },
+    "liguria-osm-san-gottardo-forte-diamante": {
+      "name": "San Gottardo to Forte Diamante",
+      "slug": "san-gottardo-to-forte-diamante",
+      "gloss": "path 307 from San Gottardo up through the woods and open slopes of the hills to Forte Diamante, and back the same way"
+    },
+    "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
+      "name": "Castiglione Chiavarese to Santuario di Velva",
+      "slug": "castiglione-chiavarese-to-santuario-di-velva",
+      "gloss": "path 422 from Castiglione Chiavarese up through the woods and open slopes of the hills behind Moneglia to Santuario di Velva, and back the same way"
+    },
+    "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo": {
+      "name": "Piano Orizzontale dei Giovi to Pendici ovest del Bric Montaldo",
+      "slug": "piano-orizzontale-dei-giovi-to-pendici-ovest-del-bric-montaldo",
+      "gloss": "path 223 from Piano Orizzontale dei Giovi up through the woods and open slopes of the Val Polcevera to Pendici ovest del Bric Montaldo, past Fumeri and Scala Santa, and back the same way"
+    },
+    "liguria-osm-levanto-campodonia": {
+      "name": "Levanto to Campodonia",
+      "slug": "levanto-to-campodonia",
+      "gloss": "path 575 from Levanto up through the woods and open slopes of the coast and hills of the Riviera spezzina to Campodonia, and back the same way"
+    },
+    "liguria-osm-roviasca-cascina-sarasino": {
+      "name": "Roviasca to Cascina Sarasino",
+      "slug": "roviasca-to-cascina-sarasino",
+      "gloss": "path 463C from Roviasca up through the woods and open slopes of the hills to Cascina Sarasino, and back the same way"
+    },
+    "liguria-osm-foce-di-vaggi-colle-gruzze": {
+      "name": "Foce di Vaggi to Colle Gruzze",
+      "slug": "foce-di-vaggi-to-colle-gruzze",
+      "gloss": "path 631 from Foce di Vaggi across through the woods and open slopes of the coast and hills of the Riviera spezzina to Colle Gruzze, and back the same way"
+    },
+    "liguria-osm-san-rocco-pietre-strette": {
+      "name": "San Rocco to Pietre Strette",
+      "slug": "san-rocco-to-pietre-strette",
+      "gloss": "path 103 from San Rocco up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Pietre Strette, past Monte Portofino, and back the same way"
+    },
+    "liguria-osm-torre-di-vobbia-castello-della-pietra": {
+      "name": "Torre di Vobbia to Castello della Pietra",
+      "slug": "torre-di-vobbia-to-castello-della-pietra",
+      "gloss": "path 503 from Torre di Vobbia across through the woods and open slopes of the Val Vobbia to Castello della Pietra, and back the same way"
     }
   }
 }

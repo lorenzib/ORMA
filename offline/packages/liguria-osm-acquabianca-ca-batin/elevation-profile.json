@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-acquabianca-ca-batin",
+  "distanceKm": 3.7,
+  "ascentM": 144,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 638
+    },
+    {
+      "km": 0.3,
+      "elev": 666
+    },
+    {
+      "km": 0.6,
+      "elev": 659
+    },
+    {
+      "km": 0.9,
+      "elev": 637
+    },
+    {
+      "km": 1.1,
+      "elev": 607
+    },
+    {
+      "km": 1.4,
+      "elev": 612
+    },
+    {
+      "km": 1.7,
+      "elev": 666
+    },
+    {
+      "km": 1.9,
+      "elev": 680
+    },
+    {
+      "km": 2,
+      "elev": 671
+    },
+    {
+      "km": 2.3,
+      "elev": 614
+    },
+    {
+      "km": 2.6,
+      "elev": 604
+    },
+    {
+      "km": 2.9,
+      "elev": 632
+    },
+    {
+      "km": 3.2,
+      "elev": 657
+    },
+    {
+      "km": 3.5,
+      "elev": 664
+    },
+    {
+      "km": 3.7,
+      "elev": 643
+    }
+  ]
+}

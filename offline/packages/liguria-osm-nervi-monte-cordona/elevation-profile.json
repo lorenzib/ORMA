@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-nervi-monte-cordona",
+  "distanceKm": 10.4,
+  "ascentM": 732,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 37
+    },
+    {
+      "km": 0.8,
+      "elev": 186
+    },
+    {
+      "km": 1.6,
+      "elev": 314
+    },
+    {
+      "km": 2.4,
+      "elev": 442
+    },
+    {
+      "km": 3.2,
+      "elev": 522
+    },
+    {
+      "km": 4,
+      "elev": 622
+    },
+    {
+      "km": 4.8,
+      "elev": 725
+    },
+    {
+      "km": 5.2,
+      "elev": 764
+    },
+    {
+      "km": 5.4,
+      "elev": 758
+    },
+    {
+      "km": 6.2,
+      "elev": 652
+    },
+    {
+      "km": 7,
+      "elev": 531
+    },
+    {
+      "km": 7.8,
+      "elev": 443
+    },
+    {
+      "km": 8.6,
+      "elev": 347
+    },
+    {
+      "km": 9.4,
+      "elev": 233
+    },
+    {
+      "km": 10.2,
+      "elev": 70
+    },
+    {
+      "km": 10.4,
+      "elev": 37
+    }
+  ]
+}

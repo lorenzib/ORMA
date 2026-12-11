@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-roviasca-colle-del-termine",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.16,
+    "ascentM": 511,
+    "highestPointM": 675,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.292941,
+    "lng": 8.365716,
+    "label": "Roviasca, where path 461C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.4 km of path 461C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Roviasca to Colle del Termine": "Da Roviasca al Colle del Termine",
+    "Roviasca, where path 461C starts": "Roviasca, dove parte il sentiero 461C",
+    "About 1.4 km of path 461C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,4 km del sentiero 461C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

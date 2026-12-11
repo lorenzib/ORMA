@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo",
+  "distanceKm": 7.4,
+  "ascentM": 406,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 194
+    },
+    {
+      "km": 0.6,
+      "elev": 292
+    },
+    {
+      "km": 1.1,
+      "elev": 375
+    },
+    {
+      "km": 1.7,
+      "elev": 405
+    },
+    {
+      "km": 2.3,
+      "elev": 432
+    },
+    {
+      "km": 2.9,
+      "elev": 453
+    },
+    {
+      "km": 3.4,
+      "elev": 544
+    },
+    {
+      "km": 3.6,
+      "elev": 603
+    },
+    {
+      "km": 3.9,
+      "elev": 603
+    },
+    {
+      "km": 4.5,
+      "elev": 470
+    },
+    {
+      "km": 5,
+      "elev": 443
+    },
+    {
+      "km": 5.6,
+      "elev": 414
+    },
+    {
+      "km": 6.1,
+      "elev": 379
+    },
+    {
+      "km": 6.7,
+      "elev": 314
+    },
+    {
+      "km": 7.2,
+      "elev": 212
+    },
+    {
+      "km": 7.4,
+      "elev": 194
+    }
+  ]
+}

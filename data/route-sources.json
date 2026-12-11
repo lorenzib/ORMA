@@ -7177,6 +7177,398 @@
       "quote": "255C · Lorsica – Passo Ventarola Nord · difficoltà E · 3.481 km · salita 602 m · tempo 1:45 · codice GGEB25503CE",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-cabanne-passo-del-bozale": {
+      "url": "https://www.openstreetmap.org/relation/7187079",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "350C: Cabanne – Passo del Bozale",
+      "quote": "350C · Cabanne – Passo del Bozale · difficoltà E · 2.5 km · salita 156 m · tempo 0:45 · codice GGEB35003CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-cerisola-lago-delle-lame": {
+      "url": "https://www.openstreetmap.org/relation/7314613",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "301C: Cascata della Ravezza – Lago delle Lame",
+      "quote": "301C · Cascata della Ravezza – Lago delle Lame · difficoltà T · codice GGEB30112CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-bormida-madonna-della-neve": {
+      "url": "https://www.openstreetmap.org/relation/13371546",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "456: Bormida – Madonna della Neve",
+      "quote": "456 · Bormida – Madonna della Neve · difficoltà E · 5.152 km · salita 22 m · tempo 1:45 · codice GSVA456B8PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-carlo-di-cese-monte-proratado": {
+      "url": "https://www.openstreetmap.org/relation/2844790",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "204: San Carlo di Cese – Monte Proratado",
+      "quote": "204 · San Carlo di Cese – Monte Proratado · difficoltà E · 3.401 km · salita 599 m · tempo 2:00 · codice GGEA204A0PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-montoggio-casa-teitin": {
+      "url": "https://www.openstreetmap.org/relation/13609831",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "QZ4: Montoggio – Casa Teitin",
+      "quote": "QZ4 · Montoggio – Casa Teitin · difficoltà E · 3.2 km · salita 450 m · tempo 1:30 · codice GGEA32104CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-pian-sottano-tre-abeti": {
+      "url": "https://www.openstreetmap.org/relation/13371478",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "458C: Pian Sottano – Tre Abeti",
+      "quote": "458C · Pian Sottano – Tre Abeti · difficoltà E · 4.246 km · salita 398 m · tempo 1:20 · codice GSVA458B8CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-martino-di-paravanico-colle-canile": {
+      "url": "https://www.openstreetmap.org/relation/7372563",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "254C: San Martino di Paravanico – Colle Canile",
+      "quote": "254C · San Martino di Paravanico – Colle Canile · difficoltà E · 4.284 km · salita 524 m · tempo 1:45 · codice GGEA25403CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-ronco-scrivia-monte-reale": {
+      "url": "https://www.openstreetmap.org/relation/3747417",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "506: Ronco Scrivia – Monte Reale",
+      "quote": "506 · Ronco Scrivia – Monte Reale · difficoltà E · codice GGEA50615PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-giogo-di-toirano-bardineto": {
+      "url": "https://www.openstreetmap.org/relation/7389863",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "355C: Giogo di Toirano – Bardineto",
+      "quote": "355C · Giogo di Toirano – Bardineto · difficoltà T · 1.6 km · salita 40 m · tempo 0:40 · codice GSVA35503CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-quinto-monte-fasce": {
+      "url": "https://www.openstreetmap.org/relation/539781",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "405: Quinto – Monte Fasce",
+      "quote": "405 · Quinto – Monte Fasce · difficoltà E · 4.207 km · salita 792 m · tempo 2:00 · codice GGEA40577PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-mallare-colla-di-san-giacomo": {
+      "url": "https://www.openstreetmap.org/relation/7578938",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "460C: Mallare – Colla di San Giacomo",
+      "quote": "460C · Mallare – Colla di San Giacomo · difficoltà T · 4.891 km · salita 340 m · tempo 1:15 · codice GSVA46003CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-campo-ligure-monte-bellavista": {
+      "url": "https://www.openstreetmap.org/relation/7363963",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "207C: Campo Ligure – Monte Bellavista",
+      "quote": "207C · Campo Ligure – Monte Bellavista · difficoltà E · codice GGEA20708CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-ponteacqua-pian-di-reste": {
+      "url": "https://www.openstreetmap.org/relation/7365889",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "222: Ponte dell’Acqua – Pian di Reste",
+      "quote": "222 · Ponte dell’Acqua – Pian di Reste · difficoltà E · 5.7 km · salita 626 m · tempo 2:30 · codice GGEA22214PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-case-peroni-colli-di-valletti": {
+      "url": "https://www.openstreetmap.org/relation/6903322",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "611: Case Peroni – Colli di Valletti",
+      "quote": "611 · Case Peroni – Colli di Valletti · difficoltà E · 5.6 km · salita 560 m · tempo 2:45 · codice GSPA61153PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-evigno-la-colla": {
+      "url": "https://www.openstreetmap.org/relation/7591620",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "213: Evigno – La Colla",
+      "quote": "213 · Evigno – La Colla · difficoltà E · 2.682 km · salita 401 m · tempo 1:30 · codice GIMA21302PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-bastia-bric-ciappe-loop": {
+      "url": "https://www.openstreetmap.org/relation/3620470",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "501C: Bastia – Sella ovest del Bric Ciappe",
+      "quote": "501C · Bastia – Sella ovest del Bric Ciappe · difficoltà E · 2.866 km · salita 124 m · tempo 1:00 · codice GGEA50115CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-sottocolle-bragalla": {
+      "url": "https://www.openstreetmap.org/relation/7355084",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "401C: Sottocolle – Bragalla",
+      "quote": "401C · Sottocolle – Bragalla · difficoltà E · codice GGEA40108CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-nervi-monte-cordona": {
+      "url": "https://www.openstreetmap.org/relation/32024",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "406: Nervi – Monte Cordona",
+      "quote": "406 · Nervi – Monte Cordona · difficoltà E · 5.214 km · salita 740 m · tempo 2:00 · codice GGEA40677PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-pannesi-colle-del-bado": {
+      "url": "https://www.openstreetmap.org/relation/17169473",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "418: Pannesi – Monte Bado",
+      "quote": "418 · Pannesi – Monte Bado · difficoltà T · 1.3 km · salita 400 m · tempo 1:00 · codice GGEA41884PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-lisorno-groppo": {
+      "url": "https://www.openstreetmap.org/relation/6935143",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "117C: Lisorno – Groppo",
+      "quote": "117C · Lisorno – Groppo · difficoltà T · 4.3 km · salita 345 m · tempo 2:00 · codice GSPA11743CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-masone-pratorondanino": {
+      "url": "https://www.openstreetmap.org/relation/7365807",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "218: Masone – Pratorondanino",
+      "quote": "218 · Masone – Pratorondanino · difficoltà E · 4.962 km · salita 356 m · tempo 2:00 · codice GGEA21879PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-curlo-passo-della-gava": {
+      "url": "https://www.openstreetmap.org/relation/7376805",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "117: Curlo – Passo della Gava",
+      "quote": "117 · Curlo – Passo della Gava · difficoltà E · 4.955 km · salita 450 m · tempo 2:00 · codice GGEA11706PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-dolceacqua-cima-tramontina": {
+      "url": "https://www.openstreetmap.org/relation/16771575",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "103: Dolceacqua – Cima Tramontina",
+      "quote": "103 · Dolceacqua – Cima Tramontina · difficoltà E · 6.242 km · salita 648 m · tempo 2:10 · codice GIMA10303PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma": {
+      "url": "https://www.openstreetmap.org/relation/7364020",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "209C: San Pietro di Masone – Sella Ovest Bric del Terma",
+      "quote": "209C · San Pietro di Masone – Sella Ovest Bric del Terma · difficoltà E · codice GGEA20908CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-casali-prato": {
+      "url": "https://www.openstreetmap.org/relation/1115138",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "407: Casali – Prato",
+      "quote": "407 · Casali – Prato · difficoltà E · 5.8 km · salita 570 m · tempo 3:00 · codice GGEB40707PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-pra-cappellina-baiarda": {
+      "url": "https://www.openstreetmap.org/relation/2844833",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "225: Cappellina Baiarda – Prà",
+      "quote": "225 · Cappellina Baiarda – Prà · difficoltà E · codice GGEA22508PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-cascina-gargassina-monte-calvo": {
+      "url": "https://www.openstreetmap.org/relation/2449714",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "108: Cascina Gargassina (Rossiglione) – Monte Calvo",
+      "quote": "108 · Cascina Gargassina (Rossiglione) – Monte Calvo · difficoltà E · 5.49 km · salita 402 m · tempo 2:10 · codice GGEA10806PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-valico-della-foce-grata": {
+      "url": "https://www.openstreetmap.org/relation/4651479",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "623C: Valico della Foce – Grata",
+      "quote": "623C · Valico della Foce – Grata · difficoltà E · 1.1 km · salita 40 m · tempo 0:30 · codice GSPA62351CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-acquasanta-cappellina-baiarda": {
+      "url": "https://www.openstreetmap.org/relation/2844909",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "224: Stazione FS Acquasanta – Cappellina Baiarda",
+      "quote": "224 · Stazione FS Acquasanta – Cappellina Baiarda · difficoltà E · tempo 2:00 · codice GGEA22408PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-pignone-prato-di-corno": {
+      "url": "https://www.openstreetmap.org/relation/4089281",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "556: Pignone – Prato di Corno",
+      "quote": "556 · Pignone – Prato di Corno · difficoltà E · 3.3 km · salita 505 m · tempo 2:00 · codice GSPA55609PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-acquabianca-ca-batin": {
+      "url": "https://www.openstreetmap.org/relation/7547989",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "605C: Acquabianca – Ca’ Batin",
+      "quote": "605C · Acquabianca – Ca’ Batin · difficoltà E · 1.86 km · salita 120 m · tempo 0:40 · codice GSVA60535CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-beverone-rocchetta-vara": {
+      "url": "https://www.openstreetmap.org/relation/5123810",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "157: Beverone – Rocchetta Vara",
+      "quote": "157 · Beverone – Rocchetta Vara · difficoltà T · 3.7 km · salita 390 m · tempo 2:00 · codice GSPA15745PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-l-ago-monte-pistone-loop": {
+      "url": "https://www.openstreetmap.org/relation/4012585",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "547: L’Ago – Monte Pistone",
+      "quote": "547 · L’Ago – Monte Pistone · difficoltà E · 4.1 km · salita 455 m · tempo 2:15 · codice GSPA54709PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-roviasca-colle-del-termine": {
+      "url": "https://www.openstreetmap.org/relation/7578962",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "461C: Roviasca – Colle del Termine",
+      "quote": "461C · Roviasca – Colle del Termine · difficoltà E · 5.569 km · salita 433 m · tempo 1:30 · codice GSVA46103CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-terisso-gambatesa": {
+      "url": "https://www.openstreetmap.org/relation/7221712",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "311: Terisso – Gambatesa",
+      "quote": "311 · Terisso – Gambatesa · difficoltà E · 6.364 km · salita 96 m · tempo 1:15 · codice GGEB31112PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-roviasca-colle-del-baraccone": {
+      "url": "https://www.openstreetmap.org/relation/7579007",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "462C: Roviasca – Colle del Baraccone",
+      "quote": "462C · Roviasca – Colle del Baraccone · difficoltà T · 3.689 km · salita 419 m · tempo 1:15 · codice GSVA46203CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-codeglia-monte-bermego": {
+      "url": "https://www.openstreetmap.org/relation/4088684",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "567: Codeglia – Monte Bermego",
+      "quote": "567 · Codeglia – Monte Bermego · difficoltà E · 1.7 km · salita 180 m · tempo 1:00 · codice GSPA56709PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-giacomo-costa-di-san-giacomo": {
+      "url": "https://www.openstreetmap.org/relation/7092149",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "428: San Giacomo – Costa di San Giacomo",
+      "quote": "428 · San Giacomo – Costa di San Giacomo · difficoltà E · codice GGEB42808PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-viga-molino-acerbi": {
+      "url": "https://www.openstreetmap.org/relation/7651411",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "134C: Vigà – Molino Acerbi",
+      "quote": "134C · Vigà – Molino Acerbi · difficoltà E · 0.8 km · salita 160 m · tempo 0:30 · codice GSPA13446CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
+      "url": "https://www.openstreetmap.org/relation/7365289",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "211C: Passo dei Giovi – Pendici W Bric Montaldo",
+      "quote": "211C · Passo dei Giovi – Pendici W Bric Montaldo · difficoltà E · 2.366 km · tempo 0:30 · codice GGEA21114CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-corniglia-la-cigoletta": {
+      "url": "https://www.openstreetmap.org/relation/4589706",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "587: Corniglia – La Cigoletta",
+      "quote": "587 · Corniglia – La Cigoletta · difficoltà E · 2.3 km · salita 590 m · tempo 2:00 · codice GSPA58723PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-gottardo-forte-diamante": {
+      "url": "https://www.openstreetmap.org/relation/7361920",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "307: San Gottardo – Forte Diamante",
+      "quote": "307 · San Gottardo – Forte Diamante · difficoltà E · 4.262 km · salita 610 m · tempo 2:00 · codice GGEA30732PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
+      "url": "https://www.openstreetmap.org/relation/6700184",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "422: Castiglione Chiavarese – Santuario di Velva",
+      "quote": "422 · Castiglione Chiavarese – Santuario di Velva · difficoltà E · 4.5 km · salita 335 m · tempo 2:00 · codice GGEB42207PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo": {
+      "url": "https://www.openstreetmap.org/relation/7365920",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "223: Piano Orizzontale dei Giovi – Pendici W Bric Montaldo",
+      "quote": "223 · Piano Orizzontale dei Giovi – Pendici W Bric Montaldo · difficoltà E · 3.895 km · salita 418 m · tempo 1:30 · codice GGEA22314PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-levanto-campodonia": {
+      "url": "https://www.openstreetmap.org/relation/3994100",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "575: Case Campodomini – Levanto",
+      "quote": "575 · Case Campodomini – Levanto · difficoltà E · 4.8 km · salita 585 m · tempo 2:45 · codice GSPA57509PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-roviasca-cascina-sarasino": {
+      "url": "https://www.openstreetmap.org/relation/14969858",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "463C: Roviasca – Cascina Sarasino",
+      "quote": "463C · Roviasca – Cascina Sarasino · difficoltà E · 3.869 km · salita 360 m · tempo 2:15 · codice GSVA463E5CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-foce-di-vaggi-colle-gruzze": {
+      "url": "https://www.openstreetmap.org/relation/4591724",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "631: Foce di Vaggi – Colle Gruzze",
+      "quote": "631 · Foce di Vaggi – Colle Gruzze · difficoltà E · 4.7 km · salita 320 m · tempo 2:00 · codice GSPA63152PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-san-rocco-pietre-strette": {
+      "url": "https://www.openstreetmap.org/relation/167426",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "103: San Rocco – Pietre Strette",
+      "quote": "103 · San Rocco – Pietre Strette · difficoltà E · 4.366 km · salita 235 m · tempo 2:00 · codice GGEB10305PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "liguria-osm-torre-di-vobbia-castello-della-pietra": {
+      "url": "https://www.openstreetmap.org/relation/6093695",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "503: Torre di Vobbia – Castello della Pietra",
+      "quote": "503 · Torre di Vobbia – Castello della Pietra · difficoltà E · 4.259 km · salita 108 m · tempo 2:00 · codice GGEA50315PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
     }
   }
 }

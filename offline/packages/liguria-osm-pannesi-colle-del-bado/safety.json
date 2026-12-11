@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-pannesi-colle-del-bado",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.34,
+    "ascentM": 224,
+    "highestPointM": 772,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.419149,
+    "lng": 9.118,
+    "label": "Pannesi, where path 418 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of path 418 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pannesi to Colle del Bado": "Da Pannesi al Colle del Bado",
+    "Pannesi, where path 418 starts": "Pannesi, dove parte il sentiero 418",
+    "About 1.1 km of path 418 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero 418 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

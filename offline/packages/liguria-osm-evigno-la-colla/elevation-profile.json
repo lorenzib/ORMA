@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-evigno-la-colla",
+  "distanceKm": 5.2,
+  "ascentM": 382,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 398
+    },
+    {
+      "km": 0.4,
+      "elev": 445
+    },
+    {
+      "km": 0.8,
+      "elev": 476
+    },
+    {
+      "km": 1.2,
+      "elev": 555
+    },
+    {
+      "km": 1.6,
+      "elev": 633
+    },
+    {
+      "km": 2,
+      "elev": 677
+    },
+    {
+      "km": 2.4,
+      "elev": 745
+    },
+    {
+      "km": 2.6,
+      "elev": 780
+    },
+    {
+      "km": 2.7,
+      "elev": 763
+    },
+    {
+      "km": 3.1,
+      "elev": 700
+    },
+    {
+      "km": 3.5,
+      "elev": 650
+    },
+    {
+      "km": 3.9,
+      "elev": 588
+    },
+    {
+      "km": 4.3,
+      "elev": 498
+    },
+    {
+      "km": 4.7,
+      "elev": 452
+    },
+    {
+      "km": 5.1,
+      "elev": 409
+    },
+    {
+      "km": 5.2,
+      "elev": 398
+    }
+  ]
+}

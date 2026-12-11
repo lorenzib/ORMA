@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-viga-molino-acerbi",
+  "distanceKm": 1.6,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 620
+    },
+    {
+      "km": 0.1,
+      "elev": 596
+    },
+    {
+      "km": 0.2,
+      "elev": 577
+    },
+    {
+      "km": 0.4,
+      "elev": 531
+    },
+    {
+      "km": 0.5,
+      "elev": 515
+    },
+    {
+      "km": 0.6,
+      "elev": 488
+    },
+    {
+      "km": 0.7,
+      "elev": 473
+    },
+    {
+      "km": 0.8,
+      "elev": 464
+    },
+    {
+      "km": 1,
+      "elev": 483
+    },
+    {
+      "km": 1.1,
+      "elev": 502
+    },
+    {
+      "km": 1.2,
+      "elev": 518
+    },
+    {
+      "km": 1.3,
+      "elev": 568
+    },
+    {
+      "km": 1.5,
+      "elev": 588
+    },
+    {
+      "km": 1.6,
+      "elev": 615
+    }
+  ]
+}

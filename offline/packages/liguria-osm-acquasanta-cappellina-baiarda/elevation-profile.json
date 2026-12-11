@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-acquasanta-cappellina-baiarda",
+  "distanceKm": 7.2,
+  "ascentM": 493,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 221
+    },
+    {
+      "km": 0.6,
+      "elev": 262
+    },
+    {
+      "km": 1.1,
+      "elev": 336
+    },
+    {
+      "km": 1.6,
+      "elev": 394
+    },
+    {
+      "km": 2.2,
+      "elev": 468
+    },
+    {
+      "km": 2.7,
+      "elev": 608
+    },
+    {
+      "km": 3.2,
+      "elev": 696
+    },
+    {
+      "km": 3.3,
+      "elev": 676
+    },
+    {
+      "km": 3.8,
+      "elev": 673
+    },
+    {
+      "km": 4.4,
+      "elev": 626
+    },
+    {
+      "km": 4.9,
+      "elev": 497
+    },
+    {
+      "km": 5.5,
+      "elev": 390
+    },
+    {
+      "km": 6,
+      "elev": 337
+    },
+    {
+      "km": 6.6,
+      "elev": 273
+    },
+    {
+      "km": 7.1,
+      "elev": 220
+    },
+    {
+      "km": 7.2,
+      "elev": 221
+    }
+  ]
+}

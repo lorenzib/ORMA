@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-valico-della-foce-grata",
+  "distanceKm": 2.2,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 696
+    },
+    {
+      "km": 0.2,
+      "elev": 690
+    },
+    {
+      "km": 0.3,
+      "elev": 683
+    },
+    {
+      "km": 0.5,
+      "elev": 658
+    },
+    {
+      "km": 0.7,
+      "elev": 646
+    },
+    {
+      "km": 0.8,
+      "elev": 625
+    },
+    {
+      "km": 1,
+      "elev": 617
+    },
+    {
+      "km": 1.1,
+      "elev": 610
+    },
+    {
+      "km": 1.2,
+      "elev": 612
+    },
+    {
+      "km": 1.3,
+      "elev": 626
+    },
+    {
+      "km": 1.5,
+      "elev": 642
+    },
+    {
+      "km": 1.7,
+      "elev": 657
+    },
+    {
+      "km": 1.8,
+      "elev": 685
+    },
+    {
+      "km": 2,
+      "elev": 689
+    },
+    {
+      "km": 2.1,
+      "elev": 698
+    },
+    {
+      "km": 2.2,
+      "elev": 696
+    }
+  ]
+}

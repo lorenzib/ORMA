@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.62,
+    "ascentM": 140,
+    "highestPointM": 621,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.550735,
+    "lng": 8.932585,
+    "label": "Passo dei Giovi, where path 211C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.9 km of path 211C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo dei Giovi to Pendici ovest del Bric Montaldo": "Da Passo dei Giovi a Pendici ovest del Bric Montaldo",
+    "Passo dei Giovi, where path 211C starts": "Passo dei Giovi, dove parte il sentiero 211C",
+    "About 1.9 km of path 211C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,9 km del sentiero 211C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

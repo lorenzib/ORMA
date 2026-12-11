@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-pra-cappellina-baiarda",
+  "distanceKm": 14.3,
+  "ascentM": 741,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 15
+    },
+    {
+      "km": 1.1,
+      "elev": 126
+    },
+    {
+      "km": 2.2,
+      "elev": 230
+    },
+    {
+      "km": 3.3,
+      "elev": 347
+    },
+    {
+      "km": 4.3,
+      "elev": 467
+    },
+    {
+      "km": 5.4,
+      "elev": 628
+    },
+    {
+      "km": 6.1,
+      "elev": 708
+    },
+    {
+      "km": 6.5,
+      "elev": 689
+    },
+    {
+      "km": 7.4,
+      "elev": 673
+    },
+    {
+      "km": 8.5,
+      "elev": 657
+    },
+    {
+      "km": 9.6,
+      "elev": 560
+    },
+    {
+      "km": 10.7,
+      "elev": 377
+    },
+    {
+      "km": 11.8,
+      "elev": 234
+    },
+    {
+      "km": 12.8,
+      "elev": 169
+    },
+    {
+      "km": 13.9,
+      "elev": 83
+    },
+    {
+      "km": 14.3,
+      "elev": 15
+    }
+  ]
+}

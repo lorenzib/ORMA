@@ -676,10 +676,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    // Then 921 and 919 with Ligurian walks on the waymarked paths of the
+    // Then 970 and 968 with Ligurian walks on the waymarked paths of the
     // regional path register.
-    expect(catalogue).toHaveLength(921);
-    expect(currentSiteTrails(catalogue)).toHaveLength(919);
+    expect(catalogue).toHaveLength(970);
+    expect(currentSiteTrails(catalogue)).toHaveLength(968);
   });
 
   test('requires the artwork the public trail page needs',()=>{

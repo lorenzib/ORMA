@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-curlo-passo-della-gava",
+  "distanceKm": 9.8,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 286
+    },
+    {
+      "km": 0.7,
+      "elev": 396
+    },
+    {
+      "km": 1.5,
+      "elev": 499
+    },
+    {
+      "km": 2.2,
+      "elev": 574
+    },
+    {
+      "km": 3,
+      "elev": 642
+    },
+    {
+      "km": 3.7,
+      "elev": 666
+    },
+    {
+      "km": 4.5,
+      "elev": 728
+    },
+    {
+      "km": 4.7,
+      "elev": 745
+    },
+    {
+      "km": 5.1,
+      "elev": 743
+    },
+    {
+      "km": 5.8,
+      "elev": 671
+    },
+    {
+      "km": 6.6,
+      "elev": 643
+    },
+    {
+      "km": 7.3,
+      "elev": 582
+    },
+    {
+      "km": 8.1,
+      "elev": 511
+    },
+    {
+      "km": 8.8,
+      "elev": 434
+    },
+    {
+      "km": 9.6,
+      "elev": 327
+    },
+    {
+      "km": 9.8,
+      "elev": 286
+    }
+  ]
+}

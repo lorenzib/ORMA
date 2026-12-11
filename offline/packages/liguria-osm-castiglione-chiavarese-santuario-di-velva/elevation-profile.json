@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-castiglione-chiavarese-santuario-di-velva",
+  "distanceKm": 9.1,
+  "ascentM": 402,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 268
+    },
+    {
+      "km": 0.7,
+      "elev": 306
+    },
+    {
+      "km": 1.4,
+      "elev": 374
+    },
+    {
+      "km": 2.1,
+      "elev": 423
+    },
+    {
+      "km": 2.8,
+      "elev": 522
+    },
+    {
+      "km": 3.5,
+      "elev": 554
+    },
+    {
+      "km": 4.1,
+      "elev": 603
+    },
+    {
+      "km": 4.6,
+      "elev": 616
+    },
+    {
+      "km": 4.7,
+      "elev": 601
+    },
+    {
+      "km": 5.4,
+      "elev": 572
+    },
+    {
+      "km": 6.2,
+      "elev": 509
+    },
+    {
+      "km": 6.8,
+      "elev": 435
+    },
+    {
+      "km": 7.5,
+      "elev": 374
+    },
+    {
+      "km": 8.2,
+      "elev": 315
+    },
+    {
+      "km": 8.9,
+      "elev": 293
+    },
+    {
+      "km": 9.1,
+      "elev": 268
+    }
+  ]
+}

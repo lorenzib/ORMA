@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-beverone-rocchetta-vara",
+  "distanceKm": 7.3,
+  "ascentM": 460,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.6,
+      "elev": 638
+    },
+    {
+      "km": 1.1,
+      "elev": 611
+    },
+    {
+      "km": 1.7,
+      "elev": 512
+    },
+    {
+      "km": 2.2,
+      "elev": 446
+    },
+    {
+      "km": 2.8,
+      "elev": 349
+    },
+    {
+      "km": 3.3,
+      "elev": 254
+    },
+    {
+      "km": 3.6,
+      "elev": 213
+    },
+    {
+      "km": 3.8,
+      "elev": 228
+    },
+    {
+      "km": 4.3,
+      "elev": 311
+    },
+    {
+      "km": 4.9,
+      "elev": 399
+    },
+    {
+      "km": 5.4,
+      "elev": 480
+    },
+    {
+      "km": 6,
+      "elev": 596
+    },
+    {
+      "km": 6.5,
+      "elev": 627
+    },
+    {
+      "km": 7.1,
+      "elev": 669
+    },
+    {
+      "km": 7.3,
+      "elev": 677
+    }
+  ]
+}
