@@ -1,0 +1,16 @@
+// piedmont-pestarena-bivacco-amici-della-val-moriana in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path B29 from Pestarena up through woods and clearings past Alpetto and Alpe Moriana to Bivacco Amici della Val Moriana, and back the same way": "il sentiero B29 da Pestarena tra boschi e radure passando per Alpetto e Alpe Moriana fino al Bivacco Amici della Val Moriana, e ritorno per la stessa via",
+  "Waymarked path B29 from Pestarena up through woods and clearings past Alpetto and Alpe Moriana to Bivacco Amici della Val Moriana, and back the same way: 5.9 km there and back with 734 m of climb, about 4 h 40.": "Il sentiero B29 da Pestarena tra boschi e radure passando per Alpetto e Alpe Moriana fino al Bivacco Amici della Val Moriana, e ritorno per la stessa via: 5,9 km andata e ritorno con 734 m di dislivello, circa 4 h 40.",
+  "Start at Pestarena: 2.9 km and about 734 m up to Bivacco Amici della Val Moriana, then the same way back, about 4 h 40 in all, measured by ORMA. The top is at about 1,783 m, where snow lies late: a walk for summer and early autumn.": "Parti da Pestarena: 2,9 km e circa 734 m di salita fino al Bivacco Amici della Val Moriana, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurati da ORMA. Il punto più alto è a circa 1.783 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 5.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Pestarena, Macugnaga, where waymarked path B29 starts": "Pestarena, Macugnaga, dove parte il sentiero B29",
+  "Route map of Bivacco Amici della Val Moriana from Pestarena: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pestarena al Bivacco Amici della Val Moriana: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Pestarena (Macugnaga), at about 1,049 m. The red and white signs for waymarked path B29 start here.": "Parti da Pestarena (Macugnaga), a circa 1.049 m. Qui partono i segnavia bianco-rossi del sentiero B29.",
+  "Follow the signs for waymarked path B29 past Alpetto and Alpe Moriana to Bivacco Amici della Val Moriana. Come back the same way.": "Segui i segnavia del sentiero B29 passando per Alpetto e Alpe Moriana fino al Bivacco Amici della Val Moriana. Torna per la stessa via.",
+  "Waymarked path B29 signs at Pestarena; Alpetto; Alpe Moriana; Bivacco Amici della Val Moriana; back the same way.": "Segnavia del sentiero B29 a Pestarena; Alpetto; Alpe Moriana; Bivacco Amici della Val Moriana; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
