@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chateau-de-tourris",
+  "distanceKm": 9.7,
+  "ascentM": 425,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 122
+    },
+    {
+      "km": 0.7,
+      "elev": 214
+    },
+    {
+      "km": 1.5,
+      "elev": 162
+    },
+    {
+      "km": 2.2,
+      "elev": 262
+    },
+    {
+      "km": 3,
+      "elev": 291
+    },
+    {
+      "km": 3.7,
+      "elev": 318
+    },
+    {
+      "km": 4.5,
+      "elev": 335
+    },
+    {
+      "km": 5.2,
+      "elev": 360
+    },
+    {
+      "km": 5.9,
+      "elev": 349
+    },
+    {
+      "km": 6.5,
+      "elev": 369
+    },
+    {
+      "km": 7.3,
+      "elev": 374
+    },
+    {
+      "km": 7.9,
+      "elev": 400
+    },
+    {
+      "km": 8,
+      "elev": 377
+    },
+    {
+      "km": 8.8,
+      "elev": 262
+    },
+    {
+      "km": 9.5,
+      "elev": 157
+    },
+    {
+      "km": 9.7,
+      "elev": 122
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-terriers-les-arcs",
+  "distanceKm": 11.9,
+  "ascentM": 363,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 47
+    },
+    {
+      "km": 0.9,
+      "elev": 39
+    },
+    {
+      "km": 1.5,
+      "elev": 36
+    },
+    {
+      "km": 1.8,
+      "elev": 39
+    },
+    {
+      "km": 2.7,
+      "elev": 71
+    },
+    {
+      "km": 3.6,
+      "elev": 111
+    },
+    {
+      "km": 4.5,
+      "elev": 166
+    },
+    {
+      "km": 5.3,
+      "elev": 235
+    },
+    {
+      "km": 6.2,
+      "elev": 332
+    },
+    {
+      "km": 7.1,
+      "elev": 249
+    },
+    {
+      "km": 8.1,
+      "elev": 187
+    },
+    {
+      "km": 8.9,
+      "elev": 169
+    },
+    {
+      "km": 9.8,
+      "elev": 145
+    },
+    {
+      "km": 10.7,
+      "elev": 100
+    },
+    {
+      "km": 11.6,
+      "elev": 39
+    },
+    {
+      "km": 11.9,
+      "elev": 47
+    }
+  ]
+}

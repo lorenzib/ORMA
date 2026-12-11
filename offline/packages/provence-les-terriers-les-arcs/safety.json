@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-terriers-les-arcs",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 363,
+    "highestPointM": 332,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 43.434361,
+    "lng": 6.51052,
+    "label": "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "About 1.2 km of the walk is mapped as a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.",
+    "On the 4 km down from the Aire de Réganelle there are many junctions: follow the yellow waymarks carefully, as the Département warns.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Terriers loop from the Tournavelle car park": "Anello dei Terriers dal parcheggio della Tournavelle",
+    "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start": "Il parcheggio della Tournavelle tra i ponti sull’Argens e sull’Aille (Les Arcs), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "About 1.2 km of the walk is mapped as a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.": "Circa 1,2 km del percorso sono segnati come sentiero di montagna (T2): metti scarpe adatte e affronta con calma insieme al cane i tratti più accidentati.",
+    "On the 4 km down from the Aire de Réganelle there are many junctions: follow the yellow waymarks carefully, as the Département warns.": "Nei 4 km di discesa dall’Aire de Réganelle ci sono molti incroci: segui con attenzione i segnavia gialli, come avverte il Département."
+  }
+}
