@@ -3823,6 +3823,51 @@
       "name": "Sentiero Natura N16 “Un Antico Bosco che si Rinnova”: a loop from Tribbio (Cessapalombo)",
       "slug": "cessapalombo-tribbio-sentiero-natura-n16",
       "gloss": "Sentiero Natura N16 of the Monti Sibillini National Park, “Un Antico Bosco che si Rinnova”, a loop from the hamlet of Tribbio in the commune of Cessapalombo, between hill and mountain through thick woods of downy oak, hornbeam and manna ash"
+    },
+    "emilia-727-lagdei-sella-del-braiola": {
+      "name": "From the Rifugio Lagdei up CAI path 727 to the Capanna and Sella del Braiola",
+      "slug": "corniglio-lagdei-sentiero-727-sella-del-braiola",
+      "gloss": "CAI path 727 in the Parma Apennines, from the Rifugio Lagdei in the upper Parma valley up a mountain path beside the Rio di Monte Orsaro to the Capanna del Braiola and the Sella del Braiola, below Monte Orsaro and Monte Braiola, and back the same way"
+    },
+    "emilia-723b-cancelli-lago-santo": {
+      "name": "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense",
+      "slug": "corniglio-cancelli-sentiero-723b-lago-santo-parmense",
+      "gloss": "CAI path 723B in the Parma Apennines, the “Sentiero delle Carbonaie”, from the Cancelli car park above Lagdei up a mountain path past old charcoal burners’ hearths to the outlet of the Lago Santo Parmense, the largest natural lake of the northern Apennines, and back the same way"
+    },
+    "emilia-730-schia-monte-nocellara": {
+      "name": "From Schia along path 730 over the Monte Caio slopes to Monte Nocellara",
+      "slug": "tizzano-schia-sentiero-730-monte-nocellara",
+      "gloss": "path 730 of the Parchi del Ducato in the Parma Apennines, from the village and ski area of Schia below Monte Caio along tracks and paths through beech woods and clearings to Monte Nocellara, and back the same way"
+    },
+    "emilia-736-capriglio-monte-di-botta": {
+      "name": "From Capriglio over Monte Lasarino on path 736 to the Croce del Cardinale and Monte di Botta",
+      "slug": "tizzano-capriglio-sentiero-736-monte-di-botta",
+      "gloss": "path 736 in the Parma Apennines, from the hamlet of Capriglio over the wooded Monte Lasarino to the Croce del Cardinale, a memorial cross to the Blessed Cardinal Ferrari, and Monte di Botta, and back the same way"
+    },
+    "emilia-677a-ramiseto-monte-segalari": {
+      "name": "From Ramiseto up CAI path 677A to Monte Segalari and the Bandita",
+      "slug": "ventasso-ramiseto-sentiero-677a-monte-segalari",
+      "gloss": "CAI path 677A in the Reggio Apennines, from the village of Ramiseto up a track through fields and woods past the hamlets of the slope to Monte Segalari and the open ground of the Bandita, and back the same way"
+    },
+    "emilia-667a-borra-scura-lago-calamone": {
+      "name": "From Borra Scura up CAI path 667A through the beech woods to the Lago Calamone below Monte Ventasso",
+      "slug": "ventasso-borra-scura-sentiero-667a-lago-calamone",
+      "gloss": "CAI path 667A in the Reggio Apennines, from Borra Scura on the road to the Lago Calamone up tracks and paths through the beech woods of Monte Ventasso to the Lago Calamone, a small glacial lake under the mountain, and back the same way"
+    },
+    "emilia-413-ospitale-croce-arcana": {
+      "name": "From Ospitale up CAI path 413 over the Schiena dell’Asino to the Passo della Croce Arcana",
+      "slug": "fanano-ospitale-sentiero-413-croce-arcana",
+      "gloss": "CAI path 413 in the Modena Apennines, from the village of Ospitale above Fanano up tracks and paths through beech woods and over the Schiena dell’Asino ridge to the Passo della Croce Arcana, an old pass on the main ridge between Emilia and Tuscany, and back the same way"
+    },
+    "emilia-419-ospitale-passo-del-colombino": {
+      "name": "From Ospitale up CAI path 419 through the beech woods to the Passo del Colombino and Monte Lancio",
+      "slug": "fanano-ospitale-sentiero-419-passo-del-colombino",
+      "gloss": "CAI path 419 in the Modena Apennines, from the village of Ospitale above Fanano up a path almost wholly in beech woods to the Passo del Colombino below Monte Lancio, and back the same way"
+    },
+    "emilia-583-barigazzo-monte-cantiere": {
+      "name": "From Barigazzo up path 583 through the beech woods to Monte Cantiere",
+      "slug": "lama-mocogno-barigazzo-sentiero-583-monte-cantiere",
+      "gloss": "path 583 in the Modena Apennines, from the village of Barigazzo on the Via Giardini up tracks and paths through beech woods and juniper clearings to the top of Monte Cantiere, and back the same way"
     }
   }
 }

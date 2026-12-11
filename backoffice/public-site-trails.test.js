@@ -679,8 +679,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 882 and 880 with the first walks in the Monti Sibillini National
     // Park, six of the park’s own Sentieri Natura loops: Garulla,
     // Montefortino, Nocelleto, Bolognola, San Liberato and Tribbio.
-    expect(catalogue).toHaveLength(882);
-    expect(currentSiteTrails(catalogue)).toHaveLength(880);
+    // Then 891 and 889 with the first walks in the Modena Apennines, three
+    // paths of the Emilia-Romagna path register: Ospitale to the Passo
+    // della Croce Arcana and to the Passo del Colombino, and Barigazzo to
+    // Monte Cantiere.
+    expect(catalogue).toHaveLength(891);
+    expect(currentSiteTrails(catalogue)).toHaveLength(889);
   });
 
   test('requires the artwork the public trail page needs',()=>{

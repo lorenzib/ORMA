@@ -99771,6 +99771,626 @@
       ],
       startPoint: { lat: 43.103639, lng: 13.222351, label: "Tribbio (Cessapalombo), where Sentiero Natura N16 starts" },
       desc: "The park’s Sentiero Natura N16 from Tribbio (Cessapalombo), a loop through woods of downy oak and hornbeam: 2.9 km with 172 m of climb, about 2 h."
+    },
+    'emilia-727-lagdei-sella-del-braiola': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “727 Rifugio Lagdei – Sella del Braiola”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Corniglio. Protected areas: Parco regionale Valli del Cedra e del Parma (Cento Laghi) and the Parco Nazionale dell’Appennino Tosco-Emiliano (no dog rule in either); Natura 2000 site IT4020020, dogs on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIPRMHPRO7270, grade E, kept by CAI Parma (updated 23 Aug 2024): 2,440 m one way, 30/496 m up and down as drawn, 1 h 15 out and 0 h 50 back. Roads: none; the path starts by the Rifugio Lagdei and its car park. Ground: mountain path (T2 in OSM) 2.3 km. The line is the register’s GPX (2.36 km), drawn from Lagdei; OSM relation 126402 has the same two ends. EU-DEM: 1,252 m at Lagdei to 1,683 m at the Sella del Braiola. No overlap with any ORMA walk. Shade 27% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lagdei – Capanna del Braiola – Sella del Braiola (Corniglio, upper Parma valley)",
+      distance: 4.9,
+      elevation: 526,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 727, 2.4 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Lagdei, a hut at the end of the road up the Parma valley above Bosco di Corniglio, where there is a car park and the park’s information boards; CAI path 727 starts by the hut.",
+        "sequence": "Path 727 climbs from Lagdei beside the Rio di Monte Orsaro through the woods and onto open slopes to the Capanna del Braiola and the Sella del Braiola, a saddle at about 1,680 m below Monte Braiola and Monte Orsaro. Come back the same way.",
+        "switches": "CAI 727 signs by the Rifugio Lagdei; the climb beside the Rio di Monte Orsaro; the Capanna del Braiola; the Sella del Braiola; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 727 (CAIPRMHPRO7270)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7270.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from The Rifugio Lagdei in the upper Parma valley, where CAI path 727 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Rifugio Lagdei and follow the red-and-white CAI 727 signs up beside the Rio di Monte Orsaro to the Capanna and the Sella del Braiola, then come back the same way to Lagdei.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 4.9 km, 526 m of climb (up and down added), about 2 h 05 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 727, 727 Rifugio Lagdei – Sella del Braiola (CAIPRMHPRO7270, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4020020 “Crinale dell’Appennino parmense”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “L’accesso al sito dei cani è consentito solo se condotti al guinzaglio” where the site overlaps a protected area (here the Parco regionale Valli del Cedra e del Parma and the Parco Nazionale dell’Appennino Tosco-Emiliano)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded in the woods low down; open on the slopes to the saddle.",
+      terrainDescription: "A short, steep climb from the Lagdei hut into the high Parma valley, through beech woods and onto open slopes to a saddle below Monte Orsaro and Monte Braiola, in the lakes country of the Parma Apennines.",
+      waterDescription: "Water at the Rifugio Lagdei at the start; OSM maps no fountain on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Natura 2000 site of the Parma ridge allows dogs only on a lead where it lies in the parks, as here.",
+      tips: "Start at the Rifugio Lagdei: 2.4 km and about 500 m up to the Sella del Braiola, then the same way back, about 2 h by the register’s times. A short but steep climb.",
+      sourceLinks: [
+        { label: "Path 727: 727 Rifugio Lagdei – Sella del Braiola (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7270.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 727, 727 Rifugio Lagdei – Sella del Braiola (CAIPRMHPRO7270, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7270.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.411888, lng: 10.008863, label: "The Rifugio Lagdei in the upper Parma valley, where CAI path 727 starts" },
+      desc: "CAI path 727 from the Rifugio Lagdei up to the Capanna and Sella del Braiola below Monte Orsaro: 4.9 km there and back with 526 m of climb, about 2 h."
+    },
+    'emilia-723b-cancelli-lago-santo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie)”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Corniglio. Protected areas: Parco regionale Valli del Cedra e del Parma (Cento Laghi) and the Parco Nazionale dell’Appennino Tosco-Emiliano (no dog rule in either); Natura 2000 site IT4020020, dogs on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIPRMHPRO723B, grade E, kept by CAI Parma (updated 23 Aug 2024): 2,867 m one way, 66/341 m up and down as drawn, 1 h 45 out and 1 h 30 back. OSM names it “Sentiero delle Carbonaie”. Roads: none; the path starts at the Cancelli car park on the road to Lagdei. Ground: mountain path (T2 in OSM) 2.8 km. The line is the register’s GPX (2.82 km), drawn from the Cancelli; OSM relation 419029 has the same two ends. EU-DEM: 1,247 m at the Cancelli to about 1,520 m at the lake. OSM maps a drinking-water point by the old fish hatchery at the lake. No overlap with any ORMA walk. Shade: OSM maps no woods on the line. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cancelli (Lagdei) – Lago Santo Parmense (Corniglio, upper Parma valley)",
+      distance: 5.7,
+      elevation: 407,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 723B, 2.9 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Cancelli (I Cancelli Demaniali), a car park on the road up the Parma valley to Lagdei, where CAI path 723B, the Sentiero delle Carbonaie, starts.",
+        "sequence": "Path 723B climbs from the Cancelli past the hearths where charcoal was once made, past the fork with path 723C and some carvings in the sandstone, to the outlet of the Lago Santo Parmense and the old fish hatchery on its shore, at about 1,500 m. Come back the same way.",
+        "switches": "CAI 723B signs at the Cancelli; the charcoal hearths of the Sentiero delle Carbonaie; the 723B–723C fork; the outlet of the Lago Santo; the old fish hatchery on the shore; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 723B (CAIPRMHPRO723B)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO723B.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The Cancelli car park on the road to Lagdei, where CAI path 723B starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Cancelli car park on the road to Lagdei and follow the CAI 723B signs, the Sentiero delle Carbonaie, up to the outlet of the Lago Santo Parmense, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.7 km, 407 m of climb (up and down added), about 3 h 15 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 723B, 723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie) (CAIPRMHPRO723B, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4020020 “Crinale dell’Appennino parmense”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “L’accesso al sito dei cani è consentito solo se condotti al guinzaglio” where the site overlaps a protected area (here the Parco regionale Valli del Cedra e del Parma and the Parco Nazionale dell’Appennino Tosco-Emiliano)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms","The shore of the Lago Santo is busy on summer weekends and the Rifugio Mariotti stands by the lake: keep your dog close"],
+      terrainType: "Mountain path",
+      shadeDescription: "Partly in the woods on the way up; open at the lake.",
+      terrainDescription: "A climb on the old charcoal burners’ path from the Cancelli to the Lago Santo Parmense, a glacial lake at about 1,500 m under Monte Marmagna and Monte Orsaro, the largest natural lake of the northern Apennines.",
+      waterDescription: "OSM maps a drinking-water point by the old fish hatchery at the lake. Bring water for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Natura 2000 site of the Parma ridge allows dogs only on a lead where it lies in the parks, as here.",
+      tips: "Start at the Cancelli car park: 2.9 km and about 400 m up to the Lago Santo, then the same way back, about 3 h 15 by the register’s times. Go on a weekday in summer for a quieter lake.",
+      sourceLinks: [
+        { label: "Path 723B: 723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie) (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO723B.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 723B, 723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie) (CAIPRMHPRO723B, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO723B.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.415132, lng: 10.019147, label: "The Cancelli car park on the road to Lagdei, where CAI path 723B starts" },
+      desc: "CAI path 723B, the Sentiero delle Carbonaie, from the Cancelli above Lagdei to the Lago Santo Parmense: 5.7 km there and back with 407 m of climb, about 3 h 15."
+    },
+    'emilia-730-schia-monte-nocellara': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “730 Schia – Monte Nocellara”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Tizzano Val Parma. Keeper: Parchi del Ducato (Ente di gestione per i Parchi e la Biodiversità Emilia Occidentale); no park dog rule found; no Natura 2000 dog clause here. Register: REER PARDCTHPRO7300, grade E (updated 23 Aug 2024): 6,029 m one way, 279/290 m up and down, 2 h out and 2 h 15 back. Roads: about 225 m of service road at the start in Schia; ground: tracks about 4.6 km, path 1.4 km. The line is the register’s GPX (5.98 km), drawn from Schia; OSM relation 10080346 follows it and goes on to Groppo d’Agna. EU-DEM: 1,233 m at Schia, 1,123–1,372 m along the way. Schia is a small ski area: in the snow season the slopes by the start belong to skiers. No overlap with any ORMA walk. Shade 56% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schia – Monte Nocellara (Tizzano Val Parma, Monte Caio)",
+      distance: 12.1,
+      elevation: 569,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 730, 6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Schia, a small mountain resort below Monte Caio in the commune of Tizzano Val Parma, by the information board near the Rifugio Noè and the beginners’ ski area; path 730 starts there.",
+        "sequence": "Path 730 leaves Schia past the fork with path 730A and runs along tracks and paths through beech woods and clearings on the slopes of Monte Caio, up and down a little, to Monte Nocellara. Come back the same way.",
+        "switches": "Path 730 signs in Schia by the Rifugio Noè; the 730–730A fork; the tracks through the beech woods on the Monte Caio slopes; Monte Nocellara; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 730 (PARDCTHPRO7300)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/PARDCTHPRO7300.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Schia below Monte Caio (Tizzano Val Parma), where path 730 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Schia by the Rifugio Noè and follow the path 730 signs past the 730A fork along the wooded slopes of Monte Caio to Monte Nocellara, then come back the same way to Schia.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 12.1 km, 569 m of climb (up and down added), about 4 h 15 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 730, 730 Schia – Monte Nocellara (PARDCTHPRO7300, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","Schia is a small ski area: in the snow season keep off the slopes by the start"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Half in beech woods, half in clearings.",
+      terrainDescription: "A long, gently rolling walk from Schia along the slopes of Monte Caio, on forest tracks and paths through beech woods and clearings, to Monte Nocellara.",
+      waterDescription: "Water and a restaurant in Schia at the start; OSM maps no fountain on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Schia by the Rifugio Noè: 6 km to Monte Nocellara, then the same way back, about 4 h 15 by the register’s times. A long but gentle walk.",
+      sourceLinks: [
+        { label: "Path 730: 730 Schia – Monte Nocellara (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/PARDCTHPRO7300.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 730, 730 Schia – Monte Nocellara (PARDCTHPRO7300, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/PARDCTHPRO7300.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.475062, lng: 10.176443, label: "Schia below Monte Caio (Tizzano Val Parma), where path 730 starts" },
+      desc: "Path 730 from Schia along the wooded slopes of Monte Caio to Monte Nocellara: 12.1 km there and back with 569 m of climb, about 4 h 15."
+    },
+    'emilia-736-capriglio-monte-di-botta': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “736 Capriglio – Monte di Botta”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Tizzano Val Parma. Keeper: OSM gives the Parchi del Ducato up to the park boundary south of Monte Lasarino (the register leaves the keeper blank); no park dog rule found; no Natura 2000 dog clause here. Register: REER CAIPRMHPRO7360, grade E (updated 9 Apr 2025): 3,748 m one way, 255/195 m up and down, 1 h 30 out and 1 h 15 back. Roads: about 175 m of minor road at the start in Capriglio; ground: track 1.9 km, path 1.55 km. The line is the register’s GPX (3.71 km), drawn from Capriglio; OSM relation 10081072 has the same two ends. EU-DEM: 1,030 m at Capriglio, high point 1,256 m. No overlap with any ORMA walk. Shade 67% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Capriglio – Monte Lasarino – Monte di Botta (Tizzano Val Parma)",
+      distance: 7.5,
+      elevation: 450,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 736, 3.7 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Capriglio, in the commune of Tizzano Val Parma, by the information board where path 736 leaves the road.",
+        "sequence": "Path 736 climbs from Capriglio past the fork with path 734 onto the wooded Monte Lasarino, goes on along the ridge past a second 734 fork to the Croce del Cardinale, a memorial cross to the Blessed Cardinal Ferrari, and ends just beyond at Monte di Botta. Come back the same way.",
+        "switches": "Path 736 board in Capriglio; the first 734 fork; Monte Lasarino; the second 734 fork; the Croce del Cardinale; Monte di Botta; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 736 (CAIPRMHPRO7360)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7360.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from Capriglio (Tizzano Val Parma), where path 736 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the board in Capriglio and follow the path 736 signs up over Monte Lasarino and along the ridge to the Croce del Cardinale and Monte di Botta, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 7.5 km, 450 m of climb (up and down added), about 2 h 45 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 736, 736 Capriglio – Monte di Botta (CAIPRMHPRO7360, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","The first stretch out of Capriglio is on the road: keep your dog close"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A walk from the hamlet of Capriglio over the wooded Monte Lasarino and along the ridge to a memorial cross to the Blessed Cardinal Andrea Carlo Ferrari, born in the Parma valley, and Monte di Botta.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Capriglio: 3.7 km over Monte Lasarino to Monte di Botta, then the same way back, about 2 h 45 by the register’s times. Mostly in the woods.",
+      sourceLinks: [
+        { label: "Path 736: 736 Capriglio – Monte di Botta (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7360.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 736, 736 Capriglio – Monte di Botta (CAIPRMHPRO7360, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7360.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.47746, lng: 10.201466, label: "Capriglio (Tizzano Val Parma), where path 736 starts" },
+      desc: "Path 736 from Capriglio over Monte Lasarino to the Croce del Cardinale and Monte di Botta: 7.5 km there and back with 450 m of climb, about 2 h 45."
+    },
+    'emilia-677a-ramiseto-monte-segalari': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “677A Ramiseto – Monte Segalari (Bandita)”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Ventasso (Ramiseto). No park on the line; no Natura 2000 dog clause. Register: REER CAIRGGHREC677A, grade E, kept by CAI Reggio Emilia (updated 29 Apr 2024): 2,599 m one way, 350/12 m up and down, 1 h 15 out and 0 h 50 back; the register’s start “Bora” is the lane above Ramiseto. Roads: about 375 m of village lane (Via delle Costole) out of Ramiseto and 50 m of minor road, within the hamlet-lane rule (under half the walk); ground: tracks about 2.15 km. The line is the register’s GPX (2.56 km), drawn from Ramiseto; OSM relation 6638585 has the same two ends. EU-DEM: 811 m at Ramiseto to 1,134 m at the Bandita. No overlap with any ORMA walk. Shade 15% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ramiseto – Monte Segalari (Ventasso, Reggio Apennines)",
+      distance: 5.2,
+      elevation: 362,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 677A, 2.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Ramiseto, a village in the commune of Ventasso, by the church of Santi Giustina e Cipriano; CAI path 677A climbs out of the village on Via delle Costole.",
+        "sequence": "Path 677A climbs from Ramiseto on Via delle Costole past the cemetery, then leaves the lane for a track through fields and woods up the slope to Monte Segalari and the open ground of the Bandita. Come back the same way.",
+        "switches": "CAI 677A signs by the church in Ramiseto; Via delle Costole past the cemetery; the track up the slope; Monte Segalari and the Bandita; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 677A (CAIRGGHREC677A)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC677A.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Ramiseto (Ventasso), where CAI path 677A leaves the village, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the church in Ramiseto and follow the CAI 677A signs up Via delle Costole and then the track through fields and woods to Monte Segalari, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.2 km, 362 m of climb (up and down added), about 2 h 05 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 677A, 677A Ramiseto – Monte Segalari (Bandita) (CAIRGGHREC677A, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","The first stretch out of Ramiseto is on a village lane: keep your dog close"],
+      terrainType: "Track",
+      shadeDescription: "Mostly open, with short stretches in the woods.",
+      terrainDescription: "A steady climb from the village of Ramiseto on an old track through fields and woods to Monte Segalari, with views over the upper Val d’Enza and towards Monte Ventasso.",
+      waterDescription: "Water in Ramiseto at the start; OSM maps no fountain on the track. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Ramiseto: 2.6 km and about 350 m up to Monte Segalari, then the same way back, about 2 h by the register’s times. Mostly open: go early on hot days.",
+      sourceLinks: [
+        { label: "Path 677A: 677A Ramiseto – Monte Segalari (Bandita) (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC677A.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 677A, 677A Ramiseto – Monte Segalari (Bandita) (CAIRGGHREC677A, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC677A.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.411313, lng: 10.274044, label: "Ramiseto (Ventasso), where CAI path 677A leaves the village" },
+      desc: "CAI path 677A from Ramiseto up to Monte Segalari and the Bandita: 5.2 km there and back with 362 m of climb, about 2 h."
+    },
+    'emilia-667a-borra-scura-lago-calamone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Parma and Reggio Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “667A Lago Calamone – Borra Scura”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Ventasso. Natura 2000 site IT4030002 Monte Ventasso (no dog clause; managed by the Parco Nazionale dell’Appennino Tosco-Emiliano, which has no dog rule). Register: REER CAIRGGHREC667A, grade E, kept by CAI Reggio Emilia (updated 29 Apr 2024): 2,618 m one way, 100/245 m up and down from the lake, 1 h each way; ORMA starts at the Borra Scura end, on the road, and walks up to the lake (245 m up, 100 m down that way). Roads: none on the line; the start is on Via Lago Calamone. Ground: path, tracks and a CAI path about 2.6 km. The line is the register’s GPX (2.58 km), reversed to run from Borra Scura; OSM relation 10112795 has the same two ends. EU-DEM: 1,267 m at Borra Scura, 1,477 m high point, 1,407 m at the lake. No overlap with any ORMA walk. Shade 55% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 97% and 96%.
+      area: "Borra Scura – Lago Calamone (Ventasso, Monte Ventasso)",
+      distance: 5.2,
+      elevation: 345,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 667A, 2.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Borra Scura, a spot on Via Lago Calamone, the road up from Ramiseto to the Lago Calamone, where CAI path 667A meets the road.",
+        "sequence": "Path 667A climbs from Borra Scura through the beech woods on the slopes of Monte Ventasso, past the boards at La Quarta and the Val d’Albi, and comes down to the Lago Calamone, a small glacial lake under the mountain at about 1,400 m. Come back the same way.",
+        "switches": "CAI 667A signs at Borra Scura; the climb through the beech woods; the boards at La Quarta and the Val d’Albi; the Lago Calamone; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 667A (CAIRGGHREC667A)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC667A.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Borra Scura on the road up to the Lago Calamone (Ventasso), where CAI path 667A meets the road, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.2 km, with 97% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "Start at Borra Scura on the road to the lake and follow the CAI 667A signs up through the beech woods past La Quarta and the Val d’Albi to the Lago Calamone, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.2 km, 345 m of climb (up and down added), about 2 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 667A, 667A Lago Calamone – Borra Scura (CAIRGGHREC667A, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","The Lago Calamone has a road and a hut and is busy on summer weekends: keep your dog close at the lake"],
+      terrainType: "Woodland path and tracks",
+      shadeDescription: "Half in the beech woods; open at the lake.",
+      terrainDescription: "A climb through the beech woods of Monte Ventasso to the Lago Calamone, a small glacial lake in a hollow under the mountain, with the meadows and the Rifugio Venusta by the shore.",
+      waterDescription: "OSM maps no water on the path; the hut by the Lago Calamone is open in season. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at Borra Scura on the road to the lake: 2.6 km through the woods to the Lago Calamone, then the same way back, about 2 h by the register’s times. Lovely in autumn colours.",
+      sourceLinks: [
+        { label: "Path 667A: 667A Lago Calamone – Borra Scura (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC667A.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 667A, 667A Lago Calamone – Borra Scura (CAIRGGHREC667A, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC667A.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.382107, lng: 10.257227, label: "Borra Scura on the road up to the Lago Calamone (Ventasso), where CAI path 667A meets the road" },
+      desc: "CAI path 667A from Borra Scura through the beech woods of Monte Ventasso to the Lago Calamone: 5.2 km there and back with 345 m of climb, about 2 h."
+    },
+    'emilia-413-ospitale-croce-arcana': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Fanano. Park: Parco regionale dell’Alto Appennino Modenese (Frignano): dogs on a lead in zones B and C, banned in zones A and A1 (NTA art. 9.5); the line lies in zone B and the pre-park, none in zones A/A1 (regional zoning layer). Register: REER CAIHMOC4130, grade E, kept by CAI Modena (updated 3 Nov 2025): 4,568 m one way, 743/11 m up and down, 2 h 15 out and 1 h 45 back. Roads: about 250 m of minor asphalt road out of Ospitale; ground: path 2.6 km, tracks 1.65 km. The line is the register’s GPX (4.48 km), drawn from Ospitale; OSM relation 1750341 has the same two ends. EU-DEM: 954 m at Ospitale to 1,668 m at the pass. A gravel road also reaches the pass from the Fanano side. OSM maps drinking-water points at Ospitale, at 0.4 km and by the Budale picnic site at 3.4 km. No overlap with any ORMA walk. Shade 66% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ospitale – Passo della Croce Arcana (Fanano, Parco del Frignano)",
+      distance: 9.1,
+      elevation: 754,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 413, 4.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Ospitale, a village above Fanano on the road to the Passo della Croce Arcana, by the fountain in the square; CAI path 413 leaves the village past the cemetery.",
+        "sequence": "Path 413 leaves Ospitale on the road past the cemetery and the commemorative pillar, then climbs on tracks and paths through beech woods to the Budale picnic site and its spring, and over the open Schiena dell’Asino ridge to the Passo della Croce Arcana, an old pass at about 1,670 m with a war memorial. Come back the same way.",
+        "switches": "CAI 413 signs in the square at Ospitale; the road past the cemetery and the commemorative pillar; the tracks through the beech woods; the Budale picnic site and spring; the Schiena dell’Asino; the Passo della Croce Arcana; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 413 (CAIHMOC4130)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from The village of Ospitale above Fanano, where CAI path 413 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in the square at Ospitale and follow the CAI 413 signs past the cemetery, up through the beech woods to the Budale picnic site and over the Schiena dell’Asino to the Passo della Croce Arcana, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 9.1 km, 754 m of climb (up and down added), about 4 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 413, 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (CAIHMOC4130, official GPX)",
+          "Parco regionale dell’Alto Appennino Modenese (Parco del Frignano), Norme Tecniche di Attuazione of the park plan (D.G.R. 3337 of 23 December 1996), art. 9.5: dogs banned in zones A and A1, allowed in zones B and C “solo se tenuti a guinzaglio”; this path lies in zone B and the pre-park, outside zones A and A1 (checked against the regional zoning layer)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","A steady climb of about 740 m: turn back in mist, snow or storms on the open ridge","The first stretch out of Ospitale is on the road: keep your dog close"],
+      terrainType: "Forest tracks and mountain path",
+      shadeDescription: "Shaded in the beech woods most of the way up; open on the ridge to the pass.",
+      terrainDescription: "A long, steady climb from the village of Ospitale through beech woods and over the open Schiena dell’Asino to the Passo della Croce Arcana, an old crossing of the main Apennine ridge with wide views over Tuscany and the Frignano.",
+      waterDescription: "Fountains in Ospitale and a spring by the Budale picnic site at about 3.4 km, per OSM. Bring water for your dog for the top.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parco del Frignano allows dogs only on a lead here, and bans them from its strictest zones on the high ridges, so stay on the path.",
+      tips: "Start in Ospitale: 4.6 km and about 740 m up to the Passo della Croce Arcana, then the same way back, about 4 h by the register’s times. Fill up at the Budale spring on the way.",
+      sourceLinks: [
+        { label: "Path 413: 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 413, 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (CAIHMOC4130, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna: Piano Territoriale del Parco dell’Alto Appennino Modenese, Norme Tecniche di Attuazione (PDF)", url: "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/consultazione/Programmi-Piani-e-Regolamenti/piani-programmi-e-regolamenti-del-settore-aree-protette/ptp/ptp-appennino-modenese/nta/@@download/file" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.165121, lng: 10.789177, label: "The village of Ospitale above Fanano, where CAI path 413 starts" },
+      desc: "CAI path 413 from Ospitale through beech woods and over the Schiena dell’Asino to the Passo della Croce Arcana: 9.1 km there and back with 754 m of climb, about 4 h."
+    },
+    'emilia-419-ospitale-passo-del-colombino': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “419 Ospitale – Mirandola – Il Colombino (Monte Lancio)”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Fanano. Park: Parco regionale dell’Alto Appennino Modenese (Frignano): dogs on a lead in zones B and C, banned in zones A and A1 (NTA art. 9.5); the line lies in zone B and the pre-park, none in zones A/A1 (regional zoning layer). Register: REER CAIHMOC4190, grade E, kept by CAI Modena (updated 3 Nov 2025): 3,321 m one way, 595/8 m up and down, 2 h out and 1 h 30 back. Roads: about 50 m of village lane in Ospitale; ground: path 2.9 km, track 0.3 km. The line is the register’s GPX (3.24 km), drawn from Ospitale; OSM relation 357960 has the same two ends (Passo del Colombino). EU-DEM: 951 m at Ospitale to about 1,520 m. OSM maps a drinking-water point in Ospitale. No overlap with any ORMA walk. Shade 95% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ospitale – Passo del Colombino (Fanano, Parco del Frignano)",
+      distance: 6.6,
+      elevation: 603,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 419, 3.3 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Ospitale, a village above Fanano, by the square; CAI path 419 leaves the village past the cemetery.",
+        "sequence": "Path 419 leaves Ospitale past the cemetery and climbs steadily on a path through the beech woods, past the old farms of Casa Gioiello and the Mirandola slope, to the Passo del Colombino, a wooded saddle at about 1,520 m below Monte Lancio. Come back the same way.",
+        "switches": "CAI 419 signs in Ospitale by the cemetery; the climb through the beech woods; the old farms on the slope; the Passo del Colombino below Monte Lancio; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 419 (CAIHMOC4190)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The village of Ospitale above Fanano, where CAI path 419 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the square in Ospitale and follow the CAI 419 signs past the cemetery and up through the beech woods to the Passo del Colombino below Monte Lancio, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 6.6 km, 603 m of climb (up and down added), about 3 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 419, 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (CAIHMOC4190, official GPX)",
+          "Parco regionale dell’Alto Appennino Modenese (Parco del Frignano), Norme Tecniche di Attuazione of the park plan (D.G.R. 3337 of 23 December 1996), art. 9.5: dogs banned in zones A and A1, allowed in zones B and C “solo se tenuti a guinzaglio”; this path lies in zone B and the pre-park, outside zones A and A1 (checked against the regional zoning layer)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","A steady climb of about 600 m: allow time and turn back in snow or storms"],
+      terrainType: "Woodland path",
+      shadeDescription: "Almost wholly shaded in beech woods.",
+      terrainDescription: "A steady climb from the village of Ospitale through deep beech woods to a wooded saddle below Monte Lancio, a cool walk for hot summer days.",
+      waterDescription: "A fountain in Ospitale at the start; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parco del Frignano allows dogs only on a lead here, and bans them from its strictest zones on the high ridges, so stay on the path.",
+      tips: "Start in Ospitale: 3.3 km and about 600 m up to the Passo del Colombino, then the same way back, about 3 h 30 by the register’s times. Almost all in the shade: good on hot days.",
+      sourceLinks: [
+        { label: "Path 419: 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 419, 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (CAIHMOC4190, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna: Piano Territoriale del Parco dell’Alto Appennino Modenese, Norme Tecniche di Attuazione (PDF)", url: "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/consultazione/Programmi-Piani-e-Regolamenti/piani-programmi-e-regolamenti-del-settore-aree-protette/ptp/ptp-appennino-modenese/nta/@@download/file" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.165121, lng: 10.789177, label: "The village of Ospitale above Fanano, where CAI path 419 starts" },
+      desc: "CAI path 419 from Ospitale through the beech woods to the Passo del Colombino below Monte Lancio: 6.6 km there and back with 603 m of climb, about 3 h 30."
+    },
+    'emilia-583-barigazzo-monte-cantiere': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “583 Barigazzo – Monte Cantiere”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lama Mocogno (Barigazzo). No park on the line (outside the Parco del Frignano, regional zoning layer); no Natura 2000 dog clause. Register: REER CAIHMOC5830, grade E (updated 7 Nov 2025; keeper not given): 3,026 m one way, 425/21 m up and down, 1 h 30 out and 1 h back. Roads: about 75 m of village lane at the start; ground: tracks about 1.2 km, paths about 1.7 km. The line is the register’s GPX (2.98 km), drawn from Barigazzo; OSM relation 5878159 has the same two ends. EU-DEM: 1,203 m at Barigazzo to 1,592 m on Monte Cantiere. OSM maps a drinking-water point and a board at the start. No overlap with any ORMA walk. Shade 81% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Barigazzo – Monte Cantiere (Lama Mocogno, Modena Apennines)",
+      distance: 6.1,
+      elevation: 446,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 583, 3 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Barigazzo, a village on the Via Giardini (the old Modena–Pistoia road) in the commune of Lama Mocogno, by the fountain and board where path 583 leaves Via Boccasuolo.",
+        "sequence": "Path 583 leaves Barigazzo on Via Boccasuolo and climbs on tracks and paths through the beech woods, past the Bosco delle Campane and the juniper clearings of I Ginepri, to the top of Monte Cantiere at about 1,600 m. Come back the same way.",
+        "switches": "Path 583 board and fountain in Barigazzo; Via Boccasuolo; the tracks through the beech woods; the Bosco delle Campane; I Ginepri; the top of Monte Cantiere; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 583 (CAIHMOC5830)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Barigazzo on the Via Giardini (Lama Mocogno), where path 583 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the fountain in Barigazzo and follow the path 583 signs along Via Boccasuolo and up through the beech woods past the Bosco delle Campane to the top of Monte Cantiere, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 6.1 km, 446 m of climb (up and down added), about 2 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 583, 583 Barigazzo – Monte Cantiere (CAIHMOC5830, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Mostly shaded in beech woods; open on the top.",
+      terrainDescription: "A climb from the village of Barigazzo through beech woods and juniper clearings to Monte Cantiere, a wooded summit of the Modena Apennines with views to Monte Cimone.",
+      waterDescription: "A fountain at the start in Barigazzo; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start by the fountain in Barigazzo: 3 km and about 400 m up to Monte Cantiere, then the same way back, about 2 h 30 by the register’s times. Mostly in the shade.",
+      sourceLinks: [
+        { label: "Path 583: 583 Barigazzo – Monte Cantiere (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 583, 583 Barigazzo – Monte Cantiere (CAIHMOC5830, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.263553, lng: 10.648706, label: "Barigazzo on the Via Giardini (Lama Mocogno), where path 583 starts" },
+      desc: "Path 583 from Barigazzo through the beech woods to Monte Cantiere: 6.1 km there and back with 446 m of climb, about 2 h 30."
     }
   };
 
