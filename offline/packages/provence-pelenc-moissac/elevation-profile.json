@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pelenc-moissac",
+  "distanceKm": 12.3,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 518
+    },
+    {
+      "km": 0.3,
+      "elev": 581
+    },
+    {
+      "km": 0.9,
+      "elev": 510
+    },
+    {
+      "km": 1.9,
+      "elev": 464
+    },
+    {
+      "km": 2.8,
+      "elev": 464
+    },
+    {
+      "km": 3.8,
+      "elev": 448
+    },
+    {
+      "km": 4.7,
+      "elev": 444
+    },
+    {
+      "km": 4.9,
+      "elev": 443
+    },
+    {
+      "km": 5.6,
+      "elev": 461
+    },
+    {
+      "km": 6.5,
+      "elev": 486
+    },
+    {
+      "km": 7.3,
+      "elev": 513
+    },
+    {
+      "km": 8.2,
+      "elev": 518
+    },
+    {
+      "km": 9.2,
+      "elev": 469
+    },
+    {
+      "km": 10.1,
+      "elev": 492
+    },
+    {
+      "km": 11,
+      "elev": 518
+    },
+    {
+      "km": 12,
+      "elev": 487
+    },
+    {
+      "km": 12.3,
+      "elev": 518
+    }
+  ]
+}

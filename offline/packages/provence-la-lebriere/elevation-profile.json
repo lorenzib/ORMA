@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-la-lebriere",
+  "distanceKm": 6.4,
+  "ascentM": 199,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 618
+    },
+    {
+      "km": 0.5,
+      "elev": 637
+    },
+    {
+      "km": 1,
+      "elev": 666
+    },
+    {
+      "km": 1.5,
+      "elev": 704
+    },
+    {
+      "km": 2,
+      "elev": 749
+    },
+    {
+      "km": 2.1,
+      "elev": 759
+    },
+    {
+      "km": 2.4,
+      "elev": 751
+    },
+    {
+      "km": 3,
+      "elev": 715
+    },
+    {
+      "km": 3.4,
+      "elev": 668
+    },
+    {
+      "km": 3.8,
+      "elev": 655
+    },
+    {
+      "km": 4.3,
+      "elev": 686
+    },
+    {
+      "km": 4.8,
+      "elev": 683
+    },
+    {
+      "km": 5.3,
+      "elev": 662
+    },
+    {
+      "km": 5.8,
+      "elev": 638
+    },
+    {
+      "km": 6.2,
+      "elev": 626
+    },
+    {
+      "km": 6.4,
+      "elev": 618
+    }
+  ]
+}

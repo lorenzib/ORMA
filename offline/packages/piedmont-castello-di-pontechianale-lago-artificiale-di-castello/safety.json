@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-castello-di-pontechianale-lago-artificiale-di-castello",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 189,
+    "highestPointM": 1633,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 59
+  },
+  "trailhead": {
+    "lat": 44.614707,
+    "lng": 7.049704,
+    "label": "Castello di Pontechianale, Pontechianale, where waymarked path U54A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "The path crosses or follows a road for about 40 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago artificiale di Castello from Castello di Pontechianale": "Dal Castello di Pontechianale al Lago artificiale di Castello",
+    "Castello di Pontechianale, Pontechianale, where waymarked path U54A starts": "Castello di Pontechianale, Pontechianale, dove parte il sentiero U54A",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
+    "The path crosses or follows a road for about 40 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

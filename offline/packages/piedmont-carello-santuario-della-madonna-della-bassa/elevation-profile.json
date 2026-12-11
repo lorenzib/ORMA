@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-carello-santuario-della-madonna-della-bassa",
+  "distanceKm": 14.4,
+  "ascentM": 792,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1160
+    },
+    {
+      "km": 1.1,
+      "elev": 1106
+    },
+    {
+      "km": 2.2,
+      "elev": 1019
+    },
+    {
+      "km": 3.3,
+      "elev": 1006
+    },
+    {
+      "km": 4.4,
+      "elev": 1011
+    },
+    {
+      "km": 5.5,
+      "elev": 1037
+    },
+    {
+      "km": 6.4,
+      "elev": 1126
+    },
+    {
+      "km": 7.5,
+      "elev": 1154
+    },
+    {
+      "km": 7.6,
+      "elev": 1166
+    },
+    {
+      "km": 8.6,
+      "elev": 1065
+    },
+    {
+      "km": 9.7,
+      "elev": 1014
+    },
+    {
+      "km": 10.7,
+      "elev": 993
+    },
+    {
+      "km": 11.5,
+      "elev": 969
+    },
+    {
+      "km": 11.9,
+      "elev": 987
+    },
+    {
+      "km": 12.9,
+      "elev": 1086
+    },
+    {
+      "km": 14,
+      "elev": 1137
+    },
+    {
+      "km": 14.4,
+      "elev": 1160
+    }
+  ]
+}

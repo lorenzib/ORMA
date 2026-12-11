@@ -6818,6 +6818,2774 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
     },
+    "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4184",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "A9 Belvedere – Colli Alti – Valle di Prato Rosso",
+      "quote": "A9 · Belvedere - Colli Alti - Valle di Prato Rosso · Aperto · Tempo di percorrenza: 2 ore · Difficoltà: E - Escursionistico · Lunghezza: 4.191 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d3-pescasseroli-macchiarvana": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4179",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D3 Pescasseroli – Macchiarvana",
+      "quote": "D3 · Pescasseroli - Macchiarvana · Aperto · Partenza: Pescasseroli · Arrivo: Macchiarvana · Tempo di percorrenza: 2 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.065 km · Comuni interessati: Pescasseroli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4181",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "D6 Bellaveduta – Colli Alti",
+      "quote": "D6 · Bellaveduta - Colli Alti · Aperto · Partenza: Bellaveduta · Arrivo: Colli Alti · Tempo di percorrenza: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.827 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-s4-il-campo-monna-della-rapanella": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4294",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "S4 Il Campo – I Morroni",
+      "quote": "S4 · Il Campo - I Morroni · Aperto · Partenza: Il Campo · Arrivo: I Morroni · Tempo di percorrenza: 3 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 5.976 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+      "url": "https://www.parcoabruzzo.it/sentiero.php?id_iti=4252",
+      "publisher": "Parco Nazionale d’Abruzzo, Lazio e Molise (Ente Parco)",
+      "name": "Q7 Ponte del Nibbio – Valle Lattara",
+      "quote": "Q7 · Ponte del Nibbio - Valle Lattara · Aperto · Partenza: Ponte del Nibbio · Arrivo: Valle Lattara · Tempo di percorrenza: 3 ore 10 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.042 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-barre-de-cuers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/122954",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "BELGENTIER - Barre de Cuers",
+      "quote": "Départ : La Poste, Belgentier · Aller-retour · Distance : 6,8 km · Dénivelé positif : 472 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-de-cavaillon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132118",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "GAREOULT - Le bois de Cavaillon",
+      "quote": "Départ : Chemin André Malraux - A proximité de la Bastide de Garbelle · Boucle · Distance : 5,4 km · Dénivelé positif : 261 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-combe-de-curnier": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133993",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Combe de Curnier",
+      "quote": "Départ : Parking combe de Curnier, Bédoin · Boucle · Distance : 9,3 km · Dénivelé positif : 647 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-coursegoules-saint-michel": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135384",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Sentier sonore",
+      "quote": "Départ : Coursegoules · Aller-retour · Distance : 2,8 km · Dénivelé positif : 145 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-le-fayet-comps": {
+      "url": "https://www.cheminsdesparcs.fr/trek/39090",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "COMPS-SUR-ARTUBY - Le Fayet",
+      "quote": "Départ : Place de la république devant la mairie, Comps-sur-Artuby · Boucle · Distance : 11,5 km · Dénivelé positif : 314 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pelenc-moissac": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56372",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "MOISSAC-BELLEVUE - Le Pelenc",
+      "quote": "Départ : Au village devant la fontaine, Moissac-Bellevue · Boucle · Distance : 12,2 km · Dénivelé positif : 221 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle": {
+      "url": "https://www.cheminsdesparcs.fr/trek/123760",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "SIGNES - Les Aiguilles de Valbelle",
+      "quote": "Départ : Abri de Siou Blanc, Signes · Boucle · Distance : 9,8 km · Dénivelé positif : 281 m · Durée : 3 h 45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aurel-terre-de-lavande": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132563",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "AUREL - Terre de lavande",
+      "quote": "Départ : Place de la Mairie, Aurel · Boucle · Distance : 13,6 km · Dénivelé positif : 326 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-du-defends-sault": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134598",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "SAULT - Les bois du Défends (iti court)",
+      "quote": "Départ : Parking de l'Hippodrome, Sault · Boucle · Distance : 3,0 km · Dénivelé positif : 26 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-defens-des-colettes": {
+      "url": "https://www.cheminsdesparcs.fr/trek/19829",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SOLEILHAS - Le Défens des Colettes",
+      "quote": "Départ : Rue Saint Roch, Soleilhas · Boucle · Distance : 8,3 km · Dénivelé positif : 438 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-muletiers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54240",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "SAINTE-CROIX-DU-VERDON - Le sentier des Muletiers",
+      "quote": "Départ : Devant la mairie, Sainte-Croix-du-Verdon · Boucle · Distance : 4,2 km · Dénivelé positif : 180 m · Durée : 2 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-vial": {
+      "url": "https://www.cheminsdesparcs.fr/trek/62474",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "REVEST-LES-ROCHES - Le Mont-Vial",
+      "quote": "Départ : Revest-Les-Roches · Aller-retour · Distance : 9,5 km · Dénivelé positif : 715 m · Durée : 4 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-aiguilles-de-valbelle-montrieux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127212",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "MÉOUNES - Les aiguilles de Valbelle",
+      "quote": "Départ : Parking en bas de Montrieux-le-Jeune · Boucle · Distance : 13,7 km · Dénivelé positif : 490 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cime-du-cheiron": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133881",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "GRÉOLIÈRES-LES-NEIGES - Cime du Cheiron",
+      "quote": "Départ : GREOLIERES-LES-NEIGES · Aller-retour · Distance : 8,4 km · Dénivelé positif : 504 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ferme-brulee-demandolx": {
+      "url": "https://www.cheminsdesparcs.fr/trek/54341",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "DEMANDOLX - La Ferme brûlée",
+      "quote": "Départ : Chemin de Thuveras, Demandolx · Boucle · Distance : 5,9 km · Dénivelé positif : 279 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chemin-d-engardin": {
+      "url": "https://www.cheminsdesparcs.fr/trek/127677",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "LA CELLE - Chemin d'Engardin",
+      "quote": "Départ : Parking du cimetière, La Celle · Boucle · Distance : 4,6 km · Dénivelé positif : 192 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-pitchouns": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133231",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "BÉDOIN - Sentier des Pitchouns",
+      "quote": "Départ : Parking du Jas des Melettes, Bédoin · Boucle · Distance : 2,4 km · Dénivelé positif : 98 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-col-de-coursegoules": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133904",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "COURSEGOULES - Circuit de Viériou",
+      "quote": "Départ : Coursegoules · Boucle · Distance : 7,4 km · Dénivelé positif : 435 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-sireniens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/33756",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "CASTELLANE - Le sentier des Siréniens",
+      "quote": "Départ : Col des Léques, Castellane · Aller-retour · Distance : 3,8 km · Dénivelé positif : 112 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-foret-du-pelenc": {
+      "url": "https://www.cheminsdesparcs.fr/trek/56283",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "REGUSSE - Promenade dans le Pélenc",
+      "quote": "Départ : Au village cours Alexandre Gariel · Boucle · Distance : 14,3 km · Dénivelé positif : 166 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fassa-campitello-pian": {
+      "url": "https://www.outdooractive.com/it/r/38063049",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "A Pian, nel solco della cultura dei Ladini",
+      "quote": "Distanza 5,4 km · Durata 1:55 h · Salita 289 m · Discesa 288 m · Difficoltà T1 Facile · “Pian profuma di pane caldo e di cultura ladina d’altri tempi.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-penia-ega-te-cuna": {
+      "url": "https://www.outdooractive.com/it/r/63963436",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "L’ega te cuna (Sèn Jan)",
+      "quote": "Distanza 3,2 km · Durata 0:50 h · Salita 61 m · Discesa 61 m · Difficoltà T1 Facile · “L’ega te cuna, in ladino l’acqua nella culla, è un percorso didattico in 13 tappe nel bosco di Penìa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "fassa-pozza-pra-repe": {
+      "url": "https://www.outdooractive.com/it/r/802245755",
+      "publisher": "APT Val di Fassa (on Outdooractive)",
+      "name": "Alla ricerca del “Prato nascosto”",
+      "quote": "Distanza 4,6 km · Durata 1:45 h · Salita 253 m · Discesa 253 m · Difficoltà Facile · “Prà Repe, il prato nascosto, in mezzo al bosco, proprio sopra l’abitato di Pera”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "tegernsee-riederstein": {
+      "url": "https://www.outdooractive.com/de/r/1379455",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Riederstein",
+      "quote": "Wanderung · Mittel · Strecke 8,5 km · Dauer 3:15 h · Aufstieg 472 hm · Abstieg 468 hm · Beste Jahreszeit Apr–Okt · “Auch an heißen Tagen zu empfehlen, da der Großteil des Weges durch den Wald führt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "osttirol-thurn-friedensweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/themenweg-friedensweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Themenweg „Friedensweg“",
+      "quote": "Themenweg · Leicht · Gehzeit 2:30 h · Streckenlänge 4,1 km · Aufstieg 260 hm · Abstieg 250 hm · Beste Jahreszeit Mai–September · “Die insgesamt 10 Stationen auf dem Weg zum Helenenkirchlein … laden zum Verweilen und Nachdenken ein.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T17:00:00.000Z"
+    },
+    "aosta-la-palud-rifugio-pavillon": {
+      "url": "https://www.openstreetmap.org/relation/12906531",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "La Palud – Rifugio Pavillon",
+      "quote": "OpenStreetMap hiking route 12906531 · ref 20 · to Pavillon · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-grange-mouchecuite-madonna-degli-angeli": {
+      "url": "https://www.openstreetmap.org/relation/13686827",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Grange Mouchecuite – Madonna degli Angeli",
+      "quote": "OpenStreetMap hiking route 13686827 · ref 726 · to Bardonecchia, Rifugio Scarfiotti, bivio TOS727-TOS726 · source survey:CAI · RPE/REI code ETOS7260 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-tirivel-costablinaz-desot": {
+      "url": "https://www.openstreetmap.org/relation/21273009",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Tirivel – Costablinaz Desot",
+      "quote": "OpenStreetMap hiking route 21273009 · ref 9B · to Costablinaz · operator Comune di Morgex · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-mongnod-col-de-saint-pantaleon": {
+      "url": "https://www.openstreetmap.org/relation/4214799",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "itinerario 13 Torgnon Colle di San Pantaleone",
+      "quote": "OpenStreetMap hiking route 4214799 · name itinerario 13 Torgnon Colle di San Pantaleone · ref 13 · operator Comune di Torgnon · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-montroz-colonna": {
+      "url": "https://www.openstreetmap.org/relation/20706904",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Montroz – Colonna",
+      "quote": "OpenStreetMap hiking route 20706904 · ref 9 · to Colonna · operator Comune di Cogne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-le-cornu-boussolaz": {
+      "url": "https://www.openstreetmap.org/relation/14663991",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Le Cornu – Boussolaz",
+      "quote": "OpenStreetMap hiking route 14663991 · ref 16 · to Alpe Boussolaz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
+      "url": "https://www.openstreetmap.org/relation/14661806",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Ru Courtaud",
+      "quote": "OpenStreetMap hiking route 14661806 · name Ru Courtaud · ref 5 · to Inizio pista · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ponte-terribile-cima-del-bosco": {
+      "url": "https://www.openstreetmap.org/relation/16772791",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Ponte Terribile – Cima del Bosco",
+      "quote": "OpenStreetMap hiking route 16772791 · ref 622 · to Sauze di Cesana, bivio TOS622-TOS621 presso Cima del Bosco · source survey:CAI · RPE/REI code ETOS6220 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-villaggio-primavera-rifugio-becchi-rossi": {
+      "url": "https://www.openstreetmap.org/relation/13600124",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Villaggio Primavera – Rifugio Becchi Rossi",
+      "quote": "OpenStreetMap hiking route 13600124 · ref P65 · to Argentera, Borgata Ferrere · source survey:CAI · RPE/REI code ECNAP650 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-indiritti-lago-d-envie": {
+      "url": "https://www.openstreetmap.org/relation/13620087",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Indiritti – Lago d'Envie",
+      "quote": "OpenStreetMap hiking route 13620087 · ref 226 · to Lago d'Envie · source survey:CAI · RPE/REI code ETOS2260 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-gerbore-lago-di-joux": {
+      "url": "https://www.openstreetmap.org/relation/14553148",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Gerbore – Lago di Joux",
+      "quote": "OpenStreetMap hiking route 14553148 · ref 17 · to Lago di Joux · operator Comune di Saint Nicolas · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-paione-passo-di-variola": {
+      "url": "https://www.openstreetmap.org/relation/12942213",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "D99 - Bivio D08 - Passo di Variola",
+      "quote": "OpenStreetMap hiking route 12942213 · name D99 - Bivio D08 - Passo di Variola · ref D99 · to Passo di Variola · source survey:CAI · RPE/REI code EVBAD990 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-borgata-grangiasse-rifugio-meira-garneri": {
+      "url": "https://www.openstreetmap.org/relation/15029499",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Borgata Grangiasse – Rifugio Meira Garneri",
+      "quote": "OpenStreetMap hiking route 15029499 · ref U37A · to Sampeyre, Meira Grangia Garnieri, bivio CNAU37A, CNAU42A · source survey:CAI · RPE/REI code ECNAU37A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-saint-oyen-plan-puitz": {
+      "url": "https://www.openstreetmap.org/relation/14597985",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Saint-Oyen – Plan Puitz",
+      "quote": "OpenStreetMap hiking route 14597985 · ref 14 · to Plan Puitz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-serre-shafaou-cappella-di-san-clemente": {
+      "url": "https://www.openstreetmap.org/relation/4638221",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Serre Shafaou – Cappella di San Clemente",
+      "quote": "OpenStreetMap hiking route 4638221 · ref 804A · to Bivio TOS804-TOS804A, Grange della Valle · source survey:CAI · RPE/REI code ETOS804A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-fossaz-cerlogne": {
+      "url": "https://www.openstreetmap.org/relation/14578500",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Fossaz – Cerlogne",
+      "quote": "OpenStreetMap hiking route 14578500 · ref 26 · to Cerlogne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-parou-colletto-pourachet": {
+      "url": "https://www.openstreetmap.org/relation/13680947",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Paròu – Colletto Pourachet",
+      "quote": "OpenStreetMap hiking route 13680947 · ref 713 · to Colletto Pourachet, bivio TOS713-TOS601-TOS716 · source survey:CAI · RPE/REI code ETOS7130 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-jouvenceaux-tachier": {
+      "url": "https://www.openstreetmap.org/relation/13690678",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Jouvenceaux – Tachier",
+      "quote": "OpenStreetMap hiking route 13690678 · ref 734 · to Borgata Tachier, bivio TOS732-TOS734 · source survey:CAI · RPE/REI code ETOS7340 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-gimillan-tsavanis": {
+      "url": "https://www.openstreetmap.org/relation/14614398",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Gimillan – Tsavanis",
+      "quote": "OpenStreetMap hiking route 14614398 · ref 3A · to Tsavanis · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-thures-cima-del-bosco": {
+      "url": "https://www.openstreetmap.org/relation/13679267",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Thures – Cima del Bosco",
+      "quote": "OpenStreetMap hiking route 13679267 · ref 621 · to Sauze di Cesana, Cima del Bosco · source survey:CAI · RPE/REI code ETOS6210 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-le-moulin-cortinaz-superiore": {
+      "url": "https://www.openstreetmap.org/relation/5201394",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Le Moulin – Cortinaz Superiore",
+      "quote": "OpenStreetMap hiking route 5201394 · ref 2 · to Cortinaz Damon · operator Comune di Valtournenche · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-bar-cenisio-grangia-d-arpon": {
+      "url": "https://www.openstreetmap.org/relation/15988690",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Bar Cenisio – Grangia d'Arpon",
+      "quote": "OpenStreetMap hiking route 15988690 · ref 591 · to Bivio 582-591 · source survey:CAI · RPE/REI code ETOS5910 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-rognettaz-desot-chapelle-de-saint-grat": {
+      "url": "https://www.openstreetmap.org/relation/14601227",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Rognettaz Désot – Chapelle de Saint-Grat",
+      "quote": "OpenStreetMap hiking route 14601227 · ref 14 · to Lac Saint-Grat · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-villair-chateau": {
+      "url": "https://www.openstreetmap.org/relation/14572033",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Villair – Château",
+      "quote": "OpenStreetMap hiking route 14572033 · ref 5A · to Château de Châtelard · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-obro-dejelo-rifugio-del-lys": {
+      "url": "https://www.openstreetmap.org/relation/14654787",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Obrò Dejelò – Rifugio del Lys",
+      "quote": "OpenStreetMap hiking route 14654787 · ref 7A · to Rifugio del Lys · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-champlong-dessous-proraye": {
+      "url": "https://www.openstreetmap.org/relation/14584864",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Champlong Dessous – Prorayé",
+      "quote": "OpenStreetMap hiking route 14584864 · ref 1A · to Prorayé · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-la-barmaz-santuario-di-clavalite": {
+      "url": "https://www.openstreetmap.org/relation/14662319",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "La Barmaz – Santuario di Clavalité",
+      "quote": "OpenStreetMap hiking route 14662319 · ref 31 · to Santuario Clavalité · operator Comune di Chamois · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-etroubles-ru-cerisey": {
+      "url": "https://www.openstreetmap.org/relation/14579279",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Étroubles – Ru Cerisey",
+      "quote": "OpenStreetMap hiking route 14579279 · ref 6C · to Ponte Artanavaz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-ayez-genevrey": {
+      "url": "https://www.openstreetmap.org/relation/14598796",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Ayez – Genevrey",
+      "quote": "OpenStreetMap hiking route 14598796 · ref 25A · to Genevrey · source Regione Autonoma Valle d'Aosta;survey:CAI · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-bachod-dessus-rumiod": {
+      "url": "https://www.openstreetmap.org/relation/14552980",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Bachaud - Rumiod la Chapelle (Remiod)",
+      "quote": "OpenStreetMap hiking route 14552980 · name Bachaud - Rumiod la Chapelle (Remiod) · ref 12B · to Rumiod la Chapelle (Remiod) · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-piano-dei-morti-grangia-d-etiache": {
+      "url": "https://www.openstreetmap.org/relation/13686851",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Piano dei Morti – Grangia d'Etiache",
+      "quote": "OpenStreetMap hiking route 13686851 · ref 727A · to Bivio TOS727-TOS727A presso Alpe d'Etache · source survey:CAI · RPE/REI code ETOS727A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-buillet-colle-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/2289894",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Buillet – Colle della Croce",
+      "quote": "OpenStreetMap hiking route 2289894 · ref 16 · to Col de la Croix · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-thoules-plan-puitz": {
+      "url": "https://www.openstreetmap.org/relation/14597988",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Thoules – Plan Puitz",
+      "quote": "OpenStreetMap hiking route 14597988 · ref 13D · to Plan Puitz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-epinel-cappella-di-saint-pantaleon": {
+      "url": "https://www.openstreetmap.org/relation/14614376",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Epinel – Cappella di Saint Pantaleon",
+      "quote": "OpenStreetMap hiking route 14614376 · ref 23 · to Gimillan · operator Comune di Cogne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-triatel-oratorio-di-gilliarey": {
+      "url": "https://www.openstreetmap.org/relation/14649570",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Triatel – Oratorio di Gilliarey",
+      "quote": "OpenStreetMap hiking route 14649570 · ref 7 · to Santuario di Gilliarey · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-barmasc-col-pillonet": {
+      "url": "https://www.openstreetmap.org/relation/14654860",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Barmasc – Col Pillonet",
+      "quote": "OpenStreetMap hiking route 14654860 · ref 2A · to Col Pillonnet · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-giasset-colle-battaglia": {
+      "url": "https://www.openstreetmap.org/relation/21184427",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Giasset – Colle Battaglia",
+      "quote": "OpenStreetMap hiking route 21184427 · ref 221A · to Bivio 221-221A, Colle Battaglia · source survey:CAI · RPE/REI code ETON221A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-faucille-san-grato": {
+      "url": "https://www.openstreetmap.org/relation/14687396",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Giro della Miniera (variante 2)",
+      "quote": "OpenStreetMap hiking route 14687396 · name Giro della Miniera (variante 2) · ref 10 · to La Croix · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pian-della-regina-gias-del-piz": {
+      "url": "https://www.openstreetmap.org/relation/11672535",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Pian della Regina – Gias del Piz",
+      "quote": "OpenStreetMap hiking route 11672535 · ref P48 · to Gias del Piz · source survey:CAI · RPE/REI code ECNAP480 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-le-creton-nostra-signora-d-oropa": {
+      "url": "https://www.openstreetmap.org/relation/14598247",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Le Créton – Nostra Signora d'Oropa",
+      "quote": "OpenStreetMap hiking route 14598247 · ref 19A · to Prailles · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-le-loz-manda-desot": {
+      "url": "https://www.openstreetmap.org/relation/14654304",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Le Loz – Manda Desot",
+      "quote": "OpenStreetMap hiking route 14654304 · ref 22 · to Alpe Mandaz Inferiore · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-issologne-arlod": {
+      "url": "https://www.openstreetmap.org/relation/14608112",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Issologne – Arlod",
+      "quote": "OpenStreetMap hiking route 14608112 · ref 4 · to Les Fabriques · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-champoluc-san-grato": {
+      "url": "https://www.openstreetmap.org/relation/14671174",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Champoluc – San Grato",
+      "quote": "OpenStreetMap hiking route 14671174 · ref 14D · to Cascata Mascognaz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-la-servaz-valtournenche": {
+      "url": "https://www.openstreetmap.org/relation/14662152",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "La Servaz – Valtournenche",
+      "quote": "OpenStreetMap hiking route 14662152 · ref 33 · to Servaz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-borgata-superiore-grance-chiot": {
+      "url": "https://www.openstreetmap.org/relation/15018090",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Borgata Superiore – Grance Chiot",
+      "quote": "OpenStreetMap hiking route 15018090 · ref S42 · to Marmora, grange Chiot, bivio CNAS21, CNAS42 · source survey:CAI · RPE/REI code ECNAS420 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-plan-de-la-glaea-gouffre-des-busserailles": {
+      "url": "https://www.openstreetmap.org/relation/14651126",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Plan de la Glaea – Gouffre-des-Busserailles",
+      "quote": "OpenStreetMap hiking route 14651126 · ref 24 · to Gouffre-des-Busserailles · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-soudara-prima-cascata-del-rutor": {
+      "url": "https://www.openstreetmap.org/relation/20772911",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Soudara – Prima Cascata del Rutor",
+      "quote": "OpenStreetMap hiking route 20772911 · ref 19 · to Cascate del Rutor · operator Comune di La Thuile · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-colle-bicocca-fonte-nera": {
+      "url": "https://www.openstreetmap.org/relation/11754250",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Colle Bicocca – Fonte Nera",
+      "quote": "OpenStreetMap hiking route 11754250 · ref T06 · to Fonte Nera · source survey:CAI · RPE/REI code ECNAT060 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-les-mondanges-col-de-cussunaz": {
+      "url": "https://www.openstreetmap.org/relation/14580712",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Les Mondanges – Col de Cussunaz",
+      "quote": "OpenStreetMap hiking route 14580712 · ref 8 · to Col de Cussunaz · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chiappera-colle-greguri": {
+      "url": "https://www.openstreetmap.org/relation/8634826",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Chiappera – Colle Greguri",
+      "quote": "OpenStreetMap hiking route 8634826 · ref T12 · to Colle Greguri, bivio CNAT12-CNAT14 · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ECNAT120 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-praz-becca-d-aver": {
+      "url": "https://www.openstreetmap.org/relation/21227501",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Praz – Becca d'Aver",
+      "quote": "OpenStreetMap hiking route 21227501 · ref 16 · to Becca d'Aver · operator Comune di Nus · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-genzana-colletto-della-battagliola": {
+      "url": "https://www.openstreetmap.org/relation/11774219",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Genzana – Colletto della Battagliola",
+      "quote": "OpenStreetMap hiking route 11774219 · ref U54 · to Colletto della Battagliola · source survey:CAI · RPE/REI code ECNAU540 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-petosan-colle-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/12861587",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Petosan – Colle della Croce",
+      "quote": "OpenStreetMap hiking route 12861587 · ref 2A · to Col de la Croix · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-plante-verconey-dessus": {
+      "url": "https://www.openstreetmap.org/relation/14600942",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Planté – Verconey-Dessus",
+      "quote": "OpenStreetMap hiking route 14600942 · ref 5 · to Verconey damon · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-localita-resga-alpe-colmetto": {
+      "url": "https://www.openstreetmap.org/relation/12705247",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Località Resga – Alpe Colmetto",
+      "quote": "OpenStreetMap hiking route 12705247 · ref 111A · to Carcoforo, Alpe Colmetto · source survey:CAI · RPE/REI code EVCA111A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-moulin-granges": {
+      "url": "https://www.openstreetmap.org/relation/12861397",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Moulin – Granges",
+      "quote": "OpenStreetMap hiking route 12861397 · ref 1 · to Granges · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-soucheres-basses-faussimagna": {
+      "url": "https://www.openstreetmap.org/relation/13635345",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Soucheres Basses – Faussimagna",
+      "quote": "OpenStreetMap hiking route 13635345 · ref 378B · to Pragelato, Borgata Faussimagna, bivio TOS378-378B · source survey:CAI · RPE/REI code ETOS378B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-grange-ciarviera-col-de-mary-colle-del-maurin": {
+      "url": "https://www.openstreetmap.org/relation/12274976",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Grange Ciarviera – Col de Mary / Colle del Maurin",
+      "quote": "OpenStreetMap hiking route 12274976 · ref T13 · to Acceglio, col del Maurin, bivio S56, T13 · source survey:CAI · RPE/REI code ECNAT130 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-neyron-rifugio-bertone": {
+      "url": "https://www.openstreetmap.org/relation/14734056",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Neyron – Rifugio Bertone",
+      "quote": "OpenStreetMap hiking route 14734056 · ref 31 · to Rifugio Bertone · operator Comune di Courmayeur · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-san-michele-tuffald-alpe-matli": {
+      "url": "https://www.openstreetmap.org/relation/14021253",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "G29 - San Michele - Alpe Matli",
+      "quote": "OpenStreetMap hiking route 14021253 · name G29 - San Michele - Alpe Matli · ref G29 · to Alpe Matli · source survey:CAI · RPE/REI code EVBAG290 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "auronzo-piates": {
+      "url": "https://www.outdooractive.com/it/r/812144726",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "10 - Piates",
+      "quote": "T1 · Facile · Distanza 1,4 km · Durata 0:35 h · Salita 104 m · Discesa 126 m · Punto più alto 1.021 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-larieto": {
+      "url": "https://www.outdooractive.com/it/r/812537460",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "12 - Larieto",
+      "quote": "T2 · Media · Distanza 2,6 km · Durata 1:20 h · Salita 396 m · Discesa 0 m · Punto più alto Località “Larieto”, 1.291 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-rivalonga": {
+      "url": "https://www.outdooractive.com/it/r/812564038",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "13 - Rivalonga",
+      "quote": "T2 · Media · Distanza 3,7 km · Durata 2:00 h · Salita 620 m · Discesa 2 m · Punto più alto 1.483 m · “Per il ritorno è possibile percorrere lo stesso sentiero a ritroso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-ronce-somazea": {
+      "url": "https://www.outdooractive.com/it/r/812573082",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "14 - Ronce-Somazea",
+      "quote": "T2 · Media · Distanza 4,4 km · Durata 2:10 h · Salita 623 m · Discesa 5 m · Punto più alto 1.484 m · “Per il ritorno al punto di partenza è possibile percorre il sentiero n.° 13”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-pre-ciaurin-malon-basso": {
+      "url": "https://www.outdooractive.com/it/r/812329743",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "21 – Pre Ciaurin-Malon Basso",
+      "quote": "T2 · Media · Distanza 5,9 km · Durata 2:25 h · Salita 396 m · Discesa 396 m · Punto più alto 1.362 m · “Per il ritorno è possibile seguire lo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-tabia-da-rin": {
+      "url": "https://www.outdooractive.com/it/r/812630341",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "21a - Tabià da Rin",
+      "quote": "T1 · Facile · Distanza 2,8 km · Durata 1:00 h · Salita 171 m · Discesa 35 m · Punto più alto 1.135 m · “Per tornare al punto di partenza è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-stabin": {
+      "url": "https://www.outdooractive.com/it/r/812748617",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "26a - Stabin",
+      "quote": "T1 · Facile · Distanza 5,2 km · Durata 1:45 h · Salita 284 m · Discesa 284 m · Punto più alto 1.290 m · “Per il ritorno è necessario seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-pospiza": {
+      "url": "https://www.outdooractive.com/it/r/812535810",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "7a - Pospiza",
+      "quote": "T1 · Facile · Distanza 1 km · Durata 0:20 h · Salita 28 m · Discesa 27 m · Punto più alto 916 m · “Itinerario facile e adatto a tutti che collega le località di Ambata e Pospiza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-bersaglio": {
+      "url": "https://www.outdooractive.com/it/r/812112072",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "8 - Bersaglio",
+      "quote": "T1 · Facile · Distanza 2,2 km · Durata 0:50 h · Salita 130 m · Discesa 154 m · Punto più alto 1.048 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "brixen-tschiffernaun": {
+      "url": "https://www.outdooractive.com/it/r/802415365",
+      "publisher": "Tourismusverein Gitschberg Jochtal (on Outdooractive)",
+      "name": "Escursione alla malga Tschiffernaun",
+      "quote": "Media · Distanza 2,7 km · Durata 1:35 h · Salita 504 m · Discesa 0 m · Punto più alto 2.213 m · “Il ritorno avviene lungo lo stesso percorso fino al parcheggio della Malga Fane”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "brixen-pertinger": {
+      "url": "https://www.outdooractive.com/it/r/56213705",
+      "publisher": "Tourismusverein Gitschberg Jochtal (on Outdooractive)",
+      "name": "Sasso del Diavolo e malga Pertinger a Terento",
+      "quote": "Facile · Distanza 2,6 km · Durata 1:01 h · Salita 281 m · Discesa 0 m · Punto più alto 1.865 m · “Per il ritorno segui lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "auronzo-costa-davante": {
+      "url": "https://www.outdooractive.com/it/r/812911161",
+      "publisher": "Consorzio Turistico Tre Cime Dolomiti (Outdooractive)",
+      "name": "5 - Costa Davante",
+      "quote": "T2 · Media · Distanza 5 km · Durata 2:30 h · Salita 502 m · Discesa 502 m · Punto più alto 1.346 m · “Per il ritorno è possibile seguire lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ahrntal-raschtl-waterfall": {
+      "url": "https://www.outdooractive.com/it/r/811381172",
+      "publisher": "Tourismusverein Sand in Taufers (the Sand in Taufers tourist board, on Outdooractive)",
+      "name": "Escursione alla cascata di Raschtl",
+      "quote": "Facile · Distanza 5,4 km · Durata 1:39 h · Salita 239 m · Discesa 2 m · Punto più alto 1.379 m · Periodo consigliato: mag–ott",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "eggental-malga-laab-loop": {
+      "url": "https://www.outdooractive.com/it/r/810283383",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione alla malga Laab e alla malga Monte San Pietro",
+      "quote": "Facile · Distanza 7,4 km · Durata 2:14 h · Salita 267 m · Discesa 268 m · Punto più alto 1.787 m · “Questa tranquilla escursione si snoda attraverso boschi e prati”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-bellavista": {
+      "url": "https://www.outdooractive.com/it/r/13977378",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "09 COLLE BELLAVISTA dal bivio di Plotzn - Sappada",
+      "quote": "Facile · Distanza 1 km · Durata 0:40 h · Salita 175 m · Discesa 10 m · Punto più alto 1.517 m · Ore: salita 0,30-0,40 discesa 0,20-0,30 totale 0,50-1,10",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-casavento": {
+      "url": "https://www.outdooractive.com/it/r/805560537",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Casera Casavento sulle orme del Dinosauro",
+      "quote": "Facile · Distanza 1,4 km · Durata 0:20 h · Salita 41 m · Discesa 6 m · Punto più alto 948 m · “Verificare strada di accesso a Pian de Cea (Claut) quando è aperta e percorribile”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "fvg-col-de-post": {
+      "url": "https://www.outdooractive.com/it/r/805560627",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Anello di Col de Post dal Rifugio Pussa",
+      "quote": "Media · Distanza 6,5 km · Durata 2:40 h · Salita 410 m · Discesa 411 m · Punto più alto 1.284 m · “attenzione che in alcuni punti è piuttosto stretta”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-baratta-passo-della-colmine": {
+      "url": "https://www.openstreetmap.org/relation/16791107",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "F04 - Bivio F06 - Passodella Colmine",
+      "quote": "OpenStreetMap hiking route 16791107 · name F04 - Bivio F06 - Passodella Colmine · ref F04 · to Passo della Colmine bivio F02 · source survey:CAI · RPE/REI code EVBAF040 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ponte-dei-baulei-sella-vaneccio": {
+      "url": "https://www.openstreetmap.org/relation/15919677",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Ponte dei Baulei – Sella Vaneccio",
+      "quote": "OpenStreetMap hiking route 15919677 · ref 621 · to Sabbia, località Vaneccio, bivio VCA620-VCA621 · source survey:CAI · RPE/REI code EVCA6210 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-casal-colletto-la-peira": {
+      "url": "https://www.openstreetmap.org/relation/14986351",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Casal – Colletto la Peira",
+      "quote": "OpenStreetMap hiking route 14986351 · ref R33 · to Pradleves, presso località Gerbido, bivio CNAR08-CNAR32-CNAR33 · source survey:CAI · RPE/REI code ECNAR330 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-garessio-2000-gias-del-roccassone": {
+      "url": "https://www.openstreetmap.org/relation/13605609",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Garessio 2000 – Gias del Roccassone",
+      "quote": "OpenStreetMap hiking route 13605609 · ref C42 · to Garessio, Gias del Roccassone, bivio CNAC07, CNAC08, CNAC42 · source survey:CAI · RPE/REI code ECNAC420 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-arboerio-alpe-piano": {
+      "url": "https://www.openstreetmap.org/relation/15917852",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Arboerio – Alpe Piano",
+      "quote": "OpenStreetMap hiking route 15917852 · ref 615 · to Alpe Piane, bivio VCA615-VCA610 · source survey:CAI · RPE/REI code EVCA6150 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-moglia-sella-del-riale-d-acqua": {
+      "url": "https://www.openstreetmap.org/relation/9138986",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Moglia – Sella del Riale d'Acqua",
+      "quote": "OpenStreetMap hiking route 9138986 · ref 639 · to Bivio 639-T32, Sella del Riale d'Acqua · source survey:CAI · RPE/REI code EVCA6390 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-gran-villard-souberaine": {
+      "url": "https://www.openstreetmap.org/relation/12728928",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Gran Villard – Souberaine",
+      "quote": "OpenStreetMap hiking route 12728928 · ref 733A · to Sauze d'Oulx, case Soubeiran, bivio TOS733-TOS733A · source survey:CAI · RPE/REI code ETOS733A · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chiaudieres-san-chiaffredo": {
+      "url": "https://www.openstreetmap.org/relation/15018700",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Chiaudieres – San Chiaffredo",
+      "quote": "OpenStreetMap hiking route 15018700 · ref T45 · to San Damiano Macra, borgata Roi, bivio CNAT37, CNAT45 · source survey:CAI · RPE/REI code ECNAT450 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pontebernardo-murenz": {
+      "url": "https://www.openstreetmap.org/relation/16664675",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Pontebernardo – Murenz",
+      "quote": "OpenStreetMap hiking route 16664675 · ref P62A · to Pietraporzio, frazione Murenz, bivio CNAP62-CNAP62A · source survey:CAI · RPE/REI code ECNAP62A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-langer-colle-dell-arpione": {
+      "url": "https://www.openstreetmap.org/relation/11670703",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Langer – Colle dell'Arpione",
+      "quote": "OpenStreetMap hiking route 11670703 · ref P05 · to Colle dell'Arpione · source survey:CAI · RPE/REI code ECNAP050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-i-buscaje-passo-ceresole": {
+      "url": "https://www.openstreetmap.org/relation/16846858",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "I Buscaje – Passo Ceresole",
+      "quote": "OpenStreetMap hiking route 16846858 · ref L20 · to Passo Ceresole, bivio L20-L21 · source survey:CAI · RPE/REI code ECNAL200 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chialamberto-cappella-di-san-filippo-neri": {
+      "url": "https://www.openstreetmap.org/relation/7545419",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Chialamberto – Cappella di San Filippo Neri",
+      "quote": "OpenStreetMap hiking route 7545419 · ref 302 · to Urtirè · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON3020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-botta-santuario-di-valmala": {
+      "url": "https://www.openstreetmap.org/relation/16682170",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Botta – Santuario di Valmala",
+      "quote": "OpenStreetMap hiking route 16682170 · ref U85 · to Valmala, Santuario di Valmala, bivio CNAU85-CNAU86 · source survey:CAI · RPE/REI code ECNAU850 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-exilles-serre-la-garde": {
+      "url": "https://www.openstreetmap.org/relation/12886512",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Exilles – Serre la Garde",
+      "quote": "OpenStreetMap hiking route 12886512 · ref 814A · to Exilles, bivio TOS815-TOS814A · source survey:CAI · RPE/REI code ETOS814A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-colletto-rifugio-camparient": {
+      "url": "https://www.openstreetmap.org/relation/15863703",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Alpe Colletto – Rifugio Camparient",
+      "quote": "OpenStreetMap hiking route 15863703 · ref 233A · to Oratorio Madonna di Mera, bivio VCA233A-VCA236 · source survey:CAI · RPE/REI code EVCA233A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-collino-madonna-di-peralba": {
+      "url": "https://www.openstreetmap.org/relation/15051722",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Collino – Madonna di Peralba",
+      "quote": "OpenStreetMap hiking route 15051722 · ref U89B · to Venasca, Meira Pilone, bivio CNAU89B, CNAU90, CNAU90A · source survey:CAI · RPE/REI code ECNAU89B · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pessinea-tornetti": {
+      "url": "https://www.openstreetmap.org/relation/7592230",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Pessinea – Tornetti",
+      "quote": "OpenStreetMap hiking route 7592230 · ref 131C · to Bivio 129B-131C, Pessinea · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON131C · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ruspesso-monte-faie": {
+      "url": "https://www.openstreetmap.org/relation/7812813",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "A54a - Alpe Ruspesso - Monte Faiè",
+      "quote": "OpenStreetMap hiking route 7812813 · name A54a - Alpe Ruspesso - Monte Faiè · ref A54A · to Monte Faiè · source survey:CAI · RPE/REI code EVBAA54A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-montemale-di-cuneo-passo-della-piatta": {
+      "url": "https://www.openstreetmap.org/relation/14986432",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Montemale di Cuneo – Passo della Piatta",
+      "quote": "OpenStreetMap hiking route 14986432 · ref R37 · to Passo della Piatta, bivio CNAS31-CNAR37 · source survey:CAI · RPE/REI code ECNAR370 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-la-fabbrica-alpe-praias": {
+      "url": "https://www.openstreetmap.org/relation/7521806",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "La Fabbrica – Alpe Praias",
+      "quote": "OpenStreetMap hiking route 7521806 · ref 209A · to Bivio 209-209A, Alpe Praias · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON209A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-tetto-rivoira-tetto-fustin": {
+      "url": "https://www.openstreetmap.org/relation/14534242",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Tetto Rivoira – Tetto Fustin",
+      "quote": "OpenStreetMap hiking route 14534242 · ref L31A · to Vernante, Tetti Fustin, bivio CNAL31, CNAL31A · source survey:CAI · RPE/REI code ECNAL31A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-meschie-colletto-artoundu": {
+      "url": "https://www.openstreetmap.org/relation/11730361",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Meschie – Colletto Artoundu",
+      "quote": "OpenStreetMap hiking route 11730361 · ref H16 · to Gias della Sella · source survey:CAI · RPE/REI code ECNAH160 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-rochemolles-grange-garnier": {
+      "url": "https://www.openstreetmap.org/relation/12460335",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Rochemolles – Grange Garnier",
+      "quote": "OpenStreetMap hiking route 12460335 · ref 751 · to Bivio 731-751, Rochemolles · source survey:CAI · RPE/REI code ETOS7510 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-robilante-cappella-madonna-delle-piagge": {
+      "url": "https://www.openstreetmap.org/relation/13737640",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Robilante – Cappella Madonna delle Piagge",
+      "quote": "OpenStreetMap hiking route 13737640 · ref L02 · to Robilante, cappella Madonna delle Piagge, bivio CNAL02, CNAL36 · source survey:CAI · RPE/REI code ECNAL020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-rimasco-alpe-le-teste": {
+      "url": "https://www.openstreetmap.org/relation/15901158",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Rimasco – Alpe le Teste",
+      "quote": "OpenStreetMap hiking route 15901158 · ref 370 · to Rimasco, Cima le Teste · source survey:CAI · RPE/REI code EVCA3700 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-piedilago-la-colla": {
+      "url": "https://www.openstreetmap.org/relation/13929979",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "G08 - Piedilago - la Colla",
+      "quote": "OpenStreetMap hiking route 13929979 · name G08 - Piedilago - la Colla · ref G08 · to la Colla · source survey:CAI · RPE/REI code EVBAG080 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-carello-santuario-della-madonna-della-bassa": {
+      "url": "https://www.openstreetmap.org/relation/7608657",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Carello – Santuario della Madonna della Bassa",
+      "quote": "OpenStreetMap hiking route 7608657 · ref 580 · to Bivio 570-580, Riva · operator Club Alpino Italiano · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cascina-machetto-cascina-marletto": {
+      "url": "https://www.openstreetmap.org/relation/5270015",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Cascina Machetto – Cascina Marletto",
+      "quote": "OpenStreetMap hiking route 5270015 · ref E84 · to Cascina Marletto · source survey:CAI · RPE/REI code EBIAE840 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-trasquera-ponte-campo": {
+      "url": "https://www.openstreetmap.org/relation/16399513",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "F36 - Trasquera - Ponte Campo",
+      "quote": "OpenStreetMap hiking route 16399513 · name F36 - Trasquera - Ponte Campo · ref F36 · to Ponte Campo bivio F10 · source survey:CAI · RPE/REI code EVBAF360 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-villaggio-albaron-chios": {
+      "url": "https://www.openstreetmap.org/relation/7535192",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Villaggio Albaron – Chios",
+      "quote": "OpenStreetMap hiking route 7535192 · ref 214C · to Bivio 214-214C, Frè · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON214C · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-bodreri-giusiani": {
+      "url": "https://www.openstreetmap.org/relation/15362190",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Bodreri – Giusiani",
+      "quote": "OpenStreetMap hiking route 15362190 · ref U83A · to Melle, Meire del Chiot, bivio CNAU81, CNAU83A · source survey:CAI · RPE/REI code ECNAU83A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-vru-san-grato": {
+      "url": "https://www.openstreetmap.org/relation/7551011",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Vrù – San Grato",
+      "quote": "OpenStreetMap hiking route 7551011 · ref 330A · to Bivio 329-330, Lities · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON330A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-la-gravella-case-beal": {
+      "url": "https://www.openstreetmap.org/relation/9972922",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "La Gravella – Case Beal",
+      "quote": "OpenStreetMap hiking route 9972922 · ref 809 · to Bivio TOS809-TOS810A · source survey:CAI · RPE/REI code ETOS8090 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-castello-di-pontechianale-lago-artificiale-di-castello": {
+      "url": "https://www.openstreetmap.org/relation/14989355",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Castello di Pontechianale – Lago artificiale di Castello",
+      "quote": "OpenStreetMap hiking route 14989355 · ref U54A · to Pontechianale, frazione Castello, bivio CNAU09-CNAU54A · source survey:CAI · RPE/REI code ECNAU54A · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-curdumpero-colle-san-giacomo": {
+      "url": "https://www.openstreetmap.org/relation/7554301",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Curdumpero – Colle San Giacomo",
+      "quote": "OpenStreetMap hiking route 7554301 · ref 332B · to Bivio 332-332B, Colle San Giacomo · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON332B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-michiardi-colle-rivalsa": {
+      "url": "https://www.openstreetmap.org/relation/7550293",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Michiardi – Colle Rivalsa",
+      "quote": "OpenStreetMap hiking route 7550293 · ref 307 · to Colle Rivalsa · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON3070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-borgata-baut-ciarussa": {
+      "url": "https://www.openstreetmap.org/relation/14883816",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Borgata Baut – Ciarussa",
+      "quote": "OpenStreetMap hiking route 14883816 · ref P52A · to Demonte, Case Ciarussa, bivio CNAP52-CNAP52A · source survey:CAI · RPE/REI code ECNAP52A · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-besse-barma-d-aut": {
+      "url": "https://www.openstreetmap.org/relation/12720396",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Bessè – Barma d'Aut",
+      "quote": "OpenStreetMap hiking route 12720396 · ref 128 · to Villar Pellice, Barma d'Aut, bivio TOS128-TOS127 · source survey:CAI · RPE/REI code ETOS1280 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-rosazza-alpe-brengola": {
+      "url": "https://www.openstreetmap.org/relation/7015287",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Rosazza – Alpe Brengola",
+      "quote": "OpenStreetMap hiking route 7015287 · ref E31 · to Brengola · source survey:CAI · RPE/REI code EBIAE310 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-case-d-aggiorgio-fraschei": {
+      "url": "https://www.openstreetmap.org/relation/7584424",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Case d'Aggiorgio – Fraschei",
+      "quote": "OpenStreetMap hiking route 7584424 · ref 416B · to Bivio 416B-416C · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON416B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-gera-cappella-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/12399649",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Sparone, Borgata Bisdonio (Bivio 503) - Alpette (Bivio 501)",
+      "quote": "OpenStreetMap hiking route 12399649 · name Sparone, Borgata Bisdonio (Bivio 503) - Alpette (Bivio 501) · to Alpette · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ponte-esigo": {
+      "url": "https://www.openstreetmap.org/relation/10452541",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "H03a - Osso - Esigo",
+      "quote": "OpenStreetMap hiking route 10452541 · name H03a - Osso - Esigo · ref H03A · to Esigo · source survey:CAI · RPE/REI code EVBAH03A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-san-marcellino-sottano-chiaflin": {
+      "url": "https://www.openstreetmap.org/relation/14640771",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "San Marcellino sottano – Chiaflin",
+      "quote": "OpenStreetMap hiking route 14640771 · ref P04D · to Valloriate, località Pichetta, bivio CNAP04A-CNAP04D · source survey:CAI · RPE/REI code ECNAP04D · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-case-cota-pilone-del-merlo": {
+      "url": "https://www.openstreetmap.org/relation/7576682",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Case Cota – Pilone del Merlo",
+      "quote": "OpenStreetMap hiking route 7576682 · ref 414A · to Bivio 414A-419, Pilone del Merlo · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON414A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cascina-cucherna-bocchetta-di-pontiggie": {
+      "url": "https://www.openstreetmap.org/relation/11294697",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Cascina Cucherna – Bocchetta di Pontiggie",
+      "quote": "OpenStreetMap hiking route 11294697 · ref L07 · to Bivio BIAF02B-BIAL07, Bocchetta di Pontigge · source survey:CAI · RPE/REI code EBIAL070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-trappa-prati-sopra-le-balze": {
+      "url": "https://www.openstreetmap.org/relation/14437039",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Trappa – Prati Sopra le Balze",
+      "quote": "OpenStreetMap hiking route 14437039 · ref A27A · to Garessio, Prati Sopra le Balze, bivio A27, A27A · source survey:CAI · RPE/REI code ECNAA27A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-riundet-colle-cialmetta": {
+      "url": "https://www.openstreetmap.org/relation/7565057",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Sentiero Anna Bordon",
+      "quote": "OpenStreetMap hiking route 7565057 · name Sentiero Anna Bordon · ref 204A · to Bivio 204-204A, Colle Cialmetta · operator Club Aplino Italiano · source survey:CAI · RPE/REI code ETON204A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-usseglio-cava-di-lose": {
+      "url": "https://www.openstreetmap.org/relation/7602703",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Usseglio – Cava di lose",
+      "quote": "OpenStreetMap hiking route 7602703 · ref 140A · to Cava di lose · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON140A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-borgata-colle-braida-croce-rossa": {
+      "url": "https://www.openstreetmap.org/relation/12696622",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Borgata Colle Braida – Croce Rossa",
+      "quote": "OpenStreetMap hiking route 12696622 · ref 503A · to Presso Case Giacosa, bivio TOS503-TOS503A · source survey:CAI · RPE/REI code ETOS503A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-bugliaga-alpe-balma": {
+      "url": "https://www.openstreetmap.org/relation/16398932",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Bugliaga – Alpe Balma",
+      "quote": "OpenStreetMap hiking route 16398932 · ref F44 · to Gondo · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-deccia-inferiore-deccia": {
+      "url": "https://www.openstreetmap.org/relation/14180614",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "H09a - Bivio H09 - Deccia",
+      "quote": "OpenStreetMap hiking route 14180614 · name H09a - Bivio H09 - Deccia · ref H09A · to Deccia · source survey:CAI · RPE/REI code EVBAH09A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-montata-il-palazzo": {
+      "url": "https://www.openstreetmap.org/relation/15509762",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Montata – Il Palazzo",
+      "quote": "OpenStreetMap hiking route 15509762 · ref 565 · to Alpe Palazzo · source survey:CAI · RPE/REI code EVCA5650 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pianaccia-madonna-con-santi": {
+      "url": "https://www.openstreetmap.org/relation/15882977",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Sentiero della Scala Granda",
+      "quote": "OpenStreetMap hiking route 15882977 · name Sentiero della Scala Granda · ref 282A · to Bivio 28A-283A, Alpe Ortigosa · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-madonna-della-neve-san-bernardo-di-mares": {
+      "url": "https://www.openstreetmap.org/relation/9317235",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Madonna della Neve – San Bernardo di Mares",
+      "quote": "OpenStreetMap hiking route 9317235 · ref 453 · to Bivio 453-456, San Bernardo Mares · source survey:CAI · RPE/REI code ETON4530 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-sant-antonio-raso": {
+      "url": "https://www.openstreetmap.org/relation/14676680",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Sant'Antonio – Raso",
+      "quote": "OpenStreetMap hiking route 14676680 · ref V42 · to Ostana, Madonna del Buon Consiglio, bivio CNAV31-CNAV42 · source survey:CAI · RPE/REI code ECNAV420 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-baita-airetta-sart": {
+      "url": "https://www.openstreetmap.org/relation/7563382",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Baita Airetta – Sart",
+      "quote": "OpenStreetMap hiking route 7563382 · ref 207 · to Bivio 206-207, Sart · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON2070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-patqueso-la-cima": {
+      "url": "https://www.openstreetmap.org/relation/11017075",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "M24 - Bivio M14 presso Patqueso - La Cima",
+      "quote": "OpenStreetMap hiking route 11017075 · name M24 - Bivio M14 presso Patqueso - La Cima · ref M24 · to La Cima · source survey:CAI · RPE/REI code EVBAM240 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-avale-agro-dentro": {
+      "url": "https://www.openstreetmap.org/relation/8448230",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "F40 - bivio F00 - Alpe Agro Dentro",
+      "quote": "OpenStreetMap hiking route 8448230 · name F40 - bivio F00 - Alpe Agro Dentro · ref F40 · to Alpe Agro Dentro 1731 · source survey:CAI · RPE/REI code EVBAF400 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-case-roccreus-colle-matteo": {
+      "url": "https://www.openstreetmap.org/relation/7583928",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Case Roccreus – Colle Matteo",
+      "quote": "OpenStreetMap hiking route 7583928 · ref 410A · to Bivio 410A-416, Case Muggion · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON410A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-barbato-bellavista": {
+      "url": "https://www.openstreetmap.org/relation/6294876",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks (Rete del Patrimonio Escursionistico del Piemonte; Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Barbato – Bellavista",
+      "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "url": "https://www.outdooractive.com/de/r/19507786",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Wasserläufer Waalweg Mooserstegle Sölden",
+      "quote": "Facile · Distanza 4,7 km · Durata 2:00 h · Salita 230 m · Discesa 230 m · Punto più alto 1.591 m · Punto più basso 1.348 m · “Camminiamo lungo il vecchio sentiero nella valle Windachtal con viste profonde sulla gola del torrente Windach Ache”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T15:00:00.000Z"
+    },
+    "piedmont-oa-805363206": {
+      "url": "https://www.outdooractive.com/it/r/805363206",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Anello sul Sentiero del Basilisco",
+      "quote": "Media · Distanza 10,3 km · Durata 4:35 h · Salita 802 m · Discesa 802 m · Punto più alto 1.492 m · Punto più basso 781 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804506000": {
+      "url": "https://www.outdooractive.com/it/r/804506000",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Punta Arbella da Campidaglio",
+      "quote": "Media · Distanza 6,1 km · Durata 3:25 h · Salita 757 m · Discesa 757 m · Punto più alto 1.877 m · Punto più basso frazione Campidaglio, 1.120 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "canavese-oa-305312972": {
+      "url": "https://www.outdooractive.com/it/r/305312972",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Le miniere di Brosso",
+      "quote": "Facile · T1 · Distanza 3,3 km · Durata 1:10 h · Salita 133 m · Discesa 278 m · Punto più alto 773 m · Punto più basso 524 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-808939455": {
+      "url": "https://www.outdooractive.com/it/r/808939455",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "LUSERNETTA Anello San Bernardo - Rocche Finestre",
+      "quote": "T2 · Media · Distanza 11,3 km · Durata 3:50 h · Salita 539 m · Discesa 539 m · Punto più alto 1.006 m · Punto più basso 503 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-803866943": {
+      "url": "https://www.outdooractive.com/it/r/803866943",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "PINEROLO Escursione a Monte Muretto",
+      "quote": "T2 · Media · Distanza 2,1 km · Durata 1:00 h · Salita 305 m · Discesa 1 m · Punto più alto 862 m · Punto più basso 558 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804474832": {
+      "url": "https://www.outdooractive.com/it/r/804474832",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "RORÀ Anello dei Bandì",
+      "quote": "Facile · Distanza 3,5 km · Durata 1:28 h · Salita 174 m · Discesa 174 m · Punto più alto 1.057 m · Punto più basso 903 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804474855": {
+      "url": "https://www.outdooractive.com/it/r/804474855",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "VILLAR PELLICE Anello Comba - Pertusel",
+      "quote": "Facile · Distanza 6,5 km · Durata 2:50 h · Salita 543 m · Discesa 543 m · Punto più alto 1.182 m · Punto più basso 684 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804474838": {
+      "url": "https://www.outdooractive.com/it/r/804474838",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "PRAROSTINO Dai Piani alle Sonagliette e ritorno - INSIEME LENTAMENTE",
+      "quote": "Facile · Distanza 6,6 km · Durata 1:54 h · Salita 161 m · Discesa 161 m · Punto più alto 879 m · Punto più basso 777 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804380804": {
+      "url": "https://www.outdooractive.com/it/r/804380804",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Sentiero dell’Amore e Sentiero Pirandello Coazze - Valsangone",
+      "quote": "Facile · Distanza 3,5 km · Durata 1:30 h · Salita 118 m · Discesa 118 m · Punto più alto 862 m · Punto più basso 746 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-804949059": {
+      "url": "https://www.outdooractive.com/it/r/804949059",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "TRAVES Colle e punta Lunelle lungo il sentiero Frassati",
+      "quote": "Media · Distanza 7,9 km · Durata 3:50 h · Salita 767 m · Discesa 767 m · Punto più alto Punta Lunelle, 1.380 m · Punto più basso Traves, fraz. Villa, 627 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-809848066": {
+      "url": "https://www.outdooractive.com/it/r/809848066",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "CHIANOCCO - Alpe Balmafol",
+      "quote": "T2 · Media · Distanza 4,8 km · Durata 2:10 h · Salita 350 m · Discesa 350 m · Punto più alto 1.923 m · Punto più basso 1.581 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "valsusa-rifugio-toesca": {
+      "url": "https://www.outdooractive.com/it/r/811967958",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "Il Rifugio Toesca",
+      "quote": "T2 · Media · Distanza 8,3 km · Durata 3:00 h · Salita 489 m · Discesa 489 m · Punto più alto 1.711 m · Punto più basso 1.243 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-811967766": {
+      "url": "https://www.outdooractive.com/it/r/811967766",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "Il Rifugio GEAT Val Gravio da Travers a Mont",
+      "quote": "T2 · Media · Distanza 3,7 km · Durata 1:10 h · Salita 143 m · Discesa 33 m · Punto più alto 1.374 m · Punto più basso 1.264 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-806631087": {
+      "url": "https://www.outdooractive.com/it/r/806631087",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "BRUZOLO - I Sentieri degli Ultimi - L’anello del Colletto",
+      "quote": "T2 · Media · Distanza 11,8 km · Durata 5:00 h · Salita 690 m · Discesa 690 m · Punto più alto 1.603 m · Punto più basso 944 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "piedmont-oa-809202167": {
+      "url": "https://www.outdooractive.com/it/r/809202167",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "CONDOVE - L’anello del Truc Castelletto",
+      "quote": "T2 · Media · Distanza 11,8 km · Durata 4:45 h · Salita 775 m · Discesa 775 m · Punto più alto 1.477 m · Punto più basso 791 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "url": "https://www.outdooractive.com/de/r/113138594",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Percorso ad anello del lago Hintersteiner See",
+      "quote": "Facile · Distanza 5,3 km · Durata 1:30 h · Salita 130 m · Discesa 170 m · Punto più alto 947 m · Punto più basso 879 m · “Lago di montagna cristallino e vista splendida sulle cime occidentali del Wilder Kaiser”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "url": "https://www.outdooractive.com/de/r/29214249",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Giro di Hochsöll",
+      "quote": "Facile · Distanza 7,9 km · Durata 3:00 h · Salita 410 m · Discesa 410 m · Punto più alto 1.139 m · Punto più basso 724 m · “Esplora Hexenwasser e goditi nel frattempo la vista”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "url": "https://www.outdooractive.com/de/r/12966391",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Giro del Cerchio di Pietre di Ellmau",
+      "quote": "Facile · Distanza 2,4 km · Durata 1:00 h · Salita 120 m · Discesa 120 m · Punto più alto 1.202 m · Punto più basso 1.069 m · “Attraverso boschi verdi e ombrosi cammini fino al Cerchio di Pietre di Ellmau”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "url": "https://www.outdooractive.com/de/r/31115085",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Anello Kaiseralm",
+      "quote": "Facile · Distanza 5 km · Durata 1:45 h · Salita 250 m · Discesa 250 m · Punto più alto 1.143 m · Punto più basso 883 m · “Passeggiata alpina divertente dal Jägerwirt alla Kaiseralm con splendida cornice rocciosa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "url": "https://www.outdooractive.com/de/r/30805223",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Giro della cascata Schleierwasserfall",
+      "quote": "Facile · Distanza 5,5 km · Durata 3:00 h · Salita 520 m · Discesa 520 m · Punto più alto 1.283 m · Punto più basso 819 m · “Escursione in montagna alla parete di allenamento degli arrampicatori estremi e al fenomeno naturale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "url": "https://www.outdooractive.com/de/r/30805331",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Percorso Hollenauer Kreuz",
+      "quote": "Facile · Distanza 5,8 km · Durata 2:15 h · Salita 290 m · Discesa 290 m · Punto più alto 1.027 m · Punto più basso 732 m · “Qui sei in prima fila sul Wilden Kaiser!”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "url": "https://www.outdooractive.com/de/r/30805334",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Moor & More - percorso Rocky",
+      "quote": "Media · Distanza 8 km · Durata 3:00 h · Salita 380 m · Discesa 380 m · Punto più alto 996 m · Punto più basso 779 m · “Avvincente percorso con enigmi con Rocky attraverso la foresta del Kaiser”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "url": "https://www.outdooractive.com/de/r/52264992",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Percorso invernale Energieweg",
+      "quote": "Media · Distanza 6,3 km · Durata 2:15 h · Salita 90 m · Discesa 90 m · Punto più alto 706 m · Punto più basso 602 m · “Attraverso il bosco, lungo il fiume, tornare al villaggio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "url": "https://www.outdooractive.com/de/r/29214265",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Giro Sonnbichl",
+      "quote": "Facile · Distanza 2,4 km · Durata 0:45 h · Salita 50 m · Discesa 50 m · Punto più alto 733 m · Punto più basso 671 m · “Ideale per iniziare a godersi le escursioni. Particolarmente adatto in caso di temperature elevate”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ponte Regà – Fienili di Spessa",
+      "quote": "Catasto SAT · O443 · PONTE REGÀ - SS 240 km 46,5 pr. FIENILI DI SPESSA · Difficoltà E · Lunghezza 3590 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Zures – Ex Cimitero di Guerra",
+      "quote": "Catasto SAT · O601B · MALGA ZÙRES ex CIMITERO DI GUERRA · Difficoltà E · Lunghezza 2800 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Pian delle Fugazze – Rifugio Campogrosso",
+      "quote": "Catasto SAT · E170 · PASSO PIAN DELLE FUGAZZE RIFUGIO CAMPOGROSSO · Difficoltà E · Lunghezza 4940 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Moietto – Zom - Prà del Finonchio",
+      "quote": "Catasto SAT · E103 · MOIETTO ZÒM - Pra del Finónchio · Difficoltà E · Lunghezza 4020 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Giazzera – Rifugio Vincenzo Lancia",
+      "quote": "Catasto SAT · E101 · GIAZZÈRA RIFUGIO \"VINCENZO LANCIA\" · Difficoltà E · Lunghezza 6400 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Serrada – Rifugio Finonchio Fratelli Filzi",
+      "quote": "Catasto SAT · E104 · SERRADA RIF. FINÓNCHIO \"FRATELLI FILZI\" · Difficoltà T · Lunghezza 4430 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Chienis – Baita Biaena",
+      "quote": "Catasto SAT · O678 · CHIENIS pr. BAITA BIAÉNA · Difficoltà E · Lunghezza 3610 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pornal – Zom - Prà del Finonchio",
+      "quote": "Catasto SAT · E107 · PORNÀL - presso Diéneri ZÒM - Pra del Finónchio · Difficoltà E · Lunghezza 2390 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "isera-sat-o642-malga-somator": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Patone – Malga Somator",
+      "quote": "Catasto SAT · O642 · PATONE MALGA SOMATÓR · Difficoltà E · Lunghezza 3740 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pozzacchio – Pian del Cheserle",
+      "quote": "Catasto SAT · E119 · POZZACCHIO PIAN DEL CHÈSERLE · Difficoltà E · Lunghezza 3680 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Borcola – Passo Lucco",
+      "quote": "Catasto SAT · E148 · MALGA BÓRCOLA PASSO LUCCO · Difficoltà E · Lunghezza 2580 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Camposilvano – Rifugio Campogrosso",
+      "quote": "Catasto SAT · E151 · SP 219 PRESSO CAMPOSILVANO RIFUGIO CAMPOGROSSO · Difficoltà E · Lunghezza 5980 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Serrada – Bus de la Nef de la Coe",
+      "quote": "Catasto SAT · E136 · SERRADA BUS DE LA NÈF DE LE COE · Difficoltà E · Lunghezza 6000 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Valmorbia – Sella della Trappola",
+      "quote": "Catasto SAT · E122A · VALMÒRBIA SELLA DELLA TRAPPOLA · Difficoltà E · Lunghezza 3040 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Cà d'Austria – Sella della Trappola",
+      "quote": "Catasto SAT · E122B · CÀ D'AUSTRIA SELLA DELLA TRAPPOLA · Difficoltà E · Lunghezza 2850 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lenzumo – Bocca di Trat",
+      "quote": "Catasto SAT · O403 · LENZUMO BOCCA DI TRAT · Difficoltà E · Lunghezza 4530 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Tenno - Revedù – Bosco Monte San Pietro",
+      "quote": "Catasto SAT · O480 · REVEDÙ BOSCO MONTE SAN PIETRO · Difficoltà E · Lunghezza 4110 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "tenno-sat-o412-malga-di-tenno": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sella Monte Calino – Malga di Tenno",
+      "quote": "Catasto SAT · O412 · pr. SELLA DEL CALINO MALGA TÉNNO · Difficoltà E · Lunghezza 3070 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Calino – Ex Malga Lomasone",
+      "quote": "Catasto SAT · O410 · ex MALGA LOMASONE CALINO · Difficoltà E · Lunghezza 5340 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lenzumo – Bochet de Zori",
+      "quote": "Catasto SAT · O459B · LENZUMO BOCHÉT DE ZORI · Difficoltà E · Lunghezza 2040 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ponte dei Carri – Baita Vesì",
+      "quote": "Catasto SAT · O452B · PONTE DEI CARRI BAITA VESÌ · Difficoltà E · Lunghezza 2510 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Rifugio Ghedina – Passo del Gotro",
+      "quote": "Catasto SAT · O333 · RIFUGIO GHEDINA PASSO DEL GOTRO · Difficoltà E · Lunghezza 4930 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Trat – Bocca di Saval",
+      "quote": "Catasto SAT · O435 · MALGA TRAT BOCCA DE SAVÀL · Difficoltà E · Lunghezza 2410 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Acquaforta – Ponte Pianone",
+      "quote": "Catasto SAT · O223B · PONTE PIANONE MALGA ACQUAFORTA · Difficoltà E · Lunghezza 990 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga d'Arnò – Malga Maggiasone",
+      "quote": "Catasto SAT · O262B · MALGA D'ARNÒ MALGA MAGGIASONE · Difficoltà E · Lunghezza 2500 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Coel – Ponte Pianone",
+      "quote": "Catasto SAT · O264A · PONTE PIANONE MALGA CÓEL o CÓAL · Difficoltà E · Lunghezza 1600 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Bordala – Malga Campo di Arco",
+      "quote": "Catasto SAT · O623 · PASSO BORDALA pr. MALGA CAMPO DI ARCO · Difficoltà E · Lunghezza 5220 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Garniga Vecchia – Sella del Monte Parolet",
+      "quote": "Catasto SAT · O692 · GARNIGA VECCHIA SELLA DEL PAROLÉT · Difficoltà E · Lunghezza 3330 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "arco-sat-o609-monte-velo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Salve Regina – Monte Velo",
+      "quote": "Catasto SAT · O609 · SALVE REGINA MONTE VELO - bivio S.P. 48 · Difficoltà E · Lunghezza 2570 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigolo Vattaro - Sabbionare – Prà Grant",
+      "quote": "Catasto SAT · E438 · VIGOLO VATTÀRO - Sabbionare PRA GRANT · Difficoltà E · Lunghezza 3050 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Masetti – Sella del Cavallo",
+      "quote": "Catasto SAT · E298 · SELLA DEL CAVALLO - bivio 599-CAI MASETTI · Difficoltà E · Lunghezza 1610 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigolo Vattaro - Sabbionare – Piani di Vigo",
+      "quote": "Catasto SAT · E437 · VIGOLO VATTÀRO - Sabbionare PIANI DI VIGO (o di Susà) · Difficoltà E · Lunghezza 3200 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "storo-sat-o259b-passo-delle-cornelle": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Vacil – Passo delle Cornelle",
+      "quote": "Catasto SAT · O259B · MALGA VACIL PASSO DELLE CORNELLE · Difficoltà E · Lunghezza 5000 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "vallarsa-sat-e117-passo-buole": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Riva di Vallarsa – Passo Buole",
+      "quote": "Catasto SAT · E117 · RIVA DI VALLARSA PASSO BUÒLE - pr. cappella · Difficoltà E · Lunghezza 4150 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "fiave-sat-o406-rifugio-monte-san-pietro": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ballino - Chiesa – Rifugio Monte San Pietro",
+      "quote": "Catasto SAT · O406 · BALLINO - chiesa RIFUGIO MONTE SAN PIETRO · Difficoltà E · Lunghezza 7410 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pinzolo-sat-o277-lago-ritort": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Madonna di Campiglio – Lago Ritort",
+      "quote": "Catasto SAT · O277 · MADONNA DI CAMPIGLIO - piazza Righi LAGO RITÒRT · Difficoltà E · Lunghezza 7090 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "ossana-sat-o204-lago-di-barco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sant'Antonio – Lago di Barco",
+      "quote": "Catasto SAT · O204 · SANT'ANTONIO - Valpiana LAGO DI BARCO · Difficoltà E · Lunghezza 5270 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pinzolo-sat-o355-malga-scale-ruderi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Prà del Maza – Malga Scale - Ruderi",
+      "quote": "Catasto SAT · O355 · pr. MALGA PRA  DEL MAZA - Km 12 - SS 239 pr. MALGA SCALE - ruderi · Difficoltà T · Lunghezza 4990 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "vermiglio-sat-o111a-passo-del-tonale": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ospizio San Bartolomeo – Passo del Tonale",
+      "quote": "Catasto SAT · O111A · PASSO DEL TONALE OSPIZIO SAN BARTOLOMEO · Difficoltà T · Lunghezza 1230 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "trento-sat-e403a-sella-di-val-mistai": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ristorante Campel – Sella di Val Mistai",
+      "quote": "Catasto SAT · E403A · RISTORANTE CAMPÉL SELLA DI VAL MISTÀI · Difficoltà E · Lunghezza 3260 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "bedollo-sat-e443b-malga-stramaiolo-bassa": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo del Redebus – Malga Stramaiolo Bassa",
+      "quote": "Catasto SAT · E443B · PASSO DEL REDEBÙS MALGA STRAMAIÒLO BASSA · Difficoltà E · Lunghezza 3870 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "trento-sat-e431b-maso-dei-cucchi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Acquaviva – Maso dei Cucchi",
+      "quote": "Catasto SAT · E431B · ACQUAVIVA - SS 12 km 368,3 pr. MASO DEI CUCCHI · Difficoltà E · Lunghezza 5080 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "sover-sat-e469-baita-monte-pat": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Monte Alto - Piscine – Baita Monte Pat",
+      "quote": "Catasto SAT · E469 · MONTE ALTO - Piscine BAITA MONTE PAT · Difficoltà E · Lunghezza 3910 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "lona-lases-sat-e470-ponte-dei-vasoni": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga delle Buse del Sasso – Ponte dei Vasoni",
+      "quote": "Catasto SAT · E470 · PONTE DEI VASONI MALGA DELLE BUSE DEL SASSO · Difficoltà E · Lunghezza 4380 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "mezzolombardo-sat-o602c-al-monte-val-del-ri": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ai Piani - Al Castagneto – Al Monte - Val del Rì",
+      "quote": "Catasto SAT · O602C · AI PIANI - AL CASTAGNETO AL MONTE - Val del Rì · Difficoltà E · Lunghezza 3640 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "terre-d-adige-sat-o681-molinel": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lago di Lamar – Molinel",
+      "quote": "Catasto SAT · O681 · MOLINÈL LAGO DI LAMAR · Difficoltà E · Lunghezza 3960 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Stalon – Forcella delle Conelle - Sensattel",
+      "quote": "Catasto SAT · E311 · STALON FORCELLA DELLE CONELLE - SENSATTEL · Difficoltà E · Lunghezza 4910 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "predaia-sat-o533-sella-di-favogna": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Predaia - Località Lapide – Sella di Favogna",
+      "quote": "Catasto SAT · O533 · PREDAIA - località lapide SELLA DI FAVOGNA - bivio 3-AVS · Difficoltà E · Lunghezza 6350 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "levico-terme-sat-e235-busa-delle-scandole": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Luserna – Busa delle Scandole",
+      "quote": "Catasto SAT · E235 · BUSA DELLE SCÀNDOLE LUSERNA · Difficoltà T · Lunghezza 7580 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "caldonazzo-sat-e220-monte-cimone": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Fratesele – Monte Cimone",
+      "quote": "Catasto SAT · E220 · FRATESELE MONTE CIMONE · Difficoltà E · Lunghezza 3290 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Understoll - Palù del Fèrsina – Maso Lenzi",
+      "quote": "Catasto SAT · E325A · pr. UNDERSTOLL - Palù del Fèrsina pr. MASO LENZI · Difficoltà E · Lunghezza 1850 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigolo Vattaro – Rifugio Maranza",
+      "quote": "Catasto SAT · E429 · VIGOLO VATTÀRO RIFUGIO MARANZA · Difficoltà E · Lunghezza 4730 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "trento-sat-e441-rifugio-maranza": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pinara – Rifugio Maranza",
+      "quote": "Catasto SAT · E441 · PINARA RIFUGIO MARANZA · Difficoltà E · Lunghezza 2420 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "capriana-sat-e483-monte-corno": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Capriana - Chiesa – Monte Corno",
+      "quote": "Catasto SAT · E483 · CAPRIANA MONTE CORNO · Difficoltà E · Lunghezza 6940 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "capriana-sat-e482-malga-monte-corno": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Capriana - Chiesa – Malga Monte Corno",
+      "quote": "Catasto SAT · E482 · CAPRIANA MALGA MONTE CORNO · Difficoltà E · Lunghezza 6180 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "civezzano-sat-e471-montepiano": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Civezzano – Montepiano",
+      "quote": "Catasto SAT · E471 · CIVEZZANO MONTEPIANO · Difficoltà E · Lunghezza 4350 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "lona-lases-sat-e474a-pian-del-gacc": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Bosch dei Siori – Pian del Gacc",
+      "quote": "Catasto SAT · E474A · PIAN DEL GACC VERSANTE N DEL MONTE GÓRSA · Difficoltà T · Lunghezza 1950 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "ville-d-anaunia-sat-o311-malga-tassulla": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Tuena – Malga Tassulla",
+      "quote": "Catasto SAT · O311 · MALGA TUENA pr. MALGA TASSULLA · Difficoltà E · Lunghezza 5100 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "trento-sat-e419a-sella-del-celvet": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Celva – Sella del Celvet",
+      "quote": "Catasto SAT · E419A · CELVA SELLA DEL CELVÉT · Difficoltà E · Lunghezza 1470 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "imer-sat-e346-chiesa-di-san-gottardo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Masi d'Imer – Chiesa di San Gottardo",
+      "quote": "Catasto SAT · E346 · MASI D'IMÈR GÒBBERA · Difficoltà E · Lunghezza 3760 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "mezzano-sat-e358b-capitello-di-sant-antonio": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Val del Lozen – Capitello di Sant'Antonio",
+      "quote": "Catasto SAT · E358B · VAL DEL LÓZEN - SP 239 CAPITELLO DI SANT'ANTONIO · Difficoltà E · Lunghezza 1780 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "telve-sat-e310a-malga-cadinello-alta": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Valsolero di Sopra – Malga Cadinello Alta",
+      "quote": "Catasto SAT · E310A · MALGA VALSOLÈRO DI SOPRA MALGA CADINELLO ALTA · Difficoltà E · Lunghezza 4050 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pieve-tesino-sat-e330-monte-lefre": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo Forcella – Monte Lefre",
+      "quote": "Catasto SAT · E330 · PASSO FORCELLA MONTE LÉFRE · Difficoltà E · Lunghezza 5690 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pieve-tesino-sat-e365-malga-ravetta-di-sotto": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Spiado – Malga Ravetta di Sotto",
+      "quote": "Catasto SAT · E365 · SPIADO MALGA RAVETTA DI SOTTO · Difficoltà E · Lunghezza 6140 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "borgo-valsugana-sat-e210-eremo-di-san-lorenzo-al-monte": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sella – Eremo di San Lorenzo al Monte",
+      "quote": "Catasto SAT · E210 · SELLA - parcheggio ex Hotel Legno EREMO DI SAN LORENZO AL MONTE · Difficoltà E · Lunghezza 3670 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Lago Cadinello presso Passo del Mànghen – Pian delle Fave",
+      "quote": "Catasto SAT · E322A · LAGO CADINELLO pr. PASSO DEL MÀNGHEN PIAN DELLE FAVE · Difficoltà E · Lunghezza 3650 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pieve-tesino-sat-e367-malga-val-del-lago": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Val Malene – Malga Val del Lago",
+      "quote": "Catasto SAT · E367 · VAL MALENE - presso le Case della Centrale pr. MALGA VAL DEL LAGO · Difficoltà E · Lunghezza 4340 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ristorante Malga Ces – Malga Rolle",
+      "quote": "Catasto SAT · E348 · RISTORANTE MALGA CÉS MALGA ROLLE · Difficoltà E · Lunghezza 3840 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Nolesca - Ponte sul Torrente Cismon – Maso dei Nanei",
+      "quote": "Catasto SAT · E355 · NOLÉSCA-ponte sul Torrente Cismòn PIAN DEI CIARI · Difficoltà E · Lunghezza 2540 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "borgo-valsugana-sat-e208a-baite-lanzola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sella – Baite Lanzola",
+      "quote": "Catasto SAT · E208A · SELLA - parcheggio ex Hotel Legno BAITE LANZÓLA · Difficoltà E · Lunghezza 4190 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "pieve-tesino-sat-e397b-pra-castellana": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Drio Castello – Pra Castellana",
+      "quote": "Catasto SAT · E397B · DRIO CASTELLO PRA CASTELLANA · Difficoltà T · Lunghezza 2210 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "url": "https://www.outdooractive.com/de/r/1548532",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "All’Alpengasthof St. Magdalena nella valle di Hall",
+      "quote": "T2 · Media · Distanza 7,2 km · Durata 4:00 h · Salita 516 m · Discesa 516 m · Punto più alto 1.288 m · Punto più basso 777 m · “Questo percorso conduce nella valle di Hall avvolta da un’aura di benedizione”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-runstboden-runde": {
+      "url": "https://www.outdooractive.com/de/r/6789979",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Il giro Runstboden nella valle di Hall",
+      "quote": "T1 · Facile · Distanza 4,6 km · Durata 1:30 h · Salita 186 m · Discesa 188 m · Punto più alto 916 m · Punto più basso 731 m · “Salendo lungo la strada forestale verso il Runstboden a ovest sopra la valle di Hall”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "url": "https://www.outdooractive.com/de/r/6031307",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Percorso di riflessione Absam - Gnadenwald",
+      "quote": "T1 · Facile · Distanza 3,8 km · Durata 1:05 h · Salita 130 m · Discesa 16 m · Punto più alto 908 m · Punto più basso 777 m · “Un giro perfetto per il pomeriggio della domenica!”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "url": "https://www.outdooractive.com/de/r/23677911",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol",
+      "quote": "Facile · Distanza 2,2 km · Durata 0:35 h · Salita 61 m · Discesa 67 m · Punto più alto 920 m · Punto più basso 873 m · “Lungo il tranquillo margine del bosco vengono presentati 16 tipi di piante autoctone”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-walderalm-krokus": {
+      "url": "https://www.outdooractive.com/de/r/802174399",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Alla fioritura dei crochi sulla Walderalm",
+      "quote": "T1 · Media · Distanza 9,4 km · Durata 4:30 h · Salita 619 m · Discesa 620 m · Punto più alto 1.502 m · Punto più basso 891 m · “Da St. Michael sul plateau di Gnadenwald fino alla Walderalm”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "url": "https://www.outdooractive.com/de/r/21897049",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Piepmatzweg facile escursione a Wattens, Tirol",
+      "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
+      "url": "https://www.openstreetmap.org/relation/7786332",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "308: Santo Stefano d’Aveto – Monte Maggiorasca",
+      "quote": "308 · Santo Stefano d’Aveto – Monte Maggiorasca · difficoltà E · 5.156 km · salita 781 m · tempo 2:30 · codice GGEB30812PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-villanoce-re-di-coppe": {
+      "url": "https://www.openstreetmap.org/relation/7187101",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "315: Villanoce – Quadrivio ponte Re di Coppe",
+      "quote": "315 · Villanoce – Quadrivio ponte Re di Coppe · difficoltà T · codice GGEB31512PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-chiappa-colletta-delle-cianazze": {
+      "url": "https://www.openstreetmap.org/relation/7350029",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "620: Chiappa – Colletta delle Cianazze",
+      "quote": "620 · Chiappa – Colletta delle Cianazze · difficoltà E · 4.407 km · salita 467 m · tempo 2:30 · codice GGEA62015PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bavastri-passo-del-colletto": {
+      "url": "https://www.openstreetmap.org/relation/7349912",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "615: Bavastri – Passo del Colletto",
+      "quote": "615 · Bavastri – Passo del Colletto · difficoltà E · codice GGEA61515PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice": {
+      "url": "https://www.openstreetmap.org/relation/13825683",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "Bardineto – Giogo di Giustenice",
+      "quote": "Bardineto – Giogo di Giustenice · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-parazzuolo-monte-ramaceto": {
+      "url": "https://www.openstreetmap.org/relation/7317358",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "257C: Parazzuolo – Monte Ramaceto",
+      "quote": "257C · Parazzuolo – Monte Ramaceto · difficoltà E · 7.78 km · salita 525 m · tempo 2:31 · codice GGEB25703CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-san-bernardo-di-mendatica-mendatica": {
+      "url": "https://www.openstreetmap.org/relation/7591803",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "360C: S. Bernardo di Mendatica – Mendatica",
+      "quote": "360C · S. Bernardo di Mendatica – Mendatica · difficoltà E · 2.641 km · salita 480 m · tempo 1:00 · codice GIMA36003CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-casa-forestale": {
+      "url": "https://www.openstreetmap.org/relation/13825341",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "Bardineto – Casa Forestale",
+      "quote": "Bardineto – Casa Forestale · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-cravasco-monte-figne": {
+      "url": "https://www.openstreetmap.org/relation/7372587",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "255C: Cravasco – Monte Figne",
+      "quote": "255C · Cravasco – Monte Figne · difficoltà E · 3.947 km · salita 965 m · tempo 2:00 · codice GGEA25503CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-bric-schenasso": {
+      "url": "https://www.openstreetmap.org/relation/13831204",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "360C: Bardineto – Bric Schenasso",
+      "quote": "360C · Bardineto – Bric Schenasso · difficoltà E · 5.123 km · salita 531 m · tempo 1:45 · codice GSVA36071CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-corsiglia-passo-di-stre-biurche": {
+      "url": "https://www.openstreetmap.org/relation/7320788",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "213: Corsiglia – Passo di Stre Biurche",
+      "quote": "213 · Corsiglia – Passo di Stre Biurche · difficoltà E · codice GGEB21308PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
+      "url": "https://www.openstreetmap.org/relation/6901779",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "610: Colli di Valletti – AV5T",
+      "quote": "610 · Colli di Valletti – AV5T · difficoltà E · 6.4 km · salita 415 m · tempo 2:45 · codice GSPA61053PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-torpiana-costa-cavallara-loop": {
+      "url": "https://www.openstreetmap.org/relation/5414008",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "132: Torpiana – Foce di Cavagina",
+      "quote": "132 · Torpiana – Foce di Cavagina · difficoltà T · 3.6 km · salita 510 m · tempo 2:15 · codice GSPA13246PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-pianfieno": {
+      "url": "https://www.openstreetmap.org/relation/13825491",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "Bardineto – Pianfieno",
+      "quote": "Bardineto – Pianfieno · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-torpiana-foce-di-cavagina": {
+      "url": "https://www.openstreetmap.org/relation/3921557",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "131: Torpiana – Foce di Cavagina",
+      "quote": "131 · Torpiana – Foce di Cavagina · difficoltà E · 3.2 km · salita 440 m · tempo 2:00 · codice GSPA13109PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-ventarola-sella-nord-del-monte-roncazi": {
+      "url": "https://www.openstreetmap.org/relation/7317843",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "220: Sella nord Monte Roncazi – Ventarola",
+      "quote": "220 · Sella nord Monte Roncazi – Ventarola · difficoltà E · 2.955 km · salita 177 m · tempo 0:45 · codice GGEB22077PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-tre-fontane-monte-bano": {
+      "url": "https://www.openstreetmap.org/relation/7362495",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "314: Tre Fontane – Monte Bano",
+      "quote": "314 · Tre Fontane – Monte Bano · difficoltà E · 6.127 km · salita 550 m · tempo 2:00 · codice GGEA31478PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-carpeneto-rondanina": {
+      "url": "https://www.openstreetmap.org/relation/6486791",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "629: Carpeneto – Rondanina",
+      "quote": "629 · Carpeneto – Rondanina · difficoltà E · 2.227 km · salita 86 m · tempo 0:34 · codice GGEA62915PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-san-carlo-di-cese-monte-penello": {
+      "url": "https://www.openstreetmap.org/relation/2848125",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "203: San Carlo di Cese – Monte Penello",
+      "quote": "203 · San Carlo di Cese – Monte Penello · difficoltà E · 4.85 km · salita 707 m · tempo 2:30 · codice GGEA20399PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-camposilvano-monte-penello": {
+      "url": "https://www.openstreetmap.org/relation/7372511",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "252C: San Carlo di Cese Camposilvano – Monte Penello",
+      "quote": "252C · San Carlo di Cese Camposilvano – Monte Penello · difficoltà E · 3.9 km · salita 695 m · tempo 2:40 · codice GGEA25203CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-case-il-pirolo-fontana-del-ratto": {
+      "url": "https://www.openstreetmap.org/relation/5122185",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "153C: Case il Pirolo – Fontana del Ratto",
+      "quote": "153C · Case il Pirolo – Fontana del Ratto · difficoltà E · 5.0 km · salita 330 m · tempo 2:00 · codice GSPA15345CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-suvero-casoni": {
+      "url": "https://www.openstreetmap.org/relation/5122322",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "154: Casoni – Suvero",
+      "quote": "154 · Casoni – Suvero · difficoltà E · 4.0 km · salita 435 m · tempo 2:00 · codice GSPA15445PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-traso-monte-croce-dei-fo": {
+      "url": "https://www.openstreetmap.org/relation/7355321",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "404: Traso – Monte Croce dei Fo",
+      "quote": "404 · Traso – Monte Croce dei Fo · difficoltà E · codice GGEA40408PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-caffarena-lago-del-brugneto": {
+      "url": "https://www.openstreetmap.org/relation/7347846",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "601C: Caffarena – Lago del Brugneto",
+      "quote": "601C · Caffarena – Lago del Brugneto · difficoltà E · 1.129 km · tempo 0:20 · codice GGEA60115CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-passo-della-cappelletta-monte-gottero": {
+      "url": "https://www.openstreetmap.org/relation/6935106",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "116: Passo della Cappelletta – Monte Gottero",
+      "quote": "116 · Passo della Cappelletta – Monte Gottero · difficoltà E · 7.4 km · salita 705 m · tempo 3:30 · codice GSPA11663PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bavastrelli-monte-antola": {
+      "url": "https://www.openstreetmap.org/relation/2892875",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "602: Bavastrelli – Vetta del Monte Antola",
+      "quote": "602 · Bavastrelli – Vetta del Monte Antola · difficoltà E · 5.029 km · salita 688 m · tempo 2:00 · codice GGEA60215PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-upega-colla-bassa": {
+      "url": "https://www.openstreetmap.org/relation/15964383",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "381C: Upega – Colla Bassa",
+      "quote": "381C · Upega – Colla Bassa · difficoltà E · 2.544 km · salita 300 m · tempo 1:30 · codice GIMA381B4CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-casanova-di-rovegno-monte-montarlone": {
+      "url": "https://www.openstreetmap.org/relation/7327562",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "205: Casanova di Rovegno – Monte Montarlone",
+      "quote": "205 · Casanova di Rovegno – Monte Montarlone · difficoltà E · 5.917 km · salita 650 m · tempo 3:00 · codice GGEB20577PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-fontanigorda-monte-roccabruna": {
+      "url": "https://www.openstreetmap.org/relation/7327811",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "203: Fontanigorda – Monte Roccabruna",
+      "quote": "203 · Fontanigorda – Monte Roccabruna · difficoltà E · 4.4 km · salita 597 m · tempo 2:30 · codice GGEB20377PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-passo-dell-incisa-monte-buio": {
+      "url": "https://www.openstreetmap.org/relation/7350161",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "625: Monte Cugno – Monte Buio",
+      "quote": "625 · Monte Cugno – Monte Buio · difficoltà E · 4.276 km · salita 333 m · tempo 1:20 · codice GGEA62515PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-bric-agnellino": {
+      "url": "https://www.openstreetmap.org/relation/13825340",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "Bardineto – Bric Agnellino",
+      "quote": "Bardineto – Bric Agnellino · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-fascia-pian-della-cavalla": {
+      "url": "https://www.openstreetmap.org/relation/7349973",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "617: Fascia – Pian della Cavalla",
+      "quote": "617 · Fascia – Pian della Cavalla · difficoltà E · codice GGEA61715PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-due-ponti-passo-della-rocca": {
+      "url": "https://www.openstreetmap.org/relation/13806017",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "225: Due Ponti – Passo della Rocca",
+      "quote": "225 · Due Ponti – Passo della Rocca · difficoltà E · 5.688 km · salita 626 m · tempo 3:00 · codice GGEB22593PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-caffarena-cappella-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/7349907",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "613: Caffarena – Cappella di San Rocco",
+      "quote": "613 · Caffarena – Cappella di San Rocco · difficoltà E · codice GGEA61315PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-priosa-monte-pagliaro": {
+      "url": "https://www.openstreetmap.org/relation/7317508",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "254C: Priosa – Monte Pagliaro",
+      "quote": "254C · Priosa – Monte Pagliaro · difficoltà E · 3.15 km · salita 323 m · tempo 1:30 · codice GGEB25403CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
+      "url": "https://www.openstreetmap.org/relation/7389875",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "356C: Bardineto – Giogo di Giustenice",
+      "quote": "356C · Bardineto – Giogo di Giustenice · difficoltà E · 4.518 km · salita 500 m · tempo 2:45 · codice GSVA35603CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-campori-monte-bregaceto": {
+      "url": "https://www.openstreetmap.org/relation/7314755",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "302: Campori – Monte Bregaceto",
+      "quote": "302 · Campori – Monte Bregaceto · difficoltà E · 4.239 km · salita 664 m · tempo 2:00 · codice GGEB30212PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-rondanina-fascia": {
+      "url": "https://www.openstreetmap.org/relation/17206527",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "628: Rondanina – Fascia",
+      "quote": "628 · Rondanina – Fascia · difficoltà E · 3.752 km · salita 134 m · tempo 0:48 · codice GGEA62815PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
+      "url": "https://www.openstreetmap.org/relation/7187116",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "314: Lago delle Lame – Cascata della Ravezza",
+      "quote": "314 · Lago delle Lame – Cascata della Ravezza · difficoltà E · codice GGEB31412PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-tonno-piancassina": {
+      "url": "https://www.openstreetmap.org/relation/7349985",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "618: Tonno – Piancassina",
+      "quote": "618 · Tonno – Piancassina · difficoltà E · 6.265 km · salita 136 m · tempo 2:30 · codice GGEA61815PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-carpasio-passo-del-maro": {
+      "url": "https://www.openstreetmap.org/relation/15969052",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "217C: Carpasio – Passo del Maro",
+      "quote": "217C · Carpasio – Passo del Maro · difficoltà E · 3.193 km · salita 421 m · tempo 2:00 · codice GIMA21736CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-torriglia-cappella-di-garaventa": {
+      "url": "https://www.openstreetmap.org/relation/7349640",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "609: Cappella di Garaventa – Torriglia",
+      "quote": "609 · Cappella di Garaventa – Torriglia · difficoltà T · codice GGEA60915PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-rondanina-cassingheno": {
+      "url": "https://www.openstreetmap.org/relation/17212015",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "630: Rondanina – Cassingheno",
+      "quote": "630 · Rondanina – Cassingheno · difficoltà E · 4.473 km · salita 86 m · tempo 1:04 · codice GGEA63015PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-vobbietta-bric-delle-camere": {
+      "url": "https://www.openstreetmap.org/relation/5496528",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "508: Vobbietta – Bric delle Camere",
+      "quote": "508 · Vobbietta – Bric delle Camere · difficoltà E · 5.569 km · salita 688 m · tempo 2:45 · codice GGEA50815PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "liguria-osm-lorsica-passo-ventarola-nord": {
+      "url": "https://www.openstreetmap.org/relation/7317500",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "255C: Lorsica – Passo Ventarola Nord",
+      "quote": "255C · Lorsica – Passo Ventarola Nord · difficoltà E · 3.481 km · salita 602 m · tempo 1:45 · codice GGEB25503CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "provence-dalle-a-empreintes-viens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/131963",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "VIENS - Dalle à empreintes",
+      "quote": "Départ : Délaissé du col de ''La Colle'' entre Caseneuve et Gignac, Viens · Boucle · Distance : 4,5 km · Dénivelé positif : 122 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134547",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste",
+      "quote": "Départ : Parking en contrebas de la mairie, Cabrières-d’Avignon · Boucle · Distance : 6,1 km · Dénivelé positif : 200 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-balade-de-l-observatoire": {
+      "url": "https://www.cheminsdesparcs.fr/trek/34096",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire",
+      "quote": "Départ : parking Bardouin, au sud de la mairie, Saint-Michel l'Observatoire · Boucle · Distance : 11,4 km · Dénivelé positif : 291 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-valmouriane-saint-remy": {
+      "url": "https://www.cheminsdesparcs.fr/trek/52462",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux",
+      "quote": "Départ : Lac du Peirou, Saint-Rémy-de-Provence · Boucle · Distance : 15,5 km · Dénivelé positif : 392 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-les-terriers-les-arcs": {
+      "url": "https://sportnature.var.fr/trek/11646",
+      "publisher": "Département du Var",
+      "name": "Les Terriers",
+      "quote": "Départ : Parking de la Tournavelle · Boucle · Distance : 11,9 km · Dénivelé positif : 363 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cabredor-les-arcs": {
+      "url": "https://sportnature.var.fr/trek/11802",
+      "publisher": "Département du Var",
+      "name": "Cabredor",
+      "quote": "Départ : Parking de la Tournavelle · Boucle · Distance : 8,2 km · Dénivelé positif : 232 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-quatre-freres-le-beausset": {
+      "url": "https://sportnature.var.fr/trek/15878",
+      "publisher": "Département du Var",
+      "name": "Entre plateau et vallons",
+      "quote": "Départ : Parking de la Maison de la nature des Quatre Frères · Boucle · Distance : 5,9 km · Dénivelé positif : 153 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-lachens-la-bastide": {
+      "url": "https://sportnature.var.fr/trek/21273",
+      "publisher": "Département du Var",
+      "name": "Toit du Var",
+      "quote": "Départ : Eglise Sainte-Madeleine à La Bastide · Boucle · Distance : 11,8 km · Dénivelé positif : 697 m · Durée : 4 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ocres-des-blaces": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135294",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "CASENEUVE - Les ocres depuis les Blaces",
+      "quote": "Départ : Parking des Blaces, Caseneuve · Boucle · Distance : 9,2 km · Dénivelé positif : 349 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "url": "https://www.cheminsdesparcs.fr/trek/53347",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "LURS - Chemin des Evêques et pont Romain",
+      "quote": "Départ : Parking visiteurs en face le cimetière, Lurs · Boucle · Distance : 8,8 km · Dénivelé positif : 278 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-gros-cerveau-sanary": {
+      "url": "https://sportnature.var.fr/trek/11709",
+      "publisher": "Département du Var",
+      "name": "Gros Cerveau Est",
+      "quote": "Départ : A proximité du jardin exotique · Boucle · Distance : 11,1 km · Dénivelé positif : 543 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "url": "https://sportnature.var.fr/trek/13538",
+      "publisher": "Département du Var",
+      "name": "L'Eléphant",
+      "quote": "Départ : Parking de l'ENS La Lébrière · Boucle · Distance : 5,0 km · Dénivelé positif : 130 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-quatre-freres-decouverte": {
+      "url": "https://sportnature.var.fr/trek/15949",
+      "publisher": "Département du Var",
+      "name": "Sentier de découverte",
+      "quote": "Départ : Parking de la Maison de la nature des Quatre Frères · Boucle · Distance : 1,6 km · Dénivelé positif : 44 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pont-des-fees-grimaud": {
+      "url": "https://sportnature.var.fr/trek/24169",
+      "publisher": "Département du Var",
+      "name": "Le Vallon du Pont des Fées",
+      "quote": "Départ : Parking du cimetière · Boucle · Distance : 1,9 km · Dénivelé positif : 81 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-saint-amas-viens": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132293",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "VIENS - Saint-Amas et la dalle à empreintes",
+      "quote": "Départ : Parking de la mairie, Viens · Boucle · Distance : 13,1 km · Dénivelé positif : 377 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/22398",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "EYGUIÈRES - La Routo : le massif du Défends",
+      "quote": "Départ : Fontaine Gilouse, Eyguières · Boucle · Distance : 7,2 km · Dénivelé positif : 221 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cales-lamanon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/96870",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "LAMANON - Autour de Calès",
+      "quote": "Départ : Parking des sources, Lamanon · Boucle · Distance : 8,0 km · Dénivelé positif : 230 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-moulin-de-gournie-le-muy": {
+      "url": "https://sportnature.var.fr/trek/13580",
+      "publisher": "Département du Var",
+      "name": "L'Endre et le Moulin de Gournié",
+      "quote": "Départ : Parking Vallée de l'Endre · Boucle · Distance : 8,9 km · Dénivelé positif : 275 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "url": "https://sportnature.var.fr/trek/24182",
+      "publisher": "Département du Var",
+      "name": "La chapelle St-Probace",
+      "quote": "Départ : Parking du stade · Boucle · Distance : 7,5 km · Dénivelé positif : 264 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-les-charbonnieres": {
+      "url": "https://sportnature.var.fr/trek/11771",
+      "publisher": "Département du Var",
+      "name": "Les Charbonnières",
+      "quote": "Départ : Bergerie des Cuillerets · Boucle · Distance : 5,9 km · Dénivelé positif : 215 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-la-lebriere": {
+      "url": "https://sportnature.var.fr/trek/13586",
+      "publisher": "Département du Var",
+      "name": "La Lébrière",
+      "quote": "Départ : Parking de l'abri de Siou Blanc · Boucle · Distance : 6,4 km · Dénivelé positif : 199 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mont-major": {
+      "url": "https://sportnature.var.fr/trek/21035",
+      "publisher": "Département du Var",
+      "name": "Mont Major",
+      "quote": "Départ : Parking - Rians · Aller-retour · Distance : 7,7 km · Dénivelé positif : 271 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "url": "https://www.cheminsdesparcs.fr/trek/31584",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "LAGNES - Sentier découverte",
+      "quote": "Départ : Parking de la Mairie, Lagnes · Boucle · Distance : 3,8 km · Dénivelé positif : 143 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-tete-de-cade": {
+      "url": "https://sportnature.var.fr/trek/11644",
+      "publisher": "Département du Var",
+      "name": "La Tête de Cade",
+      "quote": "Départ : Parking de la Maison de la Nature des Quatre Frères · Boucle · Distance : 9 km · Dénivelé positif : 231 m · Durée : 4 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chateau-de-tourris": {
+      "url": "https://sportnature.var.fr/trek/21106",
+      "publisher": "Département du Var",
+      "name": "Le château de Tourris au départ de la Tourravelle",
+      "quote": "Départ : Parking face la pharmacie du Béal · Boucle · Distance : 9,7 km · Dénivelé positif : 425 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "url": "https://sportnature.var.fr/trek/24205",
+      "publisher": "Département du Var",
+      "name": "Le Défens de la Tour",
+      "quote": "Départ : Espace le Félibrige (complexe sportif) - Puget-Ville · Boucle · Distance : 5,1 km · Dénivelé positif : 179 m · Durée : 2 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N4 Sentiero Natura “Fragili Equilibri” (Amandola)",
+      "quote": "N4 - Sentiero Natura · Fragili Equilibri · Sviluppo: 6220 mt. · Senso di percorrenza: antiorario · Tempo di percorrenza: 3h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Amandola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N5/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N5 Sentiero Natura “I Colori del Vento” (Montefortino)",
+      "quote": "N5 - Sentiero Natura · I Colori del Vento · Sviluppo: 8370 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 3h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Montefortino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N11/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N11 Sentiero Natura “Presenze Nascoste” (Castelsantangelo sul Nera)",
+      "quote": "N11 - Sentiero Natura · Presenze Nascoste · Sviluppo: 2700 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 1h 30’ · Difficoltà: T - Turistico · Sentiero Natura di Castelsantangelo Sul Nera",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N14/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N14 Sentiero Natura “Passeggiando fra i Camosci” (Bolognola)",
+      "quote": "N14 - Sentiero Natura · Passeggiando fra i Camosci · Sviluppo: 3150 mt. · Senso di percorrenza: due sensi · Tempo di percorrenza: 2h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Bolognola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N15/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N15 Sentiero Natura “Il Faggio: il Signore dei Boschi” (San Ginesio)",
+      "quote": "N15 - Sentiero Natura · Il Faggio: il Signore dei Boschi · Sviluppo: 1700 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 1h · Difficoltà: T - Turistico · Sentiero Natura di San Ginesio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N16/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N16 Sentiero Natura “Un Antico Bosco che si Rinnova” (Cessapalombo)",
+      "quote": "N16 - Sentiero Natura · Un Antico Bosco che si Rinnova · Sviluppo: 2935 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 2h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Cessapalombo · “Il sentiero che si snoda da Palazzo Simonelli, sede dell’Ecomuseo delle Carbonaie”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
     "saastal-saumweg-saas-grund-saas-fee": {
       "url": "https://www.outdooractive.com/de/r/23425844",
       "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",

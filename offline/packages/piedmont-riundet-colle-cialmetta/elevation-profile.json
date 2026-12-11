@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-riundet-colle-cialmetta",
+  "distanceKm": 5.2,
+  "ascentM": 158,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1192
+    },
+    {
+      "km": 0.4,
+      "elev": 1209
+    },
+    {
+      "km": 0.8,
+      "elev": 1210
+    },
+    {
+      "km": 1.2,
+      "elev": 1215
+    },
+    {
+      "km": 1.6,
+      "elev": 1235
+    },
+    {
+      "km": 2,
+      "elev": 1269
+    },
+    {
+      "km": 2.4,
+      "elev": 1282
+    },
+    {
+      "km": 2.6,
+      "elev": 1303
+    },
+    {
+      "km": 2.8,
+      "elev": 1295
+    },
+    {
+      "km": 3.1,
+      "elev": 1264
+    },
+    {
+      "km": 3.5,
+      "elev": 1248
+    },
+    {
+      "km": 3.9,
+      "elev": 1227
+    },
+    {
+      "km": 4.3,
+      "elev": 1204
+    },
+    {
+      "km": 4.7,
+      "elev": 1183
+    },
+    {
+      "km": 5.1,
+      "elev": 1207
+    },
+    {
+      "km": 5.2,
+      "elev": 1192
+    }
+  ]
+}

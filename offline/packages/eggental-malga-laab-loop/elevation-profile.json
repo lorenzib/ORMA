@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-malga-laab-loop",
+  "distanceKm": 7.3,
+  "ascentM": 267,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1640
+    },
+    {
+      "km": 0.6,
+      "elev": 1681
+    },
+    {
+      "km": 1.1,
+      "elev": 1702
+    },
+    {
+      "km": 1.7,
+      "elev": 1735
+    },
+    {
+      "km": 2.2,
+      "elev": 1766
+    },
+    {
+      "km": 2.8,
+      "elev": 1745
+    },
+    {
+      "km": 3.2,
+      "elev": 1794
+    },
+    {
+      "km": 3.4,
+      "elev": 1792
+    },
+    {
+      "km": 3.8,
+      "elev": 1703
+    },
+    {
+      "km": 4.4,
+      "elev": 1624
+    },
+    {
+      "km": 4.9,
+      "elev": 1548
+    },
+    {
+      "km": 5.4,
+      "elev": 1528
+    },
+    {
+      "km": 5.5,
+      "elev": 1528
+    },
+    {
+      "km": 6,
+      "elev": 1556
+    },
+    {
+      "km": 6.6,
+      "elev": 1602
+    },
+    {
+      "km": 7.1,
+      "elev": 1648
+    },
+    {
+      "km": 7.3,
+      "elev": 1639
+    }
+  ]
+}
