@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-capanna-bruno-bocchetta-d-orimento",
+  "distanceKm": 9,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1153
+    },
+    {
+      "km": 0.7,
+      "elev": 1235
+    },
+    {
+      "km": 1.4,
+      "elev": 1312
+    },
+    {
+      "km": 2.1,
+      "elev": 1318
+    },
+    {
+      "km": 2.7,
+      "elev": 1301
+    },
+    {
+      "km": 3.5,
+      "elev": 1316
+    },
+    {
+      "km": 4.1,
+      "elev": 1275
+    },
+    {
+      "km": 4.7,
+      "elev": 1277
+    },
+    {
+      "km": 5.4,
+      "elev": 1305
+    },
+    {
+      "km": 6,
+      "elev": 1318
+    },
+    {
+      "km": 6.7,
+      "elev": 1299
+    },
+    {
+      "km": 7.2,
+      "elev": 1330
+    },
+    {
+      "km": 7.4,
+      "elev": 1311
+    },
+    {
+      "km": 8.1,
+      "elev": 1253
+    },
+    {
+      "km": 8.7,
+      "elev": 1180
+    },
+    {
+      "km": 9,
+      "elev": 1153
+    }
+  ]
+}

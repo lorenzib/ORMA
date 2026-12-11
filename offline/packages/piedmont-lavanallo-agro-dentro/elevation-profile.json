@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lavanallo-agro-dentro",
+  "distanceKm": 7.2,
+  "ascentM": 713,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1142
+    },
+    {
+      "km": 0.6,
+      "elev": 1245
+    },
+    {
+      "km": 1.1,
+      "elev": 1312
+    },
+    {
+      "km": 1.6,
+      "elev": 1474
+    },
+    {
+      "km": 2.2,
+      "elev": 1637
+    },
+    {
+      "km": 2.7,
+      "elev": 1807
+    },
+    {
+      "km": 2.8,
+      "elev": 1802
+    },
+    {
+      "km": 3.3,
+      "elev": 1803
+    },
+    {
+      "km": 3.8,
+      "elev": 1779
+    },
+    {
+      "km": 4.3,
+      "elev": 1798
+    },
+    {
+      "km": 4.9,
+      "elev": 1707
+    },
+    {
+      "km": 5.4,
+      "elev": 1508
+    },
+    {
+      "km": 6,
+      "elev": 1364
+    },
+    {
+      "km": 6.5,
+      "elev": 1252
+    },
+    {
+      "km": 7.1,
+      "elev": 1177
+    },
+    {
+      "km": 7.2,
+      "elev": 1142
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maisonetta-couloumbata",
+  "distanceKm": 3.2,
+  "ascentM": 299,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 405
+    },
+    {
+      "km": 0.2,
+      "elev": 465
+    },
+    {
+      "km": 0.5,
+      "elev": 516
+    },
+    {
+      "km": 0.7,
+      "elev": 559
+    },
+    {
+      "km": 1,
+      "elev": 594
+    },
+    {
+      "km": 1.3,
+      "elev": 644
+    },
+    {
+      "km": 1.5,
+      "elev": 685
+    },
+    {
+      "km": 1.7,
+      "elev": 692
+    },
+    {
+      "km": 2,
+      "elev": 629
+    },
+    {
+      "km": 2.2,
+      "elev": 594
+    },
+    {
+      "km": 2.4,
+      "elev": 564
+    },
+    {
+      "km": 2.7,
+      "elev": 518
+    },
+    {
+      "km": 2.9,
+      "elev": 476
+    },
+    {
+      "km": 3.2,
+      "elev": 413
+    }
+  ]
+}

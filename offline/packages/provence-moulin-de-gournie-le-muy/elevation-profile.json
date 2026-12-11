@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-moulin-de-gournie-le-muy",
+  "distanceKm": 9,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 35
+    },
+    {
+      "km": 0.4,
+      "elev": 34
+    },
+    {
+      "km": 0.7,
+      "elev": 38
+    },
+    {
+      "km": 1.4,
+      "elev": 49
+    },
+    {
+      "km": 2.1,
+      "elev": 51
+    },
+    {
+      "km": 2.7,
+      "elev": 53
+    },
+    {
+      "km": 3.4,
+      "elev": 96
+    },
+    {
+      "km": 4,
+      "elev": 194
+    },
+    {
+      "km": 4.2,
+      "elev": 256
+    },
+    {
+      "km": 4.7,
+      "elev": 186
+    },
+    {
+      "km": 5.4,
+      "elev": 138
+    },
+    {
+      "km": 6.1,
+      "elev": 109
+    },
+    {
+      "km": 6.7,
+      "elev": 91
+    },
+    {
+      "km": 7.5,
+      "elev": 80
+    },
+    {
+      "km": 8.1,
+      "elev": 67
+    },
+    {
+      "km": 8.8,
+      "elev": 44
+    },
+    {
+      "km": 9,
+      "elev": 35
+    }
+  ]
+}

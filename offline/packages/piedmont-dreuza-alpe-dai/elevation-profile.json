@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-dreuza-alpe-dai",
+  "distanceKm": 4.7,
+  "ascentM": 231,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1021
+    },
+    {
+      "km": 0.4,
+      "elev": 976
+    },
+    {
+      "km": 0.7,
+      "elev": 975
+    },
+    {
+      "km": 1.1,
+      "elev": 944
+    },
+    {
+      "km": 1.4,
+      "elev": 923
+    },
+    {
+      "km": 1.8,
+      "elev": 914
+    },
+    {
+      "km": 2.2,
+      "elev": 862
+    },
+    {
+      "km": 2.3,
+      "elev": 838
+    },
+    {
+      "km": 2.5,
+      "elev": 862
+    },
+    {
+      "km": 2.8,
+      "elev": 896
+    },
+    {
+      "km": 3.2,
+      "elev": 933
+    },
+    {
+      "km": 3.5,
+      "elev": 937
+    },
+    {
+      "km": 3.9,
+      "elev": 969
+    },
+    {
+      "km": 4.2,
+      "elev": 974
+    },
+    {
+      "km": 4.6,
+      "elev": 1002
+    },
+    {
+      "km": 4.7,
+      "elev": 1021
+    }
+  ]
+}

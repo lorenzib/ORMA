@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ferrere-bassa-di-colombart",
+  "distanceKm": 8.5,
+  "ascentM": 562,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1890
+    },
+    {
+      "km": 0.6,
+      "elev": 1948
+    },
+    {
+      "km": 1.3,
+      "elev": 2041
+    },
+    {
+      "km": 1.9,
+      "elev": 2149
+    },
+    {
+      "km": 2.6,
+      "elev": 2247
+    },
+    {
+      "km": 3.2,
+      "elev": 2312
+    },
+    {
+      "km": 3.9,
+      "elev": 2384
+    },
+    {
+      "km": 4.2,
+      "elev": 2452
+    },
+    {
+      "km": 4.5,
+      "elev": 2399
+    },
+    {
+      "km": 5.2,
+      "elev": 2325
+    },
+    {
+      "km": 5.8,
+      "elev": 2257
+    },
+    {
+      "km": 6.5,
+      "elev": 2159
+    },
+    {
+      "km": 7.1,
+      "elev": 2051
+    },
+    {
+      "km": 7.8,
+      "elev": 1955
+    },
+    {
+      "km": 8.4,
+      "elev": 1895
+    },
+    {
+      "km": 8.5,
+      "elev": 1890
+    }
+  ]
+}

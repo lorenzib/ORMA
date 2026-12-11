@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-mugnano-ossino",
+  "distanceKm": 4.5,
+  "ascentM": 675,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 294
+    },
+    {
+      "km": 0.3,
+      "elev": 392
+    },
+    {
+      "km": 0.7,
+      "elev": 508
+    },
+    {
+      "km": 1,
+      "elev": 598
+    },
+    {
+      "km": 1.4,
+      "elev": 673
+    },
+    {
+      "km": 1.7,
+      "elev": 817
+    },
+    {
+      "km": 2.1,
+      "elev": 925
+    },
+    {
+      "km": 2.2,
+      "elev": 971
+    },
+    {
+      "km": 2.4,
+      "elev": 925
+    },
+    {
+      "km": 2.7,
+      "elev": 840
+    },
+    {
+      "km": 3.1,
+      "elev": 719
+    },
+    {
+      "km": 3.4,
+      "elev": 618
+    },
+    {
+      "km": 3.7,
+      "elev": 519
+    },
+    {
+      "km": 4.1,
+      "elev": 395
+    },
+    {
+      "km": 4.4,
+      "elev": 307
+    },
+    {
+      "km": 4.5,
+      "elev": 294
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-casate-cappella-del-vago",
+  "distanceKm": 7.3,
+  "ascentM": 232,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 557
+    },
+    {
+      "km": 0.6,
+      "elev": 588
+    },
+    {
+      "km": 1.1,
+      "elev": 603
+    },
+    {
+      "km": 1.7,
+      "elev": 643
+    },
+    {
+      "km": 2.2,
+      "elev": 669
+    },
+    {
+      "km": 2.8,
+      "elev": 695
+    },
+    {
+      "km": 3.3,
+      "elev": 683
+    },
+    {
+      "km": 3.8,
+      "elev": 684
+    },
+    {
+      "km": 4.4,
+      "elev": 684
+    },
+    {
+      "km": 4.9,
+      "elev": 670
+    },
+    {
+      "km": 5.5,
+      "elev": 660
+    },
+    {
+      "km": 6,
+      "elev": 604
+    },
+    {
+      "km": 6.6,
+      "elev": 585
+    },
+    {
+      "km": 7.2,
+      "elev": 559
+    },
+    {
+      "km": 7.3,
+      "elev": 557
+    }
+  ]
+}

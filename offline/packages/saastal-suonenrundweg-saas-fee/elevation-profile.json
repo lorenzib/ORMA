@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-suonenrundweg-saas-fee",
+  "distanceKm": 6.3,
+  "ascentM": 138,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1805
+    },
+    {
+      "km": 0.5,
+      "elev": 1828
+    },
+    {
+      "km": 1,
+      "elev": 1828
+    },
+    {
+      "km": 1.4,
+      "elev": 1855
+    },
+    {
+      "km": 1.9,
+      "elev": 1882
+    },
+    {
+      "km": 2.4,
+      "elev": 1924
+    },
+    {
+      "km": 2.7,
+      "elev": 1962
+    },
+    {
+      "km": 2.9,
+      "elev": 1916
+    },
+    {
+      "km": 3.4,
+      "elev": 1905
+    },
+    {
+      "km": 3.8,
+      "elev": 1853
+    },
+    {
+      "km": 4.3,
+      "elev": 1867
+    },
+    {
+      "km": 4.7,
+      "elev": 1842
+    },
+    {
+      "km": 5.2,
+      "elev": 1800
+    },
+    {
+      "km": 5.7,
+      "elev": 1786
+    },
+    {
+      "km": 5.9,
+      "elev": 1775
+    },
+    {
+      "km": 6.2,
+      "elev": 1799
+    },
+    {
+      "km": 6.3,
+      "elev": 1805
+    }
+  ]
+}

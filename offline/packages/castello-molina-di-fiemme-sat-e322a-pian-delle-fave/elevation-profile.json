@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
+  "distanceKm": 7.2,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2013
+    },
+    {
+      "km": 0.3,
+      "elev": 1988
+    },
+    {
+      "km": 0.6,
+      "elev": 2017
+    },
+    {
+      "km": 1.1,
+      "elev": 2041
+    },
+    {
+      "km": 1.6,
+      "elev": 2083
+    },
+    {
+      "km": 2.2,
+      "elev": 2130
+    },
+    {
+      "km": 2.7,
+      "elev": 2098
+    },
+    {
+      "km": 3.3,
+      "elev": 2105
+    },
+    {
+      "km": 3.6,
+      "elev": 2150
+    },
+    {
+      "km": 3.7,
+      "elev": 2132
+    },
+    {
+      "km": 4.3,
+      "elev": 2099
+    },
+    {
+      "km": 4.8,
+      "elev": 2119
+    },
+    {
+      "km": 5.4,
+      "elev": 2081
+    },
+    {
+      "km": 5.9,
+      "elev": 2066
+    },
+    {
+      "km": 6.4,
+      "elev": 2038
+    },
+    {
+      "km": 7,
+      "elev": 2010
+    },
+    {
+      "km": 7.2,
+      "elev": 2013
+    }
+  ]
+}

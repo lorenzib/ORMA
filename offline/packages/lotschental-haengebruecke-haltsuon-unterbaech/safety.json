@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lotschental-haengebruecke-haltsuon-unterbaech",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 86,
+    "highestPointM": 1296,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 46.284922,
+    "lng": 7.79913,
+    "label": "The village square of Unterbäch"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board’s line follows the main road between Eischoll and Unterbäch for about 245 m in two stretches: keep your dog on a short lead there.",
+    "The Milibach suspension bridge sways and has a see-through deck: lead your dog across calmly, and carry a nervous small dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Over the Milibach suspension bridge and back along the Haltsuon at Unterbäch": "Sul ponte sospeso del Milibach e ritorno lungo la Haltsuon a Unterbäch",
+    "The village square of Unterbäch": "La piazza del paese di Unterbäch",
+    "The board’s line follows the main road between Eischoll and Unterbäch for about 245 m in two stretches: keep your dog on a short lead there.": "La linea dell’ente segue la strada principale tra Eischoll e Unterbäch per circa 245 m in due tratti: lì tieni il cane al guinzaglio corto.",
+    "The Milibach suspension bridge sways and has a see-through deck: lead your dog across calmly, and carry a nervous small dog.": "Il ponte sospeso del Milibach oscilla e ha un piano che lascia vedere il vuoto: fai attraversare il cane al guinzaglio con calma, e porta in braccio un cane piccolo che ha paura."
+  }
+}

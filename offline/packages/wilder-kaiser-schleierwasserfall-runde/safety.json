@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-schleierwasserfall-runde",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 520,
+    "highestPointM": 1334,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 47.530493,
+    "lng": 12.354499,
+    "label": "The Hüttling trailhead and Aschinger chapel above Going"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2 km to and below the Schleierwasserfall is a narrow mountain path (graded T2) that needs a sure step: wear proper shoes and keep your dog close.",
+    "Climbers use the crag at the falls: keep your dog away from the foot of the rock walls, where stones can fall.",
+    "Cattle graze the meadows round the Graspoint-Niederalm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Schleierwasserfall round from Hüttling above Going": "Il giro della cascata Schleierwasserfall da Hüttling sopra Going",
+    "The Hüttling trailhead and Aschinger chapel above Going": "Il punto di partenza Hüttling e la cappella Aschinger sopra Going",
+    "About 2 km to and below the Schleierwasserfall is a narrow mountain path (graded T2) that needs a sure step: wear proper shoes and keep your dog close.": "Circa 2 km verso la cascata e sotto di essa sono uno stretto sentiero di montagna (T2) che richiede passo sicuro: porta scarpe adatte e tieni il cane vicino.",
+    "Climbers use the crag at the falls: keep your dog away from the foot of the rock walls, where stones can fall.": "Gli arrampicatori usano la parete della cascata: tieni il cane lontano dalla base delle pareti, dove possono cadere sassi.",
+    "Cattle graze the meadows round the Graspoint-Niederalm in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano sui prati attorno alla Graspoint-Niederalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}
