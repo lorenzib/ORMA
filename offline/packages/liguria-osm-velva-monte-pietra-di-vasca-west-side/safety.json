@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-velva-monte-pietra-di-vasca-west-side",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.87,
+    "ascentM": 258,
+    "highestPointM": 529,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.275019,
+    "lng": 9.550004,
+    "label": "Velva, where path 419 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km of path 419 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Velva to Monte Pietra di Vasca (west side)": "Da Velva al Monte Pietra di Vasca (west side)",
+    "Velva, where path 419 starts": "Velva, dove parte il sentiero 419",
+    "About 1.5 km of path 419 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,5 km del sentiero 419 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

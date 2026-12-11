@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-molino-del-piano-vallecchia",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.38,
+    "ascentM": 519,
+    "highestPointM": 403,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.090742,
+    "lng": 10.016055,
+    "label": "Molino del Piano, where path 302 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Molino del Piano to Vallecchia": "Da Molino del Piano a Vallecchia",
+    "Molino del Piano, where path 302 starts": "Molino del Piano, dove parte il sentiero 302",
+    "About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-arenzano-sentiero-inglesi-loop",
+  "distanceKm": 4.7,
+  "ascentM": 283,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 47
+    },
+    {
+      "km": 0.4,
+      "elev": 71
+    },
+    {
+      "km": 0.7,
+      "elev": 117
+    },
+    {
+      "km": 1.1,
+      "elev": 167
+    },
+    {
+      "km": 1.4,
+      "elev": 216
+    },
+    {
+      "km": 1.8,
+      "elev": 279
+    },
+    {
+      "km": 1.9,
+      "elev": 283
+    },
+    {
+      "km": 2.1,
+      "elev": 245
+    },
+    {
+      "km": 2.5,
+      "elev": 210
+    },
+    {
+      "km": 2.8,
+      "elev": 170
+    },
+    {
+      "km": 3.2,
+      "elev": 172
+    },
+    {
+      "km": 3.5,
+      "elev": 130
+    },
+    {
+      "km": 3.9,
+      "elev": 125
+    },
+    {
+      "km": 4.3,
+      "elev": 109
+    },
+    {
+      "km": 4.6,
+      "elev": 79
+    },
+    {
+      "km": 4.7,
+      "elev": 71
+    }
+  ]
+}

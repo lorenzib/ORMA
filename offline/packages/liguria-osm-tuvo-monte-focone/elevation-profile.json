@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-tuvo-monte-focone",
+  "distanceKm": 6.7,
+  "ascentM": 467,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 145
+    },
+    {
+      "km": 0.5,
+      "elev": 164
+    },
+    {
+      "km": 1,
+      "elev": 224
+    },
+    {
+      "km": 1.5,
+      "elev": 292
+    },
+    {
+      "km": 2.1,
+      "elev": 325
+    },
+    {
+      "km": 2.6,
+      "elev": 428
+    },
+    {
+      "km": 3.1,
+      "elev": 420
+    },
+    {
+      "km": 3.6,
+      "elev": 401
+    },
+    {
+      "km": 3.9,
+      "elev": 469
+    },
+    {
+      "km": 4,
+      "elev": 462
+    },
+    {
+      "km": 4.5,
+      "elev": 344
+    },
+    {
+      "km": 5,
+      "elev": 301
+    },
+    {
+      "km": 5.6,
+      "elev": 242
+    },
+    {
+      "km": 6.1,
+      "elev": 183
+    },
+    {
+      "km": 6.6,
+      "elev": 138
+    },
+    {
+      "km": 6.7,
+      "elev": 145
+    }
+  ]
+}

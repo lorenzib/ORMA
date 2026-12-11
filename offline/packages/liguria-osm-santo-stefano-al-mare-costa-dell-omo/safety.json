@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-al-mare-costa-dell-omo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.77,
+    "ascentM": 495,
+    "highestPointM": 389,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.838962,
+    "lng": 7.891149,
+    "label": "Santo Stefano al Mare, where path 215C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santo Stefano al Mare to Costa dell’Omo": "Da Santo Stefano al Mare alla Costa dell’Omo",
+    "Santo Stefano al Mare, where path 215C starts": "Santo Stefano al Mare, dove parte il sentiero 215C",
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto."
+  }
+}

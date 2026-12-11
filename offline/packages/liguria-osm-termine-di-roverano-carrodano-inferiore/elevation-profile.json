@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-termine-di-roverano-carrodano-inferiore",
+  "distanceKm": 4,
+  "ascentM": 186,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 214
+    },
+    {
+      "km": 0.3,
+      "elev": 175
+    },
+    {
+      "km": 0.6,
+      "elev": 165
+    },
+    {
+      "km": 0.9,
+      "elev": 164
+    },
+    {
+      "km": 1.2,
+      "elev": 197
+    },
+    {
+      "km": 1.5,
+      "elev": 225
+    },
+    {
+      "km": 1.8,
+      "elev": 271
+    },
+    {
+      "km": 2,
+      "elev": 297
+    },
+    {
+      "km": 2.1,
+      "elev": 283
+    },
+    {
+      "km": 2.4,
+      "elev": 240
+    },
+    {
+      "km": 2.7,
+      "elev": 194
+    },
+    {
+      "km": 3,
+      "elev": 171
+    },
+    {
+      "km": 3.2,
+      "elev": 161
+    },
+    {
+      "km": 3.3,
+      "elev": 163
+    },
+    {
+      "km": 3.6,
+      "elev": 175
+    },
+    {
+      "km": 3.9,
+      "elev": 204
+    },
+    {
+      "km": 4,
+      "elev": 214
+    }
+  ]
+}

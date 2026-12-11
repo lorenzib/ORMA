@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-lorenzo-della-costa-sella-gaixella",
+  "distanceKm": 3.4,
+  "ascentM": 209,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 193
+    },
+    {
+      "km": 0.3,
+      "elev": 229
+    },
+    {
+      "km": 0.5,
+      "elev": 266
+    },
+    {
+      "km": 0.8,
+      "elev": 261
+    },
+    {
+      "km": 1,
+      "elev": 305
+    },
+    {
+      "km": 1.3,
+      "elev": 315
+    },
+    {
+      "km": 1.6,
+      "elev": 373
+    },
+    {
+      "km": 1.7,
+      "elev": 405
+    },
+    {
+      "km": 1.8,
+      "elev": 387
+    },
+    {
+      "km": 2.1,
+      "elev": 328
+    },
+    {
+      "km": 2.3,
+      "elev": 317
+    },
+    {
+      "km": 2.6,
+      "elev": 269
+    },
+    {
+      "km": 2.8,
+      "elev": 270
+    },
+    {
+      "km": 3.1,
+      "elev": 248
+    },
+    {
+      "km": 3.4,
+      "elev": 201
+    }
+  ]
+}

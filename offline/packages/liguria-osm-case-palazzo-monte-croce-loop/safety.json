@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-case-palazzo-monte-croce-loop",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.06,
+    "ascentM": 503,
+    "highestPointM": 583,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.141164,
+    "lng": 9.811631,
+    "label": "Case Palazzo, where path 241 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Croce loop from Case Palazzo": "Anello del Monte Croce da Case Palazzo",
+    "Case Palazzo, where path 241 starts": "Case Palazzo, dove parte il sentiero 241",
+    "About 0.9 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,9 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

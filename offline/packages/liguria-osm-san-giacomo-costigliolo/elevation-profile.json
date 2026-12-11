@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-giacomo-costigliolo",
+  "distanceKm": 2.8,
+  "ascentM": 152,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 366
+    },
+    {
+      "km": 0.2,
+      "elev": 398
+    },
+    {
+      "km": 0.4,
+      "elev": 422
+    },
+    {
+      "km": 0.6,
+      "elev": 455
+    },
+    {
+      "km": 0.8,
+      "elev": 473
+    },
+    {
+      "km": 1.1,
+      "elev": 509
+    },
+    {
+      "km": 1.3,
+      "elev": 522
+    },
+    {
+      "km": 1.5,
+      "elev": 522
+    },
+    {
+      "km": 1.7,
+      "elev": 512
+    },
+    {
+      "km": 1.9,
+      "elev": 481
+    },
+    {
+      "km": 2.1,
+      "elev": 458
+    },
+    {
+      "km": 2.3,
+      "elev": 426
+    },
+    {
+      "km": 2.5,
+      "elev": 401
+    },
+    {
+      "km": 2.7,
+      "elev": 367
+    },
+    {
+      "km": 2.8,
+      "elev": 366
+    }
+  ]
+}

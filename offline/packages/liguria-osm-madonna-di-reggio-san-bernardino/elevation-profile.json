@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-madonna-di-reggio-san-bernardino",
+  "distanceKm": 9.6,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 325
+    },
+    {
+      "km": 0.7,
+      "elev": 397
+    },
+    {
+      "km": 1.5,
+      "elev": 415
+    },
+    {
+      "km": 2.2,
+      "elev": 358
+    },
+    {
+      "km": 2.9,
+      "elev": 304
+    },
+    {
+      "km": 3.1,
+      "elev": 294
+    },
+    {
+      "km": 3.7,
+      "elev": 321
+    },
+    {
+      "km": 4.4,
+      "elev": 305
+    },
+    {
+      "km": 5,
+      "elev": 350
+    },
+    {
+      "km": 5.7,
+      "elev": 341
+    },
+    {
+      "km": 6.5,
+      "elev": 314
+    },
+    {
+      "km": 7.2,
+      "elev": 317
+    },
+    {
+      "km": 7.9,
+      "elev": 399
+    },
+    {
+      "km": 8,
+      "elev": 421
+    },
+    {
+      "km": 8.6,
+      "elev": 405
+    },
+    {
+      "km": 9.4,
+      "elev": 337
+    },
+    {
+      "km": 9.6,
+      "elev": 325
+    }
+  ]
+}

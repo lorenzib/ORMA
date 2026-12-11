@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-montemarcello-monte-marana-loop",
+  "distanceKm": 1.6,
+  "ascentM": 80,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 259
+    },
+    {
+      "km": 0.1,
+      "elev": 246
+    },
+    {
+      "km": 0.2,
+      "elev": 223
+    },
+    {
+      "km": 0.4,
+      "elev": 202
+    },
+    {
+      "km": 0.5,
+      "elev": 180
+    },
+    {
+      "km": 0.6,
+      "elev": 180
+    },
+    {
+      "km": 0.7,
+      "elev": 182
+    },
+    {
+      "km": 0.8,
+      "elev": 193
+    },
+    {
+      "km": 1,
+      "elev": 221
+    },
+    {
+      "km": 1.1,
+      "elev": 235
+    },
+    {
+      "km": 1.2,
+      "elev": 240
+    },
+    {
+      "km": 1.3,
+      "elev": 248
+    },
+    {
+      "km": 1.4,
+      "elev": 246
+    },
+    {
+      "km": 1.6,
+      "elev": 255
+    }
+  ]
+}

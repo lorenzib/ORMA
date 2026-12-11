@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-biscaccia-passo-del-turchino",
+  "distanceKm": 9,
+  "ascentM": 404,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 199
+    },
+    {
+      "km": 0.7,
+      "elev": 247
+    },
+    {
+      "km": 1.4,
+      "elev": 351
+    },
+    {
+      "km": 2.1,
+      "elev": 403
+    },
+    {
+      "km": 2.8,
+      "elev": 496
+    },
+    {
+      "km": 3.4,
+      "elev": 553
+    },
+    {
+      "km": 4.1,
+      "elev": 557
+    },
+    {
+      "km": 4.5,
+      "elev": 578
+    },
+    {
+      "km": 4.7,
+      "elev": 569
+    },
+    {
+      "km": 5.4,
+      "elev": 554
+    },
+    {
+      "km": 6.1,
+      "elev": 507
+    },
+    {
+      "km": 6.7,
+      "elev": 448
+    },
+    {
+      "km": 7.4,
+      "elev": 384
+    },
+    {
+      "km": 8.1,
+      "elev": 291
+    },
+    {
+      "km": 8.8,
+      "elev": 208
+    },
+    {
+      "km": 9,
+      "elev": 199
+    }
+  ]
+}

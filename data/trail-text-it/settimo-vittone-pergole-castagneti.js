@@ -19,7 +19,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Vineyards and stone mule tracks to Cesnola and up to Costanza": "Vigneti e mulattiere in pietra fino a Cesnola e su fino a Costanza",
   "Back through Cesnola to Torre Daniele": "Ritorno per Cesnola fino a Torre Daniele",
   "A loop on old mule tracks through the terraced vineyards and chestnut woods of Settimo Vittone, past small chapels to the hamlets of Sengie, Cesnola and Costanza.": "Un anello su antiche mulattiere tra i vigneti terrazzati e i castagneti di Settimo Vittone, oltre piccole cappelle, fino alle frazioni di Sengie, Cesnola e Costanza.",
-  "Stone steps": "Scale in pietra",
+  "Stone steps": "Scalinate in pietra",
   "A steep lane and a short T2 path on stone steps: watch footing.": "Un viottolo ripido e un breve sentiero T2 su gradini di pietra: attenzione all’appoggio.",
   "On a lead": "Al guinzaglio",
   "Short lead": "Guinzaglio corto",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-valdipino-ponzo",
+  "distanceKm": 3.9,
+  "ascentM": 175,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 191
+    },
+    {
+      "km": 0.3,
+      "elev": 230
+    },
+    {
+      "km": 0.6,
+      "elev": 240
+    },
+    {
+      "km": 0.9,
+      "elev": 248
+    },
+    {
+      "km": 1.2,
+      "elev": 270
+    },
+    {
+      "km": 1.5,
+      "elev": 286
+    },
+    {
+      "km": 1.8,
+      "elev": 282
+    },
+    {
+      "km": 1.9,
+      "elev": 299
+    },
+    {
+      "km": 2.1,
+      "elev": 286
+    },
+    {
+      "km": 2.3,
+      "elev": 288
+    },
+    {
+      "km": 2.6,
+      "elev": 270
+    },
+    {
+      "km": 2.9,
+      "elev": 247
+    },
+    {
+      "km": 3.2,
+      "elev": 246
+    },
+    {
+      "km": 3.5,
+      "elev": 231
+    },
+    {
+      "km": 3.8,
+      "elev": 194
+    },
+    {
+      "km": 3.9,
+      "elev": 191
+    }
+  ]
+}

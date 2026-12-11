@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-ponterosso-torre",
+  "distanceKm": 4,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 240
+    },
+    {
+      "km": 0.3,
+      "elev": 269
+    },
+    {
+      "km": 0.6,
+      "elev": 305
+    },
+    {
+      "km": 0.9,
+      "elev": 301
+    },
+    {
+      "km": 1.2,
+      "elev": 319
+    },
+    {
+      "km": 1.5,
+      "elev": 366
+    },
+    {
+      "km": 1.8,
+      "elev": 428
+    },
+    {
+      "km": 2,
+      "elev": 429
+    },
+    {
+      "km": 2.1,
+      "elev": 428
+    },
+    {
+      "km": 2.4,
+      "elev": 384
+    },
+    {
+      "km": 2.7,
+      "elev": 327
+    },
+    {
+      "km": 3,
+      "elev": 290
+    },
+    {
+      "km": 3.3,
+      "elev": 312
+    },
+    {
+      "km": 3.6,
+      "elev": 269
+    },
+    {
+      "km": 3.9,
+      "elev": 239
+    },
+    {
+      "km": 4,
+      "elev": 240
+    }
+  ]
+}
