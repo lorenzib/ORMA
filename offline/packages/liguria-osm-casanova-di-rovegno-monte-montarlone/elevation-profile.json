@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-casanova-di-rovegno-monte-montarlone",
+  "distanceKm": 11.6,
+  "ascentM": 599,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 866
+    },
+    {
+      "km": 0.9,
+      "elev": 912
+    },
+    {
+      "km": 1.8,
+      "elev": 982
+    },
+    {
+      "km": 2.7,
+      "elev": 1151
+    },
+    {
+      "km": 3.5,
+      "elev": 1229
+    },
+    {
+      "km": 4.4,
+      "elev": 1292
+    },
+    {
+      "km": 5.3,
+      "elev": 1411
+    },
+    {
+      "km": 5.8,
+      "elev": 1469
+    },
+    {
+      "km": 6,
+      "elev": 1456
+    },
+    {
+      "km": 6.9,
+      "elev": 1316
+    },
+    {
+      "km": 7.8,
+      "elev": 1246
+    },
+    {
+      "km": 8.7,
+      "elev": 1187
+    },
+    {
+      "km": 9.6,
+      "elev": 1045
+    },
+    {
+      "km": 10.5,
+      "elev": 936
+    },
+    {
+      "km": 11.4,
+      "elev": 858
+    },
+    {
+      "km": 11.6,
+      "elev": 866
+    }
+  ]
+}

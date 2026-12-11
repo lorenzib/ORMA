@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-carlo-di-cese-monte-penello",
+  "distanceKm": 9.2,
+  "ascentM": 787,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 290
+    },
+    {
+      "km": 0.7,
+      "elev": 332
+    },
+    {
+      "km": 1.4,
+      "elev": 410
+    },
+    {
+      "km": 2.1,
+      "elev": 520
+    },
+    {
+      "km": 2.8,
+      "elev": 656
+    },
+    {
+      "km": 3.5,
+      "elev": 787
+    },
+    {
+      "km": 4.2,
+      "elev": 958
+    },
+    {
+      "km": 4.6,
+      "elev": 980
+    },
+    {
+      "km": 4.8,
+      "elev": 955
+    },
+    {
+      "km": 5.5,
+      "elev": 865
+    },
+    {
+      "km": 6.2,
+      "elev": 736
+    },
+    {
+      "km": 6.9,
+      "elev": 562
+    },
+    {
+      "km": 7.6,
+      "elev": 465
+    },
+    {
+      "km": 8.3,
+      "elev": 352
+    },
+    {
+      "km": 9,
+      "elev": 272
+    },
+    {
+      "km": 9.2,
+      "elev": 290
+    }
+  ]
+}

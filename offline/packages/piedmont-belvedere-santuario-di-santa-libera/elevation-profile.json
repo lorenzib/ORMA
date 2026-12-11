@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-belvedere-santuario-di-santa-libera",
+  "distanceKm": 3.6,
+  "ascentM": 351,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 740
+    },
+    {
+      "km": 0.3,
+      "elev": 685
+    },
+    {
+      "km": 0.5,
+      "elev": 687
+    },
+    {
+      "km": 0.8,
+      "elev": 706
+    },
+    {
+      "km": 1.1,
+      "elev": 814
+    },
+    {
+      "km": 1.4,
+      "elev": 872
+    },
+    {
+      "km": 1.6,
+      "elev": 901
+    },
+    {
+      "km": 1.8,
+      "elev": 941
+    },
+    {
+      "km": 1.9,
+      "elev": 915
+    },
+    {
+      "km": 2.2,
+      "elev": 869
+    },
+    {
+      "km": 2.5,
+      "elev": 820
+    },
+    {
+      "km": 2.7,
+      "elev": 721
+    },
+    {
+      "km": 3,
+      "elev": 699
+    },
+    {
+      "km": 3.2,
+      "elev": 677
+    },
+    {
+      "km": 3.3,
+      "elev": 681
+    },
+    {
+      "km": 3.6,
+      "elev": 724
+    }
+  ]
+}

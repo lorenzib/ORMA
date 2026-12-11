@@ -1,0 +1,17 @@
+// terragnolo-sat-e148-passo-lucco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 148 from Malga Borcola in the Val Posina – Novegno, up through the woods, past Malga Gulva, to Passo Lucco, and back the same way": "il sentiero SAT 148 dalla Malga Borcola in Val Posina – Novegno, su nel bosco, oltre la Malga Gulva, fino al Passo Lucco, e ritorno per la stessa via",
+  "SAT path 148 from Malga Borcola through the woods, past Malga Gulva, to Passo Lucco at about 1,401 m: 4.9 km there and back with 490 m of climb, about 3 h 15.": "Il sentiero SAT 148 dalla Malga Borcola nel bosco, oltre la Malga Gulva, fino al Passo Lucco a circa 1.401 m: 4,9 km andata e ritorno con 490 m di dislivello, circa 3 h 15.",
+  "Start at Malga Borcola: 2.5 km and about 347 m of climbing to Passo Lucco, then the same way back, about 3 h 15 in all, measured by ORMA.": "Parti dalla Malga Borcola: 2,5 km e circa 347 m di salita fino al Passo Lucco, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurate da ORMA.",
+  "About 4.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 4,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "Cows may graze around Malga Borcola and Malga Gulva in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Borcola e alla Malga Gulva: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path": "Sentiero nel bosco",
+  "Malga Borcola, where SAT path 148 begins": "La Malga Borcola, dove inizia il sentiero SAT 148",
+  "Route map of Passo Lucco from Malga Borcola: its line and its climb, drawn by ORMA": "Mappa del percorso Passo Lucco da Malga Borcola: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Malga Borcola (about 1,189 m), where SAT path 148 begins by the road; park with care where parking is allowed.": "Parti dalla Malga Borcola (circa 1.189 m), dove il sentiero SAT 148 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for SAT path 148 towards Passo Lucco. On the way the path passes Malga Gulva after about 1.3 km. It reaches Passo Lucco (about 1,401 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 148 in direzione del Passo Lucco. Lungo il percorso il sentiero passa per la Malga Gulva dopo circa 1,3 km. Arriva al Passo Lucco (circa 1.401 m) dopo 2,5 km. Torna per la stessa via.",
+  "SAT 148 signs from Malga Borcola; past Malga Gulva; on to Passo Lucco; back the same way.": "Segnavia SAT 148 dalla Malga Borcola; oltre la Malga Gulva; fino al Passo Lucco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

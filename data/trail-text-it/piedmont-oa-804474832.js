@@ -1,0 +1,16 @@
+// piedmont-oa-804474832 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a short loop above Rorà on the heights where Giosuè Gianavello, the “Lion of Rorà”, and his outlawed Waldensian companions hid in the 1650s": "un breve anello sopra Rorà sulle alture dove negli anni 1650 si nascondevano Giosuè Gianavello, il “Leone di Rorà”, e i suoi compagni valdesi messi al bando",
+  "A short woodland loop above Rorà, in the Val Pellice, over the heights where the Waldensian leader Giosuè Gianavello and his outlawed companions hid in the 1650s. The board lists 3.5 km and 174 m up.": "Un breve anello nel bosco sopra Rorà, in Val Pellice, sulle alture dove negli anni 1650 si nascondevano il condottiero valdese Giosuè Gianavello e i suoi compagni banditi. La scheda indica 3,5 km e 174 m di salita.",
+  "Start in Rorà and walk the loop clockwise: 3.5 km and 174 m up, about 1½ hours, as the board lists. The Waldensian museum and temple are in the village.": "Parti da Rorà e percorri l’anello in senso orario: 3,5 km e 174 m di salita, circa un’ora e mezza, come indica la scheda. In paese ci sono il museo e il tempio valdese.",
+  "About 1.1 km of mountain path (T2): watch your dog’s footing on roots and stones": "Circa 1,1 km di sentiero di montagna (T2): attenzione all’appoggio del cane su radici e sassi",
+  "The first and last metres are on the village lane: keep your dog close": "I primi e gli ultimi metri sono sulla strada del paese: tieni il cane vicino",
+  "Woodland path": "Sentiero nel bosco",
+  "The village centre of Rorà, the published start": "Il centro di Rorà, la partenza ufficiale",
+  "Route map of The Bandì loop above Rorà: its line and its climb, drawn by ORMA": "Mappa del percorso L’anello dei Bandì sopra Rorà: il tracciato e la salita, disegnati da ORMA",
+  "Almost all in the wood.": "Quasi tutto nel bosco.",
+  "Start in the centre of Rorà, above Luserna San Giovanni in the Val Pellice, where there are free car parks.": "Parti dal centro di Rorà, sopra Luserna San Giovanni in Val Pellice, dove ci sono parcheggi gratuiti.",
+  "From the village take the signed Anello dei Bandì and walk it clockwise, as the board recommends. The loop climbs through the wood onto the Bandì heights above Gianavella, the house of Giosuè Gianavello, and Tribulèt, where he and his companions had their hiding places, and comes back down to the village by the same short stretch you left it.": "Dal paese prendi l’Anello dei Bandì segnalato e percorrilo in senso orario, come consiglia la scheda. L’anello sale nel bosco sulle alture dei Bandì sopra la Gianavella, la casa di Giosuè Gianavello, e il Tribulèt, dove lui e i suoi avevano i nascondigli, e rientra in paese per lo stesso breve tratto da cui sei partito.",
+  "Rorà centre; signs for the Anello dei Bandì, clockwise; up through the wood to the Bandì heights above Gianavella and Tribulèt; round and back down to Rorà.": "Centro di Rorà; indicazioni Anello dei Bandì, in senso orario; salita nel bosco alle alture dei Bandì sopra la Gianavella e il Tribulèt; giro e discesa a Rorà.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

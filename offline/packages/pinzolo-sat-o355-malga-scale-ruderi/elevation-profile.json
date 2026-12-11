@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-sat-o355-malga-scale-ruderi",
+  "distanceKm": 9.9,
+  "ascentM": 453,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1548
+    },
+    {
+      "km": 0.8,
+      "elev": 1518
+    },
+    {
+      "km": 1.5,
+      "elev": 1522
+    },
+    {
+      "km": 2.3,
+      "elev": 1480
+    },
+    {
+      "km": 2.4,
+      "elev": 1459
+    },
+    {
+      "km": 3,
+      "elev": 1572
+    },
+    {
+      "km": 3.8,
+      "elev": 1643
+    },
+    {
+      "km": 4.5,
+      "elev": 1569
+    },
+    {
+      "km": 5.1,
+      "elev": 1560
+    },
+    {
+      "km": 5.9,
+      "elev": 1616
+    },
+    {
+      "km": 6.4,
+      "elev": 1668
+    },
+    {
+      "km": 6.6,
+      "elev": 1628
+    },
+    {
+      "km": 7.4,
+      "elev": 1464
+    },
+    {
+      "km": 8.2,
+      "elev": 1513
+    },
+    {
+      "km": 8.9,
+      "elev": 1530
+    },
+    {
+      "km": 9.6,
+      "elev": 1535
+    },
+    {
+      "km": 9.9,
+      "elev": 1548
+    }
+  ]
+}

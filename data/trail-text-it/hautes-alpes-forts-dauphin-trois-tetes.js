@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the car park on the N94 opposite La Vachette: 7.6 km there and back with 191 m of climb, 4 h as the tourist office lists. The forest track stays shady even in summer; take a picnic for the Fort des Trois Têtes.": "Parti dal parcheggio sulla N94 di fronte a La Vachette: 7,6 km andata e ritorno con 191 m di dislivello, 4 h come indica l’ufficio turistico. La pista forestale resta ombreggiata anche d’estate; porta un picnic per il Fort des Trois Têtes.",
   "The track passes the army shooting range by the Fort des Trois Têtes: stay on the track and keep your dog close": "La pista passa accanto al poligono di tiro militare vicino al Fort des Trois Têtes: resta sulla pista e tieni il cane vicino",
   "The track is shared with mountain bikes, and the car park at the start is beside the busy N94: keep your dog close there": "La pista è condivisa con le mountain bike, e il parcheggio alla partenza è accanto alla trafficata N94: lì tieni il cane vicino",
-  "Wide forest track": "Ampia pista forestale",
+  "Wide forest track": "Ampia strada forestale",
   "The car park beside the N94 opposite the hamlet of La Vachette (Val-des-Prés), the published start": "Il parcheggio lungo la N94 di fronte alla frazione di La Vachette (Val-des-Prés), la partenza ufficiale",
   "A long stone fortress wall with young pines growing in front and on top, below a range of rocky mountains under a blue sky": "Un lungo muro di fortezza in pietra con giovani pini davanti e sulla sommità, sotto una catena di montagne rocciose e un cielo azzurro",
   "Mostly in pine and larch forest; the forts at the far end are open.": "Quasi tutto nel bosco di pini e larici; i forti in fondo sono aperti.",

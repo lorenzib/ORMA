@@ -691,10 +691,49 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    // Then 1103 and 1101 with 60 walks on waymarked OSM/CAI paths in the
+    // Then 1044 and 1042 with one summer walk from Sölden (the Mooserstegle
+    // irrigation channel in the Windachtal).
+    // Then 1059 and 1057 with fifteen photo-held Piedmont walks (Turin
+    // valleys, Pinerolese, Val Susa, Canavese) published with their route
+    // map (owner, 10 Dec).
+    // Then 1068 and 1066 with nine walks round Ellmau, Going, Scheffau and
+    // Söll below the Wilder Kaiser (one winter walk; seven with the map
+    // picture until a photo comes).
+    // Then 1100 and 1098 with 32 walks from the SAT path register in
+    // Trentino (Vallagarina, Pasubio, Garda Trentino, Ledro, Giudicarie,
+    // Vigolana), drawn from the OSM waymarked line with figures measured by
+    // ORMA (OSM east lane).
+    // Then 1139 and 1137 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
+    // at the foot of the Karwendel (all with the map picture until a photo
+    // comes).
+    // Then 1190 and 1188 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1216 and 1214 with more walks in Provence & Côte d’Azur: the
+    // Luberon and Alpilles regional parks and the Département du Var’s
+    // walks in the Var hills.
+    // Then 1222 and 1220 with the first walks in the Monti Sibillini
+    // National Park, six of the park’s own Sentieri Natura loops: Garulla,
+    // Montefortino, Nocelleto, Bolognola, San Liberato and Tribbio.
+    // Then 1236 and 1234 with fourteen walks round Saas-Fee, Saas-Grund,
+    // Saas-Almagell and Saas-Balen (all with the map picture until a photo
+    // comes).
+    // Then 1242 and 1240 with six walks round Blatten bei Naters and Mund
+    // above Brig (all with the map picture until a photo comes).
+    // Then 1302 and 1300 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 8).
+    // Then 1308 and 1306 with 6 photo-held Veneto walks built with their
+    // route map (holds-veneto-1): four UM.PASUBIO paths in the Vicenza
+    // prealps and two walks above Feltre.
+    // Then 1311 and 1309 with three walks round Visp, Unterbäch and Bürchen
+    // above the Rhône (all with the map picture until a photo comes).
+    // Then 1371 and 1369 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 9).
-    expect(catalogue).toHaveLength(1103);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1101);
+    expect(catalogue).toHaveLength(1371);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1369);
   });
 
   test('requires the artwork the public trail page needs',()=>{

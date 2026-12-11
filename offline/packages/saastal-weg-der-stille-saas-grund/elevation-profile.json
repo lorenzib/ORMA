@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-weg-der-stille-saas-grund",
+  "distanceKm": 3.8,
+  "ascentM": 117,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1556
+    },
+    {
+      "km": 0.3,
+      "elev": 1579
+    },
+    {
+      "km": 0.6,
+      "elev": 1621
+    },
+    {
+      "km": 0.7,
+      "elev": 1632
+    },
+    {
+      "km": 0.9,
+      "elev": 1596
+    },
+    {
+      "km": 1.2,
+      "elev": 1622
+    },
+    {
+      "km": 1.5,
+      "elev": 1578
+    },
+    {
+      "km": 1.7,
+      "elev": 1556
+    },
+    {
+      "km": 1.9,
+      "elev": 1541
+    },
+    {
+      "km": 2,
+      "elev": 1556
+    },
+    {
+      "km": 2.3,
+      "elev": 1578
+    },
+    {
+      "km": 2.7,
+      "elev": 1594
+    },
+    {
+      "km": 2.9,
+      "elev": 1631
+    },
+    {
+      "km": 3.2,
+      "elev": 1621
+    },
+    {
+      "km": 3.5,
+      "elev": 1579
+    },
+    {
+      "km": 3.7,
+      "elev": 1565
+    },
+    {
+      "km": 3.8,
+      "elev": 1556
+    }
+  ]
+}

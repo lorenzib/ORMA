@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-schluchtrundweg-saas-fee",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 134,
+    "highestPointM": 1807,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 46.10889,
+    "lng": 7.929152,
+    "label": "The bus terminal of Saas-Fee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Panoramabrücke is a long suspension bridge high over the gorge: some dogs dislike its movement, so keep yours on a short lead and close.",
+    "The stone path down to the gorge is steep in places (graded T2 by the board): keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The gorge round below Saas-Fee": "Il giro della gola sotto Saas-Fee",
+    "The bus terminal of Saas-Fee": "Il terminal degli autobus di Saas-Fee",
+    "The Panoramabrücke is a long suspension bridge high over the gorge: some dogs dislike its movement, so keep yours on a short lead and close.": "Il Panoramabrücke è un lungo ponte sospeso alto sopra la gola: ad alcuni cani non piace il suo movimento, quindi tieni il tuo al guinzaglio corto e vicino.",
+    "The stone path down to the gorge is steep in places (graded T2 by the board): keep your dog close.": "Il sentiero lastricato verso la gola è ripido in alcuni tratti (T2 secondo l’ente turistico): tieni il cane vicino."
+  }
+}

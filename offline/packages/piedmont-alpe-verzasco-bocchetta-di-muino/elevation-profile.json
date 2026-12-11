@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-verzasco-bocchetta-di-muino",
+  "distanceKm": 6.4,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1245
+    },
+    {
+      "km": 0.5,
+      "elev": 1363
+    },
+    {
+      "km": 1,
+      "elev": 1419
+    },
+    {
+      "km": 1.5,
+      "elev": 1463
+    },
+    {
+      "km": 2,
+      "elev": 1526
+    },
+    {
+      "km": 2.4,
+      "elev": 1695
+    },
+    {
+      "km": 2.9,
+      "elev": 1880
+    },
+    {
+      "km": 3.2,
+      "elev": 1941
+    },
+    {
+      "km": 3.3,
+      "elev": 1922
+    },
+    {
+      "km": 3.8,
+      "elev": 1769
+    },
+    {
+      "km": 4.3,
+      "elev": 1569
+    },
+    {
+      "km": 4.8,
+      "elev": 1482
+    },
+    {
+      "km": 5.3,
+      "elev": 1432
+    },
+    {
+      "km": 5.8,
+      "elev": 1374
+    },
+    {
+      "km": 6.3,
+      "elev": 1292
+    },
+    {
+      "km": 6.4,
+      "elev": 1245
+    }
+  ]
+}
