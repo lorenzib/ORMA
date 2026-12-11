@@ -1,0 +1,15 @@
+// piedmont-bunica-san-vito in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 325B from Bunica up through the woods past Pianetto, Cadrò, Case Costa and Chiesa della Madonna della Visitazione to San Vito, and back the same way": "il sentiero CAI 325B da Bunica nel bosco passando per Pianetto, Cadrò, Case Costa e Chiesa della Madonna della Visitazione fino a San Vito, e ritorno per la stessa via",
+  "CAI path 325B from Bunica up through the woods past Pianetto, Cadrò, Case Costa and Chiesa della Madonna della Visitazione to San Vito, and back the same way: 3.7 km there and back with 526 m of climb, about 3 h 15.": "Il sentiero CAI 325B da Bunica nel bosco passando per Pianetto, Cadrò, Case Costa e Chiesa della Madonna della Visitazione fino a San Vito, e ritorno per la stessa via: 3,7 km andata e ritorno con 526 m di dislivello, circa 3 h 15.",
+  "Start at Bunica: 1.9 km and about 526 m up to San Vito, then the same way back, about 3 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Bunica: 1,9 km e circa 526 m di salita fino a San Vito, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Bunica, Chialamberto, where CAI path 325B starts": "Bunica, Chialamberto, dove parte il sentiero CAI 325B",
+  "Route map of San Vito from Bunica: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bunica a San Vito: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Bunica (Chialamberto), at about 900 m; there is a car park. The red and white signs for CAI path 325B start here.": "Parti da Bunica (Chialamberto), a circa 900 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 325B.",
+  "Follow the signs for CAI path 325B past Pianetto, Cadrò, Case Costa and Chiesa della Madonna della Visitazione to San Vito. Come back the same way.": "Segui i segnavia del sentiero CAI 325B passando per Pianetto, Cadrò, Case Costa e Chiesa della Madonna della Visitazione fino a San Vito. Torna per la stessa via.",
+  "CAI path 325B signs at Bunica; Pianetto; Cadrò; Case Costa; Chiesa della Madonna della Visitazione; San Vito; back the same way.": "Segnavia del sentiero CAI 325B a Bunica; Pianetto; Cadrò; Case Costa; Chiesa della Madonna della Visitazione; San Vito; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

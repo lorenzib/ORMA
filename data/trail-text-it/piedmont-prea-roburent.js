@@ -1,0 +1,15 @@
+// piedmont-prea-roburent in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path G24 from Prea up through woods and clearings past Chiesa della Santissima Trinità, S. Grato, Piani di Marta and Costa Mascarone to Roburent, and back the same way": "il sentiero G24 da Prea tra boschi e radure passando per Chiesa della Santissima Trinità, S. Grato, Piani di Marta e Costa Mascarone fino a Roburent, e ritorno per la stessa via",
+  "Waymarked path G24 from Prea up through woods and clearings past Chiesa della Santissima Trinità, S. Grato, Piani di Marta and Costa Mascarone to Roburent, and back the same way: 14.5 km there and back with 773 m of climb, about 5 h 55.": "Il sentiero G24 da Prea tra boschi e radure passando per Chiesa della Santissima Trinità, S. Grato, Piani di Marta e Costa Mascarone fino a Roburent, e ritorno per la stessa via: 14,5 km andata e ritorno con 773 m di dislivello, circa 5 h 55.",
+  "Start at Prea: 7.3 km and about 714 m up to Roburent, then the same way back, about 5 h 55 in all, measured by ORMA. Part shaded, part open.": "Parti da Prea: 7,3 km e circa 714 m di salita fino a Roburent, poi ritorno per la stessa via, circa 5 h 55 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Prea, Roccaforte Mondovì, where waymarked path G24 starts": "Prea, Roccaforte Mondovì, dove parte il sentiero G24",
+  "Route map of Roburent from Prea: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prea a Roburent: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Prea (Roccaforte Mondovì), at about 839 m. The red and white signs for waymarked path G24 start here.": "Parti da Prea (Roccaforte Mondovì), a circa 839 m. Qui partono i segnavia bianco-rossi del sentiero G24.",
+  "Follow the signs for waymarked path G24 past Chiesa della Santissima Trinità, S. Grato, Piani di Marta and Costa Mascarone to Roburent. Come back the same way.": "Segui i segnavia del sentiero G24 passando per Chiesa della Santissima Trinità, S. Grato, Piani di Marta e Costa Mascarone fino a Roburent. Torna per la stessa via.",
+  "Waymarked path G24 signs at Prea; Chiesa della Santissima Trinità; S. Grato; Piani di Marta; Costa Mascarone; Roburent; back the same way.": "Segnavia del sentiero G24 a Prea; Chiesa della Santissima Trinità; S. Grato; Piani di Marta; Costa Mascarone; Roburent; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

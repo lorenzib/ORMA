@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ollasca-di-mezzo-colle-ollasca",
+  "distanceKm": 3.2,
+  "ascentM": 335,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1000
+    },
+    {
+      "km": 0.3,
+      "elev": 1031
+    },
+    {
+      "km": 0.5,
+      "elev": 1094
+    },
+    {
+      "km": 0.7,
+      "elev": 1157
+    },
+    {
+      "km": 1,
+      "elev": 1209
+    },
+    {
+      "km": 1.2,
+      "elev": 1260
+    },
+    {
+      "km": 1.5,
+      "elev": 1333
+    },
+    {
+      "km": 1.6,
+      "elev": 1338
+    },
+    {
+      "km": 1.7,
+      "elev": 1333
+    },
+    {
+      "km": 2,
+      "elev": 1260
+    },
+    {
+      "km": 2.2,
+      "elev": 1213
+    },
+    {
+      "km": 2.4,
+      "elev": 1156
+    },
+    {
+      "km": 2.7,
+      "elev": 1101
+    },
+    {
+      "km": 2.9,
+      "elev": 1031
+    },
+    {
+      "km": 3.2,
+      "elev": 1003
+    }
+  ]
+}

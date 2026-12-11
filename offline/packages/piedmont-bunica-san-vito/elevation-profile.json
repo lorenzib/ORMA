@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bunica-san-vito",
+  "distanceKm": 3.7,
+  "ascentM": 526,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 899
+    },
+    {
+      "km": 0.3,
+      "elev": 980
+    },
+    {
+      "km": 0.6,
+      "elev": 1081
+    },
+    {
+      "km": 0.9,
+      "elev": 1145
+    },
+    {
+      "km": 1.1,
+      "elev": 1229
+    },
+    {
+      "km": 1.4,
+      "elev": 1288
+    },
+    {
+      "km": 1.7,
+      "elev": 1399
+    },
+    {
+      "km": 1.9,
+      "elev": 1433
+    },
+    {
+      "km": 2.2,
+      "elev": 1327
+    },
+    {
+      "km": 2.5,
+      "elev": 1252
+    },
+    {
+      "km": 2.8,
+      "elev": 1163
+    },
+    {
+      "km": 3.1,
+      "elev": 1103
+    },
+    {
+      "km": 3.4,
+      "elev": 1013
+    },
+    {
+      "km": 3.7,
+      "elev": 938
+    }
+  ]
+}

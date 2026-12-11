@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-didero-santa-brigida",
+  "distanceKm": 5.4,
+  "ascentM": 301,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 453
+    },
+    {
+      "km": 0.1,
+      "elev": 452
+    },
+    {
+      "km": 0.4,
+      "elev": 506
+    },
+    {
+      "km": 0.8,
+      "elev": 581
+    },
+    {
+      "km": 1.2,
+      "elev": 632
+    },
+    {
+      "km": 1.6,
+      "elev": 698
+    },
+    {
+      "km": 2,
+      "elev": 688
+    },
+    {
+      "km": 2.3,
+      "elev": 714
+    },
+    {
+      "km": 2.4,
+      "elev": 691
+    },
+    {
+      "km": 2.8,
+      "elev": 677
+    },
+    {
+      "km": 3.2,
+      "elev": 694
+    },
+    {
+      "km": 3.6,
+      "elev": 691
+    },
+    {
+      "km": 4,
+      "elev": 672
+    },
+    {
+      "km": 4.4,
+      "elev": 605
+    },
+    {
+      "km": 4.8,
+      "elev": 532
+    },
+    {
+      "km": 5.2,
+      "elev": 460
+    },
+    {
+      "km": 5.4,
+      "elev": 453
+    }
+  ]
+}

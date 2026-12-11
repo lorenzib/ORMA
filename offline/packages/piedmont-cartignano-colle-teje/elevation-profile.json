@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cartignano-colle-teje",
+  "distanceKm": 10.6,
+  "ascentM": 644,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 693
+    },
+    {
+      "km": 0.8,
+      "elev": 792
+    },
+    {
+      "km": 1.6,
+      "elev": 836
+    },
+    {
+      "km": 2.4,
+      "elev": 807
+    },
+    {
+      "km": 3.2,
+      "elev": 954
+    },
+    {
+      "km": 4.1,
+      "elev": 1059
+    },
+    {
+      "km": 4.8,
+      "elev": 1149
+    },
+    {
+      "km": 5.5,
+      "elev": 1151
+    },
+    {
+      "km": 5.6,
+      "elev": 1162
+    },
+    {
+      "km": 6.3,
+      "elev": 1043
+    },
+    {
+      "km": 7.1,
+      "elev": 987
+    },
+    {
+      "km": 7.9,
+      "elev": 861
+    },
+    {
+      "km": 8.7,
+      "elev": 813
+    },
+    {
+      "km": 9.5,
+      "elev": 831
+    },
+    {
+      "km": 10.3,
+      "elev": 702
+    },
+    {
+      "km": 10.6,
+      "elev": 693
+    }
+  ]
+}

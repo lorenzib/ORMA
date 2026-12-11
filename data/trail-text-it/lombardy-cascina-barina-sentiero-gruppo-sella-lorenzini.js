@@ -1,0 +1,15 @@
+// lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 11, a waymarked loop from Cascina Barina across open slopes and pastures past Chiesa di San Giovanni, Col de Serf, Guccione and Pratolungo, back to the start": "il sentiero 11, un anello segnato dalla Cascina Barina su pendii aperti e pascoli passando per Chiesa di San Giovanni, Col de Serf, Guccione e Pratolungo, fino al punto di partenza",
+  "Waymarked path 11, a waymarked loop from Cascina Barina across open slopes and pastures past Chiesa di San Giovanni, Col de Serf, Guccione and Pratolungo, back to the start: 4.8 km round with 356 m of climb, about 2 h 30.": "Il sentiero 11, un anello segnato dalla Cascina Barina su pendii aperti e pascoli passando per Chiesa di San Giovanni, Col de Serf, Guccione e Pratolungo, fino al punto di partenza: 4,8 km ad anello con 356 m di dislivello, circa 2 h 30.",
+  "Start at Cascina Barina: 4.8 km round with about 356 m of climb, about 2 h 30, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Cascina Barina: 4,8 km ad anello con circa 356 m di dislivello, circa 2 h 30, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Cascina Barina, Angolo Terme, where waymarked path 11 starts": "Cascina Barina, Angolo Terme, dove parte il sentiero 11",
+  "Route map of Sentiero Gruppo Sella Lorenzini: its line and its climb, drawn by ORMA": "Mappa del percorso Sentiero Gruppo Sella Lorenzini: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Cascina Barina (Angolo Terme), at about 1,148 m. The red and white signs for waymarked path 11 start here.": "Parti dalla Cascina Barina (Angolo Terme), a circa 1.148 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
+  "Follow the signs for waymarked path 11 across open slopes and pastures, past Chiesa di San Giovanni, Col de Serf, Guccione and Pratolungo, and round back to Cascina Barina.": "Segui i segnavia del sentiero 11 su pendii aperti e pascoli, passando per Chiesa di San Giovanni, Col de Serf, Guccione e Pratolungo, e torna alla Cascina Barina.",
+  "Waymarked path 11 signs at Cascina Barina; Chiesa di San Giovanni; Col de Serf; Guccione; Pratolungo; back to Cascina Barina.": "Segnavia del sentiero 11 alla Cascina Barina; Chiesa di San Giovanni; Col de Serf; Guccione; Pratolungo; ritorno alla Cascina Barina.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
