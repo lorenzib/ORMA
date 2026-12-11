@@ -8153,6 +8153,30 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "majella-a3-bolognano-musellaro": {
+      "url": "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "A3 da Bolognano a Musellaro",
+      "quote": "A3 - da Bolognano a Musellaro · Località di inizio: Bolognano · Località di arrivo: Musellaro di Bolognano · Difficoltà escursionistica: E · Dislivello in salita: m. 90 circa · Lunghezza: km. 2,600 circa · Tempo di percorrenza: 0 h. 40’ circa",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "url": "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "C2 da Macchia Metola a località Maielletta",
+      "quote": "C2 - da Macchia Metola a località Maielletta · Località di inizio: Macchia Metola (Roccamorice) · Località di arrivo: Hotel Panorama (Majelletta) · Difficoltà escursionistica: E · Dislivello in salita: m. 760 circa · Lunghezza: km. 6,200 circa · Tempo di percorrenza: 2h.30’ circa · Punto acqua: Fonte “Tettone”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "url": "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm",
+      "publisher": "Parco Nazionale della Majella (Ente Parco)",
+      "name": "O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio",
+      "quote": "O2 - da Rifugio Il Majo (Cansano) a Bosco di S. Antonio · Località di inizio: Rifugio il Majo (Cansano) · Località di arrivo: Bosco di S. Antonio · Difficoltà escursionistica: E · Dislivello in salita: 240 m. circa · Lunghezza: km. 3,300 circa · Tempo di percorrenza: 1 h. 00’ circa · Punti acqua: fontanile c/o rifugio il Majo - Masseria Colabrese",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

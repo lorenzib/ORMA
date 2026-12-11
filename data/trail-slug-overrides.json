@@ -4628,6 +4628,21 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "majella-a3-bolognano-musellaro": {
+      "name": "From Bolognano to Musellaro on Majella park path A3",
+      "slug": "bolognano-musellaro-sentiero-a3",
+      "gloss": "park path A3 of the Majella National Park, a short old mule track from the village of Bolognano past the aqueduct and old stone houses, through patches of mixed woods and along a grassy track among olive groves and vineyards to the hamlet of Musellaro, and back the same way"
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "name": "From Macchia Metola up Majella park path C2 past the stone huts to the Majelletta",
+      "slug": "roccamorice-macchia-metola-sentiero-c2-majelletta",
+      "gloss": "park path C2 of the Majella National Park, from the end of the road at Macchia Metola above Roccamorice up an old pastoral track past dry-stone shepherds’ huts and great clearance cairns, through fern slopes and beech woods to the Colle Remacinelle and over the high meadows to the Hotel Panorama on the Majelletta, and back the same way"
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "name": "From the Rifugio Il Majo through the beech woods to the Bosco di Sant’Antonio on Majella park path O2",
+      "slug": "cansano-rifugio-il-majo-sentiero-o2-bosco-di-sant-antonio",
+      "gloss": "park path O2 of the Majella National Park, a wide forest track from the Rifugio Il Majo above Cansano along a stream through a great beech wood, then across a long meadow past the Masseria Colabrese to the Valico di Sant’Antonio by the Bosco di Sant’Antonio, and back the same way"
     }
   }
 }

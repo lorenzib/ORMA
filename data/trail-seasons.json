@@ -6600,6 +6600,42 @@
         "highPoint": 397
       }
     },
+    "majella-a3-bolognano-musellaro": {
+      "highPoint": 408,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 408
+      }
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "highPoint": 1597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1597
+      }
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "highPoint": 1353,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1353
+      }
+    },
     "malcesine-faigo-san-michele": {
       "highPoint": 583,
       "recommended": {
