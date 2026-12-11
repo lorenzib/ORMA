@@ -1327,6 +1327,7 @@ window.ORMA_PHRASES_IT = {
   "Lower Engadin – Val Müstair": "Bassa Engadina – Val Monastero",
   "Lake Como": "Lago di Como",
   "Lake Como – Grigne": "Lago di Como – Grigne",
+  "Hall-Wattens – Absam and the Halltal": "Hall-Wattens – Absam e l’Halltal",
   "Lake Iseo": "Lago d’Iseo",
   "Bergamo hills": "Colli di Bergamo",
   "Genova hills – Val Bisagno": "Colline di Genova – Val Bisagno",
