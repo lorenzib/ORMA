@@ -691,8 +691,10 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1046 and 1044 with three walks round Visp, Unterbäch and Bürchen
+    // above the Rhône (all with the map picture until a photo comes).
+    expect(catalogue).toHaveLength(1046);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1044);
   });
 
   test('requires the artwork the public trail page needs',()=>{

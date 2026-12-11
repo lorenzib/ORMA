@@ -4628,6 +4628,21 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "lotschental-planetenweg-visp-stalden": {
+      "name": "The planet path along the Vispa from Visp to Stalden",
+      "slug": "planetenweg-visp-stalden",
+      "gloss": "a there-and-back walk from Visp up the Vispa through vineyards and pine woods to Stalden, past the planets of a model solar system built to a scale of one to a billion"
+    },
+    "lotschental-haengebruecke-haltsuon-unterbaech": {
+      "name": "Over the Milibach suspension bridge and back along the Haltsuon at Unterbäch",
+      "slug": "haengebruecke-haltsuon-unterbaech",
+      "gloss": "a short loop from the village of Unterbäch over the Milibach suspension bridge and back along the Haltsuon, an old irrigation channel running through forest and meadows"
+    },
+    "lotschental-alte-suon-buerchen-brandalp": {
+      "name": "Along the Alte Suon from Bürchen to the Brandalp",
+      "slug": "alte-suon-buerchen-brandalp",
+      "gloss": "a there-and-back walk from Bürchen on an almost level path through larch forest beside the Alte Suon, an old irrigation channel, to the Brandalp above Unterbäch"
     }
   }
 }

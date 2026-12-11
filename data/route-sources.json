@@ -8153,6 +8153,30 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lotschental-planetenweg-visp-stalden": {
+      "url": "https://www.outdooractive.com/de/r/23067292",
+      "publisher": "Lötschental Marketing AG (the Lötschental and Visp region tourist board, on Outdooractive; pages by the Tourismusregion Um Visp)",
+      "name": "Planetenweg Visp",
+      "quote": "Leicht · Strecke 7,4 km · Dauer 2:10 h · Aufstieg 193 hm · Abstieg 1 hm · Höchster Punkt 804 m · Tiefster Punkt 649 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:00:00.000Z"
+    },
+    "lotschental-haengebruecke-haltsuon-unterbaech": {
+      "url": "https://www.outdooractive.com/de/r/23027194",
+      "publisher": "Lötschental Marketing AG (the Lötschental and Visp region tourist board, on Outdooractive; pages by the Tourismusregion Um Visp)",
+      "name": "Rundwanderung Hängebrücke-Haltsuon",
+      "quote": "Leicht · Strecke 3,6 km · Dauer 1:00 h · Aufstieg 86 hm · Abstieg 86 hm · Höchster Punkt 1.245 m · Tiefster Punkt 1.159 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:00:00.000Z"
+    },
+    "lotschental-alte-suon-buerchen-brandalp": {
+      "url": "https://www.outdooractive.com/de/r/23062268",
+      "publisher": "Lötschental Marketing AG (the Lötschental and Visp region tourist board, on Outdooractive; pages by the Tourismusregion Um Visp)",
+      "name": "Suonenwanderung Bürchen – Brandalp",
+      "quote": "Leicht · Strecke 4 km · Dauer 1:15 h · Aufstieg 127 hm · Abstieg 133 hm · Höchster Punkt 1.723 m · Tiefster Punkt 1.590 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:00:00.000Z"
     }
   }
 }

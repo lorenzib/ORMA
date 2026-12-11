@@ -2096,6 +2096,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lotschental-alte-suon-buerchen-brandalp": {
+      "hours": 1,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lotschental-haengebruecke-haltsuon-unterbaech": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lotschental-planetenweg-visp-stalden": {
+      "hours": 3.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,

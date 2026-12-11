@@ -6958,6 +6958,51 @@
       }
     },
     {
+      "id": "lotschental-alte-suon-buerchen-brandalp",
+      "approvedReviewId": "orma-route-map-lotschental-alte-suon-buerchen-brandalp",
+      "approvedAt": "2026-12-11T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lotschental-alte-suon-buerchen-brandalp-route-map.jpg",
+        "heroImage": "images/trails/lotschental-alte-suon-buerchen-brandalp-route-map.jpg",
+        "imageAlt": "Route map of Along the Alte Suon from Bürchen to the Brandalp: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lotschental-haengebruecke-haltsuon-unterbaech",
+      "approvedReviewId": "orma-route-map-lotschental-haengebruecke-haltsuon-unterbaech",
+      "approvedAt": "2026-12-11T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lotschental-haengebruecke-haltsuon-unterbaech-route-map.jpg",
+        "heroImage": "images/trails/lotschental-haengebruecke-haltsuon-unterbaech-route-map.jpg",
+        "imageAlt": "Route map of Over the Milibach suspension bridge and back along the Haltsuon at Unterbäch: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lotschental-planetenweg-visp-stalden",
+      "approvedReviewId": "orma-route-map-lotschental-planetenweg-visp-stalden",
+      "approvedAt": "2026-12-11T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lotschental-planetenweg-visp-stalden-route-map.jpg",
+        "heroImage": "images/trails/lotschental-planetenweg-visp-stalden-route-map.jpg",
+        "imageAlt": "Route map of The planet path along the Vispa from Visp to Stalden: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "luesen-panoramaweg",
       "approvedReviewId": "mapillary-luesen-panoramaweg-on-route",
       "approvedAt": "2026-11-18T23:00:00.000Z",

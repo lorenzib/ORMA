@@ -110990,6 +110990,208 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'lotschental-planetenweg-visp-stalden': {
+      // Hand audit: 11 December 2026, verified on arrival (Lötschental Marketing AG on Outdooractive, queue row 54, screened 11 December 2026; Valais dog law art. 30 and the Zeneggen and Bürchen commune rules).
+      // Lötschental Marketing AG on Outdooractive: “Planetenweg Visp”, drawn there and back on 95 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, Leicht: 7.4 km, 193 m up and 1 m down, 2:10 h; the page gives the train or bus from Stalden-Saas for the way back, so it is built there and back on the same path (14.8 km, 194 m up and down, 4:15 h by DIN 33466). Drawn 7.41 km on 49 OSM ways, clean line, guide on the line 100%. A themed path with a 1:1 billion model of the solar system, along the Vispa through vineyards and pine woods: a nature walk once out of Visp (the first 600 m cross the old town of Visp). Communes: Visp, Visperterminen, Zeneggen (lead in forest 1 April to 31 July, along roads and busy paths), Stalden. Roads: 135 m of the Talstrasse (secondary, km 1.78 to 1.92) one way, 270 m there and back, under the 300 m limit; the cantonal road is crossed at the Stundhüs (crossing). Lanes 25%, pedestrian old-town streets 3%. OSM: no T2. geo.admin: no federal reserve, rest zone or inventory object. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Visp – Neubrück – Stalden (Vispertal)",
+      distance: 14.8,
+      elevation: 194,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Lötschental Marketing AG publishes this path one way on Outdooractive (7.4 km, 193 m up and 1 m down, 2 h 10) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 14.8 km with 194 m up and 194 m down. The time, about 4 h 15, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Visp, a few minutes from the station (trains to Visp; paid parking at the station).",
+        "sequence": "From the centre of Visp follow the Planetenweg signs out of town to the Sun, behind the cemetery, where the old valley path begins. The path follows the Vispa upstream, now through vineyards and now through shady pine woods, past the planets of the model solar system: by the Staldbach restaurant, along a short stretch of the valley road, across the cantonal road at the Stundhüs, over the old bridge at Neubrück and on to Stalden. From Stalden come back the same way to Visp.",
+        "switches": "From Visp to the Sun behind the cemetery; up the Vispa past Staldbach and the Stundhüs; over the old bridge at Neubrück to Stalden; back the same way.",
+        "sources": [
+          {
+            "label": "Lötschental Marketing AG, Planetenweg Visp",
+            "url": "https://www.outdooractive.com/de/r/23067292",
+            "authority": "Lötschental Marketing AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Planetenweg beside the Vispa between Visp and Stalden, or one of its planet models): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.4 km from The centre of Visp, as Lötschental Marketing AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 95 OSM ways along the published line out and back, 14.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Visp along the Planetenweg up the Vispa by Staldbach, the Stundhüs and Neubrück to Stalden and back the same way, as Lötschental Marketing AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.4 km, 193 m up and 1 m down, 2 h 10 (Lötschental Marketing AG on Outdooractive). There and back on the same path: 14.8 km with 194 m up and 194 m down, between 649 m in Visp and 804 m in Stalden; about 4 h 15 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Lötschental Marketing AG, “Planetenweg Visp”",
+          "Gemeinde Zeneggen, Weisung über das Hundewesen (Gemeinderat 30 March 2026, in force 1 April 2026), sections 4.1 to 4.4: lead in the settlement area, along roads and busy paths, near livestock, and in forest and at the forest edge from 1 April to 31 July; https://www.zeneggen.ch/fileadmin/user_upload/docs_gemeinde/reglemente-tarife/2026_03_30_Weisung_Hundewesen.pdf",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Commune regulations read on 11 December 2026 with no lead rule: Visp Polizeireglement 2009 art. 16 (visp.ch), Stalden Polizeireglement 2012 art. 7 (stalden.ch), Unterbäch Polizeireglement 1997 art. 9 (gemeinde.unterbaech.ch); Eischoll publishes no police regulation (gemeinde.eischoll.ch/reglemente); Visperterminen’s site did not answer and no regulation was found",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026: no federal hunting reserve, wildlife rest zone, moor, floodplain, dry meadow, forest reserve, BLN or Emerald site on these lines",
+          "OpenStreetMap ways along the board’s line (95 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 16,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 135 m runs along the Talstrasse valley road near Staldbach, walked both ways: keep your dog on a short lead there","At the Stundhüs the path crosses the busy cantonal road, as the board warns: lead on and cross with care","The Vispa is a fast glacial river: keep your dog out of the water","The valley floor is hot in summer: walk early and carry water for your dog"],
+      terrainType: "Valley paths, tracks and quiet lanes",
+      shadeDescription: "Mostly open: some shade in the pine woods along the Vispa.",
+      terrainDescription: "A long, almost flat valley walk on the old path beside the Vispa, on paths and tracks through vineyards and pine woods, with town streets in Visp and short stretches of quiet lane.",
+      waterDescription: "Drinking fountains in Visp, by the path near Staldbach and in Stalden; the Staldbach restaurant is about 1.5 km from Visp. Bring water and a bowl.",
+      dogNotes: "Valais law asks for a lead in Visp and Stalden, at bus stops, beside busy roads and near livestock. Through Zeneggen, in the pine woods by the Vispa, keep your dog on a lead from 1 April to 31 July, and on the path all year when it is busy.",
+      tips: "Start in Visp: 14.8 km there and back with 194 m of climb, about 4 h 15. Walk it one way and take the train or bus back from Stalden if you prefer a short day.",
+      sourceLinks: [
+        { label: "Lötschental Marketing AG, Planetenweg Visp", url: "https://www.outdooractive.com/de/r/23067292" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.292272, lng: 7.881194, label: "The centre of Visp" },
+      desc: "A gentle valley path from Visp up the Vispa to Stalden past the planets of a model solar system, through vineyards and pine woods, and back. 14.8 km, about 4 h 15."
+    },
+    'lotschental-haengebruecke-haltsuon-unterbaech': {
+      // Hand audit: 11 December 2026, verified on arrival (Lötschental Marketing AG on Outdooractive, queue row 54, screened 11 December 2026; Valais dog law art. 30 and the Zeneggen and Bürchen commune rules).
+      // Lötschental Marketing AG on Outdooractive: “Rundwanderung Hängebrücke-Haltsuon”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 3.6 km, 86 m up and down, 1:00 h, Leicht. Drawn 3.54 km on 30 OSM ways, clean loop, guide on the line 100%. Across Unterbäch past works of the sculpture path to the Milibach suspension bridge, then back along the Haltsuon irrigation channel through forest and meadows: a nature walk. Communes: Unterbäch, Eischoll (no commune lead rule; Valais art. 30). Roads: the board’s own short stretch on the main road at the west end, 146 m of the Kantonsstrasse (km 0.35 to 0.50) and 97 m of the Hauptstrasse (km 1.59 to 1.68), 243 m in all, under the 300 m limit. Lanes 25%. OSM: no T2. geo.admin: no federal reserve, rest zone or inventory object. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Unterbäch – Milibach – Eischoll",
+      distance: 3.6,
+      elevation: 86,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the village square of Unterbäch, beside the top station of the Raron–Unterbäch cable car (car park below the station; cable car from Raron station, or by road from Visp or Turtmann).",
+        "sequence": "From Unterbäch walk across the village past works of the sculpture path to the Milibach suspension bridge and cross it towards Eischoll. At the westernmost point follow the road for a short way back towards Unterbäch, then turn uphill onto the Haltsuon path and follow the babbling irrigation channel through forest and meadows back to Unterbäch.",
+        "switches": "From Unterbäch across the village to the Milibach suspension bridge; a short stretch of road back towards Unterbäch; along the Haltsuon channel back to the village.",
+        "sources": [
+          {
+            "label": "Lötschental Marketing AG, Rundwanderung Hängebrücke-Haltsuon",
+            "url": "https://www.outdooractive.com/de/r/23027194",
+            "authority": "Lötschental Marketing AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Milibach suspension bridge or the Haltsuon channel path at Unterbäch): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from The village square of Unterbäch, as Lötschental Marketing AG on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Unterbäch across the village to the Milibach suspension bridge, then back along the Haltsuon channel to the start, as Lötschental Marketing AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.6 km, 86 m up and down, 1:00 h (Lötschental Marketing AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Lötschental Marketing AG, “Rundwanderung Hängebrücke-Haltsuon”",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Commune regulations read on 11 December 2026 with no lead rule: Visp Polizeireglement 2009 art. 16 (visp.ch), Stalden Polizeireglement 2012 art. 7 (stalden.ch), Unterbäch Polizeireglement 1997 art. 9 (gemeinde.unterbaech.ch); Eischoll publishes no police regulation (gemeinde.eischoll.ch/reglemente); Visperterminen’s site did not answer and no regulation was found",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026: no federal hunting reserve, wildlife rest zone, moor, floodplain, dry meadow, forest reserve, BLN or Emerald site on these lines",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board’s line follows the main road between Eischoll and Unterbäch for about 245 m in two stretches: keep your dog on a short lead there","The Milibach suspension bridge sways and has a see-through deck: lead your dog across calmly, and carry a nervous small dog"],
+      terrainType: "Paths, channel path and village lanes",
+      shadeDescription: "Mostly open, with forest along part of the Haltsuon.",
+      terrainDescription: "An easy, almost level loop on the sunny terrace above the Rhône: village lanes, a suspension bridge over the Milibach gorge, a short stretch of road, and a narrow path beside an irrigation channel.",
+      waterDescription: "Fountains and restaurants in Unterbäch; the Haltsuon channel runs beside the path on the way back. Bring a bowl.",
+      dogNotes: "Valais law asks for a lead in the village of Unterbäch, at the cable car and bus stops, beside the main road and near livestock.",
+      tips: "Start in Unterbäch: a 3.6 km loop with 86 m of climb, about 1 h.",
+      sourceLinks: [
+        { label: "Lötschental Marketing AG, Rundwanderung Hängebrücke-Haltsuon", url: "https://www.outdooractive.com/de/r/23027194" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.284922, lng: 7.79913, label: "The village square of Unterbäch" },
+      desc: "A short loop from Unterbäch over a suspension bridge and back along a babbling irrigation channel through forest and meadows. 3.6 km, about 1 h."
+    },
+    'lotschental-alte-suon-buerchen-brandalp': {
+      // Hand audit: 11 December 2026, verified on arrival (Lötschental Marketing AG on Outdooractive, queue row 54, screened 11 December 2026; Valais dog law art. 30 and the Zeneggen and Bürchen commune rules).
+      // Lötschental Marketing AG on Outdooractive: “Suonenwanderung Bürchen – Brandalp”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, Leicht: 4 km, 127 m up and 133 m down, 1:15 h; the author’s tip gives the Brandalp chair lift down to Unterbäch, so it is built there and back on the same path (8 km, 260 m up and down, 2:45 h by DIN 33466). Drawn 3.91 km on 11 OSM ways, clean line, guide on the line 99%. Through larch forest beside the Alte Suon irrigation channel past the Ronalpe and the Waldstafel: a nature walk. Communes: Bürchen, Unterbäch (no commune lead rule; Bürchen leads and muzzles listed dangerous dogs only; Valais art. 30). Roads: none; lanes 4% (Brandalpstrasse at the end). OSM: no T2. geo.admin: no federal reserve, rest zone or inventory object. Board months May to November. Map picture.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Bürchen – Ronalpe – Brandalp (Unterbäch)",
+      distance: 8,
+      elevation: 260,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Lötschental Marketing AG publishes this path one way on Outdooractive (4 km, 127 m up and 133 m down, 1 h 15) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 8 km with 260 m up and 260 m down. The time, about 2 h 45, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bus stop in Bürchen-Gärlich (PostBus from Visp; car park by the stop).",
+        "sequence": "From Bürchen-Gärlich walk south and then west on an almost level path through the larch forest beside the Alte Suon, an irrigation channel still used to water the meadows. Pass the Ronalpe, the Waldstafel and the Gärwerwald, then turn north to the Brandalp above Unterbäch, by the Alpenrösli restaurant. Come back the same way to Bürchen.",
+        "switches": "From Bürchen-Gärlich along the Alte Suon through the larch forest; past the Ronalpe and the Waldstafel; north to the Brandalp; back the same way.",
+        "sources": [
+          {
+            "label": "Lötschental Marketing AG, Suonenwanderung Bürchen – Brandalp",
+            "url": "https://www.outdooractive.com/de/r/23062268",
+            "authority": "Lötschental Marketing AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Alte Suon path in the larch forest between Bürchen and the Brandalp): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The Bürchen-Gärlich bus stop, as Lötschental Marketing AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.8 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Bürchen-Gärlich bus stop along the Alte Suon past the Ronalpe and the Waldstafel to the Brandalp and back the same way, as Lötschental Marketing AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 127 m up and 133 m down, 1 h 15 (Lötschental Marketing AG on Outdooractive). There and back on the same path: 8 km with 260 m up and 260 m down, between 1,590 m and 1,723 m; about 2 h 45 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Lötschental Marketing AG, “Suonenwanderung Bürchen – Brandalp”",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "Gemeinde Bürchen, Polizeireglement (Urversammlung 9 December 2015, approved 20 April 2016), art. 18 para. 5: dogs on the Valais list of dangerous dogs on a lead and muzzled outside private ground; no general lead rule; https://gemeinde.buerchen.ch/wp-content/uploads/2021/07/Polizeireglement.pdf",
+          "Commune regulations read on 11 December 2026 with no lead rule: Visp Polizeireglement 2009 art. 16 (visp.ch), Stalden Polizeireglement 2012 art. 7 (stalden.ch), Unterbäch Polizeireglement 1997 art. 9 (gemeinde.unterbaech.ch); Eischoll publishes no police regulation (gemeinde.eischoll.ch/reglemente); Visperterminen’s site did not answer and no regulation was found",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026: no federal hunting reserve, wildlife rest zone, moor, floodplain, dry meadow, forest reserve, BLN or Emerald site on these lines",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle may graze round the Ronalpe and the Waldstafel in summer: Valais law asks for a lead near livestock","The Alte Suon is a working irrigation channel: keep your dog from digging at its banks"],
+      terrainType: "Forest path beside a water channel",
+      shadeDescription: "Almost all shaded by larch forest.",
+      terrainDescription: "A gentle path at about 1,600 to 1,700 m through larch forest beside a water channel, with short stretches of forest track; the larches turn gold in autumn.",
+      waterDescription: "The Alte Suon runs beside the path; the Alpenrösli restaurant is at the Brandalp. Bring water and a bowl.",
+      dogNotes: "Valais law asks for a lead at the bus stop, at the Brandalp lift station and near livestock on the alps.",
+      tips: "Start in Bürchen: 8 km there and back with 260 m of climb, about 2 h 45. Most beautiful in October, when the larches turn gold.",
+      sourceLinks: [
+        { label: "Lötschental Marketing AG, Suonenwanderung Bürchen – Brandalp", url: "https://www.outdooractive.com/de/r/23062268" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.269188, lng: 7.826323, label: "The Bürchen-Gärlich bus stop" },
+      desc: "An easy, shady path from Bürchen through larch forest beside an old irrigation channel to the Brandalp, and back; golden in autumn. 8 km, about 2 h 45."
     }
   };
 
