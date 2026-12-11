@@ -6480,6 +6480,165 @@
         "highPoint": 213
       }
     },
+    "lombardy-osm-albino-forcella-di-pradalunga": {
+      "highPoint": 847,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 847
+      }
+    },
+    "lombardy-osm-bratta-colderone": {
+      "highPoint": 1009,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1009
+      }
+    },
+    "lombardy-osm-bratta-colle-cargadura": {
+      "highPoint": 1009,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1009
+      }
+    },
+    "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
+      "highPoint": 1059,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1059
+      }
+    },
+    "lombardy-osm-costa-di-serina-passo-barbata": {
+      "highPoint": 1307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1307
+      }
+    },
+    "lombardy-osm-dossena-costa-villa-val-parina": {
+      "highPoint": 1191,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1191
+      }
+    },
+    "lombardy-osm-forcella-di-olino-monte-resegone": {
+      "highPoint": 1820,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1820
+      }
+    },
+    "lombardy-osm-gromolo-monte-soresano": {
+      "highPoint": 951,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 951
+      }
+    },
+    "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
+      }
+    },
+    "lombardy-osm-prati-alti-fienile-piazzolo": {
+      "highPoint": 790,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 790
+      }
+    },
+    "lombardy-osm-san-gregorio-colle-del-giogo": {
+      "highPoint": 801,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 801
+      }
+    },
+    "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
+      "highPoint": 1582,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1582
+      }
+    },
+    "lombardy-osm-zogno-casel": {
+      "highPoint": 938,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 938
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {

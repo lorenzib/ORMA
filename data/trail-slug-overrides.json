@@ -4628,6 +4628,71 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
+      "name": "Scala della Forcella to Rifugio Monte Vaccaro",
+      "slug": "scala-della-forcella-to-rifugio-monte-vaccaro",
+      "gloss": "path 240B from Scala della Forcella across through the woods and open slopes of the Bergamo pre-Alps to Rifugio Monte Vaccaro, and back the same way"
+    },
+    "lombardy-osm-costa-di-serina-passo-barbata": {
+      "name": "Costa di Serina to Passo Barbata",
+      "slug": "costa-di-serina-to-passo-barbata",
+      "gloss": "path 519B from Costa di Serina up through the woods and open slopes of the Bergamo pre-Alps to Passo Barbata, and back the same way"
+    },
+    "lombardy-osm-dossena-costa-villa-val-parina": {
+      "name": "Dossena (Costa Villa) to Val Parina",
+      "slug": "dossena-costa-villa-to-val-parina",
+      "gloss": "path 599 from Dossena (Costa Villa) down through the woods and open slopes of the Bergamo pre-Alps to Val Parina, past Lavaggio, and back the same way"
+    },
+    "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
+      "name": "Cavaggio (Corna Imagna) to Piazzacava",
+      "slug": "cavaggio-corna-imagna-to-piazzacava",
+      "gloss": "path 581 from Cavaggio (Corna Imagna) up through the woods and open slopes of the Bergamo pre-Alps to Piazzacava, and back the same way"
+    },
+    "lombardy-osm-bratta-colderone": {
+      "name": "Bratta to Colderone",
+      "slug": "bratta-to-colderone",
+      "gloss": "path 725 from Bratta up through the woods and open slopes of the mountains above Lake Iseo to Colderone, and back the same way"
+    },
+    "lombardy-osm-bratta-colle-cargadura": {
+      "name": "Bratta to Colle Cargadura",
+      "slug": "bratta-to-colle-cargadura",
+      "gloss": "path 726 from Bratta up through the woods and open slopes of the mountains above Lake Iseo to Colle Cargadura, and back the same way"
+    },
+    "lombardy-osm-gromolo-monte-soresano": {
+      "name": "Gromolo to Monte Soresano",
+      "slug": "gromolo-to-monte-soresano",
+      "gloss": "path 723 from Gromolo up through the woods and open slopes of the mountains above Lake Iseo to Monte Soresano, and back the same way"
+    },
+    "lombardy-osm-zogno-casel": {
+      "name": "Zogno to Casèl",
+      "slug": "zogno-to-casel",
+      "gloss": "path 507A from Zogno up through the woods and open slopes of the Bergamo pre-Alps to Casèl, and back the same way"
+    },
+    "lombardy-osm-san-gregorio-colle-del-giogo": {
+      "name": "San Gregorio loop",
+      "slug": "san-gregorio-loop",
+      "gloss": "a loop on path 735 from San Gregorio, through the woods and open slopes of the mountains above Lake Iseo"
+    },
+    "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
+      "name": "Miniere del Paglio to Santissima Trinità (Dossena)",
+      "slug": "miniere-del-paglio-to-santissima-trinita-dossena",
+      "gloss": "path 599C from Miniere del Paglio up through the woods and open slopes of the Bergamo pre-Alps to Santissima Trinità (Dossena), and back the same way"
+    },
+    "lombardy-osm-forcella-di-olino-monte-resegone": {
+      "name": "Forcella di Olino to Monte Resegone",
+      "slug": "forcella-di-olino-to-monte-resegone",
+      "gloss": "path 917 from Forcella di Olino up through the woods and open slopes of the Lecco pre-Alps to Monte Resegone, and back the same way"
+    },
+    "lombardy-osm-albino-forcella-di-pradalunga": {
+      "name": "Albino to Forcella di Pradalunga",
+      "slug": "albino-to-forcella-di-pradalunga",
+      "gloss": "path 510 from Albino up through the woods and open slopes of the Bergamo pre-Alps to Forcella di Pradalunga, and back the same way"
+    },
+    "lombardy-osm-prati-alti-fienile-piazzolo": {
+      "name": "Prati Alti to Fienile Piazzolo",
+      "slug": "prati-alti-to-fienile-piazzolo",
+      "gloss": "path 622B from Prati Alti down through the woods and open slopes of the Bergamo pre-Alps to Fienile Piazzolo, and back the same way"
     }
   }
 }

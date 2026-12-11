@@ -8153,6 +8153,110 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
+      "url": "https://www.openstreetmap.org/relation/12498413",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "240B: Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241)",
+      "quote": "240B · Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241) · difficoltà E · codice DBGA240B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-costa-di-serina-passo-barbata": {
+      "url": "https://www.openstreetmap.org/relation/12148788",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "519B: Passo Barbata (incrocio 525) – Costa di Serina",
+      "quote": "519B · Passo Barbata (incrocio 525) – Costa di Serina · difficoltà E · tempo 1:30 · codice DBGA519B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-dossena-costa-villa-val-parina": {
+      "url": "https://www.openstreetmap.org/relation/12214941",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599: Val Parina (incrocio 259) – Dossena (Costa Villa)",
+      "quote": "599 · Val Parina (incrocio 259) – Dossena (Costa Villa) · difficoltà E · tempo 2:30 · codice DBGA5990",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
+      "url": "https://www.openstreetmap.org/relation/10740966",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "581: Cavaggio (Corna Imagna) – Piazzacava (incrocio 571)",
+      "quote": "581 · Cavaggio (Corna Imagna) – Piazzacava (incrocio 571) · difficoltà E · tempo 1:00 · codice DBGA5810",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-bratta-colderone": {
+      "url": "https://www.openstreetmap.org/relation/12492337",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "725: Bratta (incrocio 726) – Colderone (incrocio 724)",
+      "quote": "725 · Bratta (incrocio 726) – Colderone (incrocio 724) · difficoltà T · codice DBGA7250",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-bratta-colle-cargadura": {
+      "url": "https://www.openstreetmap.org/relation/12492386",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "726: Bratta (incrocio 725) – Colle Cargadura (incrocio 704)",
+      "quote": "726 · Bratta (incrocio 725) – Colle Cargadura (incrocio 704) · difficoltà T · codice DBGA7260",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-gromolo-monte-soresano": {
+      "url": "https://www.openstreetmap.org/relation/12492303",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "723: Gromolo (incrocio 722) – Monte Soresano (incrocio 724)",
+      "quote": "723 · Gromolo (incrocio 722) – Monte Soresano (incrocio 724) · difficoltà E · codice DBGA7230",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-zogno-casel": {
+      "url": "https://www.openstreetmap.org/relation/12207277",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "507A: Casèl (incrocio 507) – Zogno",
+      "quote": "507A · Casèl (incrocio 507) – Zogno · difficoltà E · codice DBGA507A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-san-gregorio-colle-del-giogo": {
+      "url": "https://www.openstreetmap.org/relation/12495942",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "735: San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707)",
+      "quote": "735 · San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707) · difficoltà E · codice DBGA7350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
+      "url": "https://www.openstreetmap.org/relation/12214998",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599C: Miniere del Paglio – Dossena (S.S. Trinità)",
+      "quote": "599C · Miniere del Paglio – Dossena (S.S. Trinità) · difficoltà E · tempo 1:30 · codice DBGA599C",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-forcella-di-olino-monte-resegone": {
+      "url": "https://www.openstreetmap.org/relation/14598528",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "917: Forcella di Olino – Monte Resegone",
+      "quote": "917 · Forcella di Olino – Monte Resegone · difficoltà E · codice DLCA9170",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-albino-forcella-di-pradalunga": {
+      "url": "https://www.openstreetmap.org/relation/12246192",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "510: Albino – Forcella di Pradalunga",
+      "quote": "510 · Albino – Forcella di Pradalunga · difficoltà E · tempo 2:00 · codice DBGA5100",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "lombardy-osm-prati-alti-fienile-piazzolo": {
+      "url": "https://www.openstreetmap.org/relation/12253138",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "622B: Prati Alti – Fienile Piazzolo (Vigano San Martino)",
+      "quote": "622B · Prati Alti – Fienile Piazzolo (Vigano San Martino) · difficoltà E · tempo 0:40 · codice DBGA622B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

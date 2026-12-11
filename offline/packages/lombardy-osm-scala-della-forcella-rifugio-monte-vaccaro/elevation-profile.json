@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro",
+  "distanceKm": 4.9,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1491
+    },
+    {
+      "km": 0.4,
+      "elev": 1515
+    },
+    {
+      "km": 0.8,
+      "elev": 1524
+    },
+    {
+      "km": 1.1,
+      "elev": 1534
+    },
+    {
+      "km": 1.5,
+      "elev": 1565
+    },
+    {
+      "km": 1.9,
+      "elev": 1550
+    },
+    {
+      "km": 2.2,
+      "elev": 1472
+    },
+    {
+      "km": 2.4,
+      "elev": 1467
+    },
+    {
+      "km": 2.6,
+      "elev": 1477
+    },
+    {
+      "km": 2.9,
+      "elev": 1515
+    },
+    {
+      "km": 3.2,
+      "elev": 1582
+    },
+    {
+      "km": 3.3,
+      "elev": 1562
+    },
+    {
+      "km": 3.7,
+      "elev": 1555
+    },
+    {
+      "km": 4.1,
+      "elev": 1549
+    },
+    {
+      "km": 4.4,
+      "elev": 1537
+    },
+    {
+      "km": 4.8,
+      "elev": 1522
+    },
+    {
+      "km": 4.9,
+      "elev": 1491
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-bratta-colderone",
+  "distanceKm": 3.8,
+  "ascentM": 232,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 769
+    },
+    {
+      "km": 0.4,
+      "elev": 814
+    },
+    {
+      "km": 0.6,
+      "elev": 841
+    },
+    {
+      "km": 0.9,
+      "elev": 875
+    },
+    {
+      "km": 1.2,
+      "elev": 914
+    },
+    {
+      "km": 1.5,
+      "elev": 954
+    },
+    {
+      "km": 1.7,
+      "elev": 983
+    },
+    {
+      "km": 1.9,
+      "elev": 1009
+    },
+    {
+      "km": 2,
+      "elev": 1000
+    },
+    {
+      "km": 2.3,
+      "elev": 962
+    },
+    {
+      "km": 2.5,
+      "elev": 926
+    },
+    {
+      "km": 2.8,
+      "elev": 876
+    },
+    {
+      "km": 3.2,
+      "elev": 841
+    },
+    {
+      "km": 3.5,
+      "elev": 823
+    },
+    {
+      "km": 3.7,
+      "elev": 782
+    },
+    {
+      "km": 3.8,
+      "elev": 769
+    }
+  ]
+}

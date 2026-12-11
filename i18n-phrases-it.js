@@ -1333,6 +1333,7 @@ window.ORMA_PHRASES_IT = {
   "Lake Iseo": "Lago d’Iseo",
   "Bergamo hills": "Colli di Bergamo",
   "Genova hills – Val Bisagno": "Colline di Genova – Val Bisagno",
+  "Varese pre-Alps": "Prealpi varesine",
   "Beigua – Sassello and Urbe": "Beigua – Sassello e Urbe",
   "Beigua – Valle Stura and Orba": "Beigua – Valle Stura e Orba",
   "Locarno – Lake Maggiore": "Locarno – Lago Maggiore",

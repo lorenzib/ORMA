@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-gromolo-monte-soresano",
+  "distanceKm": 5.4,
+  "ascentM": 274,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 789
+    },
+    {
+      "km": 0.4,
+      "elev": 775
+    },
+    {
+      "km": 0.8,
+      "elev": 786
+    },
+    {
+      "km": 1.2,
+      "elev": 758
+    },
+    {
+      "km": 1.6,
+      "elev": 864
+    },
+    {
+      "km": 2,
+      "elev": 906
+    },
+    {
+      "km": 2.5,
+      "elev": 951
+    },
+    {
+      "km": 2.9,
+      "elev": 948
+    },
+    {
+      "km": 3.3,
+      "elev": 910
+    },
+    {
+      "km": 3.7,
+      "elev": 868
+    },
+    {
+      "km": 4.1,
+      "elev": 771
+    },
+    {
+      "km": 4.2,
+      "elev": 753
+    },
+    {
+      "km": 4.5,
+      "elev": 787
+    },
+    {
+      "km": 4.9,
+      "elev": 777
+    },
+    {
+      "km": 5.3,
+      "elev": 785
+    },
+    {
+      "km": 5.4,
+      "elev": 789
+    }
+  ]
+}

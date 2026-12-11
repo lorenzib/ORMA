@@ -691,8 +691,10 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1056 and 1054 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    expect(catalogue).toHaveLength(1056);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1054);
   });
 
   test('requires the artwork the public trail page needs',()=>{

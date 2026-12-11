@@ -2096,6 +2096,71 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-osm-albino-forcella-di-pradalunga": {
+      "hours": 2.9,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-bratta-colderone": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lombardy-osm-bratta-colle-cargadura": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-costa-di-serina-passo-barbata": {
+      "hours": 4,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "lombardy-osm-dossena-costa-villa-val-parina": {
+      "hours": 3.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "lombardy-osm-forcella-di-olino-monte-resegone": {
+      "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-gromolo-monte-soresano": {
+      "hours": 3.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
+      "hours": 6.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-prati-alti-fienile-piazzolo": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-san-gregorio-colle-del-giogo": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-zogno-casel": {
+      "hours": 2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,

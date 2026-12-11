@@ -110990,6 +110990,891 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “240B: Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Parre (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 240B (relation 12498413, register code DBGA240B, kept by the Club Alpino Italiano (CAI)), 2.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1470 to 1570 m; DIN 33466). No overlap with any ORMA walk. Shade 30%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scala della Forcella – Rifugio Monte Vaccaro (Parre)",
+      distance: 4.94,
+      elevation: 247,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 240B runs one way, from Scala della Forcella to Rifugio Monte Vaccaro (2.5 km). ORMA walks it there and back on the same path: 4.9 km with 247 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Scala della Forcella. Path 240B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 240B to Rifugio Monte Vaccaro. Come back the same way.",
+        "switches": "Path 240B waymarks from Scala della Forcella; Rifugio Monte Vaccaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 240B (relation 12498413), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12498413",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Scala della Forcella, where path 240B starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 240B from Scala della Forcella to Rifugio Monte Vaccaro, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 240B one way: 2.5 km from Scala della Forcella (about 1490 m) to Rifugio Monte Vaccaro (about 1470 m), grade E. There and back on the same path: 4.9 km with 247 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 240B (relation 12498413), 240B: Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241)",
+          "Comune di Parre: Regolamento di Polizia Urbana, C.C. n. 20 del 03/06/2021, Art. 8 c. 1 (Conduzione e custodia di cani ed altri animali): “in luogo pubblico o aperto al pubblico, con esclusione delle aree per cani appositamente individuate [...] è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km of path 240B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 240B, waymarked by the Club Alpino Italiano (CAI), grade E: from Scala della Forcella (about 1490 m) to Rifugio Monte Vaccaro (about 1470 m), between 1470 m and 1570 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Parre’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+      tips: "Start at Scala della Forcella: 2.5 km and about 110 m up to Rifugio Monte Vaccaro, then the same way back, about 1 h 55 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 240B: 240B: Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12498413" },
+        { label: "Comune di Parre: Regolamento di Polizia Urbana", url: "https://www.comune.parre.bg.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_36.html" },
+        { label: "OpenStreetMap hiking route 240B (relation 12498413), the waymarked line", url: "https://www.openstreetmap.org/relation/12498413" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.907697, lng: 9.895068, label: "Scala della Forcella, where path 240B starts" },
+      desc: "Path 240B from Scala della Forcella to Rifugio Monte Vaccaro, through the woods and open slopes of the Bergamo pre-Alps: 4.9 km there and back with 247 m of climb, about 1 h 55."
+    },
+    'lombardy-osm-costa-di-serina-passo-barbata': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “519B: Passo Barbata (incrocio 525) – Costa di Serina”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Costa Serina, Cornalba, Gazzaniga (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 519B (relation 12148788, register code DBGA519B, kept by the Club Alpino Italiano (CAI)), 2.3 km one way, chained with no gaps and drawn from the other end, so it starts at Costa di Serina; figures measured by ORMA (EU-DEM 25 m: 850 to 1310 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Costa di Serina – Passo Barbata (Costa Serina, Cornalba, Gazzaniga)",
+      distance: 4.5,
+      elevation: 454,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 519B runs one way, from Costa di Serina to Passo Barbata (2.3 km). ORMA walks it there and back on the same path: 4.5 km with 454 m of climb, about 3 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Costa di Serina. Path 519B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 519B to Passo Barbata. Come back the same way.",
+        "switches": "Path 519B waymarks from Costa di Serina; Passo Barbata; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 519B (relation 12148788), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12148788",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Costa di Serina, where path 519B starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 519B from Costa di Serina to Passo Barbata, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 519B one way: 2.3 km from Costa di Serina (about 850 m) to Passo Barbata (about 1310 m), grade E. There and back on the same path: 4.5 km with 454 m of climb in all, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 519B (relation 12148788), 519B: Passo Barbata (incrocio 525) – Costa di Serina",
+          "Comune di Gazzaniga: Regolamento di Polizia Urbana, C.C. del 10/07/2023 (number left blank in the PDF), Art. 8 c. 1 (Conduzione e custodia di cani ed altri animali): “in luogo pubblico o aperto al pubblico, con esclusione delle aree per cani appositamente individuate [...] è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio”",
+          "No commune dog rule found online for Costa Serina and Cornalba, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km of path 519B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 519B, waymarked by the Club Alpino Italiano (CAI), grade E: from Costa di Serina (about 850 m) to Passo Barbata (about 1310 m), between 850 m and 1310 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Gazzaniga’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+      tips: "Start at Costa di Serina: 2.3 km and about 450 m up to Passo Barbata, then the same way back, about 3 h in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 519B: 519B: Passo Barbata (incrocio 525) – Costa di Serina (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12148788" },
+        { label: "Comune di Gazzaniga: Regolamento di Polizia Urbana", url: "https://www.comune.gazzaniga.bg.it/sites/default/files/2023-09/regolamento_polizia_urbana_2023.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 519B (relation 12148788), the waymarked line", url: "https://www.openstreetmap.org/relation/12148788" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.833157, lng: 9.751888, label: "Costa di Serina, where path 519B starts" },
+      desc: "Path 519B from Costa di Serina to Passo Barbata, through the woods and open slopes of the Bergamo pre-Alps: 4.5 km there and back with 454 m of climb, about 3 h."
+    },
+    'lombardy-osm-dossena-costa-villa-val-parina': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “599: Val Parina (incrocio 259) – Dossena (Costa Villa)”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Dossena, Serina (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 4.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 599 (relation 12214941, register code DBGA5990, kept by the Club Alpino Italiano (CAI)), 5.4 km one way, chained with no gaps and drawn from the other end, so it starts at Dossena (Costa Villa); figures measured by ORMA (EU-DEM 25 m: 610 to 1190 m; DIN 33466). No overlap with any ORMA walk. Shade 93%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Dossena (Costa Villa) – Val Parina (Dossena, Serina)",
+      distance: 10.71,
+      elevation: 769,
+      hours: '5.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 599 runs one way, from Dossena (Costa Villa) to Val Parina (5.4 km). ORMA walks it there and back on the same path: 10.7 km with 769 m of climb, about 5 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Dossena (Costa Villa). Path 599 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 599 to Val Parina. Come back the same way.",
+        "switches": "Path 599 waymarks from Dossena (Costa Villa); Val Parina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 599 (relation 12214941), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12214941",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Dossena (Costa Villa), where path 599 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 599 from Dossena (Costa Villa) to Val Parina, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 599 one way: 5.4 km from Dossena (Costa Villa) (about 1070 m) to Val Parina (about 630 m), grade E. There and back on the same path: 10.7 km with 769 m of climb in all, about 5 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 599 (relation 12214941), 599: Val Parina (incrocio 259) – Dossena (Costa Villa)",
+          "Comune di Serina: Regolamento di Polizia Urbana, C.C. del 05/06/2006 (number illegible in scan), Art. 82 (Circolazione dei cani): “non potranno circolare ed essere introdotti in luoghi pubblici ed aperti al pubblico privi di museruola a paniere, o accompagnati al guinzaglio da persona capace di custodirli”",
+          "No commune dog rule found online for Dossena, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.4 km of path 599 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 599, waymarked by the Club Alpino Italiano (CAI), grade E: from Dossena (Costa Villa) (about 1070 m) to Val Parina (about 630 m), between 610 m and 1190 m, past Lavaggio.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Serina’s Regolamento di Polizia Urbana requires one or the other in public places, and a short lead for large dogs.",
+      tips: "Start at Dossena (Costa Villa): 5.4 km and about 160 m down to Val Parina, then the same way back, about 5 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 599: 599: Val Parina (incrocio 259) – Dossena (Costa Villa) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12214941" },
+        { label: "Comune di Serina: Regolamento di Polizia Urbana", url: "https://www.comune.serina.bg.it/export/sites/default/.galleries/documenti/atti/regolamenti/Regolamento-di-Polizia-Urbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 599 (relation 12214941), the waymarked line", url: "https://www.openstreetmap.org/relation/12214941" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.882317, lng: 9.697711, label: "Dossena (Costa Villa), where path 599 starts" },
+      desc: "Path 599 from Dossena (Costa Villa) to Val Parina, through the woods and open slopes of the Bergamo pre-Alps: 10.7 km there and back with 769 m of climb, about 5 h 25."
+    },
+    'lombardy-osm-cavaggio-corna-imagna-piazzacava': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “581: Cavaggio (Corna Imagna) – Piazzacava (incrocio 571)”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Corna Imagna (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (5%); the rest path and track. OSM sac_scale: 1.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 581 (relation 10740966, register code DBGA5810, kept by the Club Alpino Italiano (CAI)), 2.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 730 to 1060 m; DIN 33466). No overlap with any ORMA walk. Shade 81%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cavaggio (Corna Imagna) – Piazzacava (Corna Imagna)",
+      distance: 5.35,
+      elevation: 341,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 581 runs one way, from Cavaggio (Corna Imagna) to Piazzacava (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 341 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cavaggio (Corna Imagna). Path 581 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 581 to Piazzacava. Come back the same way.",
+        "switches": "Path 581 waymarks from Cavaggio (Corna Imagna); Piazzacava; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 581 (relation 10740966), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10740966",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Cavaggio (Corna Imagna), where path 581 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 581 from Cavaggio (Corna Imagna) to Piazzacava, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 581 one way: 2.7 km from Cavaggio (Corna Imagna) (about 740 m) to Piazzacava (about 1050 m), grade E. There and back on the same path: 5.4 km with 341 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 581 (relation 10740966), 581: Cavaggio (Corna Imagna) – Piazzacava (incrocio 571)",
+          "No commune dog rule found online for Corna Imagna, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of path 581 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 581, waymarked by the Club Alpino Italiano (CAI), grade E: from Cavaggio (Corna Imagna) (about 740 m) to Piazzacava (about 1050 m), between 730 m and 1060 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Corna Imagna publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cavaggio (Corna Imagna): 2.7 km and about 330 m up to Piazzacava, then the same way back, about 2 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 581: 581: Cavaggio (Corna Imagna) – Piazzacava (incrocio 571) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10740966" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 581 (relation 10740966), the waymarked line", url: "https://www.openstreetmap.org/relation/10740966" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.831724, lng: 9.543844, label: "Cavaggio (Corna Imagna), where path 581 starts" },
+      desc: "Path 581 from Cavaggio (Corna Imagna) to Piazzacava, through the woods and open slopes of the Bergamo pre-Alps: 5.4 km there and back with 341 m of climb, about 2 h 30."
+    },
+    'lombardy-osm-bratta-colderone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “725: Bratta (incrocio 726) – Colderone (incrocio 724)”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vigolo, Parzanica (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 725 (relation 12492337, register code DBGA7250, kept by the Club Alpino Italiano (CAI)), 1.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 770 to 1010 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bratta – Colderone (Vigolo, Parzanica)",
+      distance: 3.78,
+      elevation: 232,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 725 runs one way, from Bratta to Colderone (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 232 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bratta. Path 725 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 725 to Colderone. Come back the same way.",
+        "switches": "Path 725 waymarks from Bratta; Colderone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 725 (relation 12492337), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12492337",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from Bratta, where path 725 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 725 from Bratta to Colderone, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 725 one way: 1.9 km from Bratta (about 770 m) to Colderone (about 1010 m), grade T. There and back on the same path: 3.8 km with 232 m of climb in all, about 1 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 725 (relation 12492337), 725: Bratta (incrocio 726) – Colderone (incrocio 724)",
+          "No commune dog rule found online for Vigolo and Parzanica, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 725, waymarked by the Club Alpino Italiano (CAI), grade T: from Bratta (about 770 m) to Colderone (about 1010 m), between 770 m and 1010 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Vigolo and Parzanica publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Bratta: 1.9 km and about 230 m up to Colderone, then the same way back, about 1 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 725: 725: Bratta (incrocio 726) – Colderone (incrocio 724) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12492337" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 725 (relation 12492337), the waymarked line", url: "https://www.openstreetmap.org/relation/12492337" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.734977, lng: 10.005563, label: "Bratta, where path 725 starts" },
+      desc: "Path 725 from Bratta to Colderone, through the woods and open slopes of the mountains above Lake Iseo: 3.8 km there and back with 232 m of climb, about 1 h 45."
+    },
+    'lombardy-osm-bratta-colle-cargadura': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “726: Bratta (incrocio 725) – Colle Cargadura (incrocio 704)”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vigolo (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 726 (relation 12492386, register code DBGA7260, kept by the Club Alpino Italiano (CAI)), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 790 to 1010 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bratta – Colle Cargadura (Vigolo)",
+      distance: 2.75,
+      elevation: 210,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 726 runs one way, from Bratta to Colle Cargadura (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 210 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bratta. Path 726 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 726 to Colle Cargadura. Come back the same way.",
+        "switches": "Path 726 waymarks from Bratta; Colle Cargadura; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 726 (relation 12492386), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12492386",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Bratta, where path 726 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 726 from Bratta to Colle Cargadura, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 726 one way: 1.4 km from Bratta (about 790 m) to Colle Cargadura (about 1010 m), grade T. There and back on the same path: 2.8 km with 210 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 726 (relation 12492386), 726: Bratta (incrocio 725) – Colle Cargadura (incrocio 704)",
+          "No commune dog rule found online for Vigolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 726, waymarked by the Club Alpino Italiano (CAI), grade T: from Bratta (about 790 m) to Colle Cargadura (about 1010 m), between 790 m and 1010 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Vigolo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Bratta: 1.4 km and about 210 m up to Colle Cargadura, then the same way back, about 1 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 726: 726: Bratta (incrocio 725) – Colle Cargadura (incrocio 704) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12492386" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 726 (relation 12492386), the waymarked line", url: "https://www.openstreetmap.org/relation/12492386" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.737806, lng: 10.001434, label: "Bratta, where path 726 starts" },
+      desc: "Path 726 from Bratta to Colle Cargadura, through the woods and open slopes of the mountains above Lake Iseo: 2.8 km there and back with 210 m of climb, about 1 h 30."
+    },
+    'lombardy-osm-gromolo-monte-soresano': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “723: Gromolo (incrocio 722) – Monte Soresano (incrocio 724)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Parzanica, Vigolo (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 723 (relation 12492303, register code DBGA7230, kept by the Club Alpino Italiano (CAI)), 2.7 km one way, chained with no gaps and drawn from the other end, so it starts at Gromolo; figures measured by ORMA (EU-DEM 25 m: 750 to 950 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gromolo – Monte Soresano (Parzanica, Vigolo)",
+      distance: 5.41,
+      elevation: 274,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 723 runs one way, from Gromolo to Monte Soresano (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 274 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gromolo. Path 723 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 723 to Monte Soresano. Come back the same way.",
+        "switches": "Path 723 waymarks from Gromolo; Monte Soresano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 723 (relation 12492303), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12492303",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Gromolo, where path 723 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 723 from Gromolo to Monte Soresano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 723 one way: 2.7 km from Gromolo (about 790 m) to Monte Soresano (about 930 m), grade E. There and back on the same path: 5.4 km with 274 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 723 (relation 12492303), 723: Gromolo (incrocio 722) – Monte Soresano (incrocio 724)",
+          "No commune dog rule found online for Parzanica and Vigolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 723, waymarked by the Club Alpino Italiano (CAI), grade E: from Gromolo (about 790 m) to Monte Soresano (about 930 m), between 750 m and 950 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Parzanica and Vigolo publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Gromolo: 2.7 km and about 210 m up to Monte Soresano, then the same way back, about 2 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 723: 723: Gromolo (incrocio 722) – Monte Soresano (incrocio 724) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12492303" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 723 (relation 12492303), the waymarked line", url: "https://www.openstreetmap.org/relation/12492303" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.736651, lng: 10.026188, label: "Gromolo, where path 723 starts" },
+      desc: "Path 723 from Gromolo to Monte Soresano, through the woods and open slopes of the mountains above Lake Iseo: 5.4 km there and back with 274 m of climb, about 2 h 10."
+    },
+    'lombardy-osm-zogno-casel': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “507A: Casèl (incrocio 507) – Zogno”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Zogno (Parco dei Colli di Bergamo: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (12%); the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 507A (relation 12207277, register code DBGA507A, kept by the Club Alpino Italiano (CAI)), 3.2 km one way, chained with no gaps and drawn from the other end, so it starts at Zogno; figures measured by ORMA (EU-DEM 25 m: 300 to 940 m; DIN 33466). No overlap with any ORMA walk. Shade 78%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zogno – Casèl (Zogno)",
+      distance: 6.32,
+      elevation: 642,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 507A runs one way, from Zogno to Casèl (3.2 km). ORMA walks it there and back on the same path: 6.3 km with 642 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Zogno. Path 507A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 507A to Casèl. Come back the same way.",
+        "switches": "Path 507A waymarks from Zogno; Casèl; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 507A (relation 12207277), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12207277",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Zogno, where path 507A starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 507A from Zogno to Casèl, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 507A one way: 3.2 km from Zogno (about 300 m) to Casèl (about 940 m), grade E. There and back on the same path: 6.3 km with 642 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 507A (relation 12207277), 507A: Casèl (incrocio 507) – Zogno",
+          "Parco dei Colli di Bergamo, NTA (d.G.R. XI/7067 of 2022) art. 21 c. 1 g: no dogs off the lead in the Parco Naturale; footpath regulation (2025) art. 2 c. 3 f: “sulla rete ciclo-pedonale è fatto obbligo di tenere i cani al guinzaglio”",
+          "Comune di Zogno: Regolamento di Polizia Urbana e Rurale (2018, Settore Polizia Locale; deliberation number not shown in the PDF), Art. 54 (Accesso ai giardini, parchi ed aree pubbliche): “Ai cani [...] è consentito l'accesso a tutte le aree pubbliche e di uso pubblico [...] E' fatto obbligo di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 78,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km of path 507A is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 507A, waymarked by the Club Alpino Italiano (CAI), grade E: from Zogno (about 300 m) to Casèl (about 940 m), between 300 m and 940 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco dei Colli di Bergamo requires a lead, all year.",
+      tips: "Start at Zogno: 3.2 km and about 640 m up to Casèl, then the same way back, about 4 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 507A: 507A: Casèl (incrocio 507) – Zogno (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12207277" },
+        { label: "Parco dei Colli di Bergamo: regolamento della rete ciclo-pedonale (art. 2: dogs on a lead)", url: "https://www.parcocollibergamo.it/File/Documenti/199/regolamento_ciclopedonale.pdf" },
+        { label: "Comune di Zogno: Regolamento di Polizia Urbana", url: "https://www.comune.zogno.bg.it/export/sites/default/.galleries/documenti/regolamenti/Regolamento_polizia_urbana_e_rurale-2018.pdf" },
+        { label: "OpenStreetMap hiking route 507A (relation 12207277), the waymarked line", url: "https://www.openstreetmap.org/relation/12207277" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.791771, lng: 9.658838, label: "Zogno, where path 507A starts" },
+      desc: "Path 507A from Zogno to Casèl, through the woods and open slopes of the Bergamo pre-Alps: 6.3 km there and back with 642 m of climb, about 4 h 15."
+    },
+    'lombardy-osm-san-gregorio-colle-del-giogo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “735: San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707)”, drawn on 2 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Predore (commune lead rule in the village only; national rule on the paths). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 735 (relation 12495942, register code DBGA7350, kept by the Club Alpino Italiano (CAI)), 2.1 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 440 to 800 m; DIN 33466). No overlap with any ORMA walk. Shade 83%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Gregorio – Colle del Giogo (Predore)",
+      distance: 2.05,
+      elevation: 358,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "Path 735 is a loop from San Gregorio: 2.1 km with 358 m of climb, about 1 h 30, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Gregorio. Path 735 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 735 round the loop and back to San Gregorio.",
+        "switches": "Path 735 waymarks from San Gregorio; back to San Gregorio.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 735 (relation 12495942), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12495942",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.1 km from San Gregorio, where path 735 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 2 OSM ways along the published line, 2.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 735 round the loop from San Gregorio and back to the start, as the Club Alpino Italiano (CAI) numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 735, a loop from San Gregorio: 2.1 km with 358 m of climb, between about 440 m and 800 m, grade E, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 735 (relation 12495942), 735: San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707)",
+          "Comune di Predore: Regolamento di Polizia Comunale, C.C. n. 10 del 29.03.2005, Art. 44 (Obbligo di tenere i cani al guinzaglio); Art. 63 c. 3 muzzle: “L'obbligo non vige nelle aree pubbliche appositamente adibite agli stessi e al di fuori del centro abitato”; on the paths the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026) applies: dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (2 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 735, waymarked by the Club Alpino Italiano (CAI), grade E: a loop from San Gregorio (about 440 m), between 440 m and 800 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead on Predore’s village streets, as its police regulation requires (art. 44); on the paths beyond, the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at San Gregorio: the loop is 2.1 km with about 360 m of climb, about 1 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 735: 735: San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12495942" },
+        { label: "Comune di Predore: Regolamento di Polizia Comunale", url: "https://csc.dati.ckube.it/repository/get.aspx?file=2xITd2lExx8lBX%2bwH2yUGxkuTBfMV%2f2Tav%2bXvABmLeypZc4UMO3gOEE3oeDxL5Ma" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 735 (relation 12495942), the waymarked line", url: "https://www.openstreetmap.org/relation/12495942" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.686669, lng: 10.017247, label: "San Gregorio, where path 735 starts" },
+      desc: "A loop on path 735 from San Gregorio, through the woods and open slopes of the mountains above Lake Iseo: 2.1 km with 358 m of climb, about 1 h 30."
+    },
+    'lombardy-osm-miniere-del-paglio-santissima-trinita-dossena': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “599C: Miniere del Paglio – Dossena (S.S. Trinità)”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Dossena, San Giovanni Bianco (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (3%); the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 599C (relation 12214998, register code DBGA599C, kept by the Club Alpino Italiano (CAI)), 4.3 km one way, chained with no gaps and drawn from the other end, so it starts at Miniere del Paglio; figures measured by ORMA (EU-DEM 25 m: 940 to 1050 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Miniere del Paglio – Santissima Trinità (Dossena) (Dossena, San Giovanni Bianco)",
+      distance: 8.58,
+      elevation: 372,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 599C runs one way, from Miniere del Paglio to Santissima Trinità (Dossena) (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 372 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Miniere del Paglio. Path 599C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 599C to Santissima Trinità (Dossena). Come back the same way.",
+        "switches": "Path 599C waymarks from Miniere del Paglio; Santissima Trinità (Dossena); back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 599C (relation 12214998), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12214998",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Miniere del Paglio, where path 599C starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 599C from Miniere del Paglio to Santissima Trinità (Dossena), as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 599C one way: 4.3 km from Miniere del Paglio (about 990 m) to Santissima Trinità (Dossena) (about 1040 m), grade E. There and back on the same path: 8.6 km with 372 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 599C (relation 12214998), 599C: Miniere del Paglio – Dossena (S.S. Trinità)",
+          "No commune dog rule found online for Dossena and San Giovanni Bianco, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km of path 599C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 599C, waymarked by the Club Alpino Italiano (CAI), grade E: from Miniere del Paglio (about 990 m) to Santissima Trinità (Dossena) (about 1040 m), between 940 m and 1050 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Dossena and San Giovanni Bianco publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Miniere del Paglio: 4.3 km and about 210 m up to Santissima Trinità (Dossena), then the same way back, about 3 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 599C: 599C: Miniere del Paglio – Dossena (S.S. Trinità) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12214998" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 599C (relation 12214998), the waymarked line", url: "https://www.openstreetmap.org/relation/12214998" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.873982, lng: 9.681151, label: "Miniere del Paglio, where path 599C starts" },
+      desc: "Path 599C from Miniere del Paglio to Santissima Trinità (Dossena), through the woods and open slopes of the Bergamo pre-Alps: 8.6 km there and back with 372 m of climb, about 3 h 10."
+    },
+    'lombardy-osm-forcella-di-olino-monte-resegone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “917: Forcella di Olino – Monte Resegone”, drawn there and back on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Morterone, Lecco, Brumano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 5.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 917 (relation 14598528, register code DLCA9170, kept by the the CAI sections of the Lombard pre-Alps), 5.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1160 to 1820 m; DIN 33466). No overlap with any ORMA walk. Shade 88%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Forcella di Olino – Monte Resegone (Morterone, Lecco, Brumano)",
+      distance: 10.98,
+      elevation: 803,
+      hours: '5.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 917 runs one way, from Forcella di Olino to Monte Resegone (5.5 km). ORMA walks it there and back on the same path: 11.0 km with 803 m of climb, about 5 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Forcella di Olino. Path 917 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 917 to Monte Resegone. Come back the same way.",
+        "switches": "Path 917 waymarks from Forcella di Olino; Monte Resegone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 917 (relation 14598528), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14598528",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.5 km from Forcella di Olino, where path 917 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 917 from Forcella di Olino to Monte Resegone, as the the CAI sections of the Lombard pre-Alps numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 917 one way: 5.5 km from Forcella di Olino (about 1160 m) to Monte Resegone (about 1820 m), grade E. There and back on the same path: 11.0 km with 803 m of climb in all, about 5 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 917 (relation 14598528), 917: Forcella di Olino – Monte Resegone",
+          "Comune di Lecco: Regolamento Comunale sulla Tutela degli Animali, DCC n. 54/2007 (text has garbled fonts, read by OCR), Art. 21 (Accesso a giardini, parchi ed aree pubbliche) c. 1-2: “Ai cani [...] è consentito l'accesso a tutte le aree pubbliche e di uso pubblico [...] E' fatto obbligo di condurre i cani al guinzaglio.”",
+          "No commune dog rule found online for Morterone and Brumano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.3 km of path 917 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 917, waymarked by the the CAI sections of the Lombard pre-Alps, grade E: from Forcella di Olino (about 1160 m) to Monte Resegone (about 1820 m), between 1160 m and 1820 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Lecco’s Regolamento Tutela Animali requires a lead in public places, paths included.",
+      tips: "Start at Forcella di Olino: 5.5 km and about 730 m up to Monte Resegone, then the same way back, about 5 h 40 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 917: 917: Forcella di Olino – Monte Resegone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14598528" },
+        { label: "Comune di Lecco: Regolamento Tutela Animali", url: "https://www.comune.lecco.it/content/download/720/12035/file/tutela_animali.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 917 (relation 14598528), the waymarked line", url: "https://www.openstreetmap.org/relation/14598528" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.888345, lng: 9.474176, label: "Forcella di Olino, where path 917 starts" },
+      desc: "Path 917 from Forcella di Olino to Monte Resegone, through the woods and open slopes of the Lecco pre-Alps: 11.0 km there and back with 803 m of climb, about 5 h 40."
+    },
+    'lombardy-osm-albino-forcella-di-pradalunga': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “510: Albino – Forcella di Pradalunga”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Albino, Pradalunga (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.4 km of quiet lanes (28%); the rest path and track. OSM sac_scale: 1.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 510 (relation 12246192, register code DBGA5100, kept by the Club Alpino Italiano (CAI)), 4.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 340 to 850 m; DIN 33466). No overlap with any ORMA walk. Shade 97%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Albino – Forcella di Pradalunga (Albino, Pradalunga)",
+      distance: 9.54,
+      elevation: 707,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 510 runs one way, from Albino to Forcella di Pradalunga (4.8 km). ORMA walks it there and back on the same path: 9.5 km with 707 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Albino. Path 510 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 510 to Forcella di Pradalunga. Come back the same way.",
+        "switches": "Path 510 waymarks from Albino; Forcella di Pradalunga; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 510 (relation 12246192), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12246192",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from Albino, where path 510 starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 510 from Albino to Forcella di Pradalunga, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 510 one way: 4.8 km from Albino (about 340 m) to Forcella di Pradalunga (about 620 m), grade E. There and back on the same path: 9.5 km with 707 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 510 (relation 12246192), 510: Albino – Forcella di Pradalunga",
+          "Comune di Albino: Regolamento di Polizia Urbana (Città di Albino, Comando Polizia Locale), integrated by DCC n. 26 of 15.06.2021; listed in Amministrazione trasparente > Atti generali, Art. 11 (Conduzione e custodia di cani e di altri animali) c. 1 lett. b: “I cani di qualsiasi taglia o razza devono essere sempre condotti al guinzaglio [...] ad una distanza [...] non superiore a 1,5 metri”",
+          "Comune di Pradalunga: Regolamento di Polizia Urbana (published in Amministrazione Trasparente, Regolamenti Comunali, 07/04/2023; approval act not stated in the text), Art. 8: “in luogo pubblico o aperto al pubblico, con esclusione delle aree per cani appositamente individuate, e nei luoghi di passaggio condominiale, è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio.”",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of path 510 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 510, waymarked by the Club Alpino Italiano (CAI), grade E: from Albino (about 340 m) to Forcella di Pradalunga (about 620 m), between 340 m and 850 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Albino’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+      tips: "Start at Albino: 4.8 km and about 500 m up to Forcella di Pradalunga, then the same way back, about 5 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 510: 510: Albino – Forcella di Pradalunga (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12246192" },
+        { label: "Comune di Albino: Regolamento di Polizia Urbana", url: "https://albino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/4855368?p_p_state=pop_up" },
+        { label: "Comune di Pradalunga: Regolamento di Polizia Urbana", url: "https://www.halleyweb.com/c016173/zf/index.php/trasparenza/index/visualizza-documento-generico/categoria/167/documento/924" },
+        { label: "OpenStreetMap hiking route 510 (relation 12246192), the waymarked line", url: "https://www.openstreetmap.org/relation/12246192" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.755644, lng: 9.800825, label: "Albino, where path 510 starts" },
+      desc: "Path 510 from Albino to Forcella di Pradalunga, through the woods and open slopes of the Bergamo pre-Alps: 9.5 km there and back with 707 m of climb, about 5 h."
+    },
+    'lombardy-osm-prati-alti-fienile-piazzolo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “622B: Prati Alti – Fienile Piazzolo (Vigano San Martino)”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Luzzana, Borgo di Terzo, Albino (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 622B (relation 12253138, register code DBGA622B, kept by the Club Alpino Italiano (CAI)), 2.3 km one way, chained with no gaps and drawn from the other end, so it starts at Prati Alti; figures measured by ORMA (EU-DEM 25 m: 650 to 790 m; DIN 33466). No overlap with any ORMA walk. Shade 90%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prati Alti – Fienile Piazzolo (Luzzana, Borgo di Terzo, Albino)",
+      distance: 4.56,
+      elevation: 294,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 622B runs one way, from Prati Alti to Fienile Piazzolo (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 294 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Prati Alti. Path 622B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 622B to Fienile Piazzolo. Come back the same way.",
+        "switches": "Path 622B waymarks from Prati Alti; Fienile Piazzolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 622B (relation 12253138), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12253138",
+            "authority": "the CAI sections that number and waymark the paths of the Lombard pre-Alps (Rete Escursionistica Lombarda)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Prati Alti, where path 622B starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 622B from Prati Alti to Fienile Piazzolo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 622B one way: 2.3 km from Prati Alti (about 780 m) to Fienile Piazzolo (about 720 m), grade E. There and back on the same path: 4.6 km with 294 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0:40 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 622B (relation 12253138), 622B: Prati Alti – Fienile Piazzolo (Vigano San Martino)",
+          "Comune di Luzzana: Regolamento di Polizia Urbana, C.C. n. 27 del 27.12.2023, Art. 16 c. 4 lett. a: “nel condurre all'aperto, nelle aree urbane e nei luoghi aperti al pubblico, i propri cani, deve adottare le seguenti misure: a. Utilizzare sempre il guinzaglio”",
+          "Comune di Albino: Regolamento di Polizia Urbana (Città di Albino, Comando Polizia Locale), integrated by DCC n. 26 of 15.06.2021; listed in Amministrazione trasparente > Atti generali, Art. 11 (Conduzione e custodia di cani e di altri animali) c. 1 lett. b: “I cani di qualsiasi taglia o razza devono essere sempre condotti al guinzaglio [...] ad una distanza [...] non superiore a 1,5 metri”",
+          "No commune dog rule found online for Borgo di Terzo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 622B, waymarked by the Club Alpino Italiano (CAI), grade E: from Prati Alti (about 780 m) to Fienile Piazzolo (about 720 m), between 650 m and 790 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Luzzana’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+      tips: "Start at Prati Alti: 2.3 km and about 120 m down to Fienile Piazzolo, then the same way back, about 2 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 622B: 622B: Prati Alti – Fienile Piazzolo (Vigano San Martino) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12253138" },
+        { label: "Comune di Luzzana: Regolamento di Polizia Urbana", url: "https://cloud.urbi.it/urbi/progs/urp/fecore01.sto?CPT=N&FileContesto=UR&SottoContesto=OpenData&SBUSTA=S&DB_NAME=n1200511&NDFH=209542&TDFH=OPEN1&PRFH=ALBERATURA&MPFH=1&AEFH=YONILANMYBFTBNUBCFNJULSPMOOZOJBWFIADJSBPJV1VNTYIBXWTFXJGUHNUITAZTOE1EWM_A1200511S1200511&FNFH=Polizia%20Urbana.pdf" },
+        { label: "Comune di Albino: Regolamento di Polizia Urbana", url: "https://albino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/4855368?p_p_state=pop_up" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 622B (relation 12253138), the waymarked line", url: "https://www.openstreetmap.org/relation/12253138" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.730232, lng: 9.849094, label: "Prati Alti, where path 622B starts" },
+      desc: "Path 622B from Prati Alti to Fienile Piazzolo, through the woods and open slopes of the Bergamo pre-Alps: 4.6 km there and back with 294 m of climb, about 2 h 10."
     }
   };
 

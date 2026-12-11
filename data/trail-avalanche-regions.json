@@ -2288,6 +2288,86 @@
       ],
       "highPoint": 1585
     },
+    "lombardy-osm-albino-forcella-di-pradalunga": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 847
+    },
+    "lombardy-osm-bratta-colderone": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1009
+    },
+    "lombardy-osm-bratta-colle-cargadura": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1009
+    },
+    "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1059
+    },
+    "lombardy-osm-costa-di-serina-passo-barbata": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1307
+    },
+    "lombardy-osm-dossena-costa-villa-val-parina": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1191
+    },
+    "lombardy-osm-forcella-di-olino-monte-resegone": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1820
+    },
+    "lombardy-osm-gromolo-monte-soresano": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 951
+    },
+    "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1055
+    },
+    "lombardy-osm-prati-alti-fienile-piazzolo": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 790
+    },
+    "lombardy-osm-san-gregorio-colle-del-giogo": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 801
+    },
+    "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1582
+    },
+    "lombardy-osm-zogno-casel": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 938
+    },
     "luesen-panoramaweg": {
       "regions": [
         "IT-32-BZ-18",

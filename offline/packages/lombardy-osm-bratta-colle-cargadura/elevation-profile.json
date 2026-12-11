@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-bratta-colle-cargadura",
+  "distanceKm": 2.7,
+  "ascentM": 210,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 794
+    },
+    {
+      "km": 0.2,
+      "elev": 826
+    },
+    {
+      "km": 0.4,
+      "elev": 858
+    },
+    {
+      "km": 0.6,
+      "elev": 898
+    },
+    {
+      "km": 0.8,
+      "elev": 943
+    },
+    {
+      "km": 1,
+      "elev": 994
+    },
+    {
+      "km": 1.2,
+      "elev": 1004
+    },
+    {
+      "km": 1.4,
+      "elev": 1009
+    },
+    {
+      "km": 1.7,
+      "elev": 996
+    },
+    {
+      "km": 1.9,
+      "elev": 953
+    },
+    {
+      "km": 2.1,
+      "elev": 909
+    },
+    {
+      "km": 2.3,
+      "elev": 858
+    },
+    {
+      "km": 2.5,
+      "elev": 832
+    },
+    {
+      "km": 2.7,
+      "elev": 800
+    }
+  ]
+}

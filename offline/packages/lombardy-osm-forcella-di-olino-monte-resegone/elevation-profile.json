@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-forcella-di-olino-monte-resegone",
+  "distanceKm": 10.8,
+  "ascentM": 803,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1162
+    },
+    {
+      "km": 0.8,
+      "elev": 1202
+    },
+    {
+      "km": 1.7,
+      "elev": 1330
+    },
+    {
+      "km": 2.5,
+      "elev": 1395
+    },
+    {
+      "km": 3.3,
+      "elev": 1390
+    },
+    {
+      "km": 4.1,
+      "elev": 1514
+    },
+    {
+      "km": 4.9,
+      "elev": 1728
+    },
+    {
+      "km": 5.4,
+      "elev": 1820
+    },
+    {
+      "km": 5.6,
+      "elev": 1806
+    },
+    {
+      "km": 6.5,
+      "elev": 1584
+    },
+    {
+      "km": 7.3,
+      "elev": 1391
+    },
+    {
+      "km": 8.1,
+      "elev": 1407
+    },
+    {
+      "km": 8.9,
+      "elev": 1328
+    },
+    {
+      "km": 9.7,
+      "elev": 1237
+    },
+    {
+      "km": 10.6,
+      "elev": 1189
+    },
+    {
+      "km": 10.7,
+      "elev": 1160
+    },
+    {
+      "km": 10.8,
+      "elev": 1162
+    }
+  ]
+}
