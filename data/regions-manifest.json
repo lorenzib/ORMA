@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T16:14:54.388Z",
+  "generatedAt": "2026-12-11T10:47:49.309Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -830,8 +830,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 67,
-      "trails": "data/regions/tyrol-trails.js?v=99bba3381df7",
+      "trailCount": 73,
+      "trails": "data/regions/tyrol-trails.js?v=757962724437",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=8669ae6adbd6",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=f33c1a1457ba",
@@ -866,7 +866,7 @@
         "seefeld-winterrundwanderung-moeserer-see": "data/trail-details/seefeld-winterrundwanderung-moeserer-see.js?v=11f80fa443c4",
         "seefeld-wanderung-zur-wildmoosalm": "data/trail-details/seefeld-wanderung-zur-wildmoosalm.js?v=09b146e0edc4",
         "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=5b7f74ec047d",
-        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=0e49eb32ff94",
+        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=9f9b05a6ac0d",
         "antholz-vogelgrand-passo-stalle": "data/trail-details/antholz-vogelgrand-passo-stalle.js?v=3b83adbb8586",
         "alpbachtal-alpbacher-heimatweg": "data/trail-details/alpbachtal-alpbacher-heimatweg.js?v=8a00b8572710",
         "alpbachtal-kultour-burgenweg": "data/trail-details/alpbachtal-kultour-burgenweg.js?v=c3a85451865a",
@@ -899,7 +899,13 @@
         "osttirol-tessenberger-see": "data/trail-details/osttirol-tessenberger-see.js?v=8a81073b0e2e",
         "osttirol-berghaus-aussergschloess": "data/trail-details/osttirol-berghaus-aussergschloess.js?v=db95f877f6eb",
         "oetztal-zwoelferkoepfl-issbruecke": "data/trail-details/oetztal-zwoelferkoepfl-issbruecke.js?v=b7c9db941cf8",
-        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a"
+        "oetztal-sattele-runde-ochsengarten": "data/trail-details/oetztal-sattele-runde-ochsengarten.js?v=e67d3673c76a",
+        "hall-wattens-st-magdalena-halltal": "data/trail-details/hall-wattens-st-magdalena-halltal.js?v=94f1ea566c98",
+        "hall-wattens-runstboden-runde": "data/trail-details/hall-wattens-runstboden-runde.js?v=2f17e014fc8d",
+        "hall-wattens-walderalm-krokus": "data/trail-details/hall-wattens-walderalm-krokus.js?v=bd74ed60a107",
+        "hall-wattens-besinnungsweg-absam-gnadenwald": "data/trail-details/hall-wattens-besinnungsweg-absam-gnadenwald.js?v=2a97ef88c7ba",
+        "hall-wattens-gnadenwald-baumpfad": "data/trail-details/hall-wattens-gnadenwald-baumpfad.js?v=88ee16e51018",
+        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1813,6 +1819,12 @@
     "osttirol-berghaus-aussergschloess": "tyrol",
     "oetztal-zwoelferkoepfl-issbruecke": "tyrol",
     "oetztal-sattele-runde-ochsengarten": "tyrol",
+    "hall-wattens-st-magdalena-halltal": "tyrol",
+    "hall-wattens-runstboden-runde": "tyrol",
+    "hall-wattens-walderalm-krokus": "tyrol",
+    "hall-wattens-besinnungsweg-absam-gnadenwald": "tyrol",
+    "hall-wattens-gnadenwald-baumpfad": "tyrol",
+    "hall-wattens-piepmatzweg-wattens": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2762,6 +2774,12 @@
     "dmo-belluno-sentiero-delle-creste": "sentiero-delle-creste-nevegal",
     "oetztal-zwoelferkoepfl-issbruecke": "zwoelferkoepfl-issbruecke",
     "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
+    "hall-wattens-st-magdalena-halltal": "st-magdalena-halltal",
+    "hall-wattens-runstboden-runde": "runstboden-runde-absam",
+    "hall-wattens-walderalm-krokus": "walderalm-krokus-gnadenwald",
+    "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
+    "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
+    "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3640,6 +3658,12 @@
     "sentiero-delle-creste-nevegal": "dmo-belluno-sentiero-delle-creste",
     "zwoelferkoepfl-issbruecke": "oetztal-zwoelferkoepfl-issbruecke",
     "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
+    "st-magdalena-halltal": "hall-wattens-st-magdalena-halltal",
+    "runstboden-runde-absam": "hall-wattens-runstboden-runde",
+    "walderalm-krokus-gnadenwald": "hall-wattens-walderalm-krokus",
+    "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
+    "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
+    "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

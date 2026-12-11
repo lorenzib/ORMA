@@ -6817,6 +6817,54 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "url": "https://www.outdooractive.com/de/r/1548532",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "All’Alpengasthof St. Magdalena nella valle di Hall",
+      "quote": "T2 · Media · Distanza 7,2 km · Durata 4:00 h · Salita 516 m · Discesa 516 m · Punto più alto 1.288 m · Punto più basso 777 m · “Questo percorso conduce nella valle di Hall avvolta da un’aura di benedizione”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-runstboden-runde": {
+      "url": "https://www.outdooractive.com/de/r/6789979",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Il giro Runstboden nella valle di Hall",
+      "quote": "T1 · Facile · Distanza 4,6 km · Durata 1:30 h · Salita 186 m · Discesa 188 m · Punto più alto 916 m · Punto più basso 731 m · “Salendo lungo la strada forestale verso il Runstboden a ovest sopra la valle di Hall”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "url": "https://www.outdooractive.com/de/r/6031307",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Percorso di riflessione Absam - Gnadenwald",
+      "quote": "T1 · Facile · Distanza 3,8 km · Durata 1:05 h · Salita 130 m · Discesa 16 m · Punto più alto 908 m · Punto più basso 777 m · “Un giro perfetto per il pomeriggio della domenica!”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "url": "https://www.outdooractive.com/de/r/23677911",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol",
+      "quote": "Facile · Distanza 2,2 km · Durata 0:35 h · Salita 61 m · Discesa 67 m · Punto più alto 920 m · Punto più basso 873 m · “Lungo il tranquillo margine del bosco vengono presentati 16 tipi di piante autoctone”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-walderalm-krokus": {
+      "url": "https://www.outdooractive.com/de/r/802174399",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Alla fioritura dei crochi sulla Walderalm",
+      "quote": "T1 · Media · Distanza 9,4 km · Durata 4:30 h · Salita 619 m · Discesa 620 m · Punto più alto 1.502 m · Punto più basso 891 m · “Da St. Michael sul plateau di Gnadenwald fino alla Walderalm”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "url": "https://www.outdooractive.com/de/r/21897049",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Piepmatzweg facile escursione a Wattens, Tirol",
+      "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
     }
   }
 }

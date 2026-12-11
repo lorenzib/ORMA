@@ -3986,6 +3986,118 @@
         "highPoint": 838
       }
     },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "highPoint": 924,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Region Hall-Wattens, Percorso di riflessione Absam - Gnadenwald (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/6031307",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "highPoint": 941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 941
+      }
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "highPoint": 864,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Region Hall-Wattens, Piepmatzweg facile escursione a Wattens, Tirol (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/21897049",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "hall-wattens-runstboden-runde": {
+      "highPoint": 925,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Region Hall-Wattens, Il giro Runstboden nella valle di Hall (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/6789979",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "highPoint": 1288,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Region Hall-Wattens, All’Alpengasthof St. Magdalena nella valle di Hall (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/1548532",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "hall-wattens-walderalm-krokus": {
+      "highPoint": 1505,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Region Hall-Wattens, Alla fioritura dei crochi sulla Walderalm (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/802174399",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "hausham-huberspitz-gindelalm": {
       "highPoint": 1271,
       "recommended": {

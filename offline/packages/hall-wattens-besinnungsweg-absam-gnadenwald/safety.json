@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hall-wattens-besinnungsweg-absam-gnadenwald",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 146,
+    "highestPointM": 924,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 47.308252,
+    "lng": 11.518865,
+    "label": "The Walderkapelle on the Gnadenwald road, below the Halltal"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path runs through the Karwendel nature park and bird reserve: the board asks that dogs are not let off the lead and that you stay on the signed path.",
+    "The start at the Walderkapelle and the end at St. Martin are on short stretches of lane: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Besinnungsweg from Absam to St. Martin in Gnadenwald": "Il Besinnungsweg da Absam a St. Martin in Gnadenwald",
+    "The Walderkapelle on the Gnadenwald road, below the Halltal": "La cappella Walder sulla strada per Gnadenwald, sotto l’Halltal",
+    "The path runs through the Karwendel nature park and bird reserve: the board asks that dogs are not let off the lead and that you stay on the signed path.": "Il sentiero attraversa il parco naturale e la riserva per gli uccelli del Karwendel: l’ente turistico chiede di non lasciare liberi i cani e di restare sul sentiero segnalato.",
+    "The start at the Walderkapelle and the end at St. Martin are on short stretches of lane: keep your dog on a short lead there.": "La partenza alla cappella Walder e l’arrivo a St. Martin sono su brevi tratti di stradina: tieni il cane al guinzaglio corto."
+  }
+}

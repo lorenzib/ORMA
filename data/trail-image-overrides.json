@@ -4083,6 +4083,96 @@
       }
     },
     {
+      "id": "hall-wattens-besinnungsweg-absam-gnadenwald",
+      "approvedReviewId": "orma-route-map-hall-wattens-besinnungsweg-absam-gnadenwald",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-besinnungsweg-absam-gnadenwald-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-besinnungsweg-absam-gnadenwald-route-map.jpg",
+        "imageAlt": "Route map of The Besinnungsweg from Absam to St. Martin in Gnadenwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hall-wattens-gnadenwald-baumpfad",
+      "approvedReviewId": "orma-route-map-hall-wattens-gnadenwald-baumpfad",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-gnadenwald-baumpfad-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-gnadenwald-baumpfad-route-map.jpg",
+        "imageAlt": "Route map of The Gnadenwald tree trail along the forest edge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hall-wattens-piepmatzweg-wattens",
+      "approvedReviewId": "orma-route-map-hall-wattens-piepmatzweg-wattens",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-piepmatzweg-wattens-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-piepmatzweg-wattens-route-map.jpg",
+        "imageAlt": "Route map of The Piepmatzweg up the Vögelsberg above Wattens: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hall-wattens-runstboden-runde",
+      "approvedReviewId": "orma-route-map-hall-wattens-runstboden-runde",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-runstboden-runde-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-runstboden-runde-route-map.jpg",
+        "imageAlt": "Route map of The Runstboden round above the Halltal from Absam: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hall-wattens-st-magdalena-halltal",
+      "approvedReviewId": "orma-route-map-hall-wattens-st-magdalena-halltal",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-st-magdalena-halltal-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-st-magdalena-halltal-route-map.jpg",
+        "imageAlt": "Route map of Up the Halltal to St. Magdalena by the Fluchtsteig: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hall-wattens-walderalm-krokus",
+      "approvedReviewId": "orma-route-map-hall-wattens-walderalm-krokus",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
+        "heroImage": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
+        "imageAlt": "Route map of Up to the Walderalm from St. Michael in Gnadenwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "hausham-huberspitz-gindelalm",
       "approvedReviewId": "mapillary-hausham-huberspitz-gindelalm-on-route",
       "approvedAt": "2026-12-04T23:00:00.000Z",

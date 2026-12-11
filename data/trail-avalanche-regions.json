@@ -1298,6 +1298,47 @@
       ],
       "highPoint": 838
     },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 924
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 941
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "regions": [
+        "AT-07-15"
+      ],
+      "highPoint": 864
+    },
+    "hall-wattens-runstboden-runde": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 925
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1288
+    },
+    "hall-wattens-walderalm-krokus": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1505
+    },
     "imagna-la-passata-brumano": {
       "regions": [
         "IT-25-BG-02"

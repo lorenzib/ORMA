@@ -99351,6 +99351,413 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'hall-wattens-st-magdalena-halltal': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “All’Alpengasthof St. Magdalena nella valle di Hall”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // The board’s out-and-back: 7.2 km, 516 m up and down, 4:00 h, Media, T2 (“Der Retourweg verläuft entsprechend”). Drawn 7.12 km on 17 OSM ways, guide 100% / line 100%, 99% walked twice, declared out-and-back. The page offers the forest road (Solewanderweg) or the Fluchtsteig; the board’s line takes the Fluchtsteig both ways. Commune: Absam (2012 lead order, map unlabelled: lead throughout); Karwendel nature park (advice to keep dogs on a lead). Roads: no tertiary or bigger road; 300 m of the Halltal access lane at the start. OSM: about 1.9 km each way of sac_scale mountain_hiking (T2): T2 caution line. Board months May to October. Photo: Commons “Sankt Magdalena im Halltal 2016-07 (4).jpg” (CC BY-SA 4.0, 2 m from the line) could not be fetched (Commons API throttled): map picture, on the photo sheet.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Halltal – St. Magdalena (Absam, Karwendel)",
+      distance: 7.2,
+      elevation: 516,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out to St. Magdalena by the Fluchtsteig and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Halltal walkers’ car park at the entrance to the Halltal above Absam; buses 502 and 503 stop at “Absam Bettelwurfsiedlung”, a few minutes’ walk away.",
+        "sequence": "Walk into the Halltal on the forest road of the Solewanderweg. After about 40 minutes turn left onto the Fluchtsteig, a mountain path, and follow it up to St. Magdalena, with the steep Bettelwurf walls on your left and the Speckkar walls in the distance. St. Magdalena has an old church and the Alpengasthof. Come back the same way.",
+        "switches": "Forest road into the Halltal; left onto the Fluchtsteig after about 40 minutes; up to St. Magdalena; back the same way.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, All’Alpengasthof St. Magdalena nella valle di Hall (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1548532",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of St. Magdalena in the Halltal or the Fluchtsteig below the Bettelwurf walls (Commons “Sankt Magdalena im Halltal 2016-07 (4).jpg”, CC BY-SA 4.0, is 2 m from the line)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from The Halltal walkers’ car park above Absam, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Halltal walkers’ car park, the Solewanderweg into the Halltal and the Fluchtsteig up to St. Magdalena, out and back, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.2 km there and back, 516 m up and down, 4:00 h, between 777 m at the Halltal car park and 1,288 m at St. Magdalena (Tourismusverband Region Hall-Wattens on Outdooractive). The line ORMA drew from the board’s line measures 7.1 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “All’Alpengasthof St. Magdalena nella valle di Hall” (its tour page, with figures and line)",
+          "Marktgemeinde Absam, Verordnung über Pflichten der Hundehalter (Gemeinderat 15 March 2012, absam.at): a lead of at most 2 m in public facilities and in the areas coloured yellow on its map; the map is an unlabelled cadastral plan of the village and the valley-floor fields, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km each way is the Fluchtsteig, a mountain path (graded T2) up a rocky valley side: wear proper shoes and keep your dog close","The Halltal is a rocky valley under steep walls: stay on the path, where stones can fall after rain"],
+      terrainType: "Forest road and a mountain path",
+      shadeDescription: "Mostly shaded: the path climbs through the mountain forest of the Halltal, with open scree in places.",
+      terrainDescription: "A mountain walk into the Halltal in the Karwendel, under the great Bettelwurf walls, on a mountain path up to St. Magdalena, a pilgrimage church and inn high in the valley, and back the same way.",
+      waterDescription: "The Alpengasthof St. Magdalena serves food and drink in season. Bring water and a bowl for the climb.",
+      dogNotes: "Absam’s commune order (2012) asks for a lead of at most 2 m in the areas marked on its map, round the village and the fields of the valley floor. The map has no labels, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. The Karwendel nature park asks walkers to keep dogs on a lead.",
+      tips: "Start at the Halltal car park: about 7.2 km there and back with 516 m of climb, about 4 h. The Fluchtsteig is a mountain path: for sure-footed walkers and dogs.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, All’Alpengasthof St. Magdalena nella valle di Hall", url: "https://www.outdooractive.com/de/r/1548532" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.308252, lng: 11.518865, label: "The Halltal walkers’ car park above Absam" },
+      desc: "A mountain walk from the Halltal car park above Absam up the Fluchtsteig to St. Magdalena, under the Bettelwurf walls, and back the same way. 7.2 km, about 4 h."
+    },
+    'hall-wattens-runstboden-runde': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “Il giro Runstboden nella valle di Hall”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 4.6 km, 186 m up and 188 m down, 1:30 h, Facile, T1. Drawn 4.59 km on 14 OSM ways, guide 100% / line 100%, clean loop. The page offers two ways back (beside the Halltal road, or by the Bergerkapelle and the Walderkapelle); the board’s line takes the first (owner rule of 30 Nov: build the board’s own line). Commune: Absam (2012 lead order, map unlabelled: lead throughout). Roads: no tertiary or bigger road; lanes about 21% (Sportplatzweg, Frauental). OSM: no T2. Board months April to October. No photo fetched: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Absam – Runstboden (Halltal)",
+      distance: 4.6,
+      elevation: 186,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the sports ground up to the Runstboden and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Absam sports ground; buses stop at “Absam Eichat Bettelwurfsiedlung”, about 5 minutes on foot.",
+        "sequence": "Climb on the forest road west above the Halltal to the Runstboden, where a bench waits at the highest point. From there the path goes north down into the Halltal. Walk back beside the Halltal road to the sports ground.",
+        "switches": "Forest road up to the Runstboden; down north into the Halltal; back beside the Halltal road to the sports ground.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Il giro Runstboden nella valle di Hall (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/6789979",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest road to the Runstboden or the view into the Halltal above Absam): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.6 km from The Absam sports ground, at the foot of the Halltal, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Absam sports ground, up the forest road to the Runstboden and back beside the Halltal road, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.6 km, 186 m up and 188 m down, 1:30 h, between 731 m and 916 m (Tourismusverband Region Hall-Wattens on Outdooractive). The line ORMA drew from the board’s line measures 4.6 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Il giro Runstboden nella valle di Hall” (its tour page, with figures and line)",
+          "Marktgemeinde Absam, Verordnung über Pflichten der Hundehalter (Gemeinderat 15 March 2012, absam.at): a lead of at most 2 m in public facilities and in the areas coloured yellow on its map; the map is an unlabelled cadastral plan of the village and the valley-floor fields, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start and end are on quiet lanes by the sports ground, and the way back runs beside the Halltal road: keep your dog on a short lead there","Forestry work may close the forest road for a time: follow the signs"],
+      terrainType: "Forest roads and quiet lanes",
+      shadeDescription: "Mostly shaded: the forest road climbs through the woods.",
+      terrainDescription: "An easy loop above Absam: a steady forest road up through the woods to a bench on the Runstboden, high above the mouth of the Halltal, and back down into the valley.",
+      waterDescription: "No inn on the way. Bring water and a bowl.",
+      dogNotes: "Absam’s commune order (2012) asks for a lead of at most 2 m in the areas marked on its map, round the village and the fields of the valley floor. The map has no labels, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Absam sports ground: about 4.6 km with 186 m of climb, about 1 h 30. The board lists it from April to October.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Il giro Runstboden nella valle di Hall", url: "https://www.outdooractive.com/de/r/6789979" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.305464, lng: 11.511056, label: "The Absam sports ground, at the foot of the Halltal" },
+      desc: "An easy loop from the Absam sports ground up the forest road to a bench on the Runstboden above the Halltal, and back into the valley. 4.6 km, about 1 h 30."
+    },
+    'hall-wattens-besinnungsweg-absam-gnadenwald': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “Percorso di riflessione Absam - Gnadenwald”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, with no return: 3.8 km, 130 m up and 16 m down, 1:05 h, Facile, T1; built there and back on the same path (7.6 km, 146 m up and down). Drawn 3.75 km on 14 OSM ways, guide 100% / line 100%, clean line. A themed reflection path with nine stations through the woods and the forest edge: a nature walk (owner call of 5 December 2026 on themed trails). Commune: Absam, then Gnadenwald (lead throughout); the page itself asks that dogs are not let off the lead, in the Karwendel nature park and bird reserve. Roads: no tertiary or bigger road; lanes about 15% (service lanes at the Walderkapelle and St. Martin). OSM: no T2. Board months March to November. No photo fetched: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Absam – Gnadenwald St. Martin",
+      distance: 7.6,
+      elevation: 146,
+      hours: '2.3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Tourismusverband Region Hall-Wattens publishes this path one way on Outdooractive, from the Walderkapelle to St. Martin (3.8 km, 130 m up and 16 m down, 1 h 05), and gives no return. ORMA walks it there and back on the same path: 7.6 km with 146 m up and 146 m down. The time, about 2 h 20, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Halltal entrance car park above Absam; buses 502 and 503 stop at “Absam Eichat Bettelwurfsiedlung”, about 5 minutes on foot. The path begins north of the Walderbrücke inn, at the Walderkapelle.",
+        "sequence": "From north of the Walderbrücke inn a footpath leads towards Gnadenwald to the Besinnungsweg, which runs from the Walderkapelle to the convent of St. Martin. The path is well signed. Nine stations along the way invite you to stop and look. At St. Martin turn round and walk back the same way.",
+        "switches": "Footpath north of the Walderbrücke inn to the Walderkapelle; the signed Besinnungsweg to St. Martin; back the same way.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Percorso di riflessione Absam - Gnadenwald (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/6031307",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Besinnungsweg at the forest edge between Absam and Gnadenwald, with the Karwendel above): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from The Walderkapelle on the Gnadenwald road, below the Halltal, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The signed Besinnungsweg from the Walderkapelle to the convent of St. Martin, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.8 km, 130 m up and 16 m down, 1 h 05 (Tourismusverband Region Hall-Wattens on Outdooractive). There and back on the same path: 7.6 km, 146 m up and 146 m down, between 777 m and 908 m; about 2 h 20 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Percorso di riflessione Absam - Gnadenwald” (its tour page, with figures and line)",
+          "Marktgemeinde Absam, Verordnung über Pflichten der Hundehalter (Gemeinderat 15 March 2012, absam.at): a lead of at most 2 m in public facilities and in the areas coloured yellow on its map; the map is an unlabelled cadastral plan of the village and the valley-floor fields, so ORMA says lead throughout",
+          "Gemeinde Gnadenwald, Verordnung über Pflichten der Hundehalter (Gemeinderat 17 December 2020, gnadenwald.gv.at): a lead on named paths, among them the Erholungsweg from the Absam boundary to Mairbach, the Larchtalweg and the Franz-M.-Omasta-Weg; ORMA could not match these names to the line with certainty, so it says lead throughout",
+          "Tourismusverband Region Hall-Wattens, Besinnungsweg page (Outdooractive, read 10 December 2026): „Bitte keine Hunde frei laufen lassen“, in the Karwendel nature park and bird reserve",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path runs through the Karwendel nature park and bird reserve: the board asks that dogs are not let off the lead and that you stay on the signed path","The start at the Walderkapelle and the end at St. Martin are on short stretches of lane: keep your dog on a short lead there"],
+      terrainType: "Woodland path and forest edge",
+      shadeDescription: "Mostly shaded: the path runs in and along the edge of the forest.",
+      terrainDescription: "A quiet, gently rising path along the forest edge at the foot of the Karwendel, with nine stations for reflection, from the Walderkapelle to the convent of St. Martin on the Gnadenwald plateau, and back.",
+      waterDescription: "The Walderbrücke inn at the start and the Martinsstuben by St. Martin serve food and drink. Bring water and a bowl.",
+      dogNotes: "Absam’s commune order (2012) asks for a lead of at most 2 m in the areas marked on its map, round the village and the fields of the valley floor. The map has no labels, so keep your dog on a short lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. The path then enters Gnadenwald, whose order (2020) asks for a lead on named paths. The board asks that dogs are not let off the lead on this path, which runs through the Karwendel nature park.",
+      tips: "Start at the Walderkapelle below the Halltal: about 7.6 km there and back with 146 m of climb, about 2 h 20. The board lists it from March to November.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Percorso di riflessione Absam - Gnadenwald", url: "https://www.outdooractive.com/de/r/6031307" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.308252, lng: 11.518865, label: "The Walderkapelle on the Gnadenwald road, below the Halltal" },
+      desc: "A quiet reflection path with nine stations along the forest edge from Absam to the convent of St. Martin in Gnadenwald, and back. 7.6 km, about 2 h 20."
+    },
+    'hall-wattens-gnadenwald-baumpfad': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, with no return (the page says it can be walked in either direction, 45 to 60 minutes each way): 2.2 km, 61 m up and 67 m down, 0:35 h, Facile; built there and back on the same path (4.4 km, 128 m up and down). Drawn 2.15 km on 8 OSM ways, guide 100% / line 100%, clean line. A themed tree trail with sixteen stations along the forest edge: a nature walk. Commune: Gnadenwald (2020 order on named paths, not matched with certainty: lead throughout). Roads: no tertiary or bigger road; lanes about 22% (permissive service lanes). OSM: no T2. No board months; season from the high point (920 m). No photo fetched: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gnadenwald – St. Martin to St. Michael",
+      distance: 4.4,
+      elevation: 128,
+      hours: '1.45',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Tourismusverband Region Hall-Wattens publishes this path one way on Outdooractive (2.2 km, 61 m up and 67 m down, 35 minutes) and says it can be walked in either direction. ORMA walks it there and back on the same path: 4.4 km with 128 m up and 128 m down. The time, about 1 h 25, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the public car park by the toll station of the Hinterhornalm road in Gnadenwald, near the convent of St. Martin; regional bus 3 from Hall runs to Gnadenwald St. Martin.",
+        "sequence": "Follow the signed tree trail along the quiet forest edge at the foot of the Karwendel, from St. Martin towards St. Michael. Sixteen stations present native trees and shrubs, with drawings of their leaves, flowers and fruit. From every station you can see the Karwendel peaks: the Speckkarspitze, the Großer Bettelwurf and the Hundskopf. Walk back the same way.",
+        "switches": "The signed tree trail along the forest edge from St. Martin towards St. Michael; back the same way.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/23677911",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Gnadenwald tree trail at the forest edge, with the Karwendel peaks): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from The car park at the Hinterhornalm toll station, Gnadenwald, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Hinterhornalm toll-station car park, the signed Gnadenwald tree trail (Baumpfad) from St. Martin over to St. Michael, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 61 m up and 67 m down, 35 minutes (Tourismusverband Region Hall-Wattens on Outdooractive). There and back on the same path: 4.4 km, 128 m up and 128 m down, between 873 m and 920 m; about 1 h 25 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol” (its tour page, with figures and line)",
+          "Gemeinde Gnadenwald, Verordnung über Pflichten der Hundehalter (Gemeinderat 17 December 2020, gnadenwald.gv.at): a lead on named paths, among them the Erholungsweg from the Absam boundary to Mairbach, the Larchtalweg and the Franz-M.-Omasta-Weg; ORMA could not match these names to the line with certainty, so it says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Short stretches are on service lanes near St. Martin and St. Michael: keep your dog on a short lead there"],
+      terrainType: "Forest-edge path and gravel paths",
+      shadeDescription: "Mostly shaded: the path follows the edge of the forest.",
+      terrainDescription: "A gentle, almost flat themed path along the forest edge on the Gnadenwald plateau, with sixteen stations on native trees and shrubs and the Karwendel peaks above, and back the same way.",
+      waterDescription: "The Speckbacherhof and the Martinsstuben near the path serve food and drink. Bring a bowl.",
+      dogNotes: "Gnadenwald’s commune order (2020) asks for a lead on a list of named paths on the plateau, among them the Erholungsweg from the Absam boundary. ORMA could not match them to this walk with certainty, so keep your dog on a lead throughout. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Hinterhornalm toll station car park in Gnadenwald: about 4.4 km there and back with 128 m of climb, about 1 h 25.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Sentiero tra gli alberi escursione facile a Gnadenwald, Tirol", url: "https://www.outdooractive.com/de/r/23677911" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.31984, lng: 11.551774, label: "The car park at the Hinterhornalm toll station, Gnadenwald" },
+      desc: "An easy themed path along the forest edge in Gnadenwald, with sixteen stations on native trees and shrubs below the Karwendel peaks, and back. 4.4 km, about 1 h 25."
+    },
+    'hall-wattens-walderalm-krokus': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “Alla fioritura dei crochi sulla Walderalm”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // The board’s line goes up to the Walderalm and back down mostly the same way: 9.4 km, 619 m up and 620 m down, 4:30 h, Media, T1. Drawn 9.30 km on 27 OSM ways, guide 100% / line 100%, 86% walked twice (the short meadow path up to the alm is the only part not walked twice), declared out-and-back. Commune: Gnadenwald (2020 order on named paths, not matched with certainty: lead throughout); grazed alm in summer: Almschutz line. Roads: no tertiary or bigger road; lanes 2% (170 m residential lane at the start). OSM: 340 m sac_scale mountain_hiking (the meadow path to the alm). Board months: all year (a spring crocus walk). No photo fetched: map picture.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Gnadenwald St. Michael – Walderalm",
+      distance: 9.4,
+      elevation: 619,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up to the Walderalm and back down the same way, with a short meadow path to the alm at the top, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the walkers’ car park in St. Michael on the Gnadenwald plateau; regional bus 3 stops at “Gnadenwald/Kranzach”.",
+        "sequence": "Cross the road; a signpost shows the way up to the Walderalm. The path climbs steeply in many hairpins through the forest, with views across to the mountains opposite and over the Inn valley. After a good hour you reach the forest road that comes from the Hinterhornalm. Follow it almost flat to the Walderalm (1,511 m), or take the small path a little before it up over a meadow to the alm. From the alm you look north into the Karwendel and south to the Tux and Ziller valley Alps. Come back the same way.",
+        "switches": "Across the road and up the signed forest path in hairpins; onto the forest road from the Hinterhornalm; almost flat to the Walderalm; back the same way.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Alla fioritura dei crochi sulla Walderalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802174399",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Walderalm meadows in crocus time or the view from the Walderalm to the Karwendel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.4 km from The walkers’ car park in St. Michael, Gnadenwald, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 9.3 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "The signed path from St. Michael up to the Walderalm and the forest road from the Hinterhornalm, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.4 km, 619 m up and 620 m down, 4:30 h, between 891 m in St. Michael and 1,502 m (Tourismusverband Region Hall-Wattens on Outdooractive). The line ORMA drew from the board’s line measures 9.3 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Alla fioritura dei crochi sulla Walderalm” (its tour page, with figures and line)",
+          "Gemeinde Gnadenwald, Verordnung über Pflichten der Hundehalter (Gemeinderat 17 December 2020, gnadenwald.gv.at): a lead on named paths, among them the Erholungsweg from the Absam boundary to Mairbach, the Larchtalweg and the Franz-M.-Omasta-Weg; ORMA could not match these names to the line with certainty, so it says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb through the forest is steep, in many hairpins: take your time with your dog on hot days","Cattle graze the Walderalm in summer: keep your dog on a short lead there and give the herd room","The forest road from the Hinterhornalm is used by alm and forestry vehicles: keep your dog close"],
+      terrainType: "Steep forest path and forest road",
+      shadeDescription: "Mostly shaded on the climb through the forest; open meadows at the alm.",
+      terrainDescription: "A steady mountain walk from the Gnadenwald plateau up a steep forest path and a forest road to the Walderalm, an alm on open meadows with wide views into the Karwendel and across the Inn valley, famous for its crocuses in spring.",
+      waterDescription: "The Walderalm serves food and drink in season. Bring water and a bowl for the climb.",
+      dogNotes: "Gnadenwald’s commune order (2020) asks for a lead on a list of named paths on the plateau, among them the Erholungsweg from the Absam boundary. ORMA could not match them to this walk with certainty, so keep your dog on a lead throughout. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away.",
+      tips: "Start at the St. Michael car park: about 9.4 km there and back with 619 m of climb, about 4 h 30. The meadows are full of crocuses in spring.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Alla fioritura dei crochi sulla Walderalm", url: "https://www.outdooractive.com/de/r/802174399" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.322528, lng: 11.587036, label: "The walkers’ car park in St. Michael, Gnadenwald" },
+      desc: "A mountain walk from St. Michael in Gnadenwald up a steep forest path to the Walderalm, with views into the Karwendel, and back the same way. 9.4 km, about 4 h 30."
+    },
+    'hall-wattens-piepmatzweg-wattens': {
+      // Hand audit: 10 December 2026, verified on arrival (Tourismusverband Region Hall-Wattens on Outdooractive, queue row 57, screened 10 December 2026; Austrian dog standard of 27 October 2026; commune orders of Absam (2012), Gnadenwald (2020) and Wattens (2025)).
+      // Tourismusverband Region Hall-Wattens on Outdooractive: “Piepmatzweg facile escursione a Wattens, Tirol”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way uphill, with no return: 2.1 km, 301 m up, 1:30 h, Facile, T1; built there and back on the same path (4.2 km, 301 m up and down). Drawn 2.06 km on 4 OSM ways, guide 100% / line 100%, clean line. A family play and theme trail with twelve stations along the natural sledge run: a nature walk on a forest track (owner call of 5 December 2026 on themed trails). Commune: Wattens (2025 order, hand-drawn map: lead throughout). Roads: 140 m of the Vögelsberg road (tertiary) at the top, 280 m there and back, under the 300 m road limit; lanes about 12%. OSM: no T2. Board months May to October; a sledge run in winter. No photo fetched: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wattens – Vögelsberg",
+      distance: 4.2,
+      elevation: 301,
+      hours: '2.1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Tourismusverband Region Hall-Wattens publishes this trail one way uphill on Outdooractive (2.1 km, 301 m up, 1 h 30), and gives no return. ORMA walks it there and back on the same path: 4.2 km with 301 m up and 301 m down. The time, about 2 h 05, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in Wattens (car park or short-stay zone) and walk to the foot of the Piepmatzweg on the Vögelsbergweg; bus 456 runs to Wattens.",
+        "sequence": "Follow the Piepmatzweg uphill along the natural sledge run on the Vögelsberg. Twelve stations with play installations tell the legend of the Vögelsberg, the story of the Piepmatze and the giants. At the top the trail meets the Vögelsberg road. Walk back down the same way.",
+        "switches": "Up the Piepmatzweg along the sledge run; at the Vögelsberg road at the top, back down the same way.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Piepmatzweg facile escursione a Wattens, Tirol (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/21897049",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Piepmatzweg forest track or one of its play stations on the Vögelsberg): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from The foot of the Piepmatzweg, Vögelsbergweg in Wattens, as Tourismusverband Region Hall-Wattens on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the foot of the Vögelsbergweg in Wattens, the Piepmatzweg play and theme trail up along the Vögelsberg sledge run, as Tourismusverband Region Hall-Wattens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 301 m up, 1 h 30 (Tourismusverband Region Hall-Wattens on Outdooractive). There and back on the same path: 4.2 km, 301 m up and 301 m down, between 571 m in Wattens and 873 m on the Vögelsberg; about 2 h 05 measured by ORMA (DIN 33466), since the board times the trail one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Piepmatzweg facile escursione a Wattens, Tirol” (its tour page, with figures and line)",
+          "Marktgemeinde Wattens, Verordnung über die Pflichten der Hundehalter (Gemeinderat 12 June 2025, wattens.com): a lead or a muzzle in the areas hatched on its maps, which take in the field roads, the bank of the Inn and the forest slopes; the hatching is hand-drawn, so ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); the Karwendel nature park asks walkers to keep dogs on a lead (karwendel.org, Verhaltensregeln, advice)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["At the top the trail meets the Vögelsberg road for about 140 m: keep your dog on a short lead there","The trail is busy with families and children at the play stations: keep your dog on a short lead there","In winter the track is a sledge run: walk it from May to October"],
+      terrainType: "Forest track and a short road stretch",
+      shadeDescription: "Partly shaded: the track climbs through the forest and across open clearings.",
+      terrainDescription: "A family theme trail that climbs steadily through the forest above Wattens along a natural sledge run, past twelve play stations telling the legend of the Vögelsberg, and back down the same way.",
+      waterDescription: "No inn on the way. Bring water and a bowl for the climb.",
+      dogNotes: "Wattens’ commune order (2025) asks for a lead or a muzzle in the areas marked on its maps, which take in the forest slopes. The marking is hand-drawn, so keep your dog on a lead for the whole walk. In the village Tyrolean law requires a lead or a muzzle, and both on buses. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the foot of the Piepmatzweg in Wattens: about 4.2 km there and back with 301 m of climb, about 2 h 05. The trail is lit on Wednesday and Thursday evenings until 11 pm.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Piepmatzweg facile escursione a Wattens, Tirol", url: "https://www.outdooractive.com/de/r/21897049" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
+      desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
     }
   };
 

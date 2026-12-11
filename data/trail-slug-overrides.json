@@ -3793,6 +3793,36 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "name": "Up the Halltal to St. Magdalena by the Fluchtsteig",
+      "slug": "st-magdalena-halltal",
+      "gloss": "an out-and-back from the Halltal car park above Absam into the Halltal, below the Bettelwurf walls, on the Fluchtsteig mountain path up to the old pilgrimage church and inn of St. Magdalena, and back the same way"
+    },
+    "hall-wattens-runstboden-runde": {
+      "name": "The Runstboden round above the Halltal from Absam",
+      "slug": "runstboden-runde-absam",
+      "gloss": "a loop from the Absam sports ground up the forest road to the Runstboden west above the Halltal, with a bench at the top, and down into the Halltal and back beside the Halltal road"
+    },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "name": "The Besinnungsweg from Absam to St. Martin in Gnadenwald",
+      "slug": "besinnungsweg-absam-gnadenwald",
+      "gloss": "a there-and-back walk on the Besinnungsweg, a reflection path with nine stations, from the Walderkapelle below the Halltal along the forest edge at the foot of the Karwendel to the convent of St. Martin in Gnadenwald"
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "name": "The Gnadenwald tree trail along the forest edge",
+      "slug": "gnadenwald-baumpfad",
+      "gloss": "a there-and-back walk on the Gnadenwald tree trail, which presents sixteen native trees and shrubs along the forest edge between the convent of St. Martin and St. Michael, with the Karwendel peaks above"
+    },
+    "hall-wattens-walderalm-krokus": {
+      "name": "Up to the Walderalm from St. Michael in Gnadenwald",
+      "slug": "walderalm-krokus-gnadenwald",
+      "gloss": "a walk from St. Michael on the Gnadenwald plateau up a steep forest path in many hairpins to the forest road from the Hinterhornalm, and almost flat to the Walderalm at 1,511 m, with the Karwendel to the north and the Tux and Ziller valley Alps to the south; back the same way"
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "name": "The Piepmatzweg up the Vögelsberg above Wattens",
+      "slug": "piepmatzweg-wattens",
+      "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
     }
   }
 }
