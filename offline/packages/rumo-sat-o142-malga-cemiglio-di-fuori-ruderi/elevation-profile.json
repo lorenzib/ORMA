@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi",
+  "distanceKm": 5.5,
+  "ascentM": 583,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1283
+    },
+    {
+      "km": 0.4,
+      "elev": 1324
+    },
+    {
+      "km": 0.8,
+      "elev": 1429
+    },
+    {
+      "km": 1.3,
+      "elev": 1541
+    },
+    {
+      "km": 1.7,
+      "elev": 1596
+    },
+    {
+      "km": 2.1,
+      "elev": 1707
+    },
+    {
+      "km": 2.5,
+      "elev": 1792
+    },
+    {
+      "km": 2.7,
+      "elev": 1821
+    },
+    {
+      "km": 2.8,
+      "elev": 1803
+    },
+    {
+      "km": 3.3,
+      "elev": 1696
+    },
+    {
+      "km": 3.7,
+      "elev": 1614
+    },
+    {
+      "km": 4.1,
+      "elev": 1538
+    },
+    {
+      "km": 4.5,
+      "elev": 1456
+    },
+    {
+      "km": 5,
+      "elev": 1332
+    },
+    {
+      "km": 5.4,
+      "elev": 1305
+    },
+    {
+      "km": 5.5,
+      "elev": 1283
+    }
+  ]
+}

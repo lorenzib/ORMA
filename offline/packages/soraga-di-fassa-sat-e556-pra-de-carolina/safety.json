@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "soraga-di-fassa-sat-e556-pra-de-carolina",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 469,
+    "highestPointM": 1694,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 46.398374,
+    "lng": 11.667155,
+    "label": "Parcheggio Hotel Arnica at Barbida - Soraga"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3982201,
+      "lng": 11.6672705,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3986819,
+      "lng": 11.6666839,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3970706,
+      "lng": 11.6673638,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 892 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pra de Carolina from Barbida - Soraga": "Pra de Carolina da Barbida - Soraga",
+    "Parcheggio Hotel Arnica at Barbida - Soraga": "Parcheggio Hotel Arnica a Barbida - Soraga",
+    "About 892 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 892 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

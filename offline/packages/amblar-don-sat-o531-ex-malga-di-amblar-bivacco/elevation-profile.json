@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "amblar-don-sat-o531-ex-malga-di-amblar-bivacco",
+  "distanceKm": 12.4,
+  "ascentM": 746,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 983
+    },
+    {
+      "km": 1,
+      "elev": 1082
+    },
+    {
+      "km": 1.9,
+      "elev": 1173
+    },
+    {
+      "km": 2.8,
+      "elev": 1291
+    },
+    {
+      "km": 3.8,
+      "elev": 1433
+    },
+    {
+      "km": 4.7,
+      "elev": 1555
+    },
+    {
+      "km": 5.7,
+      "elev": 1665
+    },
+    {
+      "km": 6.1,
+      "elev": 1729
+    },
+    {
+      "km": 6.4,
+      "elev": 1718
+    },
+    {
+      "km": 7.4,
+      "elev": 1594
+    },
+    {
+      "km": 8.3,
+      "elev": 1462
+    },
+    {
+      "km": 9.3,
+      "elev": 1327
+    },
+    {
+      "km": 10.2,
+      "elev": 1202
+    },
+    {
+      "km": 11.2,
+      "elev": 1113
+    },
+    {
+      "km": 12.1,
+      "elev": 1010
+    },
+    {
+      "km": 12.4,
+      "elev": 983
+    }
+  ]
+}

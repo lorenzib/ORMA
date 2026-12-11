@@ -521,6 +521,20 @@
         "highPoint": 1585
       }
     },
+    "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
+      "highPoint": 1729,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1729
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -1844,6 +1858,20 @@
         "highPoint": 1453
       }
     },
+    "borgo-d-anaunia-sat-o508-monte-penegal": {
+      "highPoint": 1721,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1721
+      }
+    },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
       "highPoint": 1369,
       "snow": {
@@ -1994,6 +2022,37 @@
         ],
         "likelihood": "likely",
         "highPoint": 2428
+      }
+    },
+    "bresimo-sat-o112-passo-di-val-clapa": {
+      "highPoint": 2289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2289
+      }
+    },
+    "bresimo-sat-o115b-val-malgazza": {
+      "highPoint": 1929,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1929
       }
     },
     "bresimo-sat-preghena-sella-di-zoccolo": {
@@ -2463,6 +2522,38 @@
         }
       }
     },
+    "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni": {
+      "highPoint": 2029,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2029
+      }
+    },
+    "canazei-sat-e698-rifugio-luigi-gorza": {
+      "highPoint": 2483,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2483
+      }
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "highPoint": 1715,
       "snow": {
@@ -2517,6 +2608,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 796
+      }
+    },
+    "cavareno-sat-o527-passo-mendola": {
+      "highPoint": 1371,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1371
       }
     },
     "cembra-castello-segonzano": {
@@ -7543,6 +7646,20 @@
         "highPoint": 2289
       }
     },
+    "moena-sat-e519-passo-carezza": {
+      "highPoint": 1750,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1750
+      }
+    },
     "monferrato-alfiano-natta-colli-pietrosi": {
       "highPoint": 442,
       "snow": {
@@ -12526,6 +12643,20 @@
         }
       }
     },
+    "predaia-sat-o530-malga-vecchia-di-coredo": {
+      "highPoint": 1654,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1654
+      }
+    },
     "predaia-sat-o533-sella-di-favogna": {
       "highPoint": 1583,
       "snow": {
@@ -12536,6 +12667,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1583
+      }
+    },
+    "predaia-sat-o539-pra-grant": {
+      "highPoint": 1387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1387
       }
     },
     "pregasina-punta-larici": {
@@ -12867,6 +13010,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1301
+      }
+    },
+    "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto": {
+      "highPoint": 2382,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2382
       }
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
@@ -13228,6 +13387,38 @@
         "highPoint": 1228
       }
     },
+    "rabbi-sat-o133a-malga-palu": {
+      "highPoint": 2091,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2091
+      }
+    },
+    "rabbi-sat-o172-campo-secco": {
+      "highPoint": 2297,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2297
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -13319,6 +13510,18 @@
         "highPoint": 387
       }
     },
+    "romeno-sat-o535-doss-canestrini-val-verdes": {
+      "highPoint": 944,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 944
+      }
+    },
     "ronzo-chienis-sat-o623-malga-campo-di-arco": {
       "highPoint": 1684,
       "snow": {
@@ -13369,6 +13572,108 @@
         "highPoint": 1578
       }
     },
+    "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
+      "highPoint": 1821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1821
+      }
+    },
+    "rumo-sat-o148-malga-stablei": {
+      "highPoint": 1755,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1755
+      }
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
+      "highPoint": 1986,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1986
+      }
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
+      "highPoint": 1579,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1579
+      }
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
+      "highPoint": 1687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1687
+      }
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss": {
+      "highPoint": 2233,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2233
+      }
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael": {
+      "highPoint": 2277,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2277
+      }
+    },
     "san-martin-vi-goma": {
       "highPoint": 2058,
       "recommended": {
@@ -13397,6 +13702,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1352
+      }
+    },
+    "sarnonico-sat-o514-bait-del-prinz": {
+      "highPoint": 1545,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1545
       }
     },
     "sassom-monte-corno-battisti": {
@@ -14153,6 +14470,46 @@
           "url": "https://www.outdooractive.com/it/r/67981605",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "soraga-di-fassa-sat-e556-pra-de-carolina": {
+      "highPoint": 1694,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1694
+      }
+    },
+    "soraga-di-fassa-sat-e571-col-da-la-polenta": {
+      "highPoint": 1588,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1588
+      }
+    },
+    "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale": {
+      "highPoint": 1700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1700
       }
     },
     "sover-sat-e469-baita-monte-pat": {

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "soraga-di-fassa-sat-e556-pra-de-carolina",
+  "distanceKm": 6.7,
+  "ascentM": 469,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1253
+    },
+    {
+      "km": 0.5,
+      "elev": 1308
+    },
+    {
+      "km": 1,
+      "elev": 1464
+    },
+    {
+      "km": 1.5,
+      "elev": 1515
+    },
+    {
+      "km": 2,
+      "elev": 1591
+    },
+    {
+      "km": 2.6,
+      "elev": 1647
+    },
+    {
+      "km": 3,
+      "elev": 1657
+    },
+    {
+      "km": 3.4,
+      "elev": 1694
+    },
+    {
+      "km": 3.5,
+      "elev": 1690
+    },
+    {
+      "km": 4,
+      "elev": 1662
+    },
+    {
+      "km": 4.5,
+      "elev": 1602
+    },
+    {
+      "km": 5,
+      "elev": 1541
+    },
+    {
+      "km": 5.5,
+      "elev": 1468
+    },
+    {
+      "km": 6,
+      "elev": 1394
+    },
+    {
+      "km": 6.5,
+      "elev": 1265
+    },
+    {
+      "km": 6.7,
+      "elev": 1253
+    }
+  ]
+}

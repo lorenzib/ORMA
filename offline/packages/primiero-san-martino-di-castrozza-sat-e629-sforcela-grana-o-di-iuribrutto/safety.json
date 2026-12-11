@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 663,
+    "highestPointM": 2382,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 46.32739,
+    "lng": 11.78364,
+    "label": "Ponte sul Rio di Iuribrutto, where SAT path 629 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Primiero San Martino di Castrozza asks for dogs on a lead in places open to the public.",
+    "Moena asks for dogs on a lead or muzzled in public places.",
+    "The Paneveggio – Pale di San Martino nature park asks for dogs on a lead everywhere in the park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sforcela Grana - o di Iuribrutto from Ponte sul Rio di Iuribrutto": "Sforcela Grana - o di Iuribrutto da Ponte sul Rio di Iuribrutto",
+    "Ponte sul Rio di Iuribrutto, where SAT path 629 begins": "Il Ponte sul Rio di Iuribrutto, dove inizia il sentiero SAT 629",
+    "Primiero San Martino di Castrozza asks for dogs on a lead in places open to the public.": "Primiero San Martino di Castrozza chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Moena asks for dogs on a lead or muzzled in public places.": "Moena chiede i cani al guinzaglio o con la museruola nei luoghi pubblici.",
+    "The Paneveggio – Pale di San Martino nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Paneveggio – Pale di San Martino chiede i cani sempre al guinzaglio in tutto il parco."
+  }
+}

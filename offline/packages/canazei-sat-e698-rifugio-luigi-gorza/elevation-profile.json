@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canazei-sat-e698-rifugio-luigi-gorza",
+  "distanceKm": 3.5,
+  "ascentM": 433,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2053
+    },
+    {
+      "km": 0.1,
+      "elev": 2043
+    },
+    {
+      "km": 0.3,
+      "elev": 2112
+    },
+    {
+      "km": 0.5,
+      "elev": 2185
+    },
+    {
+      "km": 0.8,
+      "elev": 2274
+    },
+    {
+      "km": 1.1,
+      "elev": 2323
+    },
+    {
+      "km": 1.4,
+      "elev": 2388
+    },
+    {
+      "km": 1.6,
+      "elev": 2454
+    },
+    {
+      "km": 1.8,
+      "elev": 2483
+    },
+    {
+      "km": 1.9,
+      "elev": 2456
+    },
+    {
+      "km": 2.2,
+      "elev": 2398
+    },
+    {
+      "km": 2.4,
+      "elev": 2329
+    },
+    {
+      "km": 2.7,
+      "elev": 2276
+    },
+    {
+      "km": 3,
+      "elev": 2196
+    },
+    {
+      "km": 3.2,
+      "elev": 2125
+    },
+    {
+      "km": 3.5,
+      "elev": 2048
+    }
+  ]
+}

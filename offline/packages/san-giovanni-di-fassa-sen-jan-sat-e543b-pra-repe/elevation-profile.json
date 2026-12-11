@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe",
+  "distanceKm": 2.7,
+  "ascentM": 287,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1302
+    },
+    {
+      "km": 0.2,
+      "elev": 1360
+    },
+    {
+      "km": 0.4,
+      "elev": 1416
+    },
+    {
+      "km": 0.6,
+      "elev": 1459
+    },
+    {
+      "km": 0.8,
+      "elev": 1527
+    },
+    {
+      "km": 1,
+      "elev": 1572
+    },
+    {
+      "km": 1.1,
+      "elev": 1579
+    },
+    {
+      "km": 1.2,
+      "elev": 1565
+    },
+    {
+      "km": 1.4,
+      "elev": 1566
+    },
+    {
+      "km": 1.6,
+      "elev": 1572
+    },
+    {
+      "km": 1.8,
+      "elev": 1526
+    },
+    {
+      "km": 2,
+      "elev": 1469
+    },
+    {
+      "km": 2.2,
+      "elev": 1425
+    },
+    {
+      "km": 2.4,
+      "elev": 1350
+    },
+    {
+      "km": 2.6,
+      "elev": 1307
+    },
+    {
+      "km": 2.7,
+      "elev": 1302
+    }
+  ]
+}
