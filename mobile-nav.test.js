@@ -446,7 +446,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261211-1|20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
       );
     });
   });
@@ -522,7 +522,56 @@ describe('shared navigation hardening', () => {
     expect(footer.dataset.focusedFooter).toBe('true');
   });
 
-  test('a member gets Record a walk, one bell and the dog pill; Dog safety and notifications are in the dog menu for phones', async () => {
+  // Owner, 11 Dec 2026: phones and the app get a menu button at the top right
+  // with what a computer's bar holds. Collections and Dog safety had no place
+  // in any phone menu, and a member's account was four taps away.
+  const styles = fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8');
+  function freshNav(pagePath, summary){
+    window.history.replaceState(null, '', pagePath);
+    document.body.innerHTML = '<nav class="topnav"><a class="brand" href="index.html">ORMA</a><div class="links"></div></nav>';
+    if(summary) window.localStorage.setItem('dolopaws-profile-summary', JSON.stringify(summary));
+    else window.localStorage.removeItem('dolopaws-profile-summary');
+    window.eval(mobileNav);
+    return { frame:{ remove(){ window.history.replaceState(null, '', '/'); window.localStorage.removeItem('dolopaws-profile-summary'); } },
+      links: document.querySelector('.topnav .links') };
+  }
+
+  test('the phone menu button lists the sections, and a member\'s account lines', () => {
+    const guest = freshNav('/collections.html', null);
+    const guestMenu = guest.links.querySelector('.nav-menuwrap .nav-phonemenu');
+    expect(guest.links.querySelectorAll('.nav-menubtn')).toHaveLength(1);
+    expect(guestMenu.hidden).toBe(true);
+    expect([...guestMenu.querySelectorAll('a')].map(a => a.getAttribute('href')))
+      .toEqual(['browse-trails.html', 'collections.html', 'safety-guide.html', 'journal.html']);
+    expect(guestMenu.querySelector('[aria-current="page"]').getAttribute('href')).toBe('collections.html');
+    guest.links.querySelector('.nav-menubtn').click();
+    expect(guestMenu.hidden).toBe(false);
+    expect(guest.links.querySelector('.nav-menubtn').getAttribute('aria-expanded')).toBe('true');
+    guest.frame.remove();
+
+    const member = freshNav('/saved.html', { name:'Eddie', dogs:[] });
+    expect([...member.links.querySelectorAll('.nav-phonemenu a')].map(a => a.getAttribute('href')))
+      .toEqual(['browse-trails.html', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html',
+        'account.html#notifications', 'account.html#details', 'account.html?logout=1']);
+    member.frame.remove();
+
+    // Only at phone width: a computer has the bar itself.
+    expect(styles).toMatch(/\.nav-menuwrap\{display:none;\}/);
+    expect(styles).toMatch(/@media \(max-width:700px\)\{\n  \.nav-menuwrap\{display:block;/);
+  });
+
+  test('My walks lights up in the top bar on its own page', () => {
+    const page = freshNav('/journal.html', { name:'Eddie', dogs:[] });
+    const current = [...page.links.querySelectorAll(':scope > a[aria-current="page"]')].map(a => a.getAttribute('href'));
+    expect(current).toEqual(['journal.html']);
+    page.frame.remove();
+  });
+
+  test('a member\'s phone trail page keeps the tab bar', () => {
+    expect(styles).not.toContain('body.mtrail-active .site-tabbar{display:none;}');
+  });
+
+  test('a member gets one bell and the dog pill; Dog safety and notifications are in the dog menu for phones', async () => {
     // Use a fresh window so event listeners installed by earlier test runs
     // cannot manufacture duplicate renders that a real page never has.
     const frame = document.createElement('iframe');
@@ -537,10 +586,10 @@ describe('shared navigation hardening', () => {
     const nav = isolated.document.querySelector('.topnav');
     const links = nav.querySelector('.links');
     const order = [...links.children].map(el => el.className);
-    expect(order.slice(5)).toEqual(['topnav-record', 'nav-bellwrap', 'nav-userwrap']);
-    expect(links.querySelectorAll('.topnav-record')).toHaveLength(1);
-    expect(links.querySelector('.topnav-record').getAttribute('href')).toBe('walk.html');
-    expect(links.querySelector('.topnav-record').textContent).toBe('Record a walk');
+    // Owner, 11 Dec 2026: a computer's bar has no Record a walk (a walk is
+    // recorded on the phone); the phone menu button comes last.
+    expect(order.slice(5)).toEqual(['nav-bellwrap', 'nav-userwrap', 'nav-menuwrap']);
+    expect(links.querySelector('.topnav-record')).toBeNull();
     expect(nav.querySelectorAll('.nav-bellwrap')).toHaveLength(1);
     expect(nav.querySelector('.nav-user-name').textContent).toBe('Eddie');
     const phoneOnly = [...nav.querySelectorAll('.nav-dogmenu .nav-phone-only')].map(a => a.getAttribute('href'));

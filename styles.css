@@ -523,6 +523,16 @@ img,svg{max-width:100%;height:auto;}
 .topbar-field input::placeholder{color:#6F7A71;}
 /* On the Trails page the bar's search is the page's search. */
 body.topbar-drives-page-search .browse-search-group{display:none;}
+/* One search box per page (owner, 11 Dec 2026). The signed-in homepage's
+   list is searched from the bar; a visitor's homepage keeps the search card
+   in its picture, so the bar's copy steps aside there. */
+body.topbar-drives-home-search #returningCustomerHomepage #liToolbar .li-search{display:none;}
+body[data-homepage-view="new"]:has(#newCustomerHomepage:not(.hp--dogfirst) #hpSearch) .topnav .topbar-search{visibility:hidden;}
+/* A walk is recorded on the phone: a computer's homepage does not offer it
+   (owner, 11 Dec 2026). Phones keep the button beside the title. */
+@media (min-width:701px){
+  #returningCustomerHomepage #liRecordBtn,#returningCustomerHomepage #liNewBtn{display:none;}
+}
 
 /* Record a walk: the one coloured button. Buttons are soft rectangles. */
 .topnav .links > a.topnav-record,
@@ -1144,8 +1154,15 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
 }
 /* The phone tab bar (mobile-nav.js): Trails, Collections, Record, Saved,
    My walks. Only on phones, and in the iPhone app. */
+/* The phone menu button (mobile-nav.js buildPhoneMenu; owner, 11 Dec). */
+.nav-menuwrap{display:none;}
 .site-tabbar{display:none;}
 @media (max-width:700px){
+  .nav-menuwrap{display:block;position:relative;flex:none;margin-left:4px;}
+  .nav-menubtn{display:grid;place-items:center;width:42px;height:42px;padding:0;border:0;border-radius:10px;background:none;color:#F5F2E8;cursor:pointer;}
+  .nav-menubtn:focus-visible{outline:3px solid rgba(241,227,184,.85);}
+  .nav-menubtn[aria-expanded="true"]{background:rgba(255,255,255,.14);}
+  .topnav .links .nav-phonemenu a.nav-dogmenu-item[aria-current="page"],.li-top .nav-phonemenu a.nav-dogmenu-item[aria-current="page"]{font-weight:700;}
   .site-tabbar{
     position:fixed;left:0;right:0;bottom:0;z-index:55;
     display:flex;align-items:stretch;justify-content:space-around;
@@ -1166,8 +1183,8 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   body.has-site-tabbar{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px));}
   body.has-site-tabbar .dw-toast,
   body.has-site-tabbar .orma-saved-note{bottom:calc(74px + env(safe-area-inset-bottom,0px));}
-  body.mtrail-active .site-tabbar{display:none;}
-  body.mtrail-active.has-site-tabbar{padding-bottom:0;}
+  /* The tab bar stays on a member's trail page too, as in the app: without
+     it that page had no menu at all (found 11 Dec 2026). */
 }
 
 /* ---------- BROWSE COLLECTIONS (browse-trails.html#collections) ---------- */

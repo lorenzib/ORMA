@@ -34,6 +34,19 @@ beforeEach(() => {
 afterEach(() => console.error.mockRestore());
 
 describe('the app first launch', () => {
+  test('"Add your dog" (?dog=1) asks again on a phone that has already seen the welcome', () => {
+    window.localStorage.setItem(SEEN_KEY, '1');
+    expect(setup()).toBeNull();
+    window.history.replaceState(null, '', '/index.html?dog=1');
+    try {
+      const screen = setup();
+      expect(screen).not.toBeNull();
+      expect(screen.querySelector('#appWelcomeName')).not.toBeNull();
+    } finally {
+      window.history.replaceState(null, '', '/');
+    }
+  });
+
   test('asks the dog\'s name first, with the two other ways in', () => {
     const screen = setup();
     expect(screen.getAttribute('role')).toBe('dialog');
