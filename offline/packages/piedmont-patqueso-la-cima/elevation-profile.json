@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-patqueso-la-cima",
+  "distanceKm": 4.4,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1126
+    },
+    {
+      "km": 0.3,
+      "elev": 1260
+    },
+    {
+      "km": 0.7,
+      "elev": 1355
+    },
+    {
+      "km": 1,
+      "elev": 1450
+    },
+    {
+      "km": 1.4,
+      "elev": 1507
+    },
+    {
+      "km": 1.7,
+      "elev": 1626
+    },
+    {
+      "km": 2.1,
+      "elev": 1755
+    },
+    {
+      "km": 2.2,
+      "elev": 1779
+    },
+    {
+      "km": 2.4,
+      "elev": 1729
+    },
+    {
+      "km": 2.7,
+      "elev": 1640
+    },
+    {
+      "km": 3,
+      "elev": 1519
+    },
+    {
+      "km": 3.4,
+      "elev": 1454
+    },
+    {
+      "km": 3.7,
+      "elev": 1388
+    },
+    {
+      "km": 4.1,
+      "elev": 1274
+    },
+    {
+      "km": 4.4,
+      "elev": 1151
+    }
+  ]
+}

@@ -1187,6 +1187,8 @@ window.ORMA_PHRASES_IT = {
   "Bavarian Alps, Germany": "Alpi Bavaresi, Germania",
   "Apennines": "Appennini",
   "Apennines, Italy": "Appennini, Italia",
+  "Provence & Côte d’Azur": "Provenza e Costa Azzurra",
+  "Provence & Côte d’Azur, France": "Provenza e Costa Azzurra, Francia",
   "TRAIL TALE": "TRAIL TALE",
   "Take care here.": "Fai attenzione qui.",
   "Tap": "Tocca",

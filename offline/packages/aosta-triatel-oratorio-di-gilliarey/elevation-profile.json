@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-triatel-oratorio-di-gilliarey",
+  "distanceKm": 9.6,
+  "ascentM": 593,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1591
+    },
+    {
+      "km": 0.1,
+      "elev": 1587
+    },
+    {
+      "km": 0.7,
+      "elev": 1607
+    },
+    {
+      "km": 1.5,
+      "elev": 1703
+    },
+    {
+      "km": 2.2,
+      "elev": 1832
+    },
+    {
+      "km": 2.9,
+      "elev": 1867
+    },
+    {
+      "km": 3.7,
+      "elev": 1987
+    },
+    {
+      "km": 4.4,
+      "elev": 2143
+    },
+    {
+      "km": 4.9,
+      "elev": 2174
+    },
+    {
+      "km": 5.1,
+      "elev": 2143
+    },
+    {
+      "km": 5.8,
+      "elev": 2003
+    },
+    {
+      "km": 6.6,
+      "elev": 1887
+    },
+    {
+      "km": 7.3,
+      "elev": 1833
+    },
+    {
+      "km": 8,
+      "elev": 1714
+    },
+    {
+      "km": 8.7,
+      "elev": 1627
+    },
+    {
+      "km": 9.5,
+      "elev": 1617
+    },
+    {
+      "km": 9.6,
+      "elev": 1591
+    }
+  ]
+}

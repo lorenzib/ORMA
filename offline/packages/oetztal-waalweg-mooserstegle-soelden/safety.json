@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-waalweg-mooserstegle-soelden",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 230,
+    "highestPointM": 1631,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.969135,
+    "lng": 11.008977,
+    "label": "The tourist office in Sölden"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first and last half kilometre is on village lanes and footways in Sölden: keep your dog on a short lead there.",
+    "The path runs above the Windache gorge: keep your dog close where the slope drops to the stream.",
+    "Cattle may graze the meadows above Granbichl in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Mooserstegle irrigation channel from Sölden into the Windachtal": "Il canale irriguo del Mooserstegle da Sölden nella Windachtal",
+    "The tourist office in Sölden": "L’ufficio turistico di Sölden",
+    "The first and last half kilometre is on village lanes and footways in Sölden: keep your dog on a short lead there.": "Il primo e l’ultimo mezzo chilometro sono su stradine e marciapiedi di Sölden: tieni il cane al guinzaglio corto.",
+    "The path runs above the Windache gorge: keep your dog close where the slope drops to the stream.": "Il sentiero passa sopra la gola della Windache: tieni il cane vicino dove il pendio scende verso il torrente.",
+    "Cattle may graze the meadows above Granbichl in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare sui prati sopra Granbichl: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}
