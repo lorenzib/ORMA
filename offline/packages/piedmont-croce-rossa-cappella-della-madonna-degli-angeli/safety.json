@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-croce-rossa-cappella-della-madonna-degli-angeli",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 274,
+    "highestPointM": 963,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 45.093378,
+    "lng": 7.339067,
+    "label": "Croce Rossa, Valgioie, where waymarked path 561 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappella della Madonna degli Angeli from Croce Rossa": "Dalla Croce Rossa alla Cappella della Madonna degli Angeli",
+    "Croce Rossa, Valgioie, where waymarked path 561 starts": "Croce Rossa, Valgioie, dove parte il sentiero 561",
+    "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

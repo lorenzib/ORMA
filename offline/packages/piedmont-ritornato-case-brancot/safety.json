@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ritornato-case-brancot",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 198,
+    "highestPointM": 1050,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 45.337009,
+    "lng": 7.518039,
+    "label": "Ritornato, Corio, where CAI path 415A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case Brancot from Ritornato": "Da Ritornato alle Case Brancot",
+    "Ritornato, Corio, where CAI path 415A starts": "Ritornato, Corio, dove parte il sentiero CAI 415A",
+    "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

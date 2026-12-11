@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pugnetto-colle-lunelle",
+  "distanceKm": 5.4,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 829
+    },
+    {
+      "km": 0.4,
+      "elev": 864
+    },
+    {
+      "km": 0.8,
+      "elev": 961
+    },
+    {
+      "km": 1.2,
+      "elev": 1024
+    },
+    {
+      "km": 1.7,
+      "elev": 1100
+    },
+    {
+      "km": 2.1,
+      "elev": 1144
+    },
+    {
+      "km": 2.5,
+      "elev": 1210
+    },
+    {
+      "km": 2.7,
+      "elev": 1297
+    },
+    {
+      "km": 2.8,
+      "elev": 1263
+    },
+    {
+      "km": 3.2,
+      "elev": 1150
+    },
+    {
+      "km": 3.7,
+      "elev": 1116
+    },
+    {
+      "km": 4.1,
+      "elev": 1048
+    },
+    {
+      "km": 4.5,
+      "elev": 991
+    },
+    {
+      "km": 4.9,
+      "elev": 886
+    },
+    {
+      "km": 5.3,
+      "elev": 834
+    },
+    {
+      "km": 5.4,
+      "elev": 825
+    }
+  ]
+}

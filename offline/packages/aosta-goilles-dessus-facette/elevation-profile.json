@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-goilles-dessus-facette",
+  "distanceKm": 5,
+  "ascentM": 258,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1883
+    },
+    {
+      "km": 0.4,
+      "elev": 1934
+    },
+    {
+      "km": 0.8,
+      "elev": 1939
+    },
+    {
+      "km": 1,
+      "elev": 1967
+    },
+    {
+      "km": 1.1,
+      "elev": 1964
+    },
+    {
+      "km": 1.5,
+      "elev": 1916
+    },
+    {
+      "km": 1.9,
+      "elev": 1883
+    },
+    {
+      "km": 2.3,
+      "elev": 1852
+    },
+    {
+      "km": 2.5,
+      "elev": 1829
+    },
+    {
+      "km": 2.6,
+      "elev": 1841
+    },
+    {
+      "km": 3,
+      "elev": 1869
+    },
+    {
+      "km": 3.4,
+      "elev": 1896
+    },
+    {
+      "km": 3.7,
+      "elev": 1953
+    },
+    {
+      "km": 4.1,
+      "elev": 1959
+    },
+    {
+      "km": 4.5,
+      "elev": 1953
+    },
+    {
+      "km": 4.9,
+      "elev": 1903
+    },
+    {
+      "km": 5,
+      "elev": 1883
+    }
+  ]
+}

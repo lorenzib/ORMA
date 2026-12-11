@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ciampanesio-madonna-della-neve",
+  "distanceKm": 4.2,
+  "ascentM": 163,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1544
+    },
+    {
+      "km": 0.3,
+      "elev": 1552
+    },
+    {
+      "km": 0.7,
+      "elev": 1584
+    },
+    {
+      "km": 1,
+      "elev": 1600
+    },
+    {
+      "km": 1.3,
+      "elev": 1609
+    },
+    {
+      "km": 1.6,
+      "elev": 1643
+    },
+    {
+      "km": 1.9,
+      "elev": 1685
+    },
+    {
+      "km": 2.1,
+      "elev": 1708
+    },
+    {
+      "km": 2.2,
+      "elev": 1689
+    },
+    {
+      "km": 2.5,
+      "elev": 1658
+    },
+    {
+      "km": 2.8,
+      "elev": 1611
+    },
+    {
+      "km": 3.1,
+      "elev": 1598
+    },
+    {
+      "km": 3.5,
+      "elev": 1587
+    },
+    {
+      "km": 3.8,
+      "elev": 1566
+    },
+    {
+      "km": 4.1,
+      "elev": 1542
+    },
+    {
+      "km": 4.2,
+      "elev": 1540
+    }
+  ]
+}

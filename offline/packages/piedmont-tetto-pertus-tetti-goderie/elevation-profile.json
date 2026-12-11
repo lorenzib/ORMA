@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-pertus-tetti-goderie",
+  "distanceKm": 10.2,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 795
+    },
+    {
+      "km": 0.8,
+      "elev": 878
+    },
+    {
+      "km": 1.6,
+      "elev": 980
+    },
+    {
+      "km": 2.3,
+      "elev": 1087
+    },
+    {
+      "km": 3.1,
+      "elev": 1213
+    },
+    {
+      "km": 3.9,
+      "elev": 1308
+    },
+    {
+      "km": 4.7,
+      "elev": 1360
+    },
+    {
+      "km": 5.3,
+      "elev": 1343
+    },
+    {
+      "km": 6,
+      "elev": 1386
+    },
+    {
+      "km": 6.1,
+      "elev": 1374
+    },
+    {
+      "km": 6.9,
+      "elev": 1253
+    },
+    {
+      "km": 7.7,
+      "elev": 1114
+    },
+    {
+      "km": 8.4,
+      "elev": 1004
+    },
+    {
+      "km": 9.2,
+      "elev": 927
+    },
+    {
+      "km": 10,
+      "elev": 835
+    },
+    {
+      "km": 10.2,
+      "elev": 795
+    }
+  ]
+}

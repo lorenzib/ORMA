@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pradleves-sonvilla",
+  "distanceKm": 12.6,
+  "ascentM": 741,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 815
+    },
+    {
+      "km": 1,
+      "elev": 996
+    },
+    {
+      "km": 1.9,
+      "elev": 1036
+    },
+    {
+      "km": 2.9,
+      "elev": 1029
+    },
+    {
+      "km": 3.7,
+      "elev": 1093
+    },
+    {
+      "km": 3.9,
+      "elev": 1068
+    },
+    {
+      "km": 4.8,
+      "elev": 1015
+    },
+    {
+      "km": 5.8,
+      "elev": 1028
+    },
+    {
+      "km": 6.6,
+      "elev": 994
+    },
+    {
+      "km": 7.5,
+      "elev": 1030
+    },
+    {
+      "km": 8.5,
+      "elev": 1049
+    },
+    {
+      "km": 9.4,
+      "elev": 1086
+    },
+    {
+      "km": 10.4,
+      "elev": 1001
+    },
+    {
+      "km": 11.4,
+      "elev": 1059
+    },
+    {
+      "km": 12.3,
+      "elev": 893
+    },
+    {
+      "km": 12.6,
+      "elev": 815
+    }
+  ]
+}

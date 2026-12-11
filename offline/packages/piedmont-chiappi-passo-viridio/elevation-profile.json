@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chiappi-passo-viridio",
+  "distanceKm": 9,
+  "ascentM": 793,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1625
+    },
+    {
+      "km": 0.7,
+      "elev": 1705
+    },
+    {
+      "km": 1.4,
+      "elev": 1760
+    },
+    {
+      "km": 2.1,
+      "elev": 1890
+    },
+    {
+      "km": 2.7,
+      "elev": 2056
+    },
+    {
+      "km": 3.4,
+      "elev": 2168
+    },
+    {
+      "km": 4.1,
+      "elev": 2240
+    },
+    {
+      "km": 4.5,
+      "elev": 2376
+    },
+    {
+      "km": 4.7,
+      "elev": 2328
+    },
+    {
+      "km": 5.3,
+      "elev": 2184
+    },
+    {
+      "km": 6,
+      "elev": 2110
+    },
+    {
+      "km": 6.7,
+      "elev": 1931
+    },
+    {
+      "km": 7.4,
+      "elev": 1782
+    },
+    {
+      "km": 8.1,
+      "elev": 1716
+    },
+    {
+      "km": 8.7,
+      "elev": 1666
+    },
+    {
+      "km": 9,
+      "elev": 1625
+    }
+  ]
+}

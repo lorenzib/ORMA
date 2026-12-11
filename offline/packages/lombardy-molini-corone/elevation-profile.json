@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-molini-corone",
+  "distanceKm": 4.5,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 760
+    },
+    {
+      "km": 0.4,
+      "elev": 784
+    },
+    {
+      "km": 0.7,
+      "elev": 762
+    },
+    {
+      "km": 1.1,
+      "elev": 814
+    },
+    {
+      "km": 1.4,
+      "elev": 831
+    },
+    {
+      "km": 1.7,
+      "elev": 892
+    },
+    {
+      "km": 2.1,
+      "elev": 961
+    },
+    {
+      "km": 2.2,
+      "elev": 998
+    },
+    {
+      "km": 2.4,
+      "elev": 964
+    },
+    {
+      "km": 2.7,
+      "elev": 897
+    },
+    {
+      "km": 3.1,
+      "elev": 836
+    },
+    {
+      "km": 3.4,
+      "elev": 814
+    },
+    {
+      "km": 3.8,
+      "elev": 766
+    },
+    {
+      "km": 4.1,
+      "elev": 787
+    },
+    {
+      "km": 4.4,
+      "elev": 762
+    },
+    {
+      "km": 4.5,
+      "elev": 760
+    }
+  ]
+}

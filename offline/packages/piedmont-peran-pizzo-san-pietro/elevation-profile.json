@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-peran-pizzo-san-pietro",
+  "distanceKm": 7,
+  "ascentM": 276,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1084
+    },
+    {
+      "km": 0.5,
+      "elev": 1149
+    },
+    {
+      "km": 1.1,
+      "elev": 1172
+    },
+    {
+      "km": 1.6,
+      "elev": 1259
+    },
+    {
+      "km": 2.1,
+      "elev": 1264
+    },
+    {
+      "km": 2.7,
+      "elev": 1287
+    },
+    {
+      "km": 3.2,
+      "elev": 1325
+    },
+    {
+      "km": 3.5,
+      "elev": 1345
+    },
+    {
+      "km": 3.7,
+      "elev": 1332
+    },
+    {
+      "km": 4.2,
+      "elev": 1295
+    },
+    {
+      "km": 4.7,
+      "elev": 1269
+    },
+    {
+      "km": 5.3,
+      "elev": 1262
+    },
+    {
+      "km": 5.8,
+      "elev": 1204
+    },
+    {
+      "km": 6.3,
+      "elev": 1151
+    },
+    {
+      "km": 6.8,
+      "elev": 1092
+    },
+    {
+      "km": 7,
+      "elev": 1084
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-lexert-les-moulins",
+  "distanceKm": 5.1,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1569
+    },
+    {
+      "km": 0.4,
+      "elev": 1560
+    },
+    {
+      "km": 0.8,
+      "elev": 1542
+    },
+    {
+      "km": 1.2,
+      "elev": 1513
+    },
+    {
+      "km": 1.6,
+      "elev": 1481
+    },
+    {
+      "km": 2,
+      "elev": 1469
+    },
+    {
+      "km": 2.4,
+      "elev": 1570
+    },
+    {
+      "km": 2.6,
+      "elev": 1589
+    },
+    {
+      "km": 2.7,
+      "elev": 1565
+    },
+    {
+      "km": 3.1,
+      "elev": 1490
+    },
+    {
+      "km": 3.2,
+      "elev": 1466
+    },
+    {
+      "km": 3.5,
+      "elev": 1492
+    },
+    {
+      "km": 3.9,
+      "elev": 1512
+    },
+    {
+      "km": 4.2,
+      "elev": 1530
+    },
+    {
+      "km": 4.7,
+      "elev": 1558
+    },
+    {
+      "km": 5,
+      "elev": 1555
+    },
+    {
+      "km": 5.1,
+      "elev": 1569
+    }
+  ]
+}

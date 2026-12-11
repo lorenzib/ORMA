@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-iselle-chiesa-della-beata-vergine-annunciata",
+  "distanceKm": 4.8,
+  "ascentM": 469,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 672
+    },
+    {
+      "km": 0.4,
+      "elev": 742
+    },
+    {
+      "km": 0.8,
+      "elev": 811
+    },
+    {
+      "km": 1.1,
+      "elev": 899
+    },
+    {
+      "km": 1.5,
+      "elev": 950
+    },
+    {
+      "km": 1.8,
+      "elev": 1021
+    },
+    {
+      "km": 2.2,
+      "elev": 1076
+    },
+    {
+      "km": 2.4,
+      "elev": 1093
+    },
+    {
+      "km": 2.5,
+      "elev": 1092
+    },
+    {
+      "km": 2.8,
+      "elev": 1037
+    },
+    {
+      "km": 3.2,
+      "elev": 981
+    },
+    {
+      "km": 3.6,
+      "elev": 887
+    },
+    {
+      "km": 3.9,
+      "elev": 831
+    },
+    {
+      "km": 4.3,
+      "elev": 756
+    },
+    {
+      "km": 4.6,
+      "elev": 706
+    },
+    {
+      "km": 4.8,
+      "elev": 672
+    }
+  ]
+}

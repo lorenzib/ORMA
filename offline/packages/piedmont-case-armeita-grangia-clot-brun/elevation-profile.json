@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-armeita-grangia-clot-brun",
+  "distanceKm": 4.3,
+  "ascentM": 667,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1232
+    },
+    {
+      "km": 0.3,
+      "elev": 1337
+    },
+    {
+      "km": 0.7,
+      "elev": 1433
+    },
+    {
+      "km": 1,
+      "elev": 1541
+    },
+    {
+      "km": 1.3,
+      "elev": 1651
+    },
+    {
+      "km": 1.6,
+      "elev": 1728
+    },
+    {
+      "km": 2,
+      "elev": 1860
+    },
+    {
+      "km": 2.2,
+      "elev": 1904
+    },
+    {
+      "km": 2.6,
+      "elev": 1764
+    },
+    {
+      "km": 2.9,
+      "elev": 1670
+    },
+    {
+      "km": 3.2,
+      "elev": 1587
+    },
+    {
+      "km": 3.6,
+      "elev": 1449
+    },
+    {
+      "km": 3.9,
+      "elev": 1373
+    },
+    {
+      "km": 4.2,
+      "elev": 1280
+    },
+    {
+      "km": 4.3,
+      "elev": 1232
+    }
+  ]
+}

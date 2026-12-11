@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-funtano-panfilo-case-seleine",
+  "distanceKm": 5.4,
+  "ascentM": 591,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 808
+    },
+    {
+      "km": 0.4,
+      "elev": 932
+    },
+    {
+      "km": 0.8,
+      "elev": 1039
+    },
+    {
+      "km": 1.3,
+      "elev": 1123
+    },
+    {
+      "km": 1.6,
+      "elev": 1205
+    },
+    {
+      "km": 2.1,
+      "elev": 1289
+    },
+    {
+      "km": 2.5,
+      "elev": 1367
+    },
+    {
+      "km": 2.7,
+      "elev": 1404
+    },
+    {
+      "km": 2.8,
+      "elev": 1398
+    },
+    {
+      "km": 3.2,
+      "elev": 1312
+    },
+    {
+      "km": 3.6,
+      "elev": 1225
+    },
+    {
+      "km": 4.1,
+      "elev": 1139
+    },
+    {
+      "km": 4.5,
+      "elev": 1068
+    },
+    {
+      "km": 4.9,
+      "elev": 965
+    },
+    {
+      "km": 5.3,
+      "elev": 834
+    },
+    {
+      "km": 5.4,
+      "elev": 808
+    }
+  ]
+}

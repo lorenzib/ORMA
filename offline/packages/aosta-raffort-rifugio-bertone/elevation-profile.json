@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-raffort-rifugio-bertone",
+  "distanceKm": 4.6,
+  "ascentM": 554,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1472
+    },
+    {
+      "km": 0.4,
+      "elev": 1579
+    },
+    {
+      "km": 0.7,
+      "elev": 1663
+    },
+    {
+      "km": 1.1,
+      "elev": 1735
+    },
+    {
+      "km": 1.4,
+      "elev": 1833
+    },
+    {
+      "km": 1.7,
+      "elev": 1914
+    },
+    {
+      "km": 2.1,
+      "elev": 1997
+    },
+    {
+      "km": 2.3,
+      "elev": 2026
+    },
+    {
+      "km": 2.4,
+      "elev": 2010
+    },
+    {
+      "km": 2.7,
+      "elev": 1926
+    },
+    {
+      "km": 3.1,
+      "elev": 1854
+    },
+    {
+      "km": 3.4,
+      "elev": 1765
+    },
+    {
+      "km": 3.8,
+      "elev": 1700
+    },
+    {
+      "km": 4.1,
+      "elev": 1591
+    },
+    {
+      "km": 4.5,
+      "elev": 1506
+    },
+    {
+      "km": 4.6,
+      "elev": 1472
+    }
+  ]
+}
