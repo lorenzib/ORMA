@@ -1,0 +1,16 @@
+// piedmont-rimasco-alpe-le-teste in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 370 from Rimasco up through woods and clearings past Chiesa di Santa Croce, Rifugio Alpe Campo and Pian della Ratta to Alpe le Teste, and back the same way": "il sentiero 370 da Rimasco tra boschi e radure passando per Chiesa di Santa Croce, Rifugio Alpe Campo e Pian della Ratta fino all’Alpe le Teste, e ritorno per la stessa via",
+  "Waymarked path 370 from Rimasco up through woods and clearings past Chiesa di Santa Croce, Rifugio Alpe Campo and Pian della Ratta to Alpe le Teste, and back the same way: 4.3 km there and back with 544 m of climb, about 3 h 25.": "Il sentiero 370 da Rimasco tra boschi e radure passando per Chiesa di Santa Croce, Rifugio Alpe Campo e Pian della Ratta fino all’Alpe le Teste, e ritorno per la stessa via: 4,3 km andata e ritorno con 544 m di dislivello, circa 3 h 25.",
+  "Start at Rimasco: 2.2 km and about 544 m up to Alpe le Teste, then the same way back, about 3 h 25 in all, measured by ORMA. Part shaded, part open.": "Parti da Rimasco: 2,2 km e circa 544 m di salita fino all’Alpe le Teste, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Rimasco, Alto Sermenza, where waymarked path 370 starts": "Rimasco, Alto Sermenza, dove parte il sentiero 370",
+  "Route map of Alpe le Teste from Rimasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rimasco all’Alpe le Teste: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Rimasco (Alto Sermenza), at about 914 m; there is a car park. The red and white signs for waymarked path 370 start here.": "Parti da Rimasco (Alto Sermenza), a circa 914 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 370.",
+  "Follow the signs for waymarked path 370 past Chiesa di Santa Croce, Rifugio Alpe Campo and Pian della Ratta to Alpe le Teste. Come back the same way.": "Segui i segnavia del sentiero 370 passando per Chiesa di Santa Croce, Rifugio Alpe Campo e Pian della Ratta fino all’Alpe le Teste. Torna per la stessa via.",
+  "Waymarked path 370 signs at Rimasco; Chiesa di Santa Croce; Rifugio Alpe Campo; Pian della Ratta; Alpe le Teste; back the same way.": "Segnavia del sentiero 370 a Rimasco; Chiesa di Santa Croce; Rifugio Alpe Campo; Pian della Ratta; Alpe le Teste; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

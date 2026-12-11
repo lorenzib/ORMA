@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-defens-des-colettes",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 438,
+    "highestPointM": 1361,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 43.857925,
+    "lng": 6.649773,
+    "label": "The car park in the centre of Soleilhas, by the Rue Saint-Roch (Soleilhas), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.5 km is a mountain path (T2), and the park warns that parts are fairly technical, especially in the gorge (clue): the path above it is rocky and steep, and you cross the stream at a ford. Wear walking shoes and help your dog over the rocks.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Summer days are hot on this walk: the park says to avoid the heat and set off early, with 2 litres of water each, a hat and walking shoes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Défens des Colettes loop from Soleilhas": "Anello del Défens des Colettes da Soleilhas",
+    "The car park in the centre of Soleilhas, by the Rue Saint-Roch (Soleilhas), the published start": "Il parcheggio nel centro di Soleilhas, vicino a Rue Saint-Roch (Soleilhas), la partenza ufficiale",
+    "About 4.5 km is a mountain path (T2), and the park warns that parts are fairly technical, especially in the gorge (clue): the path above it is rocky and steep, and you cross the stream at a ford. Wear walking shoes and help your dog over the rocks.": "Circa 4,5 km sono un sentiero di montagna (T2), e il parco avverte che alcuni tratti sono piuttosto tecnici, soprattutto nella gola (clue): il sentiero sopra la gola è sassoso e ripido, e il ruscello si attraversa a guado. Porta scarpe da escursionismo e aiuta il cane sulle rocce.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Summer days are hot on this walk: the park says to avoid the heat and set off early, with 2 litres of water each, a hat and walking shoes.": "D’estate su questo percorso fa caldo: il parco consiglia di evitare le ore più calde e partire presto, con 2 litri d’acqua a testa, un cappello e scarpe da escursionismo."
+  }
+}

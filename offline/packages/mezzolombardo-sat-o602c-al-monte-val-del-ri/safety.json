@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mezzolombardo-sat-o602c-al-monte-val-del-ri",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 499,
+    "highestPointM": 731,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 46.226377,
+    "lng": 11.073311,
+    "label": "The car park at Ai Piani - Al Castagneto"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2037539,
+      "lng": 11.0855087,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 122 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Al Monte - Val del Rì from Ai Piani - Al Castagneto": "Al Monte - Val del Rì da Ai Piani - Al Castagneto",
+    "The car park at Ai Piani - Al Castagneto": "Il parcheggio di Ai Piani - Al Castagneto",
+    "The walk crosses or briefly follows a main road (about 122 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 122 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

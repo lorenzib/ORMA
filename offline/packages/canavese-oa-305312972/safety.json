@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canavese-oa-305312972",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 411,
+    "highestPointM": 778,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.492523,
+    "lng": 7.803452,
+    "label": "Piazza Sclopis, Brosso, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4911985,
+      "lng": 7.8033506,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4924051,
+      "lng": 7.8035523,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4915328,
+      "lng": 7.8028578,
+      "label": "Punto Acqua SMAT Brosso",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4939807,
+      "lng": 7.8019251,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4942666,
+      "lng": 7.8043004,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The old paved mule track can be slippery when damp or after rain, as the board warns: take it slowly with your dog.",
+    "The mine entrances are closed and the ruins are old: keep your dog out of the buildings and away from the openings.",
+    "The walk goes down first and climbs back at the end: keep some energy for the return to Brosso.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Brosso mines along the Assa": "Le miniere di Brosso",
+    "Piazza Sclopis, Brosso, the published start": "Piazza Sclopis, Brosso, la partenza ufficiale",
+    "The old paved mule track can be slippery when damp or after rain, as the board warns: take it slowly with your dog.": "L’antica strada selciata può essere scivolosa con l’umidità o dopo la pioggia, come avverte la scheda: procedi piano con il cane.",
+    "The mine entrances are closed and the ruins are old: keep your dog out of the buildings and away from the openings.": "Gli ingressi delle miniere sono chiusi e i ruderi sono vecchi: tieni il cane fuori dagli edifici e lontano dalle aperture.",
+    "The walk goes down first and climbs back at the end: keep some energy for the return to Brosso.": "La gita prima scende e risale alla fine: tieni un po’ di energie per il ritorno a Brosso."
+  }
+}

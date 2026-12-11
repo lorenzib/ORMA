@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-casa-forestale",
+  "distanceKm": 15.3,
+  "ascentM": 640,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 726
+    },
+    {
+      "km": 1.2,
+      "elev": 854
+    },
+    {
+      "km": 2.3,
+      "elev": 1055
+    },
+    {
+      "km": 3.5,
+      "elev": 1090
+    },
+    {
+      "km": 4.7,
+      "elev": 1190
+    },
+    {
+      "km": 5.8,
+      "elev": 1235
+    },
+    {
+      "km": 7,
+      "elev": 1215
+    },
+    {
+      "km": 8,
+      "elev": 1204
+    },
+    {
+      "km": 9.1,
+      "elev": 1213
+    },
+    {
+      "km": 9.9,
+      "elev": 1240
+    },
+    {
+      "km": 10.3,
+      "elev": 1201
+    },
+    {
+      "km": 11.4,
+      "elev": 1129
+    },
+    {
+      "km": 12.6,
+      "elev": 1082
+    },
+    {
+      "km": 13.7,
+      "elev": 909
+    },
+    {
+      "km": 14.9,
+      "elev": 742
+    },
+    {
+      "km": 15.3,
+      "elev": 726
+    }
+  ]
+}

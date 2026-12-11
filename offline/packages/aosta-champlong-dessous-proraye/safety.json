@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-champlong-dessous-proraye",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 316,
+    "highestPointM": 1337,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 45.691019,
+    "lng": 7.205048,
+    "label": "Champlong Dessous, Villeneuve, where waymarked path 1A starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6903507,
+      "lng": 7.2035064,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prorayé from Champlong Dessous": "Da Champlong Dessous a Prorayé",
+    "Champlong Dessous, Villeneuve, where waymarked path 1A starts": "Champlong Dessous, Villeneuve, dove parte il sentiero 1A",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

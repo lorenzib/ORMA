@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-sat-o435-bocca-di-saval",
+  "distanceKm": 4.7,
+  "ascentM": 362,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1504
+    },
+    {
+      "km": 0.4,
+      "elev": 1546
+    },
+    {
+      "km": 0.7,
+      "elev": 1591
+    },
+    {
+      "km": 1.1,
+      "elev": 1662
+    },
+    {
+      "km": 1.4,
+      "elev": 1683
+    },
+    {
+      "km": 1.8,
+      "elev": 1708
+    },
+    {
+      "km": 2.1,
+      "elev": 1790
+    },
+    {
+      "km": 2.4,
+      "elev": 1762
+    },
+    {
+      "km": 2.8,
+      "elev": 1752
+    },
+    {
+      "km": 3.1,
+      "elev": 1655
+    },
+    {
+      "km": 3.5,
+      "elev": 1663
+    },
+    {
+      "km": 3.9,
+      "elev": 1610
+    },
+    {
+      "km": 4.2,
+      "elev": 1574
+    },
+    {
+      "km": 4.6,
+      "elev": 1499
+    },
+    {
+      "km": 4.7,
+      "elev": 1504
+    }
+  ]
+}

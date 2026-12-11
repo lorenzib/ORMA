@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-trappa-prati-sopra-le-balze",
+  "distanceKm": 7.2,
+  "ascentM": 782,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 656
+    },
+    {
+      "km": 0.5,
+      "elev": 766
+    },
+    {
+      "km": 1.1,
+      "elev": 908
+    },
+    {
+      "km": 1.6,
+      "elev": 971
+    },
+    {
+      "km": 2.2,
+      "elev": 1086
+    },
+    {
+      "km": 2.7,
+      "elev": 1255
+    },
+    {
+      "km": 3.3,
+      "elev": 1381
+    },
+    {
+      "km": 3.6,
+      "elev": 1439
+    },
+    {
+      "km": 3.7,
+      "elev": 1417
+    },
+    {
+      "km": 4.3,
+      "elev": 1316
+    },
+    {
+      "km": 4.8,
+      "elev": 1145
+    },
+    {
+      "km": 5.3,
+      "elev": 1001
+    },
+    {
+      "km": 5.9,
+      "elev": 923
+    },
+    {
+      "km": 6.4,
+      "elev": 812
+    },
+    {
+      "km": 7,
+      "elev": 663
+    },
+    {
+      "km": 7.2,
+      "elev": 656
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-petosan-colle-della-croce",
+  "distanceKm": 9.2,
+  "ascentM": 604,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1755
+    },
+    {
+      "km": 0.7,
+      "elev": 1765
+    },
+    {
+      "km": 0.9,
+      "elev": 1739
+    },
+    {
+      "km": 1.4,
+      "elev": 1767
+    },
+    {
+      "km": 2.1,
+      "elev": 1870
+    },
+    {
+      "km": 2.8,
+      "elev": 2004
+    },
+    {
+      "km": 3.5,
+      "elev": 2097
+    },
+    {
+      "km": 4.1,
+      "elev": 2230
+    },
+    {
+      "km": 4.4,
+      "elev": 2319
+    },
+    {
+      "km": 4.8,
+      "elev": 2319
+    },
+    {
+      "km": 5.5,
+      "elev": 2145
+    },
+    {
+      "km": 6.2,
+      "elev": 2043
+    },
+    {
+      "km": 6.9,
+      "elev": 1901
+    },
+    {
+      "km": 7.6,
+      "elev": 1768
+    },
+    {
+      "km": 8.3,
+      "elev": 1739
+    },
+    {
+      "km": 9,
+      "elev": 1756
+    },
+    {
+      "km": 9.2,
+      "elev": 1755
+    }
+  ]
+}

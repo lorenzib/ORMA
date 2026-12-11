@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-le-fayet-comps",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.5,
+    "ascentM": 314,
+    "highestPointM": 1162,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 43.709739,
+    "lng": 6.508417,
+    "label": "The Place de la République in front of the town hall (Comps-sur-Artuby), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The walk crosses a road on the way down from Le Fayet: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Fayet loop from Comps-sur-Artuby": "Anello del Fayet da Comps-sur-Artuby",
+    "The Place de la République in front of the town hall (Comps-sur-Artuby), the published start": "La Place de la République davanti al municipio (Comps-sur-Artuby), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The walk crosses a road on the way down from Le Fayet: keep your dog close there.": "Scendendo dal Fayet il percorso attraversa una strada: lì tieni il cane vicino."
+  }
+}

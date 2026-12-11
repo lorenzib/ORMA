@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chiappera-colle-greguri",
+  "distanceKm": 6.8,
+  "ascentM": 699,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1619
+    },
+    {
+      "km": 0.1,
+      "elev": 1618
+    },
+    {
+      "km": 0.6,
+      "elev": 1661
+    },
+    {
+      "km": 1.1,
+      "elev": 1757
+    },
+    {
+      "km": 1.6,
+      "elev": 1868
+    },
+    {
+      "km": 2.1,
+      "elev": 1971
+    },
+    {
+      "km": 2.6,
+      "elev": 2128
+    },
+    {
+      "km": 3.1,
+      "elev": 2289
+    },
+    {
+      "km": 3.5,
+      "elev": 2332
+    },
+    {
+      "km": 4.1,
+      "elev": 2177
+    },
+    {
+      "km": 4.6,
+      "elev": 2016
+    },
+    {
+      "km": 5.1,
+      "elev": 1868
+    },
+    {
+      "km": 5.6,
+      "elev": 1793
+    },
+    {
+      "km": 6.1,
+      "elev": 1668
+    },
+    {
+      "km": 6.7,
+      "elev": 1622
+    },
+    {
+      "km": 6.8,
+      "elev": 1619
+    }
+  ]
+}
