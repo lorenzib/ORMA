@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-saint-oyen-plan-puitz",
+  "distanceKm": 10.2,
+  "ascentM": 758,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1392
+    },
+    {
+      "km": 0.8,
+      "elev": 1668
+    },
+    {
+      "km": 1.6,
+      "elev": 1866
+    },
+    {
+      "km": 2.3,
+      "elev": 1910
+    },
+    {
+      "km": 3.1,
+      "elev": 2002
+    },
+    {
+      "km": 3.9,
+      "elev": 2055
+    },
+    {
+      "km": 4.5,
+      "elev": 2123
+    },
+    {
+      "km": 4.7,
+      "elev": 2093
+    },
+    {
+      "km": 5.3,
+      "elev": 2075
+    },
+    {
+      "km": 6.1,
+      "elev": 2074
+    },
+    {
+      "km": 6.9,
+      "elev": 2020
+    },
+    {
+      "km": 7.7,
+      "elev": 1927
+    },
+    {
+      "km": 8.4,
+      "elev": 1891
+    },
+    {
+      "km": 9.2,
+      "elev": 1710
+    },
+    {
+      "km": 10,
+      "elev": 1473
+    },
+    {
+      "km": 10.2,
+      "elev": 1392
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "imer-sat-e346-chiesa-di-san-gottardo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 571,
+    "highestPointM": 999,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 46.143939,
+    "lng": 11.782606,
+    "label": "Masi d'Imer, where SAT path 346 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1441707,
+      "lng": 11.7833339,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1472891,
+      "lng": 11.7587344,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1477346,
+      "lng": 11.7589284,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1478087,
+      "lng": 11.7583459,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Imer asks for dogs on a lead in places open to the public.",
+    "Canal San Bovo asks for dogs on a lead in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 88 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Gottardo from Masi d'Imer": "Chiesa di San Gottardo da Masi d'Imer",
+    "Masi d'Imer, where SAT path 346 begins": "I Masi d'Imer, dove inizia il sentiero SAT 346",
+    "Imer asks for dogs on a lead in places open to the public.": "Imer chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Canal San Bovo asks for dogs on a lead in places open to the public.": "Canal San Bovo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 88 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 88 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

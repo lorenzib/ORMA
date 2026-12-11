@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hochsoell-runde",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 410,
+    "highestPointM": 1138,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 47.497286,
+    "lng": 12.198975,
+    "label": "The car park at the Söll valley station (Hexenwasser – Hohe Salve)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 170 m of the climb is a steeper path with steps through the wood (graded T2): wear proper shoes and keep your dog close.",
+    "Cattle may graze the alm meadows round the Foischingalm and Stöcklalm in summer: keep your dog on a short lead and give the herd room.",
+    "Hexenwasser is a busy family play area round the gondola station in summer: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to Hochsöll and the Stampfanger chapel from Söll": "Su a Hochsöll e alla cappella di Stampfanger da Söll",
+    "The car park at the Söll valley station (Hexenwasser – Hohe Salve)": "Il parcheggio della stazione a valle di Söll (Hexenwasser – Hohe Salve)",
+    "About 170 m of the climb is a steeper path with steps through the wood (graded T2): wear proper shoes and keep your dog close.": "Circa 170 m della salita sono un sentiero più ripido con gradini nel bosco (T2): porta scarpe adatte e tieni il cane vicino.",
+    "Cattle may graze the alm meadows round the Foischingalm and Stöcklalm in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare sui prati attorno alla Foischingalm e alla Stöcklalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "Hexenwasser is a busy family play area round the gondola station in summer: keep your dog on a short lead there.": "D’estate Hexenwasser è un’area giochi per famiglie molto frequentata attorno alla stazione della cabinovia: tieni il cane al guinzaglio corto."
+  }
+}

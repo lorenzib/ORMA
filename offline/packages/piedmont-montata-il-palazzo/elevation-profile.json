@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-montata-il-palazzo",
+  "distanceKm": 5.9,
+  "ascentM": 519,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 880
+    },
+    {
+      "km": 0.5,
+      "elev": 972
+    },
+    {
+      "km": 0.9,
+      "elev": 1035
+    },
+    {
+      "km": 1.4,
+      "elev": 1079
+    },
+    {
+      "km": 1.8,
+      "elev": 1088
+    },
+    {
+      "km": 2.3,
+      "elev": 1114
+    },
+    {
+      "km": 2.7,
+      "elev": 1215
+    },
+    {
+      "km": 3,
+      "elev": 1296
+    },
+    {
+      "km": 3.1,
+      "elev": 1257
+    },
+    {
+      "km": 3.5,
+      "elev": 1154
+    },
+    {
+      "km": 4,
+      "elev": 1117
+    },
+    {
+      "km": 4.4,
+      "elev": 1099
+    },
+    {
+      "km": 4.9,
+      "elev": 1065
+    },
+    {
+      "km": 5.3,
+      "elev": 980
+    },
+    {
+      "km": 5.8,
+      "elev": 916
+    },
+    {
+      "km": 5.9,
+      "elev": 880
+    }
+  ]
+}

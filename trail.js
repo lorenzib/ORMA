@@ -1021,11 +1021,21 @@ function addAlongTheWayMarks(map, t, beforeId){
   map.addLayer({ id:'along-focus-line', type:'line', source:'along-focus', layout:{ 'line-cap':'round', 'line-join':'round' },
     paint:{ 'line-color':'#FFD666', 'line-width':12, 'line-opacity':0.75 } }, 'along-roads-line');
   const COLOURS = { steep:'#9C3A25', road:'#8A5A16', top:'#27352B' };
+  const lngs = t.path.map(q => q[1]);
+  const midLng = (Math.min(...lngs) + Math.max(...lngs)) / 2;
+  const placed = [];
   marks.points.forEach(p => {
     const el = document.createElement('div');
     el.className = 'along-mark along-mark--' + p.kind;
     el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
-    new maplibregl.Marker({ element:el, anchor:'left', offset:[-8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
+    // A mark in the east half of the walk puts its label to the left, so it
+    // stays on the map rather than running off the right edge (10 Dec 2026).
+    // Two marks close together point their labels opposite ways.
+    const near = placed.find(q => Math.hypot((q.at[0] - p.at[0]) * 111, (q.at[1] - p.at[1]) * 111 * Math.cos(p.at[0] * Math.PI / 180)) < 0.6);
+    const flip = near ? !near.flip : p.at[1] > midLng;
+    placed.push({ at:p.at, flip });
+    if(flip) el.classList.add('along-mark--flip');
+    new maplibregl.Marker({ element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] }).setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
   showStretch = ranges => {
     const pieces = along.pieces(t, ranges);
@@ -1903,13 +1913,13 @@ function renderTrail(t){
           link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
           return link;
         };
-        if(t.imageCreator && !credit.isIllustration){
+        if(t.imageCreator && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
           creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.isIllustration){
+        if(t.imageLicence && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
@@ -1918,6 +1928,28 @@ function renderTrail(t){
         }
         creditEl.hidden=false;
       }
+      // The picture is the walk's route map or an ORMA drawing, not a photo
+      // (owner, 10 Dec 2026): a small "Photo wanted" chip after its caption,
+      // leading to the walk's own Add a photo card.
+      if(creditEl && creditText && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!credit) creditText.replaceChildren();
+        const wanted=document.createElement('a');
+        wanted.href='#td2PhotosCard';wanted.className='td2-photo-wanted';wanted.textContent=tx('Photo wanted');
+        creditText.appendChild(wanted);
+        creditEl.hidden=false;
+      }
+      // The web page shows the picture as a tile on the map
+      // (trail-layout.js), where the caption is not shown: the chip hangs
+      // under the tile.
+      const tile = document.querySelector('.tl-phototile');
+      const tileNote = tile && tile.querySelector('.tl-photo-wanted');
+      if(tile && window.DoloPawsPhotoProvenance && window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        if(!tileNote){
+          const note=document.createElement('span');
+          note.className='tl-photo-wanted';note.textContent=tx('Photo wanted');
+          tile.appendChild(note);
+        }
+      }else if(tileNote) tileNote.remove();
     }
   }
   document.getElementById('trailMeta').textContent =

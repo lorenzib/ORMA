@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-malga-laab-loop",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 267,
+    "highestPointM": 1794,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.388443,
+    "lng": 11.436192,
+    "label": "The car park by the Bar Arche, Deutschnofen, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3807706,
+      "lng": 11.4243237,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cattle may graze around the Alms in summer: keep your dog on a short lead near the herds and go round them calmly.",
+    "Deutschnofen and Aldein allow no dogs on farmed meadows: keep your dog on the path where it crosses the meadows.",
+    "Mountain bikers use the forest tracks to the Alms: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Laab Alm and Petersberger Leger Alm loop": "Anello della malga Laab e della malga Monte San Pietro",
+    "The car park by the Bar Arche, Deutschnofen, the published start": "Il parcheggio presso il Bar Arche, Nova Ponente, la partenza indicata",
+    "Cattle may graze around the Alms in summer: keep your dog on a short lead near the herds and go round them calmly.": "In estate intorno alle malghe possono pascolare i bovini: vicino alle mandrie tieni il cane al guinzaglio corto e aggirale con calma.",
+    "Deutschnofen and Aldein allow no dogs on farmed meadows: keep your dog on the path where it crosses the meadows.": "Nova Ponente e Aldino non ammettono cani sui prati coltivati: dove il percorso attraversa i prati tieni il cane sul sentiero.",
+    "Mountain bikers use the forest tracks to the Alms: keep your dog close.": "Sulle strade forestali verso le malghe passano ciclisti in mountain bike: tieni il cane vicino."
+  }
+}

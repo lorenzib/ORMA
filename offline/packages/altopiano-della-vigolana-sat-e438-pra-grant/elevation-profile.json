@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "altopiano-della-vigolana-sat-e438-pra-grant",
+  "distanceKm": 5.8,
+  "ascentM": 793,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 800
+    },
+    {
+      "km": 0.4,
+      "elev": 885
+    },
+    {
+      "km": 0.9,
+      "elev": 1000
+    },
+    {
+      "km": 1.3,
+      "elev": 1096
+    },
+    {
+      "km": 1.8,
+      "elev": 1349
+    },
+    {
+      "km": 2.2,
+      "elev": 1457
+    },
+    {
+      "km": 2.6,
+      "elev": 1528
+    },
+    {
+      "km": 2.8,
+      "elev": 1585
+    },
+    {
+      "km": 3,
+      "elev": 1562
+    },
+    {
+      "km": 3.4,
+      "elev": 1496
+    },
+    {
+      "km": 3.9,
+      "elev": 1387
+    },
+    {
+      "km": 4.3,
+      "elev": 1173
+    },
+    {
+      "km": 4.7,
+      "elev": 1036
+    },
+    {
+      "km": 5.2,
+      "elev": 914
+    },
+    {
+      "km": 5.6,
+      "elev": 834
+    },
+    {
+      "km": 5.8,
+      "elev": 800
+    }
+  ]
+}

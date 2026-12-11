@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tenno-sat-o480-bosco-monte-san-pietro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.1,
+    "ascentM": 574,
+    "highestPointM": 1024,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.921183,
+    "lng": 10.833655,
+    "label": "The car park at Tenno - Revedù"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9282081,
+      "lng": 10.843693,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.",
+    "About 1.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bosco Monte San Pietro from Tenno - Revedù": "Bosco Monte San Pietro da Tenno - Revedù",
+    "The car park at Tenno - Revedù": "Il parcheggio di Tenno - Revedù",
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.": "Tenno chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico.",
+    "About 1.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

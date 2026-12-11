@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-san-martino-di-castrozza-sat-e348-malga-rolle",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 351,
+    "highestPointM": 1964,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 46.270879,
+    "lng": 11.773582,
+    "label": "The car park at Ristorante Malga Ces"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2812633,
+      "lng": 11.7667468,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Primiero San Martino di Castrozza asks for dogs on a lead in places open to the public.",
+    "The Paneveggio – Pale di San Martino nature park asks for dogs on a lead everywhere in the park.",
+    "About 138 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Rolle from Ristorante Malga Ces": "Malga Rolle da Ristorante Malga Ces",
+    "The car park at Ristorante Malga Ces": "Il parcheggio di Ristorante Malga Ces",
+    "Primiero San Martino di Castrozza asks for dogs on a lead in places open to the public.": "Primiero San Martino di Castrozza chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The Paneveggio – Pale di San Martino nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Paneveggio – Pale di San Martino chiede i cani sempre al guinzaglio in tutto il parco.",
+    "About 138 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 138 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

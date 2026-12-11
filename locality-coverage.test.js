@@ -293,3 +293,29 @@ describe('The Apuan Alps and the Garfagnana are in the Apennines region, and tak
     expect(regions.nearestLocality(lat, lng).region).toBe('liguria');
   });
 });
+
+describe('Provence & Côte d’Azur is its own French region, and the Alpine valleys stay French Alps', () => {
+  const regions = loadRegions();
+  test.each([
+    ['Cime du Cheiron', 43.830, 6.956, 'Préalpes d\'Azur'],
+    ['Gorges du Verdon (La Palud)', 43.785, 6.340, 'Gorges du Verdon'],
+    ['Lac de Sainte-Croix (Bauduen)', 43.722, 6.180, 'Lacs du Verdon'],
+    ['Mont Ventoux (Bédoin)', 44.150, 5.260, 'Mont Ventoux'],
+    ['Bonnieux', 43.823, 5.307, 'Luberon'],
+    ['Plan-d\'Aups', 43.330, 5.730, 'Sainte-Baume'],
+  ])('%s is in Provence, in its own valley', (name, lat, lng, valley) => {
+    const n = regions.nearestLocality(lat, lng);
+    expect(n.region).toBe('provence');
+    expect(n.valley).toBe(valley);
+    expect(regions.countryForRegion(n.region)).toBe('FR');
+  });
+  test.each([
+    ['Saint-Martin-Vésubie', 44.070, 7.256],
+    ['Isola', 44.186, 7.052],
+    ['Sospel', 43.879, 7.450],
+    ['Allos', 44.241, 6.629],
+    ['Barcelonnette', 44.386, 6.651],
+  ])('%s stays in the French Alps', (name, lat, lng) => {
+    expect(regions.nearestLocality(lat, lng).region).toBe('frenchalps');
+  });
+});

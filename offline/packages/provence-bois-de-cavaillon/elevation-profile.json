@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bois-de-cavaillon",
+  "distanceKm": 5.4,
+  "ascentM": 261,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 388
+    },
+    {
+      "km": 0.1,
+      "elev": 387
+    },
+    {
+      "km": 0.5,
+      "elev": 394
+    },
+    {
+      "km": 0.8,
+      "elev": 404
+    },
+    {
+      "km": 1.2,
+      "elev": 430
+    },
+    {
+      "km": 1.6,
+      "elev": 486
+    },
+    {
+      "km": 2,
+      "elev": 547
+    },
+    {
+      "km": 2.5,
+      "elev": 598
+    },
+    {
+      "km": 2.9,
+      "elev": 632
+    },
+    {
+      "km": 3.1,
+      "elev": 658
+    },
+    {
+      "km": 3.2,
+      "elev": 612
+    },
+    {
+      "km": 3.7,
+      "elev": 568
+    },
+    {
+      "km": 4,
+      "elev": 523
+    },
+    {
+      "km": 4.4,
+      "elev": 479
+    },
+    {
+      "km": 4.8,
+      "elev": 425
+    },
+    {
+      "km": 5.2,
+      "elev": 398
+    },
+    {
+      "km": 5.4,
+      "elev": 388
+    }
+  ]
+}

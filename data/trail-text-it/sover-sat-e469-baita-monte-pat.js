@@ -1,0 +1,16 @@
+// sover-sat-e469-baita-monte-pat in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 469 from Monte Alto - Piscine in the Val di Cembra, up through the woods, past El Bait del Gian, to Baita Monte Pat, and back the same way": "il sentiero SAT 469 dal Monte Alto - Piscine in Val di Cembra, su nel bosco, oltre El Bait del Gian, fino alla Baita Monte Pat, e ritorno per la stessa via",
+  "SAT path 469 from Monte Alto - Piscine through the woods, past El Bait del Gian, to Baita Monte Pat at about 1,498 m: 7.8 km there and back with 378 m of climb, about 3 h.": "Il sentiero SAT 469 dal Monte Alto - Piscine nel bosco, oltre El Bait del Gian, fino alla Baita Monte Pat a circa 1.498 m: 7,8 km andata e ritorno con 378 m di dislivello, circa 3 h.",
+  "Start at Monte Alto - Piscine: 3.9 km and about 378 m of climbing to Baita Monte Pat, then the same way back, about 3 h in all, measured by ORMA.": "Parti dal Monte Alto - Piscine: 3,9 km e circa 378 m di salita fino alla Baita Monte Pat, poi ritorno per la stessa via, circa 3 h in tutto, misurate da ORMA.",
+  "About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "Monte Alto - Piscine, where SAT path 469 begins": "Il Monte Alto - Piscine, dove inizia il sentiero SAT 469",
+  "Route map of Baita Monte Pat from Monte Alto - Piscine: its line and its climb, drawn by ORMA": "Mappa del percorso Baita Monte Pat da Monte Alto - Piscine: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Monte Alto - Piscine (about 1,128 m), where SAT path 469 begins by the road; park with care where parking is allowed.": "Parti dal Monte Alto - Piscine (circa 1.128 m), dove il sentiero SAT 469 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for SAT path 469 towards Baita Monte Pat. On the way the path passes El Bait del Gian after about 2.6 km. It reaches Baita Monte Pat (about 1,498 m) after 3.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 469 in direzione della Baita Monte Pat. Lungo il percorso il sentiero passa per El Bait del Gian dopo circa 2,6 km. Arriva alla Baita Monte Pat (circa 1.498 m) dopo 3,9 km. Torna per la stessa via.",
+  "SAT 469 signs from Monte Alto - Piscine; past El Bait del Gian; on to Baita Monte Pat; back the same way.": "Segnavia SAT 469 dal Monte Alto - Piscine; oltre El Bait del Gian; fino alla Baita Monte Pat; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e431b-maso-dei-cucchi",
+  "distanceKm": 9.9,
+  "ascentM": 650,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 189
+    },
+    {
+      "km": 0.8,
+      "elev": 260
+    },
+    {
+      "km": 1.5,
+      "elev": 349
+    },
+    {
+      "km": 2.3,
+      "elev": 405
+    },
+    {
+      "km": 3,
+      "elev": 593
+    },
+    {
+      "km": 3.8,
+      "elev": 718
+    },
+    {
+      "km": 4.5,
+      "elev": 802
+    },
+    {
+      "km": 5.1,
+      "elev": 785
+    },
+    {
+      "km": 5.4,
+      "elev": 805
+    },
+    {
+      "km": 5.9,
+      "elev": 758
+    },
+    {
+      "km": 6.7,
+      "elev": 626
+    },
+    {
+      "km": 7.4,
+      "elev": 457
+    },
+    {
+      "km": 8.1,
+      "elev": 348
+    },
+    {
+      "km": 8.9,
+      "elev": 310
+    },
+    {
+      "km": 9.7,
+      "elev": 216
+    },
+    {
+      "km": 9.9,
+      "elev": 189
+    }
+  ]
+}
