@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-colle-bicocca-fonte-nera",
+  "distanceKm": 13.4,
+  "ascentM": 597,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2261
+    },
+    {
+      "km": 1,
+      "elev": 2337
+    },
+    {
+      "km": 2,
+      "elev": 2392
+    },
+    {
+      "km": 3.1,
+      "elev": 2372
+    },
+    {
+      "km": 4.1,
+      "elev": 2500
+    },
+    {
+      "km": 5.1,
+      "elev": 2598
+    },
+    {
+      "km": 5.8,
+      "elev": 2657
+    },
+    {
+      "km": 6.1,
+      "elev": 2629
+    },
+    {
+      "km": 7,
+      "elev": 2582
+    },
+    {
+      "km": 8,
+      "elev": 2603
+    },
+    {
+      "km": 9,
+      "elev": 2491
+    },
+    {
+      "km": 10,
+      "elev": 2372
+    },
+    {
+      "km": 11.1,
+      "elev": 2346
+    },
+    {
+      "km": 12.1,
+      "elev": 2402
+    },
+    {
+      "km": 13.1,
+      "elev": 2262
+    },
+    {
+      "km": 13.4,
+      "elev": 2261
+    }
+  ]
+}

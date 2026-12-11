@@ -1,0 +1,16 @@
+// piedmont-chiappera-colle-greguri in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path T12 from Chiappera up across open slopes and pastures past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri, and back the same way": "il sentiero CAI T12 da Chiappera su pendii aperti e pascoli passando per Chiesa di Santa Margherita e Grange Agnelli fino al Colle Greguri, e ritorno per la stessa via",
+  "CAI path T12 from Chiappera up across open slopes and pastures past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri, and back the same way: 6.8 km there and back with 699 m of climb, about 4 h 35.": "Il sentiero CAI T12 da Chiappera su pendii aperti e pascoli passando per Chiesa di Santa Margherita e Grange Agnelli fino al Colle Greguri, e ritorno per la stessa via: 6,8 km andata e ritorno con 699 m di dislivello, circa 4 h 35.",
+  "Start at Chiappera: 3.4 km and about 699 m up to Colle Greguri, then the same way back, about 4 h 35 in all, measured by ORMA. The top is at about 2,316 m, where snow lies late: a walk for summer and early autumn.": "Parti da Chiappera: 3,4 km e circa 699 m di salita fino al Colle Greguri, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurati da ORMA. Il punto più alto è a circa 2.316 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 6.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Chiappera, Acceglio, where CAI path T12 starts": "Chiappera, Acceglio, dove parte il sentiero CAI T12",
+  "Route map of Colle Greguri from Chiappera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiappera al Colle Greguri: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Chiappera (Acceglio), at about 1,614 m. The red and white signs for CAI path T12 start here.": "Parti da Chiappera (Acceglio), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero CAI T12.",
+  "Follow the signs for CAI path T12 past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri. Come back the same way.": "Segui i segnavia del sentiero CAI T12 passando per Chiesa di Santa Margherita e Grange Agnelli fino al Colle Greguri. Torna per la stessa via.",
+  "CAI path T12 signs at Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; back the same way.": "Segnavia del sentiero CAI T12 a Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ahrntal-raschtl-waterfall",
+  "distanceKm": 10.7,
+  "ascentM": 241,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1141
+    },
+    {
+      "km": 0.8,
+      "elev": 1165
+    },
+    {
+      "km": 1.6,
+      "elev": 1181
+    },
+    {
+      "km": 2.5,
+      "elev": 1200
+    },
+    {
+      "km": 3.3,
+      "elev": 1219
+    },
+    {
+      "km": 4.1,
+      "elev": 1233
+    },
+    {
+      "km": 4.9,
+      "elev": 1327
+    },
+    {
+      "km": 5.3,
+      "elev": 1406
+    },
+    {
+      "km": 5.6,
+      "elev": 1331
+    },
+    {
+      "km": 6.4,
+      "elev": 1245
+    },
+    {
+      "km": 7.2,
+      "elev": 1228
+    },
+    {
+      "km": 8,
+      "elev": 1209
+    },
+    {
+      "km": 8.8,
+      "elev": 1202
+    },
+    {
+      "km": 9.7,
+      "elev": 1169
+    },
+    {
+      "km": 10.5,
+      "elev": 1152
+    },
+    {
+      "km": 10.7,
+      "elev": 1141
+    }
+  ]
+}
