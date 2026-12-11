@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[]}
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"@id":"node/10816226935","amenity":"drinking_water"},"geometry":{"type":"Point","coordinates":[12.3825723,44.867484]},"id":"node/10816226935"},{"type":"Feature","properties":{"@id":"node/13092455549","amenity":"drinking_water","bottle":"yes","disused":"yes","man_made":"water_tap"},"geometry":{"type":"Point","coordinates":[12.3459853,44.8367696]},"id":"node/13092455549"}]}

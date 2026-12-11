@@ -2491,6 +2491,54 @@
         "highPoint": 1762
       }
     },
+    "casentino-243-campigna-rifugio-villaneta": {
+      "highPoint": 1074,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1074
+      }
+    },
+    "casentino-255-fiumari-san-paolo-in-alpe": {
+      "highPoint": 1023,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1023
+      }
+    },
+    "casentino-271-gorgomaggio-poggio-montironi": {
+      "highPoint": 954,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 954
+      }
+    },
+    "casentino-289-tre-faggi-poggio-palaio": {
+      "highPoint": 1258,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1258
+      }
+    },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
       "highPoint": 2150,
       "snow": {

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-271-gorgomaggio-poggio-montironi",
+  "distanceKm": 12.6,
+  "ascentM": 583,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 433
+    },
+    {
+      "km": 1,
+      "elev": 442
+    },
+    {
+      "km": 1.9,
+      "elev": 610
+    },
+    {
+      "km": 2.9,
+      "elev": 727
+    },
+    {
+      "km": 3.8,
+      "elev": 745
+    },
+    {
+      "km": 4.8,
+      "elev": 864
+    },
+    {
+      "km": 5.7,
+      "elev": 934
+    },
+    {
+      "km": 6.4,
+      "elev": 954
+    },
+    {
+      "km": 6.5,
+      "elev": 951
+    },
+    {
+      "km": 7.5,
+      "elev": 893
+    },
+    {
+      "km": 8.5,
+      "elev": 827
+    },
+    {
+      "km": 9.4,
+      "elev": 742
+    },
+    {
+      "km": 10.4,
+      "elev": 641
+    },
+    {
+      "km": 11.3,
+      "elev": 521
+    },
+    {
+      "km": 12.1,
+      "elev": 410
+    },
+    {
+      "km": 12.3,
+      "elev": 413
+    },
+    {
+      "km": 12.6,
+      "elev": 433
+    }
+  ]
+}

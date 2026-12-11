@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-289-tre-faggi-poggio-palaio",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 498,
+    "highestPointM": 1258,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.885582,
+    "lng": 11.758779,
+    "label": "The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The start is on the SP4 at the pass: keep your dog on a short lead at the road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Passo dei Tre Faggi up park path 289 past Secchiete to the Poggio Palaio": "Dal Passo dei Tre Faggi al Poggio Palaio, sentiero 289",
+    "The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts": "Il Passo dei Tre Faggi sulla SP4 tra Corniolo e Campigna, dove parte il sentiero 289 del Parco",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "The start is on the SP4 at the pass: keep your dog on a short lead at the road.": "La partenza è sulla SP4 al passo: alla strada tieni il cane al guinzaglio corto."
+  }
+}

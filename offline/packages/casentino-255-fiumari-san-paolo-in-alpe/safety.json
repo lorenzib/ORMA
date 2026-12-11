@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-255-fiumari-san-paolo-in-alpe",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 409,
+    "highestPointM": 1023,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 43.88413,
+    "lng": 11.780723,
+    "label": "The car park at Fiumari in the upper Bidente valley, where CAI path 255 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 370 m in under 3 km: go at your dog’s pace.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Fiumari up CAI path 255 to the abandoned village of San Paolo in Alpe": "Da Fiumari al borgo abbandonato di San Paolo in Alpe, sentiero CAI 255",
+    "The car park at Fiumari in the upper Bidente valley, where CAI path 255 starts": "Il parcheggio di Fiumari in alta valle del Bidente, dove parte il sentiero CAI 255",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steady climb of about 370 m in under 3 km: go at your dog’s pace.": "Una salita costante di circa 370 m in meno di 3 km: segui il ritmo del cane."
+  }
+}
