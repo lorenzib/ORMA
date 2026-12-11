@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "capriana-sat-e482-malga-monte-corno",
+  "distanceKm": 12.2,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1001
+    },
+    {
+      "km": 0.9,
+      "elev": 1147
+    },
+    {
+      "km": 1.9,
+      "elev": 1229
+    },
+    {
+      "km": 2.8,
+      "elev": 1334
+    },
+    {
+      "km": 3.7,
+      "elev": 1393
+    },
+    {
+      "km": 4.6,
+      "elev": 1459
+    },
+    {
+      "km": 5.4,
+      "elev": 1646
+    },
+    {
+      "km": 6,
+      "elev": 1715
+    },
+    {
+      "km": 6.3,
+      "elev": 1694
+    },
+    {
+      "km": 7.2,
+      "elev": 1514
+    },
+    {
+      "km": 8.2,
+      "elev": 1408
+    },
+    {
+      "km": 9.1,
+      "elev": 1368
+    },
+    {
+      "km": 10,
+      "elev": 1275
+    },
+    {
+      "km": 11,
+      "elev": 1205
+    },
+    {
+      "km": 11.9,
+      "elev": 1038
+    },
+    {
+      "km": 12.2,
+      "elev": 1001
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-fontarin-anticima-del-monte-meabe",
+  "distanceKm": 5.3,
+  "ascentM": 667,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1858
+    },
+    {
+      "km": 0.4,
+      "elev": 1947
+    },
+    {
+      "km": 0.8,
+      "elev": 2038
+    },
+    {
+      "km": 1.2,
+      "elev": 2125
+    },
+    {
+      "km": 1.6,
+      "elev": 2239
+    },
+    {
+      "km": 2,
+      "elev": 2391
+    },
+    {
+      "km": 2.4,
+      "elev": 2496
+    },
+    {
+      "km": 2.6,
+      "elev": 2529
+    },
+    {
+      "km": 2.7,
+      "elev": 2515
+    },
+    {
+      "km": 3.1,
+      "elev": 2421
+    },
+    {
+      "km": 3.6,
+      "elev": 2276
+    },
+    {
+      "km": 4,
+      "elev": 2149
+    },
+    {
+      "km": 4.4,
+      "elev": 2058
+    },
+    {
+      "km": 4.8,
+      "elev": 1970
+    },
+    {
+      "km": 5.2,
+      "elev": 1876
+    },
+    {
+      "km": 5.3,
+      "elev": 1858
+    }
+  ]
+}

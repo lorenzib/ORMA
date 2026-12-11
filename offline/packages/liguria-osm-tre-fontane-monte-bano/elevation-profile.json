@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-tre-fontane-monte-bano",
+  "distanceKm": 11.8,
+  "ascentM": 653,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 487
+    },
+    {
+      "km": 0.9,
+      "elev": 548
+    },
+    {
+      "km": 1.8,
+      "elev": 611
+    },
+    {
+      "km": 2.7,
+      "elev": 720
+    },
+    {
+      "km": 3.6,
+      "elev": 819
+    },
+    {
+      "km": 4.5,
+      "elev": 950
+    },
+    {
+      "km": 5.2,
+      "elev": 980
+    },
+    {
+      "km": 6,
+      "elev": 992
+    },
+    {
+      "km": 6.1,
+      "elev": 979
+    },
+    {
+      "km": 7,
+      "elev": 935
+    },
+    {
+      "km": 7.9,
+      "elev": 858
+    },
+    {
+      "km": 8.8,
+      "elev": 759
+    },
+    {
+      "km": 9.7,
+      "elev": 651
+    },
+    {
+      "km": 10.6,
+      "elev": 561
+    },
+    {
+      "km": 11.5,
+      "elev": 501
+    },
+    {
+      "km": 11.8,
+      "elev": 487
+    }
+  ]
+}

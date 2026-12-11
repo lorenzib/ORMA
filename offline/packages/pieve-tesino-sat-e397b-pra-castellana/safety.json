@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e397b-pra-castellana",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 276,
+    "highestPointM": 1207,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 46.070076,
+    "lng": 11.585987,
+    "label": "Drio Castello, where SAT path 397B begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0688271,
+      "lng": 11.5866938,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0549234,
+      "lng": 11.6017073,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 346 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pra Castellana from Drio Castello": "Pra Castellana da Drio Castello",
+    "Drio Castello, where SAT path 397B begins": "Drio Castello, dove inizia il sentiero SAT 397B",
+    "About 346 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 346 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}
