@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-323-premilcuore-piansegni",
+  "distanceKm": 7.1,
+  "ascentM": 539,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 462
+    },
+    {
+      "km": 0.5,
+      "elev": 580
+    },
+    {
+      "km": 1.1,
+      "elev": 654
+    },
+    {
+      "km": 1.7,
+      "elev": 746
+    },
+    {
+      "km": 2.2,
+      "elev": 782
+    },
+    {
+      "km": 2.8,
+      "elev": 869
+    },
+    {
+      "km": 3.1,
+      "elev": 888
+    },
+    {
+      "km": 3.3,
+      "elev": 881
+    },
+    {
+      "km": 3.7,
+      "elev": 864
+    },
+    {
+      "km": 4.3,
+      "elev": 874
+    },
+    {
+      "km": 4.8,
+      "elev": 828
+    },
+    {
+      "km": 5.3,
+      "elev": 779
+    },
+    {
+      "km": 5.9,
+      "elev": 666
+    },
+    {
+      "km": 6.4,
+      "elev": 607
+    },
+    {
+      "km": 7,
+      "elev": 480
+    },
+    {
+      "km": 7.1,
+      "elev": 462
+    }
+  ]
+}

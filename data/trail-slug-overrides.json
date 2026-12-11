@@ -5138,6 +5138,31 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "casentino-323-premilcuore-piansegni": {
+      "name": "From Premilcuore up park path 323 through the woods of the Rabbi valley to Piansegni",
+      "slug": "premilcuore-sentiero-323-piansegni",
+      "gloss": "park path 323 of the Foreste Casentinesi National Park, from the village of Premilcuore in the Rabbi valley up a woodland path past old farmsteads to Piansegni on the ridge, and back the same way"
+    },
+    "casentino-421-bocconi-monte-mandria": {
+      "name": "From Bocconi past the Brusia waterfall up park path 421 to Monte Mandria",
+      "slug": "bocconi-sentiero-421-cascata-brusia-monte-mandria",
+      "gloss": "park path 421 of the Foreste Casentinesi National Park, from the hamlet of Bocconi in the Montone valley past the Brusia waterfall and up through the woods past a viewpoint to Monte Mandria, and back the same way"
+    },
+    "casentino-920-gamberali-colla-del-pretagnolo": {
+      "name": "From Gamberali above San Godenzo up CAI path 920 past Casale to the Colla del Pretagnolo",
+      "slug": "san-godenzo-gamberali-sentiero-920-colla-del-pretagnolo",
+      "gloss": "CAI path 920 in the Foreste Casentinesi National Park, from the hamlet of Gamberali in the upper Sieve valley above San Godenzo up tracks and paths past the old church of Casale to the Colla del Pretagnolo on the ridge, and back the same way"
+    },
+    "casentino-303-fiumicello-poggio-coloreto": {
+      "name": "From Fiumicello up park path 303 over Monte Pozzone to the Poggio di Coloreto",
+      "slug": "fiumicello-sentiero-303-poggio-di-coloreto",
+      "gloss": "park path 303 of the Foreste Casentinesi National Park, from the hamlet of Fiumicello in the upper Rabbi valley up a ridge path over Monte Pozzone and the Poggio delle Culle to the Poggio di Coloreto, and back the same way"
+    },
+    "casentino-307-fiumicello-colla-pian-di-mezzano": {
+      "name": "From Fiumicello up park path 307 past the Mengozzi mill to the Pian di Mezzano pass",
+      "slug": "fiumicello-sentiero-307-mulino-mengozzi-colla-pian-di-mezzano",
+      "gloss": "park path 307 of the Foreste Casentinesi National Park, from the hamlet of Fiumicello past the restored Mengozzi water mill and its nature trail, then up a track and a mountain path to the Colla di Pian di Mezzano, and back the same way"
     }
   }
 }

@@ -8969,6 +8969,46 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "casentino-323-premilcuore-piansegni": {
+      "url": "https://www.openstreetmap.org/relation/4030076",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi and Club Alpino Italiano (section of Firenze), on OpenStreetMap",
+      "name": "323 Premilcuore – Piansegni",
+      "quote": "OSM route 323 · from Premilcuore to Piansegni – Strada Valbura/Bucine – Sent. 401 · operator Parco Nazionale delle Foreste Casentinesi · distance 3.7 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "casentino-421-bocconi-monte-mandria": {
+      "url": "https://www.openstreetmap.org/relation/4030078",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi and Club Alpino Italiano (section of Firenze), on OpenStreetMap",
+      "name": "421 Bocconi – Monte Mandria",
+      "quote": "OSM route 421 · from Bocconi to Sentiero 401 (Monte Mandria) · operator Parco Nazionale delle Foreste Casentinesi · distance 4.2 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "casentino-920-gamberali-colla-del-pretagnolo": {
+      "url": "https://www.openstreetmap.org/relation/4030329",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi and Club Alpino Italiano (section of Firenze), on OpenStreetMap",
+      "name": "920 Gamberali – Colla del Pretagnolo",
+      "quote": "OSM route 920 · from Gamberali to Colla del Pretagnolo · operator CAI Firenze · distance 5.3 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "casentino-303-fiumicello-poggio-coloreto": {
+      "url": "https://www.openstreetmap.org/relation/4033771",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi and Club Alpino Italiano (section of Firenze), on OpenStreetMap",
+      "name": "303 Fiumicello – Poggio di Coloreto",
+      "quote": "OSM route 303 · from Fiumicello to Poggio di Coloreto · operator Parco delle Foreste Casentinesi · distance 5.1 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "casentino-307-fiumicello-colla-pian-di-mezzano": {
+      "url": "https://www.openstreetmap.org/relation/4033772",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi and Club Alpino Italiano (section of Firenze), on OpenStreetMap",
+      "name": "307 Fiumicello – Colla di Pian di Mezzano",
+      "quote": "OSM route 307 · from Fiumicello to Colla Pian di Mezzano · operator Parco Nazionale delle Foreste Casentinesi · distance 3.8 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

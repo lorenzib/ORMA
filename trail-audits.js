@@ -117898,6 +117898,346 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'casentino-323-premilcuore-piansegni': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 2).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “323 Premilcuore – Piansegni”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4030076 (path 323, operator the park, distance tag 3.7 km), 3.59 km chained, reversed to start in Premilcuore on Via Valbura. Measured by ORMA, EU-DEM 25 m: 462 m in Premilcuore to 827 m at Piansegni, 452/87 m up and down one way; there and back 7.18 km, 539 m, DIN 3 h 46. Roads: none beyond Via Valbura at the start. Ground: path 3.0 km, track 0.6 km. Shade 92% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Premilcuore – Piansegni (Foreste Casentinesi, Rabbi valley)",
+      distance: 7.2,
+      elevation: 539,
+      hours: '3.77',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 323 runs one way (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 539 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Premilcuore, a village in the Rabbi valley on the Romagna side of the park, on Via Valbura near the old Rocchetta, where park path 323 leaves the village.",
+        "sequence": "Path 323 climbs out of Premilcuore on a woodland path past the old farmsteads of Riseccoli and Vetreta, then on a track and a path through the woods up the side of the Val della Rocca to Piansegni, at about 830 m, where it meets the Valbura road and path 401. Come back the same way.",
+        "switches": "Park path 323 signs on Via Valbura in Premilcuore; the woodland path past Riseccoli and Vetreta; the track up the Val della Rocca; Piansegni and the 401 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 323 (relation 4030076), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4030076",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Via Valbura in Premilcuore, where park path 323 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start on Via Valbura in Premilcuore and follow the park’s signs for path 323 up past Riseccoli and Vetreta through the woods to Piansegni, then come back the same way to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 323 there and back on the same path: 7.2 km with 539 m of climb in all (up and down added), about 3 h 45, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 323: 323 Premilcuore – Piansegni (relation 4030076)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A steady climb of about 450 m: go at your dog’s pace"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A steady woodland climb from an old village of the Rabbi valley, below its castle tower, past abandoned farmsteads to the ridge above the valley.",
+      waterDescription: "Water in Premilcuore at the start; OSM maps none on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start in Premilcuore: 3.6 km and about 450 m up to Piansegni, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 323 Premilcuore – Piansegni (OpenStreetMap relation 4030076)", url: "https://www.openstreetmap.org/relation/4030076" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.978971, lng: 11.778661, label: "Via Valbura in Premilcuore, where park path 323 starts" },
+      desc: "Park path 323 from Premilcuore through the woods of the Rabbi valley to Piansegni: 7.2 km there and back with 539 m of climb, about 3 h 45."
+    },
+    'casentino-421-bocconi-monte-mandria': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 2).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “421 Bocconi – Monte Mandria”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4030078 (path 421, operator the park, distance tag 4.2 km), 4.23 km chained, reversed to start in Bocconi. Measured by ORMA, EU-DEM 25 m: 383 m in Bocconi to 1,013 m at Monte Mandria, 653/23 m up and down one way; there and back 8.47 km, 676 m, DIN 4 h 40. Roads: none beyond the village lane at the start. Ground: mountain path 3.8 km, track 0.45 km. OSM: car park and drinking water by the start, the Cascata della Brusia at about 0.1 km, a viewpoint at about 2.1 km. Shade 87% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bocconi – Monte Mandria (Foreste Casentinesi, Montone valley)",
+      distance: 8.5,
+      elevation: 676,
+      hours: '4.66',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 421 runs one way (4.2 km). ORMA walks it there and back on the same path: 8.5 km with 676 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Bocconi, a hamlet on the Muraglione road in the Montone valley below Portico, at the car park and fountain by the Brusia waterfall, where park path 421 starts.",
+        "sequence": "Path 421 passes the Brusia waterfall and climbs steadily on a mountain path through the woods, past a viewpoint over the Montone valley, to Monte Mandria, at about 1,010 m, where it meets path 401. Come back the same way.",
+        "switches": "Park path 421 signs by the car park in Bocconi; the Brusia waterfall; the climb through the woods; the viewpoint; Monte Mandria and the 401 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 421 (relation 4030078), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4030078",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from The car park by the Brusia waterfall in Bocconi, where park path 421 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the car park by the Brusia waterfall in Bocconi and follow the park’s signs for path 421 up through the woods past the viewpoint to Monte Mandria, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 421 there and back on the same path: 8.5 km with 676 m of climb in all (up and down added), about 4 h 40, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 421: 421 Bocconi – Monte Mandria (relation 4030078)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A long climb of about 650 m: go at your dog’s pace","Keep your dog away from the rocks at the Brusia waterfall"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A long woodland climb from a waterfall at the bottom of the Montone valley to a wooded top on the ridge, with a viewpoint on the way.",
+      waterDescription: "A fountain at the car park and the stream at the Brusia waterfall at the start; OSM maps no water higher up.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Brusia waterfall in Bocconi: 4.2 km and about 650 m up to Monte Mandria, then the same way back, about 4 h 40 in all, measured by ORMA. For a short outing, the waterfall is a few minutes from the car park.",
+      sourceLinks: [
+        { label: "Path 421 Bocconi – Monte Mandria (OpenStreetMap relation 4030078)", url: "https://www.openstreetmap.org/relation/4030078" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.007856, lng: 11.74545, label: "The car park by the Brusia waterfall in Bocconi, where park path 421 starts" },
+      desc: "Park path 421 from Bocconi past the Brusia waterfall through the woods to Monte Mandria: 8.5 km there and back with 676 m of climb, about 4 h 40."
+    },
+    'casentino-920-gamberali-colla-del-pretagnolo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 2).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “920 Gamberali – Colla del Pretagnolo”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: San Godenzo. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4030329 (CAI 920, operator CAI Firenze, distance tag 5.3 km), 5.36 km chained, from the road at Gamberali. Measured by ORMA, EU-DEM 25 m: 569 m at Gamberali to 1,092 m at the Colla del Pretagnolo, 561/41 m up and down one way; there and back 10.72 km, 602 m, DIN 4 h 35. Roads: none beyond the road at the start. Ground: path 2.9 km, tracks 2.5 km. OSM: the chapel of Santa Maria at 0.6 km, San Niccolò and the Casale cemetery at 1.3 km. Shade 39% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gamberali – Colla del Pretagnolo (San Godenzo, Foreste Casentinesi)",
+      distance: 10.7,
+      elevation: 602,
+      hours: '4.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 920 runs one way (5.4 km). ORMA walks it there and back on the same path: 10.7 km with 602 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gamberali, a hamlet on the road above San Godenzo in the upper Sieve valley, where CAI path 920 leaves the road.",
+        "sequence": "Path 920 climbs on tracks past the chapel of Santa Maria and the old church of San Niccolò at Casale, then on a path through woods and clearings up the slope to the Colla del Pretagnolo, at about 1,090 m on the ridge of the park. Come back the same way.",
+        "switches": "CAI 920 signs at Gamberali; the chapel of Santa Maria; San Niccolò and Casale; the path through the woods and clearings; the Colla del Pretagnolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 920 (relation 4030329), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4030329",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from The hamlet of Gamberali above San Godenzo, where CAI path 920 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at Gamberali above San Godenzo and follow the CAI 920 signs past the chapel of Santa Maria and San Niccolò at Casale up to the Colla del Pretagnolo, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 920 there and back on the same path: 10.7 km with 602 m of climb in all (up and down added), about 4 h 35, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 920: 920 Gamberali – Colla del Pretagnolo (relation 4030329)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 39,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A steady climb of about 560 m: carry water for your dog"],
+      terrainType: "Tracks and mountain path",
+      shadeDescription: "Partly in the woods; open in the clearings low down.",
+      terrainDescription: "A steady climb from a hamlet of the upper Sieve valley past old chapels and abandoned fields into the woods, to a pass on the ridge of the Foreste Casentinesi.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Gamberali: 5.4 km and about 560 m up to the Colla del Pretagnolo, then the same way back, about 4 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 920 Gamberali – Colla del Pretagnolo (OpenStreetMap relation 4030329)", url: "https://www.openstreetmap.org/relation/4030329" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.910002, lng: 11.649644, label: "The hamlet of Gamberali above San Godenzo, where CAI path 920 starts" },
+      desc: "CAI path 920 from Gamberali above San Godenzo past Casale to the Colla del Pretagnolo: 10.7 km there and back with 602 m of climb, about 4 h 35."
+    },
+    'casentino-303-fiumicello-poggio-coloreto': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 2).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “303 Fiumicello – Poggio di Coloreto”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Premilcuore. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4033771 (path 303, operator the park, distance tag 5.1 km), 4.89 km chained, from Fiumicello. Measured by ORMA, EU-DEM 25 m: 620 m at Fiumicello to 1,004 m at the Poggio di Coloreto, 471/80 m up and down one way; there and back 9.79 km, 551 m, DIN 4 h 10. Roads: none; the start is by the Fiumicello–Braccina road. Ground: path 4.9 km. OSM: drinking water at Fiumicello; Monte Pozzone at 1.35 km, Poggio delle Culle at 3.3 km. Shade: OSM maps almost no woods here (1%), though much of the ridge is wooded; given as partly shaded. The first few hundred metres out of Fiumicello may share the line with path 307 (batch 11). No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fiumicello – Poggio di Coloreto (Foreste Casentinesi, upper Rabbi valley)",
+      distance: 9.8,
+      elevation: 551,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 303 runs one way (4.9 km). ORMA walks it there and back on the same path: 9.8 km with 551 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Fiumicello, a hamlet in the upper Rabbi valley above Premilcuore, by the fountain, where park path 303 leaves the road to Braccina.",
+        "sequence": "Path 303 climbs from Fiumicello past Castelletto onto the ridge, over Monte Pozzone and the Poggio delle Culle, through woods and clearings, to the Poggio di Coloreto, at about 1,000 m. Come back the same way.",
+        "switches": "Park path 303 signs at the fountain in Fiumicello; Castelletto; Monte Pozzone; the Poggio delle Culle; the Poggio di Coloreto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 303 (relation 4033771), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4033771",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from The hamlet of Fiumicello in the upper Rabbi valley, where park path 303 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the fountain in Fiumicello and follow the park’s signs for path 303 past Castelletto and up the ridge over Monte Pozzone and the Poggio delle Culle to the Poggio di Coloreto, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 303 there and back on the same path: 9.8 km with 551 m of climb in all (up and down added), about 4 h 10, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 303: 303 Fiumicello – Poggio di Coloreto (relation 4033771)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A long ridge climb of about 470 m: carry water for your dog"],
+      terrainType: "Ridge path",
+      shadeDescription: "Partly in the woods; open in the clearings on the ridge.",
+      terrainDescription: "A ridge walk from a quiet hamlet of the upper Rabbi valley over a string of wooded tops, with views over the Romagna side of the park.",
+      waterDescription: "A fountain at Fiumicello at the start; OSM maps no water on the ridge. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the fountain in Fiumicello: 4.9 km and about 470 m up the ridge to the Poggio di Coloreto, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 303 Fiumicello – Poggio di Coloreto (OpenStreetMap relation 4033771)", url: "https://www.openstreetmap.org/relation/4033771" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.93822, lng: 11.749273, label: "The hamlet of Fiumicello in the upper Rabbi valley, where park path 303 starts" },
+      desc: "Park path 303 from Fiumicello along the ridge over Monte Pozzone to the Poggio di Coloreto: 9.8 km there and back with 551 m of climb, about 4 h 10."
+    },
+    'casentino-307-fiumicello-colla-pian-di-mezzano': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 2).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “307 Fiumicello – Colla di Pian di Mezzano”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Premilcuore. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4033772 (path 307, operator the park, distance tag 3.8 km), 3.93 km chained, reversed to start at the Fiumicello car park. Measured by ORMA, EU-DEM 25 m: 616 m at Fiumicello to 1,022 m at the Colla di Pian di Mezzano, 430/29 m up and down one way; there and back 7.86 km, 458 m, DIN 3 h 27. Roads: 50 m of gravel lane. Ground: mountain path 2.8 km, track 1.1 km. OSM: car park, shelter, drinking water and church at Fiumicello; the Mengozzi mill and its nature-trail boards at about 0.4–0.7 km; a small waterfall at about 0.2 km. Shade: OSM maps almost no woods here (2%); given as partly shaded. The first few hundred metres may share the line with path 303 (batch 11). No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fiumicello – Colla di Pian di Mezzano (Foreste Casentinesi, upper Rabbi valley)",
+      distance: 7.9,
+      elevation: 458,
+      hours: '3.44',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 307 runs one way (3.9 km). ORMA walks it there and back on the same path: 7.9 km with 458 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in Fiumicello, a hamlet in the upper Rabbi valley above Premilcuore, by the church of Santa Maria ad Nives and the fountain, where park path 307 starts.",
+        "sequence": "Path 307 leaves Fiumicello past a small waterfall and the restored Mengozzi water mill with its nature-trail boards, then climbs on a track and a mountain path up the side of the valley past Cavina to the Colla di Pian di Mezzano, at about 1,020 m. Come back the same way.",
+        "switches": "Park path 307 signs at the car park in Fiumicello; the small waterfall; the Mengozzi mill and its boards; the track and the mountain path past Cavina; the Colla di Pian di Mezzano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 307 (relation 4033772), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4033772",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from The car park in Fiumicello in the upper Rabbi valley, where park path 307 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the car park in Fiumicello and follow the park’s signs for path 307 past the Mengozzi mill and up the track and mountain path past Cavina to the Colla di Pian di Mezzano, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 307 there and back on the same path: 7.9 km with 458 m of climb in all (up and down added), about 3 h 25, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 307: 307 Fiumicello – Colla di Pian di Mezzano (relation 4033772)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","Keep your dog away from the mill race and the rocks at the waterfall"],
+      terrainType: "Track and mountain path",
+      shadeDescription: "Partly in the woods; open in places.",
+      terrainDescription: "A walk past a restored water mill with its nature trail, then a steady climb up the upper Rabbi valley to a saddle on the ridge.",
+      waterDescription: "A fountain at the Fiumicello car park and the stream by the mill; OSM maps no water higher up.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Fiumicello car park: 3.9 km and about 430 m up to the Colla di Pian di Mezzano, then the same way back, about 3 h 25 in all, measured by ORMA. The mill is a nice short outing on its own.",
+      sourceLinks: [
+        { label: "Path 307 Fiumicello – Colla di Pian di Mezzano (OpenStreetMap relation 4033772)", url: "https://www.openstreetmap.org/relation/4033772" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.936702, lng: 11.749913, label: "The car park in Fiumicello in the upper Rabbi valley, where park path 307 starts" },
+      desc: "Park path 307 from Fiumicello past the Mengozzi mill to the Colla di Pian di Mezzano: 7.9 km there and back with 458 m of climb, about 3 h 25."
     }
   };
 

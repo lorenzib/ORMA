@@ -766,6 +766,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "casentino-303-fiumicello-poggio-coloreto": {
+      "hours": 6.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "casentino-307-fiumicello-colla-pian-di-mezzano": {
+      "hours": 4.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "casentino-323-premilcuore-piansegni": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "casentino-421-bocconi-monte-mandria": {
+      "hours": 5.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "casentino-920-gamberali-colla-del-pretagnolo": {
+      "hours": 3.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
       "noSunShare": 0,

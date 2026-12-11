@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-11T17:28:32.414Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1170,14 +1170,19 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 10,
+      "trails": "data/regions/apennines-trails.js?v=813ed403d646",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "casentino-323-premilcuore-piansegni": "data/trail-details/casentino-323-premilcuore-piansegni.js?v=ce4fbe0ca09f",
+        "casentino-421-bocconi-monte-mandria": "data/trail-details/casentino-421-bocconi-monte-mandria.js?v=4db799ae5dc8",
+        "casentino-920-gamberali-colla-del-pretagnolo": "data/trail-details/casentino-920-gamberali-colla-del-pretagnolo.js?v=6347b1acf9ff",
+        "casentino-303-fiumicello-poggio-coloreto": "data/trail-details/casentino-303-fiumicello-poggio-coloreto.js?v=af3768801f86",
+        "casentino-307-fiumicello-colla-pian-di-mezzano": "data/trail-details/casentino-307-fiumicello-colla-pian-di-mezzano.js?v=17dabec45d9a"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2351,6 +2356,11 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "casentino-323-premilcuore-piansegni": "apennines",
+    "casentino-421-bocconi-monte-mandria": "apennines",
+    "casentino-920-gamberali-colla-del-pretagnolo": "apennines",
+    "casentino-303-fiumicello-poggio-coloreto": "apennines",
+    "casentino-307-fiumicello-colla-pian-di-mezzano": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3580,6 +3590,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "casentino-323-premilcuore-piansegni": "premilcuore-sentiero-323-piansegni",
+    "casentino-421-bocconi-monte-mandria": "bocconi-sentiero-421-cascata-brusia-monte-mandria",
+    "casentino-920-gamberali-colla-del-pretagnolo": "san-godenzo-gamberali-sentiero-920-colla-del-pretagnolo",
+    "casentino-303-fiumicello-poggio-coloreto": "fiumicello-sentiero-303-poggio-di-coloreto",
+    "casentino-307-fiumicello-colla-pian-di-mezzano": "fiumicello-sentiero-307-mulino-mengozzi-colla-pian-di-mezzano",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4742,11 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "premilcuore-sentiero-323-piansegni": "casentino-323-premilcuore-piansegni",
+    "bocconi-sentiero-421-cascata-brusia-monte-mandria": "casentino-421-bocconi-monte-mandria",
+    "san-godenzo-gamberali-sentiero-920-colla-del-pretagnolo": "casentino-920-gamberali-colla-del-pretagnolo",
+    "fiumicello-sentiero-303-poggio-di-coloreto": "casentino-303-fiumicello-poggio-coloreto",
+    "fiumicello-sentiero-307-mulino-mengozzi-colla-pian-di-mezzano": "casentino-307-fiumicello-colla-pian-di-mezzano",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -710,8 +710,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1150 and 1148 with five more walks in the Foreste Casentinesi
+    // National Park: Premilcuore to Piansegni, Bocconi past the Brusia
+    // waterfall to Monte Mandria, Gamberali to the Colla del Pretagnolo,
+    // and Fiumicello to the Poggio di Coloreto and past the Mengozzi mill
+    // to the Colla di Pian di Mezzano.
+    expect(catalogue).toHaveLength(1150);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1148);
   });
 
   test('requires the artwork the public trail page needs',()=>{
