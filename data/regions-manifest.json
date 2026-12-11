@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T13:14:15.326Z",
+  "generatedAt": "2026-12-11T17:00:08.500Z",
   "regions": {
     "dolomites": {
-      "trailCount": 522,
-      "trails": "data/regions/dolomites-trails.js?v=93dcf62da09c",
+      "trailCount": 521,
+      "trails": "data/regions/dolomites-trails.js?v=1e6b58ed9a61",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -429,7 +429,6 @@
         "cembra-piramidi-di-segonzano-terrazzo": "data/trail-details/cembra-piramidi-di-segonzano-terrazzo.js?v=8210b6dab0a8",
         "valsugana-malghe-alta-val-calamento": "data/trail-details/valsugana-malghe-alta-val-calamento.js?v=21cd6f1469d3",
         "valsugana-vezzena-anello-verle": "data/trail-details/valsugana-vezzena-anello-verle.js?v=f18f223e76b9",
-        "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=4bd0f85bae5a",
         "ponte-conseria-passo-cinque-croci": "data/trail-details/ponte-conseria-passo-cinque-croci.js?v=3c77056e43a3",
         "palu-del-fersina-lago-di-erdemolo": "data/trail-details/palu-del-fersina-lago-di-erdemolo.js?v=0d590ea65a07",
         "palu-del-fersina-rifugio-sette-selle": "data/trail-details/palu-del-fersina-rifugio-sette-selle.js?v=eea14afaba5a",
@@ -945,8 +944,8 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 28,
-      "trails": "data/regions/veneto-trails.js?v=7e872227ddd6",
+      "trailCount": 29,
+      "trails": "data/regions/veneto-trails.js?v=677577f4cb60",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0ec0f6369cf3",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=e75796a0fafd",
@@ -955,6 +954,7 @@
         "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=40840c9cb02f",
         "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=781cb2d672d0",
         "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=7591bda032e8",
+        "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=76d05da99966",
         "schio-cai-vi435-monte-priafora": "data/trail-details/schio-cai-vi435-monte-priafora.js?v=6fb45863c7e2",
         "schio-cai-vi400-pozza-lunga-in-busa-novegno": "data/trail-details/schio-cai-vi400-pozza-lunga-in-busa-novegno.js?v=eb61a07658e9",
         "velo-d-astico-cai-vi464-passo-colletto-piccolo": "data/trail-details/velo-d-astico-cai-vi464-passo-colletto-piccolo.js?v=1c0d6bf968d0",
@@ -974,8 +974,8 @@
         "tonezza-del-cimone-cai-vi547-monte-cimone": "data/trail-details/tonezza-del-cimone-cai-vi547-monte-cimone.js?v=8792d526c78f",
         "valli-del-pasubio-cai-vi311-ponte-verde": "data/trail-details/valli-del-pasubio-cai-vi311-ponte-verde.js?v=e27d69e0d7e4",
         "schio-cai-vi415-malga-ronchetta": "data/trail-details/schio-cai-vi415-malga-ronchetta.js?v=2c76d622e248",
-        "foza-cai-vi778-casera-lobba": "data/trail-details/foza-cai-vi778-casera-lobba.js?v=03c28be503a8",
-        "bassano-del-grappa-cai-vi763-monte-caina": "data/trail-details/bassano-del-grappa-cai-vi763-monte-caina.js?v=555748282dc7"
+        "foza-cai-vi778-casera-lobba": "data/trail-details/foza-cai-vi778-casera-lobba.js?v=051e82e7ba09",
+        "bassano-del-grappa-cai-vi763-monte-caina": "data/trail-details/bassano-del-grappa-cai-vi763-monte-caina.js?v=baa9751b4ece"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -1650,7 +1650,6 @@
     "cembra-piramidi-di-segonzano-terrazzo": "dolomites",
     "valsugana-malghe-alta-val-calamento": "dolomites",
     "valsugana-vezzena-anello-verle": "dolomites",
-    "valsugana-riserva-fontanazzo-selva": "dolomites",
     "ponte-conseria-passo-cinque-croci": "dolomites",
     "palu-del-fersina-lago-di-erdemolo": "dolomites",
     "palu-del-fersina-rifugio-sette-selle": "dolomites",
@@ -2106,6 +2105,7 @@
     "veneto-tre-croci-marana-passo-della-porta": "veneto",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "veneto",
     "malcesine-faigo-san-michele": "veneto",
+    "valsugana-riserva-fontanazzo-selva": "veneto",
     "schio-cai-vi435-monte-priafora": "veneto",
     "schio-cai-vi400-pozza-lunga-in-busa-novegno": "veneto",
     "velo-d-astico-cai-vi464-passo-colletto-piccolo": "veneto",

@@ -724,6 +724,10 @@
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Canale di Brenta and the west flank of Monte Grappa (Valbrenta, Bassano).
+    ['Valstagna', 45.8550, 11.6600, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Campese', 45.7880, 11.7030, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Foza', 45.8970, 11.6300, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
