@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-stabin",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 284,
+    "highestPointM": 1322,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 46.555715,
+    "lng": 12.338757,
+    "label": "Somprade, at the foot of the forest road to Stabin, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start is beside the SR48 at Somprade: keep your dog on a short lead until you are on the forest road.",
+    "The reservoir at Stabin is fenced concrete: keep your dog away from the fence and out of the water.",
+    "The old road is used by owners of the huts and forestry vehicles: keep your dog close if one comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 26a from Somprade to Stabin": "26a - Stabin (Auronzo)",
+    "Somprade, at the foot of the forest road to Stabin, the published start": "Somprade, ai piedi della strada forestale per Stabin, la partenza indicata",
+    "The start is beside the SR48 at Somprade: keep your dog on a short lead until you are on the forest road.": "La partenza è accanto alla SR48 a Somprade: tieni il cane al guinzaglio corto finché non sei sulla strada forestale.",
+    "The reservoir at Stabin is fenced concrete: keep your dog away from the fence and out of the water.": "Il bacino di Stabin è in cemento e recintato: tieni il cane lontano dalla recinzione e fuori dall’acqua.",
+    "The old road is used by owners of the huts and forestry vehicles: keep your dog close if one comes.": "La vecchia strada è percorsa dai proprietari delle baite e da mezzi forestali: tieni il cane vicino se ne arriva uno."
+  }
+}

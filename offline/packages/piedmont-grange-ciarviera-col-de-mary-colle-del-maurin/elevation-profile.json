@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-ciarviera-col-de-mary-colle-del-maurin",
+  "distanceKm": 10.1,
+  "ascentM": 696,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1958
+    },
+    {
+      "km": 0.3,
+      "elev": 1945
+    },
+    {
+      "km": 0.8,
+      "elev": 2027
+    },
+    {
+      "km": 1.5,
+      "elev": 2149
+    },
+    {
+      "km": 2.3,
+      "elev": 2262
+    },
+    {
+      "km": 3.1,
+      "elev": 2396
+    },
+    {
+      "km": 3.9,
+      "elev": 2448
+    },
+    {
+      "km": 4.6,
+      "elev": 2594
+    },
+    {
+      "km": 5.1,
+      "elev": 2647
+    },
+    {
+      "km": 5.3,
+      "elev": 2624
+    },
+    {
+      "km": 6,
+      "elev": 2535
+    },
+    {
+      "km": 6.8,
+      "elev": 2441
+    },
+    {
+      "km": 7.6,
+      "elev": 2321
+    },
+    {
+      "km": 8.3,
+      "elev": 2193
+    },
+    {
+      "km": 9.1,
+      "elev": 2062
+    },
+    {
+      "km": 9.9,
+      "elev": 1945
+    },
+    {
+      "km": 10.1,
+      "elev": 1958
+    }
+  ]
+}

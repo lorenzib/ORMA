@@ -40,9 +40,11 @@ describe('trail page layout D', () => {
     expect(document.querySelector('#trailMapBox .tl-phototile')).not.toBeNull();
   });
 
-  test('the summary, then out of season, sit right under the title, then the quiet line (owner, 10 Dec)', () => {
+  test('the rating, the summary, then out of season, sit right under the title, then the quiet line (owner, 10 Dec)', () => {
     load();
-    const gloss = document.querySelector('.td2-title-row').nextElementSibling;
+    const rating = document.querySelector('.td2-title-row').nextElementSibling;
+    expect(rating.id).toBe('heroRating');
+    const gloss = rating.nextElementSibling;
     expect(gloss.id).toBe('trailNameGloss');
     expect(gloss.nextElementSibling.className).toBe('tl-more');
     expect(gloss.nextElementSibling.nextElementSibling.id).toBe('tdSeasonStrip');
@@ -51,10 +53,12 @@ describe('trail page layout D', () => {
     expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags>[hidden]{display:none;}');
   });
 
-  test('one quiet line under the summary holds the rating, Verified and season', () => {
+  test('one quiet line under the summary holds Verified and season; the rating sits by the title', () => {
     load();
     const line = document.querySelector('.td2-hero .td2-tags');
-    expect(line.firstElementChild.id).toBe('heroRating');
+    expect(line.querySelector('#heroRating')).toBeNull();
+    expect(css).toContain('html.tl-d .td2 .td2-hero #heroRating{order:1;');
+    expect(css).toContain('html.tl-d .td2 .td2-hero #heroRating.is-empty{display:none;}');
     expect(line.querySelector('#verifiedSeal')).not.toBeNull();
     expect(line.querySelector('#tdRiskLine')).not.toBeNull();
     expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags .dp-badge,');

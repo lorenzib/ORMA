@@ -1,0 +1,16 @@
+// piedmont-usseglio-cava-di-lose in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 140A from Usseglio up through woods and clearings past San Michele, Perinera, Puntasat and Culat to Cava di lose, and back the same way": "il sentiero CAI 140A da Usseglio tra boschi e radure passando per San Michele, Perinera, Puntasat e Culat fino alla Cava di lose, e ritorno per la stessa via",
+  "CAI path 140A from Usseglio up through woods and clearings past San Michele, Perinera, Puntasat and Culat to Cava di lose, and back the same way: 7.1 km there and back with 442 m of climb, about 3 h 15.": "Il sentiero CAI 140A da Usseglio tra boschi e radure passando per San Michele, Perinera, Puntasat e Culat fino alla Cava di lose, e ritorno per la stessa via: 7,1 km andata e ritorno con 442 m di dislivello, circa 3 h 15.",
+  "Start at Usseglio: 3.6 km and about 442 m up to Cava di lose, then the same way back, about 3 h 15 in all, measured by ORMA. The top is at about 1,723 m, where snow lies late: a walk for summer and early autumn.": "Parti da Usseglio: 3,6 km e circa 442 m di salita fino alla Cava di lose, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.723 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Usseglio, where CAI path 140A starts": "Usseglio, dove parte il sentiero CAI 140A",
+  "Route map of Cava di lose from Usseglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Usseglio alla Cava di lose: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Usseglio, at about 1,281 m; there is a car park. The red and white signs for CAI path 140A start here.": "Parti da Usseglio, a circa 1.281 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 140A.",
+  "Follow the signs for CAI path 140A past San Michele, Perinera, Puntasat and Culat to Cava di lose. Come back the same way.": "Segui i segnavia del sentiero CAI 140A passando per San Michele, Perinera, Puntasat e Culat fino alla Cava di lose. Torna per la stessa via.",
+  "CAI path 140A signs at Usseglio; San Michele; Perinera; Puntasat; Culat; Cava di lose; back the same way.": "Segnavia del sentiero CAI 140A a Usseglio; San Michele; Perinera; Puntasat; Culat; Cava di lose; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

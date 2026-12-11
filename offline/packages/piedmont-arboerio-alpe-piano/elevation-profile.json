@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-arboerio-alpe-piano",
+  "distanceKm": 3.3,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 655
+    },
+    {
+      "km": 0.2,
+      "elev": 756
+    },
+    {
+      "km": 0.5,
+      "elev": 852
+    },
+    {
+      "km": 0.8,
+      "elev": 945
+    },
+    {
+      "km": 1,
+      "elev": 1015
+    },
+    {
+      "km": 1.3,
+      "elev": 1094
+    },
+    {
+      "km": 1.5,
+      "elev": 1183
+    },
+    {
+      "km": 1.6,
+      "elev": 1209
+    },
+    {
+      "km": 1.7,
+      "elev": 1200
+    },
+    {
+      "km": 2,
+      "elev": 1122
+    },
+    {
+      "km": 2.2,
+      "elev": 1034
+    },
+    {
+      "km": 2.5,
+      "elev": 957
+    },
+    {
+      "km": 2.7,
+      "elev": 878
+    },
+    {
+      "km": 2.9,
+      "elev": 780
+    },
+    {
+      "km": 3.2,
+      "elev": 674
+    },
+    {
+      "km": 3.3,
+      "elev": 655
+    }
+  ]
+}

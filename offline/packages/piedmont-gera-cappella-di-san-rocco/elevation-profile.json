@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gera-cappella-di-san-rocco",
+  "distanceKm": 9.1,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 624
+    },
+    {
+      "km": 0.7,
+      "elev": 697
+    },
+    {
+      "km": 1.4,
+      "elev": 924
+    },
+    {
+      "km": 2.1,
+      "elev": 948
+    },
+    {
+      "km": 2.7,
+      "elev": 1060
+    },
+    {
+      "km": 2.8,
+      "elev": 1023
+    },
+    {
+      "km": 3.5,
+      "elev": 973
+    },
+    {
+      "km": 4.1,
+      "elev": 972
+    },
+    {
+      "km": 4.7,
+      "elev": 964
+    },
+    {
+      "km": 5.4,
+      "elev": 976
+    },
+    {
+      "km": 6.1,
+      "elev": 1024
+    },
+    {
+      "km": 6.8,
+      "elev": 982
+    },
+    {
+      "km": 7.5,
+      "elev": 981
+    },
+    {
+      "km": 8.1,
+      "elev": 762
+    },
+    {
+      "km": 8.8,
+      "elev": 627
+    },
+    {
+      "km": 8.9,
+      "elev": 607
+    },
+    {
+      "km": 9.1,
+      "elev": 624
+    }
+  ]
+}
