@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cadarafagno-rifugio-primatesta",
+  "distanceKm": 6.7,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 800
+    },
+    {
+      "km": 0.6,
+      "elev": 862
+    },
+    {
+      "km": 1,
+      "elev": 863
+    },
+    {
+      "km": 1.5,
+      "elev": 863
+    },
+    {
+      "km": 2,
+      "elev": 893
+    },
+    {
+      "km": 2.6,
+      "elev": 938
+    },
+    {
+      "km": 3.1,
+      "elev": 949
+    },
+    {
+      "km": 3.4,
+      "elev": 985
+    },
+    {
+      "km": 3.5,
+      "elev": 974
+    },
+    {
+      "km": 4,
+      "elev": 949
+    },
+    {
+      "km": 4.5,
+      "elev": 898
+    },
+    {
+      "km": 5,
+      "elev": 867
+    },
+    {
+      "km": 5.5,
+      "elev": 860
+    },
+    {
+      "km": 6.1,
+      "elev": 871
+    },
+    {
+      "km": 6.6,
+      "elev": 829
+    },
+    {
+      "km": 6.7,
+      "elev": 800
+    }
+  ]
+}

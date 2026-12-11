@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-castagnola-cappella-del-crocefisso",
+  "distanceKm": 7.8,
+  "ascentM": 453,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 753
+    },
+    {
+      "km": 0.6,
+      "elev": 820
+    },
+    {
+      "km": 1.2,
+      "elev": 788
+    },
+    {
+      "km": 1.8,
+      "elev": 710
+    },
+    {
+      "km": 2.4,
+      "elev": 637
+    },
+    {
+      "km": 2.9,
+      "elev": 547
+    },
+    {
+      "km": 3,
+      "elev": 557
+    },
+    {
+      "km": 3.6,
+      "elev": 638
+    },
+    {
+      "km": 4.1,
+      "elev": 650
+    },
+    {
+      "km": 4.7,
+      "elev": 594
+    },
+    {
+      "km": 5.2,
+      "elev": 610
+    },
+    {
+      "km": 5.8,
+      "elev": 676
+    },
+    {
+      "km": 6.4,
+      "elev": 770
+    },
+    {
+      "km": 7,
+      "elev": 808
+    },
+    {
+      "km": 7.3,
+      "elev": 835
+    },
+    {
+      "km": 7.6,
+      "elev": 782
+    },
+    {
+      "km": 7.8,
+      "elev": 753
+    }
+  ]
+}

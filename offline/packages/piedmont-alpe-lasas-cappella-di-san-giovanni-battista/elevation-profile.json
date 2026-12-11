@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-lasas-cappella-di-san-giovanni-battista",
+  "distanceKm": 6.4,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 969
+    },
+    {
+      "km": 0.2,
+      "elev": 964
+    },
+    {
+      "km": 0.5,
+      "elev": 987
+    },
+    {
+      "km": 1,
+      "elev": 981
+    },
+    {
+      "km": 1.5,
+      "elev": 1007
+    },
+    {
+      "km": 1.9,
+      "elev": 1098
+    },
+    {
+      "km": 2.4,
+      "elev": 1123
+    },
+    {
+      "km": 2.9,
+      "elev": 1177
+    },
+    {
+      "km": 3.2,
+      "elev": 1247
+    },
+    {
+      "km": 3.3,
+      "elev": 1177
+    },
+    {
+      "km": 3.8,
+      "elev": 1143
+    },
+    {
+      "km": 4.3,
+      "elev": 1096
+    },
+    {
+      "km": 4.8,
+      "elev": 997
+    },
+    {
+      "km": 5.3,
+      "elev": 978
+    },
+    {
+      "km": 5.8,
+      "elev": 985
+    },
+    {
+      "km": 6.2,
+      "elev": 965
+    },
+    {
+      "km": 6.4,
+      "elev": 969
+    }
+  ]
+}

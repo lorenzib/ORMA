@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ciavot-della-vedova-borgata-ivert",
+  "distanceKm": 4.2,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1330
+    },
+    {
+      "km": 0.3,
+      "elev": 1397
+    },
+    {
+      "km": 0.7,
+      "elev": 1379
+    },
+    {
+      "km": 1,
+      "elev": 1389
+    },
+    {
+      "km": 1.3,
+      "elev": 1416
+    },
+    {
+      "km": 1.6,
+      "elev": 1458
+    },
+    {
+      "km": 1.9,
+      "elev": 1483
+    },
+    {
+      "km": 2.1,
+      "elev": 1494
+    },
+    {
+      "km": 2.2,
+      "elev": 1483
+    },
+    {
+      "km": 2.5,
+      "elev": 1467
+    },
+    {
+      "km": 2.9,
+      "elev": 1417
+    },
+    {
+      "km": 3.2,
+      "elev": 1389
+    },
+    {
+      "km": 3.5,
+      "elev": 1377
+    },
+    {
+      "km": 3.8,
+      "elev": 1397
+    },
+    {
+      "km": 4.1,
+      "elev": 1336
+    },
+    {
+      "km": 4.2,
+      "elev": 1330
+    }
+  ]
+}

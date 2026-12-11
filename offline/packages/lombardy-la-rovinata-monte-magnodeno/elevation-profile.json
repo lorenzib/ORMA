@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-rovinata-monte-magnodeno",
+  "distanceKm": 6.2,
+  "ascentM": 697,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 497
+    },
+    {
+      "km": 0.5,
+      "elev": 605
+    },
+    {
+      "km": 1,
+      "elev": 699
+    },
+    {
+      "km": 1.4,
+      "elev": 831
+    },
+    {
+      "km": 1.9,
+      "elev": 930
+    },
+    {
+      "km": 2.4,
+      "elev": 1040
+    },
+    {
+      "km": 2.8,
+      "elev": 1185
+    },
+    {
+      "km": 3.1,
+      "elev": 1195
+    },
+    {
+      "km": 3.3,
+      "elev": 1194
+    },
+    {
+      "km": 3.8,
+      "elev": 1059
+    },
+    {
+      "km": 4.3,
+      "elev": 936
+    },
+    {
+      "km": 4.7,
+      "elev": 807
+    },
+    {
+      "km": 5.2,
+      "elev": 706
+    },
+    {
+      "km": 5.7,
+      "elev": 614
+    },
+    {
+      "km": 6.2,
+      "elev": 503
+    }
+  ]
+}

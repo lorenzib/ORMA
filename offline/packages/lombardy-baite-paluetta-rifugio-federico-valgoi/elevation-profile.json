@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baite-paluetta-rifugio-federico-valgoi",
+  "distanceKm": 7.2,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1888
+    },
+    {
+      "km": 0.6,
+      "elev": 1919
+    },
+    {
+      "km": 1.1,
+      "elev": 1952
+    },
+    {
+      "km": 1.7,
+      "elev": 1977
+    },
+    {
+      "km": 2.2,
+      "elev": 1999
+    },
+    {
+      "km": 2.7,
+      "elev": 2038
+    },
+    {
+      "km": 3.4,
+      "elev": 2126
+    },
+    {
+      "km": 3.6,
+      "elev": 2131
+    },
+    {
+      "km": 3.8,
+      "elev": 2122
+    },
+    {
+      "km": 4.3,
+      "elev": 2065
+    },
+    {
+      "km": 4.9,
+      "elev": 1992
+    },
+    {
+      "km": 5.4,
+      "elev": 1985
+    },
+    {
+      "km": 6,
+      "elev": 1957
+    },
+    {
+      "km": 6.5,
+      "elev": 1939
+    },
+    {
+      "km": 7.1,
+      "elev": 1906
+    },
+    {
+      "km": 7.2,
+      "elev": 1888
+    }
+  ]
+}

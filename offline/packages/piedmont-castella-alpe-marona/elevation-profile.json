@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-castella-alpe-marona",
+  "distanceKm": 4.3,
+  "ascentM": 627,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 225
+    },
+    {
+      "km": 0.3,
+      "elev": 279
+    },
+    {
+      "km": 0.7,
+      "elev": 381
+    },
+    {
+      "km": 1,
+      "elev": 467
+    },
+    {
+      "km": 1.3,
+      "elev": 560
+    },
+    {
+      "km": 1.7,
+      "elev": 611
+    },
+    {
+      "km": 2,
+      "elev": 787
+    },
+    {
+      "km": 2.2,
+      "elev": 852
+    },
+    {
+      "km": 2.3,
+      "elev": 830
+    },
+    {
+      "km": 2.6,
+      "elev": 677
+    },
+    {
+      "km": 2.9,
+      "elev": 583
+    },
+    {
+      "km": 3.2,
+      "elev": 486
+    },
+    {
+      "km": 3.6,
+      "elev": 386
+    },
+    {
+      "km": 3.9,
+      "elev": 313
+    },
+    {
+      "km": 4.2,
+      "elev": 237
+    },
+    {
+      "km": 4.3,
+      "elev": 225
+    }
+  ]
+}

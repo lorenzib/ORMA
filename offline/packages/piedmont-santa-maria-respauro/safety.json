@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-santa-maria-respauro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 152,
+    "highestPointM": 606,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 45.643912,
+    "lng": 8.236857,
+    "label": "Santa Maria, Curino, where waymarked path M51 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Respauro from Santa Maria": "Da Santa Maria a Respauro",
+    "Santa Maria, Curino, where waymarked path M51 starts": "Santa Maria, Curino, dove parte il sentiero M51",
+    "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

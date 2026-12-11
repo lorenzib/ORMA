@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-genzana-grange-del-rio",
+  "distanceKm": 14.8,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1671
+    },
+    {
+      "km": 1.1,
+      "elev": 1809
+    },
+    {
+      "km": 2.2,
+      "elev": 1958
+    },
+    {
+      "km": 3.4,
+      "elev": 2087
+    },
+    {
+      "km": 4.5,
+      "elev": 2176
+    },
+    {
+      "km": 5.6,
+      "elev": 2195
+    },
+    {
+      "km": 5.8,
+      "elev": 2196
+    },
+    {
+      "km": 6.7,
+      "elev": 2091
+    },
+    {
+      "km": 7.7,
+      "elev": 2042
+    },
+    {
+      "km": 8.9,
+      "elev": 2194
+    },
+    {
+      "km": 9.9,
+      "elev": 2168
+    },
+    {
+      "km": 11,
+      "elev": 2124
+    },
+    {
+      "km": 12.2,
+      "elev": 2004
+    },
+    {
+      "km": 13.3,
+      "elev": 1858
+    },
+    {
+      "km": 14.4,
+      "elev": 1694
+    },
+    {
+      "km": 14.8,
+      "elev": 1671
+    }
+  ]
+}

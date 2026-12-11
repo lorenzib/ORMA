@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maneggio-maire-della-valletta",
+  "distanceKm": 9.3,
+  "ascentM": 525,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1120
+    },
+    {
+      "km": 0.7,
+      "elev": 1183
+    },
+    {
+      "km": 1.4,
+      "elev": 1379
+    },
+    {
+      "km": 2.1,
+      "elev": 1476
+    },
+    {
+      "km": 2.8,
+      "elev": 1511
+    },
+    {
+      "km": 3.5,
+      "elev": 1508
+    },
+    {
+      "km": 4.2,
+      "elev": 1514
+    },
+    {
+      "km": 4.8,
+      "elev": 1528
+    },
+    {
+      "km": 4.9,
+      "elev": 1531
+    },
+    {
+      "km": 5.5,
+      "elev": 1481
+    },
+    {
+      "km": 6.2,
+      "elev": 1509
+    },
+    {
+      "km": 6.9,
+      "elev": 1491
+    },
+    {
+      "km": 7.6,
+      "elev": 1435
+    },
+    {
+      "km": 8.4,
+      "elev": 1252
+    },
+    {
+      "km": 9.1,
+      "elev": 1133
+    },
+    {
+      "km": 9.3,
+      "elev": 1120
+    }
+  ]
+}

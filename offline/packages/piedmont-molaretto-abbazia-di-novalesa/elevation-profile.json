@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-molaretto-abbazia-di-novalesa",
+  "distanceKm": 3.3,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1146
+    },
+    {
+      "km": 0.3,
+      "elev": 1114
+    },
+    {
+      "km": 0.5,
+      "elev": 1083
+    },
+    {
+      "km": 0.7,
+      "elev": 1024
+    },
+    {
+      "km": 1,
+      "elev": 965
+    },
+    {
+      "km": 1.2,
+      "elev": 900
+    },
+    {
+      "km": 1.5,
+      "elev": 853
+    },
+    {
+      "km": 1.6,
+      "elev": 832
+    },
+    {
+      "km": 1.8,
+      "elev": 855
+    },
+    {
+      "km": 2,
+      "elev": 897
+    },
+    {
+      "km": 2.2,
+      "elev": 954
+    },
+    {
+      "km": 2.5,
+      "elev": 1017
+    },
+    {
+      "km": 2.7,
+      "elev": 1078
+    },
+    {
+      "km": 3,
+      "elev": 1101
+    },
+    {
+      "km": 3.2,
+      "elev": 1143
+    },
+    {
+      "km": 3.3,
+      "elev": 1146
+    }
+  ]
+}

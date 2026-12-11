@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-casco-ca-muratori",
+  "distanceKm": 4,
+  "ascentM": 362,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 339
+    },
+    {
+      "km": 0.3,
+      "elev": 367
+    },
+    {
+      "km": 0.6,
+      "elev": 423
+    },
+    {
+      "km": 0.9,
+      "elev": 439
+    },
+    {
+      "km": 1.2,
+      "elev": 486
+    },
+    {
+      "km": 1.5,
+      "elev": 569
+    },
+    {
+      "km": 1.8,
+      "elev": 654
+    },
+    {
+      "km": 2,
+      "elev": 704
+    },
+    {
+      "km": 2.1,
+      "elev": 675
+    },
+    {
+      "km": 2.4,
+      "elev": 594
+    },
+    {
+      "km": 2.7,
+      "elev": 523
+    },
+    {
+      "km": 3,
+      "elev": 434
+    },
+    {
+      "km": 3.3,
+      "elev": 437
+    },
+    {
+      "km": 3.6,
+      "elev": 384
+    },
+    {
+      "km": 3.9,
+      "elev": 341
+    },
+    {
+      "km": 4,
+      "elev": 339
+    }
+  ]
+}
