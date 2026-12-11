@@ -4544,6 +4544,21 @@
       }
     },
     {
+      "id": "folgaria-salt-dela-volp",
+      "approvedReviewId": "orma-route-map-folgaria-salt-dela-volp",
+      "approvedAt": "2026-12-10T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/folgaria-salt-dela-volp-route-map.jpg",
+        "heroImage": "images/trails/folgaria-salt-dela-volp-route-map.jpg",
+        "imageAlt": "Route map of From Folgaria up to the Salt dela Volp: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "folgaria-sentiero-dei-faggi",
       "approvedReviewId": "orma-route-map-folgaria-sentiero-dei-faggi",
       "approvedAt": "2026-12-10T20:00:00.000Z",
@@ -17588,21 +17603,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Diga_pontesei.jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "folgaria-salt-dela-volp",
-      "approvedReviewId": "orma-route-map-folgaria-salt-dela-volp",
-      "approvedAt": "2026-12-10T20:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/folgaria-salt-dela-volp-route-map.jpg",
-        "heroImage": "images/trails/folgaria-salt-dela-volp-route-map.jpg",
-        "imageAlt": "Route map of From Folgaria up to the Salt dela Volp: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
       }
     }
   ]
