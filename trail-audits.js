@@ -110990,6 +110990,4468 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'provence-dalle-a-empreintes-viens': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “VIENS - Dalle à empreintes”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the track between the Col de la Colle and the first junction (point 1) walked both ways. Communes: Viens (start), Gignac. Parc naturel régional du Luberon. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon (4.1 km of the line) and the reserve itself at the Dalle à empreintes (0.2 km): only fossil and mineral collecting is banned, no dog rule. Roads: 30 m of the D33 (Route de Banon, tertiary) near the Col des Quatre Chemins, which the park flags; no quiet lanes; tracks 4.18 km and paths 0.31 km. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE in the park’s advice (livestock protection dogs), at the start and around the Col des Quatre Chemins. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de la Colle – Dalle à empreintes – Col des Quatre Chemins (Viens, Gignac)",
+      distance: 4.5,
+      elevation: 122,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Col de la Colle past the Dalle à empreintes, through the woods and round by the Col des Quatre Chemins, back on the same track for the last stretch, as the board publishes it (4.5 km, 122 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the roadside lay-by at the Col de la Colle, on the road from Caseneuve to Gignac above Viens, the board’s start.",
+        "sequence": "With your back to the lay-by, walk to the “La Colle” junction. Go straight on along the Piste de la Buye (DFCI MV42) and straight away climb the small path on the left along the bank. After 90 m you reach a viewpoint with an orientation table; carry on along the path back down to the track. Turn left on it and walk 300 m (GR and GRP waymarks) to the Dalle à empreintes, a protected rock slab with fossil mammal footprints. Carry on along the track for another 400 m (GR and GRP). At the junction (point 1) turn left (local PR, loop A). Go past an old orchard, cross a small gully and climb the rocky path. Enter the woods and keep straight on. Further on, don’t miss the narrower path on the right (local PR). Bear slightly left after it and come out on a wider path; 20 m further on you reach a track near the D33 (point 2). Turn right and keep straight on for 650 m (GRP). Where the track begins a bend to the left, go straight on into the woods, round the field on its left, and come out on the D33 (point 3). Walk about ten metres along the road towards the Col des Quatre Chemins junction, with care, and take the first track on the right (DFCI MV42). Follow it for 730 m back to point 1 (GR and GRP), then carry on along the track to the Col de la Colle and the lay-by.",
+        "switches": "Straight on at “La Colle” on the Piste de la Buye (DFCI MV42); left up the small path to the orientation table and back down to the track; left 300 m (GR and GRP) to the Dalle à empreintes; 400 m on to point 1; left on the local PR (loop A) past the orchard and up through the woods; right on the narrower path, then left to the track near the D33; right 650 m (GRP); straight into the woods round the field to the D33; ten metres along the road, then right on the DFCI MV42 track 730 m to point 1; track back to the Col de la Colle.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, VIENS - Dalle à empreintes (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/131963",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Dalle à empreintes rock slab with its fossil footprints beside the track, or the track through the lavandin fields): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The roadside lay-by at the Col de la Colle between Caseneuve and Gignac (Viens), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 6 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de la Colle, go along the DFCI MV42 track on the GR and GRP past the Dalle à empreintes, then left on the local PR (loop A) up through the woods, right on the GRP and back to the start on the DFCI MV42 track, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.5 km loop, 122 m of climb, 1:30 h, Très facile, between 564 m and 670 m (Parc naturel régional du Luberon, Geotrek record 131963 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “VIENS - Dalle à empreintes” (Chemins des Parcs, Geotrek record 131963)",
+          "Parc naturel régional du Luberon, Geotrek record 131963 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Near the Col des Quatre Chemins you walk about ten metres along the D33: keep your dog close and watch for traffic, as the park warns","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Patchy shade (about a quarter of the walk): stretches of woodland between open tracks and fields.",
+      terrainDescription: "A short, easy walk on the plateau above Viens. Just after the start a viewpoint looks out over the Luberon, then the track reaches the Dalle à empreintes, a rock slab where the footprints of mammals such as primitive rhinoceroses were left some 30 million years ago. The loop goes on through woods and past lavandin fields.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep your dog off the Dalle à empreintes, a protected geological site: don’t let it dig, and leave fossils and stones where they lie.",
+      tips: "Start at the lay-by at the Col de la Colle on the road from Caseneuve to Gignac, 17 km east of Apt by the D209: 4.5 km with 122 m of climb, 1 h 30 as the park lists. Leave time to look at the footprint slab.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: VIENS - Dalle à empreintes", url: "https://www.cheminsdesparcs.fr/trek/131963" },
+        { label: "Parc naturel régional du Luberon: VIENS - Dalle à empreintes (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/131963" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.90947, lng: 5.526794, label: "The roadside lay-by at the Col de la Colle between Caseneuve and Gignac (Viens), the published start" },
+      desc: "A short loop from the Col de la Colle above Viens past a viewpoint and the Dalle à empreintes, a slab with fossil mammal footprints, then through woods and lavandin fields: 4.5 km, 1 h 30 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-mur-de-la-peste-cabrieres': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the streets between the car park and the covered wash-house (point 1) walked both ways. Communes: Cabrières-d’Avignon (start), Lagnes. Parc naturel régional du Luberon. Protected areas: none on the line. Roads: 260 m of tertiary road (240 m of the Avenue Jean Giono, D110, out and back at the start), under the 300 m limit; quiet lanes 2.10 km of 6.1 km (34%: village streets, Chemin des Cèdres, Chemin de la Muscadelle); paths 2.70 km and tracks 1.04 km. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE around point 4 from early May to the end of July (livestock protection dogs), as the park’s advice says; the park also warns of very stony stretches between points 4 and 5. Itinerary of the Vaucluse PDIPR. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cabrières-d’Avignon – Cédraie – La Peithe Est – Mur de la Peste – Croix de Lagnes (Cabrières-d’Avignon, Lagnes)",
+      distance: 6.1,
+      elevation: 200,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the village up through the Cédraie, along the Mur de la Peste and back down by the Croix de Lagnes, with the village streets between the car park and the wash-house walked both ways, as the board publishes it (6.1 km, 200 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park just below the town hall of Cabrières-d’Avignon, at the south entrance to the village, the board’s start.",
+        "sequence": "From the car park walk to the Avenue Jean Giono and follow it to the left, then go right along the Grand Rue towards the village centre. At the fountain go left along the Rue du Château for 40 m. At the covered wash-house (point 1) turn right into the Rue de la Baronnette (PR); 70 m further on, at a hand pump, keep right on the Rue de la Baronnette. At the Place Haute go straight on along the Rue Haute; 200 m higher up carry straight on along the paved Chemin du Colombier (PR). At the next junction (bins) keep straight on along the paved Chemin des Cèdres, towards the DFCI track MV-11; 100 m further on bear right to the car park of the Cédraie (point 2). Carry straight on past the Chemin de Clapes, which comes in on the right, for another 80 m. Just before the end-of-village sign turn left to the wooden welcome board of the botanical trail. Take the path on the right and climb gently through the woods. After two bends, at a path junction, go left and up to a clear path a little higher (point 3). Go down the path to the left (GRP). Leave the wood and keep straight on along a wall beside a field. At the paved Chemin des Cabannes go left, then after 30 m right onto the Chemin des Fileuses (GRP). Keep straight on to the paved Chemin des Barres, carry straight on and after 80 m leave the tarmac for the path opposite. At the next junction bear right. After the entrance to a house, climb a steeper, stony stretch of path. At the first junction turn right and climb the Chemin de terres rouges (GRP). 500 m higher up, don’t miss the path on the left: climb it to an easier stretch and at the path junction keep right (GRP). At the “La Peithe Est” junction (point 4), just before the La Pourraque forest track and its water tank, turn left onto the path along the Mur de la Peste and follow it south for 1 km (GR and GRP). At the “Le Mur de la Peste” junction (point 5) turn right, leave the GR and GRP and follow the path along the edge of the wood (PR). After a rockier stretch you reach a small col, the Croix de Lagnes. Cross it and go down the stony path opposite, ignoring a trace on the left, to the paved Chemin de la Muscadelle (PR). Follow it past the Impasse de la Muscadelle to the paved Chemin des Barres (a stone marker, “Mur de la Peste”). Go right, then after 40 m keep left on the tarmac along the Chemin de la Pourtalette (PR). Pass along the wall and then the entrance of the château of Cabrières-d’Avignon back to the covered wash-house (point 1). From there take the Rue du Château opposite for 40 m, turn right on the Grand Rue, then left on the Avenue Jean Giono back to the car park below the town hall.",
+        "switches": "Avenue Jean Giono left, Grand Rue right, Rue du Château left 40 m to the wash-house; right up the Rue de la Baronnette (PR), Rue Haute, Chemin du Colombier and Chemin des Cèdres to the Cédraie car park; 80 m on, left to the botanical trail board, right up through the woods; left at the junction to the clear path; left down the GRP along a field wall; Chemin des Cabannes left, Chemin des Fileuses right; across the Chemin des Barres onto the path; right at the junction, up the stony stretch; right up the Chemin de terres rouges (GRP); left on the path after 500 m, right at the junction; left at “La Peithe Est” along the Mur de la Peste 1 km south (GR and GRP); right at “Le Mur de la Peste” (PR) to the Croix de Lagnes; down the stony path to the Chemin de la Muscadelle; right on the Chemin des Barres, left on the Chemin de la Pourtalette past the château to the wash-house; Rue du Château, Grand Rue and Avenue Jean Giono back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/134547",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path beside the dry-stone Mur de la Peste in the woods above Cabrières-d’Avignon): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from The car park below the town hall (Cabrières-d’Avignon), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 43 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park below the town hall, go up through the village on the PR to the Cédraie, then along the GRP up the Chemin de terres rouges to “La Peithe Est”, left along the Mur de la Peste on the GR and GRP, and back down on the PR past the Croix de Lagnes, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.1 km loop, 200 m of climb, 2:00 h, Facile, between 163 m and 311 m (Parc naturel régional du Luberon, Geotrek record 134547 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste” (Chemins des Parcs, Geotrek record 134547)",
+          "Parc naturel régional du Luberon, Geotrek record 134547 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","From early May to the end of July sheep graze around the La Peithe Est junction, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Between La Peithe Est and the Croix de Lagnes the path is very stony and rocky in places: watch your ankles and your dog’s paws, as the park warns","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village lanes, woodland paths and stony tracks",
+      shadeDescription: "Patchy shade (about 40% of the walk): the cedar wood and the woodland paths along the wall give shade; the lanes and field edges are open.",
+      terrainDescription: "From the village lanes the walk climbs to the Cédraie, the cedar wood of Cabrières, and up through the woods and the red-earth Chemin de terres rouges to the Mur de la Peste, the dry-stone wall raised against the plague that reached Marseille in 1720. A path follows the wall for a kilometre before a stony descent by the Croix de Lagnes and quiet lanes past the château back into the village.",
+      waterDescription: "The park’s directions pass a fountain in the village and a hand pump in the Rue de la Baronnette, but don’t say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Don’t let your dog climb on the Mur de la Peste or the other dry-stone walls: the park asks walkers to keep off them.",
+      tips: "Start at the car park below the town hall at the south entrance to Cabrières-d’Avignon, 12 km north-east of Cavaillon by the D2, D110 and D148: 6.1 km with 200 m of climb, 2 h as the park lists. The first and last few hundred metres are on village streets.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste", url: "https://www.cheminsdesparcs.fr/trek/134547" },
+        { label: "Parc naturel régional du Luberon: CABRIÈRES D’AVIGNON - De la Cédraie au Mur de la Peste (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/134547" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.88992, lng: 5.150716, label: "The car park below the town hall (Cabrières-d’Avignon), the published start" },
+      desc: "A loop from Cabrières-d’Avignon up through the cedar wood to the dry-stone Mur de la Peste, built against the plague of 1720, along the wall and back down by the Croix de Lagnes: 6.1 km, 2 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-balade-de-l-observatoire': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”; the first and last 300 m of village street are walked both ways. Communes: Saint-Michel-l’Observatoire (start), Mane. Parc naturel régional du Luberon. Protected areas: none on the line. Roads: 220 m of the D305 (Route de l’Observatoire, tertiary), which the board follows for 200 m after point 2, and 10 m of the D5 (secondary) at the junction near the end: 230 m in all, under the 300 m limit; quiet lanes 2.89 km of 11.33 km (26%: Chemin du Jas, Route du Cimetière, Route de la Bénédicte), plus 450 m of village street; tracks 5.32 km and paths 2.41 km. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE in the park’s advice (livestock protection dogs); the park also warns of a stony passage after point 3. Itinerary of the Alpes-de-Haute-Provence PDIPR. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Michel-l’Observatoire – Tour de Porchères – Petit Sauvan – point 632 (Saint-Michel-l’Observatoire, Mane)",
+      distance: 11.4,
+      elevation: 291,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Saint-Michel-l’Observatoire past the Tour de Porchères, through the woods and over the plateau at point 632, back into the village on the same streets for the last 300 m, as the board publishes it (11.4 km, 291 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bardouin car park, south of the town hall of Saint-Michel-l’Observatoire, straight away on the right as you enter the village by the D105, the board’s start.",
+        "sequence": "Go left at the far end of the car park, past the town hall, then follow the street to the right for 300 m (point 1). Take the small road on the right below the D305, then go down to the right again past the cemetery. Keep left at the first junction. After a short steep climb take the small road on the right, which becomes a track 200 m further on. Just after a sharp right-hand bend, climb the small path on the left. At the top take the track to the right and after 70 m go straight on. Turn right once, then left. At the “Tour de Porchères” junction turn left, go along the tower, past a house, then bear right. Go round the old Porchères quarries (private) on their right, and bear right at the next Y-fork. At the “Petit Sauvan” junction (point 2) turn left towards Saint-Jean. After 150 m turn left, then keep more or less straight on along a path that narrows and enters the woods. Join a track and keep straight on, past a fine house and on along the track. Where it ends, go left on the small road, down to the D305, and follow the D305 to the left for 200 m. Turn right (point 3), pass between a farm and a hut and climb gently. At the first clear junction (an electricity transformer) turn left. Follow an old wall, go down a little and climb the other side of the valley. After a sharp left bend, fork right and come out on the plateau; keep straight on for 500 m. At the junction (point 632, point 4) take the track down to the left, which reaches the D5 a kilometre lower down. At the road turn left straight away onto the small road. Keep straight on at the next junction and go down into the village. After the wash-house turn right and go back to the start along the streets you took on the way out.",
+        "switches": "Past the town hall, right along the street for 300 m; right on the small road below the D305, past the cemetery; left at the first junction; right on the small road that becomes a track; left up the small path after the sharp bend; right on the track, straight on, right, then left; left at “Tour de Porchères” past the tower, round the Porchères quarries; right at the Y-fork; left at “Petit Sauvan” towards Saint-Jean, left again after 150 m, straight on into the woods; track past a fine house; left on the small road down to the D305, left 200 m; right between the farm and the hut, up gently; left at the transformer; along the old wall and across the valley; right after the sharp left bend onto the plateau, 500 m straight on; left down from point 632 to the D5; left at once on the small road down to the village; right after the wash-house, back along the outward streets.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/34096",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track past the Romanesque Tour de Porchères, or the plateau near point 632 with the Montagne de Lure behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.4 km from The Bardouin car park, south of the town hall (Saint-Michel-l’Observatoire), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 45 OSM ways along the published line, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Bardouin car park, go past the town hall and the cemetery to the “Tour de Porchères” and “Petit Sauvan” signposts, then along 200 m of the D305, up to the plateau at point 632 and back down to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.4 km loop, 291 m of climb, 3:00 h, Facile, between 472 m and 632 m (Parc naturel régional du Luberon, Geotrek record 34096 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire” (Chemins des Parcs, Geotrek record 34096)",
+          "Parc naturel régional du Luberon, Geotrek record 34096 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","After the Petit Sauvan junction the walk follows the D305 for 200 m: keep your dog on a short lead on your side of the road and watch for traffic","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks, country lanes and woodland paths",
+      shadeDescription: "Patchy shade (about a quarter of the walk): some woodland after Petit Sauvan and in the valley before the plateau; the tracks and the plateau are open.",
+      terrainDescription: "A walk on reasonable paths, tracks and country lanes around Saint-Michel-l’Observatoire, past chapels, the Romanesque Tour de Porchères and dovecotes, with wide views over the Craux, the Montagne de Lure and the Valensole plateau. A stony passage after point 3 leads up through a small valley to an open plateau before the descent back to the village.",
+      waterDescription: "The park’s directions pass a wash-house in the village near the end of the walk, but don’t say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep your dog close on the lanes near the village and along the D305, and walk it round the old Porchères quarries, which are private.",
+      tips: "Start at the Bardouin car park, south of the town hall, on the right as you enter Saint-Michel-l’Observatoire by the D105, 16 km from Manosque: 11.4 km with 291 m of climb, 3 h as the park lists. The park suggests pairing the walk with a visit to the astronomy centre near the village.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire", url: "https://www.cheminsdesparcs.fr/trek/34096" },
+        { label: "Parc naturel régional du Luberon: SAINT-MICHEL-L'OBSERVATOIRE - Balade de l'Observatoire (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/34096" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.909081, lng: 5.717256, label: "The Bardouin car park, south of the town hall (Saint-Michel-l’Observatoire), the published start" },
+      desc: "A loop from Saint-Michel-l’Observatoire on tracks and paths past the Romanesque Tour de Porchères, through woods and over an open plateau with views of the Montagne de Lure and the Valensole plateau: 11.4 km, 3 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-valmouriane-saint-remy': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 15.45 km, inside the 15.5 km limit. Communes: Saint-Rémy-de-Provence (start), Les Baux-de-Provence. Parc naturel régional des Alpilles. Protected areas: none on the line. Roads: 290 m of the D27 (tertiary: 250 m walked up the road after point 2, plus the crossing at the col), under the 300 m limit; the park warns that the walk uses departmental roads in places. Quiet lanes 3.87 km of 15.41 km (25%: Chemin de Servières et de Cadenières, Chemin des Espagnols, Chemin Romain et des Panouilles); tracks 10.31 km and paths 0.94 km. OSM mountain_hiking (T2) 70 m: caution line. A municipal order bars motor vehicles from the lake from 15 April to 15 September (the park’s advice). Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lac du Peirou – Canal des Alpines – Gaudre de Valmouriane – GR6 – watchtower (Saint-Rémy-de-Provence, Les Baux-de-Provence)",
+      distance: 15.5,
+      elevation: 392,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Lac du Peirou along the foot of the Alpilles, up the Gaudre de Valmouriane and back over the hills on the GR6, as the board publishes it (15.5 km, 392 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lac du Peirou car park, signed to the right off the D5 towards Maussane-les-Alpilles just before you leave Saint-Rémy-de-Provence, the board’s start.",
+        "sequence": "From the car park head west on the path through the pines to the tarmac road that comes from Saint-Rémy-de-Provence. Follow it and turn left on the Chemin Romain et des Panouilles. Carry on to the Canal des Alpines and the Chemin des Servières et des Cadenières. At the junction (point 1) turn left; from here follow the GR and PR waymarks to point 3. Stay on this tarmac lane for 1.7 km, then climb a small hill on a path. Join the DFCI track and follow it to the D27. Turn left on the road (point 2) and walk up it for 250 m, then turn right on the DFCI track AL 107. Go past a barrier and up the valley called the Gaudre de Valmouriane. After a series of bends you reach a junction of paths (point 3). Take the GR6 to the left towards Les Baux; from here follow the GR waymarks back to the car park. At the col you reach the D27 again: cross it and carry on to the left for 500 m on a tarmac road. After the orientation table and a barrier, continue on a track (point 4). Pass the watchtower, leave the Piste des Lombards (signed) on the right and then the DFCI track AL 112 on the left. Carry on for 1.3 km, then drop down to the left into a valley and back to the start.",
+        "switches": "West through the pines to the tarmac road; left on the Chemin Romain et des Panouilles to the Canal des Alpines; left at the junction (GR and PR) 1.7 km on the lane; path over a small hill to the DFCI track and the D27; left up the D27 for 250 m; right on the DFCI track AL 107 past the barrier up the Gaudre de Valmouriane; left on the GR6 towards Les Baux; across the D27 at the col, 500 m left on the tarmac road; past the orientation table and barrier onto the track; past the watchtower, ignoring the Piste des Lombards and the AL 112; after 1.3 km left down the valley to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/52462",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR6 track through the pinewoods of the Alpilles near the watchtower, with the view over the plain): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 15.5 km from The Lac du Peirou car park (Saint-Rémy-de-Provence), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 31 OSM ways along the published line, 15.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lac du Peirou, go west to the Canal des Alpines, then left on the GR and PR waymarks along the lane and up the DFCI track AL 107, and back on the GR6 past the watchtower to the car park, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 15.5 km loop, 392 m of climb, 5:00 h, Moyen, between 74 m and 287 m (Parc naturel régional des Alpilles, Geotrek record 52462 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux” (Chemins des Parcs, Geotrek record 52462)",
+          "Parc naturel régional des Alpilles, Geotrek record 52462 on Chemins des Parcs, advice: the route uses departmental roads in places (stay on the verge); motor vehicles barred from the lake from 15 April to 15 September by municipal order; fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","About 70 m of the walk is mapped as a mountain path (T2): take that short rough stretch slowly with your dog","After point 2 the walk follows the D27 uphill for 250 m and crosses it again at the col: keep your dog on a short lead on the verge and watch for traffic, as the park warns","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, country lanes and short paths",
+      shadeDescription: "Patchy shade (about 40% of the walk): the pinewoods of the Alpilles shade much of the tracks; the lanes along the foot of the hills are open.",
+      terrainDescription: "A long walk on the north side of the Alpilles: lanes along the foot of the hills by the Canal des Alpines, then a forest track up the Gaudre de Valmouriane and the GR6 back over the hills through fine pinewoods. From the orientation table and the watchtower the views reach, the park says, from the Gard to the Var and from the Mont Ventoux to the sea.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the lanes at the start and on the D27, and on the tracks shared with mountain bikes; there is no shade on the open stretches along the foot of the hills.",
+      tips: "Start at the Lac du Peirou, signed off the D5 towards Maussane-les-Alpilles as you leave Saint-Rémy-de-Provence: 15.5 km with 392 m of climb, 5 h as the park lists. The lake car park is open from October to June: a municipal order bars motor vehicles from the lake from 15 April to 15 September, so follow the parking signs on the spot. The Zou! summer line 707 (5 June to 31 August) stops at “Site de Glanum”.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux", url: "https://www.cheminsdesparcs.fr/trek/52462" },
+        { label: "Parc naturel régional des Alpilles: SAINT-RÉMY-DE-PROVENCE - De Saint-Rémy aux Baux (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/52462" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.768778, lng: 4.827558, label: "The Lac du Peirou car park (Saint-Rémy-de-Provence), the published start" },
+      desc: "A long loop from the Lac du Peirou at Saint-Rémy-de-Provence along the foot of the Alpilles, up the Gaudre de Valmouriane and back on the GR6 through the pinewoods past a watchtower with wide views: 15.5 km, 5 h as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-les-terriers-les-arcs': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Les Terriers”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); yellow waymarks. Commune: Les Arcs. Protected areas: none on the line (the board’s teaser places the forest of Les Arcs on the Plaine des Maures, but the Réserve naturelle nationale de la Plaine des Maures is not on the line). Roads: no tertiary or bigger road; quiet lanes 0.80 km of 11.89 km (7%: the lane from the car park over the Pont de l’Aille and the Chemin du Bac); tracks 9.76 km and paths 1.33 km. OSM mountain_hiking (T2) 1.23 km: caution line. The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking de la Tournavelle – Argens – Vallon de la Blaquière – Mine des Porres – Les Terriers – Mamelon de l’Aigle (Les Arcs)",
+      distance: 11.9,
+      elevation: 363,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Tournavelle car park along the Argens, up past the old Porres mine to the summit of the Terriers and its dolmens, and down through the woods back to the Source de Catin, as the board publishes it (11.9 km, 363 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Tournavelle car park between the bridge over the Argens and the bridge over the Aille, about 3 km along the Chemin du Bac south of Les Arcs, the board’s start; an information board shows the routes.",
+        "sequence": "Follow the yellow waymarks. Walk along the tarmac road for 500 m to the “mescla”, where the Argens and the Aille meet, with the iron “Pont Eiffel”; the tarmac gradually turns to earth. Cross the bridge over the Aille and walk on to La Renardière, leaving the Source de Catin on your right. Take the left-hand track, “Les Bauquières”, along the Argens for about 1 km beside tall poplars. After a small bridge go straight on into the Vallon de la Blaquière towards the summit of the Terriers; after about 600 m the ruins of the Jas des Maures, the commune’s old sheepfold, are on the right. Follow the track of the Mine des Porres. Cross a marshy stretch of about 600 m; 300 m further on you reach the site of the old Porres mine, abandoned in 1983, with an old pitch kiln 300 m to the left. Turn left onto the DFCI track “Les Pommiers”. After the water tank, 350 m on, keep right; 250 m further on leave the track to the right towards “Les Grilles”. Climb for about 900 m, then carry on up to the left. At the summit of the Terriers, after a 1,400 m climb, turn right on the DFCI track; the dolmens, more than 5,000 years old, are about 300 m lower down on the right, with an information board. After about 200 m of descent, at the track junction of the Mamelon de l’Aigle, keep straight on. 300 m further on, at the fork of the Aire de Réganelle, take the narrower track on the left and go down a shady path with views over the communal forest, the Argens plain and the village of Les Arcs. On these 4 km there are many junctions: follow the waymarks carefully. 200 m before the Bauquières track, take a path on the left beside a stream back to the Source de Catin, then turn left back to the car park, 500 m away.",
+        "switches": "Yellow waymarks; tarmac road 500 m to the mescla and the Pont Eiffel; over the Aille bridge to La Renardière; left on the Bauquières track along the Argens for 1 km; straight on after the small bridge into the Vallon de la Blaquière; track of the Mine des Porres across the marshy stretch to the old mine; left on the DFCI track “Les Pommiers”; right after the water tank; right off the track towards “Les Grilles”, up 900 m, then left up to the summit; right on the DFCI track past the dolmens; straight on at the Mamelon de l’Aigle; left on the narrower track at the Aire de Réganelle, down 4 km following the waymarks; left on the path by the stream to the Source de Catin; left 500 m to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, Les Terriers (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11646",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the summit of the Terriers over the forest of Les Arcs, or the dolmens of the Terriers beside the track): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.9 km from The Tournavelle car park between the Argens and Aille bridges (Les Arcs), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 26 OSM ways along the published line, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Tournavelle car park, follow the yellow waymarks over the Aille bridge and along the Bauquières track, then up the Vallon de la Blaquière and the DFCI tracks “Les Pommiers” and “Les Grilles” to the Terriers, and back down past the Aire de Réganelle, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.9 km loop, 363 m of climb, 4:00 h, Moyen, between 28 m and 333 m (Département du Var, Geotrek record 11646 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Les Terriers” (Sport Nature Var, Geotrek record 11646)",
+          "Département du Var (Sport Nature Var), Geotrek record 11646, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 72,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","About 1.2 km of the walk is mapped as a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog","On the 4 km down from the Aire de Réganelle there are many junctions: follow the yellow waymarks carefully, as the Département warns","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Mostly in the shade (about 70%): the poplars along the Argens and the forest of Les Arcs cover most of the walk; the summit of the Terriers is open.",
+      terrainDescription: "A walk in the forest of Les Arcs-sur-Argens, home to protected species such as Hermann’s tortoise. Shady tracks follow the Argens under tall poplars, then the route climbs the Vallon de la Blaquière through cistus, heather and French lavender, crosses a marshy stretch to an old mine and a pitch kiln, and reaches the summit of the Terriers, with a wide view and dolmens over 5,000 years old, before a shady descent.",
+      waterDescription: "The board mentions the Source de Catin near the start and end of the walk, but does not say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Hermann’s tortoises live in this forest: keep your dog from nosing in the undergrowth, and walk it well round any flock you meet, as the Département asks.",
+      tips: "Start at the Tournavelle car park: from the RDN7 south of Les Arcs take the Chemin du Bac for about 3 km to the car park between the two bridges. 11.9 km with 363 m of climb, 4 h as the Département lists. Wear a bright vest in the hunting season, as the board advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Les Terriers", url: "https://sportnature.var.fr/trek/11646" },
+        { label: "Sport Nature Var (Département du Var): Les Terriers", url: "https://sportnature.var.fr/trek/11646" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.434361, lng: 6.51052, label: "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start" },
+      desc: "A loop from the Tournavelle car park at Les Arcs along the Argens and up through the forest past an old mine to the summit of the Terriers, with its view and 5,000-year-old dolmens: 11.9 km, 4 h as the Département du Var lists."
+    },
+    'provence-cabredor-les-arcs': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Cabredor”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); green waymarks. A lollipop: the way out along the Argens and the Bauquières track is also the way back, as the board’s text says. The unwaymarked side path to the oppidum on the summit of Cabredor, which the text offers at “Cabredor Nord”, is not part of the line. Commune: Les Arcs. Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 0.82 km of 8.16 km (10%: the lane from the car park over the Pont de l’Aille and the Chemin du Bac); tracks 5.51 km and paths 1.83 km. OSM: no mountain_hiking (T2) on the line. The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Parking de la Tournavelle – Pont de l’Aille – Les Bauquières – Cabredor Est, Nord and Ouest (Les Arcs)",
+      distance: 8.2,
+      elevation: 232,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Tournavelle car park along the Argens and round the hill of Cabredor past its three signposts, back on the same tracks along the river, as the board publishes it (8.2 km, 232 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Tournavelle car park between the Tournavelle bridge over the Argens and the bridge over the Aille, about 3 km along the Chemin du Bac south of Les Arcs, the board’s start.",
+        "sequence": "Follow the green waymarks. From the car park walk along the tarmac road and cross the bridge over the Aille (the “Pont Eiffel”). Pass near the Fontaine de Catin, with its stone tables and benches, to La Renardière; the tarmac gradually turns to earth for about 500 m. At the fork take the left-hand track, “Les Bauquières”, and follow the Argens on the earth track for 1 km. After a small bridge turn left and pass the old forest house (a gîte d’étape) 150 m on. Climb to the right after the house and stay on the Bauquières track as it winds uphill. Leave the Bauquières track on the right and take the Cabredor track, which climbs gradually towards “Cabredor Nord”. At the “Cabredor Est” signpost carry on along the track, which goes down towards “Cabredor Nord” past a pond made for animals to drink in the heat. At the “Cabredor Nord” signpost carry on along the path down towards “Cabredor Ouest”, over two small footbridges. At the “Cabredor Ouest” signpost take the track on the left down to the Bauquières track, then go back to the car park the way you came.",
+        "switches": "Green waymarks; tarmac road over the Aille bridge, past the Fontaine de Catin to La Renardière; left on the Bauquières track along the Argens for 1 km; left after the small bridge past the old forest house; right up the Bauquières track; on to the Cabredor track up to “Cabredor Est”; down past the pond to “Cabredor Nord”; path down over two footbridges to “Cabredor Ouest”; left down to the Bauquières track; back the way you came.",
+        "sources": [
+          {
+            "label": "Département du Var, Cabredor (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11802",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Bauquières track under the poplars along the Argens, or the Cabredor track through the forest): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.2 km from The Tournavelle car park between the Argens and Aille bridges (Les Arcs), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 17 OSM ways along the published line, 8.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Tournavelle car park, follow the green waymarks over the Aille bridge and along the Bauquières track by the Argens, then up the Cabredor track past the Cabredor Est, Nord and Ouest signposts, and back the same way along the river, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.2 km loop, 232 m of climb, 2:30 h, Facile, between 28 m and 168 m (Département du Var, Geotrek record 11802 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Cabredor” (Sport Nature Var, Geotrek record 11802)",
+          "Département du Var (Sport Nature Var), Geotrek record 11802, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","At the “Cabredor Nord” signpost an unwaymarked path leads up to an oppidum on the summit: it is not part of this walk, so keep on the waymarked path down towards “Cabredor Ouest”","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Shaded almost all the way: the poplars along the Argens and the forest round Cabredor cover nearly the whole walk.",
+      terrainDescription: "A family walk in the forest of Les Arcs-sur-Argens. Earth tracks follow the Argens under the trees, then wind up through Mediterranean woodland round the hill of Cabredor, with several viewpoints and a pond where animals and water plants can be seen, before a path with two small footbridges leads back down to the river.",
+      waterDescription: "The board mentions the Fontaine de Catin near the start and end of the walk, but does not say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Keep your dog out of the pond near “Cabredor Nord”: it was made for wild animals to drink in the heat.",
+      tips: "Start at the Tournavelle car park: from the RDN7 south of Les Arcs-sur-Argens take the Chemin du Bac for about 3 km to the car park between the two bridges. 8.2 km with 232 m of climb, 2 h 30 as the Département lists. A shady walk for warm days, with stone tables at the Fontaine de Catin for a picnic.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Cabredor", url: "https://sportnature.var.fr/trek/11802" },
+        { label: "Sport Nature Var (Département du Var): Cabredor", url: "https://sportnature.var.fr/trek/11802" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.434437, lng: 6.510543, label: "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start" },
+      desc: "A family loop from the Tournavelle car park at Les Arcs along the Argens and up shady forest tracks round the hill of Cabredor, back the same way along the river: 8.2 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-quatre-freres-le-beausset': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Entre plateau et vallons”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); blue waymarks. A lollipop: the path between the Maison de la nature and the fond du Vallon de l’Oure is walked both ways. Commune: Le Beausset. The walk is in the Département’s Espace naturel sensible des Quatre Frères; protected areas: none on the line. Roads: no tertiary or bigger road; 110 m of service road at the car park; paths 5.79 km. OSM: no mountain_hiking (T2) on the line. The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison de la nature des Quatre Frères – Bastide Blanche – Vallon de l’Oure – Plateau du Tarron – Quatre Chemins (Le Beausset)",
+      distance: 5.9,
+      elevation: 153,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Maison de la nature des Quatre Frères up the Vallon de l’Oure to the Plateau du Tarron and back down a shady side valley, as the board publishes it (5.9 km, 153 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Maison départementale de la nature des Quatre Frères, off the D402 from Le Beausset towards Signes, the board’s start.",
+        "sequence": "Follow the blue waymarks. From the car park go down towards the house and, a few metres before the big cypress, take the path on the right heading east. Cross the meadows below the house and carry on along a path. At the ruin of the Bastide Blanche take the path on the left that climbs towards the Vallon de l’Oure. At the junction called the fond du Vallon de l’Oure take the winding path on the right; here you can see the black ground of an old charcoal-burning site. The climb takes you up onto the Plateau du Tarron. At the next junction take the path on the left to the Quatre Chemins crossroads. There take the path on the left towards the upper Vallon de l’Oure, and a few metres further on take the path on the left that goes back down into the cool, shady valley of holm oaks. Carry on along this path towards the Maison de la nature, past the old remains of the hill crafts, and back to the Maison de la nature and the start.",
+        "switches": "Blue waymarks; right on the path before the big cypress, east across the meadows; left at the Bastide Blanche ruin up towards the Vallon de l’Oure; right at the fond du Vallon de l’Oure, up the winding path to the Plateau du Tarron; left at the next junction to the Quatre Chemins; left towards the upper Vallon de l’Oure, then left again down the shady valley; past the hill-craft remains back to the Maison de la nature.",
+        "sources": [
+          {
+            "label": "Département du Var, Entre plateau et vallons (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/15878",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path down the shady Vallon de l’Oure under the holm oaks, or the meadows below the Maison de la nature des Quatre Frères): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The car park of the Maison de la nature des Quatre Frères (Le Beausset), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 18 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the Maison de la nature des Quatre Frères, follow the blue waymarks east past the Bastide Blanche, up the Vallon de l’Oure to the Plateau du Tarron and the Quatre Chemins, then back down the valley, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.9 km loop, 153 m of climb, 3:00 h, Facile, between 346 m and 471 m (Département du Var, Geotrek record 15878 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Entre plateau et vallons” (Sport Nature Var, Geotrek record 15878)",
+          "Département du Var (Sport Nature Var), Geotrek record 15878, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 3,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hill paths",
+      shadeDescription: "Little mapped forest cover: the plateau and the meadows are open, but the board describes the way back down the Vallon de l’Oure as cool and shaded by holm oaks.",
+      terrainDescription: "A walk round the Espace naturel sensible des Quatre Frères and its Maison de la nature, where the old crafts of the hills are brought back to life. Paths cross meadows below the house, climb the Vallon de l’Oure past an old charcoal-burning site onto the Plateau du Tarron, and come back down a cool valley of holm oaks past the remains of the hill crafts.",
+      waterDescription: "No water point is given by the Département du Var on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). This is a protected natural area with a nature centre: keep your dog on the paths and away from the meadows below the house.",
+      tips: "Start at the car park of the Maison départementale de la nature des Quatre Frères: from the A50 exit 11, follow the D66 and D559B to Le Beausset, then the DN8 and the D402 towards Signes and the signs for the “Maison des quatre frères”. 5.9 km with 153 m of climb, 3 h as the Département lists.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Entre plateau et vallons", url: "https://sportnature.var.fr/trek/15878" },
+        { label: "Sport Nature Var (Département du Var): Entre plateau et vallons", url: "https://sportnature.var.fr/trek/15878" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.234918, lng: 5.813959, label: "The car park of the Maison de la nature des Quatre Frères (Le Beausset), the published start" },
+      desc: "A loop from the Maison de la nature des Quatre Frères above Le Beausset up the Vallon de l’Oure past an old charcoal-burning site to the Plateau du Tarron, and back down a shady valley of holm oaks: 5.9 km, 3 h as the Département du Var lists."
+    },
+    'provence-mont-lachens-la-bastide': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Toit du Var”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); blue waymarks, with the GR49 for the climb. Communes: La Bastide (start), La Roque-Esclapon. Protected areas: none on the line. Roads: no tertiary or bigger road (a 20 m crossing of the Montée du Roucas); quiet lanes 0.75 km of 11.71 km (6%: the Chemin de l’Aire out of the village and 280 m of the Route Forestière du Lachens below the summit); tracks 6.99 km and paths 3.97 km. OSM: no mountain_hiking (T2) on the line. The board describes the summit grasslands as grazed by sheep, and its stock advice covers protection dogs. The board says to do the walk outside winter. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 96% and 96%.
+      area: "La Bastide – Fouan du Bouis – Rocher de Sainte-Madeleine – Mont Lachens – Lachens d’Esclapon – Font Galette – Les Faïsses (La Bastide, La Roque-Esclapon)",
+      distance: 11.8,
+      elevation: 697,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Bastide up the GR49 past the Rocher de Sainte-Madeleine to the summit of the Lachens and back down the south side through pinewoods, as the board publishes it (11.8 km, 697 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Église Sainte-Madeleine in La Bastide, the board’s start.",
+        "sequence": "Follow the blue waymarks. From the church climb the tarmac road on the GR49. At the “Fouan du Bouis” signpost keep on the GR49 to the left and take a small waymarked path into the woods towards the summit of the Lachens, with views of the Montagne de Brouis and Bargème, the highest village in the Var. Pass close to the Rocher de Sainte-Madeleine, with the ruins of an 11th-century castrum, and carry on up under the pines to the junction with the forest track. At the Madeleine forest track turn left along the mountainside. After about 500 m leave the track for a path on the right. You come out on the road that climbs to the summit of the Lachens: follow it for about 250 m. After the water tank on the bend take a small path on the left, which crosses the road a few dozen metres higher up, then climb along the ridges to the telecom relay, at the edge of the forest through grassland grazed by sheep. At the summit there is an orientation table. Go down to the car park below and take the Lachens-sud track down the south side, through green oat grass and then into a pinewood. At the “Lachens d’Esclapon” signpost leave the track and the GR49 for the path on the right, waymarked light blue. Back on the track, carry on to the right towards “Bas Varuins” for 1.5 km. You reach the tarmac road at the “Font Galette” signpost. Head towards La Bastide for 1.9 km: first along the road for a few hundred metres, then right on a track through a pinewood. At the “Les Faïsses” signpost turn right again, 500 m from La Bastide, and go back to the start.",
+        "switches": "Blue waymarks; up the tarmac road on the GR49; left at “Fouan du Bouis” on the path into the woods; past the Rocher de Sainte-Madeleine up under the pines; left on the Madeleine forest track; right on a path after about 500 m; up the summit road for about 250 m; left on the small path after the water tank, along the ridges to the relay and the summit; down to the car park and the Lachens-sud track; right at “Lachens d’Esclapon” on the light-blue path, leaving the GR49; right on the track towards “Bas Varuins” for 1.5 km; at “Font Galette” towards La Bastide, a few hundred metres of road, then right on the track through the pines; right at “Les Faïsses”, 500 m to the start.",
+        "sources": [
+          {
+            "label": "Département du Var, Toit du Var (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/21273",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the grassy ridges to the summit of the Lachens with the view of the Alps, or the orientation table on the summit): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.8 km from The Église Sainte-Madeleine in La Bastide, as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 24 OSM ways along the published line, 11.7 km, with 96% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From the Église Sainte-Madeleine in La Bastide, follow the GR49 up past the “Fouan du Bouis” signpost to the summit of the Lachens, then down the Lachens-sud track and the blue waymarks past “Lachens d’Esclapon”, “Font Galette” and “Les Faïsses” back to the village, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.8 km loop, 697 m of climb, 4:00 h, Difficile, between 994 m and 1,674 m (Département du Var, Geotrek record 21273 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Toit du Var” (Sport Nature Var, Geotrek record 21273)",
+          "Département du Var (Sport Nature Var), Geotrek record 21273, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The board says to do this walk outside winter: the summit is the highest point of the Var, open to wind and cold, and snow can lie there in winter","Most of the 697 m of climb comes on the way up to the summit, a sporty walk as the board calls it: go at your dog’s pace and stop for rests and water"],
+      terrainType: "Mountain paths, forest tracks and grassy ridges",
+      shadeDescription: "Little shade (about 15%): some woods and pinewoods on the climb and the way down; the ridges and the summit are open grassland.",
+      terrainDescription: "A sporty walk to the Lachens, the highest point of the Var. The path climbs through woods past the Rocher de Sainte-Madeleine and the ruins of a medieval castrum, then along the forest edge and over grassy ridges grazed by sheep to the summit, with an orientation table and a view over the Alps and the peaks of the Mercantour. The way down follows a track through oat grass and pinewoods on the south side.",
+      waterDescription: "No water point is given by the Département du Var on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Keep your dog close on the 250 m of summit road and where the path crosses it, and on the short stretch of road near “Font Galette”.",
+      tips: "Start at the Église Sainte-Madeleine in La Bastide, on the D21 beyond Comps-sur-Artuby or Saint-Vallier-de-Thiey: 11.8 km with 697 m of climb, 4 h as the Département lists. Go from spring to autumn, outside winter as the board says, on a clear day for the view of the Alps. Wear a bright vest in the hunting season, as the board advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Toit du Var", url: "https://sportnature.var.fr/trek/21273" },
+        { label: "Sport Nature Var (Département du Var): Toit du Var", url: "https://sportnature.var.fr/trek/21273" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.734363, lng: 6.624389, label: "The Église Sainte-Madeleine in La Bastide, the published start" },
+      desc: "A loop from La Bastide up the GR49 past the Rocher de Sainte-Madeleine and over grassy ridges to the summit of the Lachens, the highest point of the Var, with a view over the Alps, and back down through pinewoods: 11.8 km, 4 h as the Département du Var lists."
+    },
+    'provence-ocres-des-blaces': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “CASENEUVE - Les ocres depuis les Blaces”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 9.19 km, 349 m and 3 h cover the whole loop. Communes: Caseneuve (start) and Rustrel. Parc naturel régional du Luberon. Protected areas: 4.16 km of the line is in the protection perimeter of the Réserve naturelle géologique du Luberon, where only extracting fossils and minerals is banned; no rule on dogs. Roads: 210 m of the Route d’Apt (secondary), the board’s 200 m along the road to Rustrel at Les Eyssablières, flagged for traffic, under the 300 m limit (the line also runs within 6 m of the D22 for 230 m there); quiet lanes 2.94 km of 9.13 km (32%: Route des Blaces, Chemin de la Poste, Chemin d’Istrane, Route de Notre-Dame-des-Anges). OSM: no mountain_hiking (T2) on the line. The park warns of crumbling ochre cliff edges between its points 2 and 3 and 4 and 5, and of a ford on the Dôa after point 4 that can be tricky after storms or long rain. Pastoral zone with protection dogs near Haute Blace and Istrane (park advice). For the 200 m along the road the board mentions a small trace just above it in parallel; the stored line follows the board’s own line. Dog rule: the park’s advice, “bien le tenir en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Blaces – point 494 – Les Eyssablières – Istrane – La Croix de Christol (Caseneuve, Rustrel)",
+      distance: 9.2,
+      elevation: 349,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Parking des Blaces up to the ridge of the ochre hills, down the north side to the Dôa and back over the Croix de Christol, as the board publishes it (9.2 km, 349 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking des Blaces, beside the road to Viens (D209) in Caseneuve, the board’s start.",
+        "sequence": "With your back to the car park, take the small road straight ahead towards Les Blaces. After 150 m, at the first crossing, keep straight on along the road (PR waymarks). 300 m further on pass a small wash-house, and 80 m after it bear right and climb gently. At the road junction between Haute Blace and Basse Blace go straight on for 350 m along the road. At the junction “Les Blaces” leave the road, turn right and climb a small path through the woods (GRP). After 400 m carry on left along the track, keep left at the first track junction, then in front of the house leave the track and take the path on the right (GRP). It climbs gradually towards the ridge to a crossing of four paths (point 494). Take the left-hand path down the north side of the hills (GRP): round three hairpin bends, along the edge of the ochre cliffs (keep well back from the drop: the cliff faces are crumbling) and straight on down. Go over a small ochre step and come out on a wide path to the tree-top adventure park; go down it to the right, on wooden steps. Below, cross a small side stream of the Dôa to a surfaced lane; go straight on past the campsite entrance, over the bridge on the Dôa and up the small road to the road to Rustrel (GRP). At the junction “Les Eyssablières” turn right and follow the road for 200 m, with care for traffic. Just after the house, bear right along the surfaced Chemin de la Poste (GRP) for 800 m. At the junction “Istrane” turn left and go down to the river (GRP). Ford the Dôa and come out at a cleared junction. Take the path on the right at the three wooden barriers and climb through the pine wood (GRP); after a steeper stretch keep straight on up for 900 m to the ridge (wooden barriers). At the junction “La Croix de Christol” go straight on (PR) and start down the south side. 70 m lower, at the junction “Combaury”, fork right down the path. 350 m lower carry on across the slope, and 230 m further on cross a faint track and keep straight on (PR). Come out on a wider track and keep straight on along the path (the PR waymarks are faint here). Reach a clearing: don’t head for the house above, but bear left and down along the fallen tree trunks. Back in the woods, go down the path (PR); 300 m lower keep right on the path and come out on a track. Turn right down the track, down a steeper concrete stretch, to the entrance of the Impasse des Anciens Vergers and the road 10 m below (PR). Turn left along the Route des Blaces for 170 m, back to the road to Viens and the car park.",
+        "switches": "Small road to Les Blaces (PR), past the wash-house, right and up; straight on between Haute and Basse Blace; right at “Les Blaces” on the woodland path (GRP); left on the track, right on the path at the house, up to the four-path crossing (point 494); left down the north side past the ochre cliffs; right down the wooden steps; past the campsite and over the Dôa bridge; right at “Les Eyssablières” along the road for 200 m; right on the Chemin de la Poste for 800 m; left at “Istrane” and ford the Dôa; right at the three barriers up through the pines to “La Croix de Christol”; straight on (PR), right at “Combaury”, down the south side; left at the clearing by the fallen trunks; right on the track, down the concrete stretch; left on the Route des Blaces to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, CASENEUVE - Les ocres depuis les Blaces (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/135294",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the ochre cliffs on the north side of the ridge, with the orange sand faces among the pines): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.2 km from The Parking des Blaces near the road to Viens (Caseneuve), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 26 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking des Blaces, follow the PR waymarks up the small road through Les Blaces, then the GRP from the “Les Blaces” junction up to the ridge, down past the ochre cliffs to the Dôa, along the Chemin de la Poste and up to “La Croix de Christol”, then the PR waymarks down the south side back to the car park, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.2 km loop, 349 m of climb, 3:00 h, Moyen, between 311 m and 518 m (Parc naturel régional du Luberon, Geotrek record 135294 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “CASENEUVE - Les ocres depuis les Blaces” (Chemins des Parcs, Geotrek record 135294)",
+          "Parc naturel régional du Luberon, Geotrek record 135294 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The park warns that the ochre cliff edges between its points 2 and 3 and on the Croix de Christol path can collapse: keep your dog on a short lead there and stay well back. After point 4 you ford the Dôa, which can be tricky after a big storm or long rain: if in doubt, don’t cross","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths, forest tracks and quiet lanes",
+      shadeDescription: "Mostly shaded: about two thirds of the line is under the trees; the lanes round Les Blaces are open.",
+      terrainDescription: "A quieter way into the ochre country than the busy Colorado provençal: from the hamlets of Les Blaces up through woodland to the ridge of the ochre hills, then down the north side past cliffs of ochre sand to the banks of the Dôa. A ford, a stretch of lane and a climb through a pine wood lead back over the ridge at the Croix de Christol.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep to the waymarked paths, as the park asks, because the ochre sands erode easily; part of the line is in the protection perimeter of the Luberon geological reserve, so don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Parking des Blaces beside the road to Viens (D209), 4 km east of Apt: 9.2 km with 349 m of climb, 3 h as the park lists. Take care of traffic on the 200 m along the road to Rustrel at Les Eyssablières, and don’t take any ochre.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: CASENEUVE - Les ocres depuis les Blaces", url: "https://www.cheminsdesparcs.fr/trek/135294" },
+        { label: "Parc naturel régional du Luberon: CASENEUVE - Les ocres depuis les Blaces (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/135294" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.892619, lng: 5.469658, label: "The Parking des Blaces near the road to Viens (Caseneuve), the published start" },
+      desc: "A loop from Les Blaces up to the ridge of the ochre hills, down past ochre cliffs to the Dôa and back over the Croix de Christol: 9.2 km, 3 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-chemin-des-eveques-lurs': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “LURS - Chemin des Evêques et pont Romain”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 8.8 km, 278 m and 3 h cover the whole loop, with the short side trips to the chapel of Notre-Dame de Vie and to the Roman bridge. Communes: Lurs (start) and Ganagobie. Parc naturel régional du Luberon; the route is on the Alpes-de-Haute-Provence walking plan (Plan Départemental de la Randonnée). Protected areas: none on the line. Roads: 100 m of tertiary (Route du Serre), under the 300 m limit (the line also runs within 6 m of the D462 for 200 m by the car park); village streets and quiet lanes 1.11 km of 8.58 km (13%); the rest is track (4.6 km) and path (2.4 km), 76% under trees. The streets and steps of Lurs are only the first and last few hundred metres; the walk itself is woodland and tracks. OSM: no mountain_hiking (T2) on the line. The park warns of a short rocky step on the woodland descent between points 2 and 3, and that there is no water on the way. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lurs – Promenade des Évêques – Notre-Dame de Vie – La Baume – Bois de Lurs – Pont romain – Saint-Pons (Lurs, Ganagobie)",
+      distance: 8.8,
+      elevation: 278,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lurs along the Promenade des Évêques and down through the woods to the Roman bridge, back up past Saint-Pons, with short side trips to the chapel of Notre-Dame de Vie and to the bridge, as the board publishes it (8.8 km, 278 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the visitors’ car park at the entrance to Lurs on the D462, opposite and below the cemetery, the board’s start.",
+        "sequence": "From the car park walk towards the village and take the “Chemin des Écritures” on the left, just below the road. Keep straight on at the first ramp along the Chemin Vieux. At the end of the street go right and through the arch, then straight away left up the long flight of steps beside the wall. At the top turn right to the end of the Place du Monument for the view, then come back and go right through the clock gate (Portail de l’Horloge), past the church of Notre-Dame de Sainte-Croix. Climb right up the cobbled Rue de l’Église and right again up the Montée du Théâtre. At the top go down left, signed “Promenade des Évêques”, along the walls of the old castle. At the junction “Promenade des Évêques” (580 m) go straight on along the path lined with oratories (GR653D, the Way of St James). 250 m on, climb right to the chapel of Notre-Dame de Vie, then turn back down to the GR and this time go right, on the level through holm oaks, junipers and box. Then go down, always on the main path (GR653D), to a drivable track beside farmed fields. At the junction “La Baume” (552 m) bear slightly right on the path along the edge of the field, and 100 m on, at the end of the field, go down left on the path into the oaks (GR653D), with a short rocky step. Reach a track and, just below, a track junction. At the junction “Bois de Lurs” (502 m) turn left down the main track for 2.7 km, round many bends, keeping straight on at every junction (GR653D), to a tarmac road. At the junction “Pont romain” (380 m) go left to see the Roman bridge, then come back to the junction and climb the short steep rutted track opposite (PR). After 600 m of climbing and a long straight, about 50 m before the top of the rise, don’t miss the path on the right. Follow it under tall pines (PR); 150 m up ignore a track on the left and keep straight on. Carry on along the level, keep right at two junctions in a row (a house) and reach the small road to Saint-Pons (PR). Go right up the road, past the junction “Saint-Pons” (515 m), and 100 m on leave it to the left. Don’t take the tracks furthest left but go right along the Chemin des Peyrons (PR). Pass an olive grove, and 150 m on, at a left-hand bend, keep straight on along the path. 600 m on, at a path junction, climb right (PR), and a few metres up keep right on the climb to a road at the entrance to Lurs. Go up right and at the foot of the old ramparts go left past the Bistrot de Pays, then straight on to the square of Lurs. At the junction “Lurs” go straight on along the street (GR653D), under the town hall, and 150 m on you are back at the car park.",
+        "switches": "Chemin des Écritures and Chemin Vieux; through the arch and up the steps; Place du Monument viewpoint; Portail de l’Horloge, Rue de l’Église, Montée du Théâtre; down to the Promenade des Évêques (GR653D); side trip right to Notre-Dame de Vie and back; level, then down to “La Baume”; right along the field, left down into the oaks; left at “Bois de Lurs” down the track for 2.7 km; left to the Roman bridge and back; up the steep track opposite (PR), right on the path 50 m before the top; right at two junctions to the Saint-Pons road; right up the road, left onto the Chemin des Peyrons; straight on at the bend, right up at the junction to Lurs; past the Bistrot de Pays to the square; GR653D under the town hall to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, LURS - Chemin des Evêques et pont Romain (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/53347",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the oratory-lined Promenade des Évêques above Lurs, with the Durance valley and the Alps behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.8 km from The visitors’ car park opposite the cemetery (Lurs), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 47 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park, walk up through the village of Lurs to the Promenade des Évêques, then follow the GR653D (Way of St James) down through the woods to the Roman bridge, and the PR waymarks back up past Saint-Pons and along the Chemin des Peyrons to Lurs, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.8 km loop, 278 m of climb, 3:00 h, Facile, between 379 m and 597 m (Parc naturel régional du Luberon, Geotrek record 53347 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “LURS - Chemin des Evêques et pont Romain” (Chemins des Parcs, Geotrek record 53347)",
+          "Parc naturel régional du Luberon, Geotrek record 53347 on Chemins des Parcs, advice: a short rocky step between points 2 and 3; no water on the way; no dog sentence",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The descent through the oaks between the park’s points 2 and 3 has a short rocky step and is hard on the ankles: take it slowly with your dog","There is nowhere to get water on the way, as the park warns: carry enough for you and your dog","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village streets, woodland paths and forest tracks",
+      shadeDescription: "Mostly shaded: about three quarters of the line is under holm oaks and pines; the village and the fields at La Baume are open.",
+      terrainDescription: "From the hilltop village of Lurs, the oratory-lined Promenade des Évêques runs along a balcony with views over the Durance valley, the Valensole plateau, the Montagne de Lure and the Alps. The path then goes through holm oaks, junipers and box and down a long forest track to a Roman bridge of the Via Domitia, and back up under tall pines and past olive groves.",
+      waterDescription: "The park warns that there is nowhere to get water on the way: carry enough for you and your dog, and a bowl.",
+      dogNotes: "The first and last few hundred metres are steps and narrow streets in the village of Lurs: keep your dog close there and on the oratory path, as the park asks walkers to respect these fragile heritage places.",
+      tips: "Start at the visitors’ car park at the entrance to Lurs, opposite the cemetery, 11 km east of Forcalquier: 8.8 km with 278 m of climb, 3 h as the park lists. A clear winter day gives the widest views to the snowy Alps.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: LURS - Chemin des Evêques et pont Romain", url: "https://www.cheminsdesparcs.fr/trek/53347" },
+        { label: "Parc naturel régional du Luberon: LURS - Chemin des Evêques et pont Romain (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/53347" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.966515, lng: 5.887342, label: "The visitors’ car park opposite the cemetery (Lurs), the published start" },
+      desc: "A loop from the hilltop village of Lurs along the Promenade des Évêques, down through the oak woods to a Roman bridge and back past olive groves: 8.8 km, 3 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-gros-cerveau-sanary': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Gros Cerveau Est”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 11.14 km, 543 m and 4 h 30 cover the whole walk; the drawn line is a lollipop, with the lanes from the start to the loop walked both ways, as the board’s text says. Communes: Sanary-sur-Mer (start) and Ollioules. Publisher: Département du Var (Sport Nature Var). Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 3.34 km of 11.08 km (30%: Chemin de Sainte-Trinide 1.42 km, Chemin de la Piole Paul Venel 1.18 km, the Route du Gros Cerveau on the ridge (Les Crêtes) 550 m, Avenue du Pont d’Aran 190 m), under half the walk; the rest is path (5.67 km) and track (2.07 km). OSM mountain_hiking (T2) 1.83 km: caution line. Red waymarks. Dog rule: the Département du Var’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Jardin Exotique – Chemin de Sainte-Trinide – lime kiln – Route du Gros Cerveau – Fort du Gros Cerveau (Sanary-sur-Mer, Ollioules)",
+      distance: 11.1,
+      elevation: 543,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop up to the Gros Cerveau ridge and its fort and back down by tracks and a path through a firebreak, with the lanes from the Jardin Exotique to the loop walked both ways, as the board publishes it (11.1 km, 543 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start near the Jardin Exotique above Sanary-sur-Mer, the board’s start: follow the signs for the “Jardin Exotique – Zoo”, pass under the motorway bridge after the barrier and park beside the road by the Conservatoire du Jardin des Oliviers.",
+        "sequence": "Follow the red waymarks all the way. From the start take the lane called Chemin de Sainte-Trinide north-east. At the junction keep straight on along the Chemin de la Piole Paul Venel. A few hundred metres on, watch for the point where the route leaves the tarmac: take the path on the left lined with wooden sand fences (ganivelles), with an information board on the walking routes at its entrance. Follow it past an old lime kiln and keep straight on. At the next junction take the path on the left and climb to the Route du Gros Cerveau. Cross it and take the path on the right: this is the GR51. Follow it to the military fort of the Gros Cerveau. At the fort leave the GR51 on your left and walk past the fort, then follow the track back down to the road. Go right along the road to the end of the tarmac. There take the track on the left for 50 m and, between two big Aleppo pines, the path going down on the left. You come out on another track: go right and follow it for a few hundred metres. After a right-hand hairpin, watch out: the route leaves the track on a path on the left, hard to see in the firebreak. Follow this path back to the start of the loop, then retrace your steps along the outward lanes to the car park.",
+        "switches": "Red waymarks; Chemin de Sainte-Trinide north-east; straight on along the Chemin de la Piole Paul Venel; left on the path with sand fences, past the lime kiln; left at the next junction up to the Route du Gros Cerveau; across and right on the GR51 to the fort; past the fort, leaving the GR51 on the left, and down the track to the road; right along the road to the end of the tarmac; left on the track for 50 m, then left down the path between two Aleppo pines; right on the next track; left on the faint path in the firebreak after the hairpin; back along the outward lanes to the start.",
+        "sources": [
+          {
+            "label": "Département du Var, Gros Cerveau Est (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11709",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the Gros Cerveau ridge with the coast from La Ciotat to Porquerolles below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.1 km from The roadside parking by the Conservatoire du Jardin des Oliviers near the Jardin Exotique (Sanary-sur-Mer), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 35 OSM ways along the published line, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Jardin Exotique, follow the red waymarks up the Chemin de Sainte-Trinide and the Chemin de la Piole Paul Venel, then the GR51 along the ridge to the Gros Cerveau fort, down the road and tracks back to the start of the loop and down the same lanes, as the Département du Var describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.1 km loop, 543 m of climb, 4:30 h, Moyen, between 38 m and 429 m (Département du Var, Geotrek record 11709 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Gros Cerveau Est” (Sport Nature Var, Geotrek record 11709)",
+          "Département du Var, Geotrek record 11709 on Sport Nature Var, advice: “Tenez votre chien en laisse”",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","About 1.8 km of the walk is a mountain path (T2): wear walking shoes and watch your footing","You cross the Route du Gros Cerveau and later walk about 550 m along it on the ridge: keep your dog on a short lead there","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lanes, hill paths and forest tracks",
+      shadeDescription: "Almost no shade: the hillside and the ridge are open.",
+      terrainDescription: "Off the beaten track above Sanary: quiet lanes lead to a path past an old lime kiln, which climbs the hillside to the Gros Cerveau ridge. The GR51 runs along the ridge to the military fort, with a wide view of the coast from La Ciotat to Porquerolles, before tracks and a path through a firebreak lead back down.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Flocks may graze here: if protection dogs come up to you, stop, stay calm and let them check you, as the Département asks, then walk round the flock at a wide distance.",
+      tips: "Start by the Conservatoire du Jardin des Oliviers near the Jardin Exotique above Sanary-sur-Mer (motorway exit 12, Bandol): 11.1 km with 543 m of climb, 4 h 30 as the Département du Var lists. Go on a clear day for the view along the coast, and outside the summer heat.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Gros Cerveau Est", url: "https://sportnature.var.fr/trek/11709" },
+        { label: "Sport Nature Var (Département du Var): Gros Cerveau Est", url: "https://sportnature.var.fr/trek/11709" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.146764, lng: 5.774717, label: "The roadside parking by the Conservatoire du Jardin des Oliviers near the Jardin Exotique (Sanary-sur-Mer), the published start" },
+      desc: "A loop from the Jardin Exotique above Sanary up quiet lanes and paths to the Gros Cerveau ridge and its fort, with the coast from La Ciotat to Porquerolles below: 11.1 km, 4 h 30 as the Département du Var lists."
+    },
+    'provence-elephant-de-pierre-siou-blanc': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “L'Eléphant”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 4.99 km, 130 m and 2 h 30 cover the whole loop. Commune: Signes. Publisher: Département du Var (Sport Nature Var); the start is the car park of the La Lébrière espace naturel sensible on the Siou Blanc plateau. Protected areas: none on the line. Roads: none; path 4.09 km and forest track 0.86 km. OSM: no mountain_hiking (T2) on the line (hiking 1.43 km). The board warns that the red-waymarked path is rough and narrow, and that the forest road between Solliès-Toucas and Signes that serves the start is closed in summer, from 15 June to 15 September (dates can vary; ask the commune of Solliès-Toucas). The 20 m out and back to the Éléphant de pierre viewpoint is a side trip named by place. Dog rule: the Département du Var’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "La Lébrière – Aven des Trois Marins – Le Turben – Éléphant de pierre – Sente de Roucas (Signes)",
+      distance: 5,
+      elevation: 130,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the La Lébrière car park past the Aven des Trois Marins, Le Turben and the Éléphant de pierre and back by the Sente de Roucas, as the board publishes it (5.0 km, 130 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the La Lébrière espace naturel sensible, on the forest road between Solliès-Toucas and Signes across the Siou Blanc plateau, the board’s start.",
+        "sequence": "Follow the red waymarks. From the car park walk to the “Cyclobibus” signpost and take the direction of the Éléphant de pierre by the Aven des Trois Marins, on the left. This path is rough and narrow; it passes the Cyclobibus sinkhole (aven), 20 m from the path, and goes on through shady woods. At the “Aven des Trois Marins” signpost take the direction “Le Turben”. In the clearing keep right on the path. Before going back under the holm oaks you pass a large natural sinkhole (doline), then cross a stretch of fissured limestone pavement (lapiaz), with a view of the Mont Caume and the Îles des Embiez. Carry on along the path, which goes gradually down to Le Turben. At the “Le Turben” signpost go right on the Traoucas track, with a view of the Sainte-Baume, then right again a few tens of metres on. After 600 m, at the cairn, leave the track on the small path to the left towards the Éléphant de pierre, under Aleppo pines. At the “L’Éléphant de pierre” signpost go 20 m to the left to the viewpoint, to see the rock and the view of the Bec de l’Aigle at La Ciotat and the Calanques, then come back to the signpost and go right. Pass an old cade-oil kiln on the right to the “Sente de l’Éléphant” signpost at the track, and go left along the forest track towards the Sente de Roucas. At the “Sente de Roucas” signpost leave the track on the red-waymarked path on the right towards La Lébrière, a wide clear path under the pines. At the “La Lébrière” signpost go right towards Cyclobibus and back to the car park.",
+        "switches": "Red waymarks; left at the Cyclobibus signpost by the Aven des Trois Marins; “Le Turben” at the Aven des Trois Marins signpost; right in the clearing; past the doline and over the lapiaz; down to Le Turben; right on the Traoucas track, right again; left at the cairn after 600 m to the Éléphant de pierre; 20 m left to the viewpoint and back; right past the cade kiln to the Sente de l’Éléphant; left on the track to the Sente de Roucas; right on the path to La Lébrière; right to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, L'Eléphant (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/13538",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Éléphant de pierre rock with the view to the Bec de l’Aigle and the Calanques behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5 km from The car park of the La Lébrière espace naturel sensible (Signes), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 6 OSM ways along the published line, 5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the La Lébrière car park, follow the red waymarks and the signposts left past the Aven des Trois Marins down to Le Turben, then along the Traoucas track to the Éléphant de pierre, and back by the Sente de Roucas to La Lébrière, as the Département du Var describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.0 km loop, 130 m of climb, 2:30 h, Moyen, between 621 m and 694 m (Département du Var, Geotrek record 13538 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “L'Eléphant” (Sport Nature Var, Geotrek record 13538)",
+          "Département du Var, Geotrek record 13538 on Sport Nature Var, advice: “Tenez votre chien en laisse”",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The forest road between Solliès-Toucas and Signes to the start is closed from 15 June to 15 September (the dates can change from year to year: ask the commune of Solliès-Toucas), so you can’t drive to the start then","The path is rough and narrow and passes open sinkholes (avens) a few metres away: keep your dog on a short lead near them","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Rough narrow paths and forest tracks",
+      shadeDescription: "Patchy shade: the board describes shady stretches under holm oaks and pines, but the clearings, the limestone pavement and the garrigue along the track are open.",
+      terrainDescription: "A walk across the stony Siou Blanc plateau, past sinkholes (avens), a large doline and fissured limestone pavement, among rocks shaped like animals. Stretches under holm oaks and Aleppo pines alternate with dense garrigue on the Traoucas track, and the Éléphant de pierre looks out over the Bec de l’Aigle at La Ciotat and the Calanques.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The Département lists a bright vest for the hunting season: wear one then, and keep your dog close on the path.",
+      tips: "Start at the La Lébrière car park on the forest road across the Siou Blanc plateau, between Solliès-Toucas and Signes: 5.0 km with 130 m of climb, 2 h 30 as the Département du Var lists. Go between mid-September and mid-June, when the forest road is open.",
+      sourceLinks: [
+        { label: "Sport Nature Var: L'Eléphant", url: "https://sportnature.var.fr/trek/13538" },
+        { label: "Sport Nature Var (Département du Var): L'Eléphant", url: "https://sportnature.var.fr/trek/13538" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.232254, lng: 5.9084, label: "The car park of the La Lébrière espace naturel sensible (Signes), the published start" },
+      desc: "A loop on the Siou Blanc plateau past sinkholes and limestone pavement to the Éléphant de pierre, with views to the Mont Caume and the Calanques: 5.0 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-quatre-freres-decouverte': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Sentier de découverte”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 1.57 km, 44 m and 1 h cover the whole loop. Commune: Le Beausset. Publisher: Département du Var (Sport Nature Var); the loop is in the Quatre Frères espace naturel sensible, round the Département’s Maison de la Nature and its ecomuseum. Protected areas: none on the line. Roads: 70 m of service lane (the nature centre’s drive, crossed); path 1.31 km and track 0.25 km. OSM: no mountain_hiking (T2) on the line. Yellow waymarks. Dog rule: the Département du Var’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison de la Nature des Quatre Frères – old sheepfold – old well – Les Rudistes (Le Beausset)",
+      distance: 1.6,
+      elevation: 44,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop round the Maison de la Nature des Quatre Frères through meadows, olive trees and pines, as the board publishes it (1.6 km, 44 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Maison départementale de la Nature des Quatre Frères near Le Beausset, signed from the D402 towards Signes, the board’s start.",
+        "sequence": "Follow the yellow waymarks. From the car park go down towards the house; a few metres before the big cypress take the path on the left, heading west. Go round the vegetable garden on the right, below the house, and carry on along the path. You come out on a meadow: leave it to the right and take the track on the left for a few metres. At the wooden barriers take the path on the right for about 100 m, then cross the meadow to the left on the winding path. Pass an old sheepfold and carry on along the path to the left. At the junction cross the track and stay on the path into the meadows. Walk along the olive trees below the car park, cross the drive to the nature centre and keep on along the olive trees. At the old well take the path down to the left beside the olive trees, then carry on to the right. At the place called “Les Rudistes” take the path on the left and straight away the one on the right: a winding, shady path under Aleppo pines. Pass behind the ruins of a sheepfold, go down below the track and go right, back to the Maison de la Nature and the car park.",
+        "switches": "Yellow waymarks; left before the big cypress, round the vegetable garden; out of the meadow to the right, left on the track, right at the wooden barriers; left across the meadow past the old sheepfold; across the track into the meadows; along the olive trees, across the drive; left down at the old well, then right; left then right at Les Rudistes under the pines; past the sheepfold ruins, right back to the nature centre.",
+        "sources": [
+          {
+            "label": "Département du Var, Sentier de découverte (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/15949",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the olive trees in the meadows below the Maison de la Nature des Quatre Frères): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.6 km from The car park of the Maison de la Nature des Quatre Frères (Le Beausset), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 15 OSM ways along the published line, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the Maison de la Nature des Quatre Frères, follow the yellow waymarks down past the vegetable garden, across the meadows and along the olive trees, then back under the pines from Les Rudistes, as the Département du Var describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 1.6 km loop, 44 m of climb, 1:00 h, Facile, between 352 m and 376 m (Département du Var, Geotrek record 15949 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Sentier de découverte” (Sport Nature Var, Geotrek record 15949)",
+          "Département du Var, Geotrek record 15949 on Sport Nature Var, advice: “Tenez votre chien en laisse”",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Meadow and woodland paths",
+      shadeDescription: "Little shade: meadows and olive trees, with a shady stretch under Aleppo pines near the end.",
+      terrainDescription: "A short family trail round the Département’s nature centre and ecomuseum in the Quatre Frères espace naturel sensible: across meadows, past an old sheepfold, a well and rows of olive trees, and back along a winding path under Aleppo pines.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Short and gentle, the loop suits young, old or small dogs.",
+      tips: "Start at the car park of the Maison de la Nature des Quatre Frères, signed from the D402 between Le Beausset and Signes: 1.6 km with 44 m of climb, 1 h as the Département du Var lists. The loop goes round the Département’s ecomuseum.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Sentier de découverte", url: "https://sportnature.var.fr/trek/15949" },
+        { label: "Sport Nature Var (Département du Var): Sentier de découverte", url: "https://sportnature.var.fr/trek/15949" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.235531, lng: 5.814225, label: "The car park of the Maison de la Nature des Quatre Frères (Le Beausset), the published start" },
+      desc: "A short family loop round the Maison de la Nature des Quatre Frères across meadows and along olive trees, and back under the pines: 1.6 km, 1 h as the Département du Var lists."
+    },
+    'provence-pont-des-fees-grimaud': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Le Vallon du Pont des Fées”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 1.89 km, 81 m and 1 h cover the whole walk; the drawn line is a lollipop, with a short stretch by the car park walked both ways. Commune: Grimaud. Publisher: Département du Var (Sport Nature Var). Protected areas: none on the line. Roads: no tertiary or bigger road; residential and service lanes 440 m of 1.94 km (23%: Piste Serge Fougère, Allée du Souvenir Français, Chemin du Moulin Saint-Roch); the rest is path (0.97 km), track (0.39 km) and steps (0.14 km). OSM: no mountain_hiking (T2) on the line. The signposts on the way read “variante Pont des fées”: the board’s route follows them, and its text offers no choice of route. Yellow waymarks. Dog rule: the Département du Var’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du cimetière – Pont des Fées – Moulin Saint-Roch (Grimaud)",
+      distance: 1.9,
+      elevation: 81,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short loop from the cemetery car park down to the Pont des Fées on the Garde and up to the Saint-Roch windmill, as the board publishes it (1.9 km, 81 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the cemetery in Grimaud, the board’s start; the start panel is just below, past the pétanque ground.",
+        "sequence": "Follow the yellow waymarks. From the car park by the cemetery go to the start panel below, past the pétanque ground, and go left on the discovery path, with information boards on the wildlife, plants, buildings and landscape. Go down a few steps made of railway sleepers, past an old stone shelter and down a zigzag. Take the path with wooden steps through the cork oaks. At a wooden barrier with a board on the local plants, go down a small mossy path to the Garde stream. Here are the remains of the water intake and of the béal, the channel that fed the village’s two water mills until the early 19th century. At the Pont des Fées carry on along the right bank on the small path beside the stream for about 300 m. Keep following the signpost “variante Pont des fées 750 m”, and at a junction fork right, still towards “variante Pont des fées 650 m”. The path climbs gradually towards the Saint-Roch windmill through cork oaks, downy oaks, maritime pines and butcher’s broom. At the bench go right, still uphill, with a view over the plain and the Gulf of Saint-Tropez. At the windmill there is a view of the medieval castle of Grimaud and a viewpoint table. To get back, take the small path south and go down the steps to the right of a big oak to the car park.",
+        "switches": "Yellow waymarks; start panel below the pétanque ground, left on the discovery path; down the sleeper steps and the zigzag; wooden steps through the cork oaks; down the mossy path to the Garde; Pont des Fées, then 300 m along the right bank; signs “variante Pont des fées”, right at the junction; up past the bench to the Saint-Roch windmill; south on the small path and down the steps by the big oak to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, Le Vallon du Pont des Fées (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/24169",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Pont des Fées over the Garde stream among the cork oaks): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.9 km from The car park by the cemetery (Grimaud), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 28 OSM ways along the published line, 1.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the cemetery, follow the yellow waymarks down the discovery path to the Pont des Fées, then the signposts “variante Pont des fées” along the Garde and up to the Saint-Roch windmill, and down the steps back to the car park, as the Département du Var describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 1.9 km loop, 81 m of climb, 1:00 h, Facile, between 40 m and 107 m (Département du Var, Geotrek record 24169 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Le Vallon du Pont des Fées” (Sport Nature Var, Geotrek record 24169)",
+          "Département du Var, Geotrek record 24169 on Sport Nature Var, advice: “Tenez votre chien en laisse”",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The way down to the stream has steps made of railway sleepers and wooden steps, and the mossy path to the Garde can be slippery: take it slowly with your dog","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths with steps",
+      shadeDescription: "About half in the shade: cork oaks and pines in the valley; the windmill hill is open.",
+      terrainDescription: "A short discovery trail just outside the village of Grimaud: down through cork oaks to the little Garde stream, with the remains of an old water intake and mill channel and the Pont des Fées, then up through oaks, maritime pines and butcher’s broom to the Saint-Roch windmill, with views over the Gulf of Saint-Tropez and the castle of Grimaud.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The path beside the Garde is small and narrow: keep your dog close there.",
+      tips: "Start at the car park by the cemetery in Grimaud: 1.9 km with 81 m of climb, 1 h as the Département du Var lists. The windmill has a viewpoint table over the Gulf of Saint-Tropez.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Le Vallon du Pont des Fées", url: "https://sportnature.var.fr/trek/24169" },
+        { label: "Sport Nature Var (Département du Var): Le Vallon du Pont des Fées", url: "https://sportnature.var.fr/trek/24169" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.275848, lng: 6.52132, label: "The car park by the cemetery (Grimaud), the published start" },
+      desc: "A short loop from Grimaud down through cork oaks to the Pont des Fées on the Garde and up to the Saint-Roch windmill, with views over the Gulf of Saint-Tropez: 1.9 km, 1 h as the Département du Var lists."
+    },
+    'provence-saint-amas-viens': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “VIENS - Saint-Amas et la dalle à empreintes”, drawn on 52 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 13.07 km, 377 m and 4 h cover the whole loop. Communes: Viens (start), Caseneuve, Rustrel, Gignac (Vaucluse). Parc naturel régional du Luberon; the route is on the Vaucluse walking plan (PDIPR 84). Protected areas: 10.8 km of the line is in the protection perimeter of the Réserve naturelle géologique du Luberon, and 65 m in the reserve itself at the Dalle à empreintes de Viens (only extracting fossils and minerals is banned; no rule on dogs). Roads: 90 m of tertiary in all (D33 and Route de Banon, at Viens and the Col des Quatre Chemins), under the 300 m limit; quiet lanes 4.72 km of 13.03 km (36%: Chemin de l’Ubac, Route de la Colle, Route de Gignac, Chemin de Massieyes); the park asks for care with traffic on the little road to Gignac after its point 5. OSM: no mountain_hiking (T2) on the line. The park’s advice marks a pastoral zone with protection dogs between its points 1 and 3, around Saint-Amas. Dog rule: the park’s advice, “De préférence, je n’emmène pas mon chien et, sinon, je le tiens en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Viens – Saint-Laurent – Saint-Amas – Pradenques – La Cadenière – La Colle – Dalle à empreintes – Col des Quatre Chemins (Viens, Caseneuve, Rustrel, Gignac)",
+      distance: 13.1,
+      elevation: 377,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Viens out to Saint-Amas, round by Pradenques and the Chemin de l’Ubac, up to the Dalle à empreintes and back along the ridge, as the board publishes it (13.1 km, 377 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the town hall car park in Viens, the park’s start, 17 km east of Apt on the D209.",
+        "sequence": "From the car park turn left on the paved lane. At the first junction go right on the GRP and keep straight on along the main track for 2 km. At the entrance to the hamlet of Saint-Laurent keep right, and at the next junction go down to the left (GRP). At the “Saint-Laurent” signpost go left and straight away right, carry straight on along the track, bear slightly left and go down the path through the woods (GRP). Go straight on at the first junction; at the second, go down right on the woodland path to its end. Come out on a farm track, turn right between two fields, bear right and take the first track on the left. Go down a ramp (GRP), then right to the hamlet of Saint-Amas; flocks and protection dogs are often near here. In the hamlet, at the “Saint-Amas” signpost, turn right (GRP). At the next junction keep left on the track; 100 m on, where several tracks meet, go straight on down into the valley. At the bottom take the track on the left, round a bend and climb back to the plateau (GRP). At the “Ubac de Pradenques” signpost turn right on the road (PR). At “Pradenques” turn left and walk 200 m along the paved lane. Where the DFCI track meets it, drop straight ahead on the stony path (PR), follow the long bend to the right and at the first junction below go straight on (PR). After a right-hand bend keep right again, climb back to the DFCI track and follow it down to the left (PR). At the “Barriès” signpost climb to the right on a rocky, then sandy path (GR and GRP). Go straight on at the first junction and follow the hillside path for 400 m. Come out on the paved Chemin de l’Ubac and follow it right for almost 1 km (GR and GRP). At “La Cadenière” turn right and climb the little road to Gignac up to the ridge, with care for traffic. At the col, at the “La Colle” signpost, turn left onto the Piste de la Buye (DFCI MV42) and straight away climb left on the small path along the bank; 90 m on is a viewpoint with a viewing table, and the path then drops back to the track. Follow the track left for 300 m (GR and GRP) to the Dalle à empreintes de Viens, a protected geological site with fossil footprints of mammals, then stay on the track for just over 1 km (GR and GRP). At the Viens road (D33) go right for 50 m and, just after the “Col des Quatre Chemins” junction, climb right on the stony track for about 400 m (GR and GRP). At the first fork keep right on the steeper path (GR and GRP) up to the ridge. Go left on the woodland path and follow the ridge path (GR and GRP) over several rocky steps and limestone slabs. After a viewpoint, leave a well-marked path waymarked for mountain bikes (VTT-GTV) on the right and keep straight on along the rocky ridge. 230 m further on, slip right under a tree; as the first houses of Viens come into view, bear back left down the last rocky ramp and the steps to the D33 at the entrance to the village (GR and GRP). Turn right twice to get back to the car park.",
+        "switches": "Left on the paved lane, right on the GRP for 2 km; right at Saint-Laurent, then left down; left and right at the “Saint-Laurent” signpost, down through the woods (GRP); right on the farm track between the fields, left down the ramp to Saint-Amas; right at the “Saint-Amas” signpost, down into the valley and back up to the plateau (GRP); right on the road at “Ubac de Pradenques” (PR); left at “Pradenques” for 200 m, then down the stony path and back to the DFCI track (PR); right up at “Barriès” (GR and GRP), 400 m on the hillside path; right on the Chemin de l’Ubac for almost 1 km; right at “La Cadenière” up the little road to Gignac; left at “La Colle” on the Piste de la Buye (DFCI MV42), up to the viewing table; 300 m to the Dalle à empreintes, then 1 km on the track; right on the D33 for 50 m, right up the stony track at the “Col des Quatre Chemins”; right at the fork up to the ridge; left along the rocky ridge, past the VTT path; down the rocky ramp and steps to the D33; right twice to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, VIENS - Saint-Amas et la dalle à empreintes (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132293",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the rocky ridge path above Viens with the perched village ahead, or the view from the La Colle viewing table): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.1 km from The town hall car park (Viens), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 52 OSM ways along the published line, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall car park in Viens, follow the GRP waymarks out past Saint-Laurent to Saint-Amas and back up to the plateau, then the PR down by Pradenques, and the GR and GRP up past the Dalle à empreintes and along the ridge back to Viens, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 13.1 km loop, 377 m of climb, 4:00 h, Moyen, between 464 m and 697 m (Parc naturel régional du Luberon, Geotrek record 132293 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “VIENS - Saint-Amas et la dalle à empreintes” (Chemins des Parcs, Geotrek record 132293)",
+          "Parc naturel régional du Luberon, Geotrek record 132293 on Chemins des Parcs, advice: “De préférence, je n’emmène pas mon chien et, sinon, je le tiens en laisse”; pastoral zone with protection dogs between points 1 and 3; care with traffic after point 5",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (52 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk climbs the little road to Gignac to the ridge and goes 50 m along the D33: the park asks for care with traffic, so keep your dog on a short lead on the roads","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks, woodland paths, quiet lanes and a rocky ridge path",
+      shadeDescription: "About half in the shade: the woods of Saint-Amas and the ridge path are under trees; the plateau and the lanes are open.",
+      terrainDescription: "A quiet loop with views towards the gorges of Oppedette and the Montagne de Lure, through the dark woods of Saint-Amas and past windows onto the coloured ochres of Gignac. It passes the rare fossil footprints of mammals on the Dalle à empreintes de Viens, then follows a ridge path over rocky steps and limestone slabs before ending in the lanes of the perched village.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“je le tiens en laisse”) on its walks. The Dalle à empreintes is a protected geological site: don’t let your dog dig, and leave the fossils where they lie; help it over the rocky steps on the ridge and the steps down into Viens.",
+      tips: "Start at the town hall car park in Viens, 17 km east of Apt on the D209: 13.1 km with 377 m of climb, 4 h as the park lists. Take a moment at the viewing table above the La Colle col and at the Dalle à empreintes, and leave rocks, minerals and footprints where they are, as the park asks.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: VIENS - Saint-Amas et la dalle à empreintes", url: "https://www.cheminsdesparcs.fr/trek/132293" },
+        { label: "Parc naturel régional du Luberon: VIENS - Saint-Amas et la dalle à empreintes (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132293" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.89614, lng: 5.56522, label: "The town hall car park (Viens), the published start" },
+      desc: "A loop from Viens through the woods of Saint-Amas, past the fossil footprints of the Dalle à empreintes and back along a rocky ridge to the perched village: 13.1 km, 4 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-massif-du-defends-eyguieres': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “EYGUIÈRES - La Routo : le massif du Défends”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 7.23 km, 221 m and 2 h cover the whole loop. Communes: Eyguières (start), Lamanon (Bouches-du-Rhône). Parc naturel régional des Alpilles; the loop follows the GR on La Routo and yellow-waymarked paths. Protected areas: none on the line. Roads: no tertiary or bigger; quiet lanes 340 m of 7.30 km (5%: Chemin de la Fontaine Gilouse); the rest is DFCI track (5.36 km) and path (1.60 km). OSM: no mountain_hiking (T2) on the line. The park’s advice names a short awkward passage at the IGN marker after its point 4 and a slippery small path after point 5. No pastoral zone in the board text. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontaine Gilouse – crêtes du Défends – oliveraies (Eyguières, Lamanon)",
+      distance: 7.2,
+      elevation: 221,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Fontaine Gilouse up the DFCI tracks and along the ridge of the Massif du Défends, then back down above the olive groves, as the board publishes it (7.2 km, 221 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Chemin de la Fontaine Gilouse in Eyguières, the park’s start: at the last roundabout before the exit towards Sénas, turn right onto the Chemin de la Fontaine Gilouse and drive 100 m to the car park.",
+        "sequence": "At the Fontaine Gilouse cross the road and take the DFCI track that climbs opposite the fountain, following the red and white waymarks of the GR. At the fork take the stony path on the left that drops below, then go straight on at the next junction to stay on the GR. At the junction of the DFCI tracks AL 140 and AL 141 carry on to the Département’s signpost and follow “Lamanon par les crêtes du Défens”. Where the way divides, follow the GR to the left, pass the first path on the right and turn right at the next junction to start the steep climb. Shortly after the first pylon, leave the track to the right on the GR, rejoin it a little further on and carry on to the right; there is a short awkward step by the IGN marker. Near the next pylon, leave the track for a path that follows the ridge line to the right. At the junction of tracks AL 142 and AL 143 turn right and follow “Eyguières par le chemin du Défends”. Leave the track for a small stony path waymarked yellow on the right and start down; it is slippery. At the bottom turn left, go through the barrier and turn right. Follow this track above the olive groves, ignoring the paths to the right and left. Where the path forks, go right and then straight on to a concrete track. Go right up it for a few metres, then turn left on the small yellow-waymarked path into the vegetation, and carry on towards the D17 without going into the private properties. At the paved lane turn right on the Chemin de la Fontaine Gilouse back to the car park.",
+        "switches": "Across the road, up the DFCI track opposite the fountain (GR, red and white); left down the stony path at the fork, straight on at the next junction; past the AL 140 and AL 141 junction to the signpost, towards “Lamanon par les crêtes du Défens”; left on the GR, right at the second junction up the steep climb; right off the track after the first pylon, awkward step at the IGN marker; right on the ridge path near the next pylon; right at the AL 142 and AL 143 junction towards “Eyguières par le chemin du Défends”; right down the slippery yellow path; left, through the barrier, right along the track above the olive groves; right at the fork to a concrete track, right for a few metres, left on the yellow path; right on the Chemin de la Fontaine Gilouse to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, EYGUIÈRES - La Routo : le massif du Défends (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/22398",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ridge path over the Massif du Défends with the Alpilles and the plain of the Crau beyond): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from The Fontaine Gilouse car park (Eyguières), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 32 OSM ways along the published line, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Fontaine Gilouse car park in Eyguières, follow the red and white GR up the DFCI tracks and along the ridge of the Défends to tracks AL 142 and AL 143, then the yellow waymarks down past the olive groves and back to the fountain, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.2 km loop, 221 m of climb, 2:00 h, Facile, between 104 m and 308 m (Parc naturel régional des Alpilles, Geotrek record 22398 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “EYGUIÈRES - La Routo : le massif du Défends” (Chemins des Parcs, Geotrek record 22398)",
+          "Parc naturel régional des Alpilles, Geotrek record 22398 on Chemins des Parcs, advice: short awkward passage at the IGN marker after point 4; slippery small path after point 5; fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Shortly after the first pylon there is a short awkward step by the IGN marker, as the park warns: help your dog over it","The small yellow-waymarked path down from the ridge is slippery, the park warns: take it slowly with your dog","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "DFCI tracks, stony paths and a ridge path",
+      shadeDescription: "More than half in the shade of the pines and the garrigue; the ridge is more open.",
+      terrainDescription: "A walk through typical Mediterranean garrigue round the Massif du Défends, at the meeting of the hills, to birdsong. The ridge gives fine views over the Alpilles and the plain of the Crau, and the way back runs on a track above the olive groves.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The way back runs past olive groves and private properties: keep your dog on the path and out of the groves, and close to you on the stony stretches.",
+      tips: "Start at the Fontaine Gilouse car park in Eyguières, 10 km south-east of Salon-de-Provence: 7.2 km with 221 m of climb, 2 h as the park lists. Go in spring or autumn, when the garrigue is at its best and the days are not too hot.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: EYGUIÈRES - La Routo : le massif du Défends", url: "https://www.cheminsdesparcs.fr/trek/22398" },
+        { label: "Parc naturel régional des Alpilles: EYGUIÈRES - La Routo : le massif du Défends (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/22398" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.699079, lng: 5.038108, label: "The Fontaine Gilouse car park (Eyguières), the published start" },
+      desc: "A loop from the Fontaine Gilouse at Eyguières through the garrigue and over the ridge of the Massif du Défends, with views over the Alpilles and the Crau, and back above the olive groves: 7.2 km, 2 h as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-cales-lamanon': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “LAMANON - Autour de Calès”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 8.03 km, 230 m and 2 h 30 cover the whole loop; drawn 8.25 km. Communes: Lamanon (start), Eyguières (Bouches-du-Rhône). Parc naturel régional des Alpilles; part of the loop follows the GR, with yellow-waymarked paths. Protected areas: none on the line. Roads: no tertiary or bigger; quiet lanes 160 m of 8.24 km (2%: Chemin de la Source); the rest is track (6.42 km) and path (1.66 km). OSM: no mountain_hiking (T2) on the line (300 m tagged hiking). No pastoral zone in the board text. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Parking des sources – antenna high point – Chapelle Saint-Denis (Lamanon, Eyguières)",
+      distance: 8,
+      elevation: 230,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Parking des sources west along the forest, up the DFCI tracks to the antenna on the high point, and back through the woods by the Chapelle Saint-Denis, as the board publishes it (8.0 km, 230 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking des sources in Lamanon, the park’s start: 500 m from the village centre, towards la Tuilière, follow the Chemin de la Source and after about 750 m park in the second car park on the left, at the entrance to the DFCI track.",
+        "sequence": "From the car park take the drivable track due west along the edge of the forest and stay on it for 2.4 km. About 100 m before the D72, turn left at the big pine and join the track running parallel to the road, the one further from it (about 150 m). At the end of this track turn right, and at the next junction turn left on a narrower path. Cross a wide track under the first power line and carry straight on along the track opposite (AL140). At the three-way fork take the middle track (AL144) and keep straight on until you pass under a second power line. Take the track on the left on the red and white waymarks of the GR for 800 m, then turn left at the last pylon, still on the waymarks, and leave the track to the right on yellow waymarks up to an antenna, the high point of the walk. Rejoin the AL142 track, staying on the GR waymarks, and follow it for 2 km towards Lamanon. Bear right on the path through the woods. At a junction with a water tank go straight on along a small track that joins a wider one, and follow it on the GR waymarks. Leave this track for a path on the right, again through the woods. At a metal barrier bear north, then leave the GR waymarks to reach the Chapelle Saint-Denis. Follow the track to the road and turn left along it back to the car park.",
+        "switches": "Track due west along the forest for 2.4 km; left at the big pine to the farther parallel track (150 m); right at its end, left on a narrower path; across the wide track under the power line, on along AL140; middle track (AL144) at the three-way fork, under the second power line; left on the GR for 800 m, left at the last pylon, right on yellow waymarks up to the antenna; AL142 on the GR for 2 km towards Lamanon; right through the woods; straight on at the water tank, on the GR; right on the woodland path; north at the metal barrier, off the GR to the Chapelle Saint-Denis; track to the road, left to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, LAMANON - Autour de Calès (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/96870",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the antenna on the high point over the plain and the Alpilles, or the woodland path down to the Chapelle Saint-Denis): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The Parking des sources (Lamanon), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 26 OSM ways along the published line, 8.3 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking des sources in Lamanon, follow the forest tracks west and then AL140 and AL144 up to the GR, then the red and white GR and a yellow-waymarked path up to the antenna, and the GR back down to the Chapelle Saint-Denis, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.0 km loop, 230 m of climb, 2:30 h, Facile, between 106 m and 308 m (Parc naturel régional des Alpilles, Geotrek record 96870 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “LAMANON - Autour de Calès” (Chemins des Parcs, Geotrek record 96870)",
+          "Parc naturel régional des Alpilles, Geotrek record 96870 on Chemins des Parcs, advice: fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Mostly in the shade of the woods; the high point by the antenna is open.",
+      terrainDescription: "A walk on the heights above Lamanon, climbing gently on forest tracks to an antenna on the high point, with a view all round over the plain below and the Alpilles. The way down runs through the woods, past the Chapelle Saint-Denis.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Most of the loop is on wide forest tracks through the woods, easy going for dogs of any size; keep yours close on the short stretch of road back to the car park.",
+      tips: "Start at the Parking des sources, about 750 m along the Chemin de la Source from the centre of Lamanon: 8.0 km with 230 m of climb, 2 h 30 as the park lists. The park says the walk can be reached by ZOU! buses and by the TER train on the Marseille – Avignon line via Cavaillon.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: LAMANON - Autour de Calès", url: "https://www.cheminsdesparcs.fr/trek/96870" },
+        { label: "Parc naturel régional des Alpilles: LAMANON - Autour de Calès (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/96870" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.709153, lng: 5.080994, label: "The Parking des sources (Lamanon), the published start" },
+      desc: "A loop from Lamanon on forest tracks up to an antenna on the high point, with a view all round over the plain and the Alpilles, and back through the woods by the Chapelle Saint-Denis: 8.0 km, 2 h 30 as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-moulin-de-gournie-le-muy': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “L'Endre et le Moulin de Gournié”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” on Sport Nature Var (Département du Var): the published 8.93 km, 275 m and 3 h 30 cover the whole loop. Communes: Le Muy (start), La Motte (Var). No park. Protected areas: none on the line. Roads: none; 5.12 km of track and 3.85 km of path. OSM: mountain_hiking (T2) 280 m: caution line. The board’s advice is the Département’s stock text on flocks and protection dogs; it names no pastoral zone for this walk and the walk has no “Chiens de troupeaux” label. Dog rule: the Département’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Vallée de l’Endre – Maison forestière des Pradineaux – Trou de Gournié – Roche de Gournié – piste des Corbières (Le Muy, La Motte)",
+      distance: 8.9,
+      elevation: 275,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Vallée de l’Endre car park up the river to the Trou de Gournié, over the Roche de Gournié and back on forest tracks, as the board publishes it (8.9 km, 275 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Vallée de l’Endre car park, the board’s start: from Le Muy take the RD 25 towards Callas, at the roundabout the RD 47 towards Bagnols-en-Forêt, and turn left just after the blue-painted bridge over the Endre. A picnic area adjoins the car park.",
+        "sequence": "The walk is waymarked yellow. Head north along the picnic area to the Pradineaux forest house; just after the start, on your right, are the remains of a lime kiln. Pass the house and at the barrier turn right, following the track to the “Trou de Gournié”, the site of an old mill. Take the track on the right that climbs (an old GR). At the Roche de Gournié viewpoint, go back down the track for 25 m and take a small path on the left that climbs to a flat rock shelf. Take the narrow path on the right that goes back down. After 600 m it widens; at the junction with the “Règue Nord” track turn left. 50 m after a ford, take the path on the right. Carry on along the “des Corbières” track towards the RD 47. 100 m after the wooden DFCI barrier, take the small path on the right that runs alongside the road back to the start.",
+        "switches": "North along the picnic area to the Pradineaux forest house (yellow waymarks); right at the barrier to the Trou de Gournié; right up the old GR track to the Roche de Gournié viewpoint; back 25 m, left up the small path to the rock shelf; right down the narrow path for 600 m; left on the “Règue Nord” track; right 50 m after the ford; along the “des Corbières” track; right 100 m after the wooden DFCI barrier on the path beside the road to the start.",
+        "sources": [
+          {
+            "label": "Département du Var, L'Endre et le Moulin de Gournié (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/13580",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the banks of the Endre at the Trou de Gournié, or the view from the Roche de Gournié): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.9 km from The Vallée de l’Endre car park (Le Muy), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 26 OSM ways along the published line, 9 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Vallée de l’Endre car park, follow the yellow waymarks north to the Pradineaux forest house, then right to the Trou de Gournié, up the old GR to the Roche de Gournié, and back by the “Règue Nord” and “des Corbières” tracks, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.9 km loop, 275 m of climb, 3:30 h, Moyen, between 34 m and 258 m (Département du Var, Geotrek record 13580 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “L'Endre et le Moulin de Gournié” (Sport Nature Var, Geotrek record 13580)",
+          "Département du Var, Geotrek record 13580 on Sport Nature Var, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","About 0.3 km of the walk is a mountain path (T2): wear walking shoes and watch your footing on the narrow paths by the Roche de Gournié","The walk crosses a stream at a ford: after rain check the water level before you cross with your dog","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, riverside paths and narrow rocky paths",
+      shadeDescription: "Little shade: mostly open tracks and rocks, with stone pines here and there.",
+      terrainDescription: "An easy-going family loop along the banks of the Endre under tall stone pines, past the remains of a lime kiln and the Pradineaux forest house to the Trou de Gournié, the site of an old mill. A short climb on narrow paths leads to the Roche de Gournié viewpoint and a rock shelf before forest tracks bring you back.",
+      waterDescription: "No water point is given by the board on this walk; the path meets the Endre at the Trou de Gournié and crosses a stream at a ford. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The paths up to the Roche de Gournié and down from the rock shelf are narrow: keep your dog close there, and on the path beside the RD 47 at the end.",
+      tips: "Start at the Vallée de l’Endre car park on the RD 47, just after the blue bridge over the Endre, with a picnic area next to it: 8.9 km with 275 m of climb, 3 h 30 as the Département lists. In the hunting season wear a high-visibility vest, as the board advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: L'Endre et le Moulin de Gournié", url: "https://sportnature.var.fr/trek/13580" },
+        { label: "Sport Nature Var (Département du Var): L'Endre et le Moulin de Gournié", url: "https://sportnature.var.fr/trek/13580" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.504829, lng: 6.590295, label: "The Vallée de l’Endre car park (Le Muy), the published start" },
+      desc: "A loop from the banks of the Endre near Le Muy, under stone pines, to the old mill of the Trou de Gournié and the Roche de Gournié viewpoint, and back on forest tracks: 8.9 km, 3 h 30 as the Département du Var lists."
+    },
+    'provence-chapelle-saint-probace-tourves': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “La chapelle St-Probace”, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” on Sport Nature Var (Département du Var): the published 7.5 km, 264 m and 3 h cover the whole loop; the last few hundred metres go back along the start path. Commune: Tourves (Var). No park. Protected areas: none on the line. Roads: no tertiary or bigger on the line (20 m beside the N7 opposite the tunnel, no walking on it); quiet lanes 3.40 km of 7.44 km (46%, under half: Chemin de Saint-Probace, Chemin des Pédingles, Chemin du Bonheur, Chemin de Candoux, Chemin des Materonnes and others); the rest is track (2.93 km) and path (1.11 km) on the hill. OSM: no mountain_hiking (T2) on the line. The board’s advice is the Département’s stock text on flocks and protection dogs; it names no pastoral zone for this walk and the walk has no “Chiens de troupeaux” label. Dog rule: the Département’s advice, “Tenez votre chien en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stade – Croix du Grand Pardon – Chapelle Saint-Probace – Bergerie du Sayou – Notre-Dame de la Salette (Tourves)",
+      distance: 7.5,
+      elevation: 264,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the stadium up past the oratories to the Chapelle Saint-Probace, down a small valley to the Bergerie du Sayou and back by Notre-Dame de la Salette, the last stretch on the start path, as the board publishes it (7.5 km, 264 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the left before the underpass to the municipal stadium in Tourves, the board’s start; a sign marks the beginning of the walk.",
+        "sequence": "The walk is waymarked green. Go under the bridge and turn right. A few metres on, at a gate, take the paved path that climbs on the right; at the top of the climb carry on left, still on tarmac. About 100 m further on turn left: you pass the first of a long line of oratories. Follow the Chemin de Saint-Probace up to the Croix du Grand Pardon. There, go past the barrier and take the track “S9 de St-Probace”, which becomes a path up to the chapel. At the high point a viewing table names the plain of Saint-Maximin and the mountains around: Sainte-Victoire, Mont Ventoux, the Bessillons and the Alps. Carry on along the path into the bottom of a small valley, leaving the rocky ridges for Mediterranean scrub. A few hundred metres on, at the junction, take the path down to the right; it turns sandy where water has run. At the Bergerie du Sayou junction go right towards Tourves until you meet a dirt road, and keep straight on to a road at the junction of the Chemin des Materonnes and the Chemin des Candoux. Carry straight on, still on the green waymarks. At the foot of the main road, opposite a tunnel, go right for about 300 m, then fork left up the lane to the chapel of Notre-Dame de la Salette, built in 1867. In front of the chapel go down the stone steps and carry on left along a path between two fences. At the bottom of this path go right back to the car park along the way you came at the start.",
+        "switches": "Under the bridge, right (green waymarks); right up the paved path at the gate, left at the top; left past the first oratory, up the Chemin de Saint-Probace to the Croix du Grand Pardon; past the barrier on the “S9 de St-Probace” track and path up to the chapel and viewing table; down into the small valley; right down the sandy path at the junction; right at the Bergerie du Sayou towards Tourves, straight on along the dirt road to the Materonnes and Candoux junction; straight on; right for about 300 m at the foot of the main road; left up to Notre-Dame de la Salette, down the stone steps, left between two fences; right back along the start path to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, La chapelle St-Probace (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/24182",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path up to the Chapelle Saint-Probace with its oratories, or the view from the viewing table over Tourves and the plain of Saint-Maximin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from The stadium car park (Tourves), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 38 OSM ways along the published line, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the stadium car park in Tourves, follow the green waymarks up the Chemin de Saint-Probace past the oratories to the Croix du Grand Pardon, then the “S9 de St-Probace” track up to the chapel, down past the Bergerie du Sayou and back by Notre-Dame de la Salette, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.5 km loop, 264 m of climb, 3:00 h, Moyen, between 285 m and 508 m (Département du Var, Geotrek record 24182 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “La chapelle St-Probace” (Sport Nature Var, Geotrek record 24182)",
+          "Département du Var, Geotrek record 24182 on Sport Nature Var, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 39,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Nearly half the walk is on quiet lanes in and around Tourves, and near the end it runs for about 300 m below the main road (N7): keep your dog on a short lead on the lanes","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lanes, forest tracks and stony paths",
+      shadeDescription: "Patchy shade: woodland on the path to the chapel and in the valley; the lanes and the rocky ridge are open.",
+      terrainDescription: "Close to the village of Tourves, a path lined with oratories climbs through the woods to the Chapelle Saint-Probace, with a viewing table over the village and the hills around. The way down leaves the rocky ridges for a small valley of Mediterranean scrub with a sandy path, then quiet lanes lead back by the chapel of Notre-Dame de la Salette; nearly half the walk is on quiet lanes.",
+      waterDescription: "No water point is given by the board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The lanes at the start and on the way back are shared with cars, and the path below Notre-Dame de la Salette runs between two fences: keep your dog close there.",
+      tips: "Start at the car park before the underpass to the municipal stadium in Tourves: 7.5 km with 264 m of climb, 3 h as the Département lists. On a clear day the viewing table at the chapel names Sainte-Victoire, Mont Ventoux, the Bessillons and the Alps. In the hunting season wear a high-visibility vest, as the board advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: La chapelle St-Probace", url: "https://sportnature.var.fr/trek/24182" },
+        { label: "Sport Nature Var (Département du Var): La chapelle St-Probace", url: "https://sportnature.var.fr/trek/24182" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.406365, lng: 5.923754, label: "The stadium car park (Tourves), the published start" },
+      desc: "A loop from Tourves up a path lined with oratories to the Chapelle Saint-Probace and its viewing table, and back down a sandy valley and by Notre-Dame de la Salette: 7.5 km, 3 h as the Département du Var lists."
+    },
+    'provence-les-charbonnieres': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Les Charbonnières”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. Commune: Signes. Publisher: Département du Var (Sport Nature Var), one of the eight Siou-Blanc plateau walks, waymarked pastel yellow. Protected areas: none on the line. Roads: none of tertiary or bigger; 840 m on or beside the Route Forestière de Siou Blanc (unclassified, 14%), where the last stretch runs along the road in the woods; the rest is path (4.27 km) and track (0.76 km). OSM: no mountain_hiking (T2) on the line. Pastoral: the Département’s advice asks walkers to go round flocks and stay calm with protection dogs. Access: the board says the forest road from Solliès-Toucas to Signes is closed from 15 June to 15 September (dates can vary with municipal orders). Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bergerie des Cuillerets – La Barbotière – Jas des Vieux Marquants – Bas de Fède – Le Vent-qui-Siffle (Signes)",
+      distance: 5.9,
+      elevation: 215,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Bergerie des Cuillerets up through the woods to the Jas des Vieux Marquants and the GR 99, and down past the Vent-qui-Siffle, as the board publishes it (5.9 km, 215 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bergerie des Cuillerets, on the forest road across the Siou-Blanc plateau above Signes, the board’s start.",
+        "sequence": "From the Bergerie des Cuillerets cross the forest road and take the path on the left, heading west through the woods on the pastel-yellow waymarks. After 200 m, on a small open space, a little panel at the foot of a big Aleppo pine shows the map of the plateau walks: take the path on the right there. Climb through the garrigue, with rosemary, thyme and juniper, to the junction called “La Barbotière”, and take the path on the left through the woods towards the old Jas des Marquants. At the fork you pass one of the plateau’s rare water points, fed by run-off; higher up, black flats in the ground mark where oak charcoal was made. At the Jas des Vieux Marquants (700 m), an old sheepfold, leave the ruins on your left and take the path on the right. At the next junction take the path that climbs to the left. Where you meet the GR 99, turn right uphill towards “le Bas de Fède”, through holm oaks that give way to garrigue. At “Bas de Fède” leave the GR 99 on your left and take the path on the right down towards the Aven du Vent-qui-Siffle. At the “Le Vent-qui-Siffle” signpost turn right towards the Abîme des Morts; on the way down there are views of the Aiguilles de Valbelle, the Sainte-Baume and the bay of La Ciotat. A few metres before the forest road (Abîme des Morts), turn right on the path that goes down under the pines, along the road in the woods, back to the Bergerie des Cuillerets.",
+        "switches": "Across the forest road and left on the path west (pastel yellow); right at the map panel under the big Aleppo pine; up to La Barbotière, then left through the woods; past the water point at the fork; right past the ruins of the Jas des Vieux Marquants; left uphill at the next junction; right up the GR 99 to Bas de Fède; right down towards the Aven du Vent-qui-Siffle; right at Le Vent-qui-Siffle towards the Abîme des Morts; right just before the forest road, down under the pines to the Bergerie des Cuillerets.",
+        "sources": [
+          {
+            "label": "Département du Var, Les Charbonnières (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11771",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path under the holm oaks on the Siou-Blanc plateau, or the view from the way down past the Vent-qui-Siffle to the Aiguilles de Valbelle and the Sainte-Baume): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The Bergerie des Cuillerets (Signes), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 9 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Bergerie des Cuillerets, follow the pastel-yellow waymarks west and up past La Barbotière and the Jas des Vieux Marquants, then right along the GR 99 to Bas de Fède, and down past Le Vent-qui-Siffle back to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.9 km loop, 215 m of climb, 2:30 h, Moyen, between 607 m and 798 m (Département du Var, Geotrek record 11771 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Les Charbonnières” (Sport Nature Var, Geotrek record 11771)",
+          "Département du Var (Sport Nature Var), Geotrek record 11771, advice: “Tenez votre chien en laisse”; go wide round flocks and stay calm if protection dogs come up",
+          "Département du Var (Sport Nature Var), Geotrek record 11771: the forest road between Solliès-Toucas and Signes that serves the Siou-Blanc walks is closed from 15 June to 15 September (dates can vary with municipal orders)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The board says the forest road across the Siou-Blanc plateau between Solliès-Toucas and Signes, which serves this walk, is closed in summer, from 15 June to 15 September; the dates can change from year to year with municipal orders, so ask the Solliès-Toucas town hall (04 94 28 90 47)","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The Siou-Blanc plateau is riddled with avens, natural shafts in the limestone: keep your dog on the path and close to you near the Aven du Vent-qui-Siffle and the Abîme des Morts"],
+      terrainType: "Woodland paths, with short stretches of track",
+      shadeDescription: "Mostly in the shade (about three-quarters): holm oaks and pines, with open garrigue near the top.",
+      terrainDescription: "Paths through holm-oak woods and fragrant garrigue on the limestone plateau of Siou-Blanc, past the black flats of old charcoal hearths and the ruins of the Jas des Vieux Marquants, a sheepfold whose shepherd also burned charcoal. From the top the way down gives views of the Aiguilles de Valbelle, the Sainte-Baume and the bay of La Ciotat.",
+      waterDescription: "The Département mentions one of the plateau’s rare water points at a fork on the way up, fed only by run-off, so don’t count on it. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The last stretch runs along the forest road in the woods: keep the lead short there and where you cross the road at the start.",
+      tips: "Start at the Bergerie des Cuillerets on the Siou-Blanc forest road between Signes and Solliès-Toucas: 5.9 km with 215 m of climb, 2 h 30 as the Département du Var lists. Go between mid-September and mid-June, when the forest road is open; on warm days walk early and carry plenty of water for your dog. In the hunting season wear a high-visibility vest, as the Département advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Les Charbonnières", url: "https://sportnature.var.fr/trek/11771" },
+        { label: "Sport Nature Var (Département du Var): Les Charbonnières", url: "https://sportnature.var.fr/trek/11771" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.237192, lng: 5.889535, label: "The Bergerie des Cuillerets (Signes), the published start" },
+      desc: "A loop on the wooded Siou-Blanc plateau above Signes, past old charcoal hearths and a ruined sheepfold, with views to the Aiguilles de Valbelle, the Sainte-Baume and the bay of La Ciotat: 5.9 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-la-lebriere': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “La Lébrière”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. Commune: Signes. Publisher: Département du Var (Sport Nature Var), one of the eight Siou-Blanc plateau walks, waymarked yellow. Protected areas: none on the line. Roads: none of tertiary or bigger; quiet lanes 530 m of 6.38 km (8%: the Route Forestière de Siou Blanc and the Chemin de Signes au Revest, mostly on a path beside the road); the rest is path (5.76 km). OSM: no mountain_hiking (T2) on the line. The board names two open shafts on or by the walk: the Aven de la Brèche (about 50 m deep) and the Abîme des Morts (45 m). Pastoral: the Département’s advice asks walkers to go round flocks and stay calm with protection dogs. Access: the board says the forest road from Solliès-Toucas to Signes is closed from 15 June to 15 September (dates can vary with municipal orders). Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Abri de Siou Blanc – Aven de la Brèche – Jas de Laure – Le Vent-qui-Siffle – Abîme des Morts – La Lébrière – Aven Claude (Signes)",
+      distance: 6.4,
+      elevation: 199,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Abri de Siou Blanc up to the Jas de Laure, down to the Abîme des Morts and back by La Lébrière, as the board publishes it (6.4 km, 199 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Abri de Siou Blanc, by the Siou-Blanc sheepfold on the plateau above Signes, the board’s start.",
+        "sequence": "From the car park follow the track for 200 m. At the junction by the DFCI water tank take the track on the left, which climbs gradually towards the Aven de la Brèche. At the “Aven de la Brèche” signpost keep straight on uphill along the partly shaded track towards the Jas de Laure; on your left is the Aven de la Brèche, a shaft about fifty metres deep. Among thyme, rosemary and lavender you pass the avens and dolines typical of the plateau. At the ruins of the Jas de Laure sheepfold, turn left towards “le Vent-qui-siffle” on a narrow path. At the “le Vent-qui-siffle” junction turn left on the yellow-waymarked path towards the Abîme des Morts, with a view of the Aiguilles de Valbelle and then, on the stony way down, of the bay of La Ciotat and the Sainte-Baume. At the “Abîme des Morts” signpost cross the road, then turn left along the road eastwards; the Abîme des Morts is a chasm 45 m deep. Where you meet the tarmac road, cross it towards “La Lébrière” and stay on the left side of the road on a path that climbs gradually. At the “La Lébrière” signpost carry on along the path as it slowly goes down. After 1 km, at a junction, turn left towards the Aven Claude on an old track. Where you meet the tarmac forest road at the “Aven Claude” signposts, turn left towards the Abri de Siou-Blanc and the car park.",
+        "switches": "Track for 200 m; left at the DFCI tank up towards the Aven de la Brèche; straight on at the Aven de la Brèche signpost towards the Jas de Laure; left at the Jas de Laure ruins on the narrow path to le Vent-qui-siffle; left on the yellow path down to the Abîme des Morts; across the road and left along it eastwards; across the tarmac road towards La Lébrière on the path beside it; on down from the La Lébrière signpost for 1 km; left on the old track towards the Aven Claude; left on the forest road to the Abri de Siou Blanc.",
+        "sources": [
+          {
+            "label": "Département du Var, La Lébrière (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/13586",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the narrow path through the garrigue of the Siou-Blanc plateau with the Aiguilles de Valbelle in view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.4 km from The Parking de l’Abri de Siou Blanc (Signes), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 14 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Abri de Siou Blanc car park, follow the yellow waymarks up the track past the Aven de la Brèche to the Jas de Laure, then down past le Vent-qui-siffle and the Abîme des Morts, and back by La Lébrière and the Aven Claude, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.4 km loop, 199 m of climb, 2:30 h, Moyen, between 618 m and 757 m (Département du Var, Geotrek record 13586 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “La Lébrière” (Sport Nature Var, Geotrek record 13586)",
+          "Département du Var (Sport Nature Var), Geotrek record 13586, advice: “Tenez votre chien en laisse”; go wide round flocks and stay calm if protection dogs come up",
+          "Département du Var (Sport Nature Var), Geotrek record 13586: the forest road between Solliès-Toucas and Signes that serves the Siou-Blanc walks is closed from 15 June to 15 September (dates can vary with municipal orders)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The board says the forest road across the Siou-Blanc plateau between Solliès-Toucas and Signes, which serves this walk, is closed in summer, from 15 June to 15 September; the dates can change from year to year with municipal orders, so ask the Solliès-Toucas town hall (04 94 28 90 47)","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk passes two deep shafts, the Aven de la Brèche (about 50 m) and the Abîme des Morts (45 m), and runs beside the road for a while: keep your dog on a short lead near the shafts and along the road"],
+      terrainType: "Garrigue paths, with short stretches of track and road",
+      shadeDescription: "Partly shaded (about 44%): the track up is shaded in places; the paths across the garrigue are more open.",
+      terrainDescription: "Tracks and narrow paths through the Provençal garrigue of the Siou-Blanc plateau, with thyme, rosemary and lavender, past avens, dolines and the ruins of the Jas de Laure sheepfold. A stony descent gives views of the Aiguilles de Valbelle, the bay of La Ciotat and the Sainte-Baume, and the way back by La Lébrière passes the stunted Lobel’s broom.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). You cross the road twice and walk beside it near the Abîme des Morts: keep the lead short there.",
+      tips: "Start at the Abri de Siou Blanc car park: from Signes take the D2 towards Méounes and, before the descent, turn right on the small road to the Morières massif, past the Cuillerets, to the Siou-Blanc farm. 6.4 km with 199 m of climb, 2 h 30 as the Département du Var lists. Go between mid-September and mid-June, when the forest road is open; on warm days walk early, as shade is patchy, and carry plenty of water for your dog.",
+      sourceLinks: [
+        { label: "Sport Nature Var: La Lébrière", url: "https://sportnature.var.fr/trek/13586" },
+        { label: "Sport Nature Var (Département du Var): La Lébrière", url: "https://sportnature.var.fr/trek/13586" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.230519, lng: 5.921088, label: "The Parking de l’Abri de Siou Blanc (Signes), the published start" },
+      desc: "A loop through the garrigue of the Siou-Blanc plateau above Signes, past deep avens and a ruined sheepfold, with views of the Aiguilles de Valbelle and the bay of La Ciotat: 6.4 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-mont-major': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Mont Major”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 7.72 km, 271 m and 2 h 30 already include the way back on the same path. Communes: Rians (start), Artigues. Publisher: Département du Var (Sport Nature Var), waymarked yellow, starting on the GR 99A. Protected areas: none on the line. Roads: 10 m of the Chemin de Valavès at the start; the rest is track and path (7.52 km of OSM track). OSM: no mountain_hiking (T2) on the line. The board says to avoid the walk in rain, fog or wind, and names a steeper stretch of about 300 m below the summit plateau. Pastoral: the Département’s advice asks walkers to go round flocks and stay calm with protection dogs. Drawn 7.54 km against the published 7.72 km. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin de Valavès – GR 99A – citerne – Mont Major oppidum (Rians, Artigues)",
+      distance: 7.7,
+      elevation: 271,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Chemin de Valavès on the GR 99A and forest tracks up to the oppidum on the Mont Major, as the board publishes it (7.7 km, 271 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small car park beside the Chemin de Valavès, next to the panel describing the walk, the board’s start: from Rians follow the D23 towards Ginasservis for 2.5 km and turn right on the small road signed “La Grande Bastide”.",
+        "sequence": "From the car park head south on the GR 99A (Rians – Artigues) and follow it for about 700 m on a good, fairly shady path that climbs gently. Leave the GR to the left (east) on the yellow waymarks, where a signpost points to the Mont Major. Go about 1 km to a track junction and turn left; in season wild lavender flowers here. You come out on a wide forest clearing with a green water tank, with a view north to Saint-Julien-le-Montagnier and the Alps. Turn right (south) at the signpost for the Mont Major: the climb starts gently. After 300 m the path forks in a Y: go right. The slope soon gets steeper for about 300 m before you reach the plateau at the top. Where the path splits, go right (west) across the oppidum to the summit of the Mont Major (587 m), with a view of the Sainte-Victoire, the Sainte-Baume and the Mont Aurélien; the path on the left would take you on to Esparron. Come back the same way.",
+        "switches": "South on the GR 99A for about 700 m; left (east) on the yellow waymarks at the Mont Major signpost; about 1 km to the track junction, then left; right (south) at the green water tank; right at the Y-fork after 300 m; steeper for about 300 m to the summit plateau; right (west) across the oppidum to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "Département du Var, Mont Major (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/21035",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit plateau of the Mont Major with the walls of the oppidum and the view to the Sainte-Victoire): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from The small car park on the Chemin de Valavès (Rians), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 29 OSM ways along the published line, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chemin de Valavès car park, follow the GR 99A south for about 700 m, then the yellow waymarks and the Mont Major signposts up to the summit oppidum, and back the same way, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.7 km there and back, 271 m of climb, 2:30 h, Moyen, between 344 m and 583 m (Département du Var, Geotrek record 21035 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Mont Major” (Sport Nature Var, Geotrek record 21035)",
+          "Département du Var (Sport Nature Var), Geotrek record 21035, advice: “Tenez votre chien en laisse”; go wide round flocks and stay calm if protection dogs come up",
+          "Département du Var (Sport Nature Var), Geotrek record 21035: avoid the walk in rain, fog or wind; a steeper stretch of about 300 m before the summit plateau",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The last 300 m below the summit plateau are steep, and the Département says to avoid this walk in rain, fog or wind: check the weather before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Mostly in the shade (about 63%): the path along the GR 99A is fairly shady; the clearing and the summit plateau are open.",
+      terrainDescription: "A short climb on forest tracks and paths through the woods south of Rians, past wild lavender and a wide forest clearing with a view north to the Alps. The summit plateau of the Mont Major holds a large oppidum, a hill fort of the 2nd century BC, with a wide view of the Sainte-Victoire, the Sainte-Baume and the Mont Aurélien.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Take the steep stretch below the summit plateau slowly with your dog.",
+      tips: "Start at the small car park on the Chemin de Valavès: from Rians follow the D23 towards Ginasservis for 2.5 km, then turn right on the small road signed “La Grande Bastide”. 7.7 km there and back with 271 m of climb, 2 h 30 as the Département du Var lists. Check the weather first: the Département says to avoid this walk in rain, fog or wind.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Mont Major", url: "https://sportnature.var.fr/trek/21035" },
+        { label: "Sport Nature Var (Département du Var): Mont Major", url: "https://sportnature.var.fr/trek/21035" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.633156, lng: 5.790462, label: "The small car park on the Chemin de Valavès (Rians), the published start" },
+      desc: "A climb from near Rians on the GR 99A and forest tracks to the oppidum on the summit of the Mont Major, with views of the Sainte-Victoire and the Sainte-Baume, and back the same way: 7.7 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-lagnes-sentier-decouverte': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “LAGNES - Sentier découverte”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. Commune: Lagnes. Parc naturel régional du Luberon. Protected areas: none on the line. Roads: 270 m of the Rue de la République (tertiary) through the village at the start and end, under the 300 m limit; quiet lanes 390 m of 3.84 km (10%: Place du Bataillet, Chemin des Esperelles); paths 2.97 km and tracks 0.21 km. OSM: no mountain_hiking (T2) on the line. The park warns of the cliff edge between its points 3 and 4 and of a rooty, gullied path. High point 225 m, but the walk is on a wooded garrigue plateau above the village, not farmland. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mairie de Lagnes – Place de la Fontaine – plateau – La Falaise – Les Esperelles (Lagnes)",
+      distance: 3.8,
+      elevation: 143,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the town hall of Lagnes up through the woods to the plateau, along the cliff edge and down stony paths back to the village, as the board publishes it (3.8 km, 143 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Place de la Mairie in Lagnes, or the one on the Allée des Tilleuls just beside it, the board’s start.",
+        "sequence": "With your back to the town hall, go left and up the Rue de la République to the top of the village and the Place de la Fontaine. Keep well to the right along the café, following “Sentier de découverte”, pass the “Au Vieux Lavoir” exhibition room and go straight on. Past the last houses, after a bend to the left by a small cliff, turn sharp right down to a field. Follow the path to the right along the edge of the field and into the forest (green waymarks and the small markers of the discovery trail) to a path junction. Go straight on through the woods (green waymarks). At a three-way fork further on, go up to the right on a steeper, rocky stretch; after a right-hand bend you come out on the plateau. Follow the path as it winds through the garrigue (green waymarks) and then along the cliff edge (take care). Pass the site of an old charcoal kiln and a rocky viewpoint, then go down a rockier path to a path crossing. Turn right and go down the path for 200 m (green arrow). At the “La Falaise” junction turn right towards “Lagnes - Les Esperelles” (GRP). At the next junction go right down the stony path (green waymarks), and 150 m further on turn left down another stony path. Come out on a road and go down it. Where it meets the Chemin de “Boui vie”, keep going down to the right (GRP). At the “Les Esperelles” junction go right along the Rue de la République back to the town hall.",
+        "switches": "Rue de la République up to the Place de la Fontaine; right along the café towards “Sentier de découverte”; sharp right at the small cliff, along the field into the forest (green waymarks); straight on at the path junction; right up the rocky stretch to the plateau; along the cliff edge past the charcoal kiln and the viewpoint; right and down 200 m at the path crossing; right at “La Falaise” towards Les Esperelles (GRP); right, then left down the stony paths; down the road, right at the Chemin de “Boui vie”; right at “Les Esperelles” along the Rue de la République to the town hall.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, LAGNES - Sentier découverte (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/31584",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the cliff edge on the plateau above Lagnes, or the view from the rocky viewpoint): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.8 km from The town hall car park (Lagnes), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 15 OSM ways along the published line, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall in Lagnes, go up to the Place de la Fontaine and follow the green waymarks and small markers of the discovery trail up to the plateau, then the GRP from the “La Falaise” junction down to “Les Esperelles” and back to the town hall, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.8 km loop, 143 m of climb, 1:45 h, Facile, between 114 m and 225 m (Parc naturel régional du Luberon, Geotrek record 31584 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “LAGNES - Sentier découverte” (Chemins des Parcs, Geotrek record 31584)",
+          "Parc naturel régional du Luberon, Geotrek record 31584 on Chemins des Parcs, advice: care on the cliff edge between points 3 and 4; rooty, gullied path; fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","On the plateau the path runs along a cliff edge, as the park warns: keep your dog on a short lead there and stay back from the drop","The path is rooty and gullied in places, with a steeper rocky stretch up to the plateau: wear good shoes, as the park advises","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village streets, woodland and garrigue paths",
+      shadeDescription: "Mostly in the shade (about 70%): the paths run through woods; the garrigue on the plateau and the village streets are open.",
+      terrainDescription: "A discovery trail with small markers and interpretation boards about the plants of the Mediterranean hills and garrigue, old farming practices and geology. From the village the path runs along a field into the forest, climbs a rocky stretch onto a plateau of garrigue and follows a cliff edge to a rocky viewpoint before coming down stony paths to the village.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close along the cliff edge on the plateau, and don’t let it scramble over the dry-stone walls, which the park asks walkers not to climb on.",
+      tips: "Start at the town hall car park in Lagnes, about 10 km north-east of Cavaillon by the D24, or the Allée des Tilleuls car park next to it: 3.8 km with 143 m of climb, 1 h 45 as the park lists. The park asks walkers not to pick plants or take wood on the discovery trail.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: LAGNES - Sentier découverte", url: "https://www.cheminsdesparcs.fr/trek/31584" },
+        { label: "Parc naturel régional du Luberon: LAGNES - Sentier découverte (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/31584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.891928, lng: 5.113663, label: "The town hall car park (Lagnes), the published start" },
+      desc: "A loop from Lagnes on a plant discovery trail through woods and garrigue to a plateau with a cliff-edge path and a rocky viewpoint, and down stony paths back to the village: 3.8 km, 1 h 45 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-tete-de-cade': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “La Tête de Cade”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” on Sport Nature Var (Département du Var); the drawn line is a lollipop, with about the first kilometre from the Maison de la Nature walked both ways. Communes: Le Beausset (start), Signes. Protected areas: none on the line. Roads: none; paths 8.44 km and tracks 0.60 km. OSM: no mountain_hiking (T2) on the line. The board says hunting is practised on the site except around the Maison de la Nature, and asks walkers to keep to the waymarked path on the karst plateau. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison de la Nature des Quatre Frères – Vallon de l’Oure – Plateau du Tarron – Tête de Cade (Le Beausset, Signes)",
+      distance: 9,
+      elevation: 231,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Maison de la Nature up the Vallon de l’Oure to the Plateau du Tarron and the Tête de Cade and back down the valley, with about the first kilometre walked both ways, as the board publishes it (9 km, 231 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Maison de la Nature des Quatre Frères, signposted from the D402 between Le Beausset and Signes, the board’s start.",
+        "sequence": "Follow the pink waymarks for the whole walk. Go down towards the house and, a little before the big cypress, take the path on the right heading east. Cross the meadows below the house and carry on along the path. At the ruin of the Bastide Blanche, follow the path to the left up towards the Vallon de l’Oure. At the “Fond du Vallon de l’Oure” junction take the winding path on the right, past the black ground of an old charcoal burners’ site. It climbs through holm-oak and kermes-oak woods onto the Plateau du Tarron, with an old lime kiln on the right. At the next junction take the path on the left to the Quatre Chemins crossroads, and there turn right towards the Tête de Cade track. The route then goes on along a path on the left, past an old dry-stone shelter, a cade-oil oven and a few hunting posts. At the end of this path turn right up a stony track towards the Tête de Cade. On the plateau leave the track and take the path on the left into the woods towards the Quatre Chemins. Past another old lime kiln and a sown field, take the path on the left back to the Quatre Chemins. There take the path on the right towards the “Hauts du Vallon de l’Oure”, and a few metres on take the path on the left down into the cool, shady valley. Carry on towards the Maison de la Nature, past the remains of the old hill trades (cade-oil ovens, a lime kiln and a rebuilt charcoal kiln with its little shelter), and back to the start.",
+        "switches": "Pink waymarks; right on the path before the big cypress, across the meadows; left at the Bastide Blanche ruin up the Vallon de l’Oure; right at “Fond du Vallon de l’Oure” up to the Plateau du Tarron; left at the next junction to the Quatre Chemins; right towards the Tête de Cade track, then the path on the left past the cade-oil oven; right up the stony track to the Tête de Cade; left on the woodland path past the lime kiln; left back to the Quatre Chemins; right towards “Hauts du Vallon de l’Oure”, then left down the valley; past the old kilns back to the Maison de la Nature.",
+        "sources": [
+          {
+            "label": "Département du Var, La Tête de Cade (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11644",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the holm oaks on the Plateau du Tarron, or an old cade-oil oven or lime kiln beside the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The car park of the Maison de la Nature des Quatre Frères (Le Beausset), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 21 OSM ways along the published line, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Maison de la Nature des Quatre Frères, follow the pink waymarks down past the house, then up the Vallon de l’Oure to the Quatre Chemins and the Tête de Cade, and back down the valley to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km loop, 231 m of climb, 4:00 h, Facile, between 346 m and 529 m (Département du Var, Geotrek record 11644 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “La Tête de Cade” (Sport Nature Var, Geotrek record 11644)",
+          "Département du Var (Sport Nature Var), Geotrek record 11644, advice: “Tenez votre chien en laisse”",
+          "Département du Var (Sport Nature Var), Geotrek record 11644: hunting on the site except around the Maison de la Nature; keep to the waymarked path on the karst plateau; fire-risk map for the Var",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Hunting is practised on the site, except around the Maison de la Nature: in the hunting season wear a bright vest, as the Département advises, and keep your dog close","The plateau is karst, with caves and shafts underground: keep to the waymarked path, as the Département asks","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths and forest tracks",
+      shadeDescription: "Little shade overall (about 2% under mapped forest cover): the holm-oak and kermes-oak woods are low, though the way back down the Vallon de l’Oure is cool and shaded.",
+      terrainDescription: "A walk through typical Mediterranean woods of holm oak and kermes oak on the limestone Plateau du Tarron, among the dry-stone remains of the old hill trades: lime kilns, cade-oil ovens and charcoal burners’ sites worked until 1950. The way back runs down the cool Vallon de l’Oure, and the Quatre Chemins crossroads is a good place to listen to birds.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Keep your dog close past the hunting posts and the sown field near the Tête de Cade, which hunters plant for game.",
+      tips: "Start at the Maison de la Nature des Quatre Frères car park, signposted from the D402 towards Signes (A50 exit 11, then the D66, D559B and DN8 through Le Beausset): 9 km with 231 m of climb, 4 h as the Département lists. Bring a bright vest in the hunting season, as the board’s kit list says.",
+      sourceLinks: [
+        { label: "Sport Nature Var: La Tête de Cade", url: "https://sportnature.var.fr/trek/11644" },
+        { label: "Sport Nature Var (Département du Var): La Tête de Cade", url: "https://sportnature.var.fr/trek/11644" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.235448, lng: 5.814189, label: "The car park of the Maison de la Nature des Quatre Frères (Le Beausset), the published start" },
+      desc: "A loop from the Maison de la Nature des Quatre Frères up the Vallon de l’Oure to the Plateau du Tarron and the Tête de Cade, past old lime kilns, cade-oil ovens and charcoal burners’ sites: 9 km, 4 h as the Département du Var lists."
+    },
+    'provence-chateau-de-tourris': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Le château de Tourris au départ de la Tourravelle”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” on Sport Nature Var (Département du Var); the drawn line is a lollipop: the lanes and the terrace path up to the “Les Restanques 1” signpost (about 700 m) are walked both ways. Commune: Le Revest-les-Eaux. The walk crosses the Espace naturel sensible de la Tourravelle, owned by the Département du Var since 1982 (not in the protected-area layers; no separate ENS order read). Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 700 m of 9.74 km (7%: Chemin de la Tourravelle, Route des Camps); paths 5.98 km and tracks 3.06 km. OSM: hiking (T1) 6.99 km, no mountain_hiking (T2). Gates to open and close on the way to the Château de Tourris and near the end. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”). The board’s La Tourravelle walk (v15876) from the same car park is about 70% on this line and was not written.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Pharmacie du Béal – La Tourravelle – Château de Tourris – Aire de Gay – Le Masque (Le Revest-les-Eaux)",
+      distance: 9.7,
+      elevation: 425,
+      hours: '3.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Le Revest-les-Eaux up through the Tourravelle to the Château de Tourris and round by the Aire de Gay and Le Masque, with the lanes and terrace path at the start walked both ways, as the board publishes it (9.7 km, 425 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park opposite the Pharmacie du Béal at the end of the Chemin de la Ripelle in Le Revest-les-Eaux (spaces along the street on the right, and an earth car park at the end), the board’s start.",
+        "sequence": "Follow the blue waymarks for the whole walk. From the car park head west, then take the first street on the right (the Route du Barrage). After 100 m along it, leave it and go straight on into the Grenette housing estate, then up the Chemin de la Tourravelle for about 300 m to a green metal barrier. Just before the barrier turn left onto the path going up towards “Les Restanques 1”: you are now in the Espace naturel sensible de la Tourravelle. Keep straight on past fine terraces to a path junction, carry straight on up towards “Les Restanques 2”, and at the next junction keep climbing towards “Le Chêne chevelu”. After a hairpin to the right the slope eases and you see the Bastide de la Tourravelle a little below. At the “Le Chêne chevelu” signpost go straight on towards the Col des Bouisses. A 600 m climb on a sunken path brings you to a gate: lift the hook to open it, close it behind you and go straight on towards the Château de Tourris. After a second gate 100 m on, cross an olive grove bearing slightly right to a third gate with a blue-marked oak on the right. A small up-and-down path passes the remains of a sheepfold and comes out at the Château de Tourris and its park. Walk along the buildings, past their end, and along the fence through several small gates to the “La Verrerie” signpost after 1 km. Turn left towards “Le Goudron” on a small winding path; at that signpost near the road, go left across the drive to the Tourris estate to the “Le Goudron nord” signpost. The way widens: go slightly uphill towards the quarry and into the woods to the “La Carrière” signpost, then turn sharp right towards Tourris. The path narrows and goes down 400 m to a junction: turn sharp left towards “L’aire de Gay”, a long stretch of over 2 km where you stay on the main path and follow the blue waymarks. At the fork after these 2 km, take the smaller of the two paths on the right down 100 m to the “L’aire de Gay” signpost, facing the Mont Caume. Go left towards “Le Masque”, down westwards with a view of the Revest dam. At the bottom follow a fence, then turn sharp right down a tarmac slope to the “Le Masque” signpost, the closest point to the dam. Carry on towards “Les Camps sud”: up a very steep concrete slope, then onto a small path that starts below the low wall on the left. Follow a fine terrace on your left, push through a makeshift gate and close it behind you, and climb a winding path to the “Les Restanques 1” signpost. Turn right and go down the way you came up, back to the car park.",
+        "switches": "Blue waymarks; Route du Barrage for 100 m, then the Grenette estate and the Chemin de la Tourravelle to the green barrier; left up towards “Les Restanques 1”, then “Les Restanques 2” and “Le Chêne chevelu”; straight on towards the Col des Bouisses up the sunken path; through the gates and the olive grove to the Château de Tourris; along the buildings and the fence to “La Verrerie”; left to “Le Goudron” and “Le Goudron nord”; up to “La Carrière”, sharp right towards Tourris; sharp left towards “L’aire de Gay” for over 2 km; right down the smaller path to “L’aire de Gay”; left towards “Le Masque”; on towards “Les Camps sud” up the steep concrete slope; through the makeshift gate to “Les Restanques 1”; right and back down the way you came.",
+        "sources": [
+          {
+            "label": "Département du Var, Le château de Tourris au départ de la Tourravelle (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/21106",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the olive grove on the way to the Château de Tourris, or the view of the Revest dam on the way down to Le Masque): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.7 km from The car park opposite the Pharmacie du Béal on the Chemin de la Ripelle (Le Revest-les-Eaux), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 20 OSM ways along the published line, 9.7 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the car park opposite the Pharmacie du Béal, follow the blue waymarks up the Chemin de la Tourravelle to the signposts “Les Restanques 1”, “Les Restanques 2” and “Le Chêne chevelu”, then on to the Château de Tourris, “La Verrerie”, “Le Goudron”, “La Carrière”, “L’aire de Gay” and “Le Masque”, and back down past “Les Restanques 1”, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.7 km loop, 425 m of climb, 3:30 h, Moyen, between 114 m and 400 m (Département du Var, Geotrek record 21106 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Le château de Tourris au départ de la Tourravelle” (Sport Nature Var, Geotrek record 21106)",
+          "Département du Var (Sport Nature Var), Geotrek record 21106, advice: “Tenez votre chien en laisse”",
+          "Département du Var (Sport Nature Var), Geotrek record 21106: the Espace naturel sensible de la Tourravelle, owned by the Département since 1982; gates to close behind you; fire-risk map for the Var",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The climb to the Col des Bouisses is on a sunken path, and the way back up from Le Masque starts with a very steep concrete slope: take them at your dog’s pace","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths, forest tracks and a short lane",
+      shadeDescription: "Little shade: the terraces, the olive grove and the tracks are mostly open, with a stretch in the woods towards La Carrière.",
+      terrainDescription: "The walk climbs through the Espace naturel sensible de la Tourravelle past old dry-stone terraces and the Bastide de la Tourravelle, crosses an olive grove to the restored Château de Tourris with its chapel and farm, and comes back through the woods and along the hillside, with views of the Mont Caume and the Revest dam.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). Several gates cross the way to the Château de Tourris and back: close each one behind you, and keep your dog close in the olive grove and past the farm buildings.",
+      tips: "Start at the end of the Chemin de la Ripelle, opposite the Pharmacie du Béal in Le Revest-les-Eaux (from the D46 at Dardennes take the D846 towards Le Revest and the dam): 9.7 km with 425 m of climb, 3 h 30 as the Département lists. The dam is a few hundred metres off the route at the “Le Masque” signpost, as the board notes.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Le château de Tourris au départ de la Tourravelle", url: "https://sportnature.var.fr/trek/21106" },
+        { label: "Sport Nature Var (Département du Var): Le château de Tourris au départ de la Tourravelle", url: "https://sportnature.var.fr/trek/21106" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.168073, lng: 5.937655, label: "The car park opposite the Pharmacie du Béal on the Chemin de la Ripelle (Le Revest-les-Eaux), the published start" },
+      desc: "A loop from Le Revest-les-Eaux up the terraces of the Tourravelle to the restored Château de Tourris, back through the woods to the Aire de Gay and down above the Revest dam: 9.7 km, 3 h 30 as the Département du Var lists."
+    },
+    'provence-tour-du-faucon-puget-ville': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 2, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Le Défens de la Tour”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” on Sport Nature Var (Département du Var); the drawn line is a lollipop: the way from the sports ground through the hamlet of La Foux (about 1.5 km) is walked both ways. Commune: Puget-Ville. The Tour du Faucon stands in a departmental Espace naturel sensible (not in the protected-area layers; no separate ENS order read). Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 2.03 km of 5.03 km (40%: Chemin du Grand Vallat, Rue de l’Eau Vive, partly a concrete track, Rue du Relais, Rue de Thème), under half the walk; tracks 1.92 km and paths 0.99 km. OSM: no mountain_hiking (T2) on the line. The board and its signpost warn of very steep stretches over 800 m on the climb. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Espace le Félibrige – hameau de la Foux – Colline du Défens – Tour du Faucon (Puget-Ville)",
+      distance: 5.1,
+      elevation: 179,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Puget-Ville up the Colline du Défens to the Tour du Faucon and down along a water pipe, with the way through the hamlet of La Foux walked both ways, as the board publishes it (5.1 km, 179 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the sports ground (Espace le Félibrige) opposite the Salle Jean Latour in Puget-Ville, reached from the D12 by the Chemin de Gravaillon, the board’s start.",
+        "sequence": "Follow the yellow waymarks for the whole walk. From the car park go up to a junction and turn right onto the paved Chemin du Grand Vallat, which becomes the Rue de l’Eau Vive. Go straight on past the turning to the Chemin de la Mère des Fontaines. At the next fork, by a signpost, leave the Rue de l’Eau Vive and go straight on to the Grand Vallat stream, cross it on a footbridge and go up to the hamlet of La Foux, past its stone fountain of 1792, the Saint-Louis chapel and an old sandstone irrigation canal. In the hamlet take the Rue de Thèmes to the left; it becomes a path between villas and meets the Rue de l’Eau Vive (a concrete track) again: go straight on along the Piste de la Font du Luc. After 300 m go up to the left on a path through the holm oaks on the north side of the Colline du Défens: the signpost warns that the climb is hard, with very steep stretches over 800 m. At the top go down to the left on the track to the Tour du Faucon. Past the tower go a few metres down the track, then right down a few wooden steps and a stony path that zigzags down under pines and oaks to a clearing. Cross the clearing to a track that follows a water pipe. Leave the track on the left and carry on along a woodland path, still beside the pipe; it becomes a track that goes steeply down to the Rue de l’Eau Vive. Go left to the junction with the Rue de Thèmes, turn right along it, and go back through the hamlet of La Foux to the car park the way you came.",
+        "switches": "Yellow waymarks; up to the junction, right on the Chemin du Grand Vallat and the Rue de l’Eau Vive; straight on at the signpost, over the Grand Vallat footbridge to La Foux; left on the Rue de Thèmes, then the Piste de la Font du Luc; left after 300 m up the steep woodland path; left down the track to the Tour du Faucon; right down the wooden steps and the stony zigzag path to the clearing; along the water pipe, then steeply down to the Rue de l’Eau Vive; left, then right on the Rue de Thèmes; back through La Foux to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, Le Défens de la Tour (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/24205",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Tour du Faucon on its hilltop, or the view from its foot over the vineyards of Puget-Ville to the Maures): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.1 km from The Espace le Félibrige sports ground opposite the Salle Jean Latour (Puget-Ville), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 36 OSM ways along the published line, 5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the sports ground in Puget-Ville, follow the yellow waymarks along the Rue de l’Eau Vive and over the Grand Vallat to La Foux, then up the signposted steep path to the Tour du Faucon and down along the water pipe back through La Foux, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.1 km loop, 179 m of climb, 2:00 h, Moyen, between 207 m and 361 m (Département du Var, Geotrek record 24205 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Le Défens de la Tour” (Sport Nature Var, Geotrek record 24205)",
+          "Département du Var (Sport Nature Var), Geotrek record 24205, advice: “Tenez votre chien en laisse”",
+          "Département du Var (Sport Nature Var), Geotrek record 24205: steep climb with very steep stretches over 800 m; the Tour du Faucon in a departmental Espace naturel sensible, restored by the Département in 2016; fire-risk map for the Var",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The climb up the Colline du Défens has very steep stretches over 800 m, as the signpost warns, and the way down along the water pipe ends in a steep descent: take them slowly with your dog","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village lanes, forest tracks and woodland paths",
+      shadeDescription: "About half in the shade: the climb through the holm oaks and the zigzag path down under pines and oaks are shaded; the lanes and the hilltop are open.",
+      terrainDescription: "From the edge of Puget-Ville quiet lanes lead to the 16th-century hamlet of La Foux, with its old houses, a stone fountain of 1792 and a chapel. A steep path through holm oaks climbs the Colline du Défens to the Tour du Faucon, a 13 m lookout tower of the 12th or 13th century, hexagonal outside and pentagonal inside, with a wide view over the vineyard plain to the Maures and the hills of Toulon.",
+      waterDescription: "The board mentions a stone fountain of 1792 in the hamlet of La Foux and an old irrigation canal partly laid out as a watering trough, but doesn’t say the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The first and last stretches run on quiet lanes and a concrete track through the hamlet of La Foux and between villas: keep your dog close there.",
+      tips: "Start at the Espace le Félibrige sports ground in Puget-Ville (from the D12, turn right onto the Chemin de Gravaillon): 5.1 km with 179 m of climb, 2 h as the Département lists. There are picnic tables near the tower, and the board suggests walking poles for the steep climb.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Le Défens de la Tour", url: "https://sportnature.var.fr/trek/24205" },
+        { label: "Sport Nature Var (Département du Var): Le Défens de la Tour", url: "https://sportnature.var.fr/trek/24205" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.292824, lng: 6.135771, label: "The Espace le Félibrige sports ground opposite the Salle Jean Latour (Puget-Ville), the published start" },
+      desc: "A loop from Puget-Ville through the old hamlet of La Foux and up a steep woodland path to the Tour du Faucon, a medieval lookout tower with a wide view over the vineyard plain to the Maures: 5.1 km, 2 h as the Département du Var lists."
+    },
+    'provence-gorges-du-caramy-tourves': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “TOURVES - Les gorges du Caramy”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the Chemin de Saint-Probace between the start and the DFCI barrier (point 1) walked both ways; the published 10.5 km, 343 m and 4 h cover the whole walk. Commune: Tourves (Var). Parc naturel régional de la Sainte-Baume. Protected areas: none on the line. Roads: no tertiary or bigger on the line (20 m beside the N7 where the walk passes under the bridge at the start); quiet lanes 2.64 km of 10.53 km (25%: Chemin de Saint-Probace 1.34 km, Chemin des Grès 0.70 km, Chemin Notre-Dame, Allée du Pavillon); paths 4.09 km and tracks 3.80 km. OSM: no mountain_hiking (T2) on the line. The park warns of slippery stones and slabs on the way down into the gorges. About 40% of the line is shared with the Département’s Chapelle Saint-Probace loop (provence-chapelle-saint-probace-tourves), under the 70% duplicate limit. Dog rule: the park’s advice, “les chiens doivent être obligatoirement tenus en laisse dans les gorges du Caramy”.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Tourves – Calvaire du Grand Pardon – Chapelle Saint-Probace – Gorges du Caramy – Pont de Cassède (Tourves)",
+      distance: 10.5,
+      elevation: 343,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from Tourves up to the Chapelle Saint-Probace, down into the Gorges du Caramy and back along the river and over the hill, with the Chemin de Saint-Probace walked both ways at the start and end, as the board publishes it (10.5 km, 343 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in the Rue Joliot Curie in Tourves, the board’s start.",
+        "sequence": "From the car park, go under the bridge, turn right and follow the road to the barriers. After the short concrete path, go left along the small road for 50 m. At the crossroads with an oratory, go straight on along the Chemin Saint-Probace to the Calvaire du Grand Pardon, 650 m further on. Pass the DFCI barrier (point 1) and carry on along the Chemin Saint-Probace into the pinewood. Keep climbing on this stony path lined with oratories to the Chapelle Saint-Probace; a hermit lives there, so respect the place and its silence. From the viewing table follow the ridge west past the “Sainte Ursule” oratory. After the ridge, start down the small rocky path, where black pines, dolomitic rock and sand on the path appear. At the first right-hand bend (point 2) leave the path and turn left onto the path with yellow waymarks that goes down towards the Gorges du Caramy. After 200 m bear left and keep going down to a signpost at a path junction. At the signpost “le clos de Monsieur Aubert” (point 3) go left on the path down into the gorges, with care on slippery stones and slabs, to the river. At the signpost “les 3 chênes” (point 4) follow the signs for the “circuit des Gorges du Caramy”. On a clear path go down the left bank for 1 km to the Bastide Rimbert. Follow the path along the river to the Roman bridge over the Caramy, the Pont de Cassède. Leave the bridge on your right and go straight on. Pass the car park (information boards) and follow the Chemin des Grès for 700 m. Turn left (point 5) onto a stony track that climbs gradually, with yellow waymarks; it soon becomes a small shaded path. At the first junction keep left; further on, where a path comes in from the left, keep right. Come out on a wider track (point 6) and go left. At the crossroads go down to the right, following the yellow waymarks. At the DFCI barrier on the Chemin de Saint-Probace (point 1) go back to the start the way you came.",
+        "switches": "Under the bridge, right along the road to the barriers; left 50 m on the small road; straight on at the oratory along the Chemin Saint-Probace to the Calvaire du Grand Pardon; past the DFCI barrier, up the stony path past the oratories to the Chapelle Saint-Probace; west along the ridge past the “Sainte Ursule” oratory, down the rocky path; left at the first right-hand bend on the yellow path towards the gorges, left after 200 m; left at “le clos de Monsieur Aubert” down into the gorges; at “les 3 chênes” follow the “circuit des Gorges du Caramy” down the left bank to the Bastide Rimbert and the Pont de Cassède; straight on past the car park, 700 m along the Chemin des Grès; left up the stony track (yellow); left at the first junction, right at the next; left on the wider track, right down at the crossroads (yellow); from the DFCI barrier back the way you came.",
+        "sources": [
+          {
+            "label": "Parc naturel régional de la Sainte-Baume, TOURVES - Les gorges du Caramy (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/123758",
+            "authority": "Parc naturel régional de la Sainte-Baume",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Caramy river in its gorge with its deep green pools, or the Roman Pont de Cassède): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.5 km from The car park in the Rue Joliot Curie (Tourves), as the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 45 OSM ways along the published line, 10.6 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in the Rue Joliot Curie, go up the Chemin Saint-Probace past the oratories to the chapel, then down the yellow-waymarked path to the “le clos de Monsieur Aubert” and “les 3 chênes” signposts, along the “circuit des Gorges du Caramy” to the Pont de Cassède and back up on yellow waymarks, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.5 km loop, 343 m of climb, 4:00 h, Moyen, between 275 m and 506 m (Parc naturel régional de la Sainte-Baume, Geotrek record 123758 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional de la Sainte-Baume, “TOURVES - Les gorges du Caramy” (Chemins des Parcs, Geotrek record 123758)",
+          "Parc naturel régional de la Sainte-Baume, Geotrek record 123758 on Chemins des Parcs, advice: “Attention, les chiens doivent être obligatoirement tenus en laisse dans les gorges du Caramy”; access to the forest massif regulated from 21 June to 20 September",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The path down into the Gorges du Caramy has slippery stones and rock slabs: take it slowly and keep your dog close, as the park warns","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Stony paths, forest tracks and quiet lanes",
+      shadeDescription: "Little shade (about a fifth of the walk): a pinewood on the climb and a shaded path after the river; the ridge and the lanes are open.",
+      terrainDescription: "A stony path lined with oratories climbs through a pinewood to the Chapelle Saint-Probace, whose viewing table looks out all round. A rocky ridge path among black pines and dolomitic rock leads down into the Gorges du Caramy, a river with deep, colourful pools and flowery banks, followed downstream past the Roman Pont de Cassède before a track and a shaded path climb back over the hill.",
+      waterDescription: "The walk follows the Caramy through its gorges, but the park gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the Gorges du Caramy: the Parc naturel régional de la Sainte-Baume says dogs must be kept on a lead there (“les chiens doivent être obligatoirement tenus en laisse dans les gorges du Caramy”). A hermit lives at the Chapelle Saint-Probace: keep your dog close and quiet there, as the park asks walkers to respect the place and its silence.",
+      tips: "Start at the car park in the Rue Joliot Curie in Tourves, on the N7 7.7 km from Saint-Maximin-la-Sainte-Baume and 12.7 km from Brignoles: 10.5 km with 343 m of climb, 4 h as the park lists. The park says access to the massif is regulated from 21 June to 20 September; check the prefecture’s daily map. Zou! buses stop at the Halte routière.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: TOURVES - Les gorges du Caramy", url: "https://www.cheminsdesparcs.fr/trek/123758" },
+        { label: "Parc naturel régional de la Sainte-Baume: TOURVES - Les gorges du Caramy (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/123758" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":8.36,"note":"The board’s own line goes about 56 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.405844, lng: 5.923858, label: "The car park in the Rue Joliot Curie (Tourves), the published start" },
+      desc: "A loop from Tourves up a path lined with oratories to the Chapelle Saint-Probace, along a rocky ridge and down into the Gorges du Caramy, back along the river past a Roman bridge: 10.5 km, 4 h as the Parc naturel régional de la Sainte-Baume lists."
+    },
+    'provence-bauxite-les-baux': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “LES BAUX-DE-PROVENCE - Autour de la bauxite”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the lanes between the start and the fork with the big pine (point 2) walked both ways, with a short there-and-back along the bauxite crater after point 7; the published 9.9 km, 238 m and 2 h 30 cover the whole walk. Communes: Les Baux-de-Provence (start), Fontvieille. Parc naturel régional des Alpilles. Protected areas: none on the line. Roads: no tertiary or bigger on the line; quiet lanes 4.40 km of 9.79 km (45%, under half: Chemin de la Carita, Chemin du Mas de Vinaigre, Chemin de la Font, Chemin du Mas de la Fontaine, and 140 m of the D78G at the end, classed residential); tracks 3.65 km and paths 1.74 km. High point 165 m, but the line runs through the limestone hills and old bauxite workings of the Alpilles, not farmland. OSM: no mountain_hiking (T2) on the line. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pavillon de la Reine Jeanne – Chemin du Deffend – Mont Paon – bauxite crater (Les Baux-de-Provence, Fontvieille)",
+      distance: 9.9,
+      elevation: 238,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Pavillon de la Reine Jeanne down through small valleys and up past Mont Paon to the old bauxite crater, with a short there-and-back along the crater and the first lanes walked both ways, as the board publishes it (9.9 km, 238 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Pavillon de la Reine Jeanne, 1 km south-west of the village of Les Baux-de-Provence by the D27, the board’s start.",
+        "sequence": "Just past the Pavillon, turn right into the Chemin du Deffend. Carry on along the lane for 100 m (point 1), then go left on the way that runs alongside the road. At the next crossroads go right and follow the yellow waymarks. At the fork with the big pine (point 2) go left down the small tarmac road, which then becomes a dirt track. At the gravel crossroads (point 3) take the main track that goes down into a small valley on the left, and stay on it for about 800 m. At a junction (point 4) leave a hairpin track on the right, go straight on and pick up the yellow waymarks again. At the fork take the track on the left to follow them, and go down for about 1 km. After a 90° bend to the left (point 5), go right on a dirt track that climbs, leaving the yellow waymarks. After 300 m you reach a tarmac road: follow it to the right, pass a DFCI barrier and climb for about 800 m. Once past the Mont Paon sign, take the path on the left. On reaching a track (point 6), go right to the reservoir, 500 m further on. Go down the path to the left of the reservoir to a crossroads. At the crossroads (point 7) go straight across to a stony bauxite track that climbs. After 400 m follow the track along the bauxite crater on the right, then turn back. At the crossroads take the track on the right, which a little further on joins a tarmac road past the SPA animal shelter. Stay on this road to the sports ground. At the crossroads (point 8) go straight on along the main road back to point 2. Carry on along the way you came, then go left onto the path alongside the road, and finally go down to the D78G and the car park.",
+        "switches": "Right into the Chemin du Deffend; 100 m on, left along the way beside the road; right at the next crossroads (yellow); left down the small road at the big pine; left down the main track into the small valley, about 800 m; straight on past the hairpin track, left at the fork (yellow), down about 1 km; right up the dirt track after the 90° bend, 300 m to the tarmac road; right past the DFCI barrier, up about 800 m; left on the path after the Mont Paon sign; right on the track to the reservoir; down the path left of the reservoir; straight across onto the bauxite track, along the crater and back; right on the track past the SPA to the sports ground; straight on back to the big pine; back the way you came to the D78G and the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, LES BAUX-DE-PROVENCE - Autour de la bauxite (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132608",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the red bauxite track along the old quarry crater, or the eroded limestone cliffs on the way): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.9 km from The Pavillon de la Reine Jeanne (Les Baux-de-Provence), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 34 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Pavillon de la Reine Jeanne, go along the Chemin du Deffend and down the yellow-waymarked tracks into the valley, then up the tarmac road past the Mont Paon sign to the reservoir and the bauxite crater, and back past the sports ground on the outward lanes, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.9 km loop, 238 m of climb, 2:30 h, Facile, between 83 m and 165 m (Parc naturel régional des Alpilles, Geotrek record 132608 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “LES BAUX-DE-PROVENCE - Autour de la bauxite” (Chemins des Parcs, Geotrek record 132608)",
+          "Parc naturel régional des Alpilles, Geotrek record 132608 on Chemins des Parcs, advice: fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 18,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Nearly half the walk is on quiet tarmac lanes, including about 800 m up a road past a DFCI barrier and the road past the SPA animal shelter: keep your dog on a short lead there and watch for cars","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lanes, dirt tracks and stony paths",
+      shadeDescription: "Little shade (under a fifth of the walk): a few pines; the lanes, the tracks and the bauxite workings are open.",
+      terrainDescription: "A colourful walk below Les Baux-de-Provence, past limestone cliffs worn into strange shapes by erosion and on to the old bauxite workings, where a stony red track runs along the edge of a former quarry crater. Nearly half the walk is on quiet lanes; the rest is dirt tracks and paths through small valleys.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the lanes, which make up nearly half the walk, and on the road past the SPA animal shelter. At the bauxite crater keep your dog on the track, away from the edge.",
+      tips: "Start at the Pavillon de la Reine Jeanne, 1 km south-west of Les Baux-de-Provence by the D27: 9.9 km with 238 m of climb, 2 h 30 as the park lists. From 5 June to 31 August the Zou! summer line 707 stops at “Les Baux / Col de la Vayède”.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: LES BAUX-DE-PROVENCE - Autour de la bauxite", url: "https://www.cheminsdesparcs.fr/trek/132608" },
+        { label: "Parc naturel régional des Alpilles: LES BAUX-DE-PROVENCE - Autour de la bauxite (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132608" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.68,"note":"The board’s own line goes about 627 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.744793, lng: 4.793023, label: "The Pavillon de la Reine Jeanne (Les Baux-de-Provence), the published start" },
+      desc: "A loop from the Pavillon de la Reine Jeanne below Les Baux-de-Provence past limestone cliffs and through small valleys to the old bauxite workings and their red crater: 9.9 km, 2 h 30 as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-cime-des-collettes-toudon': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “TOUDON - Cime des Collettes”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the path between Toudon and signpost 62 walked both ways, with a short there-and-back from signpost 92 to the Cime des Collettes; the published 7.7 km, 525 m and 3 h 30 cover the whole walk. Commune: Toudon (Alpes-Maritimes). Parc naturel régional des Préalpes d’Azur. Protected areas: none on the line. Roads: no tertiary or bigger on the line (30 m beside the D27 at the start in the village); quiet lanes 50 m; paths 7.70 km and 150 m of steps. OSM: hiking (T1) 7.61 km, no mountain_hiking (T2). ZONE PASTORALE in the park’s advice (livestock protection dogs). Itinerary of the Alpes-Maritimes PDIPR, kept and waymarked by the Département (openings and closures on Randoxygène). Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Toudon – Baisse des Collettes – Cime des Collettes (Toudon)",
+      distance: 7.7,
+      elevation: 525,
+      hours: '3.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from Toudon up the sunny slope to the Baisse des Collettes, round through the forest on the north side with a short there-and-back to the Cime des Collettes, and back down the first stretch of path, as the board publishes it (7.7 km, 525 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the town hall square in Toudon, at signpost 61, the board’s start.",
+        "sequence": "From the town hall square (signpost 61) take the concrete path between the houses; follow the yellow PR waymarks for the whole walk. At signpost 62 turn left towards the Baisse des Collettes, on a path that slowly leaves the village behind. Pass signpost 90, keeping straight on. Cross the rocky stretch and reach the Baisse des Collettes at signpost 91. Turn right towards the Cime des Collettes, on the north-facing side. Walk through the forest to signpost 92. From there go up to the Cime des Collettes and back, then carry on towards Toudon. Go gradually down the path, keep slightly right at signpost 63, then reach signpost 62. Take the path you came up by back down to Toudon.",
+        "switches": "Concrete path from the town hall square (signpost 61), yellow PR waymarks throughout; left at signpost 62 towards the Baisse des Collettes; straight on at signpost 90, over the rocky stretch to signpost 91; right towards the Cime des Collettes through the forest to signpost 92; there and back to the summit; down towards Toudon, slightly right at signpost 63 to signpost 62; back down the outward path to the village.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Préalpes d’Azur, TOUDON - Cime des Collettes (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/133912",
+            "authority": "Parc naturel régional des Préalpes d’Azur",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the top of the Cime des Collettes with Mont Vial and Mont Brune behind, or the path through the pines on the north side): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from The town hall square (Toudon), as the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 17 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall square in Toudon, follow the yellow PR waymarks from signpost 61 to 62, then left past 90 to the Baisse des Collettes at 91, right to 92 and up to the summit and back, then down by 63 and 62 to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.7 km loop, 525 m of climb, 3:30 h, Moyen, between 987 m and 1,507 m (Parc naturel régional des Préalpes d’Azur, Geotrek record 133912 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Préalpes d’Azur, “TOUDON - Cime des Collettes” (Chemins des Parcs, Geotrek record 133912)",
+          "Parc naturel régional des Préalpes d’Azur, Geotrek record 133912 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Before the Baisse des Collettes the path crosses a rocky stretch: take it slowly with your dog"],
+      terrainType: "Mountain paths through pinewood and broom heath",
+      shadeDescription: "Mostly shaded (about two thirds of the walk): pine forest on the north-facing side; the sunny slope above Toudon is more open, with scattered pines and broom.",
+      terrainDescription: "A mountain loop in the north of the Préalpes d’Azur park. The way up crosses a sunny south-facing slope of scattered pines and broom heath, with traces of old farming and grazing; after the Baisse des Collettes the path turns into a shadier pine forest on the north side. The walk looks out to Mont Vial and Mont Brune.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional des Préalpes d’Azur asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. The path leaves Toudon between the houses, with about 150 m of steps: keep your dog close in the village.",
+      tips: "Start on the town hall square in Toudon, reached from the Var valley by the RD 17 to Gilette, then the RD 227 and the RD 27: 7.7 km with 525 m of climb, 3 h 30 as the park lists. The Département des Alpes-Maritimes posts openings and closures of the path on Randoxygène.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: TOUDON - Cime des Collettes", url: "https://www.cheminsdesparcs.fr/trek/133912" },
+        { label: "Parc naturel régional des Préalpes d’Azur: TOUDON - Cime des Collettes (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/133912" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.85,"note":"The board’s own line goes about 296 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.901581, lng: 7.112456, label: "The town hall square (Toudon), the published start" },
+      desc: "A mountain loop from Toudon up a sunny slope of pines and broom to the Baisse des Collettes, then through the forest on the north side to the Cime des Collettes, with views of Mont Vial and Mont Brune: 7.7 km, 3 h 30 as the Parc naturel régional des Préalpes d’Azur lists."
+    },
+    'provence-valcolombe-villecroze': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Verdon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “VILLECROZE - Boucle au-dessus du Domaine de Valcolombe”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 5.4 km, 185 m and 2 h cover the whole loop; the drawn line measures 5.90 km, 9% over the published figure, inside the 10% check. Communes: Villecroze (start), Salernes. Parc naturel régional du Verdon. Protected areas: none on the line. Roads: no tertiary or bigger on the line (the walk turns off before the D51); quiet lanes 1.92 km of 5.90 km (33%: Chemin des Espèces 1.27 km and the domaine’s drive); tracks 3.98 km. OSM: no mountain_hiking (T2) on the line. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% and 96%.
+      area: "Domaine de Valcolombe – Chemin des Espèces – hillside track – water tank – pylons (Villecroze, Salernes)",
+      distance: 5.4,
+      elevation: 185,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Domaine de Valcolombe up across the hillside on a track, along a forest track past a water tank and down a path back to the Chemin des Espèces, as the board publishes it (5.4 km, 185 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the cellar of the Domaine de Valcolombe, among the vines on the Chemin des Espèces 1.3 km from Villecroze, the board’s start.",
+        "sequence": "Start in the middle of the Domaine de Valcolombe, among the vines, along the drive lined with cypresses. At the end of the drive turn left to the Chemin des Espèces, then go right. Before the departmental road, level with house number 76 (point 1), fork left and go along the side of the house. After about 50 m take the track straight ahead, on flat rock, and follow the yellow waymarks. Climb gradually to a barrier, go under it and keep climbing across the hillside. Follow this way for about 1.5 km, with views over the valley, to a wide forest track. Take the track to the left (point 2) and keep in this direction for about 800 m. At a water tank (point 3) keep left, leaving the tank on your right. Reach the end of the track near some pylons. Take the narrower path straight ahead and follow the slope down to the bottom of the hill, back on the tarmac Chemin des Espèces. Turn left (point 4) and walk about 600 m back to the start at the Domaine de Valcolombe.",
+        "switches": "Along the cypress drive; left to the Chemin des Espèces, then right; left at number 76 before the departmental road, past the house; straight on up the track (yellow) under the barrier, about 1.5 km across the hillside; left on the wide forest track, about 800 m; left at the water tank to the end of the track by the pylons; straight down the narrow path to the Chemin des Espèces; left 600 m back to the domaine.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Verdon, VILLECROZE - Boucle au-dessus du Domaine de Valcolombe (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/134647",
+            "authority": "Parc naturel régional du Verdon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track across the garrigue hillside above Villecroze, with the view over the valley and the olive groves): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.4 km from The cellar of the Domaine de Valcolombe (Villecroze), as the Parc naturel régional du Verdon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 12 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From the Domaine de Valcolombe, go along the Chemin des Espèces, then up the yellow-waymarked track across the hillside to the forest track, left past the water tank and down the path by the pylons back to the lane, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.4 km loop, 185 m of climb, 2:00 h, Très facile, between 279 m and 452 m (Parc naturel régional du Verdon, Geotrek record 134647 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Verdon, “VILLECROZE - Boucle au-dessus du Domaine de Valcolombe” (Chemins des Parcs, Geotrek record 134647)",
+          "Parc naturel régional du Verdon, Geotrek record 134647 on Chemins des Parcs, advice: carry 1 litre of water per person; check the fire-risk map from 15 June to 15 September",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The first and last stretches, about a third of the walk, are on the quiet tarmac Chemin des Espèces: keep your dog on a short lead there and watch for cars","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, a hillside track and a quiet lane",
+      shadeDescription: "Shade for about half the walk, on the wooded hillside and the forest track; the vines and the lane are open.",
+      terrainDescription: "A walk among vines, olive trees and garrigue on the hills above Villecroze. From the vineyard of the Domaine de Valcolombe a track on flat rock climbs across the hillside with views over the valley and the olive groves, then a wide forest track and a narrower path lead back down to the lane.",
+      waterDescription: "No water point is given by the park on this walk; it advises carrying a litre of water per person. Bring water and a bowl for your dog too.",
+      dogNotes: "The walk starts and ends in the vineyard of the Domaine de Valcolombe: keep your dog close and off the vines there, and on a short lead on the Chemin des Espèces.",
+      tips: "From the centre of Villecroze take the D51 towards Salernes; about 50 m after the village sign, where the D51 turns sharp left, go straight on along the Chemin des Espèces for about 1.3 km and park in front of the cellar of the Domaine de Valcolombe: 5.4 km with 185 m of climb, 2 h as the park lists. The park recommends the walk in every season.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: VILLECROZE - Boucle au-dessus du Domaine de Valcolombe", url: "https://www.cheminsdesparcs.fr/trek/134647" },
+        { label: "Parc naturel régional du Verdon: VILLECROZE - Boucle au-dessus du Domaine de Valcolombe (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/134647" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.22,"note":"The board’s own line goes about 216 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.576408, lng: 6.251827, label: "The cellar of the Domaine de Valcolombe (Villecroze), the published start" },
+      desc: "A short loop from the Domaine de Valcolombe through vines, olive trees and garrigue on the hills above Villecroze, with views over the valley: 5.4 km, 2 h as the Parc naturel régional du Verdon lists."
+    },
+    'provence-sentier-geologique-cabrieres-d-aigues': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “CABRIÈRES-D'AIGUES - Sentier géologique”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 9.35 km, 299 m and 3 h cover the whole loop. Communes: Cabrières-d’Aigues (start), La Motte-d’Aigues. Parc naturel régional du Luberon. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon over the whole line (9.3 km): only fossil and mineral collecting is banned, no dog rule. Roads: no tertiary or bigger on the line; quiet lanes 2.44 km of 9.32 km (26%: village streets at the start and end, the Chemin de la Montagne 0.88 km and a farm lane); tracks 6.42 km and paths 0.46 km. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE between points 1 and 2 in the park’s advice (livestock protection dogs); the park also warns of a stony descent after point 2. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cabrières-d’Aigues – Le Couleron – Jas de Pécou – La Draille de Roche – spot height 439 (Cabrières-d’Aigues, La Motte-d’Aigues)",
+      distance: 9.4,
+      elevation: 299,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Cabrières-d’Aigues up to the southern slopes of the Grand Luberon, along a track past the Jas de Pécou sheepfold and back down through the fields to the old village, as the board publishes it (9.4 km, 299 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Place du 8 Mai in Cabrières-d’Aigues, the board’s start.",
+        "sequence": "From the car park on the Place du 8 Mai, go up to the Rue de l’Église just above and follow it up to the right. Pass the town hall and turn left into the Montée de la Gaye. 60 m further on, go straight on along the narrow Rue de la Petite Fontaine. Round a hairpin bend and reach the Rue du Lavoir. At the end of the street bear right and climb towards the hills, on the former GR92, now waymarked as a PR. The tarmac gives way to a track: follow it towards the hills along the farmland. 350 m after a left-hand bend you reach a small col; keep straight on along the track. At the “Le Couleron” junction (spot height 586, point 1) carry on to the right along the track (PR). Pass the Jas de Pécou sheepfold and the Ravin du Loup, and reach a water tank (spot height 609). At the “La Draille de Roche” junction (point 2), by a DFCI water tank, turn right and go down the path (PR). Lower down, rejoin the track and carry on down. Pass the “Tombe du Pin” and reach a tarmac road (PR). Keep straight on past several fields to spot height 439, about 1 km further on (point 3, PR). Turn right onto the path. After the copse, walk between two fields, go straight on at the next crossroads, then cross the Ravin du Loup to the right. Carry on past several houses. Turn left once and come out above Cabrières-d’Aigues (point 4). Where the path comes out, don’t drop down to the right but go straight across to the Chemin des Grès. Turn right, then left, then right again to reach the Aire du Château. At the end of the square carry on along the Rue des Escaliers and, at the corner of the old castle rampart, go down the stone-paved path to the left. Go straight on at the foot of the steps and, at the wash-house, drop down to the right. At the bottom of the ramp turn right along the Rue des Jardins, then left along the Rue du Pont back to the start.",
+        "switches": "Up the Rue de l’Église past the town hall, left up the Montée de la Gaye, straight on along the Rue de la Petite Fontaine to the Rue du Lavoir; right at the end, up towards the hills on the former GR92 (now PR), tarmac then track along the fields to a small col; right at “Le Couleron” (PR) past the Jas de Pécou and the Ravin du Loup to the water tank; right at “La Draille de Roche” down the path (PR), back on the track past the “Tombe du Pin” to the tarmac road; straight on about 1 km to spot height 439; right on the path between the fields, straight on at the crossroads, right across the Ravin du Loup, past the houses, left once; straight across to the Chemin des Grès, right, left and right to the Aire du Château; Rue des Escaliers, left down the stone-paved path by the rampart, right at the wash-house; right along the Rue des Jardins, left along the Rue du Pont back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, CABRIÈRES-D'AIGUES - Sentier géologique (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/31153",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track on the southern slopes of the Grand Luberon near the Jas de Pécou sheepfold, with the limestone hills above): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.4 km from The car park on the Place du 8 Mai (Cabrières-d’Aigues), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 33 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place du 8 Mai car park, go up through the village and along the former GR92, now a PR, to the “Le Couleron” junction, then right on the PR past the Jas de Pécou to “La Draille de Roche”, down to spot height 439 and back to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.4 km loop, 299 m of climb, 3:00 h, Moyen, between 398 m and 637 m (Parc naturel régional du Luberon, Geotrek record 31153 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “CABRIÈRES-D'AIGUES - Sentier géologique” (Chemins des Parcs, Geotrek record 31153)",
+          "Parc naturel régional du Luberon, Geotrek record 31153 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Between the Le Couleron and La Draille de Roche junctions sheep graze, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","After La Draille de Roche the path down is stony: watch your ankles and your dog’s paws, as the park warns","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, stony paths and village lanes",
+      shadeDescription: "Shade for just over half the walk, on the wooded tracks on the slopes of the Grand Luberon; the fields and the village lanes are open.",
+      terrainDescription: "A geology walk on the southern slopes of the Grand Luberon, laid out by the park to explain the rocks and landscapes, from the limestones formed in an ancient sea to their use by people in the 19th century. From the village a former GR climbs on tracks along the farmland to the wooded slopes and passes the Jas de Pécou sheepfold, then a stony path and field edges lead back to the old village and its castle square.",
+      waterDescription: "The park’s directions pass a wash-house in the village near the end of the walk, but don’t say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. The whole walk is in the protection perimeter of the Réserve naturelle géologique du Luberon: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the Place du 8 Mai car park in Cabrières-d’Aigues, 11 km north of Pertuis by the D9: 9.4 km with 299 m of climb, 3 h as the park lists. Collecting fossils or minerals is strictly banned along the way.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: CABRIÈRES-D'AIGUES - Sentier géologique", url: "https://www.cheminsdesparcs.fr/trek/31153" },
+        { label: "Parc naturel régional du Luberon: CABRIÈRES-D'AIGUES - Sentier géologique (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/31153" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.784269, lng: 5.498322, label: "The car park on the Place du 8 Mai (Cabrières-d’Aigues), the published start" },
+      desc: "A geology loop from Cabrières-d’Aigues up to the southern slopes of the Grand Luberon, past the Jas de Pécou sheepfold and back down through the fields to the old village: 9.4 km, 3 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-foret-de-pelicier-manosque': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “MANOSQUE - Forêt de Pélicier en poussette !”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop with a 200 m there-and-back from point 4 to the old Château de Pélicier, as the board’s own line draws it; the published 3.4 km, 97 m and 1 h cover the whole walk. Commune: Manosque. Parc naturel régional du Luberon. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon over the whole line (3.4 km): only fossil and mineral collecting is banned, no dog rule. Roads: none; paths 1.72 km (the ONF earth paths on the way out) and tracks 1.63 km (the way back). OSM: no mountain_hiking (T2) on the line. Itinerary of the Alpes-de-Haute-Provence PDIPR (“Les Chemins de Pélicier”, created by the ONF). Dog line: the park’s advice has no dog sentence, and the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de la Mort d’Imbert – Chemin des Roches – Château de Pélicier (Manosque)",
+      distance: 3.4,
+      elevation: 97,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the car park on ONF earth paths round the hill to the old Château de Pélicier, 200 m there and back, then along the forest track to the start, as the board publishes it (3.4 km, 97 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park below the north side of the Col de la Mort d’Imbert, 5 km north of Manosque on the D5 towards Dauphin, the board’s start.",
+        "sequence": "With your back to the car park, take the path opposite. Go round three bends and carry on along the path across the hillside. At the first junction (point 1) turn right towards “Chemin des Roches”. Climb for 100 m, then walk gently round the hill on its east and then its north side. At the first junction (point 2) keep going down to the right, and a little lower down keep right again. At the crossroads (point 3) turn left towards “Le Château”. Go gently down through several bends and come out on a track. Go straight on (point 4) to the old Château de Pélicier on the shoulder, 200 m further on. From the château turn back to point 4 the same way. Go straight on along the track. Keep straight on at the next junction, round one wide bend and then a second. Carry on along the track past the iron barrier and back to the car park.",
+        "switches": "Path opposite the car park, three bends, across the hillside; right at the first junction towards “Chemin des Roches”, up 100 m and round the hill; right down at the next junction, right again; left at the crossroads towards “Le Château” down to the track; straight on 200 m to the Château de Pélicier and back; straight on along the track round two wide bends and past the iron barrier to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, MANOSQUE - Forêt de Pélicier en poussette ! (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/50168",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the earth path through the mixed woods of the Forêt de Pélicier): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.4 km from The car park below the north side of the Col de la Mort d’Imbert (Manosque), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 7 OSM ways along the published line, 3.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park below the Col de la Mort d’Imbert, go up the ONF path to the “Chemin des Roches” signpost, round the hill, then down towards “Le Château” to the Château de Pélicier and back along the forest track, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.4 km loop, 97 m of climb, 1:00 h, Très facile, between 513 m and 597 m (Parc naturel régional du Luberon, Geotrek record 50168 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “MANOSQUE - Forêt de Pélicier en poussette !” (Chemins des Parcs, Geotrek record 50168)",
+          "Parc naturel régional du Luberon, Geotrek record 50168 on Chemins des Parcs, advice: don’t pick wild plants; fire risk and the summer access rules for the forest massifs",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths and a forest track",
+      shadeDescription: "Shaded all the way, in the Forêt de Pélicier.",
+      terrainDescription: "A short walk in the Forêt de Pélicier above Manosque, a forest first planted by people that now has many kinds of trees. The way out follows fine earth paths made by the Office national des forêts round the hill to the old Château de Pélicier on a shoulder; the way back is on an easy forest track, good for a pushchair.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A short walk in the shade of the forest, a good first walk for a young dog. The whole walk is in the protection perimeter of the Réserve naturelle géologique du Luberon: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park below the north side of the Col de la Mort d’Imbert, 5 km north of Manosque by the D5 towards Dauphin: 3.4 km with 97 m of climb, 1 h as the park lists. With a pushchair the way out on paths is harder than the way back on the track, as the park says.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: MANOSQUE - Forêt de Pélicier en poussette !", url: "https://www.cheminsdesparcs.fr/trek/50168" },
+        { label: "Parc naturel régional du Luberon: MANOSQUE - Forêt de Pélicier en poussette ! (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/50168" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.92,"note":"The board’s own line goes about 184 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.865784, lng: 5.777418, label: "The car park below the north side of the Col de la Mort d’Imbert (Manosque), the published start" },
+      desc: "A short loop in the Forêt de Pélicier above Manosque, on earth paths round the hill to the old Château de Pélicier and back on a forest track: 3.4 km, 1 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-le-cluyer-saint-saturnin': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-SATURNIN-LÈS-APT - Le Cluyer”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 6.0 km, 215 m and 2 h cover the whole walk, a lollipop whose first stretch along the La Liguière DFCI track is walked back to the start, as the board’s text says, with a short there-and-back to a viewpoint 50 m below the summit. The board’s “variante du Sentier des Aiguiers” is the name of the waymarked path (green dot no. 5) the walk follows, not an alternative of the walk. Commune: Saint-Saturnin-lès-Apt. Parc naturel régional du Luberon; the route combines discovery trails of the Association de Randonnée Pédestre Saturninoise. Protected areas: the whole line is in the protection perimeter of the Réserve naturelle géologique du Luberon, where only extracting fossils and minerals is banned; no rule on dogs. Roads: none on the line; track 3.95 km and path 1.78 km, 27% under trees. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE with protection dogs between points 1 and 5 (park advice): patou line. The park warns of rocky ground at points 3 and 4 and that the path up from the aiguiers is a popular mountain-bike descent. Dog rule: the park’s advice, “bien le tenir en laisse”.
+      // The stored line follows the board’s own line, 96% and 100%.
+      area: "Piste de La Liguière – piste des Lays – Aiguiers de Besson – Le Cluyer – Aiguier de Barralier (Saint-Saturnin-lès-Apt)",
+      distance: 6,
+      elevation: 215,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the lay-by below the Col de La Liguière: out along the La Liguière track, round the summit of Le Cluyer past three aiguiers and back the same way along the track, as the board publishes it (6.0 km, 215 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the roadside lay-by on the road to Sault, just below the Col de La Liguière, 9 km north of Saint-Saturnin-lès-Apt, the board’s start.",
+        "sequence": "Take the La Liguière DFCI track. Go left at the first crossing, then straight on. Pass a large field and a bend, and at the next crossing keep straight on for 70 m to the first junction (local PR waymark, green dot no. 19). Don’t go down the old stony track on the right, but stay on the DFCI track for another 100 m. At the track crossing (point 1) turn right down the Lays track. 400 m lower, leave the track climbing to Le Cluyer on the left (barrier) and keep straight on along the Lays DFCI track for about 700 m to the Besson aiguiers, two rock-cut water tanks. Leave the track and climb left on a path (green dot no. 5); this stretch is also a popular mountain-bike descent, so watch out for riders. At the first junction keep left (green dot no. 5). On the track go up right, round a bend and keep climbing. By a small wooden post leave the track and climb left on the path (green dot no. 5). A little higher, ignore a trace on the right and carry straight on towards the rocky shoulder. Reach a viewpoint and climb the ridge eastwards (the green dots on the ground are harder to see here) to the small covered aiguier of Le Cluyer. Carry on right, past the viewpoint table, to the track that comes out on the dome of Le Cluyer. At the small wooden post marking the summit of Le Cluyer (1054 m), walk straight on across the summit grass for 80 m, then take the path on the right between box, oaks and amelanchiers (green dots on the ground) over to the south side, to an open viewpoint 50 m lower. Come back the same way to the summit post. This time go straight on and then right, and head down the north side on the woodland path, rocky in places (green dot no. 5). Carry on under the pines to the La Liguière track. Don’t follow the “Sentier des Aiguiers” sign to the right, but turn left along the Lays track for 250 m, and don’t miss the Barralier aiguier hidden in the trees just above the track. Back on the Lays track, follow it west for about 100 m. At the track crossing go straight on along the La Liguière track to point 1, 100 m further on, and keep straight on back to the start the way you came.",
+        "switches": "La Liguière DFCI track: left at the first crossing, then straight on past the field; straight on at green dot no. 19, ignore the stony track on the right; right at point 1 down the Lays track; straight on past the Le Cluyer track (barrier) to the Besson aiguiers; left up the path (green dot no. 5), left at the first junction, right up the track; left at the small wooden post; up the rocky shoulder and the ridge to the Le Cluyer aiguier; right past the viewpoint table to the summit post (1054 m); there and back to the south viewpoint; straight on and right, down the north side under the pines; left on the Lays track past the Barralier aiguier; straight on along the La Liguière track to point 1 and back the way you came.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, SAINT-SATURNIN-LÈS-APT - Le Cluyer (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132932",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit grass of Le Cluyer with Mont Ventoux to the north, or one of the rock-cut aiguiers beside the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from A roadside lay-by on the road to Sault, 9 km north of Saint-Saturnin-lès-Apt (Saint-Saturnin-lès-Apt), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.7 km, with 96% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the lay-by below the Col de La Liguière, follow the La Liguière and Lays DFCI tracks down to the Besson aiguiers, then the local PR green-dot waymarks (no. 5) up to the summit of Le Cluyer and down the north side, and back along the tracks the way you came, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.0 km loop, 215 m of climb, 2:00 h, Facile, between 908 m and 1052 m (Parc naturel régional du Luberon, Geotrek record 132932 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “SAINT-SATURNIN-LÈS-APT - Le Cluyer” (Chemins des Parcs, Geotrek record 132932)",
+          "Parc naturel régional du Luberon, Geotrek record 132932 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The park warns of rocky ground round the summit of Le Cluyer (its points 3 and 4), hard on the ankles, and the path up from the Besson aiguiers is also a popular mountain-bike descent: keep your dog close and step aside for riders"],
+      terrainType: "Forest tracks and stony paths",
+      shadeDescription: "Mostly open: about a quarter of the line is under trees, mainly the pines on the way down the north side.",
+      terrainDescription: "A short walk on the plateau north of Saint-Saturnin-lès-Apt. Forest tracks lead down to the twin Besson aiguiers, water tanks cut into the rock by hand, then a stony path climbs a rocky shoulder to the summit of Le Cluyer (1054 m), with views of Mont Ventoux, the Apt basin and the Luberon. The way down goes through box, oaks and pines past the small aiguiers of Le Cluyer and Barralier.",
+      waterDescription: "No water point is given by the park on this walk: the aiguiers are old rock-cut rainwater tanks, and some are private. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep your dog out of the truffle grounds and away from the aiguiers, as the park asks; the whole walk is in the protection perimeter of the Luberon geological reserve, so don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the lay-by on the road to Sault below the Col de La Liguière, 17 km from Apt: 6.0 km with 215 m of climb, 2 h as the park lists. Some aiguiers and bories are private: look, but don’t go in.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-SATURNIN-LÈS-APT - Le Cluyer", url: "https://www.cheminsdesparcs.fr/trek/132932" },
+        { label: "Parc naturel régional du Luberon: SAINT-SATURNIN-LÈS-APT - Le Cluyer (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132932" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.44,"note":"The board’s own line goes about 143 m out towards Le Cluyer and back here."}],
+      startPoint: { lat: 43.988226, lng: 5.391629, label: "A roadside lay-by on the road to Sault, 9 km north of Saint-Saturnin-lès-Apt (Saint-Saturnin-lès-Apt), the published start" },
+      desc: "A short loop from below the Col de La Liguière to the twin Besson aiguiers and the summit of Le Cluyer, with views to Mont Ventoux and the Luberon: 6.0 km, 2 h as the Parc naturel régional du Luberon lists."
+    },
+    'provence-grand-cap-siou-blanc': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SOLLIES-TOUCAS - Le circuit du Grand Cap”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 7.82 km, 205 m and 4 h cover the whole loop, including the stretch down from the summit that the board’s text walks back the same way to its point 3. Communes: Solliès-Toucas (start) and Le Revest-les-Eaux. Parc naturel régional de la Sainte-Baume; state forest of Morières-Montrieux. Protected areas: none on the line. Roads: no tertiary or bigger road; 1.01 km of the Siou Blanc forest road (V40, unclassified, 13%) back to the start; the rest is track (6.33 km) and path (0.44 km), 94% under trees. OSM: no mountain_hiking (T2) on the line. The park calls it a mountain route with slippery rocks to avoid in rain, wind or fog. The V40 forest road between Solliès-Toucas and Signes is closed to traffic from 15 June to 20 September, so the start cannot be reached by car then (park advice). Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Route forestière de Siou Blanc – pyramide de Cassini (Grand Cap) – forêt domaniale de Morières-Montrieux (Solliès-Toucas, Le Revest-les-Eaux)",
+      distance: 7.8,
+      elevation: 205,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Siou Blanc forest road up to the summit of the Grand Cap, back down the same track for a stretch and round through the forest of Morières-Montrieux, as the board publishes it (7.8 km, 205 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Siou Blanc forest road (V40) above Solliès-Toucas, under the high-voltage line after a small hairpin and a short climb, at the entrance of the Tourris track, the board’s start.",
+        "sequence": "Walk 150 m along the track under the high-voltage line. Leave the main track and take a narrower track on the right. Follow it up to the summit, a wide limestone pavement with the Cassini pyramid, a huge cairn, and a view to the Îles d’Or. Start back down the same way you came up as far as point 3. There take a small path on the left into the forest. Cross the forest road and carry straight on along the track opposite. Stay on the main track for about 2.5 km. Leave the track that turns back in a hairpin on the left and keep straight on. Come out on the forest road and turn right. Stay on the road and climb back up to the start.",
+        "switches": "Track under the high-voltage line for 150 m; right on the narrower track up to the Cassini pyramid on the summit; back down the same way to point 3; left on the small path into the forest; across the forest road and straight on along the track for about 2.5 km; straight on past the hairpin track on the left; right on the forest road back up to the start.",
+        "sources": [
+          {
+            "label": "Parc naturel régional de la Sainte-Baume, SOLLIES-TOUCAS - Le circuit du Grand Cap (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/133979",
+            "authority": "Parc naturel régional de la Sainte-Baume",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Cassini pyramid cairn on the limestone pavement of the Grand Cap, with the view south to the Îles d’Or): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.8 km from Under the high-voltage line on the Siou Blanc forest road (Solliès-Toucas), as the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 9 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start under the high-voltage line on the Siou Blanc forest road, follow the track for 150 m, then the narrower track on the right up to the Cassini pyramid, back down to point 3, left into the forest and along the main track, then right up the forest road back to the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.8 km loop, 205 m of climb, 4:00 h, Moyen, between 586 m and 779 m (Parc naturel régional de la Sainte-Baume, Geotrek record 133979 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional de la Sainte-Baume, “SOLLIES-TOUCAS - Le circuit du Grand Cap” (Chemins des Parcs, Geotrek record 133979)",
+          "Parc naturel régional de la Sainte-Baume, Geotrek record 133979 on Chemins des Parcs, advice: mountain route with slippery rocks to avoid in rain, wind or fog; the V40 forest road is closed to traffic from 15 June to 20 September; summer access rules for the forest massifs; no dog sentence",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The park calls this a mountain route: the summit has slippery rocks, so avoid it in rain, wind or fog and help your dog over the limestone pavement","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and a short woodland path",
+      shadeDescription: "Shaded almost all the way: nearly the whole line is under the oaks of the state forest; the limestone summit is open.",
+      terrainDescription: "A walk in the state forest of Morières-Montrieux, in the heart of the Siou Blanc plateau. Tracks climb through Mediterranean oak woodland to a vast limestone pavement on the summit, crowned by the Cassini pyramid, with a view all round from the Alps to the sea and the Îles d’Or. The way back follows a woodland path and long forest tracks through karst country.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The summit is a wide limestone pavement with cracks and sharp edges: walk your dog slowly across it and keep to the track. The last kilometre is on the Siou Blanc forest road, open to cars outside summer, so keep your dog close there.",
+      tips: "Start under the high-voltage line on the Siou Blanc forest road (V40), reached from Solliès-Toucas by the Route des Andoulins: 7.8 km with 205 m of climb, 4 h as the park lists. The V40 is closed to traffic from 15 June to 20 September, so the start cannot be reached by car then; spring and autumn are the times to go.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SOLLIES-TOUCAS - Le circuit du Grand Cap", url: "https://www.cheminsdesparcs.fr/trek/133979" },
+        { label: "Parc naturel régional de la Sainte-Baume: SOLLIES-TOUCAS - Le circuit du Grand Cap (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/133979" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.45,"note":"The board’s own line goes about 670 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.214321, lng: 5.950779, label: "Under the high-voltage line on the Siou Blanc forest road (Solliès-Toucas), the published start" },
+      desc: "A loop from the Siou Blanc forest road through the oak forest of Morières-Montrieux to the Cassini pyramid on the Grand Cap, with views to the Alps and the Îles d’Or: 7.8 km, 4 h as the Parc naturel régional de la Sainte-Baume lists."
+    },
+    'provence-mourre-negre-auribeau': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “AURIBEAU - Le Mourre Nègre, côté nord”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 9.08 km, 646 m and 3 h 30 cover the whole loop, with the short side trip up to the Tour Saint-Pierre and the chapel. The board’s “variante GRP®” is the name of a waymarked GRP branch on the summit grassland, not an alternative of the walk. Communes: Auribeau (start), Castellet-en-Luberon and Cabrières-d’Aigues. Parc naturel régional du Luberon; the route is on the Vaucluse walking plan (PDIPR 84). Protected areas: 0.99 km of the line is in the protection perimeter of the Réserve naturelle géologique du Luberon, where only extracting fossils and minerals is banned; no rule on dogs. Roads: no tertiary or bigger road; quiet lanes 190 m (2%); the rest is path (6.50 km) and track (2.23 km), 73% under trees. OSM: mountain_hiking (T2) 3.97 km of 8.92 km: caution line. The park warns of mountain bikers coming down between the car park and its point 2, of fragile grassland on the ridge, and of a path badly gullied by storms above point 7. ZONE PASTORALE with protection dogs (early June to mid-July on the ridge, all year near the village): patou line. The summit stretch from the Mourre Nègre down to the DFCI track is not waymarked. Dog rule: the park’s advice, “bien le tenir en laisse”.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Auribeau – Marauvière – Basse de Cabrières – Mourre Nègre – Jas de Brémond – Vallon de Roumi – Tour Saint-Pierre (Auribeau, Castellet-en-Luberon, Cabrières-d’Aigues)",
+      distance: 9.1,
+      elevation: 646,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Auribeau along the north side of the Grand Luberon, up to the ridge and the Mourre Nègre and down the Vallon de Roumi, with a short side trip to the Tour Saint-Pierre, as the board publishes it (9.1 km, 646 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lucien Peysson car park at the foot of the hills on the south side of Auribeau (turn right after the cemetery), the board’s start.",
+        "sequence": "Go down to the car park entrance, and at the junction “Aire Lucien Peysson” climb the surfaced lane on the right (PR). Pass a house and keep climbing on a stony track. Don’t miss the first path junction (point 685): turn left (PR) onto the balcony path, over two shoulders with ups and downs; watch for mountain bikers coming down on this stretch. Across the slope, at the foot of a short steep descent, cross the third small valley and keep left along the path across the slope (PR); don’t climb right up the narrow stony path of the Vallon des Trois Èves. At the junction “Marauvière” fork right, round two hairpins and keep climbing (PR). Reach a faint col, keep straight on along the hillside, leave the forest and come out on the ridge track. Turn left and go down 200 m. At the “Basse de Cabrières” climb the hump on the right (the PR and GRP waymarks are hard to see on the summit grass). Go over the top of the hump to the DFCI track and follow it straight on to the foot of the summit dome. At the water tank climb the stony path straight ahead up the north side to the Mourre Nègre (1125 m). Walk round the summit for the view, with the antennas on your right. Pass under the power line and head north-west on the unwaymarked path across the summit grass, then down through the trees to the DFCI track below. At the track don’t drop straight on into the Vallon de Font Jean-de-Martin (steep and stony): go left and straight away right on the path running beside the track (PR). Climb gently past the small Jas de Brémond hut, and 30 m below it, at the junction “Jas de Brémond”, fork right onto the north side (PR). Start down along the shoulder, then drop left into the Vallon de Roumi (PR). Cross the forest track three times (PR), following the path carefully where it is badly gullied (cairns). Come out on the track a fourth time and take the path straight opposite (PR). Come out on the track once more and go a few metres left (PR). At the path junction (cairn), between the track going left and the PR going down right, climb the small path straight ahead through the broom (local PR, green waymarks). Cross a paved stretch to the foot of the Tour Saint-Pierre, and climb a few steps on the right to the top of the old castle site. Go back down the steps and right to the nearby chapel of Saint-Pierre. Then turn round and come back the same way to the foot of the hill (point 7). Back on the track (cairn), turn left down the woodland path (PR). Cross a stretch badly gullied by storms, round three bends and finish on a long stone-paved path. At the tarmac turn right back to the car park.",
+        "switches": "Right up the lane at “Aire Lucien Peysson” (PR); left at the first path junction (point 685) on the balcony path; left across the slope after the third small valley, not up the Vallon des Trois Èves; right at “Marauvière” up to the ridge track; left 200 m down to the “Basse de Cabrières”; right over the hump to the DFCI track; up the stony path at the water tank to the Mourre Nègre (1125 m); round the summit, under the power line, north-west down the unwaymarked path to the DFCI track; left and right on the path beside the track (PR), not into Font Jean-de-Martin; right at “Jas de Brémond” down into the Vallon de Roumi, across the forest track four times; a few metres left on the track; straight up the green-waymarked path to the Tour Saint-Pierre and the chapel, and back; left down the woodland path (PR) and the stone-paved path; right at the tarmac to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, AURIBEAU - Le Mourre Nègre, côté nord (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/50725",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the balcony path on the north side of the Grand Luberon with the view to the Alps, or the summit grass of the Mourre Nègre): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.1 km from The Lucien Peysson car park, south of the village (Auribeau), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 36 OSM ways along the published line, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lucien Peysson car park, follow the PR waymarks up the lane and along the balcony path to “Marauvière”, then up to the ridge, over the hump to the Mourre Nègre, down the unwaymarked summit path and back on the PR past “Jas de Brémond” and down the Vallon de Roumi to Auribeau, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.1 km loop, 646 m of climb, 3:30 h, Difficile, between 585 m and 1122 m (Parc naturel régional du Luberon, Geotrek record 50725 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “AURIBEAU - Le Mourre Nègre, côté nord” (Chemins des Parcs, Geotrek record 50725)",
+          "Parc naturel régional du Luberon, Geotrek record 50725 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","About 4.0 km is a mountain path (T2), with a long climb of 646 m; the park warns that the path above its point 7 is badly gullied by storms and hard on the ankles. Wear walking shoes and give your dog rests and water","Between the car park and the park’s point 2 mountain bikers on the Grande Traversée de Vaucluse come down the same path: keep your dog close and step aside for them"],
+      terrainType: "Mountain paths and forest tracks",
+      shadeDescription: "Mostly shaded: nearly three quarters of the line is in the woods of the north side; the ridge and the summit are open grassland.",
+      terrainDescription: "A classic climb of the Luberon’s highest summit. A balcony path on the steep north side of the Grand Luberon gives views to the Alps, then the route reaches the ridge, with the Pays d’Aigues, the Durance and the Sainte-Victoire to the south. From the Mourre Nègre the view takes in the Alpilles, the Petit Luberon and Mont Ventoux, and the way down follows the gullied Vallon de Roumi past the Tour Saint-Pierre.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep to the paths on the fragile summit grassland, as the park asks, and don’t let your dog dig in the stretch inside the Luberon geological reserve perimeter; leave fossils where they lie.",
+      tips: "Start at the Lucien Peysson car park in Auribeau, 9 km south-east of Apt by the D48: 9.1 km with 646 m of climb, 3 h 30 as the park lists. The flocks are on the ridge from early June to mid-July; spring and autumn are good times to go.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: AURIBEAU - Le Mourre Nègre, côté nord", url: "https://www.cheminsdesparcs.fr/trek/50725" },
+        { label: "Parc naturel régional du Luberon: AURIBEAU - Le Mourre Nègre, côté nord (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/50725" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.48,"note":"The board’s own line goes about 90 m out towards Mourre Nègre and back here."},{"km":8.17,"note":"The board’s own line goes about 97 m out towards Chapelle Saint-Pierre and back here."}],
+      startPoint: { lat: 43.832963, lng: 5.458034, label: "The Lucien Peysson car park, south of the village (Auribeau), the published start" },
+      desc: "A loop from Auribeau along the steep north side of the Grand Luberon to the ridge and the Mourre Nègre, the range’s highest summit, and down the Vallon de Roumi past the Tour Saint-Pierre: 9.1 km, 3 h 30 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-grande-pinede-saint-etienne-du-gres': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 13.65 km, 450 m and 4 h cover the whole walk, a lollipop whose first kilometre on the GR6 DFCI track is also the way back, as the board’s text says, with the short there-and-back up the promontory above the chapel. Communes: Saint-Étienne-du-Grès (start) and Fontvieille. Parc naturel régional des Alpilles. Protected areas: none on the line. Roads: none on the line; track 12.49 km and path 0.98 km, 74% under pines; the park flags traffic where the last stretch runs near the road. The high point is only 228 m, but the walk is in the wooded hills of the Alpilles, not on the plain. OSM: no mountain_hiking (T2) on the line. The park warns of slippery rock on the promontory above Notre-Dame du Château and of a private cattle grid towards the vineyards. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mas de Pommet – gaudre d’Almeran – Notre-Dame du Château – oratoire – gaudre des Traversières (Saint-Étienne-du-Grès, Fontvieille)",
+      distance: 13.7,
+      elevation: 450,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Mas de Pommet: up through the pine forest on ridge paths, down valley tracks to the gaudre d’Almeran, up to the chapel of Notre-Dame du Château and back past an olive grove, the first kilometre walked both ways, as the board publishes it (13.7 km, 450 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Mas de Pommet car park, on the right before the entrance to the farm, 2 km west of Saint-Étienne-du-Grès by the D32 and D32A, the board’s start.",
+        "sequence": "From the car park follow the GR6 towards Les Baux-de-Provence (the DFCI track to the left of the “Mas de Pommet” sign). Pass a fork, and 200 m on take a path waymarked in yellow (PR). Keep to the PR waymarks, climbing gently. Keep straight on, pass a path on the right, and at a junction a few hundred metres further on go right. At a tarmac platform with a fire-water tank take the hairpin on the left and keep climbing through the pines. At the next junction keep right. Further on leave the path on the left and stay on the main yellow PR path; 100 m on take the right-hand path. At a junction take the path on the left and stay on the main PR path (yellow) for another 1.5 km. At the junction with the GR6 take the path going gently down on the left. Carry on down the main path for 1.5 km, leaving two paths on the right and one on the left. At a junction on a wide bend rejoin the GR6 and follow it right, uphill. Go left at the next fork, then right at the one after. Start down towards the gaudre d’Almeran, ignoring every path on the right for 800 m (don’t take the cattle grid towards the vineyards on the right: private property). At the junction follow the right-hand way to the DFCI barrier. Take the track climbing on the left, past the cave dwelling on the left, to the chapel of Notre-Dame du Château. Climb to the viewpoint at the top of the promontory (slippery rock), then go down the track below the chapel and, after the first bend, take a narrow path down on the left. Pass an oratory and keep going down to a junction facing an olive grove. Take the left-hand path along the olive trees, climbing gently. Turn left to keep climbing, then take the right-most path. Carry straight on to a track junction by a water tank. Keep right to start down. Leave the track on the right and keep going down, then keep straight on along the path at two junctions. Go through the DFCI barrier onto a wide track and turn right along it back to the car park, 1 km away.",
+        "switches": "GR6 DFCI track from the car park; left onto the yellow PR path after 200 m; right at the junction; left hairpin at the fire-water tank; right, then right again on the main PR path; left at the junction, 1.5 km on the PR; left down at the GR6 junction for 1.5 km; right uphill on the GR6 at the wide bend; left, then right; down towards the gaudre d’Almeran for 800 m, past the private cattle grid; right to the DFCI barrier; left up the track past the cave dwelling to Notre-Dame du Château and the promontory; left down the narrow path past the oratory to the olive grove; left along the olives, left again, then the right-most path to the water tank; right and down, straight on at two junctions; through the DFCI barrier, right along the track to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/96741",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the promontory above Notre-Dame du Château over the pine forest of the Alpilles, or a ridge path under the pines): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.7 km from The Mas de Pommet car park, 2 km west of Saint-Étienne-du-Grès (Saint-Étienne-du-Grès), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 34 OSM ways along the published line, 13.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Mas de Pommet car park, follow the GR6 for 200 m, then the yellow PR waymarks up through the pine forest, back to the GR6 down towards the gaudre d’Almeran and up to Notre-Dame du Château, then down past the oratory and the olive grove and along the DFCI tracks back to the car park, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 13.7 km loop, 450 m of climb, 4:00 h, Moyen, between 42 m and 228 m (Parc naturel régional des Alpilles, Geotrek record 96741 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles” (Chemins des Parcs, Geotrek record 96741)",
+          "Parc naturel régional des Alpilles, Geotrek record 96741 on Chemins des Parcs, advice: don’t take the cattle grid towards the vineyards (private property); slippery rock on the promontory; traffic near the road on the last stretch; summer access rules for the forest massifs; no dog sentence",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","The promontory above Notre-Dame du Château has slippery rock, as the park warns: help your dog up and down, or let it wait below with someone","On the last stretch near the road the park warns of traffic: keep to the verge with your dog on a short lead","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and pine-wood paths",
+      shadeDescription: "Mostly shaded: about three quarters of the line is under Aleppo pines; the chapel, the promontory and the olive grove are open.",
+      terrainDescription: "A long walk through the great pine forest of the Alpilles, alternating ridge paths with views over the range and tracks in the hollows of the valleys. It reaches the chapel of Notre-Dame du Château on its promontory, with a view to Tarascon, Avignon, the Montagnette and Mont Ventoux, and comes back past an oratory and an olive grove.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog off the vineyards and the private land round the gaudre d’Almeran: don’t take the cattle grid on the right, as the park asks. Most of the walk is on wide DFCI tracks that forest-fire vehicles use, so keep your dog close when you hear an engine.",
+      tips: "Start at the Mas de Pommet car park, 2 km west of Saint-Étienne-du-Grès: 13.7 km with 450 m of climb, 4 h as the park lists. Autumn, winter and spring are the best times; from 1 June to 30 September check the fire map the evening before.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles", url: "https://www.cheminsdesparcs.fr/trek/96741" },
+        { label: "Parc naturel régional des Alpilles: SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/96741" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":10.12,"note":"The board’s own line goes about 269 m out towards Chapelle Notre-Dame du Château and back here."}],
+      startPoint: { lat: 43.768825, lng: 4.73231, label: "The Mas de Pommet car park, 2 km west of Saint-Étienne-du-Grès (Saint-Étienne-du-Grès), the published start" },
+      desc: "A loop from the Mas de Pommet through the great pine forest of the Alpilles, on ridge paths and valley tracks, to the chapel of Notre-Dame du Château and back past an olive grove: 13.7 km, 4 h as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-casteldiaou-les-arcs': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Casteldiaou”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); orange waymarks. A lollipop: the way out along the Argens from the car park is also the way back, as the board’s text says, and the last stretch up to the summit of Castel Diaou is walked back to the signpost. The published 12.11 km, 436 m and 4 h 30 cover the whole walk. Communes: Les Arcs (start), Le Muy and Vidauban. Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 0.78 km of 12.37 km (6%: the lane from the car park over the Pont de l’Aille and the Chemin du Bac); tracks 11.13 km and paths 0.46 km, 99% under trees. OSM: no mountain_hiking (T2) on the line. The board warns of fords on the Blaquière stream, often dry but hard to cross after a big storm, and of a very steep, eroded stretch of track near the bottom of the descent that the path bypasses. The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rules: the Département’s lead advice (“Tenez votre chien en laisse”); Les Arcs-sur-Argens order 04/2020 (lead on public roads and places across the commune); Le Muy order of 20 February 1990, art. 1 (all dogs on a lead).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking de la Tournavelle – Pont de l’Aille – Les Bauquières – Castel Diaou – Vallon de la Blaquière (Les Arcs, Le Muy, Vidauban)",
+      distance: 12.1,
+      elevation: 436,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Tournavelle car park along the Argens, up forest tracks to the summit of Castel Diaou and down along the Blaquière stream, back the same way along the river, as the board publishes it (12.1 km, 436 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Tournavelle car park between the Tournavelle bridge and the bridge over the Aille, about 3 km along the Chemin du Bac south of Les Arcs, the board’s start.",
+        "sequence": "Follow the orange waymarks. From the car park walk along the tarmac road and cross the bridge over the Aille (the “Pont Eiffel”). Pass near the Fontaine de Catin, with its stone tables and benches, to La Renardière; the tarmac gradually turns to earth for about 500 m. At the fork take the left-hand track, “Les Bauquières”, and follow the earth path along the Argens for 1 km. After a small bridge turn left and pass the old forest house 150 m on. Climb to the right after the house and stay on the Bauquières track as it winds uphill, leaving the Cabredor track on the left. Pass a big green water tank and keep climbing to a small col about 1 km on, with another tank. Take the track on the right. After 850 m leave a path forking right. 800 m further on, at the barrier, turn right at the junction towards the summit of Castel Diaou (1 km). From the summit come back the same way to the signpost. There turn left onto the path that zigzags down to the Vallon de la Blaquière, 1.5 km below, ignoring two tracks on the right. Almost at the bottom, don’t miss the path that runs on either side of the track through the bushes, to bypass a very steep stretch of the track, then carry on along the track to the bottom. At the bottom turn right along the track above the Blaquière stream, crossing several fords, and carry on north along the stream. At a fork, with the old communal sheepfold on the left, keep following the stream and cross a concrete ford. Rejoin the way you came out and follow it back to the Tournavelle car park.",
+        "switches": "Orange waymarks; tarmac road over the Aille bridge, past the Fontaine de Catin to La Renardière; left on the Bauquières track along the Argens for 1 km; left after the small bridge past the old forest house; right up the Bauquières track, Cabredor track on the left; past the green water tank to the small col; right on the track; past the path on the right after 850 m; right at the barrier, 1 km to the summit of Castel Diaou and back to the signpost; left down the zigzag path to the Vallon de la Blaquière; the bypass path beside the steep stretch; right along the Blaquière, over the fords; on past the old sheepfold and over the concrete ford; back the way you came to the car park.",
+        "sources": [
+          {
+            "label": "Département du Var, Casteldiaou (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/13488",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the 360° view from the summit of Castel Diaou towards the Rocher de Roquebrune and the Estérel, or the track along the Blaquière stream): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.1 km from The Tournavelle car park between the Argens and Aille bridges (Les Arcs), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 29 OSM ways along the published line, 12.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Tournavelle car park, follow the orange waymarks over the Aille bridge and along the Bauquières track by the Argens, then up the track to the summit of Castel Diaou, down the zigzag path to the Vallon de la Blaquière and along the stream back to the river, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.1 km loop, 436 m of climb, 4:30 h, Difficile, between 28 m and 349 m (Département du Var, Geotrek record 13488 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Casteldiaou” (Sport Nature Var, Geotrek record 13488)",
+          "Département du Var (Sport Nature Var), Geotrek record 13488, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "Les Arcs-sur-Argens, municipal order 04/2020: dogs on a lead on public roads and in public places across the commune",
+          "Le Muy, municipal order of 20 February 1990, art. 1: « tous les chiens devront être … tenus en laisse »",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Along the Blaquière you cross several fords, often dry but hard to cross after a big storm: if in doubt, don’t cross","Near the bottom of the descent to the Vallon de la Blaquière the track is very steep and eroded: take the path that bypasses it through the bushes, as the board says","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Shaded almost all the way: the trees along the Argens and the forest of the hills cover nearly the whole walk; the summit is open.",
+      terrainDescription: "A longer walk in the forest south of Les Arcs-sur-Argens. Earth tracks follow the Argens, then wind up through Mediterranean woodland to the summit of Castel Diaou, with a view all round to the Rocher de Roquebrune, the Estérel, the Canjuers plateau and the first summits of the Alps. A zigzag path drops to the Vallon de la Blaquière, and a track follows its stream back to the river.",
+      waterDescription: "The board mentions the Fontaine de Catin near the start and end of the walk, but does not say whether the water is drinkable, and lists water in the gear. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”), and the communes of Les Arcs-sur-Argens and Le Muy, which the walk crosses, require dogs on a lead by municipal order. Keep your dog out of the Blaquière fords after rain, when the water runs fast.",
+      tips: "Start at the Tournavelle car park: from the RDN7 south of Les Arcs-sur-Argens take the Chemin du Bac for about 3 km to the car park between the two bridges. 12.1 km with 436 m of climb, 4 h 30 as the Département lists. A shady walk for warm spring and autumn days; on a clear day the summit view reaches the Alps.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Casteldiaou", url: "https://sportnature.var.fr/trek/13488" },
+        { label: "Sport Nature Var (Département du Var): Casteldiaou", url: "https://sportnature.var.fr/trek/13488" },
+        { label: "Les Arcs-sur-Argens: dog rules (order 04/2020)", url: "https://www.mairie-les-arcs-sur-argens.fr/le-quotidien/reglementation/les-chiens_en-agglomeration/" },
+        { label: "Le Muy: standing municipal orders (order of 20 February 1990)", url: "https://www.ville-lemuy.fr/16217-arretes-permanents.htm" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.06,"note":"The board’s own line goes about 192 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.434243, lng: 6.510478, label: "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start" },
+      desc: "A loop from the Tournavelle car park at Les Arcs along the Argens and up shady forest tracks to the summit of Castel Diaou, with a view from the Estérel to the Alps, and back along the Blaquière stream: 12.1 km, 4 h 30 as the Département du Var lists."
+    },
+    'provence-notre-dame-du-chateau': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the track between the car park and the level area at point 1 walked both ways, plus the short climb from the chapel to the top of the promontory and back; the published 3.76 km, 185 m and 1 h 30 cover the whole walk. Commune: Saint-Étienne-du-Grès (Bouches-du-Rhône). Parc naturel régional des Alpilles. Protected areas: none on the line. Roads: 20 m of the Avenue Notre-Dame-du-Château (tertiary, the D32) from the roadside car park to the track; no quiet lanes; the rest is track (1.69 km) and path (2.01 km). A low walk (28 to 129 m) but in the wooded massif, on forest tracks and a hill path to a promontory, not farmland. OSM: no mountain_hiking (T2) on the line. The park’s advice warns of slippery rocks on top of the promontory (point 4), especially when wet, and loose stones on the forest track on the way down. No pastoral zone in the board text. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking de Notre-Dame-du-Château – Oratoire de Roqueverde – Chapelle Notre-Dame du Château (Saint-Étienne-du-Grès)",
+      distance: 3.8,
+      elevation: 185,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the car park round the promontory of Notre-Dame du Château and up to the chapel and the viewpoint, back down the forest track and the first stretch of track, as the board publishes it (3.8 km, 185 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the roadside car park of Notre-Dame-du-Château, opposite the entrance to the Domaine Dalmeran, 2 km east of Saint-Étienne-du-Grès, the board’s start.",
+        "sequence": "From the car park walk up the road towards the village and, straight after a small bridge over the gaudre d’Almeran, turn left on a track into the hills along an olive grove. Climb to a wide level area (point 1). Go through the DFCI barrier opposite, deeper into the forest, and follow the track as it winds round the promontory of Notre-Dame du Château. At the junction (point 2) take the track on the right, back towards the chapel, then right again at the next junction. At the bottom of the little valley (point 3), follow the olive grove, then take a small path on the right that climbs quickly through the scrub. Pass the oratory of Roqueverde and reach the foot of the chapel. Keep climbing to a fine viewpoint over the pine woods on top of the promontory (point 4), taking care on the slippery rocks. Come back to the chapel and follow the forest track down to the level area at point 1 (point 5). Take the track on the left back to the car park.",
+        "switches": "Up the road and left after the bridge over the gaudre d’Almeran, on the track along the olive grove; up to the level area (point 1) and through the DFCI barrier; track round the promontory; right at point 2 back towards the chapel, then right again; along the olive grove, then right up the small path past the oratory of Roqueverde to the chapel; up to the viewpoint on top and back to the chapel; forest track down to point 1; left back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132074",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the twelfth-century chapel of Notre-Dame du Château on its rocky promontory, or the view from the top over the pine woods and the plain): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.8 km from The Parking de Notre-Dame-du-Château, opposite the entrance to the Domaine Dalmeran (Saint-Étienne-du-Grès), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 20 OSM ways along the published line, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Notre-Dame-du-Château car park, go up the road and left on the track along the olive grove, through the DFCI barrier and round the promontory, then up the small path past the oratory of Roqueverde to the chapel, and back down the forest track to the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.8 km loop, 185 m of climb, 1:30 h, Facile, between 28 m and 129 m (Parc naturel régional des Alpilles, Geotrek record 132074 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château” (Chemins des Parcs, Geotrek record 132074)",
+          "Parc naturel régional des Alpilles, Geotrek record 132074 on Chemins des Parcs, advice: take care on the rocks on top of the promontory, especially in wet weather; watch for rolling stones on the forest track on the way down; fire risk and the summer access rules for the forest massifs",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","On top of the promontory above the chapel the rocks are slippery, especially when wet, the park warns: take it slowly and keep your dog close","On the way down the forest track, watch for loose stones rolling underfoot, as the park warns","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and a small hill path",
+      shadeDescription: "Little shade (about a tenth of the walk): scrub and open tracks, with some pines.",
+      terrainDescription: "A short walk into a corner of the massif lived in for thousands of years, starting from the old Via Domitia. Forest tracks wind round a quiet little valley with olive groves, then a small path climbs through the scrub past the oratory of Roqueverde to the twelfth-century chapel of Notre-Dame du Château, on a promontory with caves, traces of fortifications and an ancient quarry. From the top you see the plain between the Alpilles and the Montagnette.",
+      waterDescription: "The park mentions a spring that runs under the chapel, but gives no water point on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts with a few metres along the road from the car park: keep your dog close there. Keep it on the path through the olive groves, and on a short lead on the slippery rocks at the top.",
+      tips: "Start at the roadside car park opposite the Domaine Dalmeran, 2 km east of Saint-Étienne-du-Grès along the Avenue de Notre-Dame du Château: 3.8 km with 185 m of climb, 1 h 30 as the park lists. Best from autumn to spring; in summer check the massif access rules the evening before.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château", url: "https://www.cheminsdesparcs.fr/trek/132074" },
+        { label: "Parc naturel régional des Alpilles: SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132074" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.72,"note":"The board’s own line goes about 268 m out towards Chapelle Notre-Dame du Château and back here."}],
+      startPoint: { lat: 43.780777, lng: 4.746401, label: "The Parking de Notre-Dame-du-Château, opposite the entrance to the Domaine Dalmeran (Saint-Étienne-du-Grès), the published start" },
+      desc: "A short loop from the foot of the Alpilles near Saint-Étienne-du-Grès round the wooded promontory of Notre-Dame du Château and up past an oratory to the twelfth-century chapel and a viewpoint over the plain: 3.8 km, 1 h 30 as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-sentier-des-aiguiers': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers”, drawn on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the track from the car park to the first junctions walked both ways, with short there-and-back side trips the board’s own line draws (the Cluyer viewpoint from point 3, the Aiguier Barralier, the Aiguiers de Travignon and the Aiguiers Grognards); the published 14.7 km, 569 m and 4 h 30 cover the whole walk. The board’s teaser calls the walk a slightly shorter combination than the classic “Sentier des Aiguiers”, and its text calls the path above the Aiguiers Bessons a “variante du Sentier des Aiguiers”: that is the name of the waymarked branch (green dot n°5) the walk follows, not an alternative of this walk; the walk combines the ARPS discovery routes n°5 and n°14 and the page gives one route and one set of figures. Commune: Saint-Saturnin-lès-Apt. Parc naturel régional du Luberon. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon (the whole line): only fossil and mineral collecting is banned, no dog rule. Roads: 40 m of the Route de Sarraud (secondary, by the D230) at the car park; no quiet lanes; tracks 9.76 km and paths 4.48 km. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE in the park’s advice between points 2 and 8 (livestock protection dogs). The park warns of rough limestone pavement (lapiaz) round the Cluyer, mountain bikers on the paths, and the private ruins of Travignon (risk of collapse, keep out). Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Parking des Longuets – Aiguiers Bessons – Le Cluyer – Aiguier Barralier – Travignon – Aiguiers Grognards (Saint-Saturnin-lès-Apt)",
+      distance: 14.7,
+      elevation: 569,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Parking des Longuets up to the Cluyer, round by La Liguière and Travignon and back past the Aiguiers Grognards, with short there-and-back side trips to a viewpoint and three groups of aiguiers, as the board publishes it (14.7 km, 569 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking des Longuets beside the D230 (the road to Sault), 6 km north of Saint-Saturnin-lès-Apt, the board’s start.",
+        "sequence": "With your back to the car park, go down the surfaced track opposite. After the bend, climb gently to the right and carry on along the track (local PR, green dot n°14). At the first junction fork left and climb the track (yellow PR and green dots n°5 and n°14). At the corner of a fence (marker post, point 1), leave the return path on your right and climb straight on up the Piste des Romanes, surfaced in places; ignore several tracks to houses on the right and left. Carry on up the main track, past a level stretch, to the Aiguiers Bessons (point 2). Leave the track and climb the path on the right (a branch of the Sentier des Aiguiers, green dot n°5); this path is also a well-known mountain-bike descent. At the first junction keep left (green dot n°5). At the track go up to the right, round a bend and keep climbing. At a small wooden marker post (point 3), leave the track and climb the path on the left (green dot n°5). A little higher, leave a trail going right and keep straight on towards the rocky shoulder. Reach a viewpoint and climb the ridge eastwards, where the green dots on the ground are less obvious. Reach a small covered aiguier, carry on to the right past the orientation table and come out on the track at the dome of the Cluyer (point 4). Turn right there and, 80 m further, slip right between the box and amelanchier bushes, following the green dots on the ground. Come out on the south face and go down 30 m to the viewpoint. Then go back the same way to the wooden marker post at point 3. This time go straight on and then right (green dot n°5), over to the north side, and down the path through the woods, stony in places. Carry on under the pines to the Piste de La Liguière (point 5). Turn left along the DFCI track for about 250 m to see the Aiguier Barralier, hidden in the woods above the track, then come back to point 5 and keep straight on for 150 m (green dots n°5 and n°14). At the Y junction, don’t take the Chemin de La Cassette on the left signed “Sentier des Aiguiers” (green dot n°14): go right on the Piste des Lays (green dot n°5). Round a bend, pass a fine borie (dry-stone hut) and come down to the Piste de Travignon (green dot n°5). Turn right and go down it for 450 m (GR). At the “Croix de Bonnefoy” junction (point 6), climb left on the old Chemin de Travignon (GR and green dot n°5). Over the shoulder and after a short descent, reach a junction: leave the GR, turn left and reach the top of the ruined hamlet of Travignon (marker post, point 7). Climb the stony path on the left, crossing the parallel track once, to the Aiguiers de Travignon above. Turn round there and come back down to point 7 by the path (green dot n°14). Facing the marker post again, turn left this time and pass through the ruined hamlet of Travignon, keeping out of the ruins (private, risk of collapse). At the “Travignon” junction (point 8), turn right and straight away left down the old mule track (GR and green dots n°5 and n°14). Go down four hairpins; by two big rocks, leave the GR and green dot n°5 going left and take the path down to the right (green dot n°14). Climb slightly and come out on the Piste de Romanet; go down it to the left for 1 km (yellow PR and green dot n°14). At point 9 (754 m) leave the track and climb the path on the right (green dot n°14). 200 m higher (marker post), fork left and climb the path. Carry on level, then slightly down, then gradually up to a track serving the Caulet farm (green dot n°14). Go down the track to the left, climb slightly, then turn left (marker post) and go down the path southwards (green dot n°14). Out of a bend (marker post, point 10), go straight down another 50 m, then slip left between the oaks to the hidden Aiguiers Grognards (green dot n°14). Come back to the marker post and this time turn left (green dot n°14). Come out at the corner of a fence, turn left along it and come out on the Piste des Romanes. Go down to the left and, 200 m lower, carry on along the track to the right, back to the car park the way you came.",
+        "switches": "Down the surfaced track, then right along the track (green dot n°14); left up the track at the first junction (yellow PR, green dots n°5 and n°14); straight on up the Piste des Romanes at the fence corner (point 1) to the Aiguiers Bessons (point 2); right up the path (green dot n°5), left at the first junction, right up the track; left on the path at the wooden post (point 3), up the ridge past the orientation table to the Cluyer (point 4); right, then right between the bushes down to the viewpoint; back to point 3; straight on and right down the north side to the Piste de La Liguière (point 5); left 250 m to the Aiguier Barralier and back; straight on 150 m, right on the Piste des Lays past the borie; right 450 m down the Piste de Travignon (GR); left up the Chemin de Travignon at the Croix de Bonnefoy (point 6); left off the GR to the Travignon post (point 7); left up to the Aiguiers de Travignon and back; left through the ruined hamlet; right and left down the mule track at “Travignon” (point 8); right off the GR at the two big rocks (green dot n°14); left 1 km down the Piste de Romanet; right up the path at point 9, left at the post, on to the Caulet farm track; left, then left down the path south; left between the oaks to the Aiguiers Grognards (point 10) and back; left to the fence and the Piste des Romanes; down left, then right back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132933",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (one of the aiguiers, the rainwater cisterns cut into the limestone, beside the path, or the view south from the Cluyer viewpoint over the Apt valley): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.7 km from The Parking des Longuets on the D230, 6 km north of Saint-Saturnin-lès-Apt, as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 49 OSM ways along the published line, 14.3 km, with 98% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking des Longuets, follow the green dots n°14 and n°5 with the yellow PR up the Piste des Romanes, then green dot n°5 up past the Cluyer and down to Travignon along the GR, and back to the start on green dot n°14 past the Aiguiers Grognards, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.7 km loop, 569 m of climb, 4:30 h, Moyen, between 728 m and 1,052 m (Parc naturel régional du Luberon, Geotrek record 132933 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers” (Chemins des Parcs, Geotrek record 132933)",
+          "Parc naturel régional du Luberon, Geotrek record 132933 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Round the Cluyer the path crosses rough limestone pavement (lapiaz), the park warns: watch your ankles and your dog’s paws, and follow the green dots on the ground where the path is faint","The path above the Aiguiers Bessons is a well-known mountain-bike descent, and bikers use many paths here, the park warns: keep your dog close and step aside when they come"],
+      terrainType: "Forest tracks and stony paths",
+      shadeDescription: "Mostly shaded (about 60%): oak and pine woods, with open rocky ground round the Cluyer.",
+      terrainDescription: "A long walk in the quiet combes of the Monts de Vaucluse, the country of dry-stone walls, bories and aiguiers: cisterns cut into the limestone to catch rainwater, once essential to life here. Tracks and paths climb through oak and pine woods to the rocky dome of the Cluyer with its orientation table and a viewpoint on the south face, then go down past the ruined hamlet of Travignon on an old mule track.",
+      waterDescription: "The aiguiers are old rainwater cisterns, not water points, and some are private. No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep your dog out of the ruins of Travignon and the truffle grounds, as the park asks, and on the path past the private aiguiers and bories; the walk is in the protection perimeter of the Luberon geological reserve, so don’t let it dig, and leave fossils where they lie.",
+      tips: "Start at the Parking des Longuets on the D230 (the road to Sault), 6 km north of Saint-Saturnin-lès-Apt and 14 km from Apt: 14.7 km with 569 m of climb, 4 h 30 as the park lists. Best in spring and autumn; leave time for the side trips to the aiguiers.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers", url: "https://www.cheminsdesparcs.fr/trek/132933" },
+        { label: "Parc naturel régional du Luberon: SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132933" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.93,"note":"The board’s own line goes about 143 m out towards Le Cluyer and back here."},{"km":5.23,"note":"The board’s own line goes about 265 m out and back here, a short side trip it draws."},{"km":8.48,"note":"The board’s own line goes about 108 m out and back here, a short side trip it draws."},{"km":12.91,"note":"The board’s own line goes about 91 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.968116, lng: 5.394261, label: "The Parking des Longuets on the D230, 6 km north of Saint-Saturnin-lès-Apt, the published start" },
+      desc: "A long loop in the Monts de Vaucluse above Saint-Saturnin-lès-Apt past the aiguiers, old rainwater cisterns cut into the limestone, up to the viewpoints of the Cluyer and round by the ruined hamlet of Travignon: 14.7 km, 4 h 30 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-tour-du-paty': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “LIMANS - Tour du Pâty”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 7.67 km, 305 m and 2 h 30 cover the whole loop, with a 100 m there-and-back on the Tècle track for the view of the dovecotes. Communes: Limans (start), Ongles (Alpes-de-Haute-Provence). Parc naturel régional du Luberon; the route is on the Alpes-de-Haute-Provence walking plan (PDIPR), with the GRP to the Pas de la Brugière and the PR after it. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon (the whole line): only fossil and mineral collecting is banned, no dog rule. Roads: 130 m of tertiary in the village (Rue du Thoron and the Place du 6 Mai); quiet lanes 570 m of 7.55 km (8%: the village streets, the Chemin de la Brugière and the Chemin de Praverge); the rest is footpath (3.30 km), track (2.89 km) and path (0.66 km). The first kilometre goes round the village of Limans (watchtower, wash-house fountain, church), then the walk is in the countryside: mostly a nature walk. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE in the park’s advice from early June to the end of July (livestock protection dogs). Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limans – Les Claux – Pas de la Brugière – Sigriès – Collines du Pâty – Ravin de Pravere (Limans, Ongles)",
+      distance: 7.7,
+      elevation: 305,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Limans round the village, up to the Pas de la Brugière and back along the side of the Pâty hills, with 100 m out and back on the Tècle track for the view of the dovecotes, as the board publishes it (7.7 km, 305 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Rue du Thoron, on the north side of Limans just below the Place du 6 Mai, the board’s start.",
+        "sequence": "Leaving the car park, turn right to the crossroads. At the war memorial on the Place du 6 Mai, turn left and go straight on for 100 m. At the end of the avenue (point 1), turn left into the Rue de Lure and straight away right into the narrow Traverse de la Mairie. On the esplanade, walk over to the watchtower and the cobbled area, then turn round and take the Rue du Lavoir opposite. At the Rue Grande turn right, past the wash-house fountain, back to the corner of the Rue de Lure by the school. Fork left into the Rue de la Rosine. At the Place du Terreau go right, reach the Place de l’Église and carry on right, then left, to the door of the church of Saint-Georges. Turn right (point 2) along the Rue Soleihas. Past the Rue du Mistral, 30 m further, go left on the earth track of Tècle for 100 m, past the avenue of trees, for the view of the dovecotes. Turn round, come back to the corner of the Rue Soleihas and go straight on. At the “Limans” junction (570 m, point 3), fork left and climb the surfaced Chemin de la Brugière (GRP). At the “Les Claux” junction (607 m, point 4), go right (GRP). Keep climbing on the surfaced lane, ignoring the side tracks. After a left-hand bend, reach a fork where the tarmac ends and go left, then left again at the next fork. Climb the last slopes to the Pas de la Brugière (GRP). At the “La Brugière” junction (740 m, point 5), just where the far slope begins, leave the GRP, which goes straight over, and take the path on the right (PR). It rounds the hill of La Brugière; 700 m further, drop down to the left (PR). At the “Sigriès” junction (660 m, point 6), turn right. Go down 80 m, then go right along the side of the Pâty hills. 900 m further, carry on along the path to the left (PR) and go down past a spring to a ruin and the first fields. Come out on a farm track and go straight on (PR, point 7), past a house and down another 130 m. At the junction (point 8), fork right (PR). Cross the ravine of Pravere and climb the path through the woods. Out of the woods, carry on between two fields, join a wider track and keep straight on (PR). Carry on along the surfaced Chemin de Thoron, gently down to the first houses of Limans. At the underground bins at the village entrance, fork left back to the car park.",
+        "switches": "Right to the Place du 6 Mai, left 100 m; left into the Rue de Lure and right up the Traverse de la Mairie to the watchtower; Rue du Lavoir, right on the Rue Grande past the wash-house fountain; left up the Rue de la Rosine to the church of Saint-Georges; right on the Rue Soleihas, 100 m out on the Tècle track for the dovecotes and back; left up the Chemin de la Brugière at “Limans” (GRP); right at “Les Claux”, left and left again where the tarmac ends, up to the Pas de la Brugière; right on the PR at “La Brugière”, round the hill and down left; right at “Sigriès”, then right along the Pâty hills; left down past a spring and a ruin to the fields; straight on along the farm track; right at the junction across the ravine of Pravere; straight on between the fields and down the Chemin de Thoron; left at the bins back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, LIMANS - Tour du Pâty (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/134147",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Pas de la Brugière between the Laye and Largue valleys, or the white sandy clays beside the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from The car park on the Rue du Thoron, on the north side of Limans (Limans), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 36 OSM ways along the published line, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Rue du Thoron, go round the village of Limans, then up the Chemin de la Brugière on the GRP to the Pas de la Brugière, and back on the yellow PR along the Pâty hills and down the Chemin de Thoron to the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.7 km loop, 305 m of climb, 2:30 h, Facile, between 550 m and 761 m (Parc naturel régional du Luberon, Geotrek record 134147 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “LIMANS - Tour du Pâty” (Chemins des Parcs, Geotrek record 134147)",
+          "Parc naturel régional du Luberon, Geotrek record 134147 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","From early June to the end of July sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The first kilometre goes through the streets of Limans and up a surfaced lane, and the end comes back down the surfaced Chemin de Thoron: keep your dog on a short lead there and watch for cars","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village streets, lanes, tracks and country paths",
+      shadeDescription: "Almost no shade: open hillsides and fields, with a short stretch of woods by the ravine of Pravere.",
+      terrainDescription: "A country walk between the valleys of the Laye and the Largue. After a short tour of the hill village of Limans, a lane and then a track climb to the Pas de la Brugière, with a fine view, and close by an outcrop of white sandy clays, a striking geological curiosity. The way back runs along the side of the Pâty hills, past a spring and a ruin, through the fields and across a wooded ravine.",
+      waterDescription: "The park mentions a wash-house fountain in the village and a spring on the way down from the Pâty hills, but gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. The walk is in the protection perimeter of the Luberon geological reserve: don’t let your dog dig in the white clays, and leave fossils where they lie.",
+      tips: "Start at the car park on the Rue du Thoron in Limans, 9 km north-west of Forcalquier by the D4100, D950 and D313: 7.7 km with 305 m of climb, 2 h 30 as the park lists. The park’s writer enjoys it in every season; in summer walk early, as there is almost no shade.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: LIMANS - Tour du Pâty", url: "https://www.cheminsdesparcs.fr/trek/134147" },
+        { label: "Parc naturel régional du Luberon: LIMANS - Tour du Pâty (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/134147" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.57,"note":"The board’s own line goes about 83 m out towards Église Saint-Georges and back here."}],
+      startPoint: { lat: 43.985689, lng: 5.729924, label: "The car park on the Rue du Thoron, on the north side of Limans (Limans), the published start" },
+      desc: "A country loop from the hill village of Limans up to the Pas de la Brugière between the Laye and Largue valleys, past white sandy clays, and back along the side of the Pâty hills: 7.7 km, 2 h 30 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-rocsaliere': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “APT - Petit tour de Rocsalière”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the 70 m of track between the road and the “Pré des Masques” junction walked both ways; the published 3.12 km, 125 m and 1 h 30 cover the whole loop. Communes: Apt (start), Saignon; the board names the start “Aire de Barbe Blanche, Buoux”, on the D232 between Buoux and Saignon. Parc naturel régional du Luberon; the route is on the Vaucluse walking plan (PDIPR 84), GRP and PR. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon (the whole line): only fossil and mineral collecting is banned, no dog rule. Roads: 290 m of tertiary in all, under the 300 m limit: the D114 (Route de Rocsalière), walked 300 m uphill on the verge after Rocsalière and crossed twice more, plus the crossings of the D232 at the start and the end, which the park flags; no quiet lanes; track 0.74 km and path 2.02 km. OSM: no mountain_hiking (T2) on the line. The park warns of a drop on the left on the balcony path after the Rocher des Druides (a private site, closed for falling stones), and of beehives on the plateau. ZONE PASTORALE on the plateau in the park’s advice (a small flock all year, livestock protection dogs). Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire de Barbe Blanche – Les Claparèdes – Rocher des Druides – La Marguerite – Rocsalière – Plaine Lambertes (Apt, Saignon)",
+      distance: 3.1,
+      elevation: 125,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short lollipop loop from the Aire de Barbe Blanche down past the Rocher des Druides to the Marguerite torrent and Rocsalière, and back up to the plateau, the first 70 m of track walked both ways, as the board publishes it (3.1 km, 125 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Aire de Barbe Blanche, beside the D232 between Buoux and Saignon, 6.5 km from Apt, the board’s start.",
+        "sequence": "With your back to the car park, go left to the stop sign. Cross the plateau road with care and walk 70 m along the track opposite (GRP). At the “Pré des Masques” junction (point 1), go straight on along the track for 600 m (PR). At the “Les Claparèdes” junction (point 2), turn right towards the Rocher des Druides (GRP) on a narrow path into the woods. Follow the dry-stone walls as the path goes down more and more; at a small promontory on the cliff edge, stop for the view over the Apt valley. Carry on down, round four hairpins, to just below the Rocher des Druides (private, closed because of falling stones: don’t go in or near the ruins). At the “Rocher des Druides” junction (point 3), turn right towards Saignon (GRP) on the balcony path, with a drop on your left. Go down 250 m, then climb gently to the right along the torrent. Cross La Marguerite on a small iron footbridge and climb the cobbled path on the far bank into the hamlet of Rocsalière (GRP). At the “Rocsalière” junction (point 4), turn right (PR) and walk up the D114, keeping well to the edge. 300 m up, at a gap in the parapet wall, go down the small path on the right (PR). Climb the far side of the little valley, cross an earth track and keep climbing the path opposite (PR). Back at the D114, cross it with care and carry on along the path opposite. Climb 250 m and, after two hairpins, come out on a track. Turn right (PR), reach the D114 again and cross it with care. At the “Plaine Lambertes” junction (point 5), go into the woods towards “Pré des Masques”. Follow the path, stony at first and then earthy, for 600 m (GRP) to the track you took at the start. At the “Pré des Masques” junction, turn left (GRP), cross the road with care and go back to the Barbe Blanche car park.",
+        "switches": "Left to the stop sign, across the road and 70 m along the track (GRP); straight on 600 m at “Pré des Masques” (PR); right at “Les Claparèdes” on the narrow path down through the woods (GRP) to the Rocher des Druides; right towards Saignon on the balcony path; over La Marguerite on the iron footbridge and up the cobbled path to Rocsalière; right up the D114 for 300 m (PR); right down the small path, across the little valley and up; across the D114, up the path to a track; right, across the D114 again; into the woods at “Plaine Lambertes” towards “Pré des Masques” (GRP); left at “Pré des Masques”, across the road to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, APT - Petit tour de Rocsalière (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/135402",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view over the Apt valley from the small promontory on the path down to the Rocher des Druides, or the iron footbridge over La Marguerite): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.1 km from The Aire de Barbe Blanche car park on the D232 between Buoux and Saignon (Apt), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 15 OSM ways along the published line, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aire de Barbe Blanche, go along the GRP and PR track to “Les Claparèdes”, then down the GRP past the Rocher des Druides to Rocsalière, up the PR beside the D114 and back through the woods on the GRP to “Pré des Masques” and the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.1 km loop, 125 m of climb, 1:30 h, Facile, between 446 m and 563 m (Parc naturel régional du Luberon, Geotrek record 135402 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “APT - Petit tour de Rocsalière” (Chemins des Parcs, Geotrek record 135402)",
+          "Parc naturel régional du Luberon, Geotrek record 135402 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","A small flock grazes the plateau all year, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","After Rocsalière you walk 300 m up the D114 and cross it twice more, and you cross the D232 at the start and the end: keep your dog on a short lead, stay at the edge and take care at each crossing, as the park warns","Below the Rocher des Druides the balcony path has a drop on the left, the park warns: keep your dog on a short lead on the inside of the path"],
+      terrainType: "Woodland paths and tracks, with a stretch of road",
+      shadeDescription: "Partly shaded (about half): woods on the way down and back, with open plateau and the road between.",
+      terrainDescription: "A short walk from the stony plateau of the Claparèdes down a woodland path along dry-stone walls, with a view over the Apt valley, to the remains of the castrum called the Rocher des Druides. Below it you cross the Marguerite torrent on a footbridge, a cool spot, climb an old cobbled path to the hamlet of Rocsalière, and come back up through the woods to the plateau.",
+      waterDescription: "The walk crosses the Marguerite torrent, but no water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep your dog well away from the beehives on the plateau and out of the Rocher des Druides site; the walk is in the protection perimeter of the Luberon geological reserve, so don’t let it dig, and leave fossils where they lie.",
+      tips: "Start at the Aire de Barbe Blanche on the D232 between Buoux and Saignon, 6.5 km from Apt by the D114, D113 and D232: 3.1 km with 125 m of climb, 1 h 30 as the park lists. Summer days are very hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: APT - Petit tour de Rocsalière", url: "https://www.cheminsdesparcs.fr/trek/135402" },
+        { label: "Parc naturel régional du Luberon: APT - Petit tour de Rocsalière (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/135402" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.84576, lng: 5.404244, label: "The Aire de Barbe Blanche car park on the D232 between Buoux and Saignon (Apt), the published start" },
+      desc: "A short loop from the plateau of the Claparèdes above Apt down past the Rocher des Druides and across the Marguerite torrent to the hamlet of Rocsalière, and back up through the woods: 3.1 km, 1 h 30 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-chapelle-saint-auxile': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Chapelle Saint-Auxile”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop, the Colle Blanche track back to the village walked both ways, as the board says (“revenir sur vos pas jusqu’au village”); the published 8.71 km, 302 m and 2 h 30 cover the whole loop. Communes: Callas (start), Claviers. Publisher: Département du Var (Sport Nature Var), yellow waymarks. Protected areas: none on the line. Roads: 120 m of the D25 (Boulevard des Poilus, secondary) at the start in the village, under the 300 m limit; quiet lanes 2.51 km of 8.65 km (29%: the Chemin de la Colle Blanche through a residential area and the Chemin des Costes); the rest is track (5.41 km) and path (0.61 km). OSM: no mountain_hiking (T2) on the line. No “Chiens de troupeaux” label on the record. No commune dog order found for Callas or Claviers. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Callas – Chemin de la Colle Blanche – Chapelle Saint-Auxile – La Combe – Les Issarts (Callas, Claviers)",
+      distance: 8.7,
+      elevation: 302,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from Callas up to the Chapelle Saint-Auxile and round by La Combe and Les Issarts, back on the Colle Blanche track the way you came, as the board publishes it (8.7 km, 302 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the bottom of the village of Callas, beside the D25, the board’s start.",
+        "sequence": "From the car park walk 30 m south along the D25, then turn left down a lane towards an old wash-house. Carry on for about 250 m as the path slowly widens and becomes surfaced. Keep straight on at the junctions and go through a residential area towards the Chapelle Saint-Auxile, staying on the Chemin de la Colle Blanche. At the oratory, take the track on the right for 20 m, then fork left on the path that zigzags up to the chapel, the highest point of the walk at 449 m, with a view down over the farming plain. Go round the chapel on its south side and take the wide forest track down to the north-east. Leave a track climbing to a reservoir on your right and keep going down. At the junction, turn right on the Colle Blanche forest track. 400 m further, turn right over a small col, then go down south towards La Combe. Leave the track for a surfaced lane. At the junction, turn left on the Chemin des Issarts. After 900 m, turn left up the Chemin des Issarts Nord. At the junction, turn left on the Colle Blanche forest track and go back the way you came to the village.",
+        "switches": "30 m south on the D25, then left down the lane past the old wash-house; straight on along the Chemin de la Colle Blanche through the residential area; right at the oratory for 20 m, then left up the zigzag path to the chapel; round its south side and down the forest track north-east; right on the Colle Blanche forest track; right after 400 m over a small col, down south towards La Combe; left on the Chemin des Issarts; left after 900 m up the Chemin des Issarts Nord; left on the Colle Blanche track back to the village.",
+        "sources": [
+          {
+            "label": "Département du Var, Chapelle Saint-Auxile (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/20917",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chapelle Saint-Auxile on its hilltop with the view down over the farming plain, or the zigzag path up to it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.7 km from The car park at the bottom of the village of Callas (Callas), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 32 OSM ways along the published line, 8.7 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the bottom of Callas, follow the yellow waymarks down past the old wash-house and up the Chemin de la Colle Blanche to the Chapelle Saint-Auxile, then down the forest tracks by La Combe and Les Issarts and back along the Colle Blanche to the village, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km loop, 302 m of climb, 2:30 h, Facile, between 315 m and 446 m (Département du Var, Geotrek record 20917 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Chapelle Saint-Auxile” (Sport Nature Var, Geotrek record 20917)",
+          "Département du Var (Sport Nature Var), Geotrek record 20917, advice: “Tenez votre chien en laisse”; go wide round flocks and stay calm if protection dogs come up",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","About 2.5 km of the walk is on quiet surfaced lanes (the Chemin de la Colle Blanche through a residential area and a lane near Les Issarts), and the start runs a few metres along the D25 in the village: keep your dog on a short lead there and watch for cars","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, quiet lanes and a short hill path",
+      shadeDescription: "Mostly shaded (about two-thirds): woods along the forest tracks, with open lanes near the village.",
+      terrainDescription: "A varied walk from Callas, a village built on the side of a hill. A lane leads out past an old wash-house and through a residential area, then a zigzag path climbs to the Chapelle Saint-Auxile, at 449 m the highest point, with a view down over the farming plain. Wide forest tracks and woodland stretches lead round by La Combe and Les Issarts and back to the village.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The first and last stretches are on lanes through a residential area: keep the lead short there.",
+      tips: "Start at the car park at the bottom of Callas, on the D25 (from the A8, exit 36 Le Muy, then the D1555, D54 and D25): 8.7 km with 302 m of climb, 2 h 30 as the Département du Var lists. Back in the village, its cobbled lanes and shaded squares are worth a look. In the hunting season wear a high-visibility vest, as the Département advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Chapelle Saint-Auxile", url: "https://sportnature.var.fr/trek/20917" },
+        { label: "Sport Nature Var (Département du Var): Chapelle Saint-Auxile", url: "https://sportnature.var.fr/trek/20917" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.25, note: "From the start on the way out, as the board’s line goes." },
+        { from: 7.4, to: 8.65, note: "The same stretch back to the start at the end." }
+      ],
+      startPoint: { lat: 43.593162, lng: 6.539843, label: "The car park at the bottom of the village of Callas (Callas), the published start" },
+      desc: "A loop from the hill village of Callas up to the Chapelle Saint-Auxile, with a view over the farming plain, and round on forest tracks by La Combe and Les Issarts: 8.7 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-plateau-de-calern-cipieres': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “CIPIÈRES - Plateau de Calern”, drawn on 62 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 13.52 km, 558 m and 4 h 45 cover the whole walk, a lollipop: the path between Cipières and signpost 181 is walked both ways, and the spur from signpost 189 to the astronomical observatory is out and back. Communes: Cipières (start), Caussols. Parc naturel régional des Préalpes d’Azur. Protected areas: none on the line. Roads: no tertiary or bigger; quiet lanes and village streets 0.82 km of 13.53 km (6%: Route Neuve, Rue de l’Aire du Caire, Chemin Saint-Roch); the rest is path (7.12 km) and track (5.45 km). OSM: no mountain_hiking (T2) on the line (2.4 km tagged hiking). The route is on the Alpes-Maritimes PDIPR, kept and waymarked by the Département, which posts openings and closures on Randoxygène. ZONE PASTORALE in the park’s advice (livestock protection dogs): patou line. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cipières – balise 160 – balise 189 – observatoire – Plateau de Calern – balise 182 (Cipières, Caussols)",
+      distance: 13.5,
+      elevation: 558,
+      hours: '4.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Cipières up the GR4 onto the Plateau de Calern, out to the observatory and back, and round across the plateau on a PR path, with the stretch between the village and signpost 181 walked both ways, as the board publishes it (13.5 km, 558 m of climb, 4:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Place de la mairie in Cipières, the board’s start; the park advises parking at the salle des fêtes car park, opposite the tennis court.",
+        "sequence": "With your back to the car park, turn left to the Place de la mairie. Straight ahead, follow the white and red waymarks of the GR4 and GR51. 600 m further on, where the two GRs part (signpost 160), turn right on the GR4. At signpost 181 keep straight on for about 3.5 km. At the meeting of three paths (signpost 189), leave the GR and take the path on the left towards the astronomical observatory; it is a workplace, so keep quiet and don’t go into the buildings. Come back the same way to signpost 189. There, keep straight on along the PR path towards Cipières, across the Plateau de Calern, to signpost 182. Keep straight on along the path that goes back down to signpost 181, then walk back to the car park on the path you came up.",
+        "switches": "Left to the Place de la mairie; GR4 and GR51 (white and red) straight ahead; right on the GR4 at signpost 160; straight on at 181 for about 3.5 km; left off the GR at 189 to the observatory and back to 189; straight on along the PR towards Cipières across the plateau to 182; straight on down to 181; same path back to Cipières.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Préalpes d’Azur, CIPIÈRES - Plateau de Calern (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/133775",
+            "authority": "Parc naturel régional des Préalpes d’Azur",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path across the Plateau de Calern between dry-stone walls, or a borie or sheepfold on the plateau): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.5 km from The Place de la mairie in Cipières, as the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 62 OSM ways along the published line, 13.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la mairie in Cipières, follow the GR4 and GR51 up to signpost 160, then the GR4 past signpost 181 to signpost 189, out to the observatory and back, then the PR path across the Plateau de Calern by signpost 182 down to 181 and back to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 13.5 km loop, 558 m of climb, 4:45 h, Moyen, between 759 m and 1,268 m (Parc naturel régional des Préalpes d’Azur, Geotrek record 133775 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Préalpes d’Azur, “CIPIÈRES - Plateau de Calern” (Chemins des Parcs, Geotrek record 133775)",
+          "Parc naturel régional des Préalpes d’Azur, Geotrek record 133775 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (62 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 7,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go"],
+      terrainType: "Paths and tracks on a limestone plateau",
+      shadeDescription: "Almost no shade (about 7% of the walk): the plateau is open pasture.",
+      terrainDescription: "A walk into the pastoral life of the Préalpes d’Azur, still very much alive. From Cipières the GR climbs onto the Plateau de Calern, past countless dry-stone terraces (restanques), sheepfolds and bories. In spring the plateau smells of thyme, broom and honeysuckle, with many butterflies; a short spur leads to the astronomical observatory.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional des Préalpes d’Azur asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Flocks graze the plateau with their protection dogs: if the dogs come up to you, stop, keep your dog close and wait calmly, then walk on round the flock, as the park asks.",
+      tips: "Start at the Place de la mairie in Cipières, 48 km north-west of Nice; the park advises the salle des fêtes car park opposite the tennis court. 13.5 km with 558 m of climb, 4 h 45 as the park lists. Spring brings the flowers; check the path’s opening on Randoxygène, the Département des Alpes-Maritimes’ walking site, before you go.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: CIPIÈRES - Plateau de Calern", url: "https://www.cheminsdesparcs.fr/trek/133775" },
+        { label: "Parc naturel régional des Préalpes d’Azur: CIPIÈRES - Plateau de Calern (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/133775" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.64,"note":"The board’s own line goes about 811 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.782547, lng: 6.954469, label: "The Place de la mairie in Cipières, the published start" },
+      desc: "A loop from Cipières up onto the Plateau de Calern, past dry-stone terraces, sheepfolds and bories, out to the astronomical observatory and back across the plateau: 13.5 km, 4 h 45 as the Parc naturel régional des Préalpes d’Azur lists."
+    },
+    'provence-mourre-negre-coteau-de-bruny-auribeau': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “AURIBEAU - Mourre Nègre et biodiversité en chemin”, drawn on 52 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 11.6 km, 667 m and 4 h 15 cover the whole loop; drawn 11.35 km. Communes: Auribeau (start), Castellet-en-Luberon, Cabrières-d’Aigues. Parc naturel régional du Luberon; a PDIPR 84 route with a stretch of Auribeau’s green-waymarked local PR. “Variante GRP” on the page names the GRP variant route the walk follows between the summit and L’Amourralhadou, not a variant of this walk. Protected areas: the protection perimeter of the Réserve naturelle géologique du Luberon (1.0 km of the line): only fossil and mineral collecting is banned, no dog rule. Roads: 260 m of the D48 (tertiary) at the village entrance at the start and end, which the park flags; village streets and quiet lanes 1.16 km of 11.33 km (10%: Chemin de la Rande, Rue Saint-Pierre, Chemin de la fontaine de Jean de Martin and the village lanes); the rest is path (6.72 km) and track (3.19 km). OSM mountain_hiking (T2) 2.0 km: caution line. The park warns of mountain bikes coming down between points 2–4 and 9–11, sticky and slippery coloured marls before point 10, and a cable across the track at point 12 (way through on its right). ZONE PASTORALE in the park’s advice (on the crests from early June to mid-July, near the village all year): patou line. Dog rule: the park’s lead advice (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Auribeau – Marauvière – Basse de Cabrières – Mourre Nègre – Jas de Brémond – L’Amourralhadou – Coteau de Bruny – Tour Saint-Pierre (Auribeau, Castellet-en-Luberon, Cabrières-d’Aigues)",
+      distance: 11.6,
+      elevation: 667,
+      hours: '4.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Auribeau up through the woods to the crest and the Mourre Nègre, and back down the north side by the Coteau de Bruny and the Tour Saint-Pierre, as the board publishes it (11.6 km, 667 m of climb, 4:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the municipal car park beside the D48 at the north entrance of Auribeau, the board’s start.",
+        "sequence": "Walk to the far end of the car park, climb the steps on the right and come out on the D48. Turn left, follow the road for 20 m and enter the village by the Rue du Château (local PR, green waymarks). Turn right towards the town hall to the Place de la Fontaine. Go left past the fountain and wash-house and carry on right along the Rue du Four. Pass the church of Saint-Paul and continue along the Rue de la Vieille Fontaine (local PR). Facing the cemetery gate, go straight on and down the surfaced lane. At the “Aire Lucien Peysson” junction, pass the car park entrance and take the surfaced lane straight ahead (PR); pass a house and keep climbing on a stony track. Don’t miss the first path junction (point 685): turn left (PR) onto a fine balcony path that crosses two shoulders, up and down. Below a short steep descent, cross the third small valley carefully and keep left on the path along the slope (PR); don’t climb right up the narrow stony path of the Vallon des Trois Èves. At the “Marauvière” junction turn right, go round two hairpins and keep climbing (PR). Reach a vague col, go straight on along the hillside, come out of the forest onto the crest track, turn left and go down 200 m. At the “Basse de Cabrières”, climb the hump on the right (the PR and GRP variant waymarks are hard to see on the summit grassland), cross its top, join the DFCI track and follow it straight ahead to the foot of the summit. At the water tank, climb the stony path straight ahead up the north side to the Mourre Nègre (1,125 m). Walk round the summit for the view, leaving the antennas on your right. Pass under the power line and head north-west on the unwaymarked path across the summit grassland, then down through the woods to the DFCI track below. At the track, don’t go down into the steep, stony Vallon de Font Jean-de-Martin opposite: turn left and straight away right onto the path beside the track (PR and GRP variant). Climb gently past the small hut of the Jas de Brémond and, 30 m below at the “Jas de Brémond” junction, keep straight on along the ridge. A stony path brings you down to the DFCI track; keep straight on along it for 500 m (GRP variant). At the col, at the “L’Amourralhadou” junction (30 m left of the DFCI water tank), leave the track and go down right on the north side (PR). After 130 m of stony path, at the first bend (“Coteau de Bruny” junction), go straight on along the path in the woods (PR), a fine balcony path down the Coteau de Bruny. 800 m on, cross a shoulder, pass the path that comes in on the right and keep straight on. Go down gently round two wide bends to a small shoulder in the woods; there, don’t follow the path to the left into the box, but keep to the path on the right (PR). Cross a stretch of coloured marls and come out on the DFCI track below. Take the path straight opposite (PR); after 130 m, at the “Vallon de Roumi” junction, turn left, cross the track again and take the path straight opposite (PR). Come out on the track once more and walk a few metres left (PR). At the “Chapelle Saint-Pierre” junction, leave the track going left and the PR going down right, and climb the small path straight ahead between the broom (local PR, green waymarks). Climb a stone-laid stretch and take the steps on the right up to the walkway of the Tour Saint-Pierre and the viewpoint at the top of the old castle site. Come back down the steps, go right to the chapel of Saint-Pierre just below, then left down the path through the woods. Come out on the track, where a cable is stretched across the way to stop vehicles (the way through is just to its right). Turn right along the track and 80 m down don’t miss the start of the Sentier de Saint-Pierre on the right. Cross the bank and follow the path to the left (local PR), down two hairpins to the edge of the wood. Go left along the surfaced Chemin de la Rande past the first houses of Auribeau, and at the junction with the Route Jean Moulin keep straight on along the Rue Saint-Pierre to the village centre (local PR). At the Place de la Fontaine go straight on, and 15 m further turn right down the Rue du Château. Come out on the D48, turn left and walk up beside the road, with care, to the village entrance, then take the steps on the right back down to the car park.",
+        "switches": "Steps up to the D48, left 20 m, Rue du Château into the village (green local PR); Place de la Fontaine, Rue du Four, church, Rue de la Vieille Fontaine; straight on past the cemetery down the surfaced lane; straight on at “Aire Lucien Peysson” up the stony track; left at point 685 on the balcony path (PR); left along the slope after the third small valley, not up the Vallon des Trois Èves; right at “Marauvière” up to the crest track; left 200 m to the “Basse de Cabrières”; right over the hump to the DFCI track; up the stony path from the water tank to the Mourre Nègre; round the summit, under the power line, north-west across the grassland and down to the DFCI track; left, then right on the path beside the track past the Jas de Brémond; straight on along the ridge and 500 m on the track to “L’Amourralhadou”; right down the north side; straight on at “Coteau de Bruny” along the balcony path; right at the small shoulder, over the marls to the track; straight across, left at “Vallon de Roumi”, across the track again; straight up the green local PR at “Chapelle Saint-Pierre” to the Tour Saint-Pierre and back down past the chapel; right on the track, right on the Sentier de Saint-Pierre; Chemin de la Rande and Rue Saint-Pierre to the village; Rue du Château to the D48, left up the road to the steps and the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Luberon, AURIBEAU - Mourre Nègre et biodiversité en chemin (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/134188",
+            "authority": "Parc naturel régional du Luberon",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit grassland of the Mourre Nègre with the view over the Luberon, or the balcony path through the woods above Auribeau): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.6 km from The municipal car park at the north entrance of Auribeau, beside the D48 (Auribeau), as the Parc naturel régional du Luberon on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 52 OSM ways along the published line, 11.3 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Auribeau, follow the green local PR through the village, then the PR up the balcony paths by Marauvière to the crest and the Mourre Nègre, along the GRP variant past the Jas de Brémond to L’Amourralhadou, and back down the PR by the Coteau de Bruny and the green local PR past the Tour Saint-Pierre to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.6 km loop, 667 m of climb, 4:15 h, Difficile, between 583 m and 1,122 m (Parc naturel régional du Luberon, Geotrek record 134188 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Luberon, “AURIBEAU - Mourre Nègre et biodiversité en chemin” (Chemins des Parcs, Geotrek record 134188)",
+          "Parc naturel régional du Luberon, Geotrek record 134188 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (52 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","About 2.0 km is a mountain path (T2), with a short steep descent before the third small valley and stony paths up and down the summit; before point 10 a short stretch of coloured marls is sticky and slippery in rain or thaw: take these stretches slowly with your dog","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Mountain bikes often come down the balcony paths between points 2 and 4 and down the Coteau de Bruny, and at the end you walk up beside the D48: keep your dog close to you at these places, as the park warns"],
+      terrainType: "Woodland and balcony paths, forest tracks and a summit grassland",
+      shadeDescription: "Mostly shaded (about two thirds of the walk): woodland on the slopes; the crest and the summit grassland are open.",
+      terrainDescription: "A varied walk through the natural heritage of Auribeau, a village that has drawn up its own biodiversity atlas. Balcony paths climb through the woods to the crest of the Luberon and the Mourre Nègre (1,125 m), with its panorama; the way down follows the north side through woods to the Tour Saint-Pierre, a viewpoint on the old castle site, and its chapel. The summit grassland is fragile: keep to the paths.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Luberon asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep to the paths on the fragile summit grassland, as the park asks, and in the protection perimeter of the geological reserve don’t let your dog dig; leave fossils where they lie.",
+      tips: "Start at the municipal car park beside the D48 at the north entrance of Auribeau, 9 km south-east of Apt: 11.6 km with 667 m of climb, 4 h 15 as the park lists. Flocks with protection dogs are on the crests from early June to mid-July and near the village all year: keep the lead short there.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: AURIBEAU - Mourre Nègre et biodiversité en chemin", url: "https://www.cheminsdesparcs.fr/trek/134188" },
+        { label: "Parc naturel régional du Luberon: AURIBEAU - Mourre Nègre et biodiversité en chemin (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/134188" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.98,"note":"The board’s own line goes about 90 m out towards Mourre Nègre and back here."}],
+      startPoint: { lat: 43.837416, lng: 5.457959, label: "The municipal car park at the north entrance of Auribeau, beside the D48 (Auribeau), the published start" },
+      desc: "A loop from Auribeau up balcony paths through the woods to the summit of the Mourre Nègre, and down the north side past the Tour Saint-Pierre: 11.6 km, 4 h 15 as the Parc naturel régional du Luberon lists."
+    },
+    'provence-deux-chapelles-riboux': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “RIBOUX - Le sentier des deux chapelles”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 14.68 km, 627 m and 5 h cover the whole loop; drawn 14.86 km. Communes: Riboux (start) and Plan-d’Aups-Sainte-Baume (Var), Cuges-les-Pins (Bouches-du-Rhône). Parc naturel régional de la Sainte-Baume. Protected areas: the line touches the Réserve biologique de la Sainte-Baume for 53 m on the crest (not the Vallon de Castelette): dogs on a lead in the reserve (order of 24 March 2025). Roads: 140 m of the Route de Riboux (tertiary) at the start; quiet lanes 2.71 km of 14.84 km (18%: the tarmac Route du Pied de la Colle for about 2 km, and the Rue de l’Engantié); the rest is path (10.58 km) and track (1.41 km). OSM: no mountain_hiking (T2) on the line. The park calls it a mountain route: avoid the crest in rain, wind or fog. Summer access regulated for fire risk in both départements. No pastoral zone in the board text. The page names the crest GR as GR98 and then GR9. Dog rule: the reserve’s lead rule on the crest; the park’s advice has no dog sentence.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Riboux – Parking du Puits – Pé de la Colle – Col du Saint-Pilon – crêtes de la Sainte-Baume – piste U46 Brancaille (Riboux, Plan-d’Aups-Sainte-Baume, Cuges-les-Pins)",
+      distance: 14.7,
+      elevation: 627,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Riboux up to the Col du Saint-Pilon, along the crest of the Sainte-Baume and back down by paths and the Brancaille track, as the board publishes it (14.7 km, 627 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in the centre of the village of Riboux, the board’s start.",
+        "sequence": "From the village car park, follow the yellow waymarks for 700 m to the Parking du Puits. Leave the Parking du Puits on your right and carry on left along the tarmac road for 2 km to the Pé de la Colle, where the road becomes an earth track; go round the houses. At the fork, leave the main track and follow the yellow waymarks up to the left (information board). Keep climbing on the track for 800 m, then at the bend leave it and go straight on along the waymarked path. Stay on this path, which climbs more steeply, up to the Col du Saint-Pilon. Turn left on the GR98 (red and white waymarks) and follow the line of the crest for 3.8 km. At the path junction, leave the GR and carry on left on the yellow path towards Cuges-les-Pins (signpost). At the next fork (signpost) turn left towards Cuges-les-Pins / Jas de Frédéric and follow the blue path for 1.3 km. At the junction turn left on the main track for 300 m, then leave it to the left on the U46 track “Brancaille” (yellow waymarks). Follow these waymarks for 3.3 km back to the start.",
+        "switches": "Yellow waymarks 700 m to the Parking du Puits; left on the tarmac road 2 km to the Pé de la Colle; left up off the main track at the fork (information board); track 800 m, then straight on up the path to the Col du Saint-Pilon; left on the GR98 along the crest for 3.8 km; left off the GR on the yellow path towards Cuges-les-Pins; left towards Cuges-les-Pins / Jas de Frédéric on the blue path for 1.3 km; left on the main track 300 m; left on the U46 track “Brancaille” (yellow) 3.3 km back to Riboux.",
+        "sources": [
+          {
+            "label": "Parc naturel régional de la Sainte-Baume, RIBOUX - Le sentier des deux chapelles (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/89123",
+            "authority": "Parc naturel régional de la Sainte-Baume",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the crest of the Sainte-Baume near the Col du Saint-Pilon, with the view to the south): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.7 km from The car park in the centre of the village of Riboux (Riboux), as the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 21 OSM ways along the published line, 14.9 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Riboux, follow the yellow waymarks along the road to the Pé de la Colle and up to the Col du Saint-Pilon, then the red and white GR98 left along the crest for 3.8 km, the yellow and blue paths down towards Cuges-les-Pins, and the U46 track “Brancaille” back to the village, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.7 km loop, 627 m of climb, 5:00 h, Difficile, between 514 m and 998 m (Parc naturel régional de la Sainte-Baume, Geotrek record 89123 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional de la Sainte-Baume, “RIBOUX - Le sentier des deux chapelles” (Chemins des Parcs, Geotrek record 89123)",
+          "Réserve biologique de la Sainte-Baume, order of 24 March 2025: dogs « doivent être tenus en laisse dans le reste de la réserve » (banned only in parcels 32–33 of the Vallon de Castelette, which the walk does not enter); the line is in the reserve for 53 m on the crest",
+          "Parc naturel régional de la Sainte-Baume, Geotrek record 89123 on Chemins des Parcs, advice: mountain route, avoid the crest in rain, wind or fog; summer access to the massifs regulated for fire risk in the Var and the Bouches-du-Rhône",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","This is a mountain route along an open crest: the park says to avoid the crest in rain, wind or fog","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lane, forest tracks and paths along a crest",
+      shadeDescription: "Little shade (about a fifth of the walk): the crest and the upper slopes are open.",
+      terrainDescription: "A sporty walk in the south of the Sainte-Baume from Riboux, one of the smallest communes in the Var, with 45 inhabitants. After 2 km on a quiet tarmac road the route climbs to the Col du Saint-Pilon and follows the crest, with wide views, on the old pilgrims’ way of the south Sainte-Baume that the park describes between the chapel of Sainte-Agathe and the chapel of the Saint-Pilon, then comes back down through the forest.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead along the crest: the walk touches the Réserve biologique de la Sainte-Baume there, where dogs must be kept on a lead (order of 24 March 2025). The first 2 km follow a quiet tarmac road: keep your dog close there too.",
+      tips: "Start at the car park in the centre of Riboux, 10 km from Cuges-les-Pins by the D8N, D1 and D602: 14.7 km with 627 m of climb, 5 h as the park lists. In summer check the forest access rules for both the Var and the Bouches-du-Rhône, and don’t go up to the crest in rain, wind or fog.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: RIBOUX - Le sentier des deux chapelles", url: "https://www.cheminsdesparcs.fr/trek/89123" },
+        { label: "Parc naturel régional de la Sainte-Baume: RIBOUX - Le sentier des deux chapelles (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/89123" },
+        { label: "Order of 24 March 2025 on the Réserve biologique de la Sainte-Baume (PDF)", url: "https://aida.ineris.fr/node/43923/printable/pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":8.59,"note":"The board’s own line goes about 118 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.302645, lng: 5.756463, label: "The car park in the centre of the village of Riboux (Riboux), the published start" },
+      desc: "A loop from Riboux, one of the smallest villages in the Var, up to the Col du Saint-Pilon and along the crest of the Sainte-Baume with wide views, then back down by forest paths: 14.7 km, 5 h as the Parc naturel régional de la Sainte-Baume lists."
+    },
+    'provence-pont-de-carajuan-trigance': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “Trigance au pont de Carajuan”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour” (Sport Nature Var, Département du Var); yellow waymarks: the published 8.65 km, 212 m and 3 h already include the way back on the same path. The board’s 20-minute detour there and back to the Pont de Sautet at the “Les Merlatières” signpost is part of its directions. Commune: Trigance (Var), in the Parc naturel régional du Verdon. Protected areas: the whole line (8.6 km) is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence, which bans only taking or damaging fossils, minerals and concretions; no dog rule. The Département’s Espace Naturel Sensible “Les Salaous” is at the Pont de Carajuan. Roads: no tertiary or bigger (20 m beside the D90, secondary, at the bridge); village streets and quiet lanes 1.87 km of 8.58 km (22%: Rue du Four, Rue de l’Horloge, Rue du Saint-Esprit, Route de Breis), walked both ways; the rest is track (5.63 km) and path (1.08 km). OSM: no mountain_hiking (T2) on the line. The board offers a narrow, vertiginous yellow path up to the belvédère des vautours from the bridge: an onward option, not part of the walk; caution line. The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Trigance – Combaou de Breïs – Les Merlatières – Pont de Sautet – Pont de Carajuan (Trigance)",
+      distance: 8.7,
+      elevation: 212,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Trigance to the Pont de Carajuan on the Verdon, as the board publishes it (8.7 km, 212 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the south-west entrance of the village of Trigance, the board’s start.",
+        "sequence": "Follow the yellow waymarks. From the car park take the Rue du Four, then the Rue de l’Horloge to the little Place Giraud. Go straight on towards the Gorges du Verdon along the Rue du Saint-Esprit, leaving on your left the road up to the castle. In the hairpin bend, at the signpost “Combaou de Breïs”, go down towards the Pont de Sautet on the small path that joins a track. Where two tracks meet, take the one going down to the right towards the Pont de Carajuan. At the signpost “Les Merlatières”, make the 20-minute detour there and back to the Pont de Sautet, then carry on towards the Pont de Carajuan. At the Pont de Carajuan you can stop at the Département’s nature site “Les Salaous”. Come back the same way.",
+        "switches": "Yellow waymarks; Rue du Four and Rue de l’Horloge to the Place Giraud; Rue du Saint-Esprit towards the Gorges du Verdon, leaving the castle road on the left; down the small path at “Combaou de Breïs” to a track; right down the track towards the Pont de Carajuan; detour there and back to the Pont de Sautet at “Les Merlatières”; on to the Pont de Carajuan; back the same way.",
+        "sources": [
+          {
+            "label": "Département du Var, Trigance au pont de Carajuan (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11667",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Pont de Carajuan over the Verdon at the mouth of the gorges, or the track down through box and Scots pine from Trigance): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.7 km from The car park at the south-west entrance of Trigance (Trigance), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 27 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Trigance, follow the yellow waymarks through the village and down from the signpost “Combaou de Breïs”, then right on the track past the signpost “Les Merlatières” to the Pont de Carajuan, and back the same way, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km there and back, 212 m of climb, 3:00 h, Facile, between 643 m and 788 m (Département du Var, Geotrek record 11667 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “Trigance au pont de Carajuan” (Sport Nature Var, Geotrek record 11667)",
+          "Département du Var (Sport Nature Var), Geotrek record 11667, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","From the Pont de Carajuan the board mentions a narrow, vertiginous path up to the belvédère des vautours: it is not part of this walk, so don’t take it with your dog","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village streets, then forest tracks and paths",
+      shadeDescription: "Little shade (about a fifth of the walk): a dry slope with scattered Scots pines and box.",
+      terrainDescription: "From the village of Trigance in the Haut-Var, below its medieval castle on a rocky spur, the walk goes down a dry slope of box, mountain savory and scattered Scots pines hung with mistletoe to the Pont de Carajuan on the Verdon, the gateway to the Gorges du Verdon. The Département mentions the woodlark, a protected bird, and the harmless green whip snake along the way.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The whole walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park at the south-west entrance of Trigance, reached by the D955: 8.7 km there and back with 212 m of climb, 3 h as the Département lists. The way back climbs to the village. Wear a bright vest in the hunting season, as the board advises.",
+      sourceLinks: [
+        { label: "Sport Nature Var: Trigance au pont de Carajuan", url: "https://sportnature.var.fr/trek/11667" },
+        { label: "Sport Nature Var (Département du Var): Trigance au pont de Carajuan", url: "https://sportnature.var.fr/trek/11667" },
+        { label: "DREAL PACA scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.34,"note":"The board’s own line goes about 341 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.760351, lng: 6.441586, label: "The car park at the south-west entrance of Trigance (Trigance), the published start" },
+      desc: "A path from the village of Trigance down a dry slope of box and Scots pine to the Pont de Carajuan, the gateway to the Gorges du Verdon, and back the same way: 8.7 km, 3 h as the Département du Var lists."
+    },
+    'provence-ermitage-de-saint-gens-venasque': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Mont-Ventoux on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “VENASQUE - L'Ermitage de Saint-Gens”, drawn on 48 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 14.27 km, 697 m and 4 h 30 cover the whole loop, with the short out-and-back on the road to the Ermitage de Saint-Gens from the “Combe de la fontaine” signpost, as the board’s text says. Communes: Venasque (start), Le Beaucet and Saumane-de-Vaucluse. Parc naturel régional du Mont-Ventoux. Protected areas: none on the line. Roads: no tertiary or bigger road along the line (40 m within 6 m of the D247, where the walk crosses it); quiet lanes 3.69 km of 14.33 km (26%: Chemin de la Vachère 790 m, Chemin du Bas Quinsan 640 m, Chemin des Aires 540 m, Chemin de la Carrière 470 m, Chemin de Peyre 450 m and shorter lanes), under half the walk; paths 5.47 km and tracks 5.17 km. OSM mountain_hiking (T2) 0.93 km: caution line. ZONE PASTORALE in the park’s advice (protection dogs): patou line. Hunting advice on the board. Dog rule: the park’s advice, lead (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du stade – Espuys – Jouvenal – La Pelade – Lou Planestèu – Ermitage de Saint-Gens – Rocher des 3 Luisants – Croix du jas d’Esprit – La Nauque (Venasque, Le Beaucet, Saumane-de-Vaucluse)",
+      distance: 14.3,
+      elevation: 697,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Venasque out to the Ermitage de Saint-Gens, with a short out-and-back on its access road, up between the cliffs to the Rocher des 3 Luisants and back down the Combe Mayaud and past La Nauque, as the board publishes it (14.3 km, 697 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the stadium car park on the Chemin des Aires in Venasque, the board’s start, and leave it towards the village.",
+        "sequence": "At the “Espuys” signpost (306 m) follow the road to the left towards “St Gens” and stay on the path that goes down into the woods. Cross a first road and carry on along the path as it climbs again, leaving the Prieuré de Saint-Pierre de Venasque on your right, then cross the D247. Climb the stepped path that passes between two blades of limestone. At “Jouvenal” (309 m) follow “Capelane”, then “La Pelade”. At the “La Pelade” junction cross the road towards “Lou Planestèu”, follow the white track past the hamlet of Pérye and carry on by road and then track to “Lou Planestèu” (422 m). There keep to the right-hand track towards “Saint-Gens”, past caves in the cliffs on your left and the ruins of a troglodyte farm and a dry-stone shepherd’s hut (jas). At “Combe de la fontaine” (404 m) go right along the road to the Ermitage de Saint-Gens and come back the same way. Climb the short steep path towards “Rocher des 3 Luisants”, pass the Saint-Gens spring and keep on the rocky path that climbs to the right, between the cliffs. At “Rocher des 3 Luisants” (637 m) take the path on the left towards “Les trois Luisants”, then follow “La plaine” (GRP); at “La Plaine” go left on the GRP. At “Croix du jas d’Esprit” (631 m) leave the white track for a small path on the left towards “Venasque – Carroufa” and go down the Combe Mayaud through the forest. At the bottom, follow the edge of the field on the right to the tarmac road and walk up it for 1 km. Leave the road for the path on the right, the GR91. At the next road go right, then left, to La Nauque, and go round the hamlet to the right, by the road and then the track, for 700 m. At the junction carry on right along the road; after 150 m take the track on the left back to the road, follow it for 350 m to the tarmac road and turn left along it back to the start.",
+        "switches": "Left at “Espuys” towards “St Gens”, down into the woods; past the Prieuré de Saint-Pierre, across the D247; up the stepped path between the limestone blades; “Capelane” then “La Pelade” from “Jouvenal”; across the road towards “Lou Planestèu” past Pérye; right-hand track towards “Saint-Gens” past the caves and the jas; out and back on the road to the Ermitage from “Combe de la fontaine”; up past the Saint-Gens spring between the cliffs to “Rocher des 3 Luisants”; left towards “Les trois Luisants”, then the GRP by “La Plaine”; left at “Croix du jas d’Esprit” towards “Venasque – Carroufa” down the Combe Mayaud; up the tarmac road for 1 km; right on the GR91; right then left to La Nauque, round the hamlet for 700 m; right on the road, left on the track, then left along the tarmac road to the start.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Mont-Ventoux, VENASQUE - L'Ermitage de Saint-Gens (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/132487",
+            "authority": "Parc naturel régional du Mont-Ventoux",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the stepped path between the two limestone blades near Venasque, or the Ermitage de Saint-Gens below its cliffs): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.3 km from The stadium car park on the Chemin des Aires (Venasque), as the Parc naturel régional du Mont-Ventoux on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 48 OSM ways along the published line, 14.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the stadium car park in Venasque, follow the park’s signposts down to “St Gens” and on by “Jouvenal”, “La Pelade” and “Lou Planestèu” to the Ermitage de Saint-Gens, then up to the “Rocher des 3 Luisants”, along the GRP to “Croix du jas d’Esprit” and back on the GR91 past La Nauque, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.3 km loop, 697 m of climb, 4:30 h, Moyen, between 222 m and 663 m (Parc naturel régional du Mont-Ventoux, Geotrek record 132487 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Mont-Ventoux, “VENASQUE - L'Ermitage de Saint-Gens” (Chemins des Parcs, Geotrek record 132487)",
+          "Parc naturel régional du Mont-Ventoux, Geotrek record 132487 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (48 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","About 0.9 km of the walk is mapped as a mountain path (T2), and the climb from the Saint-Gens spring to the Rocher des 3 Luisants is steep and rocky: wear proper shoes and take it slowly with your dog","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest paths, tracks and quiet lanes",
+      shadeDescription: "Half in the shade (about 50%): the woods below Venasque and in the Combe Mayaud are shaded; the tracks on the plateau and the lanes are open.",
+      terrainDescription: "A walk through history and geology in the hills of the Vaucluse. Forest paths and a stepped path between blades of limestone lead to caves in the cliffs, the ruins of a troglodyte farm and a dry-stone hut, and the Ermitage de Saint-Gens. A rocky path then climbs between the cliffs to the Rocher des 3 Luisants, with wide views over the Vaucluse massifs, before a forest descent of the Combe Mayaud and quiet lanes back to Venasque.",
+      waterDescription: "The park mentions the Saint-Gens spring above the hermitage, but does not say whether the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Mont-Ventoux asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep it close on the stepped path between the limestone blades and on the rocky climb between the cliffs above the Saint-Gens spring.",
+      tips: "Start at the stadium car park on the Chemin des Aires in Venasque, reached from Carpentras by the D4: 14.3 km with 697 m of climb, 4 h 30 as the park lists. In the hunting season wear bright clothes, as the park asks. Spring and autumn are the best seasons for this long, partly open walk.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: VENASQUE - L'Ermitage de Saint-Gens", url: "https://www.cheminsdesparcs.fr/trek/132487" },
+        { label: "Parc naturel régional du Mont-Ventoux: VENASQUE - L'Ermitage de Saint-Gens (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/132487" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.42,"note":"The board’s own line goes about 220 m out towards Ermitage de Saint-Gens and back here."}],
+      startPoint: { lat: 43.987097, lng: 5.152221, label: "The stadium car park on the Chemin des Aires (Venasque), the published start" },
+      desc: "A loop from Venasque through woods, between limestone blades and past cliff caves to the Ermitage de Saint-Gens, then up to the Rocher des 3 Luisants and down the Combe Mayaud: 14.3 km, 4 h 30 as the Parc naturel régional du Mont-Ventoux lists."
+    },
+    'provence-plateau-de-briasq-escragnolles': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “ESCRAGNOLLES - Plateau de Briasq”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 14.11 km, 582 m and 5 h 30 cover the whole loop. Commune: Escragnolles (Alpes-Maritimes). Parc naturel régional des Préalpes d’Azur; the route is on the Alpes-Maritimes walking plan (PDIPR), kept and waymarked by the Département, which posts openings and closures on Randoxygène. Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 4.76 km of 14.23 km (33%: Chemin du Château 2.89 km, Chemin de l’Escarassoun 520 m, Chemin de Saint-Pons 310 m and shorter lanes), under half the walk; paths 5.99 km and tracks 3.48 km. OSM: no mountain_hiking (T2) on the line. The park warns of scree crossings between its points 3 and 4. ZONE PASTORALE in the park’s advice (protection dogs): patou line. Dog rule: the park’s advice, lead (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Parking de la Colette – Saint-Pons – Les Galants – vallon des Mourlans – forêt communale de Briasq – Rouyère – chapelle Saint-Martin (Escragnolles)",
+      distance: 14.1,
+      elevation: 582,
+      hours: '5.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Escragnolles by Saint-Pons and Les Galants, down the vallon des Mourlans into the forest of Briasq and back on the GR past the chapelle Saint-Martin, as the board publishes it (14.1 km, 582 m of climb, 5:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colette car park in Escragnolles, by signpost 92, the board’s start.",
+        "sequence": "From signpost 92 at the Colette car park, take the GR406-GR510 to the hamlet of Saint-Pons. At signpost 95 leave the GR and take the road on the left towards Les Galants. At signpost 102 turn left, staying on the road. At signpost 89 turn left again towards Siagne de la Pare and start down the vallon des Mourlans. At signpost 88 take the path on the left into the communal forest of Briasq and follow it for about 3.5 km, crossing the scree slopes with care. At signpost 87, by the old hamlet of Rouyère, carry on to the right along the path beside the stone walls. At signpost 90 keep left on the path through the woods. At signpost 91 rejoin the GR406-GR510 and follow it along a balcony path to the chapelle Saint-Martin, 800 m further on. From the chapel stay on the GR back to the car park.",
+        "switches": "GR406-GR510 from signpost 92 to Saint-Pons; left on the road at 95 towards Les Galants; left at 102, still on the road; left at 89 towards Siagne de la Pare, down the vallon des Mourlans; left at 88 into the forest of Briasq for 3.5 km, over the scree; right at 87 by Rouyère along the stone walls; left at 90 through the woods; GR406-GR510 at 91 along the balcony path to the chapelle Saint-Martin; GR back to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Préalpes d’Azur, ESCRAGNOLLES - Plateau de Briasq (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/133856",
+            "authority": "Parc naturel régional des Préalpes d’Azur",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest path on the Plateau de Briasq above the gorges of the Pare and the Siagne, or the chapelle Saint-Martin on the GR): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.1 km from The Colette car park in the village (Escragnolles), as the Parc naturel régional des Préalpes d’Azur on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 27 OSM ways along the published line, 14.3 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Colette car park in Escragnolles, follow the GR406-GR510 to Saint-Pons, then the road by signposts 95, 102 and 89 down the vallon des Mourlans, the path into the forest of Briasq from signpost 88, and back on the GR406-GR510 from signpost 91 past the chapelle Saint-Martin, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.1 km loop, 582 m of climb, 5:30 h, Difficile, between 716 m and 1040 m (Parc naturel régional des Préalpes d’Azur, Geotrek record 133856 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Préalpes d’Azur, “ESCRAGNOLLES - Plateau de Briasq” (Chemins des Parcs, Geotrek record 133856)",
+          "Parc naturel régional des Préalpes d’Azur, Geotrek record 133856 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Between the park’s points 3 and 4, in the forest of Briasq, the path crosses scree slopes: take them slowly and keep your dog close, as the park warns"],
+      terrainType: "Quiet lanes, forest paths and tracks",
+      shadeDescription: "About half in the shade (about 50%): the forest of Briasq and the woods are shaded; the lanes and the sunny slopes are open.",
+      terrainDescription: "The walk starts on the road but soon leaves the houses for a forest path. It shows the contrast between the dry, sunny slopes and the damper shaded ones: down the vallon des Mourlans into the communal forest of Briasq, past the stone walls of the old hamlet of Rouyère, with many viewpoints and the sound of the gorges of the Pare and the Siagne below, and back on a balcony path past the chapelle Saint-Martin.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional des Préalpes d’Azur asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep it close on the scree crossings in the forest of Briasq, and on the lanes at the start.",
+      tips: "Start at the Colette car park in Escragnolles, 49 km north-west of Cannes by the D6085 (Route Napoléon): 14.1 km with 582 m of climb, 5 h 30 as the park lists. The Département des Alpes-Maritimes posts any closure of the route on Randoxygène: check it before you go.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: ESCRAGNOLLES - Plateau de Briasq", url: "https://www.cheminsdesparcs.fr/trek/133856" },
+        { label: "Parc naturel régional des Préalpes d’Azur: ESCRAGNOLLES - Plateau de Briasq (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/133856" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":8.12,"note":"The board’s own line goes about 60 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.72958, lng: 6.792631, label: "The Colette car park in the village (Escragnolles), the published start" },
+      desc: "A loop from Escragnolles down the vallon des Mourlans into the forest of Briasq, past the old hamlet of Rouyère and back on the GR by the chapelle Saint-Martin, above the gorges of the Pare and the Siagne: 14.1 km, 5 h 30 as the Parc naturel régional des Préalpes d’Azur lists."
+    },
+    'provence-ferme-de-lausemolan-monieux': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional du Mont-Ventoux on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “MONIEUX - La ferme de Lausemolan”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 4.04 km, 92 m and 1 h 30 cover the whole loop, with the 100 m out-and-back off the waymarks to the aiguier de la Jaille, as the board’s text says. Commune: Monieux. Parc naturel régional du Mont-Ventoux. Protected areas: none on the line. Roads: 180 m of the Route de Méthamis (D5, tertiary) at the start and end, under the 300 m limit; no quiet lanes; tracks 2.07 km and paths 1.74 km, 87% under trees. OSM: no mountain_hiking (T2) on the line. ZONE PASTORALE in the park’s advice (protection dogs): patou line. Hunting advice on the board. Dog rule: the park’s advice, lead (“bien le tenir en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ferme Saint-Hubert – Mur de la peste – Grand Adrech – aiguier de la Jaille – Lausemolan – Coulet de Charrau (Monieux)",
+      distance: 4,
+      elevation: 92,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop on the plateau from the Ferme Saint-Hubert past the Mur de la peste and the aiguier de la Jaille to Lausemolan and back through the woods, with a 100 m out-and-back to the aiguier, as the board publishes it (4.0 km, 92 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the parking area opposite the Ferme Saint-Hubert on the D5, south of Sault, the board’s start.",
+        "sequence": "Walk down the road for 50 m, then carry straight on along the wide earth track lined with oaks. At “Mur de la peste” (828 m) turn left onto the stony track. At “Grand Adrech” (822 m) take the path on the left between box hedges. About 2 km from the start, leave the waymarks for a moment and go straight on for 100 m to the aiguier de la Jaille. Come back the same way and take the path on the right that climbs into the forest. At “Lausemolan” (850 m) go straight on along the small grassy path that climbs gently. At “Coulet de Charrau” (873 m) head for St Hubert along the path shaded by pines and oaks, back to the D5 and the start.",
+        "switches": "Down the road 50 m, then straight on along the oak-lined track; left at “Mur de la peste”; left at “Grand Adrech” between the box hedges; straight on 100 m off the waymarks to the aiguier de la Jaille and back; right up into the forest; straight on at “Lausemolan” on the grassy path; towards St Hubert at “Coulet de Charrau”, through pines and oaks back to the D5 and the start.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Mont-Ventoux, MONIEUX - La ferme de Lausemolan (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/134600",
+            "authority": "Parc naturel régional du Mont-Ventoux",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the oak-lined earth track or the path between the box hedges on the plateau of Monieux, or the aiguier de la Jaille): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from The parking area opposite the Ferme Saint-Hubert on the D5 (Monieux), as the Parc naturel régional du Mont-Ventoux on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 11 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ferme Saint-Hubert on the D5, follow the park’s signposts along the oak track to “Mur de la peste” and “Grand Adrech”, then on to the aiguier de la Jaille, up to “Lausemolan” and “Coulet de Charrau”, and back towards St Hubert, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.0 km loop, 92 m of climb, 1:30 h, Facile, between 809 m and 889 m (Parc naturel régional du Mont-Ventoux, Geotrek record 134600 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Mont-Ventoux, “MONIEUX - La ferme de Lausemolan” (Chemins des Parcs, Geotrek record 134600)",
+          "Parc naturel régional du Mont-Ventoux, Geotrek record 134600 on Chemins des Parcs, advice: “De préférence, ne pas emmener son chien et, sinon, bien le tenir en laisse”",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk starts and ends on the D5 (about 200 m along the road): keep your dog on a short lead there","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Earth tracks and woodland paths",
+      shadeDescription: "Mostly in the shade (about 85%): oaks, box and pines cover most of the walk; the D5 at the start and end is open.",
+      terrainDescription: "An easy family loop, mostly shaded, on a high plateau that feels cut off from the world. Wide earth tracks lined with oaks, a stony track and a path between box hedges lead to the aiguier de la Jaille, then a grassy path climbs gently to Lausemolan, a farm built to live self-sufficiently, as it did until 1920, before pine and oak woods lead back to the start.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel régional du Mont-Ventoux asks walkers to keep dogs on a lead (“bien le tenir en laisse”) on its walks. Keep it on a short lead on the D5 at the start and end.",
+      tips: "Start at the parking area opposite the Ferme Saint-Hubert, 15 km south of Sault by the D943 and the D5: 4.0 km with 92 m of climb, 1 h 30 as the park lists. In the hunting season wear bright clothes, as the park asks.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: MONIEUX - La ferme de Lausemolan", url: "https://www.cheminsdesparcs.fr/trek/134600" },
+        { label: "Parc naturel régional du Mont-Ventoux: MONIEUX - La ferme de Lausemolan (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/134600" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.83,"note":"The board’s own line goes about 94 m out towards Ayguier and back here."}],
+      startPoint: { lat: 44.0251, lng: 5.321757, label: "The parking area opposite the Ferme Saint-Hubert on the D5 (Monieux), the published start" },
+      desc: "A short, shaded loop on the plateau of Monieux from the Ferme Saint-Hubert along oak tracks and box-lined paths past the aiguier de la Jaille to the old farm of Lausemolan: 4.0 km, 1 h 30 as the Parc naturel régional du Mont-Ventoux lists."
+    },
+    'provence-sentier-des-chapelles-tarascon': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “TARASCON - La Routo : sentier des chapelles”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 14.44 km, 406 m and 5 h cover the whole walk; the drawn line is a lollipop, with the track from the car park towards the board’s point 2 walked both ways and a short out-and-back to the chapelle Saint-Gabriel, as the board’s text says. Communes: Tarascon (start), Saint-Étienne-du-Grès and Fontvieille. Parc naturel régional des Alpilles. Protected areas: none on the line. Roads: none; tracks 12.63 km and paths 1.76 km, 90% under trees. OSM: no mountain_hiking (T2) on the line. High point only 195 m, but the walk is on wooded hill tracks and garrigue with 406 m of climb, not farmland. One 600 m stretch after the cistern with a trough is unwaymarked, as the board says. No pastoral zone in the board text. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Planet – chapelle Saint-Gabriel – chapelle Saint-Peire – vallon de la Lèque (Tarascon, Saint-Étienne-du-Grès, Fontvieille)",
+      distance: 14.4,
+      elevation: 406,
+      hours: '5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Planet car park, with a short out-and-back to the chapelle Saint-Gabriel and a long loop on wooded hill tracks by the chapelle Saint-Peire, back along the first stretch, as the board publishes it (14.4 km, 406 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Planet car park on the D33, 800 m past the chapelle Saint-Gabriel towards Fontvieille, the board’s start.",
+        "sequence": "Go past the barrier and follow the PR-waymarked track on the left. At the junction carry on following the sign “Chapelle St-Gabriel 0,8 km”. Where the Castrum comes into view, turn left to the chapelle Saint-Gabriel, then come back to that point and turn left. At the fork climb the right-hand track (PR) and follow it for 1.2 km. At the crossing carry on left, following the sign “St-Etienne-du-Grès 5,3 km”, on the GR-waymarked track for 1.6 km, past two cisterns. At the next junction go down the track, still on the GR, through a barrier to a crossing with a cistern and houses nearby. Go straight on along the PR track, following the sign “Fontvieille 5,1 km”, past the chapelle Saint-Peire, and at the junction take the track on the right for 1 km. Turn onto the right-hand track (PR), following the sign “Chapelle St-Gabriel 8,4 km”, and climb the track on the left; 100 m further on leave the bend on your right and go on under the fig tree, then follow the PR for 1 km. At the junction bear left for 500 m. At the cistern with a trough go straight on along the unwaymarked track for 600 m, with a bend to the left and then one to the right. Rejoin the PR track and follow it to the right, then turn left 50 m further on. At the next junction take the PR track on the right, go down and then back up the small valley. At the crossing stay on the same PR track for 800 m to a T-junction, and take the track on the right for 800 m. Back at the crossing of the outward way, turn left following the sign “Chapelle St-Gabriel 2 km”, on the PR and GR for 1 km to the first junction, then turn left back to the car park.",
+        "switches": "Past the barrier, PR track on the left; “Chapelle St-Gabriel 0,8 km”; left to the chapelle Saint-Gabriel and back, then left; right-hand PR track up the fork for 1.2 km; left towards “St-Etienne-du-Grès 5,3 km” on the GR for 1.6 km past two cisterns; down the GR through a barrier to the cistern and houses; straight on towards “Fontvieille 5,1 km” past the chapelle Saint-Peire; right at the junction for 1 km; right towards “Chapelle St-Gabriel 8,4 km”, up left, on under the fig tree, PR for 1 km; left for 500 m; straight on 600 m unwaymarked from the cistern with a trough; right on the PR, left after 50 m; right on the PR down and up the small valley; on 800 m to the T-junction, right 800 m; left towards “Chapelle St-Gabriel 2 km” on the PR and GR; left at the first junction to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional des Alpilles, TARASCON - La Routo : sentier des chapelles (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/39762",
+            "authority": "Parc naturel régional des Alpilles",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the chapelle Saint-Gabriel from the track, or a wooded track in the hills between Tarascon and Fontvieille): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.4 km from The Planet car park on the D33 (Tarascon), as the Parc naturel régional des Alpilles on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 26 OSM ways along the published line, 14.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Planet car park, follow the PR waymarks to the chapelle Saint-Gabriel, then the GR towards “St-Etienne-du-Grès”, the PR towards “Fontvieille” past the chapelle Saint-Peire and the PR back towards “Chapelle St-Gabriel” to the car park, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.4 km loop, 406 m of climb, 5:00 h, Moyen, between 12 m and 195 m (Parc naturel régional des Alpilles, Geotrek record 39762 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional des Alpilles, “TARASCON - La Routo : sentier des chapelles” (Chemins des Parcs, Geotrek record 39762)",
+          "Parc naturel régional des Alpilles, Geotrek record 39762 on Chemins des Parcs, advice: fire risk and the summer access rules for the forest massifs (no dog sentence)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","After the cistern with a trough the route follows an unwaymarked track for 600 m, and there are many junctions: follow the board’s directions carefully","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Mostly in the shade (about 90%): the tracks run through the woods of the hills; the area around the chapels is more open.",
+      terrainDescription: "A nature walk from the chapelle Saint-Gabriel to the chapelle Saint-Peire in this part of the Parc naturel régional des Alpilles. Wide tracks follow the old transhumance routes around Saint-Gabriel, climb onto the wooded heights of the Planet with their rich wildlife, and come back through the quiet vallon de la Lèque.",
+      waterDescription: "The board mentions a cistern with a trough on the way, but does not say there is water for walkers. Bring water and a bowl for your dog.",
+      dogNotes: "This is a long walk on wide tracks with many junctions: keep your dog close at the junctions and where the route leaves the waymarks for 600 m.",
+      tips: "Start at the Planet car park on the D33 from Tarascon, 800 m past the chapelle Saint-Gabriel towards Fontvieille: 14.4 km with 406 m of climb, 5 h as the park lists. Bus times for Tarascon are on lametropolemobilite.fr.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: TARASCON - La Routo : sentier des chapelles", url: "https://www.cheminsdesparcs.fr/trek/39762" },
+        { label: "Parc naturel régional des Alpilles: TARASCON - La Routo : sentier des chapelles (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/39762" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.35,"note":"The board’s own line goes about 362 m out towards Tour Saint-Gabriel and back here."}],
+      startPoint: { lat: 43.759215, lng: 4.695024, label: "The Planet car park on the D33 (Tarascon), the published start" },
+      desc: "A long loop in the wooded hills near Tarascon from the chapelle Saint-Gabriel to the chapelle Saint-Peire, on old transhumance tracks and back through the vallon de la Lèque: 14.4 km, 5 h as the Parc naturel régional des Alpilles lists."
+    },
+    'provence-bois-de-la-lare-auriol': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks): “AURIOL - Le bois de la Lare”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 11.07 km, 410 m and 3 h 15 cover the whole walk; the drawn line is a lollipop, with the paths between the car park and the pont des Encanaux shared by the way out and the way back. Commune: Auriol. Parc naturel régional de la Sainte-Baume. Protected areas: none on the line. Roads: no tertiary or bigger road; quiet lanes 140 m of 10.93 km (1%: Chemin des Encanaux); tracks 6.53 km and paths 4.26 km, 98% under trees. OSM: no mountain_hiking (T2) on the line. The board names a rocky path on the descent after signpost SB73. No pastoral zone in the board text. Dog line: the park’s advice has no dog sentence, and no protected area is on the line.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Parking des Encanaux – glacière des Encanaux – pont des Encanaux – Les Lagets – piste SB100 – Grand Vallon – ruisseau de Vède (Auriol)",
+      distance: 11.1,
+      elevation: 410,
+      hours: '3.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Encanaux car park past the ice house and over the pont des Encanaux, up through the Bois de la Lare and back down the Grand Vallon and the tracks to the bridge and along the ruisseau de Vède, as the board publishes it (11.1 km, 410 m of climb, 3:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Encanaux car park, 4.3 km south-east of Auriol by the D560 and the D45A, the board’s start.",
+        "sequence": "From the car park go down to the left to the barrier, then follow the blue-waymarked path on the right up to the ice house. Carry on to the junction signed “Pont des Encanaux” to the right (yellow waymarks). Cross the bridge and take the blue-waymarked path on the left, “Les Lagets par les Hélianthes”. After 1 km of climbing, follow the track on the left (yellow waymarks) and go straight on, gently down, along the blue-waymarked woodland path (don’t go through the barrier on the left). At a path crossing take the right-hand path, which climbs to a wide track. Turn left on it, and at signpost “SB75” follow “Saint-Zacharie” to the right for 800 m (DFCI track “SB100”, yellow waymarks). Turn left onto the small path of the Grand Vallon for 1.3 km (blue waymarks). At the junction take the track on the right towards the pont des Encanaux (yellow waymarks) to a track crossing at signpost “SB73”. Carry on to the left, and after 600 m leave the track and go down to the right on the rocky path, which rejoins the track further down. Carry on down the track, following the yellow waymarks towards the pont des Encanaux. At the bridge cross it and turn right, straight back to the car park along the ruisseau de Vède.",
+        "switches": "Down left to the barrier, right on the blue path up to the ice house; right towards “Pont des Encanaux” (yellow); over the bridge, left on the blue path “Les Lagets par les Hélianthes”; left on the track after 1 km, straight on down the blue woodland path; right at the path crossing up to the wide track, left; right at “SB75” towards “Saint-Zacharie” on the DFCI track “SB100” for 800 m; left on the Grand Vallon path for 1.3 km (blue); right on the track towards the pont des Encanaux to “SB73”; left, then right down the rocky path after 600 m; down the track on the yellow waymarks to the bridge; over the bridge and right along the ruisseau de Vède to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional de la Sainte-Baume, AURIOL - Le bois de la Lare (route description, Chemins des Parcs)",
+            "url": "https://www.cheminsdesparcs.fr/trek/89248",
+            "authority": "Parc naturel régional de la Sainte-Baume",
+            "tag": "regional nature park",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ice house of the Encanaux by the path, or the woodland path in the Bois de la Lare with the Sainte-Baume behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.1 km from The Encanaux car park (Auriol), as the Parc naturel régional de la Sainte-Baume on Chemins des Parcs (the Geotrek portal of the Provence-Alpes-Côte d’Azur regional nature parks) publishes it; the stored line is drawn on 41 OSM ways along the published line, 11 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Encanaux car park, follow the blue waymarks up past the ice house to the pont des Encanaux and on by “Les Lagets”, then the yellow-waymarked DFCI track “SB100” from signpost “SB75”, the blue Grand Vallon path and the yellow waymarks by “SB73” back down to the bridge, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.1 km loop, 410 m of climb, 3:15 h, Facile, between 245 m and 513 m (Parc naturel régional de la Sainte-Baume, Geotrek record 89248 on Chemins des Parcs). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional de la Sainte-Baume, “AURIOL - Le bois de la Lare” (Chemins des Parcs, Geotrek record 89248)",
+          "Parc naturel régional de la Sainte-Baume, Geotrek record 89248 on Chemins des Parcs, advice: fire risk and the summer access rules for the forest massifs (no dog sentence)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","On the way down, after signpost SB73, the route takes a rocky path for a stretch: take it slowly with your dog","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths and forest tracks",
+      shadeDescription: "Almost all in the shade (about 98%): the paths and tracks run through the woods of the Bois de la Lare and along the stream.",
+      terrainDescription: "A walk in the Bois de la Lare from the Encanaux site, with its old ice house and the cool of the stream, and the Sainte-Baume as a backdrop. The climb through the woods is gentle, among thyme, cistus and rosemary; higher up the garrigue opens onto wide views, and the route passes olive groves, terraces and fig trees before coming back down to the ruisseau de Vède.",
+      waterDescription: "The board mentions the cool of the stream at the Encanaux site, but gives no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The route runs beside the ruisseau de Vède at the start and end: keep your dog close by the stream and on the rocky path on the way down.",
+      tips: "Start at the Encanaux car park, 4.3 km south-east of Auriol by the D560 and the D45A (14 km north-east of Aubagne by the A52, the A520 and the D45A): 11.1 km with 410 m of climb, 3 h 15 as the park lists. Almost all of it is in the shade.",
+      sourceLinks: [
+        { label: "Chemins des Parcs: AURIOL - Le bois de la Lare", url: "https://www.cheminsdesparcs.fr/trek/89248" },
+        { label: "Parc naturel régional de la Sainte-Baume: AURIOL - Le bois de la Lare (Chemins des Parcs)", url: "https://www.cheminsdesparcs.fr/trek/89248" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.82,"note":"The board’s own line goes about 178 m out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.350308, lng: 5.660209, label: "The Encanaux car park (Auriol), the published start" },
+      desc: "A shaded loop from the Encanaux car park near Auriol past an old ice house, up through the Bois de la Lare and the Grand Vallon to garrigue views of the Sainte-Baume, and back along the ruisseau de Vède: 11.1 km, 3 h 15 as the Parc naturel régional de la Sainte-Baume lists."
+    },
+    'provence-chapelle-du-saint-pilon': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Provence batch 3, Chemins des Parcs, Provence & Côte d’Azur).
+      // Sport Nature Var (the Département du Var’s Geotrek portal): “La chapelle du Saint-Pilon”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Sport Nature Var, Département du Var); yellow waymarks, with the GR9 and the GR98. The published 5.5 km, 315 m and 2 h 30 cover the whole walk; the drawn line is a lollipop, with the stretch from the Oratoire to the chapelle du Saint-Pilon and the first stretch from the car park to the wooden bridge walked both ways, as the board’s text says. Communes: Plan-d’Aups-Sainte-Baume (start) and Riboux. Protected area: Réserve biologique de la Sainte-Baume for about 1.7 km of the line; its order of 24 March 2025 bans dogs in parcels 32–33 of the Vallon de Castelette and requires a lead in the rest of the reserve. The walk stays south of the Hostellerie, on the GR9 and GR98 towards the crest, about 1 km from the Grotte de Castelette, so it does not enter the Vallon de Castelette. Roads: none; paths 3.59 km and tracks 2.10 km. OSM: no sac_scale above hiking on the line. The board warns to avoid the walk in rain, fog or wind, with a final stretch on the crest among limestone pavement (lapiaz). The board’s stock advice mentions flocks and protection dogs, with no pastoral label on the record. Dog rule: the Département’s lead advice (“Tenez votre chien en laisse”) and the reserve’s lead rule.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Hostellerie car park – allée Royale – chemin du Canapé – l’Oratoire – chapelle des Parisiens – col du Saint-Pilon – chapelle du Saint-Pilon (Plan-d’Aups-Sainte-Baume)",
+      distance: 5.5,
+      elevation: 315,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Hostellerie car park up through the forest to the col du Saint-Pilon and along the crest to the chapel, back the same way to the Oratoire and down by the chemin des Roys and the allée Royale, as the board publishes it (5.5 km, 315 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hostellerie Est car park at Plan-d’Aups-Sainte-Baume, by the information board, the board’s start.",
+        "sequence": "Follow the yellow waymarks. Take the GR9 (red and white waymarks) due south along the track into the forest. After the wooden bridge, take the allée Royale to the right (west) to the crossroads of the obelisk of the Compagnons du devoir. Turn left and climb the chemin du Canapé to its junction with the chemin de Giniez. Turn left towards the grotte de Sainte-Marie-Madeleine, pass a first oratory and go on to the crossroads called l’Oratoire. There, go down the chemin des Roys for about a hundred metres, then leave it quickly and climb by the GR9 on the right (south-east) after the oratory. Pass the chapelle des Parisiens and the next two oratories to the col du Saint-Pilon (952 m). At the top, take the GR98 to the right (west) and stay on the path through the limestone pavement to the chapelle du Saint-Pilon. Come back the same way to the Oratoire crossroads, then carry on down the chemin des Roys towards the Trois Chênes car park, following the yellow waymarks. Pass the source de Nans and stay on the main path to the oratory and then the small square of the Trois Chênes. Turn left along the allée Royale to the wooden bridge you crossed on the way out, and go back to the start the same way.",
+        "switches": "Yellow waymarks; GR9 south into the forest; right after the wooden bridge along the allée Royale to the obelisk; left up the chemin du Canapé; left at the chemin de Giniez towards the grotte, past an oratory to l’Oratoire; down the chemin des Roys about 100 m, then right up the GR9; past the chapelle des Parisiens and two oratories to the col du Saint-Pilon; right on the GR98 across the limestone pavement to the chapelle du Saint-Pilon; back the same way to l’Oratoire; down the chemin des Roys past the source de Nans to the Trois Chênes; left along the allée Royale to the wooden bridge and back to the start.",
+        "sources": [
+          {
+            "label": "Département du Var, La chapelle du Saint-Pilon (route description, Sport Nature Var)",
+            "url": "https://sportnature.var.fr/trek/11747",
+            "authority": "Département du Var",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the chapelle du Saint-Pilon on the crest of the Sainte-Baume with the limestone pavement around it, or the GR9 climbing past the oratories through the forest): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.5 km from The Hostellerie Est car park, the board’s « Trois chênes » car park (Plan-d’Aups-Sainte-Baume), as Sport Nature Var (the Département du Var’s Geotrek portal) publishes it; the stored line is drawn on 8 OSM ways along the published line, 5.7 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Hostellerie car park, follow the yellow waymarks and the GR9 into the forest, then the allée Royale and the chemin du Canapé up to l’Oratoire, the GR9 to the col du Saint-Pilon and the GR98 west to the chapel, and back down the chemin des Roys and the allée Royale, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.5 km loop, 315 m of climb, 2:30 h, Difficile, between 673 m and 982 m (Département du Var, Geotrek record 11747 on Sport Nature Var). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département du Var, “La chapelle du Saint-Pilon” (Sport Nature Var, Geotrek record 11747)",
+          "Département du Var (Sport Nature Var), Geotrek record 11747, advice: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où sa présence est autorisée)”",
+          "Réserve biologique de la Sainte-Baume, order of 24 March 2025: dogs banned in parcels 32–33 of the Vallon de Castelette, and « doivent être tenus en laisse dans le reste de la réserve »; the walk does not enter the Vallon de Castelette",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The end of the climb is a mountain crest: the Département advises checking the weather first and avoiding the walk in rain, fog or wind","On the crest the path crosses limestone pavement (lapiaz) to the chapel: watch your footing and your dog’s paws in the cracks","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, mountain paths and limestone pavement",
+      shadeDescription: "Mostly in the shade (about 75%): the climb runs through the forest of the Sainte-Baume; the col and the crest to the chapel are open.",
+      terrainDescription: "A walk with a mountain finish: the route climbs through the forest of the Sainte-Baume by the allée Royale, the chemin du Canapé and the GR9 past several oratories and the chapelle des Parisiens to the col du Saint-Pilon. From there a path across limestone pavement leads along the crest of the Sainte-Baume to the chapelle du Saint-Pilon, with an exceptional view, before the way down by the chemin des Roys past the source de Nans.",
+      waterDescription: "The board mentions the source de Nans on the way down, but does not say whether the water is drinkable; it lists water in the gear to bring. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Département du Var asks walkers to keep their dog on a lead on its walks (“Tenez votre chien en laisse”). The walk also crosses the Réserve biologique de la Sainte-Baume, where dogs must be kept on a lead (order of 24 March 2025); keep to the waymarked paths, as the Département asks, and walk your dog well round any flock you meet.",
+      tips: "Start at the Hostellerie Est car park at Plan-d’Aups-Sainte-Baume, reached from Auriol by the D45A: 5.5 km with 315 m of climb, 2 h 30 as the Département lists. Check the weather before you set off, and wear walking shoes.",
+      sourceLinks: [
+        { label: "Sport Nature Var: La chapelle du Saint-Pilon", url: "https://sportnature.var.fr/trek/11747" },
+        { label: "Sport Nature Var (Département du Var): La chapelle du Saint-Pilon", url: "https://sportnature.var.fr/trek/11747" },
+        { label: "Order of 24 March 2025 on the Réserve biologique de la Sainte-Baume (PDF)", url: "https://aida.ineris.fr/node/43923/printable/pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.74,"note":"The board’s own line goes about 1078 m out towards Source de Nans-les-Pins and back here."}],
+      startPoint: { lat: 43.335276, lng: 5.758666, label: "The Hostellerie Est car park, the board’s « Trois chênes » car park (Plan-d’Aups-Sainte-Baume), the published start" },
+      desc: "A short loop from the Hostellerie at Plan-d’Aups up through the forest of the Sainte-Baume past oratories to the col and the chapelle du Saint-Pilon on the crest, with a wide view, and down by the chemin des Roys: 5.5 km, 2 h 30 as the Département du Var lists."
+    },
+    'provence-hameaux-de-sauze': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Hameaux de Sauze”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Haut Pays guide, walk n°1: a loop from Sauze and back; the published 9 km, 420 m and 3 h 30 cover the whole walk (drawn 8.86 km). Commune: Sauze (Alpes-Maritimes). The line is the Département’s waymarked route 02 in OpenStreetMap (relation 11096698). Protected areas: none on the line. Roads: no tertiary or bigger; 1.19 km of the D176 (the guide’s “route panoramique”, classed unclassified in OSM) and 230 m of the Piste de Villetalle Basse, plus 100 m of village streets: 1.52 km of 8.84 km (17%); the rest is path (6.53 km) and track (0.79 km). OSM: no mountain_hiking (T2) on the line (1.0 km tagged hiking). The guide calls it a walk to discover the farming life of an inhabited mountain; the hamlets are passed on the way, most of the walk is woods, plateaus and ravine. No flocks or pastoral zone in the guide text. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Sauze.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sauze – Plateau de la Lare – Ravin de la Lare – Les Selves – Villetalle Basse (Sauze)",
+      distance: 9,
+      elevation: 420,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Sauze up to the Plateau de la Lare, along the Ravin de la Lare and back past the hamlets of Les Selves and Villetalle Basse, as the Département publishes it (9 km, 420 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Sauze (1,300 m, signpost 81), the guide’s start.",
+        "sequence": "From the village square of Sauze (signpost 81), walk past the fountain to find the path (signpost 82), which goes down behind the last house. About 100 m further on, a fork (signpost 83) marks the start of the path that climbs through the woods to the Plateau de la Lare. Cross the plateau, then go down into a wide grassy hollow to the head of the Ravin de la Lare. After a sharp turn north at 1,528 m, follow the ravine, sometimes along its bed and sometimes on its left bank, to the one place where you must cross a broad ridge. From there, go down through the forest, facing the hamlet of Les Moulins and the Chana Pastoun chapel, to the Chemin des Selves (1,438 m, signpost 84), which is easy to follow to the hamlet (1,340 m, signpost 85). Carry on along the panoramic road to the start of the Villetalle Basse path (1,280 m, signpost 86); go through the hamlet and up to signpost 87. Join the Ravin de la Roche d’Arié, cross the road (signpost 94) and climb through black marls to a small col (1,390 m). A short descent brings you back to Sauze.",
+        "switches": "Past the fountain to signpost 82, down behind the last house; at the fork (83) up through the woods to the Plateau de la Lare; across the plateau and down the grassy hollow to the Ravin de la Lare; north at 1,528 m along the ravine to the broad ridge; down through the forest to the Chemin des Selves (84) and the hamlet (85); along the panoramic road to the Villetalle Basse path (86); through the hamlet, up to 87; into the Ravin de la Roche d’Arié, across the road (94), up through black marls to the small col; short descent back to Sauze.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Hameaux de Sauze (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the sunny plateaus around Sauze with a stone-and-larch hamlet such as Villetalle or Les Selves): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The village square of Sauze (Sauze), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 28 OSM ways along the published line, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village square of Sauze, follow the Département’s route 02 past signposts 81, 82 and 83 up through the woods to the Plateau de la Lare, then along the Ravin de la Lare, down via signposts 84, 85 and 86 and back past 87 and 94 to Sauze, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km, 420 m of climb, 3 h 30, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°1). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11096698)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Hameaux de Sauze” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°1 «Hameaux de Sauze»: route, figures and signposts",
+          "OpenStreetMap relation 11096698 «Hameaux de Sauze», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 1.2 km follows the D176, the quiet panoramic road between Les Selves and Villetalle Basse: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Woodland paths, grassy plateaus and a quiet road",
+      shadeDescription: "About half in shade: the woods on the climb to the Plateau de la Lare and the forest on the way down to Les Selves; the plateaus and the road are open.",
+      terrainDescription: "Paths climb through woods to the open Plateau de la Lare and follow the Ravin de la Lare, then go down through the forest to the hamlets of Les Selves and Villetalle Basse, with their houses of stone, gypsum mortar and larch. The last climb crosses black marls to a small col above Sauze, on sunny, still-farmed plateaus once called the “grenier à blé” of the upper Var valley.",
+      waterDescription: "The guide mentions the fountain on the village square at the start, but not whether it is drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The hamlets of Les Selves and Villetalle are still lived in and farmed: keep your dog close and on a lead through them and on the road between them.",
+      tips: "Start on the village square of Sauze (1,300 m): 9 km with 420 m of climb, 3 h 30 as the Département lists. The Département advises April to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Hameaux de Sauze", url: "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html" },
+        { label: "Randoxygène: Hameaux de Sauze", url: "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.087744, lng: 6.835057, label: "The village square of Sauze (Sauze), the published start" },
+      desc: "A loop from Sauze through woods and over sunny plateaus to the Ravin de la Lare and back past the farming hamlets of Les Selves and Villetalle Basse: 9 km, 3 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-amen-guillaumes': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit d’Amen”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Haut Pays guide, walk n°9: a lollipop, the Roman mule track between the Pont des Roberts (signpost 111) and signpost 112 walked both ways; the published 13 km, 690 m and 5 h 30 cover the whole walk (drawn 13.20 km). Commune: Guillaumes (Alpes-Maritimes). The line is the Département’s waymarked route 06 in OpenStreetMap (relation 11136023). Protected areas: the Mercantour national park’s outer zone (aire d’adhésion, whole line; no dog rule); the Réserve naturelle régionale des Gorges de Daluis, about 2.1 km of the line (lead required, délibération 12-1286, art. 3.6); the protection perimeter of that reserve, about 6.2 km of the line. Roads: none; 230 m of unclassified road, the rest path (12.94 km); 20 m beside the D2202 (secondary) at the start. OSM mountain_hiking (T2) 2.7 km: caution line. The guide’s optional detour to the rock pools at the Clue d’Amen is a side trip, not part of the published figures. No flocks or pastoral zone in the guide text. Dog rule: the reserve’s lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pont des Roberts – Amen – Clue d’Amen – Belvédère des Terres Rouges (Guillaumes)",
+      distance: 13,
+      elevation: 690,
+      hours: '5.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Pont des Roberts up to Amen, down to the Clue d’Amen and back along the corniche path, with the Roman mule track to signpost 112 walked both ways, as the Département publishes it (13 km, 690 m of climb, 5:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Pont des Roberts below Guillaumes (770 m, signpost 111), the guide’s start.",
+        "sequence": "From the Pont des Roberts (signpost 111), head south up the old mule track, dating from Roman times, that for a long time was the main link from Guillaumes and the Val d’Entraunes to Puget-Théniers over the Col de Roua. Leave the Roman way where the Amen path branches off (signpost 112) and climb through dry, open country (signposts 113 and 114) to the hamlet of Amen (1,350 m). In the hamlet, look at the information board, then go on through it on the newer path that avoids the ruins. Go down past the old vegetable gardens, now overgrown, on the path partly restored in 2022, to the wide track of the Col de Roua, just above the entrance to the Clue d’Amen (signpost 115). Then follow the corniche path north-west above the clue; where it leaves the forest it reaches the Belvédère des Terres Rouges. Shortly after, you are back at signpost 112: return to the Pont des Roberts the way you came up.",
+        "switches": "South up the Roman mule track from the Pont des Roberts (111); right onto the Amen path at 112, up past 113 and 114 to Amen; through the hamlet on the newer path that avoids the ruins; down past the old gardens to the Col de Roua track above the Clue d’Amen (115); north-west along the corniche path above the clue to the Belvédère des Terres Rouges; back to 112 and down the mule track to the Pont des Roberts.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit d’Amen (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/haut-var/circuit-d-amen-9053.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the stone houses of the roadless hamlet of Amen above the red ravines, or the corniche path over the Clue d’Amen): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13 km from The Pont des Roberts (Guillaumes), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 17 OSM ways along the published line, 13.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Pont des Roberts, go south up the Roman mule track to signpost 112, then up past signposts 113 and 114 to Amen, down to signpost 115 above the Clue d’Amen and back along the corniche path to 112 and the bridge, on the Département’s route 06, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 13 km, 690 m of climb, 5 h 30, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°9). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11136023)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit d’Amen” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°9 «Circuit d’Amen»: route, figures and signposts",
+          "OpenStreetMap relation 11136023 «Circuit d'Amen», operator Département des Alpes-Maritimes: the waymarked line",
+          "Région Provence-Alpes-Côte d’Azur, délibération 12-1286 of 29 October 2012 classifying the Réserve naturelle régionale des Gorges de Daluis, art. 3.6: dogs only on a lead",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 2.7 km is mapped as a mountain path (T2), and the corniche path runs above the Clue d’Amen: keep your dog close and take the steeper, narrower stretches slowly","The climb to Amen and the descent to the clue cross dry, sunny country with little shade: start early on warm days and carry plenty of water for your dog"],
+      terrainType: "Old mule tracks and mountain paths",
+      shadeDescription: "Little shade (about a quarter of the walk): the forest along the corniche path; the climb to Amen and the descent to the clue are open and sunny.",
+      terrainDescription: "An old Roman mule track climbs from the Var valley, then a path rises through dry country to Amen, a hamlet with no road above ravines of red earth, abandoned since the Second World War, with its ruined school and chapel. The way down passes old overgrown gardens to the Clue d’Amen, and a corniche path through the forest above the gorge leads to the Belvédère des Terres Rouges, in the outer zone of the Mercantour national park.",
+      waterDescription: "The guide says Amen’s spring has dried up. It mentions rock pools at the entrance to the Clue d’Amen, good for a summer swim after the sunny descent, as a short detour. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead through the Réserve naturelle régionale des Gorges de Daluis, which the walk crosses for about 2 km: dogs off the lead are banned there. Amen sits above steep ravines and the corniche path runs above the gorge: keep your dog close there too.",
+      tips: "Start at the Pont des Roberts below Guillaumes (770 m): 13 km with 690 m of climb, 5 h 30 as the Département lists. The Département advises April to November. In summer the guide suggests a short detour to the rock pools at the entrance to the Clue d’Amen for a swim.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit d’Amen", url: "https://randoxygene.departement06.fr/haut-var/circuit-d-amen-9053.html" },
+        { label: "Randoxygène: Circuit d’Amen", url: "https://randoxygene.departement06.fr/haut-var/circuit-d-amen-9053.html" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "Délibération 12-1286 classifying the Réserve naturelle régionale des Gorges de Daluis", url: "https://aida.ineris.fr/reglementation/deliberation-ndeg-12-1286-291012-relative-classement-reserve-naturelle-regionale" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.075824, lng: 6.858078, label: "The Pont des Roberts (Guillaumes), the published start" },
+      desc: "A loop from the Pont des Roberts up a Roman mule track to Amen, a roadless hamlet above red ravines, down to the Clue d’Amen and back along a corniche path: 13 km, 5 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-tete-du-garnier-beuil': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Tour de la Tête du Garnier”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Haut Pays guide, walk n°14: a loop from Beuil with a short there-and-back from the Lac de Beuil to the Tête du Garnier (1,906 m), which the guide’s directions include; the published 12 km, 540 m and 4 h cover the whole walk (drawn 11.24 km). Communes: Beuil (start), Péone (Alpes-Maritimes). The line is the Département’s waymarked route 13 in OpenStreetMap (relation 11130748), with the GR52A from signpost 29 back to Beuil. Protected areas: the Mercantour national park’s outer zone (aire d’adhésion, whole line; no dog rule). Roads: 240 m of secondary road (Route des Launes 200 m, Route de Nice, D28), under the 300 m limit; village streets and lanes 1.39 km of 11.22 km (12%: Ancien Chemin de Guillaumes, Route du Camp, Route de la Condamine); the line runs within 6 m of the D28 for about 270 m near Beuil; the rest is path (7.09 km) and track (2.50 km). OSM: no mountain_hiking (T2) on the line (1.2 km tagged hiking). The guide names two watering troughs (abreuvoirs) but no flocks or pastoral zone. Dog rule: none found; the Département has no general lead rule and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Beuil – Le Clot – Col de l’Espaul – Lac de Beuil – Tête du Garnier – Les Launes (Beuil, Péone)",
+      distance: 12,
+      elevation: 540,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Beuil north through larch woods to the Col de l’Espaul, south to the Lac de Beuil with a short there-and-back to the Tête du Garnier, and back by Les Launes, as the Département publishes it (12 km, 540 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the entrance to the village of Beuil (1,450 m, signpost 31), the guide’s start.",
+        "sequence": "From the entrance to the village of Beuil (signpost 31), climb on a path to the hamlet of Le Clot. Shortly after, at a watering trough (signpost 39), carry straight on north along a pleasant path across several small valleys to another watering trough (signpost 38). Take the forest track on the left and stay level to the Col de l’Espaul (1,748 m, signpost 7), a major path junction. Then take the small path south to the Lac de Beuil (1,739 m, signpost 37). Go up to the Tête du Garnier (1,906 m) and back for the view and its information signs, then come back down to the lake, a good place for a picnic in the shade of the larches. From the lake, start down towards Les Launes on the Issart path (signpost 34a) to a knoll, from where a winding road leads to the hamlet (via signposts 34, 33 and 32). At signpost 29 follow the GR52A (white and red waymarks) east back to Beuil.",
+        "switches": "Up the path from Beuil (31) to Le Clot; straight on north at the trough (39) across small valleys to the next trough (38); left on the forest track, level to the Col de l’Espaul (7); south on the small path to the Lac de Beuil (37); up to the Tête du Garnier and back to the lake; down the Issart path (34a) to the knoll, then the winding road via 34, 33 and 32 to Les Launes; east on the GR52A from 29 back to Beuil.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Tour de la Tête du Garnier (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the half-dry Lac de Beuil among larches, or the view from the Tête du Garnier over the upper Cians): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12 km from The entrance to the village of Beuil (Beuil), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 25 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the entrance to Beuil, follow the Département’s route 13 up past signposts 31, 39 and 38 to the Col de l’Espaul (7), then south to the Lac de Beuil (37) and the Tête du Garnier, down via 34a to Les Launes and back east along the white-and-red GR52A from signpost 29, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12 km, 540 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°14). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11130748)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Tour de la Tête du Garnier” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°14 «Tour de la Tête du Garnier»: route, figures and signposts",
+          "OpenStreetMap relation 11130748 «Tête du Garnier», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Near Beuil and Les Launes the walk follows or runs beside roads, including about 270 m alongside the D28: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Woodland paths, forest tracks and village lanes",
+      shadeDescription: "Some shade (just over a third of the walk): the larch woods, and the larches round the Lac de Beuil; the valleys, the col and the summit are open.",
+      terrainDescription: "Small paths wind through wide larch forests and quiet valleys to the open Col de l’Espaul and the Tête du Garnier, with its view and information signs, in the outer zone of the Mercantour national park. The Lac de Beuil below was partly drained at the end of the 19th century when a tunnel to take its water collapsed; it never filled again, but its old level can still be seen. The way back follows the GR52A from Les Launes.",
+      waterDescription: "The guide names two watering troughs (abreuvoirs) on the way up, but no drinking water, and the Lac de Beuil is partly dry. Bring water and a bowl for your dog.",
+      dogNotes: "The Lac de Beuil, under the larches, is the guide’s picnic spot and a good place to rest your dog; keep it on a lead on the lanes and roads near Beuil and Les Launes.",
+      tips: "Start at the entrance to the village of Beuil (1,450 m): 12 km with 540 m of climb, 4 h as the Département lists. The Département advises June to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Tour de la Tête du Garnier", url: "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html" },
+        { label: "Randoxygène: Tour de la Tête du Garnier", url: "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.85,"note":"The Département’s waymarked route goes about 947 m out to the Tête du Garnier and back here, as the guide describes."}],
+      startPoint: { lat: 44.096691, lng: 6.985632, label: "The entrance to the village of Beuil (Beuil), the published start" },
+      desc: "A loop from Beuil through larch woods and small valleys to the Col de l’Espaul, the half-dry Lac de Beuil and the Tête du Garnier, back by Les Launes: 12 km, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-boucle-de-louch-isola': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Boucle de Louch”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Haut Pays guide, walk n°30: a loop from Isola and back; the guide gives a rounded 4 km, but the waymarked line measures 4.83 km (21% more), so the distance is measured on the waymarked route; the published 350 m and 3 h are kept. Commune: Isola (Alpes-Maritimes). The line is the Département’s waymarked route 28 in OpenStreetMap (relation 11124093). Protected areas: none on the line. Roads: no tertiary or bigger (10 m beside the M2205 at the start); 190 m of the Chemin Riva Soual (residential, 4%); the rest is track (2.85 km) and path (1.78 km). OSM: no mountain_hiking (T2) on the line. The guide describes an agro-pastoral plateau where sheep farming continues: patou line. It warns of a water pipe that can lie across the old paved way on the descent. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Isola.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Isola – Pont sur la Tinée – Louch – Granges de Clot Gili (Isola)",
+      distance: 4.8,
+      elevation: 350,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Isola over the Tinée and up to the barns of Clot Gili on the Louch plateau, back down through meadows, as the Département publishes it (4.8 km on the waymarked route, 350 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start opposite the fire station (centre de secours) below the village of Isola (870 m, signpost 1), the guide’s start.",
+        "sequence": "From opposite the fire station below the village (signpost 1), cross the Tinée by a bridge (signpost 2) and go left along the old military track to its second hairpin (signpost 3). Leave the track for a path that climbs among larches and birches (signpost 5), then go right past an oratory and a few barns to the Louch track (signpost 6). Follow it to the right for about 800 m to the high point of the loop, the barns of Clot Gili (1,210 m, signpost 7), with a view of the northern peaks of the Tinée and the Auron ski resort to the west. Start down on a narrow path to the right through meadows and raspberry fields. Cross a track (signpost 4) and carry on down; the village roofs come into view, and you soon join an old, winding paved way back down to the village (watch for a water pipe that can sometimes lie across the path).",
+        "switches": "Over the Tinée bridge (2), left on the old military track to its second hairpin (3); up the path among larches and birches (5); right past the oratory and barns to the Louch track (6); right about 800 m to the barns of Clot Gili (7); right down the narrow path through meadows; across the track (4), down to the old paved way and back to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Boucle de Louch (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the old stone barns of Clot Gili on the Louch plateau with the Tinée peaks behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from Opposite the fire station below the village (Isola), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 21 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From opposite the fire station below Isola, follow the Département’s route 28 over the Tinée bridge (signpost 2), up the old military track and the path past signposts 3, 5 and 6 to the barns of Clot Gili (7), then down past signpost 4 on the old paved way back to the village, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km (4.8 km measured on the waymarked route), 350 m of climb, 3 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°30). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11124093)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Boucle de Louch” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°30 «Boucle de Louch»: route, figures and signposts",
+          "OpenStreetMap relation 11124093 «Boucle de Louch», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","On the descent, a water pipe can sometimes lie across the old paved way, as the guide warns: watch your step and your dog’s"],
+      terrainType: "Forest tracks, woodland paths and an old paved way",
+      shadeDescription: "Mostly shaded (nearly nine tenths of the walk): larches and birches on the climb and along the Louch track; the meadows around Clot Gili are open.",
+      terrainDescription: "An old military track and a path climb among larches and birches to Louch, a wide glacial shelf facing Isola, long the farming heart of the commune, dotted with typical barns, some of them restored. From the barns of Clot Gili a narrow path goes down through meadows and raspberry fields to an old winding paved way above the village roofs.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep are still kept on the Louch plateau: keep your dog on a lead around the barns and meadows, and close on the narrow paved way down.",
+      tips: "Start opposite the fire station below the village of Isola (870 m): about 4.8 km with 350 m of climb, 3 h as the Département lists. The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Boucle de Louch", url: "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html" },
+        { label: "Randoxygène: Boucle de Louch", url: "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.185283, lng: 7.051276, label: "Opposite the fire station below the village (Isola), the published start" },
+      desc: "A short loop from Isola over the Tinée and up through larches and birches to the old barns of the Louch plateau, back down through meadows on an old paved way: 4.8 km on the waymarked route, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-montagne-de-thiey': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Montagne de Thiey”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Moyen Pays guide, walk n°6: a lollipop, the track between the Nans car park (signpost 65) and the forest house (66) walked both ways, and the summit spur from signpost 69 to the top of Thiey (1,553 m) walked up and back the same way, as the guide’s directions say; the published 13 km, 720 m and 5 h cover the whole walk (drawn 12.70 km). Communes: Saint-Vallier-de-Thiey (start), Andon (Alpes-Maritimes). The line is the Département’s waymarked route 10 in OpenStreetMap (relation 11061340). Protected areas: none on the line. Roads: none; track (5.09 km) and path (7.59 km); 20 m beside the D6085 (primary) at the car park. OSM: no mountain_hiking (T2) on the line. No flocks or pastoral zone in the guide text. Dog rule: none found; the Département has no general lead rule and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking de Nans – Forêt domaniale de Nans – Montagne de Thiey – Crête de Thiey – Vallon de Nans (Saint-Vallier-de-Thiey, Andon)",
+      distance: 13,
+      elevation: 720,
+      hours: '5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Nans car park up through the black pines to the summit of Thiey and back down to signpost 69, then across the slope and down through a beech wood and the Vallon de Nans, as the Département publishes it (13 km, 720 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Nans car park by the road bridge on the D6085 (Route Napoléon), a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m, signpost 65), the guide’s start.",
+        "sequence": "From the Nans car park (signpost 65), first go up the track, keeping clear of the forest house (signpost 66). At signpost 67 turn right onto the ONF path of the Montagne de Thiey. A long zigzag climb at a steady gradient reaches a track (signpost 68) just after a spring; follow this track through the Forêt domaniale de Nans, planted with Austrian black pines, past signposts 69 and 70. At signpost 71 leave the track for a good path to the broad, bare summit of Thiey (1,553 m). Come back down the same way to signpost 69, where you leave the track for the Canaux path, a long traverse across the slope. After crossing the Crête de Thiey, go down through a fine beech wood to signpost 178. The way back to the car park is easy, along the Vallon de Nans via signposts 72, 127 and 66.",
+        "switches": "Up the track from the car park (65) past the forest house (66); right at 67 on the ONF path, zigzag up past a spring to the track (68); along the track through the black pines past 69 and 70; at 71 onto the path to the summit of Thiey; back the same way to 69; the Canaux path across the slope and over the Crête de Thiey; down through the beech wood to 178; along the Vallon de Nans via 72, 127 and 66 back to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Montagne de Thiey (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the broad, bare summit of the Montagne de Thiey with the sea and the Estérel in the distance): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13 km from The Nans car park on the D6085 (Saint-Vallier-de-Thiey), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 30 OSM ways along the published line, 12.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Nans car park, follow the Département’s route 10 up the track past signposts 65 and 66, right at 67 up the ONF path, along the track past 68, 69 and 70 to 71 and the summit, then back to 69 and down the Canaux path via 178, 72 and 127 to the start, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 13 km, 720 m of climb, 5 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Moyen Pays, walk n°6). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11061340)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Montagne de Thiey” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°6 «Montagne de Thiey»: route, figures and signposts",
+          "OpenStreetMap relation 11061340 «Montagne de Thiey», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The climb is long, 720 m in all, on a zigzag path at a steady gradient, and the summit is open: give your dog rests and water on the way up"],
+      terrainType: "Forest tracks and mountain paths",
+      shadeDescription: "Mostly shaded (about two thirds of the walk): the black-pine forest on the climb and the beech wood on the way down; the summit and its upper slopes are bare.",
+      terrainDescription: "A steady zigzag path and forest tracks climb through the Forêt domaniale de Nans, planted with Austrian black pines, to the broad, bare summit of Thiey, a viewpoint over the sea, the Estérel, the Maures, the Verdon mountains and the Mercantour. The way back crosses the slope, passes the Crête de Thiey and goes down through a beech wood and the Vallon de Nans, through bare pastures, garrigue smelling of thyme and conifer and broadleaf woods, with wild peonies in spring.",
+      waterDescription: "The guide mentions a spring just before the track at signpost 68, but does not say whether it runs all year or is safe to drink. Bring water and a bowl for your dog.",
+      dogNotes: "The car park is on the Route Napoléon (D6085): keep your dog on a lead getting out of the car and until you are on the track.",
+      tips: "Start at the Nans car park on the D6085, a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m): 13 km with 720 m of climb, 5 h as the Département lists. The Département advises April to November; the guide recommends a mistral day for the clearest view from the summit. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Montagne de Thiey", url: "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html" },
+        { label: "Randoxygène: Montagne de Thiey", url: "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html" },
+        { label: "Randoxygène guide Moyen Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.38,"note":"The Département’s waymarked route goes about 2051 m up to the summit of the Montagne de Thiey and back here, as the guide describes."}],
+      startPoint: { lat: 43.71966, lng: 6.860177, label: "The Nans car park on the D6085 (Saint-Vallier-de-Thiey), the published start" },
+      desc: "A loop from the Nans car park on the Route Napoléon up through black pines to the bare summit of Thiey, with views from the sea to the Mercantour, back through a beech wood: 13 km, 5 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-mont-d-auvare-croix-sur-roudoule': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Tour du Mont d’Auvare”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène Moyen Pays guide, walk n°24: a loop from La Croix-sur-Roudoule and back; the guide gives a rounded 10 km, but the waymarked line measures 8.44 km (16% less), so the distance is measured on the waymarked route; the published 720 m and 4 h are kept. Communes: La Croix-sur-Roudoule (start), Auvare (Alpes-Maritimes). The line is the Département’s waymarked route 27 in OpenStreetMap (relation 11059197), on the GR510 for the climb. The guide’s optional climb from the “col du petit Mont” (1,267 m) to the summit of the Mont d’Auvare (1,457 m, 1 h extra there and back, by a goat path, which the guide also calls a “variante”) is an add-on off the loop, not part of the walk or its figures; the loop itself has no alternative route. Protected areas: none on the line. Roads: none; path (5.41 km) and track (3.02 km); the walk crosses the road at the relais (signpost 227). OSM mountain_hiking (T2) 0.8 km: caution line. No flocks or pastoral zone in the guide text (a bergerie is passed). Dog rule: none found; the Département has no general lead rule and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Croix-sur-Roudoule – Crête du Cloutas – Col du Mont – Ravin de Favière – Auvare (La Croix-sur-Roudoule, Auvare)",
+      distance: 8.4,
+      elevation: 720,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Croix-sur-Roudoule up through black pines to the Col du Mont, round the north side of the Mont d’Auvare and down to Auvare, back along the south slope, as the Département publishes it (8.4 km on the waymarked route, 720 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of La Croix-sur-Roudoule (850 m, signpost 231), the guide’s start.",
+        "sequence": "From the village square, take the street to the right of the Chapelle du Rosaire (signpost 231) to the fountain and wash-house. Follow the GR510 waymarks along a track; at the water reservoir the path climbs in zigzags, crossing the track twice. Reach a small col, then enter a forest of Austrian black pines. Reach the Crête du Cloutas, then a first col known locally as the “col du petit Mont” (1,267 m), and carry on across the north slope. After the Col du Mont (1,283 m, signpost 225), go down to Auvare by the Ravin de Favière (1,082 m, signpost 226). Take the old path along the rock walls to the road at the relais (1,088 m, signpost 227). Follow a track to the Bergerie de Ville Haute (950 m), and stay on it across the slope to a distinctive hairpin (signpost 231a). Take the path on the right back up to the village (signpost 231).",
+        "switches": "Right of the Chapelle du Rosaire (231) to the fountain and wash-house; GR510 along the track, zigzag up from the reservoir, crossing the track twice; small col, into the black pines; Crête du Cloutas and the “col du petit Mont”; across the north slope to the Col du Mont (225); down the Ravin de Favière (226) to Auvare; the old path along the rock walls to the road at the relais (227); track to the Bergerie de Ville Haute and across the slope to the hairpin (231a); right up the path to the village (231).",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Tour du Mont d’Auvare (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the village of Auvare below the Mont d’Auvare, or the path along the rock walls above the Ravin de Favière): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.4 km from The village square of La Croix-sur-Roudoule (La Croix-sur-Roudoule), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 10 OSM ways along the published line, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village square of La Croix-sur-Roudoule, follow the GR510 up past the reservoir to the Crête du Cloutas, then the Département’s route 27 across the north slope to the Col du Mont (225), down via 226 and 227 to Auvare and back along the track past 231a to signpost 231, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10 km (8.4 km measured on the waymarked route), 720 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Moyen Pays, walk n°24). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11059197)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Tour du Mont d’Auvare” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°24 «Tour du Mont d’Auvare»: route, figures and signposts",
+          "OpenStreetMap relation 11059197 «Tour du Mont d'Auvare», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 14,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 0.8 km is mapped as a mountain path (T2), and the old path below Auvare runs along rock walls: keep your dog close and take these stretches slowly","The climb up the west and north slopes is quick and steady, and the way back along the south slope is sunny with very little shade: start early on warm days and carry plenty of water for your dog"],
+      terrainType: "Mountain paths and tracks",
+      shadeDescription: "Little shade (about a seventh of the walk): the black-pine forest after the first col; the climb from the village and the south slope back are open and sunny.",
+      terrainDescription: "The GR510 climbs quickly in zigzags from the village into a forest of Austrian black pines and up the Crête du Cloutas, then a path crosses the north side of the Mont d’Auvare above the Roudoule valley, with the Dôme de Barrot to the north. The way down by the Ravin de Favière and an old path along rock walls reaches the village of Auvare; the return on tracks along the south slope is easier and sunny.",
+      waterDescription: "The guide mentions the fountain and wash-house in La Croix-sur-Roudoule at the start, but not whether it is drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The guide offers an extra climb to the summit of the Mont d’Auvare by a goat path; it is not part of this walk, so stay on the loop with your dog. Keep your dog on a lead where the walk crosses the road at the relais and past the Bergerie de Ville Haute.",
+      tips: "Start on the village square of La Croix-sur-Roudoule (850 m): about 8.4 km with 720 m of climb, 4 h as the Département lists. The Département advises April to November. The guide recommends a visit to the village of Auvare on the way. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Tour du Mont d’Auvare", url: "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html" },
+        { label: "Randoxygène: Tour du Mont d’Auvare", url: "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html" },
+        { label: "Randoxygène guide Moyen Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.987037, lng: 6.875737, label: "The village square of La Croix-sur-Roudoule (La Croix-sur-Roudoule), the published start" },
+      desc: "A loop from La Croix-sur-Roudoule up through black pines round the north side of the Mont d’Auvare, down to the village of Auvare and back along the sunny south slope: 8.4 km on the waymarked route, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-mont-agaisen-sospel': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Boucle du Mont Agaisen”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Moyen Pays n°45): up from Sospel on the GR GTM to the Collet du Mont Agaisen (666 m), a short there-and-back on the old military road to the summit (751 m), then round the north side on the GR52A and down to Sospel; the published 9 km, 460 m and 3 h 30 cover the whole walk (drawn line 8.61 km). Commune: Sospel. The whole line lies in the outer zone (aire d’adhésion) of the Parc national du Mercantour, which has no dog rule. Roads: no tertiary or bigger on the line (10 m beside the D 2204 at the start); quiet lanes and village streets 2.94 km of 8.59 km (34%: unnamed lanes 1.65 km, Chemin de Cantamerlo 0.43 km, Chemin du Vier 0.30 km, Route de Berrins, Boulevard Charles de Gaulle, Pont de la Libération); paths 5.39 km, steps 0.18 km, track 0.08 km. OSM: no mountain_hiking (T2) on the line. No flocks in the guide text. Dog rule: none; the Département has no general lead rule on its walks and no municipal dog order was found for Sospel.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sospel – Collet du Mont Agaisen – Mont Agaisen (Sospel)",
+      distance: 9,
+      elevation: 460,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Sospel up to the Collet du Mont Agaisen, with a short there-and-back to the summit, then round the north side and back down to the village, as the guide publishes it (9 km, 460 m of climb, 3 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bridge over the Bévéra in the centre of Sospel, the guide’s start.",
+        "sequence": "From the bridge over the Bévéra in the centre of the village, follow a road to the right for about 200 m, then turn left and climb a flight of steps to the primary-school square (signpost 72). Go up the road to a hairpin bend (signposts 73 and 74), where the GR GTM begins: a wide, even path climbs along a small valley to a road, which you follow north for about 250 m (signpost 75). Take the path on the right that climbs to a junction (signpost 84), then carry on more or less level, heading south-east towards the Mont Agaisen, to the collet of the same name (666 m, signpost 83). Take the short there-and-back on the old military road (signpost 82) to the summit of the Mont Agaisen (751 m), with a view over the Sospel basin and the blockhouse on top; paragliders often take off here. Back at the collet, go round the mountain on its north side on the GR52A, then go steadily down towards Sospel, crossing a small road twice. Return to the start past signpost 81.",
+        "switches": "Right along the road 200 m, left up the steps to the school square (72); up the road to the hairpin (73, 74), then the GR GTM up the valley; north along the road 250 m (75); right up the path to the junction (84); roughly level south-east to the Collet du Mont Agaisen (83); there and back on the military road (82) to the summit; round the north side on the GR52A and down, crossing a small road twice; past 81 back to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Boucle du Mont Agaisen (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit of the Mont Agaisen with its blockhouse, looking down on Sospel and the Bévéra basin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The bridge over the Bévéra in the centre of Sospel (Sospel), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 39 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the bridge over the Bévéra in Sospel, go up past signposts 72, 73 and 74 onto the GR GTM, then right at 84 along to the Collet du Mont Agaisen (83), up to the summit by 82 and back, then down round the north side on the GR52A past signpost 81 to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km, 460 m of climb, 3 h 30, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Moyen Pays, walk n°45). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11068809)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Boucle du Mont Agaisen” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°45 «Boucle du Mont Agaisen»: route, figures and signposts",
+          "OpenStreetMap relation 11068809 «Boucle du mont Agaisen», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Wide paths, lanes and steps",
+      shadeDescription: "Little shade: only about a quarter of the walk is under trees.",
+      terrainDescription: "A wide, even path climbs out of Sospel along a small valley, then a path runs almost level round to the Collet du Mont Agaisen, inside the outer zone of the Parc national du Mercantour. The rounded summit, an army firing range until 1939, carries an old blockhouse and a paragliding take-off, with a view over the Sospel basin watered by the Bévéra. The first and last stretches are on lanes and steps in Sospel.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Mountain bikers have built a downhill track on the Mont Agaisen and paragliders take off from the summit: keep your dog close on the way down and away from the take-off area.",
+      tips: "Start at the bridge over the Bévéra in the centre of Sospel (350 m): 9 km with 460 m of climb, 3 h 30 as the Département lists. The Département advises April to November. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      sourceLinks: [
+        { label: "Randoxygène: Boucle du Mont Agaisen", url: "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html" },
+        { label: "Randoxygène: Boucle du Mont Agaisen", url: "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html" },
+        { label: "Randoxygène guide Moyen Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.74,"note":"The Département’s waymarked route goes about 792 m up to the summit of the Mont Agaisen and back here, as the guide describes."}],
+      startPoint: { lat: 43.877831, lng: 7.447387, label: "The bridge over the Bévéra in the centre of Sospel (Sospel), the published start" },
+      desc: "A loop from Sospel up a wide path to the Collet du Mont Agaisen, a short climb to the summit blockhouse and back down round the north side over the Sospel basin: 9 km, 3 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-circuit-de-lourquiere-peillon': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit de Lourquière”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier n°24): a lollipop, from the Grave de Peille station up to La Colle and the Vallon de Galembert, across the Lacs plateau to Saint-Martin de Peille, down the Ravin de Saint-Martin to Peillon and back to La Grave the way you came up; the published 11 km, 520 m and 4 h cover the whole walk (drawn line 10.72 km). Communes: Peille, Peillon. Protected areas: none on the line. Roads: no tertiary or bigger on the line; quiet lanes 2.36 km of 10.69 km (22%: Route de Lacs 1.67 km, the guide’s small access road across the plateau; Chemin du Nougairet 0.41 km; unnamed service roads 0.28 km); paths 7.88 km, track 0.36 km. OSM: no mountain_hiking (T2) on the line. The path passes below the Baus Roux climbing crag but does not climb it. No flocks in the guide text. Dog rule: none; the Département has no general lead rule on its walks and no municipal dog order was found for Peille or Peillon.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Grave de Peille – La Colle – Vallon de Galembert – Plateau des Lacs – Saint-Martin de Peille – Peillon (Peille, Peillon)",
+      distance: 11,
+      elevation: 520,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the Grave de Peille station: up to La Colle, round by the Vallon de Galembert, the Lacs plateau and Peillon, with the climb from La Grave walked both ways, as the guide publishes it (11 km, 520 m of climb, 4 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Grave de Peille railway station, the guide’s start.",
+        "sequence": "From the Grave de Peille station stop (signpost 574), follow a small road south for 500 m, then cross the railway line on the left (barrier, signpost 575). A path climbs through a pinewood, facing the big quarries and the cement works. Climb across the mountainside past signposts 606, 607 and 608 to the small ridge of La Colle (430 m), with a view of Peillon and the Pointe de Lourquière. Traverse above the cemetery and soon cross the “lou Calada” path coming up from the village (signpost 580). Keep climbing up the deep Vallon de Galembert, first on the right bank below the cliffs of the Baus Roux (a climbing crag), then on the left bank after a stone bridge. At a second arched bridge (signpost 581) turn right and climb south to the residential plateau of Les Lacs (600 m, signpost 582). Follow the small access road south, almost level between houses, for about 2 km to the hamlet of Saint-Martin de Peille. There take the path on the right (west, signpost 583) that goes down the Ravin de Saint-Martin, below the cliffs of the Pointe de Lourquière (678 m), to Peillon (signpost 584). After a look round the village, go back to La Grave the way you came up.",
+        "switches": "South on the small road 500 m, left over the railway at the barrier (575); up through the pinewood past 606, 607 and 608 to La Colle; above the cemetery, across the “lou Calada” path (580); up the Vallon de Galembert, right bank then left bank after the stone bridge; right at the second arched bridge (581), up south to the Lacs plateau (582); south along the access road about 2 km to Saint-Martin de Peille; right (west) at 583 down the Ravin de Saint-Martin to Peillon (584); back to La Grave the way you came up.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit de Lourquière (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the perched village of Peillon among olive terraces and cypresses, with the limestone cliffs of the Pointe de Lourquière above): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11 km from The Grave de Peille railway station (Peille), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 42 OSM ways along the published line, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Grave de Peille station (signpost 574), go south and over the railway at 575, then up past 606, 607 and 608 to La Colle, up the Vallon de Galembert to 581 and the Lacs plateau (582), along the lane to Saint-Martin de Peille, down at 583 to Peillon (584) and back the way you came, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11 km, 520 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°24). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 13491087)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit de Lourquière” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°24 «Circuit de Lourquière»: route, figures and signposts",
+          "OpenStreetMap relation 13491087 «Circuit de Lourquière», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","You cross the railway line at a barrier near the start: keep your dog on a short lead there","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Paths, paved mule paths and a quiet lane",
+      shadeDescription: "Little shade: only about a quarter of the walk is under trees, mostly the pinewood on the first climb.",
+      terrainDescription: "A path climbs through a pinewood above the Paillon valley, with the quarries and cement works in view at first, to the small ridge of La Colle and up the deep Vallon de Galembert past old arched bridges. A quiet lane runs almost level across the residential Lacs plateau before a path drops down the Ravin de Saint-Martin, below the limestone cliffs of the Pointe de Lourquière, to the perched village of Peillon among terraces, olive trees and cypresses.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The 2 km lane across the Lacs plateau runs between private properties: keep your dog close there and in the narrow streets of Peillon.",
+      tips: "Start at the Grave de Peille railway station (250 m), reached by the RD 21 from the Pont de Peille; trains run from Nice Saint-Roch. 11 km with 520 m of climb, 4 h as the Département lists. Don’t try to drive to Peillon: the guide says access is limited and parking almost impossible. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit de Lourquière", url: "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html" },
+        { label: "Randoxygène: Circuit de Lourquière", url: "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":8.45,"note":"The Département’s waymarked route goes about 102 m out to Chapelle des Pénitents blancs and back here, as the guide describes."}],
+      startPoint: { lat: 43.79215, lng: 7.379616, label: "The Grave de Peille railway station (Peille), the published start" },
+      desc: "A loop from the Grave de Peille station up a pinewood path and the Vallon de Galembert, across the Lacs plateau and down below the cliffs of the Pointe de Lourquière to the perched village of Peillon: 11 km, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-pointe-siricocca-sainte-agnes': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Pointe Siricocca”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier n°7): a lollipop, from Sainte-Agnès along the Peyre Grosse path and up the Ravin de Verroux to the Col de Verroux (935 m), a there-and-back to the Pointe Siricocca, down the east side and back along the Ravin de Merthéa track, with the Ravin de Verroux track walked both ways; the published 10 km, 530 m and 4 h cover the whole walk (drawn line 10.15 km). Commune: Sainte-Agnès. Protected areas: none on the line. Roads: no tertiary or bigger on the line; the Route du Col des Banquettes (unclassified) 0.63 km of 10.13 km (6%) at the start; paths 6.77 km, tracks 2.73 km. OSM: no mountain_hiking (T2) on the line. The guide says a flock of ewes often shelters in the fort on the summit in winter: PATOU line and the guide’s advice to keep dogs on a lead near flocks. Dog rule: none; the Département has no general lead rule on its walks and no municipal dog order was found for Sainte-Agnès.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sainte-Agnès – Ravin de Verroux – Col de Verroux – Pointe Siricocca (Sainte-Agnès)",
+      distance: 10,
+      elevation: 530,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Sainte-Agnès up the Ravin de Verroux to the Col de Verroux, with a there-and-back to the Pointe Siricocca and the Ravin de Verroux track walked both ways, as the guide publishes it (10 km, 530 m of climb, 4 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the big car park at the entrance to Sainte-Agnès, opposite the Chapelle Saint-Sébastien, the guide’s start.",
+        "sequence": "From the big entrance car park (signpost 440), follow the road to the Col des Banquettes for about 300 m, then take the Peyre Grosse path on the right (signpost 441). After a short descent (signpost 442) it runs level and soon gives way to a level track. After about 500 m leave the track for the wide path on the left (signpost 443) that climbs the Ravin de Verroux. Leave the Col des Banquettes on your left (signpost 444) and gain height steadily round the Pointe Siricocca (signpost 445) to an abandoned farmhouse below the springs of the Borrigo. A wide stone-built military road leads easily to the Col de Verroux (935 m, signpost 446), where the coast and the bay of Menton suddenly come into view. Climb to the Pointe Siricocca and back on a very good path, return to the col, then go down the east side towards the Ravin de Merthéa on a winding path (signpost 447), followed 200 m lower by a stony track. Follow this track to the right, almost level, for 1.5 km towards the Col des Banquettes (west), then take a short cut (signpost 494) that leads quickly back to the Ravin de Verroux and the right-bank track you took on the way out, and back to Sainte-Agnès.",
+        "switches": "Along the road 300 m, right on the Peyre Grosse path (441); short descent (442), then level to a level track; left after about 500 m up the Ravin de Verroux (443); Col des Banquettes on your left (444), round the Pointe Siricocca (445) to the abandoned farmhouse; military road to the Col de Verroux (446); there and back to the Pointe Siricocca; down the east side on the winding path (447), right along the track 1.5 km; short cut at 494 back to the Ravin de Verroux and the outward track to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Pointe Siricocca (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the thick stone walls of the old fort on the Pointe Siricocca with the Menton Riviera below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The big car park at the entrance to Sainte-Agnès (Sainte-Agnès), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 27 OSM ways along the published line, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the entrance car park in Sainte-Agnès (signpost 440), go along the road then right on the Peyre Grosse path at 441, up the Ravin de Verroux from 443 to the Col de Verroux (446), up to the Pointe Siricocca and back, then down at 447 and along the track to the short cut at 494 back to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10 km, 530 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°7). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 13506859)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Pointe Siricocca” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°7 «Pointe Siricocca»: route, figures and signposts",
+          "OpenStreetMap relation 13506859 «Pointe Siricocca», operator Département des Alpes-Maritimes: the waymarked line",
+          "Département des Alpes-Maritimes, Randoxygène guide: near flocks, keep your dog on a lead («tenez-le en laisse»)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Mule paths, an old military road and tracks",
+      shadeDescription: "Well shaded: nearly all the line runs through woodland, much of it holm-oak coppice.",
+      terrainDescription: "A level path and a track lead out of Sainte-Agnès, the highest coastal village in Europe, before a wide path climbs the Ravin de Verroux round the Pointe Siricocca to the broad Col de Verroux, where the coast comes into view. A very good old military path climbs the north side, covered in holm-oak coppice, to the fort on the summit, with views over the Menton Riviera and the peaks behind. The way back follows a stony track almost level towards the Col des Banquettes.",
+      waterDescription: "The path passes an abandoned farmhouse below the springs of the Borrigo, but the Département gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "In winter a flock of ewes often shelters in the old fort on the Pointe Siricocca: keep your dog on a lead near the summit, as the Département’s guide asks near flocks.",
+      tips: "Start at the big entrance car park of Sainte-Agnès, opposite the Chapelle Saint-Sébastien (600 m), reached from the Menton exit of the A8 by the Cabrolles link road and the RD 22: 10 km with 530 m of climb, 4 h as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      sourceLinks: [
+        { label: "Randoxygène: Pointe Siricocca", url: "https://randoxygene.departement06.fr/" },
+        { label: "Randoxygène: Pointe Siricocca", url: "https://randoxygene.departement06.fr/" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.71,"note":"The Département’s waymarked route goes about 870 m out and back here, as the guide describes."}],
+      startPoint: { lat: 43.802378, lng: 7.45827, label: "The big car park at the entrance to Sainte-Agnès (Sainte-Agnès), the published start" },
+      desc: "A loop from Sainte-Agnès up the wooded Ravin de Verroux to the Col de Verroux and the old fort on the Pointe Siricocca, with the Menton Riviera below: 10 km, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-camp-romain-le-rouret': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Camp Romain”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier n°37): a lollipop, from the town hall up to the hillock of Saint-Pons (signpost 295), round by the Vallon de Baume Robert, the Gorge des Trucs and the track to the Camp Romain (479 m), back down through the Bois du Rouret, with the stretch between the start and signpost 295 walked both ways; the published 7 km, 240 m and 2 h 30 cover the whole walk (drawn line 6.63 km). Communes: Le Rouret, Châteauneuf-Grasse. Protected areas: none on the line. Roads: no tertiary or bigger on the line; quiet lanes 1.57 km of 6.62 km (24%: Chemin des Pierres de Moulin 0.92 km, Chemin du Castellet 0.47 km, Chemin du Pont Romain, Chemin de Beaume Robert, Impasse du Bouffaïre); tracks 3.36 km, paths 1.69 km. OSM: no mountain_hiking (T2) on the line. No flocks in the guide text. Dog rule: none; the Département has no general lead rule on its walks and no municipal dog order was found for Le Rouret or Châteauneuf-Grasse.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Rouret – Saint-Pons – Gorge des Trucs – Bois du Rouret – Camp Romain (Le Rouret, Châteauneuf-Grasse)",
+      distance: 7,
+      elevation: 240,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Le Rouret up to the Camp Romain and back through the Bois du Rouret, with the first stretch to signpost 295 walked both ways, as the guide publishes it (7 km, 240 m of climb, 2 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park behind the town hall in Le Rouret, the guide’s start.",
+        "sequence": "From the car park behind the town hall, turn left (signpost 294) onto the Chemin des Pierres du Moulin, which soon becomes a path, and climb to the Chemin du Castellet on a hillock at the top of the Saint-Pons quarter (360 m, signpost 295). Go straight down the Chemin du Pont Romain (signpost 296), cross the Vallon de Baume Robert and carry on along the small road to an old wash house. Take a ramp on the left to the start of a path (signpost 297) that climbs north among oaks and pines. At the top of the little valley (the Gorge des Trucs) turn left onto a track (410 m, signpost 298) and follow it up to its end (479 m) at the Camp Romain. Plants hide the old walls, but the view takes in the Loup basin, the villages of Bar-sur-Loup and Gourdon and the long wall of the Cheiron. Go back down the track you partly came up (signpost 298) into the Bois du Rouret; lower down, pass a barrier and a big reservoir and carry on left along the track (signpost 299). It soon gives way to a small road that joins the way you came (signpost 295) and leads back to the start.",
+        "switches": "Left at 294 on the Chemin des Pierres du Moulin, up to the Chemin du Castellet (295); straight down the Chemin du Pont Romain (296), over the Vallon de Baume Robert to the old wash house; left up the ramp to the path (297), north among oaks and pines; left on the track at 298 up to its end at the Camp Romain; back down the track (298) into the Bois du Rouret, past the barrier and the reservoir, left on the track (299); small road back to 295 and the way you came to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Camp Romain (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Camp Romain over the Loup basin to Bar-sur-Loup, Gourdon and the Cheiron): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The car park behind the town hall (Le Rouret), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park behind the town hall in Le Rouret, go left at signpost 294 up to 295, then down the Chemin du Pont Romain at 296, up the path at 297 to the track at 298 and the Camp Romain, then back down past 299 to 295 and the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km, 240 m of climb, 2 h 30, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°37). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11104037)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Camp Romain” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°37 «Camp Romain»: route, figures and signposts",
+          "OpenStreetMap relation 11104037 «Le Camp romain», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, paths and quiet lanes",
+      shadeDescription: "Some shade: about a third of the walk is under oaks and pines; the lanes and the top of the track are more open.",
+      terrainDescription: "Lanes and a short path lead out of Le Rouret over the Vallon de Baume Robert, then a path climbs north among oaks and pines through the Gorge des Trucs to a track up the Bois du Rouret, a long slope of downy oaks. At the top, on a crest above the gorges of the Loup, the low Iron Age walls of the Camp Romain hide in the vegetation, with a wide view over the Loup basin to the Cheiron.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The first and last stretches follow lanes through the houses of the Saint-Pons quarter: keep your dog close there.",
+      tips: "Start at the car park behind the town hall in Le Rouret (310 m): 7 km with 240 m of climb, 2 h 30 as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      sourceLinks: [
+        { label: "Randoxygène: Camp Romain", url: "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html" },
+        { label: "Randoxygène: Camp Romain", url: "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.17,"note":"The Département’s waymarked route goes about 835 m out and back here, as the guide describes."}],
+      startPoint: { lat: 43.67461, lng: 7.004474, label: "The car park behind the town hall (Le Rouret), the published start" },
+      desc: "A loop from Le Rouret up through oak and pine woods to the Iron Age walls of the Camp Romain, with a wide view over the Loup basin to the Cheiron: 7 km, 2 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-val-de-siagne-le-tignet': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Val de Siagne”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier n°38): a lollipop, from the school car park in the Istre quarter down the Chemin de Grosse Colle to the Siagne, along the left bank to the Lignière footbridge, up the Vallon de l’Attelée and back over the hill to the outward track; the published 7 km, 230 m and 3 h cover the whole walk (drawn line 6.50 km). The facts’ start text also lists Le Rouret, which belongs to the next page of the guide (n°37); the start used is Le Tignet, where the line starts. Commune: Le Tignet. Protected areas: none on the line. Roads: no tertiary or bigger on the line; quiet lanes 1.59 km of 6.49 km (24%: Chemin des Planasteaux 0.90 km, unnamed 0.28 km, Traverse des Planasteaux 0.27 km, Avenue de l’Hôtel de Ville 0.14 km); paths 4.09 km, tracks 0.78 km. OSM: no mountain_hiking (T2) on the line. The guide warns about walking under the weakened pillar of the old railway viaduct and about the flow of the Siagne along the banks. No flocks in the guide text. Dog rule: none; the Département has no general lead rule on its walks and no municipal dog order was found for Le Tignet.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Tignet – Siagne – Passerelle de Lignière – Vallon de l’Attelée (Le Tignet)",
+      distance: 7,
+      elevation: 230,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Le Tignet down to the Siagne, along the river and back up the Vallon de l’Attelée, with the stretch near the start walked both ways, as the guide publishes it (7 km, 230 m of climb, 3 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park opposite the school in the Istre quarter of Le Tignet, the guide’s start.",
+        "sequence": "From the car park (signpost 110), follow the Traverse des Planasteaux south, then on the right (signpost 111) the Chemin de Grosse Colle, a track that goes down among pines, oaks, mimosas and heather (signpost 111a). Cross the old railway line (signpost 112) and carry on along a path through lower vegetation (a fire burnt here in 1986) to the banks of the Siagne. Follow the old rural path known as the Chemin de Saint-Cassien along the left bank: it passes a pillar of the old railway viaduct (take care under this weakened structure) and winds through cork oaks, maritime pines, elms, hazels and a remarkable gallery forest of hornbeams. At the level of the Lignière footbridge (signpost 113) stay on the left bank, cross the Vallon de l’Attelée and climb across the slope to an almost level path through chestnut trees (signpost 114) that goes up the valley. After 1.5 km leave it (signpost 115), go down to the left (west), cross back over the valley and climb the opposite slope through mimosas to a track (signpost 116), which soon meets the way you came. Go back to the start the way you came.",
+        "switches": "South along the Traverse des Planasteaux, right on the Chemin de Grosse Colle (111, 111a); over the old railway (112), path down to the Siagne; left bank on the Chemin de Saint-Cassien past the viaduct pillar; stay on the left bank at the Lignière footbridge (113), over the Vallon de l’Attelée; almost level up the valley through chestnuts (114); left down after 1.5 km (115), back over the valley and up through mimosas to the track (116); back the way you came to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Val de Siagne (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chemin de Saint-Cassien along the Siagne under the hornbeam gallery forest, or the ruined pillar of the old viaduct): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The car park opposite the school, Istre quarter (Le Tignet), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 24 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the school car park in Le Tignet (signpost 110), go south and right down the Chemin de Grosse Colle at 111, over the old railway at 112 to the Siagne, along the left bank to the Lignière footbridge (113), up the Vallon de l’Attelée past 114 and 115, then up to the track at 116 and back, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km, 230 m of climb, 3 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°38). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11104253)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Val de Siagne” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°38 «Val de Siagne»: route, figures and signposts",
+          "OpenStreetMap relation 11104253 «Val de Siagne», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The path passes a pillar of the old railway viaduct, a weakened structure: don’t linger underneath, as the Département warns","The flow of the Siagne can make the riverbank path hard going: check the water level and keep your dog out of the current","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Riverside paths, forest tracks and quiet lanes",
+      shadeDescription: "Mostly shaded: nearly three quarters of the walk runs under trees, along the river and through the chestnut woods.",
+      terrainDescription: "A track drops from Le Tignet among pines, oaks, mimosas and heather, then a path through lower growth left by the 1986 fire reaches the Siagne. The old Chemin de Saint-Cassien follows the river’s bends on the left bank, past a pillar of the ruined 1889 railway viaduct and through cork oaks, maritime pines, elms, hazels and a gallery forest of hornbeams, before a level path through chestnut woods climbs the Vallon de l’Attelée.",
+      waterDescription: "The walk follows the Siagne, but the Département gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog away from the current where the path runs along the Siagne, and keep it with you under the old viaduct pillar.",
+      tips: "Start at the car park opposite the school in the Istre quarter of Le Tignet (250 m), reached from Grasse by the RD 6085 and the RD 2562 through Peymeinade: 7 km with 230 m of climb, 3 h as the Département lists. The guide gives it for the whole year and says it is pleasant even in summer. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      sourceLinks: [
+        { label: "Randoxygène: Val de Siagne", url: "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html" },
+        { label: "Randoxygène: Val de Siagne", url: "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.630446, lng: 6.843741, label: "The car park opposite the school, Istre quarter (Le Tignet), the published start" },
+      desc: "A loop from Le Tignet down to the Siagne, along the old Chemin de Saint-Cassien under hornbeams and cork oaks past the ruined viaduct, and back up through chestnut woods: 7 km, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-tour-de-la-marbriere-grasse': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Tour de la Marbrière”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier guide, walk n°40): the published 6 km, 360 m and 3 h 30 cover the whole loop; the drawn waymarked route measures 5.51 km (8% shorter, under the 10% limit). Commune: Grasse. Protected areas: none on the line. Roads: 50 m of the Route Napoléon (D6085, primary), crossed at the start; 190 m of the Chemin du champ de tir (unclassified, 3%) back to the car park; tracks 2.70 km and paths 2.56 km. OSM: no mountain_hiking (T2) on the line. The guide warns of hunting posts in the Bois de la Marbrière in autumn. The guide’s start line also names a Gourdon car park (740 m), which belongs to the next walk on the page; the step list, the 550–895 m climb and the line all start at the Aire du Chêne de l’Empereur (550 m). Dog rule: none found; the Département has no lead rule on its walks and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire du Chêne de l’Empereur – La Marbrière – Vallon de Rioucougourde – point 895 m (Grasse)",
+      distance: 6,
+      elevation: 360,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Route Napoléon up the GR4 and forest tracks to the 895 m point and back down a ridge path and the GR51 DFCI track, as the board publishes it (6 km, 360 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse, signpost b.80, the guide’s start.",
+        "sequence": "From the car park (signpost b.80), cross the busy Route Napoléon with care and pick up the GR4 (signpost b.60) at the start of the road to the tennis courts. Climb on this path, cross a first forest track and carry on across the slope to come out on a wide dirt track in the La Marbrière area (signpost b.67). Follow it to the right, cross the Vallon de Rioucougourde on a pretty stone bridge and climb to another junction of tracks. Take the right-hand track (east, signpost b.64) up to the 895 m point, with a ruin next to a survey marker (signpost b.63). From this high point take the quieter path down the ridge, with the Vallon des Bouillides on the east side, to the DFCI track that carries the GR51 (signpost b.62). Follow it to the right, pass the barrier and cross the Vallon de Rioucougourde again (605 m). A little further on (signpost b.61) join the tarmac road that leads to the tennis courts and the car park.",
+        "switches": "Across the Route Napoléon with care, up the GR4 by the tennis road (b.60); across a forest track, along the slope to the wide track at La Marbrière (b.67); right over the stone bridge in the Vallon de Rioucougourde; right at the track junction (east, b.64) up to the 895 m point (b.63); down the ridge path to the GR51 DFCI track (b.62); right past the barrier, over the Vallon de Rioucougourde (605 m); at b.61 the tarmac road back to the tennis courts and the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Tour de la Marbrière (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the 895 m point over the Siagne basin and Grasse, or the stone bridge over the Vallon de Rioucougourde): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The Aire du Chêne de l’Empereur car park on the Route Napoléon (Grasse), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 12 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aire du Chêne de l’Empereur car park (b.80), cross the Route Napoléon and go up the GR4 (b.60) to La Marbrière (b.67), then right at b.64 up to the 895 m point (b.63), down the ridge to the GR51 DFCI track (b.62) and back past b.61 to the car park, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km, 360 m of climb, 3 h 30, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°40). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11096786)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Tour de la Marbrière” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°40 «Tour de la Marbrière»: route, figures and signposts",
+          "OpenStreetMap relation 11096786 «Tour de la Marbrière», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk starts by crossing the Route Napoléon (D6085), a busy main road: keep your dog on a short lead and cross with care, as the guide warns","In autumn there are hunting posts in the Bois de la Marbrière: keep to the waymarked paths, as the guide asks, and keep your dog close","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and stony paths",
+      shadeDescription: "Partly shaded: just over half the walk runs under trees.",
+      terrainDescription: "A walk on the sunny lower slopes of the Plateau de Caussols, beside the Route Napoléon: the GR4 and wide dirt tracks climb through the Bois de la Marbrière and over a stone bridge in the Vallon de Rioucougourde. From the 895 m high point, with a ruin and a survey marker, a quieter path runs down the ridge above the Vallon des Bouillides, with wide views over the Siagne basin and Grasse.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead to cross the Route Napoléon at the start and on the short tarmac road back to the car park. In autumn keep your dog close and on the waymarked paths in the Bois de la Marbrière, where there are hunting posts.",
+      tips: "Start at the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse: 6 km with 360 m of climb, 3 h 30 as the Département lists. The Département gives it for the whole year. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Tour de la Marbrière", url: "https://randoxygene.departement06.fr/" },
+        { label: "Randoxygène: Tour de la Marbrière", url: "https://randoxygene.departement06.fr/" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.667318, lng: 6.921179, label: "The Aire du Chêne de l’Empereur car park on the Route Napoléon (Grasse), the published start" },
+      desc: "A loop from the Route Napoléon above Grasse up through the Bois de la Marbrière to an 895 m viewpoint over the Siagne basin, back down a ridge path: 6 km, 3 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-tour-du-cap-d-antibes': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Tour du Cap d'Antibes”, drawn on 65 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier guide, walk n°49): the published 5 km, 90 m and 2 h cover the whole loop; the drawn waymarked route measures 4.78 km. Commune: Antibes. Protected areas: none on the line. Roads: 30 m of tertiary (Boulevard John Fitzgerald Kennedy, with 40 m beside the D2559) where the walk touches the main road of the cape; quiet lanes 1.46 km of 4.77 km (31%, under half: Avenue de la Tour Gandolphe, Avenue Mrs. L. D. Beaumont, Avenue André Sella, Chemin de la Garoupe); footpaths 3.00 km and steps 0.28 km. Coastal-promenade check: the coast part is the Sentier de Tirepoil, tagged in OSM as cobbles, setts, ground and gravel (no concrete or asphalt), along wild limestone cliffs and coves, not town pavement; the Villa Eilenroc visit is optional. OSM: no mountain_hiking (T2) on the line. The guide warns of a narrow, uneven path and sudden dangerous waves in a mistral. Dog rule: none found; no binding dog rule was found for the Cap d’Antibes coastal path and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plage de la Garoupe – Cap Gros – Villa Eilenroc – Anse de l’Argent Faux (Antibes)",
+      distance: 5,
+      elevation: 90,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Plage de la Garoupe along the coastal path round the Cap d’Antibes and back through the cape on quiet lanes, as the board publishes it (5 km, 90 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park just past the Plage de la Garoupe on the Cap d’Antibes (signpost b.54), the guide’s start.",
+        "sequence": "From the Garoupe car park, just past the beach (signpost b.54), take the wide footpath along the coast, facing the ramparts of old Antibes, to a cove between two spits of land with a view over Antibes and the whole eastern Côte d’Azur. The path soon becomes a paved path (signpost b.55) that reaches Cap Gros, then runs beside the walls round the big grounds of the Château de la Garoupe and the Château de la Croé (signpost b.56): the winding, sometimes narrow path runs along the cliff edge round small coves. Go round the gardens of the Villa Eilenroc, on the tip of the cape, as far as the Anse de l’Argent Faux, then climb to the entrance gate of the Villa Eilenroc (signpost b.57). Follow the Avenue Beaumont (a dead end) until it meets the main road of the cape (D2559). Leave the main road for the Avenue de la Tour Gandolphe, which starts straight away on the right and leads back to the start.",
+        "switches": "Along the coast footpath from the Garoupe car park (b.54); the paved path at b.55 to Cap Gros; along the walls of the Garoupe and Croé grounds (b.56) on the narrow cliff path; round the Villa Eilenroc gardens to the Anse de l’Argent Faux; up to the villa gate (b.57); along the Avenue Beaumont to the D2559; right straight away into the Avenue de la Tour Gandolphe back to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Tour du Cap d'Antibes (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/littoral/tour-du-cap-d-antibes-9360.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the narrow coastal path along the white limestone cliffs and coves of the Cap d’Antibes): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5 km from The car park at the Plage de la Garoupe (Antibes), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 65 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Garoupe car park (b.54), follow the coastal path past b.55 to Cap Gros, then along the cliffs past b.56 round the cape to the Villa Eilenroc gate (b.57), and back along the Avenue Beaumont and the Avenue de la Tour Gandolphe, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5 km, 90 m of climb, 2 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°49). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 3662183)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Tour du Cap d'Antibes” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°49 «Tour du Cap d’Antibes»: route, figures and signposts",
+          "OpenStreetMap relation 3662183 «Tour du Cap d'Antibes», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","In a mistral, sudden and dangerous waves can sweep the coastal path, as the guide warns: don’t walk it in rough seas or storms","The coastal path is narrow and uneven and runs along the cliff edge: keep your dog on a short lead there","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Rocky coastal path and quiet lanes",
+      shadeDescription: "Almost no shade: the coastal path runs in full sun above the sea.",
+      terrainDescription: "A wide footpath and then a narrow, uneven coastal path, the old customs path, wind along the white limestone cliffs and deep coves of the Cap d’Antibes, squeezed between the sea and the walls of big private grounds. From the Villa Eilenroc, quiet lanes lead back through the cape among pines, old olive trees and villas.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the narrow, rocky coastal path above the sea: there is no fixed rule here, but the path runs at the cliff edge and is busy. About a third of the walk is on quiet lanes back through the cape, where you will meet cars.",
+      tips: "Start at the car park just past the Plage de la Garoupe on the Cap d’Antibes: 5 km with 90 m of climb, 2 h as the Département lists. The Département gives it for the whole year; avoid days of mistral and rough sea.",
+      sourceLinks: [
+        { label: "Randoxygène: Tour du Cap d'Antibes", url: "https://randoxygene.departement06.fr/littoral/tour-du-cap-d-antibes-9360.html" },
+        { label: "Randoxygène: Tour du Cap d'Antibes", url: "https://randoxygene.departement06.fr/littoral/tour-du-cap-d-antibes-9360.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.554036, lng: 7.137268, label: "The car park at the Plage de la Garoupe (Antibes), the published start" },
+      desc: "A loop from the Plage de la Garoupe along the rocky coastal path round the white cliffs and coves of the Cap d’Antibes, back on quiet lanes through the cape: 5 km, 2 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-circuit-de-l-esquillon-theoule': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit de l'Esquillon”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène loop (Pays Côtier guide, walk n°51): the guide gives 6 km, 140 m and 2 h; the drawn waymarked route measures 4.65 km, so the published 6 km (a round figure, 29% longer) is replaced by 4.7 km measured on the waymarked route; climb and time as published. Commune: Théoule-sur-Mer. Protected areas: about 8% of the line is in the Parc naturel départemental de l’Estérel near the Pointe de l’Esquillon, where dogs must be on a lead all year (règlement, arrêté of 17 December 2019, art. 6). Roads: no tertiary or bigger on the line; quiet residential lanes 0.43 km of 4.65 km (9%: Avenue Henri Matisse, Boulevard de l’Estérel); paths 2.81 km and DFCI tracks 1.40 km. Not a coastal promenade: a balcony path about 150 m above the sea, then pinewood, heath and forest tracks. OSM: no mountain_hiking (T2) on the line. Dog rule: the Estérel departmental park rules on the stretch inside the park; no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de l’Esquillon – Notre-Dame d’Afrique – Col de Théoule (Théoule-sur-Mer)",
+      distance: 4.7,
+      elevation: 140,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Col de l’Esquillon along a balcony path above the sea, up to Notre-Dame d’Afrique and back by a DFCI track and another balcony path, as the board publishes it (6 km in the guide, 4.7 km measured on the waymarked route, 140 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small car park on the Place Vert-Bisson at the Col de l’Esquillon (80 m), the guide’s start.",
+        "sequence": "From the small car park on the Place Vert-Bisson, walk up the Boulevard de l’Estérel towards the Miramar Estérel estate to the junction (105 m, signpost b.513). Follow the wide level path, once the way from Théoule-sur-Mer to Saint-Raphaël, and pass above the big cross that marks the landing of 15 August 1944. Cross the new cantilevered footbridge above an old stone quarry, a fine viewpoint. Carry on on the level until a path starts on the left (signpost b.512, GR653A). Climb slantwise through a pinewood and heather to the Notre-Dame d’Afrique monument, a metal statue (signpost b.511). Then take the Saoumes DFCI track south on the level, climb a little (signpost b.510) and go down towards the Col de Théoule (123 m). Just before the col, at a junction of tracks, cut the big bend by a short cut, then turn left (signpost b.506) onto a fine balcony path back to the Col de l’Esquillon and the car park.",
+        "switches": "Up the Boulevard de l’Estérel to b.513 (105 m); along the wide level path above the 1944 cross and over the footbridge; left at b.512 up the GR653A through pines and heather to Notre-Dame d’Afrique (b.511); south along the Saoumes DFCI track, up a little at b.510, down towards the Col de Théoule; short cut across the big bend, left at b.506 on the balcony path back to the Col de l’Esquillon.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit de l'Esquillon (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/littoral/circuit-de-l-esquillon-9364.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the balcony path above the red porphyry coves of the Estérel, or the Notre-Dame d’Afrique statue with the sea behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.7 km from The small car park on the Place Vert-Bisson at the Col de l’Esquillon (Théoule-sur-Mer), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 19 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place Vert-Bisson car park, go up the Boulevard de l’Estérel to b.513, then along the level path to b.512, up the GR653A to Notre-Dame d’Afrique (b.511), along the Saoumes DFCI track past b.510 and back from b.506 on the balcony path, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km (4.7 km measured on the waymarked route), 140 m of climb, 2 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°51). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 13495146)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit de l'Esquillon” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°51 «Circuit de l’Esquillon»: route, figures and signposts",
+          "OpenStreetMap relation 13495146 «Circuit de l'Esquillon», operator Département des Alpes-Maritimes: the waymarked line",
+          "Département des Alpes-Maritimes, règlement du parc naturel départemental de l’Estérel (arrêté of 17 December 2019), art. 6: dogs on a lead all year",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Balcony paths and DFCI tracks",
+      shadeDescription: "Little or no shade: a short climb through a pinewood, otherwise heath, tracks and balcony paths in full sun.",
+      terrainDescription: "An old level path about 150 m above the sea, once the way from Théoule-sur-Mer to Saint-Raphaël, takes the place of the missing customs path where the Côte d’Azur gives way to the red porphyry cliffs and coves of the Estérel. A path climbs through pines and heather to the Notre-Dame d’Afrique statue, and a DFCI track and another balcony path lead back.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead inside the Département’s Estérel park, on the stretch near the Pointe de l’Esquillon: its rules ask for a lead all year (“tenus en laisse toute l’année”). The walk starts on the Boulevard de l’Estérel, a quiet residential lane, with about 400 m of such lanes in all: keep your dog close there.",
+      tips: "Start at the small car park on the Place Vert-Bisson at the Col de l’Esquillon (80 m) in Théoule-sur-Mer: 4.7 km measured on the waymarked route (6 km in the guide) with 140 m of climb, 2 h as the Département lists. The Département gives it for the whole year.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit de l'Esquillon", url: "https://randoxygene.departement06.fr/littoral/circuit-de-l-esquillon-9364.html" },
+        { label: "Randoxygène: Circuit de l'Esquillon", url: "https://randoxygene.departement06.fr/littoral/circuit-de-l-esquillon-9364.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "Règlement du parc naturel départemental de l’Estérel (PDF)", url: "https://explorateursdesparcs.departement06.fr/sites/explorateurs_des_parcs/files/media/downloads/reglement_parc_de_lesterel.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.46,"note":"The Département’s waymarked route goes about 75 m out and back here, as the guide describes."}],
+      startPoint: { lat: 43.491394, lng: 6.937152, label: "The small car park on the Place Vert-Bisson at the Col de l’Esquillon (Théoule-sur-Mer), the published start" },
+      desc: "A loop from the Col de l’Esquillon along a balcony path above the red Estérel coast to the Notre-Dame d’Afrique statue, back by a DFCI track: 4.7 km, 2 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-circuit-du-grand-duc-mandelieu': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 4, Randoxygène (Alpes-Maritimes), Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit du Grand Duc”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène lollipop (Pays Côtier guide, walk n°52): the Barbossi DFCI track between the car park and the big junction (about 1.2 km) is walked both ways; the published 6 km, 220 m and 2 h cover the whole walk; the drawn waymarked route measures 6.38 km. Commune: Mandelieu-la-Napoule (forêt communale de Mandelieu). Protected areas: none on the line. Roads: no tertiary or bigger on the line (10 m beside the D92, crossed at the start); no lanes; tracks 4.57 km and paths 1.79 km. OSM: no mountain_hiking (T2) on the line. The guide’s start line also names the Col de l’Esquillon car park, which belongs to the walk before it on the page; the step list, the access notes and the line all start at the Grand Duc car park on the D92 (290 m). Dog rule: none found; the Département has no lead rule on its walks and no municipal order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Grand Duc – Piste DFCI de Barbossi – Sentier du Grand Duc – Piste des Fenouillers (Mandelieu-la-Napoule)",
+      distance: 6,
+      elevation: 220,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from the Tanneron road along the Barbossi DFCI track and down the Sentier du Grand Duc, back up on forest tracks and the Sentier des Chênes-Lièges, with the first 1.2 km walked both ways, as the board publishes it (6 km, 220 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Grand Duc car park (290 m) on the right of the D92 Tanneron road, 4 km from the centre of Mandelieu-la-Napoule, the guide’s start.",
+        "sequence": "From the car park, cross the Tanneron road (D92) to the Barbossi DFCI track (signpost b.470) and follow it for 1.2 km on the GR51. Reach a wide junction (350 m) with a board about the Mandelieu communal forest. Leave the GR and turn right (signpost b.475) onto the Sentier du Grand Duc, with fine views over the Bay of Cannes, the Îles de Lérins and the Siagne plain. Ignore two paths going off to the left, cross the track and carry on along the path, going down among cork oaks spared by past fires. Join a track and go down to the right (north) to a junction, then carry on to the left (signpost b.472) on the Piste des Fenouillers. At the next junction climb to the left (signpost b.473) to a platform with a reservoir, then take the Barbossi DFCI track to the left (signpost b.474), which climbs to the 316 m point. Leave the track for the pleasant Sentier des Chênes-Lièges on the left, which avoids the track and comes back to the big junction (signpost b.471) on the way you came. Go back to the car park along the Barbossi DFCI track, following the signs for Mandelieu.",
+        "switches": "Across the D92 to the Barbossi DFCI track (b.470), 1.2 km on the GR51 to the big junction; right on the Sentier du Grand Duc (b.475); ignore two paths on the left, across the track, down among cork oaks; right (north) down the track to a junction; left on the Piste des Fenouillers (b.472); left up to the reservoir (b.473); left on the Barbossi DFCI track (b.474) up to the 316 m point; left on the Sentier des Chênes-Lièges to the big junction (b.471); back along the Barbossi DFCI track to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit du Grand Duc (route description, Randoxygène guide)",
+            "url": "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Sentier du Grand Duc among cork oaks with the Bay of Cannes and the Îles de Lérins behind, or mimosa in flower in winter): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The Grand Duc car park on the D92 Tanneron road (Mandelieu-la-Napoule), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 11 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Grand Duc car park, cross the D92 to b.470 and go along the GR51 on the Barbossi DFCI track, then right at b.475 down the Sentier du Grand Duc, left at b.472, b.473 and b.474 back up, and along the Sentier des Chênes-Lièges to b.471 and back to the car park, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km, 220 m of climb, 2 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°52). The stored line follows the Département’s waymarked route in OpenStreetMap (relation 13506156)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit du Grand Duc” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°52 «Circuit du Grand Duc»: route, figures and signposts",
+          "OpenStreetMap relation 13506156 «Circuit du Grand Duc», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk starts by crossing the D92 Tanneron road: keep your dog on a lead to cross","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Shaded almost all the way, under cork oaks and forest.",
+      terrainDescription: "Wide DFCI forest tracks and woodland paths in the Mandelieu communal forest, in the Tanneron massif known for its mimosa. The Sentier du Grand Duc looks out over the Bay of Cannes, the Îles de Lérins and the Siagne plain, then goes down among cork oaks spared by past fires.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead to cross the D92 at the start. The rest of the walk is on forest tracks and paths with no roads; keep your dog close when you meet other walkers.",
+      tips: "Start at the Grand Duc car park on the D92, 4 km from the centre of Mandelieu-la-Napoule towards Tanneron (A8 exit Mandelieu-centre): 6 km with 220 m of climb, 2 h as the Département lists. The Département gives it for the whole year; the mimosa flowers from January to March. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit du Grand Duc", url: "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html" },
+        { label: "Randoxygène: Circuit du Grand Duc", url: "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.555093, lng: 6.918602, label: "The Grand Duc car park on the D92 Tanneron road (Mandelieu-la-Napoule), the published start" },
+      desc: "A loop from the Tanneron road above Mandelieu-la-Napoule down the Sentier du Grand Duc among cork oaks, with views over the Bay of Cannes and the Îles de Lérins: 6 km, 2 h as the Département des Alpes-Maritimes lists."
     }
   };
 

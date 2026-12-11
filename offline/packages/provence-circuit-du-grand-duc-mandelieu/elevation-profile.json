@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-du-grand-duc-mandelieu",
+  "distanceKm": 6.4,
+  "ascentM": 220,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 290
+    },
+    {
+      "km": 0.5,
+      "elev": 313
+    },
+    {
+      "km": 1,
+      "elev": 333
+    },
+    {
+      "km": 1.5,
+      "elev": 367
+    },
+    {
+      "km": 1.8,
+      "elev": 391
+    },
+    {
+      "km": 1.9,
+      "elev": 382
+    },
+    {
+      "km": 2.4,
+      "elev": 332
+    },
+    {
+      "km": 2.9,
+      "elev": 299
+    },
+    {
+      "km": 3.4,
+      "elev": 243
+    },
+    {
+      "km": 3.5,
+      "elev": 231
+    },
+    {
+      "km": 3.8,
+      "elev": 276
+    },
+    {
+      "km": 4.3,
+      "elev": 303
+    },
+    {
+      "km": 4.8,
+      "elev": 307
+    },
+    {
+      "km": 5.2,
+      "elev": 348
+    },
+    {
+      "km": 5.7,
+      "elev": 328
+    },
+    {
+      "km": 6.2,
+      "elev": 291
+    },
+    {
+      "km": 6.4,
+      "elev": 290
+    }
+  ]
+}

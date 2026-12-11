@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mourre-negre-auribeau",
+  "distanceKm": 8.9,
+  "ascentM": 646,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 596
+    },
+    {
+      "km": 0.1,
+      "elev": 592
+    },
+    {
+      "km": 0.7,
+      "elev": 714
+    },
+    {
+      "km": 1.4,
+      "elev": 741
+    },
+    {
+      "km": 2,
+      "elev": 712
+    },
+    {
+      "km": 2.7,
+      "elev": 853
+    },
+    {
+      "km": 3.4,
+      "elev": 929
+    },
+    {
+      "km": 4.1,
+      "elev": 1030
+    },
+    {
+      "km": 4.8,
+      "elev": 1087
+    },
+    {
+      "km": 5.4,
+      "elev": 1117
+    },
+    {
+      "km": 6.1,
+      "elev": 1028
+    },
+    {
+      "km": 6.8,
+      "elev": 957
+    },
+    {
+      "km": 7.5,
+      "elev": 804
+    },
+    {
+      "km": 8.1,
+      "elev": 704
+    },
+    {
+      "km": 8.8,
+      "elev": 601
+    },
+    {
+      "km": 8.9,
+      "elev": 596
+    }
+  ]
+}

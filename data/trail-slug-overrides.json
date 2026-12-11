@@ -4628,6 +4628,341 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "provence-dalle-a-empreintes-viens": {
+      "name": "Dalle à empreintes loop from the Col de la Colle",
+      "slug": "dalle-a-empreintes-loop-from-the-col-de-la-colle",
+      "gloss": "a loop from the Col de la Colle above Viens past a viewpoint and a rock slab with fossil mammal footprints, through woods and lavandin fields"
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "name": "Cédraie and Mur de la Peste loop from Cabrières-d’Avignon",
+      "slug": "cedraie-and-mur-de-la-peste-loop-from-cabrieres-d-avignon",
+      "gloss": "a loop from Cabrières-d’Avignon up through the cedar wood and along the dry-stone Plague Wall of 1720, back down by the Croix de Lagnes"
+    },
+    "provence-balade-de-l-observatoire": {
+      "name": "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire",
+      "slug": "tour-de-porcheres-and-plateau-loop-from-saint-michel-l-observatoire",
+      "gloss": "a loop from Saint-Michel-l’Observatoire on tracks and paths past the Romanesque Tour de Porchères, through woods and up to a plateau with views of the Montagne de Lure"
+    },
+    "provence-valmouriane-saint-remy": {
+      "name": "Gaudre de Valmouriane loop from the Lac du Peirou",
+      "slug": "gaudre-de-valmouriane-loop-from-the-lac-du-peirou",
+      "gloss": "a loop from the Lac du Peirou at Saint-Rémy-de-Provence along the foot of the Alpilles, up the Gaudre de Valmouriane and back on the GR6 past a watchtower through the pinewoods"
+    },
+    "provence-les-terriers-les-arcs": {
+      "name": "Les Terriers loop from the Tournavelle car park",
+      "slug": "les-terriers-loop-from-the-tournavelle-car-park",
+      "gloss": "a loop from the Tournavelle car park at Les Arcs along the Argens, up the Vallon de la Blaquière past an old mine to the summit of the Terriers and its dolmens, and down through the woods"
+    },
+    "provence-cabredor-les-arcs": {
+      "name": "Cabredor loop from the Tournavelle car park",
+      "slug": "cabredor-loop-from-the-tournavelle-car-park",
+      "gloss": "a family loop from the Tournavelle car park at Les Arcs along the Argens and up forest tracks round the hill of Cabredor, back the same way along the river"
+    },
+    "provence-quatre-freres-le-beausset": {
+      "name": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères",
+      "slug": "vallon-de-l-oure-loop-from-the-maison-de-la-nature-des-quatre-freres",
+      "gloss": "a loop from the Maison de la nature des Quatre Frères above Le Beausset up the Vallon de l’Oure to the Plateau du Tarron and back down a shady valley of holm oaks"
+    },
+    "provence-mont-lachens-la-bastide": {
+      "name": "Mont Lachens loop from La Bastide",
+      "slug": "mont-lachens-loop-from-la-bastide",
+      "gloss": "a loop from La Bastide up the GR49 past the Rocher de Sainte-Madeleine and along the grassy ridges to the summit of the Lachens, the highest point of the Var, and back down through pinewoods"
+    },
+    "provence-ocres-des-blaces": {
+      "name": "Ochre hills loop from Les Blaces",
+      "slug": "ochre-hills-loop-from-les-blaces",
+      "gloss": "a loop from the hamlets of Les Blaces up through the woods to the ridge of the ochre hills, down the north side past ochre cliffs to the Dôa, and back over the Croix de Christol"
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "name": "Chemin des Évêques and Roman bridge loop from Lurs",
+      "slug": "chemin-des-eveques-and-roman-bridge-loop-from-lurs",
+      "gloss": "a loop from the hilltop village of Lurs along the Promenade des Évêques and down through the oak woods to a Roman bridge, and back up past olive groves"
+    },
+    "provence-gros-cerveau-sanary": {
+      "name": "Gros Cerveau loop from the Jardin Exotique",
+      "slug": "gros-cerveau-loop-from-the-jardin-exotique",
+      "gloss": "a loop from the Jardin Exotique above Sanary up quiet lanes and paths to the Gros Cerveau ridge and its fort, with views along the coast from La Ciotat to Porquerolles"
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "name": "Éléphant de pierre loop from La Lébrière",
+      "slug": "elephant-de-pierre-loop-from-la-lebriere",
+      "gloss": "a loop from the La Lébrière car park on the Siou Blanc plateau past sinkholes and limestone pavement to a rock shaped like an elephant, and back through the pines"
+    },
+    "provence-quatre-freres-decouverte": {
+      "name": "Discovery trail loop from the Maison de la Nature des Quatre Frères",
+      "slug": "discovery-trail-loop-from-the-maison-de-la-nature-des-quatre-freres",
+      "gloss": "a short loop from the Quatre Frères nature centre across meadows and along olive trees, and back under Aleppo pines"
+    },
+    "provence-pont-des-fees-grimaud": {
+      "name": "Vallon du Pont des Fées loop from Grimaud",
+      "slug": "vallon-du-pont-des-fees-loop-from-grimaud",
+      "gloss": "a short loop from Grimaud down through cork oaks to the Pont des Fées on the Garde stream and up to the Saint-Roch windmill"
+    },
+    "provence-saint-amas-viens": {
+      "name": "Saint-Amas and the Dalle à empreintes loop from Viens",
+      "slug": "saint-amas-and-the-dalle-a-empreintes-loop-from-viens",
+      "gloss": "a loop from the hilltop village of Viens through the woods of Saint-Amas to the fossil footprints of the Dalle à empreintes, and back along a rocky ridge"
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "name": "Massif du Défends loop from Eyguières",
+      "slug": "massif-du-defends-loop-from-eyguieres",
+      "gloss": "a loop from the Fontaine Gilouse at Eyguières through the garrigue and over the ridge of the Massif du Défends, and back above the olive groves"
+    },
+    "provence-cales-lamanon": {
+      "name": "Calès loop from Lamanon",
+      "slug": "cales-loop-from-lamanon",
+      "gloss": "a loop from Lamanon on forest tracks over the hills to an antenna with a view all round, and back through the woods by the Chapelle Saint-Denis"
+    },
+    "provence-moulin-de-gournie-le-muy": {
+      "name": "Moulin de Gournié loop from the Vallée de l’Endre car park",
+      "slug": "moulin-de-gournie-loop-from-the-vallee-de-l-endre-car-park",
+      "gloss": "a loop from the banks of the Endre near Le Muy past the Pradineaux forest house to the old mill of the Trou de Gournié and the Roche de Gournié viewpoint, and back on forest tracks"
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "name": "Chapelle Saint-Probace loop from Tourves",
+      "slug": "chapelle-saint-probace-loop-from-tourves",
+      "gloss": "a loop from Tourves up a path lined with oratories to the Chapelle Saint-Probace and its viewing table, and back down a sandy valley past the Bergerie du Sayou"
+    },
+    "provence-les-charbonnieres": {
+      "name": "Les Charbonnières loop from the Bergerie des Cuillerets",
+      "slug": "les-charbonnieres-loop-from-the-bergerie-des-cuillerets",
+      "gloss": "a loop on the Siou-Blanc plateau from the Bergerie des Cuillerets through oak woods past old charcoal hearths and the ruined Jas des Vieux Marquants, and down past the Vent-qui-Siffle with views to the Sainte-Baume"
+    },
+    "provence-la-lebriere": {
+      "name": "La Lébrière loop from the Abri de Siou Blanc",
+      "slug": "la-lebriere-loop-from-the-abri-de-siou-blanc",
+      "gloss": "a loop on the Siou-Blanc plateau from the Abri de Siou Blanc past the Aven de la Brèche and the ruined Jas de Laure, down to the Abîme des Morts and back by La Lébrière"
+    },
+    "provence-mont-major": {
+      "name": "Mont Major from Rians",
+      "slug": "mont-major-from-rians",
+      "gloss": "a there-and-back from the Chemin de Valavès near Rians on the GR 99A and yellow-waymarked tracks up to the oppidum on the summit of the Mont Major"
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "name": "Sentier découverte loop from Lagnes",
+      "slug": "sentier-decouverte-loop-from-lagnes",
+      "gloss": "a loop from Lagnes on a plant discovery trail through woods and garrigue onto a plateau along a cliff edge, and down stony paths back to the village"
+    },
+    "provence-tete-de-cade": {
+      "name": "Tête de Cade loop from the Maison de la Nature des Quatre Frères",
+      "slug": "tete-de-cade-loop-from-the-maison-de-la-nature-des-quatre-freres",
+      "gloss": "a loop from the Maison de la Nature des Quatre Frères up the Vallon de l’Oure to the Plateau du Tarron and the Tête de Cade, past old lime kilns, cade-oil ovens and charcoal burners’ sites"
+    },
+    "provence-chateau-de-tourris": {
+      "name": "Château de Tourris loop from Le Revest-les-Eaux",
+      "slug": "chateau-de-tourris-loop-from-le-revest-les-eaux",
+      "gloss": "a loop from Le Revest-les-Eaux up the terraces of the Tourravelle to the Château de Tourris, back through the woods to the Aire de Gay and down above the Revest dam"
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "name": "Tour du Faucon loop from Puget-Ville",
+      "slug": "tour-du-faucon-loop-from-puget-ville",
+      "gloss": "a loop from Puget-Ville through the old hamlet of La Foux and up a steep woodland path on the Colline du Défens to the Tour du Faucon, a medieval lookout tower"
+    },
+    "provence-gorges-du-caramy-tourves": {
+      "name": "Gorges du Caramy and Chapelle Saint-Probace loop from Tourves",
+      "slug": "gorges-du-caramy-and-chapelle-saint-probace-loop-from-tourves",
+      "gloss": "a loop from Tourves up to the Chapelle Saint-Probace, along a rocky ridge and down into the Gorges du Caramy, back along the river past the Roman Pont de Cassède"
+    },
+    "provence-bauxite-les-baux": {
+      "name": "Bauxite quarries loop from the Pavillon de la Reine Jeanne",
+      "slug": "bauxite-quarries-loop-from-the-pavillon-de-la-reine-jeanne",
+      "gloss": "a loop from the Pavillon de la Reine Jeanne below Les Baux-de-Provence past limestone cliffs and through small valleys to the old bauxite workings and their crater"
+    },
+    "provence-cime-des-collettes-toudon": {
+      "name": "Cime des Collettes loop from Toudon",
+      "slug": "cime-des-collettes-loop-from-toudon",
+      "gloss": "a loop from Toudon up a sunny slope of pines and broom to the Baisse des Collettes and through the pine forest on the north side to the Cime des Collettes"
+    },
+    "provence-valcolombe-villecroze": {
+      "name": "Valcolombe hillside loop from the Domaine de Valcolombe",
+      "slug": "valcolombe-hillside-loop-from-the-domaine-de-valcolombe",
+      "gloss": "a loop from the Domaine de Valcolombe below Villecroze up a track across a garrigue hillside and back along a forest track and a path"
+    },
+    "provence-sentier-geologique-cabrieres-d-aigues": {
+      "name": "Sentier géologique loop from Cabrières-d’Aigues",
+      "slug": "sentier-geologique-loop-from-cabrieres-d-aigues",
+      "gloss": "a loop from Cabrières-d’Aigues on the park’s geology trail up the southern slopes of the Grand Luberon past the Jas de Pécou sheepfold and back through the fields"
+    },
+    "provence-foret-de-pelicier-manosque": {
+      "name": "Forêt de Pélicier loop from the Col de la Mort d’Imbert",
+      "slug": "foret-de-pelicier-loop-from-the-col-de-la-mort-d-imbert",
+      "gloss": "a short loop from below the Col de la Mort d’Imbert above Manosque on forest paths to the old Château de Pélicier and back on a forest track"
+    },
+    "provence-le-cluyer-saint-saturnin": {
+      "name": "Le Cluyer loop from below the Col de La Liguière",
+      "slug": "le-cluyer-loop-from-below-the-col-de-la-liguiere",
+      "gloss": "a loop from a lay-by below the Col de La Liguière along forest tracks to the Besson aiguiers, up a path to the summit of Le Cluyer and back down through the pines past the Barralier aiguier"
+    },
+    "provence-grand-cap-siou-blanc": {
+      "name": "Grand Cap loop from the Siou Blanc forest road",
+      "slug": "grand-cap-loop-from-the-siou-blanc-forest-road",
+      "gloss": "a loop from the Siou Blanc forest road up through the oak forest of Morières-Montrieux to the limestone summit of the Grand Cap and its Cassini cairn, and back down forest tracks"
+    },
+    "provence-mourre-negre-auribeau": {
+      "name": "Mourre Nègre loop from Auribeau, north side",
+      "slug": "mourre-negre-loop-from-auribeau-north-side",
+      "gloss": "a loop from Auribeau along a balcony path on the steep north side of the Grand Luberon, up to the ridge and the summit of the Mourre Nègre, and down the Vallon de Roumi past the Tour Saint-Pierre"
+    },
+    "provence-grande-pinede-saint-etienne-du-gres": {
+      "name": "Grande pinède and Notre-Dame du Château loop from the Mas de Pommet",
+      "slug": "grande-pinede-and-notre-dame-du-chateau-loop-from-the-mas-de-pommet",
+      "gloss": "a loop from the Mas de Pommet near Saint-Étienne-du-Grès along ridge paths and valley tracks through the great pine forest of the Alpilles to the chapel of Notre-Dame du Château, and back past olive groves"
+    },
+    "provence-casteldiaou-les-arcs": {
+      "name": "Casteldiaou loop from the Tournavelle car park",
+      "slug": "casteldiaou-loop-from-the-tournavelle-car-park",
+      "gloss": "a loop from the Tournavelle car park at Les Arcs along the Argens and up forest tracks to the summit of Castel Diaou, down to the Vallon de la Blaquière and back along its stream"
+    },
+    "provence-notre-dame-du-chateau": {
+      "name": "Notre-Dame du Château loop from Saint-Étienne-du-Grès",
+      "slug": "notre-dame-du-chateau-loop-from-saint-etienne-du-gres",
+      "gloss": "a loop from the foot of the Alpilles near Saint-Étienne-du-Grès on forest tracks round the promontory of Notre-Dame du Château, and up a small path past an oratory to the chapel and the viewpoint on top"
+    },
+    "provence-sentier-des-aiguiers": {
+      "name": "Sentier des Aiguiers loop from the Parking des Longuets",
+      "slug": "sentier-des-aiguiers-loop-from-the-parking-des-longuets",
+      "gloss": "a loop in the Monts de Vaucluse above Saint-Saturnin-lès-Apt on tracks and paths past the aiguiers, old rainwater cisterns cut into the limestone, up to the viewpoints of the Cluyer and round by the ruined hamlet of Travignon"
+    },
+    "provence-tour-du-paty": {
+      "name": "Tour du Pâty loop from Limans",
+      "slug": "tour-du-paty-loop-from-limans",
+      "gloss": "a loop from the village of Limans up a lane and track to the Pas de la Brugière between the Laye and Largue valleys, and back along the side of the Pâty hills past white sandy clays and fields"
+    },
+    "provence-rocsaliere": {
+      "name": "Rocsalière loop from the Aire de Barbe Blanche",
+      "slug": "rocsaliere-loop-from-the-aire-de-barbe-blanche",
+      "gloss": "a short loop from the plateau of the Claparèdes above Apt down a woodland path below the Rocher des Druides, across the Marguerite torrent to the hamlet of Rocsalière, and back up to the plateau"
+    },
+    "provence-chapelle-saint-auxile": {
+      "name": "Chapelle Saint-Auxile loop from Callas",
+      "slug": "chapelle-saint-auxile-loop-from-callas",
+      "gloss": "a loop from the hill village of Callas up a lane and a zigzag path to the Chapelle Saint-Auxile, with a view over the farming plain, and round on forest tracks by La Combe and Les Issarts"
+    },
+    "provence-plateau-de-calern-cipieres": {
+      "name": "Plateau de Calern loop from Cipières",
+      "slug": "plateau-de-calern-loop-from-cipieres",
+      "gloss": "a loop from the village of Cipières up the GR4 onto the Plateau de Calern, out to the astronomical observatory and back across the plateau among dry-stone terraces, sheepfolds and bories"
+    },
+    "provence-mourre-negre-coteau-de-bruny-auribeau": {
+      "name": "Mourre Nègre and Coteau de Bruny loop from Auribeau",
+      "slug": "mourre-negre-and-coteau-de-bruny-loop-from-auribeau",
+      "gloss": "a loop from the village of Auribeau up balcony paths through the woods to the summit of the Mourre Nègre, and down the north side by the Coteau de Bruny and the Tour Saint-Pierre"
+    },
+    "provence-deux-chapelles-riboux": {
+      "name": "Sentier des deux chapelles loop from Riboux",
+      "slug": "sentier-des-deux-chapelles-loop-from-riboux",
+      "gloss": "a loop from the tiny village of Riboux up to the Col du Saint-Pilon, along the crest of the Sainte-Baume on the GR and back down by forest paths and the Brancaille track"
+    },
+    "provence-pont-de-carajuan-trigance": {
+      "name": "Pont de Carajuan from Trigance",
+      "slug": "pont-de-carajuan-from-trigance",
+      "gloss": "a path from the village of Trigance down a dry slope of box and Scots pine to the Pont de Carajuan on the Verdon, the gateway to the Gorges du Verdon, and back"
+    },
+    "provence-ermitage-de-saint-gens-venasque": {
+      "name": "Ermitage de Saint-Gens loop from Venasque",
+      "slug": "ermitage-de-saint-gens-loop-from-venasque",
+      "gloss": "a loop from Venasque through woods and between limestone blades to the Ermitage de Saint-Gens, up past cliffs to the Rocher des 3 Luisants, and down the Combe Mayaud"
+    },
+    "provence-plateau-de-briasq-escragnolles": {
+      "name": "Plateau de Briasq loop from Escragnolles",
+      "slug": "plateau-de-briasq-loop-from-escragnolles",
+      "gloss": "a loop from Escragnolles by Saint-Pons and Les Galants, down the vallon des Mourlans into the forest of Briasq, past the old hamlet of Rouyère and back by the chapelle Saint-Martin on the GR"
+    },
+    "provence-ferme-de-lausemolan-monieux": {
+      "name": "Ferme de Lausemolan loop from the Ferme Saint-Hubert",
+      "slug": "ferme-de-lausemolan-loop-from-the-ferme-saint-hubert",
+      "gloss": "a loop on the high plateau of Monieux from the Ferme Saint-Hubert past the Mur de la peste and the aiguier de la Jaille to Lausemolan, and back through pine and oak woods"
+    },
+    "provence-sentier-des-chapelles-tarascon": {
+      "name": "Sentier des chapelles loop from the Planet car park",
+      "slug": "sentier-des-chapelles-loop-from-the-planet-car-park",
+      "gloss": "a loop from the Planet car park near Tarascon to the chapelle Saint-Gabriel, along wooded hill tracks to the chapelle Saint-Peire and back through the small valleys of the hills"
+    },
+    "provence-bois-de-la-lare-auriol": {
+      "name": "Bois de la Lare loop from the Encanaux car park",
+      "slug": "bois-de-la-lare-loop-from-the-encanaux-car-park",
+      "gloss": "a loop from the Encanaux car park near Auriol past the old ice house, up through the Bois de la Lare and the Grand Vallon, and back down along the ruisseau de Vède"
+    },
+    "provence-chapelle-du-saint-pilon": {
+      "name": "Chapelle du Saint-Pilon from the Hostellerie car park",
+      "slug": "chapelle-du-saint-pilon-from-the-hostellerie-car-park",
+      "gloss": "a loop from the Hostellerie car park at Plan-d’Aups up through the forest of the Sainte-Baume by the chemin du Canapé and the GR9 past the oratories to the col and the chapelle du Saint-Pilon on the crest, and down by the chemin des Roys"
+    },
+    "provence-hameaux-de-sauze": {
+      "name": "Sauze hamlets loop from Sauze",
+      "slug": "sauze-hamlets-loop-from-sauze",
+      "gloss": "a loop from Sauze up through the woods to the Plateau de la Lare, along the Ravin de la Lare and back past the farming hamlets of Les Selves and Villetalle Basse"
+    },
+    "provence-amen-guillaumes": {
+      "name": "Amen and the Clue d’Amen loop from Guillaumes",
+      "slug": "amen-and-the-clue-d-amen-loop-from-guillaumes",
+      "gloss": "a loop from the Pont des Roberts below Guillaumes up the old Roman mule track to the roadless hamlet of Amen, down to the Clue d’Amen and back along a corniche path to the Belvédère des Terres Rouges"
+    },
+    "provence-tete-du-garnier-beuil": {
+      "name": "Tête du Garnier and Lac de Beuil loop from Beuil",
+      "slug": "tete-du-garnier-and-lac-de-beuil-loop-from-beuil",
+      "gloss": "a loop from Beuil through larch woods and small valleys to the Col de l’Espaul and the Lac de Beuil, up to the Tête du Garnier and back by Les Launes on the GR52A"
+    },
+    "provence-boucle-de-louch-isola": {
+      "name": "Louch loop from Isola",
+      "slug": "louch-loop-from-isola",
+      "gloss": "a loop from Isola over the Tinée and up through larches and birches to the barns of Louch and Clot Gili, back down through meadows on an old paved way"
+    },
+    "provence-montagne-de-thiey": {
+      "name": "Montagne de Thiey loop from the Nans car park",
+      "slug": "montagne-de-thiey-loop-from-the-nans-car-park",
+      "gloss": "a loop from the Nans car park on the Route Napoléon up through the black pines of the Forêt domaniale de Nans to the bare summit of Thiey, back across the slope and down through a beech wood and the Vallon de Nans"
+    },
+    "provence-mont-d-auvare-croix-sur-roudoule": {
+      "name": "Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule",
+      "slug": "mont-d-auvare-and-auvare-loop-from-la-croix-sur-roudoule",
+      "gloss": "a loop from La Croix-sur-Roudoule up the GR510 through black pines to the Crête du Cloutas and the Col du Mont, round the north side of the Mont d’Auvare, down to the village of Auvare and back along the sunny south slope"
+    },
+    "provence-mont-agaisen-sospel": {
+      "name": "Mont Agaisen loop from Sospel",
+      "slug": "mont-agaisen-loop-from-sospel",
+      "gloss": "a loop from Sospel up the GR GTM to the Collet du Mont Agaisen, a short climb to the summit blockhouse and down round the north side of the mountain"
+    },
+    "provence-circuit-de-lourquiere-peillon": {
+      "name": "Peillon and Pointe de Lourquière loop from La Grave de Peille",
+      "slug": "peillon-and-pointe-de-lourquiere-loop-from-la-grave-de-peille",
+      "gloss": "a loop from the Grave de Peille station up to La Colle and the Vallon de Galembert, across the Lacs plateau to Saint-Martin de Peille and down below the Pointe de Lourquière to Peillon"
+    },
+    "provence-pointe-siricocca-sainte-agnes": {
+      "name": "Pointe Siricocca loop from Sainte-Agnès",
+      "slug": "pointe-siricocca-loop-from-sainte-agnes",
+      "gloss": "a loop from Sainte-Agnès up the Ravin de Verroux to the Col de Verroux and the old fort on the Pointe Siricocca, back by the Ravin de Merthéa track"
+    },
+    "provence-camp-romain-le-rouret": {
+      "name": "Camp Romain loop from Le Rouret",
+      "slug": "camp-romain-loop-from-le-rouret",
+      "gloss": "a loop from Le Rouret over the Vallon de Baume Robert, up through the Gorge des Trucs and the Bois du Rouret to the Iron Age walls of the Camp Romain"
+    },
+    "provence-val-de-siagne-le-tignet": {
+      "name": "Val de Siagne loop from Le Tignet",
+      "slug": "val-de-siagne-loop-from-le-tignet",
+      "gloss": "a loop from Le Tignet down to the Siagne, along its left bank on the old Chemin de Saint-Cassien past the ruined viaduct, and back up the Vallon de l’Attelée through chestnut woods"
+    },
+    "provence-tour-de-la-marbriere-grasse": {
+      "name": "Marbrière loop from the Aire du Chêne de l’Empereur",
+      "slug": "marbriere-loop-from-the-aire-du-chene-de-l-empereur",
+      "gloss": "a loop from the Aire du Chêne de l’Empereur on the Route Napoléon above Grasse, up the GR4 and forest tracks to an 895 m high point, down a ridge path and back on the GR51 DFCI track"
+    },
+    "provence-tour-du-cap-d-antibes": {
+      "name": "Tour du Cap d’Antibes from the Plage de la Garoupe",
+      "slug": "tour-du-cap-d-antibes-from-the-plage-de-la-garoupe",
+      "gloss": "a loop from the Plage de la Garoupe along the rocky coastal path round the Cap d’Antibes to the Villa Eilenroc, back on quiet lanes through the cape"
+    },
+    "provence-circuit-de-l-esquillon-theoule": {
+      "name": "Notre-Dame d’Afrique loop from the Col de l’Esquillon",
+      "slug": "notre-dame-d-afrique-loop-from-the-col-de-l-esquillon",
+      "gloss": "a loop from the Col de l’Esquillon along an old balcony path above the Estérel coast to the Notre-Dame d’Afrique statue, back on the Saoumes DFCI track and a balcony path from near the Col de Théoule"
+    },
+    "provence-circuit-du-grand-duc-mandelieu": {
+      "name": "Sentier du Grand Duc loop from Mandelieu-la-Napoule",
+      "slug": "sentier-du-grand-duc-loop-from-mandelieu-la-napoule",
+      "gloss": "a loop from the Grand Duc car park on the Tanneron road above Mandelieu-la-Napoule along the Barbossi DFCI track and down the Sentier du Grand Duc among cork oaks, back up on forest tracks and the Sentier des Chênes-Lièges"
     }
   }
 }
