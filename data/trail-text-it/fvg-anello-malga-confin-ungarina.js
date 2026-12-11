@@ -14,7 +14,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Cows grazing": "Mucche al pascolo",
   "No shade": "Niente ombra",
-  "Chamois": "Camosci",
+  "Chamois": "Chamois",
   "Always, in the Prealpi Giulie park; a muzzle carried.": "Sempre, nel parco delle Prealpi Giulie; museruola al seguito.",
   "Round Malga Confin in summer: short lead, give the herd room.": "Intorno a Malga Confin d’estate: guinzaglio corto, lascia spazio alla mandria.",
   "Bring water and avoid hot afternoons.": "Porta acqua ed evita i pomeriggi caldi.",

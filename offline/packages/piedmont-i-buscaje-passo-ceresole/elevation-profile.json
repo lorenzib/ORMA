@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-i-buscaje-passo-ceresole",
+  "distanceKm": 5,
+  "ascentM": 564,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1029
+    },
+    {
+      "km": 0.4,
+      "elev": 1076
+    },
+    {
+      "km": 0.8,
+      "elev": 1169
+    },
+    {
+      "km": 1.1,
+      "elev": 1292
+    },
+    {
+      "km": 1.5,
+      "elev": 1390
+    },
+    {
+      "km": 1.9,
+      "elev": 1466
+    },
+    {
+      "km": 2.3,
+      "elev": 1547
+    },
+    {
+      "km": 2.5,
+      "elev": 1603
+    },
+    {
+      "km": 2.6,
+      "elev": 1588
+    },
+    {
+      "km": 3,
+      "elev": 1471
+    },
+    {
+      "km": 3.3,
+      "elev": 1446
+    },
+    {
+      "km": 3.7,
+      "elev": 1340
+    },
+    {
+      "km": 4.1,
+      "elev": 1185
+    },
+    {
+      "km": 4.5,
+      "elev": 1096
+    },
+    {
+      "km": 4.9,
+      "elev": 1045
+    },
+    {
+      "km": 5,
+      "elev": 1029
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-des-sireniens",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.8,
+    "ascentM": 112,
+    "highestPointM": 1228,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.86546,
+    "lng": 6.463894,
+    "label": "The car park at the Col des Lèques on the road to Digne (Castellane), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first part passes sheep pastures in spring and autumn: keep your dog on a short lead, follow the waymarks and walk round the flock.",
+    "The car park is at the Col des Lèques on the main road to Digne: keep your dog on the lead from the car.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier des Siréniens from the Col des Lèques": "Sentier des Siréniens dal Col des Lèques",
+    "The car park at the Col des Lèques on the road to Digne (Castellane), the published start": "Il parcheggio del Col des Lèques sulla strada per Digne (Castellane), la partenza ufficiale",
+    "The first part passes sheep pastures in spring and autumn: keep your dog on a short lead, follow the waymarks and walk round the flock.": "In primavera e in autunno la prima parte passa vicino a pascoli di pecore: tieni il cane al guinzaglio corto, segui i segnavia e aggira il gregge.",
+    "The car park is at the Col des Lèques on the main road to Digne: keep your dog on the lead from the car.": "Il parcheggio è al Col des Lèques, sulla strada principale per Digne: tieni il cane al guinzaglio appena scendi dall’auto.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}
