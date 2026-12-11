@@ -236,6 +236,41 @@ let liQuery = '';                  // header search box
 // dist 'any'|'u5'|'5to10'|'10p' · risk 'any'|'low-risk'|'moderate'|'caution'
 // · terrain 'any'|'soft'|'mixed'|'rocky' · shade 'any'|'40'|'60'.
 let liFilters = { dist: 'any', risk: 'any', terrain: 'any', shade: 'any', minMatch: 0, water: false, duration: 'day', lifts: '' };
+// A seasonal theme ("Below the snow") a link asked for; seasonal-chips.js.
+let liTheme = '';
+// One Explore screen (owner, 11 Dec 2026): this list replaces the Trails
+// page, so the links that opened that page with a search or a filter
+// (?search=, ?theme=, ?distance=u5 ...) are read here, through the same
+// reader that page used. Read once; the list is not written back to the
+// address.
+let liOpenedByLink = false;
+(function liReadAddressState(){
+  try {
+    const reader = window.DoloPawsDiscoveryState;
+    const params = new URLSearchParams(window.location.search);
+    const known = ['search', 'distance', 'terrain', 'heat', 'shade', 'water', 'duration', 'minMatch', 'theme', 'collection', 'risk'];
+    if(!reader || typeof reader.normalize !== 'function' || !known.some(key => params.has(key))) return;
+    const state = reader.normalize(params);
+    if(state.search) liQuery = state.search;
+    if(['u5', '5to10', '10p'].includes(state.distance)) liFilters.dist = state.distance;
+    else if(state.distance === '3' || state.distance === '5') liFilters.dist = 'u5';
+    if(['soft', 'mixed', 'rocky'].includes(state.terrain)) liFilters.terrain = state.terrain;
+    if(state.heat === 'shade-40') liFilters.shade = '40';
+    else if(state.heat === 'shade-60' || state.shade) liFilters.shade = '60';
+    if(state.water) liFilters.water = true;
+    if(state.duration === 'multi') liFilters.duration = 'multi';
+    if(Number(state.minMatch) > 0) liFilters.minMatch = Number(state.minMatch);
+    if(state.risk) liFilters.risk = state.risk;
+    if(state.theme) liTheme = state.theme;
+    // The four old collections were each one filter.
+    if(state.collection === 'shady') liFilters.shade = '60';
+    else if(state.collection === 'water') liFilters.water = true;
+    else if(state.collection === 'gentle') liFilters.terrain = 'soft';
+    liOpenedByLink = true;
+    // Someone who followed a filtered link wants the whole answer, not the top six.
+    showFullList = true;
+  } catch(error){ /* a bad link opens the plain list */ }
+})();
 // Whether the dog the list is ranked for may ride an open chairlift: declared
 // safe in the profile and light enough to be held. Everything else hides
 // chairlift-assisted routes from the list; the trail page still explains why.
@@ -1434,6 +1469,7 @@ function liProfileChairliftSafe(profile){
 
 function liRefineState(){
   return {
+    theme: liTheme,
     duration: liFilters.duration,
     distance: liFilters.dist === 'any' ? '' : liFilters.dist,
     risk: liFilters.risk === 'any' ? '' : liFilters.risk,
@@ -2238,6 +2274,7 @@ function liActiveFilterCount(){
 
 function liResetAllFilters(){
   liQuery = '';
+  liTheme = '';
   liFilters = { dist: 'any', risk: 'any', terrain: 'any', shade: 'any', minMatch: 0, water: false, duration: 'day', lifts: '' };
   showingSavedOnly = false;
   liInSeasonOnly = false;
@@ -2624,6 +2661,10 @@ function renderLiActiveChips(){
   if(liFilters.water) chips.push({ label:tx('Water on route'), clear(){ liFilters.water = false; } });
   if(liFilters.duration === 'multi') chips.push({ label:tx('Multi-day'), clear(){ liFilters.duration = 'day'; } });
   if(liFilters.minMatch > 0) chips.push({ label:`${liFilters.minMatch}%+`, clear(){ liFilters.minMatch = 0; } });
+  if(liTheme){
+    const themes = window.OrmaSeasonalChips;
+    chips.push({ label:(themes && themes.themeLabel(liTheme)) || liTheme, clear(){ liTheme = ''; } });
+  }
   wrap.innerHTML = '';
   chips.forEach(chip => {
     const button = document.createElement('button');
@@ -2689,11 +2730,12 @@ function liChipFilterOn(){
   return liFilters.dist !== 'any' || liFilters.terrain === 'soft' || liFilters.terrain === 'mixed'
     || liFilters.shade !== 'any' || liFilters.water || liInSeasonOnly
     || liFilters.duration === 'multi' || liFilters.lifts === 'include' || liFilters.minMatch > 0
-    || liFilters.risk !== 'any';
+    || liFilters.risk !== 'any' || !!liTheme;
 }
 
 function liClearChipFilters(){
   liFilters = { ...liFilters, dist:'any', risk:'any', terrain:'any', shade:'any', minMatch:0, water:false, duration:'day', lifts:'' };
+  liTheme = '';
   liInSeasonOnly = false;
   liSyncInSeasonToggle();
 }
@@ -3227,6 +3269,8 @@ function initLoggedInShell(){
   const search = document.getElementById('liSearch');
   const suggestions = document.getElementById('liSearchSuggest');
   if(search){
+    // A link that carried a search (?search=) shows it in the box.
+    if(liQuery && !search.value) search.value = liQuery;
     // The search box is the geography control now: typing narrows the ranked
     // list itself (liQuery), not just the typeahead popover. Debounce the list
     // repaint so every keystroke stays cheap; suggestions update immediately.
@@ -4676,7 +4720,9 @@ Optional color legend:
     // landing page has no place in it. scripts/build-app.js marks app pages
     // with the orma-app class; the website never has it.
     const inApp = document.documentElement.classList.contains('orma-app');
-    if(forced === 'returning' || inApp){
+    // ?view=explore is the address of this list for everyone (owner, 11 Dec
+    // 2026: one Explore screen); ?view=returning is its older name.
+    if(forced === 'returning' || forced === 'explore' || inApp){
       liDevView = true;
       window.dispatchEvent(new CustomEvent('dolopaws-auth-changed', { detail: { user: null, devView: 'returning' } }));
     }
