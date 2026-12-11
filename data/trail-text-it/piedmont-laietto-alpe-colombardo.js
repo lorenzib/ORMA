@@ -1,0 +1,16 @@
+// piedmont-laietto-alpe-colombardo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 552 from Laietto up through the woods past Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso and Alpe Anselmetti to Alpe Colombardo, and back the same way": "il sentiero CAI 552 da Laietto nel bosco passando per Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso e Alpe Anselmetti fino all’Alpe Colombardo, e ritorno per la stessa via",
+  "CAI path 552 from Laietto up through the woods past Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso and Alpe Anselmetti to Alpe Colombardo, and back the same way: 11.5 km there and back with 761 m of climb, about 5 h 30.": "Il sentiero CAI 552 da Laietto nel bosco passando per Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso e Alpe Anselmetti fino all’Alpe Colombardo, e ritorno per la stessa via: 11,5 km andata e ritorno con 761 m di dislivello, circa 5 h 30.",
+  "Start at Laietto: 5.8 km and about 708 m up to Alpe Colombardo, then the same way back, about 5 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Laietto: 5,8 km e circa 708 m di salita fino all’Alpe Colombardo, poi ritorno per la stessa via, circa 5 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 10.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 10,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Laietto, Condove, where CAI path 552 starts": "Laietto, Condove, dove parte il sentiero CAI 552",
+  "Route map of Alpe Colombardo from Laietto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laietto all’Alpe Colombardo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Laietto (Condove), at about 937 m. The red and white signs for CAI path 552 start here.": "Parti da Laietto (Condove), a circa 937 m. Qui partono i segnavia bianco-rossi del sentiero CAI 552.",
+  "Follow the signs for CAI path 552 past Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso and Alpe Anselmetti to Alpe Colombardo. Come back the same way.": "Segui i segnavia del sentiero CAI 552 passando per Chiesa di San Vito, Ponte delle Turne, Alpe Pautasso e Alpe Anselmetti fino all’Alpe Colombardo. Torna per la stessa via.",
+  "CAI path 552 signs at Laietto; Chiesa di San Vito; Ponte delle Turne; Alpe Pautasso; Alpe Anselmetti; Alpe Colombardo; back the same way.": "Segnavia del sentiero CAI 552 a Laietto; Chiesa di San Vito; Ponte delle Turne; Alpe Pautasso; Alpe Anselmetti; Alpe Colombardo; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

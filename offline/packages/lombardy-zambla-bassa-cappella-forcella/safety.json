@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-zambla-bassa-cappella-forcella",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.8,
+    "ascentM": 184,
+    "highestPointM": 1054,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.895519,
+    "lng": 9.785502,
+    "label": "Zambla Bassa, Oltre il Colle, where waymarked path H29 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappella Forcella from Zambla Bassa": "Da Zambla Bassa alla Cappella Forcella",
+    "Zambla Bassa, Oltre il Colle, where waymarked path H29 starts": "Zambla Bassa, Oltre il Colle, dove parte il sentiero H29",
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

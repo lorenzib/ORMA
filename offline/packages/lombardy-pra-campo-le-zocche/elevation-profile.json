@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pra-campo-le-zocche",
+  "distanceKm": 3,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1701
+    },
+    {
+      "km": 0.2,
+      "elev": 1708
+    },
+    {
+      "km": 0.5,
+      "elev": 1723
+    },
+    {
+      "km": 0.7,
+      "elev": 1726
+    },
+    {
+      "km": 0.8,
+      "elev": 1740
+    },
+    {
+      "km": 0.9,
+      "elev": 1730
+    },
+    {
+      "km": 1.2,
+      "elev": 1696
+    },
+    {
+      "km": 1.4,
+      "elev": 1650
+    },
+    {
+      "km": 1.6,
+      "elev": 1658
+    },
+    {
+      "km": 1.7,
+      "elev": 1646
+    },
+    {
+      "km": 1.8,
+      "elev": 1681
+    },
+    {
+      "km": 2,
+      "elev": 1716
+    },
+    {
+      "km": 2.2,
+      "elev": 1740
+    },
+    {
+      "km": 2.5,
+      "elev": 1726
+    },
+    {
+      "km": 2.7,
+      "elev": 1714
+    },
+    {
+      "km": 2.9,
+      "elev": 1710
+    },
+    {
+      "km": 3,
+      "elev": 1701
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vadi-pian-del-barmo",
+  "distanceKm": 5.1,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 210
+    },
+    {
+      "km": 0.4,
+      "elev": 244
+    },
+    {
+      "km": 0.8,
+      "elev": 210
+    },
+    {
+      "km": 1.2,
+      "elev": 277
+    },
+    {
+      "km": 1.5,
+      "elev": 443
+    },
+    {
+      "km": 1.9,
+      "elev": 563
+    },
+    {
+      "km": 2.3,
+      "elev": 726
+    },
+    {
+      "km": 2.5,
+      "elev": 779
+    },
+    {
+      "km": 2.6,
+      "elev": 754
+    },
+    {
+      "km": 3,
+      "elev": 617
+    },
+    {
+      "km": 3.4,
+      "elev": 477
+    },
+    {
+      "km": 3.8,
+      "elev": 337
+    },
+    {
+      "km": 4.2,
+      "elev": 215
+    },
+    {
+      "km": 4.6,
+      "elev": 230
+    },
+    {
+      "km": 5,
+      "elev": 211
+    },
+    {
+      "km": 5.1,
+      "elev": 210
+    }
+  ]
+}

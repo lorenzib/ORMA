@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ostolino-cascina-bricheta",
+  "distanceKm": 3.7,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 706
+    },
+    {
+      "km": 0.3,
+      "elev": 710
+    },
+    {
+      "km": 0.6,
+      "elev": 735
+    },
+    {
+      "km": 0.8,
+      "elev": 769
+    },
+    {
+      "km": 1.1,
+      "elev": 797
+    },
+    {
+      "km": 1.4,
+      "elev": 853
+    },
+    {
+      "km": 1.7,
+      "elev": 915
+    },
+    {
+      "km": 1.8,
+      "elev": 941
+    },
+    {
+      "km": 1.9,
+      "elev": 914
+    },
+    {
+      "km": 2.2,
+      "elev": 864
+    },
+    {
+      "km": 2.5,
+      "elev": 805
+    },
+    {
+      "km": 2.8,
+      "elev": 777
+    },
+    {
+      "km": 3.1,
+      "elev": 736
+    },
+    {
+      "km": 3.3,
+      "elev": 712
+    },
+    {
+      "km": 3.6,
+      "elev": 708
+    },
+    {
+      "km": 3.7,
+      "elev": 706
+    }
+  ]
+}

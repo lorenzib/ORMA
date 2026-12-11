@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-tremonte-monte-di-san-genesio",
+  "distanceKm": 7.5,
+  "ascentM": 473,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 369
+    },
+    {
+      "km": 0.6,
+      "elev": 451
+    },
+    {
+      "km": 1.1,
+      "elev": 556
+    },
+    {
+      "km": 1.7,
+      "elev": 659
+    },
+    {
+      "km": 2.3,
+      "elev": 711
+    },
+    {
+      "km": 2.9,
+      "elev": 739
+    },
+    {
+      "km": 3.4,
+      "elev": 824
+    },
+    {
+      "km": 3.7,
+      "elev": 845
+    },
+    {
+      "km": 3.9,
+      "elev": 830
+    },
+    {
+      "km": 4.5,
+      "elev": 750
+    },
+    {
+      "km": 5,
+      "elev": 726
+    },
+    {
+      "km": 5.6,
+      "elev": 671
+    },
+    {
+      "km": 6.2,
+      "elev": 612
+    },
+    {
+      "km": 6.7,
+      "elev": 481
+    },
+    {
+      "km": 7.3,
+      "elev": 390
+    },
+    {
+      "km": 7.5,
+      "elev": 369
+    }
+  ]
+}

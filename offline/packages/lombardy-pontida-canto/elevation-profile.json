@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pontida-canto",
+  "distanceKm": 4.9,
+  "ascentM": 341,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 304
+    },
+    {
+      "km": 0.1,
+      "elev": 300
+    },
+    {
+      "km": 0.4,
+      "elev": 308
+    },
+    {
+      "km": 0.7,
+      "elev": 404
+    },
+    {
+      "km": 1.1,
+      "elev": 456
+    },
+    {
+      "km": 1.5,
+      "elev": 543
+    },
+    {
+      "km": 1.9,
+      "elev": 560
+    },
+    {
+      "km": 2.3,
+      "elev": 606
+    },
+    {
+      "km": 2.5,
+      "elev": 616
+    },
+    {
+      "km": 2.6,
+      "elev": 613
+    },
+    {
+      "km": 2.9,
+      "elev": 570
+    },
+    {
+      "km": 3.3,
+      "elev": 539
+    },
+    {
+      "km": 3.7,
+      "elev": 501
+    },
+    {
+      "km": 4.1,
+      "elev": 429
+    },
+    {
+      "km": 4.4,
+      "elev": 326
+    },
+    {
+      "km": 4.9,
+      "elev": 304
+    }
+  ]
+}

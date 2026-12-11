@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-favaro-chiavolino",
+  "distanceKm": 3,
+  "ascentM": 75,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 761
+    },
+    {
+      "km": 0.3,
+      "elev": 751
+    },
+    {
+      "km": 0.5,
+      "elev": 755
+    },
+    {
+      "km": 0.7,
+      "elev": 760
+    },
+    {
+      "km": 0.9,
+      "elev": 774
+    },
+    {
+      "km": 1.1,
+      "elev": 792
+    },
+    {
+      "km": 1.2,
+      "elev": 800
+    },
+    {
+      "km": 1.4,
+      "elev": 768
+    },
+    {
+      "km": 1.6,
+      "elev": 769
+    },
+    {
+      "km": 1.8,
+      "elev": 796
+    },
+    {
+      "km": 2,
+      "elev": 787
+    },
+    {
+      "km": 2.2,
+      "elev": 762
+    },
+    {
+      "km": 2.5,
+      "elev": 750
+    },
+    {
+      "km": 2.7,
+      "elev": 751
+    },
+    {
+      "km": 2.9,
+      "elev": 762
+    },
+    {
+      "km": 3,
+      "elev": 761
+    }
+  ]
+}

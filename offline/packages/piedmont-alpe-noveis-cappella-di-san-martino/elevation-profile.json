@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-noveis-cappella-di-san-martino",
+  "distanceKm": 7.7,
+  "ascentM": 680,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1110
+    },
+    {
+      "km": 0.6,
+      "elev": 1149
+    },
+    {
+      "km": 1.2,
+      "elev": 1097
+    },
+    {
+      "km": 1.8,
+      "elev": 1034
+    },
+    {
+      "km": 2.3,
+      "elev": 853
+    },
+    {
+      "km": 2.9,
+      "elev": 714
+    },
+    {
+      "km": 3.5,
+      "elev": 544
+    },
+    {
+      "km": 4,
+      "elev": 505
+    },
+    {
+      "km": 4.1,
+      "elev": 513
+    },
+    {
+      "km": 4.7,
+      "elev": 713
+    },
+    {
+      "km": 5.3,
+      "elev": 843
+    },
+    {
+      "km": 5.9,
+      "elev": 1011
+    },
+    {
+      "km": 6.4,
+      "elev": 1092
+    },
+    {
+      "km": 7,
+      "elev": 1147
+    },
+    {
+      "km": 7.6,
+      "elev": 1115
+    },
+    {
+      "km": 7.7,
+      "elev": 1110
+    }
+  ]
+}

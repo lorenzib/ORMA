@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-serina-corone",
+  "distanceKm": 2.8,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 809
+    },
+    {
+      "km": 0.2,
+      "elev": 801
+    },
+    {
+      "km": 0.4,
+      "elev": 835
+    },
+    {
+      "km": 0.6,
+      "elev": 864
+    },
+    {
+      "km": 0.9,
+      "elev": 940
+    },
+    {
+      "km": 1.1,
+      "elev": 967
+    },
+    {
+      "km": 1.3,
+      "elev": 983
+    },
+    {
+      "km": 1.4,
+      "elev": 1000
+    },
+    {
+      "km": 1.5,
+      "elev": 988
+    },
+    {
+      "km": 1.7,
+      "elev": 962
+    },
+    {
+      "km": 1.9,
+      "elev": 955
+    },
+    {
+      "km": 2.1,
+      "elev": 869
+    },
+    {
+      "km": 2.3,
+      "elev": 844
+    },
+    {
+      "km": 2.5,
+      "elev": 806
+    },
+    {
+      "km": 2.7,
+      "elev": 799
+    },
+    {
+      "km": 2.8,
+      "elev": 809
+    }
+  ]
+}

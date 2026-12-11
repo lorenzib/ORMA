@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ca-de-rat-torrente-mologna",
+  "distanceKm": 5,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1122
+    },
+    {
+      "km": 0.4,
+      "elev": 1176
+    },
+    {
+      "km": 0.8,
+      "elev": 1252
+    },
+    {
+      "km": 1.2,
+      "elev": 1281
+    },
+    {
+      "km": 1.5,
+      "elev": 1279
+    },
+    {
+      "km": 1.9,
+      "elev": 1313
+    },
+    {
+      "km": 2.1,
+      "elev": 1323
+    },
+    {
+      "km": 2.3,
+      "elev": 1318
+    },
+    {
+      "km": 2.6,
+      "elev": 1317
+    },
+    {
+      "km": 3,
+      "elev": 1316
+    },
+    {
+      "km": 3.4,
+      "elev": 1290
+    },
+    {
+      "km": 3.8,
+      "elev": 1271
+    },
+    {
+      "km": 4.2,
+      "elev": 1254
+    },
+    {
+      "km": 4.6,
+      "elev": 1204
+    },
+    {
+      "km": 4.9,
+      "elev": 1159
+    },
+    {
+      "km": 5,
+      "elev": 1122
+    }
+  ]
+}

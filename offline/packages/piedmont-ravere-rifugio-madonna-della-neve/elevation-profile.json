@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ravere-rifugio-madonna-della-neve",
+  "distanceKm": 5.8,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1048
+    },
+    {
+      "km": 0.5,
+      "elev": 1037
+    },
+    {
+      "km": 0.9,
+      "elev": 1092
+    },
+    {
+      "km": 1.3,
+      "elev": 1169
+    },
+    {
+      "km": 1.8,
+      "elev": 1266
+    },
+    {
+      "km": 2.2,
+      "elev": 1301
+    },
+    {
+      "km": 2.7,
+      "elev": 1364
+    },
+    {
+      "km": 2.9,
+      "elev": 1408
+    },
+    {
+      "km": 3.1,
+      "elev": 1380
+    },
+    {
+      "km": 3.6,
+      "elev": 1301
+    },
+    {
+      "km": 4,
+      "elev": 1270
+    },
+    {
+      "km": 4.4,
+      "elev": 1175
+    },
+    {
+      "km": 4.9,
+      "elev": 1097
+    },
+    {
+      "km": 5.3,
+      "elev": 1039
+    },
+    {
+      "km": 5.4,
+      "elev": 1036
+    },
+    {
+      "km": 5.8,
+      "elev": 1048
+    }
+  ]
+}

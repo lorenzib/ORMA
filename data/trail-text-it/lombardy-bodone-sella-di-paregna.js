@@ -1,0 +1,16 @@
+// lombardy-bodone-sella-di-paregna in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Bodone up across open slopes and pastures past Vasca antincendio Loc. Bodone PEGLIO and Rifugio Colmine to Sella di Paregna, and back the same way": "il sentiero segnato da Bodone su pendii aperti e pascoli passando per Vasca antincendio Loc. Bodone PEGLIO e Rifugio Colmine fino alla Sella di Paregna, e ritorno per la stessa via",
+  "The waymarked path from Bodone up across open slopes and pastures past Vasca antincendio Loc. Bodone PEGLIO and Rifugio Colmine to Sella di Paregna, and back the same way: 6.9 km there and back with 478 m of climb, about 3 h 25.": "Il sentiero segnato da Bodone su pendii aperti e pascoli passando per Vasca antincendio Loc. Bodone PEGLIO e Rifugio Colmine fino alla Sella di Paregna, e ritorno per la stessa via: 6,9 km andata e ritorno con 478 m di dislivello, circa 3 h 25.",
+  "Start at Bodone: 3.4 km and about 382 m up to Sella di Paregna, then the same way back, about 3 h 25 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Bodone: 3,4 km e circa 382 m di salita fino alla Sella di Paregna, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Bodone, Peglio, where the waymarked path starts": "Bodone, Peglio, dove parte il sentiero segnato",
+  "Route map of Sella di Paregna from Bodone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bodone alla Sella di Paregna: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Bodone (Peglio), at about 1,148 m. The red and white signs for the waymarked path start here.": "Parti da Bodone (Peglio), a circa 1.148 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Vasca antincendio Loc. Bodone PEGLIO and Rifugio Colmine to Sella di Paregna. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Vasca antincendio Loc. Bodone PEGLIO e Rifugio Colmine fino alla Sella di Paregna. Torna per la stessa via.",
+  "The waymarked path signs at Bodone; Vasca antincendio Loc. Bodone PEGLIO; Rifugio Colmine; Sella di Paregna; back the same way.": "Segnavia del sentiero segnato a Bodone; Vasca antincendio Loc. Bodone PEGLIO; Rifugio Colmine; Sella di Paregna; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
