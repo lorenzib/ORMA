@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cappella-san-giovanni-ca-d-sout",
+  "distanceKm": 5.2,
+  "ascentM": 369,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 659
+    },
+    {
+      "km": 0.4,
+      "elev": 706
+    },
+    {
+      "km": 0.8,
+      "elev": 779
+    },
+    {
+      "km": 1.1,
+      "elev": 849
+    },
+    {
+      "km": 1.2,
+      "elev": 848
+    },
+    {
+      "km": 1.6,
+      "elev": 805
+    },
+    {
+      "km": 2,
+      "elev": 746
+    },
+    {
+      "km": 2.3,
+      "elev": 698
+    },
+    {
+      "km": 2.7,
+      "elev": 675
+    },
+    {
+      "km": 3.1,
+      "elev": 724
+    },
+    {
+      "km": 3.5,
+      "elev": 792
+    },
+    {
+      "km": 3.9,
+      "elev": 842
+    },
+    {
+      "km": 4.3,
+      "elev": 814
+    },
+    {
+      "km": 4.7,
+      "elev": 729
+    },
+    {
+      "km": 5.1,
+      "elev": 667
+    },
+    {
+      "km": 5.2,
+      "elev": 659
+    }
+  ]
+}

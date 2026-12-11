@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-venasca-maria-vergine-assunta",
+  "distanceKm": 9.2,
+  "ascentM": 599,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 561
+    },
+    {
+      "km": 0.7,
+      "elev": 618
+    },
+    {
+      "km": 1.4,
+      "elev": 779
+    },
+    {
+      "km": 2.1,
+      "elev": 821
+    },
+    {
+      "km": 2.8,
+      "elev": 905
+    },
+    {
+      "km": 3.5,
+      "elev": 975
+    },
+    {
+      "km": 4.2,
+      "elev": 1094
+    },
+    {
+      "km": 4.6,
+      "elev": 1131
+    },
+    {
+      "km": 4.8,
+      "elev": 1113
+    },
+    {
+      "km": 5.5,
+      "elev": 1007
+    },
+    {
+      "km": 6.2,
+      "elev": 917
+    },
+    {
+      "km": 6.9,
+      "elev": 821
+    },
+    {
+      "km": 7.6,
+      "elev": 819
+    },
+    {
+      "km": 8.3,
+      "elev": 652
+    },
+    {
+      "km": 9,
+      "elev": 576
+    },
+    {
+      "km": 9.2,
+      "elev": 561
+    }
+  ]
+}

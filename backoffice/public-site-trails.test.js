@@ -710,8 +710,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1195 and 1193 with 50 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 16).
+    expect(catalogue).toHaveLength(1195);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1193);
   });
 
   test('requires the artwork the public trail page needs',()=>{

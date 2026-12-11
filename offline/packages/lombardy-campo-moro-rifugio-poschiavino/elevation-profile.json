@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-campo-moro-rifugio-poschiavino",
+  "distanceKm": 7.4,
+  "ascentM": 382,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1988
+    },
+    {
+      "km": 0.6,
+      "elev": 2053
+    },
+    {
+      "km": 1.1,
+      "elev": 2113
+    },
+    {
+      "km": 1.7,
+      "elev": 2144
+    },
+    {
+      "km": 2.2,
+      "elev": 2167
+    },
+    {
+      "km": 2.8,
+      "elev": 2258
+    },
+    {
+      "km": 3.4,
+      "elev": 2302
+    },
+    {
+      "km": 3.5,
+      "elev": 2326
+    },
+    {
+      "km": 3.9,
+      "elev": 2302
+    },
+    {
+      "km": 4.5,
+      "elev": 2271
+    },
+    {
+      "km": 5,
+      "elev": 2190
+    },
+    {
+      "km": 5.6,
+      "elev": 2135
+    },
+    {
+      "km": 6.2,
+      "elev": 2116
+    },
+    {
+      "km": 6.7,
+      "elev": 2063
+    },
+    {
+      "km": 7.3,
+      "elev": 1995
+    },
+    {
+      "km": 7.4,
+      "elev": 1988
+    }
+  ]
+}

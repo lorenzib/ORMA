@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pratobotrile-cappella-maria-immacolata",
+  "distanceKm": 4.1,
+  "ascentM": 164,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1037
+    },
+    {
+      "km": 0.3,
+      "elev": 1015
+    },
+    {
+      "km": 0.6,
+      "elev": 1008
+    },
+    {
+      "km": 0.9,
+      "elev": 1014
+    },
+    {
+      "km": 1.3,
+      "elev": 1013
+    },
+    {
+      "km": 1.4,
+      "elev": 993
+    },
+    {
+      "km": 1.6,
+      "elev": 995
+    },
+    {
+      "km": 1.9,
+      "elev": 1017
+    },
+    {
+      "km": 2.1,
+      "elev": 1012
+    },
+    {
+      "km": 2.5,
+      "elev": 1005
+    },
+    {
+      "km": 2.8,
+      "elev": 999
+    },
+    {
+      "km": 3.1,
+      "elev": 1018
+    },
+    {
+      "km": 3.4,
+      "elev": 1006
+    },
+    {
+      "km": 3.7,
+      "elev": 1020
+    },
+    {
+      "km": 4,
+      "elev": 1039
+    },
+    {
+      "km": 4.1,
+      "elev": 1040
+    }
+  ]
+}

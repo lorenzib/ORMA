@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chateau-beaulard-san-michele",
+  "distanceKm": 2.6,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1403
+    },
+    {
+      "km": 0.2,
+      "elev": 1419
+    },
+    {
+      "km": 0.4,
+      "elev": 1468
+    },
+    {
+      "km": 0.6,
+      "elev": 1539
+    },
+    {
+      "km": 0.8,
+      "elev": 1587
+    },
+    {
+      "km": 1,
+      "elev": 1635
+    },
+    {
+      "km": 1.2,
+      "elev": 1698
+    },
+    {
+      "km": 1.3,
+      "elev": 1717
+    },
+    {
+      "km": 1.4,
+      "elev": 1685
+    },
+    {
+      "km": 1.6,
+      "elev": 1635
+    },
+    {
+      "km": 1.8,
+      "elev": 1587
+    },
+    {
+      "km": 2,
+      "elev": 1539
+    },
+    {
+      "km": 2.2,
+      "elev": 1468
+    },
+    {
+      "km": 2.4,
+      "elev": 1419
+    },
+    {
+      "km": 2.6,
+      "elev": 1404
+    }
+  ]
+}

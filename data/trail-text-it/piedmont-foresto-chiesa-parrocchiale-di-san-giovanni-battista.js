@@ -1,0 +1,15 @@
+// piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 536B from Foresto up through woods and clearings past Costa to Chiesa Parrocchiale di San Giovanni Battista, and back the same way": "il sentiero 536B da Foresto tra boschi e radure passando per Costa fino alla Chiesa Parrocchiale di San Giovanni Battista, e ritorno per la stessa via",
+  "Waymarked path 536B from Foresto up through woods and clearings past Costa to Chiesa Parrocchiale di San Giovanni Battista, and back the same way: 4.3 km there and back with 340 m of climb, about 2 h 20.": "Il sentiero 536B da Foresto tra boschi e radure passando per Costa fino alla Chiesa Parrocchiale di San Giovanni Battista, e ritorno per la stessa via: 4,3 km andata e ritorno con 340 m di dislivello, circa 2 h 20.",
+  "Start at Foresto: 2.2 km and about 257 m up to Chiesa Parrocchiale di San Giovanni Battista, then the same way back, about 2 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Foresto: 2,2 km e circa 257 m di salita fino alla Chiesa Parrocchiale di San Giovanni Battista, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Foresto, Bussoleno, where waymarked path 536B starts": "Foresto, Bussoleno, dove parte il sentiero 536B",
+  "Route map of Chiesa Parrocchiale di San Giovanni Battista from Foresto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Foresto alla Chiesa Parrocchiale di San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Foresto (Bussoleno), at about 487 m; there is a car park. The red and white signs for waymarked path 536B start here.": "Parti da Foresto (Bussoleno), a circa 487 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 536B.",
+  "Follow the signs for waymarked path 536B past Costa to Chiesa Parrocchiale di San Giovanni Battista. Come back the same way.": "Segui i segnavia del sentiero 536B passando per Costa fino alla Chiesa Parrocchiale di San Giovanni Battista. Torna per la stessa via.",
+  "Waymarked path 536B signs at Foresto; Costa; Chiesa Parrocchiale di San Giovanni Battista; back the same way.": "Segnavia del sentiero 536B a Foresto; Costa; Chiesa Parrocchiale di San Giovanni Battista; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

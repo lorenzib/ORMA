@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vedeseta-chiesa-di-sant-antonio-abate",
+  "distanceKm": 3.1,
+  "ascentM": 129,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 810
+    },
+    {
+      "km": 0.3,
+      "elev": 777
+    },
+    {
+      "km": 0.5,
+      "elev": 804
+    },
+    {
+      "km": 0.7,
+      "elev": 802
+    },
+    {
+      "km": 1,
+      "elev": 753
+    },
+    {
+      "km": 1.2,
+      "elev": 755
+    },
+    {
+      "km": 1.4,
+      "elev": 737
+    },
+    {
+      "km": 1.5,
+      "elev": 728
+    },
+    {
+      "km": 1.6,
+      "elev": 733
+    },
+    {
+      "km": 1.9,
+      "elev": 755
+    },
+    {
+      "km": 2.1,
+      "elev": 753
+    },
+    {
+      "km": 2.3,
+      "elev": 803
+    },
+    {
+      "km": 2.6,
+      "elev": 803
+    },
+    {
+      "km": 2.8,
+      "elev": 777
+    },
+    {
+      "km": 3,
+      "elev": 800
+    },
+    {
+      "km": 3.1,
+      "elev": 810
+    }
+  ]
+}

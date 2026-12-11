@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-gomba-immacolata-concezione",
+  "distanceKm": 5.3,
+  "ascentM": 484,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1239
+    },
+    {
+      "km": 0.5,
+      "elev": 1303
+    },
+    {
+      "km": 0.8,
+      "elev": 1298
+    },
+    {
+      "km": 1.2,
+      "elev": 1397
+    },
+    {
+      "km": 1.6,
+      "elev": 1511
+    },
+    {
+      "km": 2.1,
+      "elev": 1517
+    },
+    {
+      "km": 2.5,
+      "elev": 1547
+    },
+    {
+      "km": 2.7,
+      "elev": 1614
+    },
+    {
+      "km": 2.8,
+      "elev": 1570
+    },
+    {
+      "km": 3.2,
+      "elev": 1518
+    },
+    {
+      "km": 3.7,
+      "elev": 1511
+    },
+    {
+      "km": 4,
+      "elev": 1443
+    },
+    {
+      "km": 4.4,
+      "elev": 1304
+    },
+    {
+      "km": 4.8,
+      "elev": 1303
+    },
+    {
+      "km": 5.1,
+      "elev": 1228
+    },
+    {
+      "km": 5.2,
+      "elev": 1243
+    },
+    {
+      "km": 5.3,
+      "elev": 1239
+    }
+  ]
+}

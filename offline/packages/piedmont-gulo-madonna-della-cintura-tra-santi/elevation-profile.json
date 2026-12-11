@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gulo-madonna-della-cintura-tra-santi",
+  "distanceKm": 7.7,
+  "ascentM": 603,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 512
+    },
+    {
+      "km": 0.6,
+      "elev": 596
+    },
+    {
+      "km": 1.2,
+      "elev": 673
+    },
+    {
+      "km": 1.8,
+      "elev": 738
+    },
+    {
+      "km": 2.4,
+      "elev": 749
+    },
+    {
+      "km": 2.9,
+      "elev": 759
+    },
+    {
+      "km": 3.2,
+      "elev": 813
+    },
+    {
+      "km": 3.4,
+      "elev": 779
+    },
+    {
+      "km": 4,
+      "elev": 775
+    },
+    {
+      "km": 4.6,
+      "elev": 806
+    },
+    {
+      "km": 5.2,
+      "elev": 761
+    },
+    {
+      "km": 5.8,
+      "elev": 737
+    },
+    {
+      "km": 6.4,
+      "elev": 705
+    },
+    {
+      "km": 7,
+      "elev": 611
+    },
+    {
+      "km": 7.6,
+      "elev": 536
+    },
+    {
+      "km": 7.7,
+      "elev": 512
+    }
+  ]
+}

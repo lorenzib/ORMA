@@ -5138,6 +5138,256 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "piedmont-boleto-santuario-della-madonna-del-sasso": {
+      "name": "Santuario della Madonna del Sasso from Boleto",
+      "slug": "santuario-della-madonna-del-sasso-from-boleto",
+      "gloss": "waymarked path T36A from Boleto up through the woods past Chiesa di San Giacomo to Santuario della Madonna del Sasso, and back the same way"
+    },
+    "lombardy-vedeseta-chiesa-di-sant-antonio-abate": {
+      "name": "Chiesa di Sant'Antonio Abate from Vedeseta",
+      "slug": "chiesa-di-sant-antonio-abate-from-vedeseta",
+      "gloss": "waymarked path 156A from Vedeseta along across open slopes and pastures past Chiesa di Sant'Antonio Abate to Chiesa di Sant'Antonio Abate, and back the same way"
+    },
+    "piedmont-lunassi-chiesa-di-san-secondo": {
+      "name": "Chiesa di San Secondo from Lunassi",
+      "slug": "chiesa-di-san-secondo-from-lunassi",
+      "gloss": "waymarked path 109 from Lunassi up across open slopes and pastures past Chiesa di San Secondo to Chiesa di San Secondo, and back the same way"
+    },
+    "piedmont-cappella-del-crocifisso-colma-galmanna": {
+      "name": "Colma Galmanna from Cappella del Crocifisso",
+      "slug": "colma-galmanna-from-cappella-del-crocifisso",
+      "gloss": "waymarked path 574 from Cappella del Crocifisso up through the woods past Cappella del Crocifisso, Vergine Assunta, Oratorio di San Pietro e Paolo and Piova to Colma Galmanna, and back the same way"
+    },
+    "piedmont-beata-panacea-monte-tucri": {
+      "name": "Monte Tucri from Beata Panacea",
+      "slug": "monte-tucri-from-beata-panacea",
+      "gloss": "waymarked path 733 from Beata Panacea up through the woods past Chiesa di San Giovanni al Monte and Chiesa della Beata Panacea al Monte to Monte Tucri, and back the same way"
+    },
+    "piedmont-cappella-olocco-seccatoio": {
+      "name": "Seccatoio from Cappella Olocco",
+      "slug": "seccatoio-from-cappella-olocco",
+      "gloss": "waymarked path H19E from Cappella Olocco down through the woods past Cappella Olocco to Seccatoio, and back the same way"
+    },
+    "lombardy-pian-della-palla-colle-di-zambla": {
+      "name": "Colle di Zambla from Pian della Palla",
+      "slug": "colle-di-zambla-from-pian-della-palla",
+      "gloss": "waymarked path H22 from Pian della Palla along across open slopes and pastures past Colle di Zambla, Passo della Crocetta and Calchera to Colle di Zambla, and back the same way"
+    },
+    "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": {
+      "name": "Cappella di San Rocco from Borgo di Valcasotto",
+      "slug": "cappella-di-san-rocco-from-borgo-di-valcasotto",
+      "gloss": "waymarked path C38 from Borgo di Valcasotto up through the woods past Cappella di San Rocco and Correria to Cappella di San Rocco, and back the same way"
+    },
+    "piedmont-staffa-macugnaga": {
+      "name": "Macugnaga from Staffa",
+      "slug": "macugnaga-from-staffa",
+      "gloss": "waymarked path B36 from Staffa up through the woods past Alpe Meccia and Alpe Sonobierg to Macugnaga, and back the same way"
+    },
+    "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": {
+      "name": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio",
+      "slug": "chiesa-parrocchiale-di-san-tommaso-apostolo-from-montebuglio",
+      "gloss": "waymarked path T14 from Montebuglio up through the woods to Chiesa parrocchiale di San Tommaso Apostolo, and back the same way"
+    },
+    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
+      "name": "Chiesa Parrocchiale di San Giovanni Battista from Foresto",
+      "slug": "chiesa-parrocchiale-di-san-giovanni-battista-from-foresto",
+      "gloss": "waymarked path 536B from Foresto up through woods and clearings past Costa to Chiesa Parrocchiale di San Giovanni Battista, and back the same way"
+    },
+    "aosta-arcesaz-cappella-di-san-giacomo": {
+      "name": "Cappella di San Giacomo from Arcésaz",
+      "slug": "cappella-di-san-giacomo-from-arcesaz",
+      "gloss": "waymarked path 1A from Arcésaz up through the woods to Cappella di San Giacomo, and back the same way"
+    },
+    "piedmont-prese-damon-prese-di-mezzo": {
+      "name": "Prese di Mezzo from Prese Damon",
+      "slug": "prese-di-mezzo-from-prese-damon",
+      "gloss": "waymarked path 408A from Prese Damon up through the woods past Riboda to Prese di Mezzo, and back the same way"
+    },
+    "piedmont-piaro-oratorio-di-sant-antonio-abate": {
+      "name": "Oratorio di Sant'Antonio Abate from Piaro",
+      "slug": "oratorio-di-sant-antonio-abate-from-piaro",
+      "gloss": "waymarked path E82 from Piaro up across open slopes and pastures past Alpe Tegge del Campello and Tegge del Castelletto to Oratorio di Sant'Antonio Abate, and back the same way"
+    },
+    "piedmont-calcinere-parrocchiale-di-sant-antonio-abate": {
+      "name": "Parrocchiale di Sant'Antonio Abate from Calcinere",
+      "slug": "parrocchiale-di-sant-antonio-abate-from-calcinere",
+      "gloss": "waymarked path V39 from Calcinere up through the woods past Sanghione and Meire Ruite to Parrocchiale di Sant'Antonio Abate, and back the same way"
+    },
+    "piedmont-alpe-colletta-cappella-fina": {
+      "name": "Cappella Fina from Alpe Colletta",
+      "slug": "cappella-fina-from-alpe-colletta",
+      "gloss": "waymarked path P02D from Alpe Colletta along across open slopes and pastures past Cappella Fina to Cappella Fina, and back the same way"
+    },
+    "piedmont-pratobotrile-cappella-maria-immacolata": {
+      "name": "Cappella Maria Immacolata from Pratobotrile",
+      "slug": "cappella-maria-immacolata-from-pratobotrile",
+      "gloss": "CAI path 552A from Pratobotrile along across open slopes and pastures past Cappella Maria Immacolata, Case Breri Inferiori and Le Muande to Cappella Maria Immacolata, and back the same way"
+    },
+    "piedmont-sant-antonio-immacolata-concezione-di-maria": {
+      "name": "Immacolata Concezione di Maria from Sant'Antonio",
+      "slug": "immacolata-concezione-di-maria-from-sant-antonio",
+      "gloss": "waymarked path 810A from Sant'Antonio up through the woods past Immacolata Concezione di Maria, Alberet di sotto, Grange Alberet and Rigaud to Immacolata Concezione di Maria, and back the same way"
+    },
+    "piedmont-venasca-maria-vergine-assunta": {
+      "name": "Maria Vergine Assunta from Venasca",
+      "slug": "maria-vergine-assunta-from-venasca",
+      "gloss": "waymarked path U89 from Venasca up through the woods past Maria Vergine Assunta, Lussia and Monge to Maria Vergine Assunta, and back the same way"
+    },
+    "aosta-valpelline-chiesa-parrocchiale-di-san-pantaleone": {
+      "name": "Chiesa parrocchiale di San Pantaleone from Valpelline",
+      "slug": "chiesa-parrocchiale-di-san-pantaleone-from-valpelline",
+      "gloss": "waymarked path 2 from Valpelline up through woods and clearings past Chiesa parrocchiale di San Pantaleone, Les Vignettes, Chez-Collet and Clapey to Chiesa parrocchiale di San Pantaleone, and back the same way"
+    },
+    "lombardy-piazza-del-santuario-chiesa-del-sassello": {
+      "name": "Chiesa del Sassello from Piazza del Santuario",
+      "slug": "chiesa-del-sassello-from-piazza-del-santuario",
+      "gloss": "waymarked path 540B from Piazza del Santuario along across open slopes and pastures past Chiesa del Sassello to Chiesa del Sassello, and back the same way"
+    },
+    "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto": {
+      "name": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone",
+      "slug": "santuario-maria-santissima-assunta-in-monte-oliveto-from-vilmorone",
+      "gloss": "CAI path 719A from Vilmorone up across open slopes and pastures to Santuario Maria Santissima Assunta in Monte Oliveto, and back the same way"
+    },
+    "piedmont-cappella-san-giovanni-ca-d-sout": {
+      "name": "Cà d'Sout from Cappella San Giovanni",
+      "slug": "ca-d-sout-from-cappella-san-giovanni",
+      "gloss": "CAI path 101B from Cappella San Giovanni along across open slopes and pastures past Cappella San Giovanni and Pian della Coupa to Cà d'Sout, and back the same way"
+    },
+    "piedmont-serre-elva": {
+      "name": "Elva from Serre",
+      "slug": "elva-from-serre",
+      "gloss": "waymarked path T23A from Serre up across open slopes and pastures to Elva, and back the same way"
+    },
+    "piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta": {
+      "name": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio",
+      "slug": "chiesa-parrocchiale-maria-vergine-assunta-from-acceglio",
+      "gloss": "waymarked path T36 from Acceglio up across open slopes and pastures past Grange Serri di Mezzo to Chiesa parrocchiale Maria Vergine Assunta, and back the same way"
+    },
+    "piedmont-monte-madonna-della-cintura": {
+      "name": "Madonna della Cintura from Monte",
+      "slug": "madonna-della-cintura-from-monte",
+      "gloss": "waymarked path VH6 from Monte along through the woods past Prà Simon to Madonna della Cintura, and back the same way"
+    },
+    "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire": {
+      "name": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio",
+      "slug": "chiesa-parrocchiale-di-sant-eufemia-martire-from-teglio",
+      "gloss": "waymarked path 392A from Teglio along across open slopes and pastures past San Pietro, Palama, Ravarola and Masoni to Chiesa parrocchiale di Sant'Eufemia Martire, and back the same way"
+    },
+    "lombardy-miragolo-san-marco-chiesa-di-san-marco": {
+      "name": "Chiesa di San Marco from Miragolo San Marco",
+      "slug": "chiesa-di-san-marco-from-miragolo-san-marco",
+      "gloss": "waymarked path H50 from Miragolo San Marco along across open slopes and pastures past Chiesa di San Marco to Chiesa di San Marco, and back the same way"
+    },
+    "piedmont-crivella-cappella-di-santa-caterina": {
+      "name": "Cappella di Santa Caterina from Crivella",
+      "slug": "cappella-di-santa-caterina-from-crivella",
+      "gloss": "waymarked path B02B from Crivella up across open slopes and pastures past Cappella di Santa Caterina to Cappella di Santa Caterina, and back the same way"
+    },
+    "piedmont-gulo-madonna-della-cintura-tra-santi": {
+      "name": "Madonna della Cintura tra Santi from Gulo",
+      "slug": "madonna-della-cintura-tra-santi-from-gulo",
+      "gloss": "waymarked path A49 from Gulo up through the woods past Casa Fontàn to Madonna della Cintura tra Santi, and back the same way"
+    },
+    "piedmont-otra-oratorio-della-santissima-trinita": {
+      "name": "Oratorio della Santissima Trinità from Otra",
+      "slug": "oratorio-della-santissima-trinita-from-otra",
+      "gloss": "waymarked path 271A from Otra up through the woods past Madonna d'Oropa to Oratorio della Santissima Trinità, and back the same way"
+    },
+    "piedmont-boschi-oratorio-di-san-bernardo": {
+      "name": "Oratorio di San Bernardo from Boschi",
+      "slug": "oratorio-di-san-bernardo-from-boschi",
+      "gloss": "waymarked path L01B from Boschi along through the woods past Oratorio di San Bernardo and Cascina Aunei to Oratorio di San Bernardo, and back the same way"
+    },
+    "piedmont-celle-rifugio-rocca-sella": {
+      "name": "Rifugio Rocca Sella from Celle",
+      "slug": "rifugio-rocca-sella-from-celle",
+      "gloss": "CAI path 553 from Celle along through the woods past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to Rifugio Rocca Sella, and back the same way"
+    },
+    "piedmont-la-gomba-immacolata-concezione": {
+      "name": "Immacolata Concezione from La Gomba",
+      "slug": "immacolata-concezione-from-la-gomba",
+      "gloss": "waymarked path D16 from La Gomba up through the woods to Immacolata Concezione, and back the same way"
+    },
+    "piedmont-arnodera-san-sebastiano": {
+      "name": "San Sebastiano from Arnodera",
+      "slug": "san-sebastiano-from-arnodera",
+      "gloss": "waymarked path 831B from Arnodera along through the woods past San Sebastiano to San Sebastiano, and back the same way"
+    },
+    "piedmont-pizzanco-madonna-del-sangue-di-re": {
+      "name": "Madonna del Sangue di Re from Pizzanco",
+      "slug": "madonna-del-sangue-di-re-from-pizzanco",
+      "gloss": "waymarked path D18C from Pizzanco up through woods and clearings to Madonna del Sangue di Re, and back the same way"
+    },
+    "piedmont-case-forcola-sant-antonio-di-padova": {
+      "name": "Sant'Antonio di Padova from Case Forcola",
+      "slug": "sant-antonio-di-padova-from-case-forcola",
+      "gloss": "waymarked path 414 from Case Forcola along through woods and clearings past Case Bertino, Case Coletto, San Giovanni and Case Bell to Sant'Antonio di Padova, and back the same way"
+    },
+    "piedmont-pian-della-valle-madonna-degli-alpini": {
+      "name": "Madonna degli Alpini from Pian della Valle",
+      "slug": "madonna-degli-alpini-from-pian-della-valle",
+      "gloss": "waymarked path 636B from Pian della Valle along through the woods past Madonna degli Alpini to Madonna degli Alpini, and back the same way"
+    },
+    "piedmont-pioi-oratorio-di-san-rocco": {
+      "name": "Oratorio di San Rocco from Pioi",
+      "slug": "oratorio-di-san-rocco-from-pioi",
+      "gloss": "waymarked path D07 from Pioi along across open slopes and pastures past Oratorio di San Rocco, Crestapiana, Pontasca and Alpe Baulina to Oratorio di San Rocco, and back the same way"
+    },
+    "lombardy-campo-moro-rifugio-poschiavino": {
+      "name": "Rifugio Poschiavino from Campo Moro",
+      "slug": "rifugio-poschiavino-from-campo-moro",
+      "gloss": "waymarked path 346 from Campo Moro up across open slopes and pastures past Rifugio Poschiavino and Rifugio Zoia to Rifugio Poschiavino, and back the same way"
+    },
+    "piedmont-nova-cappella-san-bernardo": {
+      "name": "Cappella San Bernardo from Nova",
+      "slug": "cappella-san-bernardo-from-nova",
+      "gloss": "waymarked path P77A from Nova up through the woods past Cappella San Bernardo, Cappella Sant'Anna and Motta to Cappella San Bernardo, and back the same way"
+    },
+    "piedmont-chialvetta-sant-anna": {
+      "name": "Sant'Anna from Chialvetta",
+      "slug": "sant-anna-from-chialvetta",
+      "gloss": "waymarked path S09A from Chialvetta up across open slopes and pastures past Sant'Anna, Capanna Sociale Unerzio, Pratorotondo and Viviere to Sant'Anna, and back the same way"
+    },
+    "piedmont-falletti-guelpa": {
+      "name": "Guelpa from Falletti",
+      "slug": "guelpa-from-falletti",
+      "gloss": "waymarked path L63 from Falletti along through woods and clearings past Oratorio dei Santi Pietro e Paolo to Guelpa, and back the same way"
+    },
+    "piedmont-tetto-vierm-cappella-sant-anna": {
+      "name": "Cappella Sant'Anna from Tetto Vierm",
+      "slug": "cappella-sant-anna-from-tetto-vierm",
+      "gloss": "waymarked path L02A from Tetto Vierm up through the woods past Tetto Lenc and Tetto Castò to Cappella Sant'Anna, and back the same way"
+    },
+    "piedmont-san-salvatore-camoglieres": {
+      "name": "Camoglieres from San Salvatore",
+      "slug": "camoglieres-from-san-salvatore",
+      "gloss": "waymarked path T03A from San Salvatore up across open slopes and pastures past San Salvatore to Camoglieres, and back the same way"
+    },
+    "piedmont-chateau-beaulard-san-michele": {
+      "name": "San Michele from Château Beaulard",
+      "slug": "san-michele-from-chateau-beaulard",
+      "gloss": "waymarked path 715C from Château Beaulard up through the woods to San Michele, and back the same way"
+    },
+    "piedmont-rocca-canavese-chiesa-parrocchiale-assunzione-di-maria-vergin": {
+      "name": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese",
+      "slug": "chiesa-parrocchiale-assunzione-di-maria-vergine-from-rocca-canavese",
+      "gloss": "CAI path 462 from Rocca Canavese up through the woods to Chiesa Parrocchiale Assunzione di Maria Vergine, and back the same way"
+    },
+    "piedmont-fontana-d-minigin-passo-della-croce": {
+      "name": "Passo della Croce from Fontana 'd Minigin",
+      "slug": "passo-della-croce-from-fontana-d-minigin",
+      "gloss": "CAI path 090 from Fontana 'd Minigin up across open slopes and pastures to Passo della Croce, and back the same way"
+    },
+    "piedmont-chiesa-di-san-rocco-monte-san-grato": {
+      "name": "Monte San Grato from Chiesa di San Rocco",
+      "slug": "monte-san-grato-from-chiesa-di-san-rocco",
+      "gloss": "waymarked path 737 from Chiesa di San Rocco up through the woods past Chiesa di Sant'Andrea and Chiesa di San Grato to Monte San Grato, and back the same way"
+    },
+    "piedmont-font-niera-bivacco-fauniera": {
+      "name": "Bivacco Fauniera from Font Niera",
+      "slug": "bivacco-fauniera-from-font-niera",
+      "gloss": "waymarked path R55A from Font Niera along across open slopes and pastures past Bivacco Fauniera to Bivacco Fauniera, and back the same way"
     }
   }
 }
