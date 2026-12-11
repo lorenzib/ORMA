@@ -24,6 +24,32 @@
         9,
         10
       ]
+    },
+    "siou-blanc-forest-road": {
+      "name": "Siou Blanc forest road (DFCI V40, from Signes and Solliès-Toucas)",
+      "operator": "Parc naturel régional de la Sainte-Baume (Chemins des Parcs)",
+      "url": "https://www.cheminsdesparcs.fr/trek/123760",
+      "accessedAt": "2026-12-10",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 9
+        },
+        "to": {
+          "part": "mid",
+          "month": 6
+        }
+      },
+      "openMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ]
     }
   },
   "access": {
@@ -373,6 +399,11 @@
     "plazze-di-tret-giro-del-lago": {
       "dogRules": [
         "felixer-weiher-summer"
+      ]
+    },
+    "provence-aiguilles-de-valbelle": {
+      "roads": [
+        "siou-blanc-forest-road"
       ]
     }
   },

@@ -16,6 +16,9 @@ html.tl-d .tl-phototile{position:absolute;z-index:6;left:64px;top:12px;width:92p
   box-shadow:0 2px 10px rgba(20,30,24,.28);cursor:pointer;}
 html.tl-d .tl-phototile[hidden]{display:none;}
 html.tl-d .tl-phototile:focus-visible{outline:3px solid #2F6F8A;outline-offset:2px;}
+/* "Photo wanted" under the tile when the picture is the walk's route map
+   or an ORMA drawing (trail.js, owner 10 Dec 2026). */
+html.tl-d .tl-photo-wanted{position:absolute;left:-3px;top:calc(100% + 5px);padding:3px 8px;border-radius:999px;background:#fff;color:#23352A;box-shadow:0 1px 4px rgba(20,30,24,.25);font:700 10.5px/1.2 'Inter',sans-serif;letter-spacing:.02em;white-space:nowrap;pointer-events:none;}
 
 /* The walk's outline while the map loads. */
 html.tl-d .tl-outline{position:absolute;inset:0;z-index:1;display:grid;place-items:center;pointer-events:none;color:#9C3A25;
@@ -40,9 +43,12 @@ html.tl-d .td2 .td2-hero .td2-tags .dp-badge svg{color:currentColor;}
 html.tl-d .td2 #heroRating:not([hidden]){display:inline-flex;align-items:center;gap:6px;margin:0;cursor:pointer;}
 html.tl-d .td2 #heroRating .cnt{color:#59695D;font-weight:400;}
 html.tl-d .td2 #heroRating.is-empty svg{opacity:.3;}
-/* No reviews yet says nothing about the walk: the line keeps to what it does
-   say, so it fits on one phone line (7 Dec). The Reviews tab still asks. */
-html.tl-d .td2 .td2-hero .td2-tags #heroRating.is-empty{display:none;}
+/* The walkers' rating: its own line right under the title (owner, 10 Dec).
+   Same order as the title, later in the page, so it comes before the
+   description. No reviews yet says nothing about the walk: no line. */
+html.tl-d .td2 .td2-hero #heroRating{order:1;align-self:flex-start;min-height:0;margin:4px 0 0;padding:0;border:0;border-radius:0;background:none;color:#2E4034;font:600 15px/1.4 'Inter',sans-serif;letter-spacing:0;}
+html.tl-d .td2 .td2-hero #heroRating svg{color:#E8A93A;}
+html.tl-d .td2 .td2-hero #heroRating.is-empty{display:none;}
 
 /* The description: full width, a capital first letter, two lines on a phone.
    It sits right under the title (trail-layout.js moves it there, owner 10 Dec). */
@@ -126,4 +132,12 @@ html.tl-d #nearbyWalks{margin-top:20px;}
   html.tl-d .td2 .td2-hero .td2-stat .f{padding:0 8px;}
   html.tl-d .td2 .td2-hero .td2-stat .f b{white-space:nowrap;}
   html.tl-d .td2 .td2-hero .trail-name-gloss:not([hidden]):not(.tl-open){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+}
+
+/* Phones: "Route details" becomes "Route" so no tab wraps (10 Dec 2026). */
+html.tl-d .tl-tabs .tl-tab-short{display:none;}
+@media (max-width:600px){
+  html.tl-d .tl-tabs [role=tab]{white-space:nowrap;}
+  html.tl-d .tl-tabs .tl-tab-full{display:none;}
+  html.tl-d .tl-tabs .tl-tab-short{display:inline;}
 }

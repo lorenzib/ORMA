@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pessinea-tornetti",
+  "distanceKm": 10.3,
+  "ascentM": 601,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1047
+    },
+    {
+      "km": 0.8,
+      "elev": 1174
+    },
+    {
+      "km": 1.6,
+      "elev": 1193
+    },
+    {
+      "km": 2.4,
+      "elev": 1186
+    },
+    {
+      "km": 3.1,
+      "elev": 1216
+    },
+    {
+      "km": 3.9,
+      "elev": 1151
+    },
+    {
+      "km": 4.7,
+      "elev": 1095
+    },
+    {
+      "km": 5.4,
+      "elev": 1123
+    },
+    {
+      "km": 6.2,
+      "elev": 1125
+    },
+    {
+      "km": 7,
+      "elev": 1193
+    },
+    {
+      "km": 7.6,
+      "elev": 1235
+    },
+    {
+      "km": 7.7,
+      "elev": 1228
+    },
+    {
+      "km": 8.5,
+      "elev": 1220
+    },
+    {
+      "km": 9.3,
+      "elev": 1202
+    },
+    {
+      "km": 10.1,
+      "elev": 1089
+    },
+    {
+      "km": 10.3,
+      "elev": 1047
+    }
+  ]
+}

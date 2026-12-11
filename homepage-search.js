@@ -414,14 +414,32 @@
     var wk = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / (7 * 86400000));
     return collections[wk % collections.length];
   }
+  // A walk whose picture is its route map or an ORMA drawing stays off the
+  // home page until a real photo arrives (owner, 10 Dec 2026); search still
+  // lists it. The one test is trail-photo-provenance.js needsPhoto().
+  function realPhoto(t) {
+    var provenance = window.DoloPawsPhotoProvenance;
+    return !(provenance && typeof provenance.needsPhoto === 'function' && provenance.needsPhoto(t));
+  }
   function featured(collection) {
     var catalogue = window.DoloPawsCollections;
     var selected = collection && catalogue && typeof catalogue.trailsFor === 'function'
       ? catalogue.trailsFor(collection, trails)
       : [];
-    return selected
+    return selected.filter(realPhoto)
       .map(function (t) { return { t: t, score: scoreOf(t) }; })
       .sort(function (a, b) { return b.score - a.score; }).slice(0, 3);
+  }
+
+  // A collection's walks, less those held back for a photo. A walk whose
+  // region is not loaded yet still counts.
+  function collectionCount(c) {
+    var ids = Array.isArray(c.trailIds) ? c.trailIds : [];
+    var loaded = typeof trails !== 'undefined' && Array.isArray(trails) ? trails : [];
+    return ids.filter(function (id) {
+      var t = loaded.filter(function (x) { return x.id === id; })[0];
+      return !t || realPhoto(t);
+    }).length;
   }
 
   // ---- renderers ----
@@ -686,7 +704,7 @@
     if (featuredCollection && featuredCollection.coverImage) {
       used[featuredCollection.coverImage] = true;
       lead = { wide: true, kicker: tx('This week’s collection'), title: featuredCollection.title, image: featuredCollection.coverImage,
-        count: Array.isArray(featuredCollection.trailIds) ? featuredCollection.trailIds.length : 0,
+        count: collectionCount(featuredCollection),
         href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id), collection: featuredCollection };
     }
     var catalogue = window.DoloPawsCollections;
@@ -697,7 +715,7 @@
       if (featuredCollection && c.id === featuredCollection.id) return;
       if (typeof catalogue.fitsMonth === 'function' && !catalogue.fitsMonth(c, month)) return;
       used[c.coverImage] = true;
-      ideas.push({ title: c.title, image: c.coverImage, count: Array.isArray(c.trailIds) ? c.trailIds.length : 0,
+      ideas.push({ title: c.title, image: c.coverImage, count: collectionCount(c),
         href: 'collections.html?collection=' + encodeURIComponent(c.id), collection: c });
     });
     // The season's chips, then lake walks, short walks and easy walks, so
@@ -715,7 +733,7 @@
       // The same walks the tile opens, counted the way the Trails page does.
       var matching = withChip(chip, rankedList);
       if (matching.length < 3) return;
-      var withPhoto = matching.filter(function (e) { return e.t.imageIcon && !used[e.t.imageIcon]; });
+      var withPhoto = matching.filter(function (e) { return e.t.imageIcon && realPhoto(e.t) && !used[e.t.imageIcon]; });
       var wanted = IDEA_COVERS[chip.theme || chip.dist || chip.terrain || chip.query] || [];
       var named = wanted.map(function (id) {
         return withPhoto.filter(function (e) { return e.t.id === id; })[0];
@@ -737,7 +755,7 @@
   function ideaWalks(idea) {
     var list = [];
     try {
-      if (idea.chip) list = withChip(idea.chip, rankedList);
+      if (idea.chip) list = withChip(idea.chip, rankedList).filter(function (entry) { return realPhoto(entry.t); });
       else if (idea.collection) list = featured(idea.collection);
     } catch (e) { list = []; }
     return list.slice(0, 3).map(function (entry) {
@@ -779,7 +797,7 @@
     } catch (e) { return []; }
   }
   function previewWalk(walks) {
-    var scored = (walks || []).map(function (entry) {
+    var scored = (walks || []).filter(function (entry) { return realPhoto(entry.t); }).map(function (entry) {
       var verdict = verdictOf(entry.t);
       return { t: entry.t, verdict: verdict, rows: fitRows(verdict) };
     }).filter(function (w) { return w.verdict && w.verdict.label; });
@@ -1026,7 +1044,7 @@
     var hasLine = function (t) { return Array.isArray(t.path) && t.path.length > 1; };
     var pick = function (pool) {
       var best = null;
-      pool.filter(hasLine).slice(0, 24).forEach(function (t) {
+      pool.filter(hasLine).filter(realPhoto).slice(0, 24).forEach(function (t) {
         var mine = withDog(state.dog, function () { return scoreOf(t); });
         var scores = routeDogs().map(function (k) { return withDog(k, function () { return scoreOf(t); }); });
         var spread = Math.max.apply(null, scores) - Math.min.apply(null, scores);

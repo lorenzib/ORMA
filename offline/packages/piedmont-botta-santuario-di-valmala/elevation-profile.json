@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-botta-santuario-di-valmala",
+  "distanceKm": 13.6,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 950
+    },
+    {
+      "km": 1.1,
+      "elev": 918
+    },
+    {
+      "km": 1.4,
+      "elev": 890
+    },
+    {
+      "km": 2.1,
+      "elev": 986
+    },
+    {
+      "km": 3.1,
+      "elev": 1080
+    },
+    {
+      "km": 4.2,
+      "elev": 1163
+    },
+    {
+      "km": 5.2,
+      "elev": 1225
+    },
+    {
+      "km": 6.2,
+      "elev": 1304
+    },
+    {
+      "km": 6.8,
+      "elev": 1384
+    },
+    {
+      "km": 7.1,
+      "elev": 1358
+    },
+    {
+      "km": 8.1,
+      "elev": 1249
+    },
+    {
+      "km": 9.2,
+      "elev": 1165
+    },
+    {
+      "km": 10.2,
+      "elev": 1086
+    },
+    {
+      "km": 11.2,
+      "elev": 1035
+    },
+    {
+      "km": 12.3,
+      "elev": 902
+    },
+    {
+      "km": 13.3,
+      "elev": 950
+    },
+    {
+      "km": 13.6,
+      "elev": 950
+    }
+  ]
+}

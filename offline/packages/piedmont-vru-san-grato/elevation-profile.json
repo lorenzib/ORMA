@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vru-san-grato",
+  "distanceKm": 4.7,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1032
+    },
+    {
+      "km": 0.4,
+      "elev": 1065
+    },
+    {
+      "km": 0.7,
+      "elev": 1092
+    },
+    {
+      "km": 1.1,
+      "elev": 1138
+    },
+    {
+      "km": 1.4,
+      "elev": 1143
+    },
+    {
+      "km": 1.8,
+      "elev": 1136
+    },
+    {
+      "km": 2.1,
+      "elev": 1135
+    },
+    {
+      "km": 2.4,
+      "elev": 1139
+    },
+    {
+      "km": 2.8,
+      "elev": 1137
+    },
+    {
+      "km": 3.1,
+      "elev": 1144
+    },
+    {
+      "km": 3.5,
+      "elev": 1158
+    },
+    {
+      "km": 3.8,
+      "elev": 1082
+    },
+    {
+      "km": 4.2,
+      "elev": 1057
+    },
+    {
+      "km": 4.5,
+      "elev": 1051
+    },
+    {
+      "km": 4.7,
+      "elev": 1032
+    }
+  ]
+}

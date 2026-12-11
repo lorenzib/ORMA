@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-aiguilles-de-valbelle",
+  "distanceKm": 9.7,
+  "ascentM": 281,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 618
+    },
+    {
+      "km": 0.8,
+      "elev": 604
+    },
+    {
+      "km": 1.5,
+      "elev": 612
+    },
+    {
+      "km": 2.2,
+      "elev": 626
+    },
+    {
+      "km": 3,
+      "elev": 598
+    },
+    {
+      "km": 3.7,
+      "elev": 555
+    },
+    {
+      "km": 4.3,
+      "elev": 534
+    },
+    {
+      "km": 5.1,
+      "elev": 474
+    },
+    {
+      "km": 5.7,
+      "elev": 439
+    },
+    {
+      "km": 5.8,
+      "elev": 440
+    },
+    {
+      "km": 6.6,
+      "elev": 573
+    },
+    {
+      "km": 7.3,
+      "elev": 626
+    },
+    {
+      "km": 7.5,
+      "elev": 655
+    },
+    {
+      "km": 8,
+      "elev": 610
+    },
+    {
+      "km": 8.7,
+      "elev": 610
+    },
+    {
+      "km": 9.5,
+      "elev": 615
+    },
+    {
+      "km": 9.7,
+      "elev": 618
+    }
+  ]
+}

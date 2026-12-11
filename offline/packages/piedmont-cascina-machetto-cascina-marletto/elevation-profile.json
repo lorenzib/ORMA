@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-machetto-cascina-marletto",
+  "distanceKm": 2.9,
+  "ascentM": 317,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1193
+    },
+    {
+      "km": 0.2,
+      "elev": 1228
+    },
+    {
+      "km": 0.4,
+      "elev": 1232
+    },
+    {
+      "km": 0.7,
+      "elev": 1282
+    },
+    {
+      "km": 0.9,
+      "elev": 1330
+    },
+    {
+      "km": 1.1,
+      "elev": 1395
+    },
+    {
+      "km": 1.3,
+      "elev": 1455
+    },
+    {
+      "km": 1.4,
+      "elev": 1520
+    },
+    {
+      "km": 1.5,
+      "elev": 1495
+    },
+    {
+      "km": 1.7,
+      "elev": 1408
+    },
+    {
+      "km": 1.9,
+      "elev": 1342
+    },
+    {
+      "km": 2.2,
+      "elev": 1288
+    },
+    {
+      "km": 2.4,
+      "elev": 1244
+    },
+    {
+      "km": 2.6,
+      "elev": 1222
+    },
+    {
+      "km": 2.8,
+      "elev": 1194
+    },
+    {
+      "km": 2.9,
+      "elev": 1193
+    }
+  ]
+}

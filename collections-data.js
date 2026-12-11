@@ -133,11 +133,25 @@
     return !!collection && (!Array.isArray(collection.months) || collection.months.indexOf(month) !== -1);
   }
   function get(id){ return shown(COLLECTIONS.find(collection => collection.id === id) || null); }
+  // A walk whose picture is its route map or an ORMA drawing stays out of
+  // collections until a real photo arrives (owner, 10 Dec 2026). The one
+  // test is trail-photo-provenance.js needsPhoto().
+  function photoProvenance(){
+    if(typeof globalThis !== 'undefined' && globalThis.DoloPawsPhotoProvenance) return globalThis.DoloPawsPhotoProvenance;
+    if(typeof module === 'object' && module.exports && typeof require === 'function'){
+      try{ return require('./trail-photo-provenance.js'); }catch(error){ return null; }
+    }
+    return null;
+  }
+  function needsPhoto(trail){
+    const provenance = photoProvenance();
+    return !!(provenance && typeof provenance.needsPhoto === 'function' && provenance.needsPhoto(trail));
+  }
   function trailsFor(collectionOrId, trails){
     const collection = typeof collectionOrId === 'string' ? get(collectionOrId) : collectionOrId;
     if(!collection) return [];
     const byId = new Map((Array.isArray(trails) ? trails : []).map(trail => [trail.id, trail]));
-    return collection.trailIds.map(id => byId.get(id)).filter(Boolean);
+    return collection.trailIds.map(id => byId.get(id)).filter(trail => trail && !needsPhoto(trail));
   }
 
   return Object.freeze({ all, get, trailsFor, fitsMonth });

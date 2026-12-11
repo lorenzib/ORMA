@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ferme-brulee-demandolx",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 279,
+    "highestPointM": 1292,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 43.869312,
+    "lng": 6.579677,
+    "label": "The car park on the Avenue du Teillon (Demandolx), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km of the walk is a mountain path (T2): wear walking boots, as the park asks, and watch your footing.",
+    "The park asks walkers to avoid the summer heat and start early, with a hat and 2 litres of water each: bring extra water for your dog.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ferme brûlée loop from Demandolx": "Anello della Ferme brûlée da Demandolx",
+    "The car park on the Avenue du Teillon (Demandolx), the published start": "Il parcheggio sull’Avenue du Teillon (Demandolx), la partenza ufficiale",
+    "About 2.4 km of the walk is a mountain path (T2): wear walking boots, as the park asks, and watch your footing.": "Circa 2,4 km del percorso sono un sentiero di montagna (T2): porta scarponi, come chiede il parco, e fai attenzione a dove metti i piedi.",
+    "The park asks walkers to avoid the summer heat and start early, with a hat and 2 litres of water each: bring extra water for your dog.": "Il parco chiede di evitare il caldo estivo e partire presto, con un cappello e 2 litri d’acqua a persona: porta acqua in più per il cane.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}
