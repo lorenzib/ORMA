@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 322,
+    "highestPointM": 1215,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 41.86471,
+    "lng": 13.626834,
+    "label": "The edge of Villavallelonga, where park path R1 starts up the Via per Fonte Astuni"
+  },
+  "waypoints": [],
+  "cautions": [
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "The Via per Fonte Astuni is a forest road: park and forestry vehicles may use it, so keep your dog close when you hear one.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Villavallelonga up park path R1 to the Rifugio Fonte Astuni and the Vallone Fossate": "Da Villavallelonga al Rifugio Fonte Astuni e al Vallone Fossate, sentiero R1",
+    "The edge of Villavallelonga, where park path R1 starts up the Via per Fonte Astuni": "Il margine di Villavallelonga, dove il sentiero R1 del Parco sale per la Via per Fonte Astuni",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "The Via per Fonte Astuni is a forest road: park and forestry vehicles may use it, so keep your dog close when you hear one.": "La Via per Fonte Astuni è una strada forestale: può essere percorsa da mezzi del Parco o forestali, quindi tieni il cane vicino quando ne senti arrivare uno."
+  }
+}

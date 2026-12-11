@@ -691,8 +691,12 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1050 and 1048 with more Apennines walks on paths of the Abruzzo,
+    // Lazio and Molise National Park open to dogs on a lead: Civitella
+    // Alfedena, Aschi Alto, Villavallelonga, Gioia dei Marsi, Barrea and
+    // Scanno.
+    expect(catalogue).toHaveLength(1050);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1048);
   });
 
   test('requires the artwork the public trail page needs',()=>{

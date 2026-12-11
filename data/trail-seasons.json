@@ -11513,6 +11513,42 @@
         "highPoint": 1462
       }
     },
+    "pnalm-i3-civitella-alfedena-barrea": {
+      "highPoint": 1072,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1072
+      }
+    },
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+      "highPoint": 1310,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1310
+      }
+    },
+    "pnalm-k1-barrea-alfedena": {
+      "highPoint": 1223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1223
+      }
+    },
     "pnalm-q7-ponte-del-nibbio-valle-lattara": {
       "highPoint": 1567,
       "snow": {
@@ -11523,6 +11559,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1567
+      }
+    },
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+      "highPoint": 1215,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1215
       }
     },
     "pnalm-s4-il-campo-monna-della-rapanella": {
@@ -11538,6 +11586,45 @@
         ],
         "likelihood": "likely",
         "highPoint": 1821
+      }
+    },
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+      "highPoint": 1331,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1331
+      }
+    },
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": {
+      "highPoint": 1317,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1317
+      }
+    },
+    "pnalm-y8-masseria-parenti-serra-del-campitello": {
+      "highPoint": 1839,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1839
       }
     },
     "pomarolo-savignano": {
