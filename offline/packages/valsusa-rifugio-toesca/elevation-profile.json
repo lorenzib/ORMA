@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsusa-rifugio-toesca",
+  "distanceKm": 8.2,
+  "ascentM": 489,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1256
+    },
+    {
+      "km": 0.7,
+      "elev": 1273
+    },
+    {
+      "km": 1.2,
+      "elev": 1328
+    },
+    {
+      "km": 1.9,
+      "elev": 1374
+    },
+    {
+      "km": 2.5,
+      "elev": 1474
+    },
+    {
+      "km": 3.1,
+      "elev": 1509
+    },
+    {
+      "km": 3.7,
+      "elev": 1599
+    },
+    {
+      "km": 4,
+      "elev": 1696
+    },
+    {
+      "km": 4.3,
+      "elev": 1651
+    },
+    {
+      "km": 4.9,
+      "elev": 1547
+    },
+    {
+      "km": 5.5,
+      "elev": 1493
+    },
+    {
+      "km": 6.1,
+      "elev": 1409
+    },
+    {
+      "km": 6.8,
+      "elev": 1330
+    },
+    {
+      "km": 7.4,
+      "elev": 1288
+    },
+    {
+      "km": 7.9,
+      "elev": 1247
+    },
+    {
+      "km": 8,
+      "elev": 1252
+    },
+    {
+      "km": 8.2,
+      "elev": 1256
+    }
+  ]
+}
