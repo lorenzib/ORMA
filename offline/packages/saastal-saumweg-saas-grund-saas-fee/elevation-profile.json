@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-saumweg-saas-grund-saas-fee",
+  "distanceKm": 2.9,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1560
+    },
+    {
+      "km": 0.2,
+      "elev": 1618
+    },
+    {
+      "km": 0.5,
+      "elev": 1666
+    },
+    {
+      "km": 0.7,
+      "elev": 1718
+    },
+    {
+      "km": 0.9,
+      "elev": 1768
+    },
+    {
+      "km": 1.1,
+      "elev": 1768
+    },
+    {
+      "km": 1.3,
+      "elev": 1805
+    },
+    {
+      "km": 1.4,
+      "elev": 1817
+    },
+    {
+      "km": 1.5,
+      "elev": 1817
+    },
+    {
+      "km": 1.7,
+      "elev": 1788
+    },
+    {
+      "km": 2,
+      "elev": 1716
+    },
+    {
+      "km": 2.2,
+      "elev": 1665
+    },
+    {
+      "km": 2.4,
+      "elev": 1643
+    },
+    {
+      "km": 2.7,
+      "elev": 1618
+    },
+    {
+      "km": 2.8,
+      "elev": 1560
+    },
+    {
+      "km": 2.9,
+      "elev": 1560
+    }
+  ]
+}

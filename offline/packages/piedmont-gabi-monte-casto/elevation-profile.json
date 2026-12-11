@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gabi-monte-casto",
+  "distanceKm": 6.3,
+  "ascentM": 418,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 706
+    },
+    {
+      "km": 0.5,
+      "elev": 808
+    },
+    {
+      "km": 1,
+      "elev": 869
+    },
+    {
+      "km": 1.5,
+      "elev": 935
+    },
+    {
+      "km": 1.9,
+      "elev": 997
+    },
+    {
+      "km": 2.4,
+      "elev": 1076
+    },
+    {
+      "km": 2.9,
+      "elev": 1115
+    },
+    {
+      "km": 3.2,
+      "elev": 1130
+    },
+    {
+      "km": 3.3,
+      "elev": 1127
+    },
+    {
+      "km": 3.8,
+      "elev": 1093
+    },
+    {
+      "km": 4.3,
+      "elev": 1027
+    },
+    {
+      "km": 4.7,
+      "elev": 960
+    },
+    {
+      "km": 5.2,
+      "elev": 894
+    },
+    {
+      "km": 5.8,
+      "elev": 812
+    },
+    {
+      "km": 6.2,
+      "elev": 730
+    },
+    {
+      "km": 6.3,
+      "elev": 706
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ossana-sat-o204-lago-di-barco",
+  "distanceKm": 10.3,
+  "ascentM": 788,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1207
+    },
+    {
+      "km": 0.8,
+      "elev": 1397
+    },
+    {
+      "km": 1.6,
+      "elev": 1525
+    },
+    {
+      "km": 2.4,
+      "elev": 1694
+    },
+    {
+      "km": 3.2,
+      "elev": 1815
+    },
+    {
+      "km": 3.9,
+      "elev": 1865
+    },
+    {
+      "km": 4.7,
+      "elev": 1838
+    },
+    {
+      "km": 5.2,
+      "elev": 1912
+    },
+    {
+      "km": 5.4,
+      "elev": 1889
+    },
+    {
+      "km": 6.2,
+      "elev": 1838
+    },
+    {
+      "km": 6.9,
+      "elev": 1821
+    },
+    {
+      "km": 7.7,
+      "elev": 1734
+    },
+    {
+      "km": 8.5,
+      "elev": 1601
+    },
+    {
+      "km": 9.3,
+      "elev": 1449
+    },
+    {
+      "km": 10.1,
+      "elev": 1269
+    },
+    {
+      "km": 10.3,
+      "elev": 1207
+    }
+  ]
+}

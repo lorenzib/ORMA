@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-fascia-pian-della-cavalla",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.56,
+    "ascentM": 155,
+    "highestPointM": 1281,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 44.582746,
+    "lng": 9.225524,
+    "label": "Fascia, where path 617 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fascia to Pian della Cavalla": "Da Fascia al Pian della Cavalla",
+    "Fascia, where path 617 starts": "Fascia, dove parte il sentiero 617",
+    "The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 250 m): lì tieni il cane al guinzaglio corto."
+  }
+}

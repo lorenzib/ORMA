@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-colli-di-valletti-sella-del-monte-porcile",
+  "distanceKm": 12.8,
+  "ascentM": 512,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 776
+    },
+    {
+      "km": 1,
+      "elev": 783
+    },
+    {
+      "km": 1.1,
+      "elev": 775
+    },
+    {
+      "km": 1.9,
+      "elev": 847
+    },
+    {
+      "km": 2.9,
+      "elev": 935
+    },
+    {
+      "km": 3.9,
+      "elev": 983
+    },
+    {
+      "km": 4.9,
+      "elev": 1029
+    },
+    {
+      "km": 5,
+      "elev": 1048
+    },
+    {
+      "km": 5.8,
+      "elev": 1017
+    },
+    {
+      "km": 6.6,
+      "elev": 1016
+    },
+    {
+      "km": 7.6,
+      "elev": 1045
+    },
+    {
+      "km": 8.6,
+      "elev": 998
+    },
+    {
+      "km": 9.5,
+      "elev": 963
+    },
+    {
+      "km": 10.5,
+      "elev": 844
+    },
+    {
+      "km": 11.5,
+      "elev": 787
+    },
+    {
+      "km": 12.4,
+      "elev": 799
+    },
+    {
+      "km": 12.8,
+      "elev": 776
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sibillini-n5-montefortino-colori-del-vento",
+  "distanceKm": 7.9,
+  "ascentM": 264,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 970
+    },
+    {
+      "km": 0.6,
+      "elev": 986
+    },
+    {
+      "km": 1.2,
+      "elev": 1020
+    },
+    {
+      "km": 1.8,
+      "elev": 1071
+    },
+    {
+      "km": 2.4,
+      "elev": 1020
+    },
+    {
+      "km": 3,
+      "elev": 966
+    },
+    {
+      "km": 3.6,
+      "elev": 898
+    },
+    {
+      "km": 4.2,
+      "elev": 861
+    },
+    {
+      "km": 4.8,
+      "elev": 849
+    },
+    {
+      "km": 5.3,
+      "elev": 800
+    },
+    {
+      "km": 5.4,
+      "elev": 805
+    },
+    {
+      "km": 6,
+      "elev": 886
+    },
+    {
+      "km": 6.6,
+      "elev": 930
+    },
+    {
+      "km": 7.2,
+      "elev": 949
+    },
+    {
+      "km": 7.8,
+      "elev": 967
+    },
+    {
+      "km": 7.9,
+      "elev": 966
+    }
+  ]
+}

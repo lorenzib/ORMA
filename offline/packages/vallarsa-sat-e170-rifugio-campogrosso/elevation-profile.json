@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallarsa-sat-e170-rifugio-campogrosso",
+  "distanceKm": 9.6,
+  "ascentM": 724,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1166
+    },
+    {
+      "km": 0.1,
+      "elev": 1164
+    },
+    {
+      "km": 0.7,
+      "elev": 1276
+    },
+    {
+      "km": 1.5,
+      "elev": 1435
+    },
+    {
+      "km": 2.2,
+      "elev": 1581
+    },
+    {
+      "km": 2.3,
+      "elev": 1603
+    },
+    {
+      "km": 2.9,
+      "elev": 1460
+    },
+    {
+      "km": 3.6,
+      "elev": 1506
+    },
+    {
+      "km": 4.4,
+      "elev": 1520
+    },
+    {
+      "km": 5,
+      "elev": 1476
+    },
+    {
+      "km": 5.7,
+      "elev": 1524
+    },
+    {
+      "km": 6.4,
+      "elev": 1474
+    },
+    {
+      "km": 7.2,
+      "elev": 1541
+    },
+    {
+      "km": 7.9,
+      "elev": 1472
+    },
+    {
+      "km": 8.6,
+      "elev": 1293
+    },
+    {
+      "km": 9.3,
+      "elev": 1177
+    },
+    {
+      "km": 9.6,
+      "elev": 1166
+    }
+  ]
+}

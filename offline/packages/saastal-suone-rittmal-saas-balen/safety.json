@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-suone-rittmal-saas-balen",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 521,
+    "highestPointM": 2012,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 46.15314,
+    "lng": 7.928504,
+    "label": "The public car park of Saas-Balen, after the bridge"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km is a narrow mountain path beside the channel (graded T2), with drops in places: wear proper shoes and keep your dog close.",
+    "Cattle may graze the Rittmal meadows in summer: Valais law asks for a lead near livestock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Rittmal water channel above Saas-Balen": "La suone di Rittmal sopra Saas-Balen",
+    "The public car park of Saas-Balen, after the bridge": "Il parcheggio pubblico di Saas-Balen, dopo il ponte",
+    "About 2.5 km is a narrow mountain path beside the channel (graded T2), with drops in places: wear proper shoes and keep your dog close.": "Circa 2,5 km sono uno stretto sentiero di montagna accanto al canale (T2), con salti in alcuni punti: porta scarpe adatte e tieni il cane vicino.",
+    "Cattle may graze the Rittmal meadows in summer: Valais law asks for a lead near livestock.": "D’estate le mucche possono pascolare sui prati di Rittmal: la legge vallesana chiede il guinzaglio vicino al bestiame."
+  }
+}

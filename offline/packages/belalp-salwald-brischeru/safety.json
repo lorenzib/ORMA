@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-salwald-brischeru",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 471,
+    "highestPointM": 2066,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 46.317632,
+    "lng": 7.917394,
+    "label": "The Salwald restaurant above Mund"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb to Brischeru is steep, and about 2.9 km is a narrow mountain path (graded T2): wear proper shoes and keep your dog close.",
+    "Cattle may graze the Brischeru alp in summer: Valais law asks for a lead near livestock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Brischeru alp from the Salwald above Mund": "Su all’alpe Brischeru dal Salwald sopra Mund",
+    "The Salwald restaurant above Mund": "Il ristorante Salwald sopra Mund",
+    "The climb to Brischeru is steep, and about 2.9 km is a narrow mountain path (graded T2): wear proper shoes and keep your dog close.": "La salita a Brischeru è ripida, e circa 2,9 km sono uno stretto sentiero di montagna (T2): porta scarpe adatte e tieni il cane vicino.",
+    "Cattle may graze the Brischeru alp in summer: Valais law asks for a lead near livestock.": "D’estate le mucche possono pascolare all’alpe Brischeru: la legge vallesana chiede il guinzaglio vicino al bestiame."
+  }
+}
