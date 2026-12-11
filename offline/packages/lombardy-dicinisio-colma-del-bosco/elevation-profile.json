@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-dicinisio-colma-del-bosco",
+  "distanceKm": 4.7,
+  "ascentM": 387,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 834
+    },
+    {
+      "km": 0.4,
+      "elev": 903
+    },
+    {
+      "km": 0.7,
+      "elev": 954
+    },
+    {
+      "km": 1.1,
+      "elev": 1028
+    },
+    {
+      "km": 1.5,
+      "elev": 1086
+    },
+    {
+      "km": 1.8,
+      "elev": 1146
+    },
+    {
+      "km": 2.2,
+      "elev": 1210
+    },
+    {
+      "km": 2.4,
+      "elev": 1227
+    },
+    {
+      "km": 2.5,
+      "elev": 1211
+    },
+    {
+      "km": 2.9,
+      "elev": 1151
+    },
+    {
+      "km": 3.3,
+      "elev": 1089
+    },
+    {
+      "km": 3.6,
+      "elev": 1034
+    },
+    {
+      "km": 4,
+      "elev": 967
+    },
+    {
+      "km": 4.3,
+      "elev": 910
+    },
+    {
+      "km": 4.7,
+      "elev": 836
+    }
+  ]
+}

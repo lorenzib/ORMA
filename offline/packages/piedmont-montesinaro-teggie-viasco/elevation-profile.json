@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-montesinaro-teggie-viasco",
+  "distanceKm": 6.6,
+  "ascentM": 510,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1043
+    },
+    {
+      "km": 0.5,
+      "elev": 1058
+    },
+    {
+      "km": 1,
+      "elev": 1112
+    },
+    {
+      "km": 1.5,
+      "elev": 1222
+    },
+    {
+      "km": 2,
+      "elev": 1367
+    },
+    {
+      "km": 2.5,
+      "elev": 1393
+    },
+    {
+      "km": 3,
+      "elev": 1493
+    },
+    {
+      "km": 3.3,
+      "elev": 1552
+    },
+    {
+      "km": 3.4,
+      "elev": 1524
+    },
+    {
+      "km": 3.9,
+      "elev": 1428
+    },
+    {
+      "km": 4.4,
+      "elev": 1362
+    },
+    {
+      "km": 4.9,
+      "elev": 1263
+    },
+    {
+      "km": 5.4,
+      "elev": 1130
+    },
+    {
+      "km": 5.9,
+      "elev": 1074
+    },
+    {
+      "km": 6.4,
+      "elev": 1050
+    },
+    {
+      "km": 6.6,
+      "elev": 1043
+    }
+  ]
+}

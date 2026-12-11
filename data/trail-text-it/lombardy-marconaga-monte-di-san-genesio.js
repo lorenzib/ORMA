@@ -1,0 +1,16 @@
+// lombardy-marconaga-monte-di-san-genesio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 211 from Marconaga up across open slopes and pastures past Chiesa di San Bernardo, Ravellino, Scerizza and Fumagallo to Monte di San Genesio, and back the same way": "il sentiero 211 da Marconaga su pendii aperti e pascoli passando per Chiesa di San Bernardo, Ravellino, Scerizza e Fumagallo fino al Monte di San Genesio, e ritorno per la stessa via",
+  "Waymarked path 211 from Marconaga up across open slopes and pastures past Chiesa di San Bernardo, Ravellino, Scerizza and Fumagallo to Monte di San Genesio, and back the same way: 10.0 km there and back with 469 m of climb, about 3 h 45.": "Il sentiero 211 da Marconaga su pendii aperti e pascoli passando per Chiesa di San Bernardo, Ravellino, Scerizza e Fumagallo fino al Monte di San Genesio, e ritorno per la stessa via: 10,0 km andata e ritorno con 469 m di dislivello, circa 3 h 45.",
+  "Start at Marconaga: 5.0 km and about 445 m up to Monte di San Genesio, then the same way back, about 3 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Marconaga: 5,0 km e circa 445 m di salita fino al Monte di San Genesio, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Marconaga, Ello, where waymarked path 211 starts": "Marconaga, Ello, dove parte il sentiero 211",
+  "Route map of Monte di San Genesio from Marconaga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Marconaga al Monte di San Genesio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Marconaga (Ello), at about 423 m. The red and white signs for waymarked path 211 start here.": "Parti da Marconaga (Ello), a circa 423 m. Qui partono i segnavia bianco-rossi del sentiero 211.",
+  "Follow the signs for waymarked path 211 past Chiesa di San Bernardo, Ravellino, Scerizza and Fumagallo to Monte di San Genesio. Come back the same way.": "Segui i segnavia del sentiero 211 passando per Chiesa di San Bernardo, Ravellino, Scerizza e Fumagallo fino al Monte di San Genesio. Torna per la stessa via.",
+  "Waymarked path 211 signs at Marconaga; Chiesa di San Bernardo; Ravellino; Scerizza; Fumagallo; Monte di San Genesio; back the same way.": "Segnavia del sentiero 211 a Marconaga; Chiesa di San Bernardo; Ravellino; Scerizza; Fumagallo; Monte di San Genesio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-socraggio-oratorio-di-sant-eurosia",
+  "distanceKm": 7.4,
+  "ascentM": 621,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 472
+    },
+    {
+      "km": 0.6,
+      "elev": 618
+    },
+    {
+      "km": 1.1,
+      "elev": 746
+    },
+    {
+      "km": 1.8,
+      "elev": 864
+    },
+    {
+      "km": 2.3,
+      "elev": 891
+    },
+    {
+      "km": 2.8,
+      "elev": 958
+    },
+    {
+      "km": 3.4,
+      "elev": 1033
+    },
+    {
+      "km": 3.7,
+      "elev": 1069
+    },
+    {
+      "km": 3.9,
+      "elev": 1063
+    },
+    {
+      "km": 4.4,
+      "elev": 981
+    },
+    {
+      "km": 5,
+      "elev": 907
+    },
+    {
+      "km": 5.6,
+      "elev": 866
+    },
+    {
+      "km": 6.1,
+      "elev": 755
+    },
+    {
+      "km": 6.7,
+      "elev": 650
+    },
+    {
+      "km": 7.3,
+      "elev": 527
+    },
+    {
+      "km": 7.4,
+      "elev": 472
+    }
+  ]
+}

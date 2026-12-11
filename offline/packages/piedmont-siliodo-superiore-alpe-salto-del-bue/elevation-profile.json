@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-siliodo-superiore-alpe-salto-del-bue",
+  "distanceKm": 10.8,
+  "ascentM": 733,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 763
+    },
+    {
+      "km": 0.8,
+      "elev": 963
+    },
+    {
+      "km": 1.7,
+      "elev": 1082
+    },
+    {
+      "km": 2.5,
+      "elev": 1204
+    },
+    {
+      "km": 3.3,
+      "elev": 1317
+    },
+    {
+      "km": 4.1,
+      "elev": 1404
+    },
+    {
+      "km": 4.9,
+      "elev": 1444
+    },
+    {
+      "km": 5.6,
+      "elev": 1410
+    },
+    {
+      "km": 5.9,
+      "elev": 1444
+    },
+    {
+      "km": 6.4,
+      "elev": 1437
+    },
+    {
+      "km": 7.3,
+      "elev": 1352
+    },
+    {
+      "km": 8.1,
+      "elev": 1253
+    },
+    {
+      "km": 8.9,
+      "elev": 1105
+    },
+    {
+      "km": 9.7,
+      "elev": 1007
+    },
+    {
+      "km": 10.6,
+      "elev": 834
+    },
+    {
+      "km": 10.8,
+      "elev": 763
+    }
+  ]
+}

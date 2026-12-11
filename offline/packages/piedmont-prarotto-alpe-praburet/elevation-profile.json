@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-prarotto-alpe-praburet",
+  "distanceKm": 10.4,
+  "ascentM": 623,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1428
+    },
+    {
+      "km": 0.8,
+      "elev": 1398
+    },
+    {
+      "km": 1.6,
+      "elev": 1345
+    },
+    {
+      "km": 2.4,
+      "elev": 1362
+    },
+    {
+      "km": 3.2,
+      "elev": 1406
+    },
+    {
+      "km": 4,
+      "elev": 1526
+    },
+    {
+      "km": 4.8,
+      "elev": 1663
+    },
+    {
+      "km": 5.2,
+      "elev": 1764
+    },
+    {
+      "km": 5.4,
+      "elev": 1695
+    },
+    {
+      "km": 6.2,
+      "elev": 1583
+    },
+    {
+      "km": 7,
+      "elev": 1430
+    },
+    {
+      "km": 7.8,
+      "elev": 1369
+    },
+    {
+      "km": 8.5,
+      "elev": 1336
+    },
+    {
+      "km": 8.6,
+      "elev": 1365
+    },
+    {
+      "km": 9.4,
+      "elev": 1384
+    },
+    {
+      "km": 10.2,
+      "elev": 1418
+    },
+    {
+      "km": 10.4,
+      "elev": 1428
+    }
+  ]
+}

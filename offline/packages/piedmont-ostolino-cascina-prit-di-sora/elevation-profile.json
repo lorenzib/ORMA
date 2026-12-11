@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ostolino-cascina-prit-di-sora",
+  "distanceKm": 3.9,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 718
+    },
+    {
+      "km": 0.3,
+      "elev": 718
+    },
+    {
+      "km": 0.6,
+      "elev": 697
+    },
+    {
+      "km": 0.9,
+      "elev": 722
+    },
+    {
+      "km": 1.2,
+      "elev": 782
+    },
+    {
+      "km": 1.5,
+      "elev": 803
+    },
+    {
+      "km": 1.8,
+      "elev": 841
+    },
+    {
+      "km": 1.9,
+      "elev": 861
+    },
+    {
+      "km": 2,
+      "elev": 855
+    },
+    {
+      "km": 2.3,
+      "elev": 820
+    },
+    {
+      "km": 2.6,
+      "elev": 780
+    },
+    {
+      "km": 2.9,
+      "elev": 729
+    },
+    {
+      "km": 3.2,
+      "elev": 701
+    },
+    {
+      "km": 3.5,
+      "elev": 716
+    },
+    {
+      "km": 3.8,
+      "elev": 709
+    },
+    {
+      "km": 3.9,
+      "elev": 718
+    }
+  ]
+}

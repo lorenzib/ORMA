@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-predazzi-il-canto",
+  "distanceKm": 5.7,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 306
+    },
+    {
+      "km": 0.4,
+      "elev": 362
+    },
+    {
+      "km": 0.9,
+      "elev": 354
+    },
+    {
+      "km": 1.3,
+      "elev": 469
+    },
+    {
+      "km": 1.7,
+      "elev": 558
+    },
+    {
+      "km": 2.2,
+      "elev": 625
+    },
+    {
+      "km": 2.3,
+      "elev": 651
+    },
+    {
+      "km": 2.6,
+      "elev": 634
+    },
+    {
+      "km": 3,
+      "elev": 634
+    },
+    {
+      "km": 3.4,
+      "elev": 625
+    },
+    {
+      "km": 3.8,
+      "elev": 565
+    },
+    {
+      "km": 4.2,
+      "elev": 473
+    },
+    {
+      "km": 4.7,
+      "elev": 354
+    },
+    {
+      "km": 5.1,
+      "elev": 368
+    },
+    {
+      "km": 5.5,
+      "elev": 307
+    },
+    {
+      "km": 5.7,
+      "elev": 306
+    }
+  ]
+}

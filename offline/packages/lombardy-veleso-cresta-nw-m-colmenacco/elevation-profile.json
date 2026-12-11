@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-veleso-cresta-nw-m-colmenacco",
+  "distanceKm": 8.5,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 882
+    },
+    {
+      "km": 0.7,
+      "elev": 995
+    },
+    {
+      "km": 1.3,
+      "elev": 1068
+    },
+    {
+      "km": 2,
+      "elev": 1088
+    },
+    {
+      "km": 2.6,
+      "elev": 1059
+    },
+    {
+      "km": 3.2,
+      "elev": 1077
+    },
+    {
+      "km": 3.9,
+      "elev": 1058
+    },
+    {
+      "km": 4.4,
+      "elev": 1031
+    },
+    {
+      "km": 5,
+      "elev": 1106
+    },
+    {
+      "km": 5.1,
+      "elev": 1098
+    },
+    {
+      "km": 5.7,
+      "elev": 1079
+    },
+    {
+      "km": 6.4,
+      "elev": 1096
+    },
+    {
+      "km": 7,
+      "elev": 1066
+    },
+    {
+      "km": 7.7,
+      "elev": 999
+    },
+    {
+      "km": 8.3,
+      "elev": 910
+    },
+    {
+      "km": 8.5,
+      "elev": 882
+    }
+  ]
+}

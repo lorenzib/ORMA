@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-rana-madonna-del-rosario",
+  "distanceKm": 3.9,
+  "ascentM": 59,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 572
+    },
+    {
+      "km": 0.1,
+      "elev": 572
+    },
+    {
+      "km": 0.3,
+      "elev": 586
+    },
+    {
+      "km": 0.6,
+      "elev": 602
+    },
+    {
+      "km": 0.9,
+      "elev": 607
+    },
+    {
+      "km": 1.2,
+      "elev": 619
+    },
+    {
+      "km": 1.5,
+      "elev": 608
+    },
+    {
+      "km": 1.8,
+      "elev": 605
+    },
+    {
+      "km": 2,
+      "elev": 605
+    },
+    {
+      "km": 2.3,
+      "elev": 607
+    },
+    {
+      "km": 2.6,
+      "elev": 613
+    },
+    {
+      "km": 2.9,
+      "elev": 608
+    },
+    {
+      "km": 3.2,
+      "elev": 606
+    },
+    {
+      "km": 3.5,
+      "elev": 591
+    },
+    {
+      "km": 3.8,
+      "elev": 572
+    },
+    {
+      "km": 3.9,
+      "elev": 572
+    }
+  ]
+}

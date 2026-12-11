@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gronfaleggio-col-pedrino",
+  "distanceKm": 7.2,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 507
+    },
+    {
+      "km": 0.6,
+      "elev": 544
+    },
+    {
+      "km": 1.1,
+      "elev": 544
+    },
+    {
+      "km": 1.6,
+      "elev": 598
+    },
+    {
+      "km": 2.2,
+      "elev": 594
+    },
+    {
+      "km": 2.7,
+      "elev": 720
+    },
+    {
+      "km": 3.3,
+      "elev": 784
+    },
+    {
+      "km": 3.5,
+      "elev": 811
+    },
+    {
+      "km": 3.7,
+      "elev": 808
+    },
+    {
+      "km": 4.3,
+      "elev": 734
+    },
+    {
+      "km": 4.8,
+      "elev": 615
+    },
+    {
+      "km": 5.4,
+      "elev": 609
+    },
+    {
+      "km": 5.9,
+      "elev": 543
+    },
+    {
+      "km": 6.5,
+      "elev": 551
+    },
+    {
+      "km": 7,
+      "elev": 528
+    },
+    {
+      "km": 7.2,
+      "elev": 507
+    }
+  ]
+}

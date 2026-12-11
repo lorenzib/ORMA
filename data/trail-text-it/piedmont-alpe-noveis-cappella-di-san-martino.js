@@ -1,0 +1,15 @@
+// piedmont-alpe-noveis-cappella-di-san-martino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path H12 from Alpe Noveis down through the woods past Chiesetta degli Alpini, Alpe Sparavera and Alpigetto to Cappella di San Martino, and back the same way": "il sentiero H12 dall’Alpe Noveis nel bosco passando per Chiesetta degli Alpini, Alpe Sparavera e Alpigetto fino alla Cappella di San Martino, e ritorno per la stessa via",
+  "Waymarked path H12 from Alpe Noveis down through the woods past Chiesetta degli Alpini, Alpe Sparavera and Alpigetto to Cappella di San Martino, and back the same way: 7.7 km there and back with 680 m of climb, about 4 h 35.": "Il sentiero H12 dall’Alpe Noveis nel bosco passando per Chiesetta degli Alpini, Alpe Sparavera e Alpigetto fino alla Cappella di San Martino, e ritorno per la stessa via: 7,7 km andata e ritorno con 680 m di dislivello, circa 4 h 35.",
+  "Start at Alpe Noveis: 3.8 km and about 34 m up to Cappella di San Martino, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dall’Alpe Noveis: 3,8 km e circa 34 m di salita fino alla Cappella di San Martino, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Alpe Noveis, Caprile, where waymarked path H12 starts": "Alpe Noveis, Caprile, dove parte il sentiero H12",
+  "Route map of Cappella di San Martino from Alpe Noveis: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Noveis alla Cappella di San Martino: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Alpe Noveis (Caprile), at about 1,111 m. The red and white signs for waymarked path H12 start here.": "Parti dall’Alpe Noveis (Caprile), a circa 1.111 m. Qui partono i segnavia bianco-rossi del sentiero H12.",
+  "Follow the signs for waymarked path H12 past Chiesetta degli Alpini, Alpe Sparavera and Alpigetto to Cappella di San Martino. Come back the same way.": "Segui i segnavia del sentiero H12 passando per Chiesetta degli Alpini, Alpe Sparavera e Alpigetto fino alla Cappella di San Martino. Torna per la stessa via.",
+  "Waymarked path H12 signs at Alpe Noveis; Chiesetta degli Alpini; Alpe Sparavera; Alpigetto; Cappella di San Martino; back the same way.": "Segnavia del sentiero H12 all’Alpe Noveis; Chiesetta degli Alpini; Alpe Sparavera; Alpigetto; Cappella di San Martino; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

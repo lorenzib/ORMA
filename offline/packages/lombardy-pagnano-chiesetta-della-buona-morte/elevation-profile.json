@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pagnano-chiesetta-della-buona-morte",
+  "distanceKm": 6,
+  "ascentM": 249,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 514
+    },
+    {
+      "km": 0.5,
+      "elev": 478
+    },
+    {
+      "km": 0.9,
+      "elev": 509
+    },
+    {
+      "km": 1.4,
+      "elev": 559
+    },
+    {
+      "km": 1.8,
+      "elev": 582
+    },
+    {
+      "km": 2.3,
+      "elev": 644
+    },
+    {
+      "km": 2.6,
+      "elev": 655
+    },
+    {
+      "km": 2.7,
+      "elev": 626
+    },
+    {
+      "km": 3.1,
+      "elev": 618
+    },
+    {
+      "km": 3.6,
+      "elev": 643
+    },
+    {
+      "km": 4,
+      "elev": 607
+    },
+    {
+      "km": 4.5,
+      "elev": 570
+    },
+    {
+      "km": 4.9,
+      "elev": 522
+    },
+    {
+      "km": 5.4,
+      "elev": 490
+    },
+    {
+      "km": 5.9,
+      "elev": 490
+    },
+    {
+      "km": 6,
+      "elev": 514
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sovazza-alp-di-bosciul",
+  "distanceKm": 5.3,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 583
+    },
+    {
+      "km": 0.3,
+      "elev": 572
+    },
+    {
+      "km": 0.4,
+      "elev": 576
+    },
+    {
+      "km": 0.8,
+      "elev": 651
+    },
+    {
+      "km": 1.2,
+      "elev": 751
+    },
+    {
+      "km": 1.6,
+      "elev": 785
+    },
+    {
+      "km": 2,
+      "elev": 794
+    },
+    {
+      "km": 2.3,
+      "elev": 809
+    },
+    {
+      "km": 2.4,
+      "elev": 807
+    },
+    {
+      "km": 2.7,
+      "elev": 800
+    },
+    {
+      "km": 3.2,
+      "elev": 805
+    },
+    {
+      "km": 3.5,
+      "elev": 773
+    },
+    {
+      "km": 4,
+      "elev": 764
+    },
+    {
+      "km": 4.3,
+      "elev": 683
+    },
+    {
+      "km": 4.7,
+      "elev": 604
+    },
+    {
+      "km": 5.1,
+      "elev": 585
+    },
+    {
+      "km": 5.3,
+      "elev": 583
+    }
+  ]
+}
