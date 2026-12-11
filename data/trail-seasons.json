@@ -4027,6 +4027,38 @@
         "why": "Fails the summer roads check: the whole line is on the unclassified road to Fuciade and its spur to the Rifugio Flora Alpina (OSM, 4 Dec 2026), lanes 100% of the walk against the half allowed; in winter it is the prepared winter path."
       }
     },
+    "feltre-cai-resistenza": {
+      "highPoint": 1455,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1455
+      }
+    },
+    "feltre-castelli-perduti": {
+      "highPoint": 940,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Parco Nazionale Dolomiti Bellunesi, Il sentiero dei castelli perduti: periodo consigliato da marzo a ottobre",
+          "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "highPoint": 1090,
       "snow": {
@@ -15851,6 +15883,56 @@
           "url": "https://www.outdooractive.com/it/r/809249860",
           "accessedAt": "2026-12-08"
         }
+      }
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "highPoint": 802,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 802
+      }
+    },
+    "veneto-sentiero-del-sentinello": {
+      "highPoint": 928,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 928
+      }
+    },
+    "veneto-sentiero-della-lora": {
+      "highPoint": 1767,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1767
+      }
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "highPoint": 1596,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1596
       }
     },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {

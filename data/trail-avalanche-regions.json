@@ -1535,6 +1535,18 @@
       ],
       "highPoint": 1876
     },
+    "feltre-cai-resistenza": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1455
+    },
+    "feltre-castelli-perduti": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 940
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "regions": [
         "IT-32-TN-07"
@@ -5527,6 +5539,30 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1622
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 802
+    },
+    "veneto-sentiero-del-sentinello": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 928
+    },
+    "veneto-sentiero-della-lora": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1767
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1596
     },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {
       "regions": [

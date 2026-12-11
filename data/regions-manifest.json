@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T13:25:07.843Z",
   "regions": {
     "dolomites": {
-      "trailCount": 503,
-      "trails": "data/regions/dolomites-trails.js?v=c4b2243bbf2c",
+      "trailCount": 505,
+      "trails": "data/regions/dolomites-trails.js?v=d1ec652aee79",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -508,6 +508,8 @@
         "auronzo-costa-davante": "data/trail-details/auronzo-costa-davante.js?v=94cf128c4115",
         "ahrntal-raschtl-waterfall": "data/trail-details/ahrntal-raschtl-waterfall.js?v=d02edfdb00e1",
         "eggental-malga-laab-loop": "data/trail-details/eggental-malga-laab-loop.js?v=3a5f6aa266e5",
+        "feltre-cai-resistenza": "data/trail-details/feltre-cai-resistenza.js?v=64bf8388ea1d",
+        "feltre-castelli-perduti": "data/trail-details/feltre-castelli-perduti.js?v=0e0ba2c04a0b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -926,8 +928,8 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 7,
-      "trails": "data/regions/veneto-trails.js?v=173f1dcfbe66",
+      "trailCount": 11,
+      "trails": "data/regions/veneto-trails.js?v=8f619f9635c8",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0ec0f6369cf3",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=e75796a0fafd",
@@ -935,7 +937,11 @@
         "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=1ee6eeedd3fd",
         "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=40840c9cb02f",
         "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=781cb2d672d0",
-        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=7591bda032e8"
+        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=7591bda032e8",
+        "veneto-percorso-7-santantonio-zauna-tisati": "data/trail-details/veneto-percorso-7-santantonio-zauna-tisati.js?v=4e89cc1a0470",
+        "veneto-sentiero-del-sentinello": "data/trail-details/veneto-sentiero-del-sentinello.js?v=d1c565305a6a",
+        "veneto-sentiero-della-lora": "data/trail-details/veneto-sentiero-della-lora.js?v=071f70e98064",
+        "veneto-sentiero-di-malga-ronchetta": "data/trail-details/veneto-sentiero-di-malga-ronchetta.js?v=a3729912cb06"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -1689,6 +1695,8 @@
     "auronzo-costa-davante": "dolomites",
     "ahrntal-raschtl-waterfall": "dolomites",
     "eggental-malga-laab-loop": "dolomites",
+    "feltre-cai-resistenza": "dolomites",
+    "feltre-castelli-perduti": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2047,6 +2055,10 @@
     "veneto-tre-croci-marana-passo-della-porta": "veneto",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "veneto",
     "malcesine-faigo-san-michele": "veneto",
+    "veneto-percorso-7-santantonio-zauna-tisati": "veneto",
+    "veneto-sentiero-del-sentinello": "veneto",
+    "veneto-sentiero-della-lora": "veneto",
+    "veneto-sentiero-di-malga-ronchetta": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
@@ -3274,6 +3286,12 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "veneto-percorso-7-santantonio-zauna-tisati": "percorso-7-santantonio-zauna-tisati",
+    "veneto-sentiero-del-sentinello": "sentiero-del-sentinello-civillina",
+    "veneto-sentiero-della-lora": "rifugio-battisti-passo-della-lora-cai-110",
+    "veneto-sentiero-di-malga-ronchetta": "vallortigara-malga-ronchetta-busa-novegno-cai-411",
+    "feltre-cai-resistenza": "percorso-della-resistenza-croce-d-aune",
+    "feltre-castelli-perduti": "sentiero-dei-castelli-perduti-roncoi",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4337,12 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "percorso-7-santantonio-zauna-tisati": "veneto-percorso-7-santantonio-zauna-tisati",
+    "sentiero-del-sentinello-civillina": "veneto-sentiero-del-sentinello",
+    "rifugio-battisti-passo-della-lora-cai-110": "veneto-sentiero-della-lora",
+    "vallortigara-malga-ronchetta-busa-novegno-cai-411": "veneto-sentiero-di-malga-ronchetta",
+    "percorso-della-resistenza-croce-d-aune": "feltre-cai-resistenza",
+    "sentiero-dei-castelli-perduti-roncoi": "feltre-castelli-perduti",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

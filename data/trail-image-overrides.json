@@ -4075,6 +4075,36 @@
       }
     },
     {
+      "id": "feltre-cai-resistenza",
+      "approvedReviewId": "orma-route-map-feltre-cai-resistenza",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/feltre-cai-resistenza-route-map.jpg",
+        "heroImage": "images/trails/feltre-cai-resistenza-route-map.jpg",
+        "imageAlt": "Route map of Percorso della Resistenza above Croce d’Aune: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "feltre-castelli-perduti",
+      "approvedReviewId": "orma-route-map-feltre-castelli-perduti",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/feltre-castelli-perduti-route-map.jpg",
+        "heroImage": "images/trails/feltre-castelli-perduti-route-map.jpg",
+        "imageAlt": "Route map of Sentiero dei castelli perduti at Roncoi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiemme-cascata-di-cavalese-salanzada",
       "approvedReviewId": "commons-fiemme-cascata-di-cavalese-salanzada-on-route",
       "approvedAt": "2026-12-03T11:00:00.000Z",
@@ -16594,6 +16624,21 @@
       }
     },
     {
+      "id": "veneto-percorso-7-santantonio-zauna-tisati",
+      "approvedReviewId": "orma-route-map-veneto-percorso-7-santantonio-zauna-tisati",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-percorso-7-santantonio-zauna-tisati-route-map.jpg",
+        "heroImage": "images/trails/veneto-percorso-7-santantonio-zauna-tisati-route-map.jpg",
+        "imageAlt": "Route map of Sant’Antonio – Zauna – Tisati loop (route 7): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "veneto-sentiero-dei-roccoli",
       "approvedReviewId": "mapillary-veneto-sentiero-dei-roccoli-on-route",
       "approvedAt": "2026-11-21T12:00:00.000Z",
@@ -16608,6 +16653,51 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1429897548532056",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "veneto-sentiero-del-sentinello",
+      "approvedReviewId": "orma-route-map-veneto-sentiero-del-sentinello",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-sentiero-del-sentinello-route-map.jpg",
+        "heroImage": "images/trails/veneto-sentiero-del-sentinello-route-map.jpg",
+        "imageAlt": "Route map of Sentinello path to the Civillina ridge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "veneto-sentiero-della-lora",
+      "approvedReviewId": "orma-route-map-veneto-sentiero-della-lora",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-sentiero-della-lora-route-map.jpg",
+        "heroImage": "images/trails/veneto-sentiero-della-lora-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Cesare Battisti to the Passo della Lora (CAI 110): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "veneto-sentiero-di-malga-ronchetta",
+      "approvedReviewId": "orma-route-map-veneto-sentiero-di-malga-ronchetta",
+      "approvedAt": "2026-12-10T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-sentiero-di-malga-ronchetta-route-map.jpg",
+        "heroImage": "images/trails/veneto-sentiero-di-malga-ronchetta-route-map.jpg",
+        "imageAlt": "Route map of Vallortigara to Malga Ronchetta and the Busa del Novegno (CAI 411): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

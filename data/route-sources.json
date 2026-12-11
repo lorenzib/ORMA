@@ -8153,6 +8153,54 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "url": "https://www.outdooractive.com/it/r/809386835",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Percorso 7 S.ANTONIO – ZAUNA – TISATI",
+      "quote": "Media · Distanza 6,7 km · Durata 2:25 h · Salita 314 m · Discesa 314 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-del-sentinello": {
+      "url": "https://www.outdooractive.com/it/r/809254052",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero del Sentinello",
+      "quote": "Media · Distanza 2,1 km · Durata 1:25 h · Salita 470 m · Discesa 0 m · Difficoltà T2 · “è possibile scendere a ritroso lungo il medesimo sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-della-lora": {
+      "url": "https://www.outdooractive.com/it/r/809418262",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero della Lora - Sentiero CAI 110",
+      "quote": "Media · Distanza 2,2 km · Durata 1:25 h · Salita 457 m · Discesa 0 m · Difficoltà T2 · “Rientro sullo stesso percorso o proseguimento verso altri sentieri”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "url": "https://www.outdooractive.com/it/r/809460109",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero di Malga Ronchetta - Sentiero CAI 411",
+      "quote": "Media · Distanza 5 km · Durata 2:45 h · Salita 696 m · Discesa 70 m · Difficoltà T2 · “Rientro per lo stesso sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "feltre-cai-resistenza": {
+      "url": "https://www.outdooractive.com/it/r/801502923",
+      "publisher": "CAI Dolomiti Bellunesi (Sezione di Feltre) (Outdooractive)",
+      "name": "Percorso della Resistenza",
+      "quote": "Media · Distanza 7 km · Durata 2:45 h · Salita 590 m · Discesa 590 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "feltre-castelli-perduti": {
+      "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
+      "publisher": "Ente Parco Nazionale Dolomiti Bellunesi",
+      "name": "Il sentiero dei castelli perduti",
+      "quote": "Partenza e arrivo: Località Case Balest – Roncoi di Dentro · Tempo di percorrenza 2 h · Difficoltà T – Turistico · Lunghezza 6 km · Dislivello 250 m · Quota minima 640 m · Quota massima 850 m · Periodo consigliato: da marzo a ottobre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
     }
   }
 }

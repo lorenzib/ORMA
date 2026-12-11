@@ -691,8 +691,11 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1049 and 1047 with 6 photo-held Veneto walks built with their
+    // route map (holds-veneto-1): four UM.PASUBIO paths in the Vicenza
+    // prealps and two walks above Feltre.
+    expect(catalogue).toHaveLength(1049);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1047);
   });
 
   test('requires the artwork the public trail page needs',()=>{

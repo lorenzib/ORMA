@@ -4628,6 +4628,36 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "name": "Sant’Antonio – Zauna – Tisati loop (route 7)",
+      "slug": "percorso-7-santantonio-zauna-tisati",
+      "gloss": "a half-day loop from Sant’Antonio del Pasubio through the stone hamlets of Bariola, Zauna, Lauga and Tisati in the Val Maso, on woodland paths and tracks with views of the Pasubio, back on the last stretch of the Via dell’Acqua"
+    },
+    "veneto-sentiero-del-sentinello": {
+      "name": "Sentinello path to the Civillina ridge",
+      "slug": "sentiero-del-sentinello-civillina",
+      "gloss": "a Great War mule track from Contrà Retassene above Recoaro Terme, past caverns and gun posts along the old fortified line, up to the top of the Sentinello on the Monte Civillina ridge, with views of the Piccole Dolomiti, the Pasubio and the Novegno, and back"
+    },
+    "veneto-sentiero-della-lora": {
+      "name": "Rifugio Cesare Battisti to the Passo della Lora (CAI 110)",
+      "slug": "rifugio-battisti-passo-della-lora-cai-110",
+      "gloss": "a panoramic CAI path on the eastern side of the Piccole Dolomiti, from the Rifugio Cesare Battisti at La Gazza above Recoaro Terme, through the wood and then among mountain pines in regular zigzags up to the Passo della Lora (Passo Tre Croci) on the Carega chain, and back"
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "name": "Vallortigara to Malga Ronchetta and the Busa del Novegno (CAI 411)",
+      "slug": "vallortigara-malga-ronchetta-busa-novegno-cai-411",
+      "gloss": "a climb on the south-west side of Monte Novegno from the Vallortigara memorial, up an old wartime mule track through beech and fir woods to the pastures of Malga Ronchetta and on to the open Busa del Novegno, and back"
+    },
+    "feltre-cai-resistenza": {
+      "name": "Percorso della Resistenza above Croce d’Aune",
+      "slug": "percorso-della-resistenza-croce-d-aune",
+      "gloss": "a loop on the southern slopes of the Vette Feltrine from the Passo Croce d’Aune, up through the woods past wooden sculptures to the Col dei Cavai, then down by old shepherds’ paths and Resistance trails past ruined casere and an 18th-century stepped barn into the Vallone di Aune, and back on an old mule track"
+    },
+    "feltre-castelli-perduti": {
+      "name": "Sentiero dei castelli perduti at Roncoi",
+      "slug": "sentiero-dei-castelli-perduti-roncoi",
+      "gloss": "a loop at the gates of the Dolomiti Bellunesi National Park around the hamlets of Roncoi, at the foot of Monte Pizzocco, on forest tracks and quiet lanes across a glacial terrace where four-thousand-year-old fortifications, Roman ways and old watchtowers lie hidden in the woods"
     }
   }
 }
