@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael",
+  "distanceKm": 6.9,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1756
+    },
+    {
+      "km": 0.6,
+      "elev": 1847
+    },
+    {
+      "km": 1,
+      "elev": 1925
+    },
+    {
+      "km": 1.6,
+      "elev": 2030
+    },
+    {
+      "km": 2.1,
+      "elev": 2070
+    },
+    {
+      "km": 2.6,
+      "elev": 2120
+    },
+    {
+      "km": 3.2,
+      "elev": 2221
+    },
+    {
+      "km": 3.4,
+      "elev": 2277
+    },
+    {
+      "km": 3.6,
+      "elev": 2249
+    },
+    {
+      "km": 4.1,
+      "elev": 2160
+    },
+    {
+      "km": 4.6,
+      "elev": 2090
+    },
+    {
+      "km": 5.2,
+      "elev": 2019
+    },
+    {
+      "km": 5.7,
+      "elev": 1941
+    },
+    {
+      "km": 6.2,
+      "elev": 1863
+    },
+    {
+      "km": 6.7,
+      "elev": 1776
+    },
+    {
+      "km": 6.9,
+      "elev": 1756
+    }
+  ]
+}

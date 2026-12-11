@@ -156,6 +156,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -586,6 +591,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "borgo-d-anaunia-sat-o508-monte-penegal": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
       "noSunShare": 0.1,
@@ -625,6 +635,16 @@
       "hours": 5.2,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "bresimo-sat-o112-passo-di-val-clapa": {
+      "hours": 6,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "bresimo-sat-o115b-val-malgazza": {
+      "hours": 3.7,
+      "noSunShare": 0.06,
+      "points": 17
     },
     "bresimo-sat-preghena-sella-di-zoccolo": {
       "hours": 5.2,
@@ -766,10 +786,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni": {
+      "hours": 0.3,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "canazei-sat-e698-rifugio-luigi-gorza": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 16
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
       "noSunShare": 0,
       "points": 19
+    },
+    "cavareno-sat-o527-passo-mendola": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "cembra-castello-segonzano": {
       "hours": 5.4,
@@ -2244,6 +2279,11 @@
     "misurina-cai-115-rifugio-fonda-savio": {
       "hours": 3.1,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "moena-sat-e519-passo-carezza": {
+      "hours": 4.5,
+      "noSunShare": 0,
       "points": 20
     },
     "monferrato-alfiano-natta-colli-pietrosi": {
@@ -3766,6 +3806,16 @@
       "noSunShare": 0,
       "points": 18
     },
+    "predaia-sat-o530-malga-vecchia-di-coredo": {
+      "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "predaia-sat-o539-pra-grant": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "pregasina-punta-larici": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -3843,6 +3893,11 @@
     },
     "primiero-rifugio-treviso-val-canali": {
       "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto": {
+      "hours": 5.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -3971,6 +4026,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "rabbi-sat-o133a-malga-palu": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rabbi-sat-o172-campo-secco": {
+      "hours": 2.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -3996,10 +4061,50 @@
       "noSunShare": 0,
       "points": 20
     },
+    "romeno-sat-o535-doss-canestrini-val-verdes": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "rovereto-camminando-nella-pace": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 8
+    },
+    "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rumo-sat-o148-malga-stablei": {
+      "hours": 2.7,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "san-martin-vi-goma": {
       "hours": 6.8,
@@ -4010,6 +4115,11 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "sarnonico-sat-o514-bait-del-prinz": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "sassom-monte-corno-battisti": {
       "hours": 4.9,
@@ -4218,6 +4328,21 @@
     },
     "sierre-miege-bisse-neuf-venthone": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "soraga-di-fassa-sat-e556-pra-de-carolina": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "soraga-di-fassa-sat-e571-col-da-la-polenta": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale": {
+      "hours": 5.3,
       "noSunShare": 0,
       "points": 20
     },

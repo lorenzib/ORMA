@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sarnonico-sat-o514-bait-del-prinz",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.6,
+    "ascentM": 348,
+    "highestPointM": 1545,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 46.423288,
+    "lng": 11.177128,
+    "label": "The car park at Centro Sci Fondo Regole"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4641127,
+      "lng": 11.2081468,
+      "label": "Sorgente Vel",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4681952,
+      "lng": 11.2092897,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 462 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bait del Prinz from Centro Sci Fondo Regole": "Bait del Prinz da Centro Sci Fondo Regole",
+    "The car park at Centro Sci Fondo Regole": "Il parcheggio di Centro Sci Fondo Regole",
+    "About 462 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 462 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

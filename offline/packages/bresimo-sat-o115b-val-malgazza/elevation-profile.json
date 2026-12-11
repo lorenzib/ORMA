@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-sat-o115b-val-malgazza",
+  "distanceKm": 3.8,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1929
+    },
+    {
+      "km": 0.3,
+      "elev": 1898
+    },
+    {
+      "km": 0.6,
+      "elev": 1853
+    },
+    {
+      "km": 0.9,
+      "elev": 1804
+    },
+    {
+      "km": 1.2,
+      "elev": 1750
+    },
+    {
+      "km": 1.5,
+      "elev": 1681
+    },
+    {
+      "km": 1.8,
+      "elev": 1641
+    },
+    {
+      "km": 1.9,
+      "elev": 1618
+    },
+    {
+      "km": 2,
+      "elev": 1639
+    },
+    {
+      "km": 2.4,
+      "elev": 1671
+    },
+    {
+      "km": 2.7,
+      "elev": 1750
+    },
+    {
+      "km": 2.9,
+      "elev": 1802
+    },
+    {
+      "km": 3.2,
+      "elev": 1853
+    },
+    {
+      "km": 3.5,
+      "elev": 1898
+    },
+    {
+      "km": 3.8,
+      "elev": 1917
+    }
+  ]
+}

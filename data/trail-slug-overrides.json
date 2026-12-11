@@ -5138,6 +5138,131 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "bresimo-sat-o112-passo-di-val-clapa": {
+      "name": "Passo di Val Clapa from Malga Bordolona di Sotto",
+      "slug": "passo-di-val-clapa-malga-bordolona-di-sotto",
+      "gloss": "SAT path 112 from Malga Bordolona di Sotto in the Val di Sole, up over open pastures and slopes, past Malga Scalet di Sotto and Malga Scalet di Sopra, to Passo di Val Clapa, and back the same way"
+    },
+    "rabbi-sat-o172-campo-secco": {
+      "name": "Campo Secco from Parcheggio Fontanon",
+      "slug": "campo-secco-parcheggio-fontanon",
+      "gloss": "SAT path 172 from Parcheggio Fontanon in the Val di Sole, up through woods and clearings, past Malga Stableti and Malga Campo Secco, to Campo Secco, and back the same way"
+    },
+    "rabbi-sat-o133a-malga-palu": {
+      "name": "Malga Palù from Parcheggio Cavalar",
+      "slug": "malga-palu-parcheggio-cavalar",
+      "gloss": "SAT path 133A from Parcheggio Cavalar in the Val di Sole, up through woods and clearings to Malga Palù, and back the same way"
+    },
+    "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
+      "name": "Ex Malga di Amblar - Bivacco from Amblar",
+      "slug": "ex-malga-di-amblar-bivacco-amblar",
+      "gloss": "SAT path 531 from Amblar in the Val di Non, up through the woods, past La Ciaseta, to Ex Malga di Amblar - Bivacco, and back the same way"
+    },
+    "predaia-sat-o530-malga-vecchia-di-coredo": {
+      "name": "Malga Vecchia di Coredo from Prati Bus da Spin",
+      "slug": "malga-vecchia-di-coredo-prati-bus-da-spin",
+      "gloss": "SAT path 530 from Prati Bus da Spin in the Val di Non, up through the woods, past Val della Lama and Malga Nuova Coredo, to Malga Vecchia di Coredo, and back the same way"
+    },
+    "sarnonico-sat-o514-bait-del-prinz": {
+      "name": "Bait del Prinz from Centro Sci Fondo Regole",
+      "slug": "bait-del-prinz-centro-sci-fondo-regole",
+      "gloss": "SAT path 514 from Centro Sci Fondo Regole in the Val di Non, up through the woods, past Rifugio le Regole, to Bait del Prinz, and back the same way"
+    },
+    "borgo-d-anaunia-sat-o508-monte-penegal": {
+      "name": "Monte Penegal from Malosco",
+      "slug": "monte-penegal-malosco",
+      "gloss": "SAT path 508 from Malosco in the Val di Non, up through the woods, past Rifugio le Regole, to Monte Penegal, and back the same way"
+    },
+    "cavareno-sat-o527-passo-mendola": {
+      "name": "Passo Mendola from Cavareno - Sentiero Dria al Fos",
+      "slug": "passo-mendola-cavareno-sentiero-dria-al-fos",
+      "gloss": "SAT path 527 from Cavareno - Sentiero Dria al Fos in the Val di Non, up through the woods, past Grotta del colera and Laghetto dei Masi (superiore), to Passo Mendola, and back the same way"
+    },
+    "romeno-sat-o535-doss-canestrini-val-verdes": {
+      "name": "Doss Canestrini - Val Verdès from Salter",
+      "slug": "doss-canestrini-val-verdes-salter",
+      "gloss": "SAT path 535 from Salter in the Val di Non, down through woods and clearings, past XI and XII, to Doss Canestrini - Val Verdès, and back the same way"
+    },
+    "bresimo-sat-o115b-val-malgazza": {
+      "name": "Val Malgazza from Malga Preghena di Sotto",
+      "slug": "val-malgazza-malga-preghena-di-sotto",
+      "gloss": "SAT path 115B from Malga Preghena di Sotto in the Val di Sole, down through woods and clearings to Val Malgazza, and back the same way"
+    },
+    "rumo-sat-o148-malga-stablei": {
+      "name": "Malga Stablei from Fontane - Ponte sul Torrente Lavazzè",
+      "slug": "malga-stablei-fontane-ponte-sul-torrente-lavazze",
+      "gloss": "SAT path 148 from Fontane - Ponte sul Torrente Lavazzè in the Val di Non – Nonsberg, up through the woods to Malga Stablei, and back the same way"
+    },
+    "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
+      "name": "Malga Cemiglio di Fuori - Ruderi from Pont dal Vat",
+      "slug": "malga-cemiglio-di-fuori-ruderi-pont-dal-vat",
+      "gloss": "SAT path 142 from Pont dal Vat in the Val di Non – Nonsberg, up through the woods to Malga Cemiglio di Fuori - Ruderi, and back the same way"
+    },
+    "predaia-sat-o539-pra-grant": {
+      "name": "Prà Grant from Valle di San Romedio",
+      "slug": "pra-grant-valle-di-san-romedio",
+      "gloss": "SAT path 539 from Valle di San Romedio in the Val di Non, up through the woods to Prà Grant, and back the same way"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael": {
+      "name": "Rifugio Roda di Vael from Parcheggio Valate",
+      "slug": "rifugio-roda-di-vael-parcheggio-valate",
+      "gloss": "SAT path 548 from Parcheggio Valate in the Val di Fiemme – Latemar, up through woods and clearings to Rifugio Roda di Vael, and back the same way"
+    },
+    "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto": {
+      "name": "Sforcela Grana - o di Iuribrutto from Ponte sul Rio di Iuribrutto",
+      "slug": "sforcela-grana-o-di-iuribrutto-ponte-sul-rio-di-iuribrutto",
+      "gloss": "SAT path 629 from Ponte sul Rio di Iuribrutto in the Primiero – Pale, up over open pastures and slopes to Sforcela Grana - o di Iuribrutto, and back the same way"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss": {
+      "name": "Rifugio Paul Preuss from Gardecia",
+      "slug": "rifugio-paul-preuss-gardecia",
+      "gloss": "SAT path 546 from Gardecia in the Val di Fiemme – Latemar, up through woods and open meadows to Rifugio Paul Preuss, and back the same way"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
+      "name": "Rifugio Ciampedìe from Pera de Sot",
+      "slug": "rifugio-ciampedie-pera-de-sot",
+      "gloss": "SAT path 543 from Pera de Sot in the Val di Fassa, up through woods and clearings to Rifugio Ciampedìe, and back the same way"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
+      "name": "Pra Repe from Pozza di Fassa / Poza - Località Chieva",
+      "slug": "pra-repe-pozza-di-fassa-poza-localita-chieva",
+      "gloss": "SAT path 543B from Pozza di Fassa / Poza - Località Chieva in the Val di Fassa, up through woods and open meadows to Pra Repe, and back the same way"
+    },
+    "moena-sat-e519-passo-carezza": {
+      "name": "Passo Carezza from Moena - Piaz Scopol",
+      "slug": "passo-carezza-moena-piaz-scopol",
+      "gloss": "SAT path 519 from Moena - Piaz Scopol in the Val di Fiemme – Latemar, up through woods and open meadows to Passo Carezza, and back the same way"
+    },
+    "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni": {
+      "name": "Fedaia Rifugio Ettore Castiglioni from Penìa Pènt de la Sia",
+      "slug": "fedaia-rifugio-ettore-castiglioni-penia-pent-de-la-sia",
+      "gloss": "SAT path 605 from Penìa Pènt de la Sia in the Val di Fassa, up through the woods, past Pian Trevisan and Col de Ciampié, to Fedaia Rifugio Ettore Castiglioni, and back the same way"
+    },
+    "soraga-di-fassa-sat-e571-col-da-la-polenta": {
+      "name": "Col da la Polenta from Sester - Frazione di Soraga",
+      "slug": "col-da-la-polenta-sester-frazione-di-soraga",
+      "gloss": "SAT path 571 from Sester - Frazione di Soraga in the Val di Fassa, up through woods and clearings to Col da la Polenta, and back the same way"
+    },
+    "soraga-di-fassa-sat-e556-pra-de-carolina": {
+      "name": "Pra de Carolina from Barbida - Soraga",
+      "slug": "pra-de-carolina-barbida-soraga",
+      "gloss": "SAT path 556 from Barbida - Soraga in the Val di Fassa, up through woods and open meadows to Pra de Carolina, and back the same way"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
+      "name": "Pra Salorn from Pozza di Fassa / Poza",
+      "slug": "pra-salorn-pozza-di-fassa-poza",
+      "gloss": "SAT path 544B from Pozza di Fassa / Poza in the Val di Fassa, up through woods and clearings to Pra Salorn, and back the same way"
+    },
+    "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale": {
+      "name": "Le Pociace - Bivacco Forestale from Soraga - Località Pènt",
+      "slug": "le-pociace-bivacco-forestale-soraga-localita-pent",
+      "gloss": "SAT path 639 from Soraga - Località Pènt in the Val di Fassa, up through woods and clearings to Le Pociace - Bivacco Forestale, and back the same way"
+    },
+    "canazei-sat-e698-rifugio-luigi-gorza": {
+      "name": "Rifugio Luigi Gorza from Fedaia - Rifugio Ettore Castiglioni",
+      "slug": "rifugio-luigi-gorza-fedaia-rifugio-ettore-castiglioni",
+      "gloss": "SAT path 698 from Fedaia - Rifugio Ettore Castiglioni in the Val Badia, up over open pastures and slopes to Rifugio Luigi Gorza, and back the same way"
     }
   }
 }

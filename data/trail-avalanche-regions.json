@@ -205,6 +205,12 @@
       ],
       "highPoint": 1585
     },
+    "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1729
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "regions": [
         "CH-4124"
@@ -743,6 +749,13 @@
       ],
       "highPoint": 1453
     },
+    "borgo-d-anaunia-sat-o508-monte-penegal": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1721
+    },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
       "regions": [
         "IT-32-TN-10"
@@ -802,6 +815,19 @@
         "IT-32-TN-20"
       ],
       "highPoint": 2428
+    },
+    "bresimo-sat-o112-passo-di-val-clapa": {
+      "regions": [
+        "IT-32-BZ-15",
+        "IT-32-TN-20"
+      ],
+      "highPoint": 2289
+    },
+    "bresimo-sat-o115b-val-malgazza": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 1929
     },
     "bresimo-sat-preghena-sella-di-zoccolo": {
       "regions": [
@@ -991,6 +1017,18 @@
       ],
       "highPoint": 778
     },
+    "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 2029
+    },
+    "canazei-sat-e698-rifugio-luigi-gorza": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 2483
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "regions": [
         "IT-32-BZ-17",
@@ -1016,6 +1054,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 796
+    },
+    "cavareno-sat-o527-passo-mendola": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1371
     },
     "cembra-castello-segonzano": {
       "regions": [
@@ -2715,6 +2759,12 @@
         "IT-34-BL-03"
       ],
       "highPoint": 2289
+    },
+    "moena-sat-e519-passo-carezza": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1750
     },
     "monterovere-rio-torto": {
       "regions": [
@@ -4527,12 +4577,24 @@
       ],
       "highPoint": 2298
     },
+    "predaia-sat-o530-malga-vecchia-di-coredo": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1654
+    },
     "predaia-sat-o533-sella-di-favogna": {
       "regions": [
         "IT-32-BZ-16",
         "IT-32-TN-17"
       ],
       "highPoint": 1583
+    },
+    "predaia-sat-o539-pra-grant": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1387
     },
     "pregasina-punta-larici": {
       "regions": [
@@ -4644,6 +4706,12 @@
       ],
       "highPoint": 1301
     },
+    "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 2382
+    },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "regions": [
         "IT-32-TN-13"
@@ -4674,6 +4742,18 @@
       ],
       "highPoint": 1031
     },
+    "rabbi-sat-o133a-malga-palu": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 2091
+    },
+    "rabbi-sat-o172-campo-secco": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 2297
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
         "IT-32-TN-01",
@@ -4700,6 +4780,12 @@
       ],
       "highPoint": 306
     },
+    "romeno-sat-o535-doss-canestrini-val-verdes": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 944
+    },
     "ronzo-chienis-sat-o623-malga-campo-di-arco": {
       "regions": [
         "IT-32-TN-03"
@@ -4725,6 +4811,48 @@
       ],
       "highPoint": 1578
     },
+    "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 1821
+    },
+    "rumo-sat-o148-malga-stablei": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 1755
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1986
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1579
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1687
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 2233
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 2277
+    },
     "san-martin-vi-goma": {
       "regions": [
         "IT-32-BZ-18",
@@ -4739,6 +4867,12 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1352
+    },
+    "sarnonico-sat-o514-bait-del-prinz": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1545
     },
     "sassom-monte-corno-battisti": {
       "regions": [
@@ -4955,6 +5089,26 @@
         "CH-4121"
       ],
       "highPoint": 1032
+    },
+    "soraga-di-fassa-sat-e556-pra-de-carolina": {
+      "regions": [
+        "IT-32-TN-09",
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1694
+    },
+    "soraga-di-fassa-sat-e571-col-da-la-polenta": {
+      "regions": [
+        "IT-32-TN-09",
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1588
+    },
+    "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1700
     },
     "sover-sat-e469-baita-monte-pat": {
       "regions": [

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie",
+  "distanceKm": 7.4,
+  "ascentM": 662,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1325
+    },
+    {
+      "km": 0.6,
+      "elev": 1447
+    },
+    {
+      "km": 1.1,
+      "elev": 1565
+    },
+    {
+      "km": 1.7,
+      "elev": 1698
+    },
+    {
+      "km": 2.2,
+      "elev": 1809
+    },
+    {
+      "km": 2.8,
+      "elev": 1899
+    },
+    {
+      "km": 3.4,
+      "elev": 1951
+    },
+    {
+      "km": 3.7,
+      "elev": 1986
+    },
+    {
+      "km": 3.8,
+      "elev": 1976
+    },
+    {
+      "km": 4.4,
+      "elev": 1923
+    },
+    {
+      "km": 4.9,
+      "elev": 1842
+    },
+    {
+      "km": 5.5,
+      "elev": 1731
+    },
+    {
+      "km": 6.1,
+      "elev": 1603
+    },
+    {
+      "km": 6.6,
+      "elev": 1498
+    },
+    {
+      "km": 7.2,
+      "elev": 1349
+    },
+    {
+      "km": 7.4,
+      "elev": 1325
+    }
+  ]
+}

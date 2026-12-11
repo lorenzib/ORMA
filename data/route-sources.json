@@ -8969,6 +8969,206 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "bresimo-sat-o112-passo-di-val-clapa": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Bordolona di Sotto – Passo di Val Clapa",
+      "quote": "Catasto SAT · O112 · MALGA BORDOLONA DI SOTTO PASSO DI VAL CLAPA - bivio 16-AVS · Difficoltà E · Lunghezza 2270 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "rabbi-sat-o172-campo-secco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Parcheggio Fontanon – Campo Secco",
+      "quote": "Catasto SAT · O172 · PARCHEGGIO FONTANÓN CAMPO SECCO · Difficoltà E · Lunghezza 4050 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "rabbi-sat-o133a-malga-palu": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Parcheggio Cavalar – Malga Palù",
+      "quote": "Catasto SAT · O133A · PARCHEGGIO CAVALAR MALGA PALÙ · Difficoltà E · Lunghezza 3050 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Amblar – Ex Malga di Amblar - Bivacco",
+      "quote": "Catasto SAT · O531 · AMBLAR ex MALGA DI AMBLAR - Bivacco · Difficoltà E · Lunghezza 6300 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "predaia-sat-o530-malga-vecchia-di-coredo": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Prati Bus da Spin – Malga Vecchia di Coredo",
+      "quote": "Catasto SAT · O530 · pr. PRATI BUS DA SPIN MALGA VECCHIA DI COREDO · Difficoltà E · Lunghezza 5990 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "sarnonico-sat-o514-bait-del-prinz": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Centro Sci Fondo Regole – Bait del Prinz",
+      "quote": "Catasto SAT · O514 · CENTRO SCI FONDO REGOLE BAIT DEL PRINZ - bivio 545-AVS · Difficoltà T · Lunghezza 7320 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "borgo-d-anaunia-sat-o508-monte-penegal": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malosco – Monte Penegal",
+      "quote": "Catasto SAT · O508 · MALÓSCO MONTE PENEGAL · Difficoltà E · Lunghezza 6790 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "cavareno-sat-o527-passo-mendola": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Cavareno - Sentiero Dria al Fos – Passo Mendola",
+      "quote": "Catasto SAT · O527 · CAVARENO - Sentiero \"Dria al Fos\" PASSO MÈNDOLA - bivio 521-CAI · Difficoltà E · Lunghezza 6080 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "romeno-sat-o535-doss-canestrini-val-verdes": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Salter – Doss Canestrini - Val Verdès",
+      "quote": "Catasto SAT · O535 · SALTER DOSS CANESTRINI - Val Verdès · Difficoltà E · Lunghezza 2700 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "bresimo-sat-o115b-val-malgazza": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Preghena di Sotto – Val Malgazza",
+      "quote": "Catasto SAT · O115B · VAL MALGAZZA MALGA PREGHÉNA DI SOTTO · Difficoltà E · Lunghezza 1960 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "rumo-sat-o148-malga-stablei": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Fontane - Ponte sul Torrente Lavazzè – Malga Stablei",
+      "quote": "Catasto SAT · O148 · FONTANE - ponte sul Torrente Lavazzè MALGA STABLÈI · Difficoltà E · Lunghezza 2920 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pont dal Vat – Malga Cemiglio di Fuori - Ruderi",
+      "quote": "Catasto SAT · O142 · PONT DAL VAT - parcheggio MALGA CEMIGLIO DI FUORI - ruderi · Difficoltà E · Lunghezza 2830 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "predaia-sat-o539-pra-grant": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Valle di San Romedio – Prà Grant",
+      "quote": "Catasto SAT · O539 · VALLE DI SAN ROMEDIO PRA GRANT · Difficoltà E · Lunghezza 7230 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Parcheggio Valate – Rifugio Roda di Vael",
+      "quote": "Catasto SAT · E548 · PARCHEGGIO VALATE - presso Passo Carezza RIFUGIO RODA DI VAEL · Difficoltà E · Lunghezza 3550 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "primiero-san-martino-di-castrozza-sat-e629-sforcela-grana-o-di-iuribrutto": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ponte sul Rio di Iuribrutto – Sforcela Grana - o di Iuribrutto",
+      "quote": "Catasto SAT · E629 · PONTE SUL RIO DI IURIBRUTTO SFORCELA GRANA - o Iuribrutto · Difficoltà E · Lunghezza 4450 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Gardecia – Rifugio Paul Preuss",
+      "quote": "Catasto SAT · E546 · GARDECIA RIFUGI VAIOLET e PREUSS · Difficoltà E · Lunghezza 2000 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pera de Sot – Rifugio Ciampedìe",
+      "quote": "Catasto SAT · E543 · PERA DE SOT RIFUGIO CIAMPEDÌE · Difficoltà E · Lunghezza 3800 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pozza di Fassa / Poza - Località Chieva – Pra Repe",
+      "quote": "Catasto SAT · E543B · POZZA DI FASSA/POZA - località Chieva PRA REPE · Difficoltà E · Lunghezza 1370 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "moena-sat-e519-passo-carezza": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Moena - Piaz Scopol – Passo Carezza",
+      "quote": "Catasto SAT · E519 · MOENA - PIAZ SCOPOL PASSO CAREZZA - Jouf de Ciareja · Difficoltà E · Lunghezza 6380 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Penìa Pènt de la Sia – Fedaia Rifugio Ettore Castiglioni",
+      "quote": "Catasto SAT · E605 · PENÌA PÈNT DE LA SIA FEDAA RIF. \"ETTORE CASTIGLIONI\" · Difficoltà E · Lunghezza 6890 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "soraga-di-fassa-sat-e571-col-da-la-polenta": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Sester - Frazione di Soraga – Col da la Polenta",
+      "quote": "Catasto SAT · E571 · SESTER - frazione di Soraga COL DA LA POLENTA · Difficoltà E · Lunghezza 2420 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "soraga-di-fassa-sat-e556-pra-de-carolina": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Barbida - Soraga – Pra de Carolina",
+      "quote": "Catasto SAT · E556 · BARBIDA - SORAGA PRA DE CAROLINA · Difficoltà E · Lunghezza 3410 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Pozza di Fassa / Poza – Pra Salorn",
+      "quote": "Catasto SAT · E544B · POZZA DI FASSA/POZA PRA SALORN · Difficoltà E · Lunghezza 1810 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Soraga - Località Pènt – Le Pociace - Bivacco Forestale",
+      "quote": "Catasto SAT · E639 · SORAGA - località Pènt LE POCIACE - Bivacco forestale · Difficoltà E · Lunghezza 2870 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "canazei-sat-e698-rifugio-luigi-gorza": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Fedaia - Rifugio Ettore Castiglioni – Rifugio Luigi Gorza",
+      "quote": "Catasto SAT · E698 · FEDAA RIF. \"ETTORE CASTIGLIONI\" PORTA VESCOVO · Difficoltà E · Lunghezza 1970 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
     }
   }
 }
