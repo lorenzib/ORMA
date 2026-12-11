@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The start is beside the busy SS52 at Cima Gogna: keep your dog on a short lead there": "La partenza è accanto alla trafficata SS52 a Cima Gogna: lì tieni il cane al guinzaglio corto",
   "The last stretch to Zamberlan is very steep: take it slowly with an older or less fit dog": "L’ultimo tratto fino a Zamberlan è molto ripido: vai piano con un cane anziano o meno allenato",
   "Forest track open to forestry vehicles: keep your dog close if one comes": "Strada forestale aperta ai mezzi forestali: tieni il cane vicino se ne arriva uno",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "Cima Gogna, on the SS52 before Auronzo, the board’s start": "Cima Gogna, sulla SS52 prima di Auronzo, la partenza ufficiale",
   "A neat stack of cut spruce logs beside a forest track in a dim spruce wood, with autumn light behind": "Una catasta ordinata di tronchi di abete accanto a una strada forestale in un bosco di abeti in penombra, con luce autunnale sullo sfondo",
   "Almost all in spruce forest, shaded the whole way.": "Quasi tutto nel bosco di abeti, all’ombra per tutto il percorso.",

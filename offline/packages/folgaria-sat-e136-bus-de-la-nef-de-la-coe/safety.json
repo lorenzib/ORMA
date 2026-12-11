@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-sat-e136-bus-de-la-nef-de-la-coe",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 524,
+    "highestPointM": 1659,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 45.890626,
+    "lng": 11.153914,
+    "label": "The car park at Serrada"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8916417,
+      "lng": 11.1548496,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Folgaria asks for dogs on a lead in places open to the public.",
+    "About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 506 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bus de la Nef de la Coe from Serrada": "Bus de la Nef de la Coe da Serrada",
+    "The car park at Serrada": "Il parcheggio di Serrada",
+    "Folgaria asks for dogs on a lead in places open to the public.": "Folgaria chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 4.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 506 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 506 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

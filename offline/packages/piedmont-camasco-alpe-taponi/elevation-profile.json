@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-camasco-alpe-taponi",
+  "distanceKm": 7.2,
+  "ascentM": 629,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 0.6,
+      "elev": 856
+    },
+    {
+      "km": 1.1,
+      "elev": 962
+    },
+    {
+      "km": 1.5,
+      "elev": 1069
+    },
+    {
+      "km": 1.7,
+      "elev": 1062
+    },
+    {
+      "km": 2.1,
+      "elev": 1045
+    },
+    {
+      "km": 2.7,
+      "elev": 919
+    },
+    {
+      "km": 3.2,
+      "elev": 826
+    },
+    {
+      "km": 3.8,
+      "elev": 799
+    },
+    {
+      "km": 4.3,
+      "elev": 867
+    },
+    {
+      "km": 4.8,
+      "elev": 983
+    },
+    {
+      "km": 5.4,
+      "elev": 1068
+    },
+    {
+      "km": 6,
+      "elev": 1024
+    },
+    {
+      "km": 6.5,
+      "elev": 886
+    },
+    {
+      "km": 7,
+      "elev": 791
+    },
+    {
+      "km": 7.2,
+      "elev": 754
+    }
+  ]
+}
