@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pierremenaud-colletto-pourachet",
+  "distanceKm": 7.7,
+  "ascentM": 597,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1537
+    },
+    {
+      "km": 0.6,
+      "elev": 1636
+    },
+    {
+      "km": 1.2,
+      "elev": 1690
+    },
+    {
+      "km": 1.8,
+      "elev": 1817
+    },
+    {
+      "km": 2.4,
+      "elev": 1949
+    },
+    {
+      "km": 2.9,
+      "elev": 2095
+    },
+    {
+      "km": 3.5,
+      "elev": 2064
+    },
+    {
+      "km": 4,
+      "elev": 2062
+    },
+    {
+      "km": 4.6,
+      "elev": 2080
+    },
+    {
+      "km": 5.2,
+      "elev": 1991
+    },
+    {
+      "km": 5.8,
+      "elev": 1865
+    },
+    {
+      "km": 6.4,
+      "elev": 1724
+    },
+    {
+      "km": 7,
+      "elev": 1649
+    },
+    {
+      "km": 7.6,
+      "elev": 1574
+    },
+    {
+      "km": 7.7,
+      "elev": 1537
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cravasco-monte-figne",
+  "distanceKm": 7.8,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 512
+    },
+    {
+      "km": 0.6,
+      "elev": 658
+    },
+    {
+      "km": 1.2,
+      "elev": 769
+    },
+    {
+      "km": 1.8,
+      "elev": 953
+    },
+    {
+      "km": 2.4,
+      "elev": 1001
+    },
+    {
+      "km": 3,
+      "elev": 1062
+    },
+    {
+      "km": 3.6,
+      "elev": 1123
+    },
+    {
+      "km": 3.9,
+      "elev": 1162
+    },
+    {
+      "km": 4.1,
+      "elev": 1139
+    },
+    {
+      "km": 4.7,
+      "elev": 1067
+    },
+    {
+      "km": 5.2,
+      "elev": 1019
+    },
+    {
+      "km": 5.8,
+      "elev": 953
+    },
+    {
+      "km": 6.4,
+      "elev": 834
+    },
+    {
+      "km": 7,
+      "elev": 682
+    },
+    {
+      "km": 7.6,
+      "elev": 560
+    },
+    {
+      "km": 7.8,
+      "elev": 512
+    }
+  ]
+}

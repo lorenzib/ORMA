@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hall-wattens-st-magdalena-halltal",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 516,
+    "highestPointM": 1288,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 47.308252,
+    "lng": 11.518865,
+    "label": "The Halltal walkers’ car park above Absam"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.9 km each way is the Fluchtsteig, a mountain path (graded T2) up a rocky valley side: wear proper shoes and keep your dog close.",
+    "The Halltal is a rocky valley under steep walls: stay on the path, where stones can fall after rain.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up the Halltal to St. Magdalena by the Fluchtsteig": "Su per l’Halltal fino a St. Magdalena per il Fluchtsteig",
+    "The Halltal walkers’ car park above Absam": "Il parcheggio escursionisti dell’Halltal sopra Absam",
+    "About 1.9 km each way is the Fluchtsteig, a mountain path (graded T2) up a rocky valley side: wear proper shoes and keep your dog close.": "Circa 1,9 km per tratta sono il Fluchtsteig, un sentiero di montagna (T2) sul fianco roccioso della valle: porta scarpe adatte e tieni il cane vicino.",
+    "The Halltal is a rocky valley under steep walls: stay on the path, where stones can fall after rain.": "L’Halltal è una valle rocciosa sotto pareti ripide: resta sul sentiero, dove dopo la pioggia possono cadere sassi."
+  }
+}

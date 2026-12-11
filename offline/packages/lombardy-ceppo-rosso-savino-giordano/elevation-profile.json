@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ceppo-rosso-savino-giordano",
+  "distanceKm": 4.8,
+  "ascentM": 661,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 443
+    },
+    {
+      "km": 0.4,
+      "elev": 520
+    },
+    {
+      "km": 0.8,
+      "elev": 634
+    },
+    {
+      "km": 1.1,
+      "elev": 754
+    },
+    {
+      "km": 1.5,
+      "elev": 806
+    },
+    {
+      "km": 1.8,
+      "elev": 850
+    },
+    {
+      "km": 2.2,
+      "elev": 1001
+    },
+    {
+      "km": 2.4,
+      "elev": 1106
+    },
+    {
+      "km": 2.6,
+      "elev": 1018
+    },
+    {
+      "km": 2.9,
+      "elev": 861
+    },
+    {
+      "km": 3.3,
+      "elev": 816
+    },
+    {
+      "km": 3.7,
+      "elev": 773
+    },
+    {
+      "km": 4,
+      "elev": 634
+    },
+    {
+      "km": 4.4,
+      "elev": 540
+    },
+    {
+      "km": 4.7,
+      "elev": 454
+    },
+    {
+      "km": 4.8,
+      "elev": 443
+    }
+  ]
+}

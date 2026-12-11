@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-argentera-gias-delle-lose",
+  "distanceKm": 7.4,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1705
+    },
+    {
+      "km": 0.6,
+      "elev": 1814
+    },
+    {
+      "km": 1.2,
+      "elev": 1950
+    },
+    {
+      "km": 1.7,
+      "elev": 1971
+    },
+    {
+      "km": 2.3,
+      "elev": 2114
+    },
+    {
+      "km": 2.8,
+      "elev": 2223
+    },
+    {
+      "km": 3.3,
+      "elev": 2265
+    },
+    {
+      "km": 3.5,
+      "elev": 2279
+    },
+    {
+      "km": 3.9,
+      "elev": 2272
+    },
+    {
+      "km": 4.4,
+      "elev": 2231
+    },
+    {
+      "km": 5,
+      "elev": 2149
+    },
+    {
+      "km": 5.5,
+      "elev": 2002
+    },
+    {
+      "km": 6.1,
+      "elev": 1967
+    },
+    {
+      "km": 6.7,
+      "elev": 1880
+    },
+    {
+      "km": 7.2,
+      "elev": 1711
+    },
+    {
+      "km": 7.3,
+      "elev": 1702
+    },
+    {
+      "km": 7.4,
+      "elev": 1705
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-045-gambaro-monte-carevolo",
+  "distanceKm": 7.7,
+  "ascentM": 609,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 875
+    },
+    {
+      "km": 0.6,
+      "elev": 997
+    },
+    {
+      "km": 1.2,
+      "elev": 1083
+    },
+    {
+      "km": 1.8,
+      "elev": 1166
+    },
+    {
+      "km": 2.3,
+      "elev": 1236
+    },
+    {
+      "km": 2.9,
+      "elev": 1357
+    },
+    {
+      "km": 3.5,
+      "elev": 1443
+    },
+    {
+      "km": 3.8,
+      "elev": 1465
+    },
+    {
+      "km": 4,
+      "elev": 1452
+    },
+    {
+      "km": 4.6,
+      "elev": 1372
+    },
+    {
+      "km": 5.2,
+      "elev": 1257
+    },
+    {
+      "km": 5.7,
+      "elev": 1187
+    },
+    {
+      "km": 6.3,
+      "elev": 1094
+    },
+    {
+      "km": 6.9,
+      "elev": 1030
+    },
+    {
+      "km": 7.5,
+      "elev": 903
+    },
+    {
+      "km": 7.7,
+      "elev": 875
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sagliano-micca-cascina-san-martino",
+  "distanceKm": 4.7,
+  "ascentM": 413,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 553
+    },
+    {
+      "km": 0.4,
+      "elev": 644
+    },
+    {
+      "km": 0.7,
+      "elev": 702
+    },
+    {
+      "km": 1.1,
+      "elev": 741
+    },
+    {
+      "km": 1.4,
+      "elev": 845
+    },
+    {
+      "km": 1.8,
+      "elev": 922
+    },
+    {
+      "km": 2.2,
+      "elev": 964
+    },
+    {
+      "km": 2.4,
+      "elev": 973
+    },
+    {
+      "km": 2.5,
+      "elev": 967
+    },
+    {
+      "km": 2.8,
+      "elev": 941
+    },
+    {
+      "km": 3.2,
+      "elev": 864
+    },
+    {
+      "km": 3.5,
+      "elev": 756
+    },
+    {
+      "km": 3.9,
+      "elev": 711
+    },
+    {
+      "km": 4.2,
+      "elev": 671
+    },
+    {
+      "km": 4.6,
+      "elev": 568
+    },
+    {
+      "km": 4.7,
+      "elev": 553
+    }
+  ]
+}

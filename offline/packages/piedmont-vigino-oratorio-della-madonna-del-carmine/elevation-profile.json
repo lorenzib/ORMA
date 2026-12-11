@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vigino-oratorio-della-madonna-del-carmine",
+  "distanceKm": 3.8,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 605
+    },
+    {
+      "km": 0.3,
+      "elev": 599
+    },
+    {
+      "km": 0.6,
+      "elev": 606
+    },
+    {
+      "km": 0.9,
+      "elev": 627
+    },
+    {
+      "km": 1.2,
+      "elev": 695
+    },
+    {
+      "km": 1.5,
+      "elev": 788
+    },
+    {
+      "km": 1.8,
+      "elev": 796
+    },
+    {
+      "km": 1.9,
+      "elev": 825
+    },
+    {
+      "km": 2,
+      "elev": 807
+    },
+    {
+      "km": 2.3,
+      "elev": 794
+    },
+    {
+      "km": 2.6,
+      "elev": 704
+    },
+    {
+      "km": 2.9,
+      "elev": 624
+    },
+    {
+      "km": 3.2,
+      "elev": 598
+    },
+    {
+      "km": 3.3,
+      "elev": 564
+    },
+    {
+      "km": 3.5,
+      "elev": 609
+    },
+    {
+      "km": 3.8,
+      "elev": 590
+    }
+  ]
+}

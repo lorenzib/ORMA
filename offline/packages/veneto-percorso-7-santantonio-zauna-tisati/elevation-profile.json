@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-percorso-7-santantonio-zauna-tisati",
+  "distanceKm": 6.7,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 579
+    },
+    {
+      "km": 0.5,
+      "elev": 585
+    },
+    {
+      "km": 1,
+      "elev": 679
+    },
+    {
+      "km": 1.5,
+      "elev": 757
+    },
+    {
+      "km": 1.8,
+      "elev": 802
+    },
+    {
+      "km": 2,
+      "elev": 758
+    },
+    {
+      "km": 2.5,
+      "elev": 747
+    },
+    {
+      "km": 3.1,
+      "elev": 703
+    },
+    {
+      "km": 3.5,
+      "elev": 630
+    },
+    {
+      "km": 4,
+      "elev": 594
+    },
+    {
+      "km": 4.5,
+      "elev": 650
+    },
+    {
+      "km": 5,
+      "elev": 623
+    },
+    {
+      "km": 5.5,
+      "elev": 559
+    },
+    {
+      "km": 5.9,
+      "elev": 539
+    },
+    {
+      "km": 6,
+      "elev": 553
+    },
+    {
+      "km": 6.6,
+      "elev": 578
+    },
+    {
+      "km": 6.7,
+      "elev": 575
+    }
+  ]
+}

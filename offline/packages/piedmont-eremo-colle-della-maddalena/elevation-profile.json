@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-eremo-colle-della-maddalena",
+  "distanceKm": 6.6,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 592
+    },
+    {
+      "km": 0.5,
+      "elev": 589
+    },
+    {
+      "km": 1,
+      "elev": 587
+    },
+    {
+      "km": 1.5,
+      "elev": 626
+    },
+    {
+      "km": 2,
+      "elev": 660
+    },
+    {
+      "km": 2.5,
+      "elev": 651
+    },
+    {
+      "km": 3,
+      "elev": 645
+    },
+    {
+      "km": 3.3,
+      "elev": 690
+    },
+    {
+      "km": 3.4,
+      "elev": 672
+    },
+    {
+      "km": 3.9,
+      "elev": 639
+    },
+    {
+      "km": 4.4,
+      "elev": 673
+    },
+    {
+      "km": 4.9,
+      "elev": 646
+    },
+    {
+      "km": 5.4,
+      "elev": 605
+    },
+    {
+      "km": 5.9,
+      "elev": 596
+    },
+    {
+      "km": 6.1,
+      "elev": 585
+    },
+    {
+      "km": 6.5,
+      "elev": 590
+    },
+    {
+      "km": 6.6,
+      "elev": 592
+    }
+  ]
+}

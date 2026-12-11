@@ -1,0 +1,20 @@
+// ledro-sat-o403-bocca-di-trat in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 403 from Lenzumo in the Garda Trentino, up through the woods, past Val da Vai and Malga Trat, to Bocca di Trat, and back the same way": "il sentiero SAT 403 da Lenzumo nel Garda Trentino, su nel bosco, oltre la Val da Vai e oltre la Malga Trat, fino alla Bocca di Trat, e ritorno per la stessa via",
+  "SAT path 403 from Lenzumo through the woods, past Val da Vai and Malga Trat, to Bocca di Trat at about 1,573 m: 8.8 km there and back with 785 m of climb, about 5 h 15.": "Il sentiero SAT 403 da Lenzumo nel bosco, oltre la Val da Vai e oltre la Malga Trat, fino alla Bocca di Trat a circa 1.573 m: 8,8 km andata e ritorno con 785 m di dislivello, circa 5 h 15.",
+  "Start at Lenzumo: 4.4 km and about 785 m of climbing to Bocca di Trat, then the same way back, about 5 h 15 in all, measured by ORMA.": "Parti da Lenzumo: 4,4 km e circa 785 m di salita fino alla Bocca di Trat, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurate da ORMA.",
+  "Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains": "Ledro chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico, e i cani non possono bere direttamente dalla cannella delle fontane pubbliche",
+  "About 3.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 3,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 2.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Cows may graze around Malga Trat in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Trat: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Lenzumo": "Il parcheggio di Lenzumo",
+  "Route map of Bocca di Trat from Lenzumo: its line and its climb, drawn by ORMA": "Mappa del percorso Bocca di Trat da Lenzumo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Lenzumo (about 788 m), where SAT path 403 begins.": "Parti dal parcheggio di Lenzumo (circa 788 m), dove inizia il sentiero SAT 403.",
+  "Follow the red and white signs for SAT path 403 towards Bocca di Trat. On the way the path passes Val da Vai after about 1.9 km and Malga Trat after about 3.9 km. It reaches Bocca di Trat (about 1,573 m) after 4.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 403 in direzione della Bocca di Trat. Lungo il percorso il sentiero passa per la Val da Vai dopo circa 1,9 km e per la Malga Trat dopo circa 3,9 km. Arriva alla Bocca di Trat (circa 1.573 m) dopo 4,4 km. Torna per la stessa via.",
+  "SAT 403 signs from Lenzumo; past Val da Vai; past Malga Trat; on to Bocca di Trat; back the same way.": "Segnavia SAT 403 da Lenzumo; oltre la Val da Vai; oltre la Malga Trat; fino alla Bocca di Trat; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

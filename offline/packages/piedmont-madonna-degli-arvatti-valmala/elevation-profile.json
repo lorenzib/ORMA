@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-madonna-degli-arvatti-valmala",
+  "distanceKm": 3.8,
+  "ascentM": 132,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1083
+    },
+    {
+      "km": 0.3,
+      "elev": 1126
+    },
+    {
+      "km": 0.6,
+      "elev": 1157
+    },
+    {
+      "km": 0.9,
+      "elev": 1182
+    },
+    {
+      "km": 1,
+      "elev": 1192
+    },
+    {
+      "km": 1.2,
+      "elev": 1174
+    },
+    {
+      "km": 1.4,
+      "elev": 1181
+    },
+    {
+      "km": 1.7,
+      "elev": 1164
+    },
+    {
+      "km": 2,
+      "elev": 1152
+    },
+    {
+      "km": 2.3,
+      "elev": 1182
+    },
+    {
+      "km": 2.6,
+      "elev": 1175
+    },
+    {
+      "km": 2.8,
+      "elev": 1183
+    },
+    {
+      "km": 3.1,
+      "elev": 1167
+    },
+    {
+      "km": 3.4,
+      "elev": 1132
+    },
+    {
+      "km": 3.7,
+      "elev": 1090
+    },
+    {
+      "km": 3.8,
+      "elev": 1083
+    }
+  ]
+}

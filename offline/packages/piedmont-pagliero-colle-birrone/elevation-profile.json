@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pagliero-colle-birrone",
+  "distanceKm": 10.8,
+  "ascentM": 763,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1018
+    },
+    {
+      "km": 0.8,
+      "elev": 1141
+    },
+    {
+      "km": 1.7,
+      "elev": 1255
+    },
+    {
+      "km": 2.5,
+      "elev": 1417
+    },
+    {
+      "km": 3.3,
+      "elev": 1544
+    },
+    {
+      "km": 4.1,
+      "elev": 1693
+    },
+    {
+      "km": 4.5,
+      "elev": 1728
+    },
+    {
+      "km": 4.9,
+      "elev": 1724
+    },
+    {
+      "km": 5.6,
+      "elev": 1709
+    },
+    {
+      "km": 6.4,
+      "elev": 1721
+    },
+    {
+      "km": 7.2,
+      "elev": 1597
+    },
+    {
+      "km": 8.1,
+      "elev": 1444
+    },
+    {
+      "km": 8.9,
+      "elev": 1291
+    },
+    {
+      "km": 9.7,
+      "elev": 1197
+    },
+    {
+      "km": 10.5,
+      "elev": 1052
+    },
+    {
+      "km": 10.8,
+      "elev": 1018
+    }
+  ]
+}

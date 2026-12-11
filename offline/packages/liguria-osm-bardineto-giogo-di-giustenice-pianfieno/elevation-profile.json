@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-giogo-di-giustenice-pianfieno",
+  "distanceKm": 8.9,
+  "ascentM": 427,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 716
+    },
+    {
+      "km": 0.7,
+      "elev": 750
+    },
+    {
+      "km": 1.4,
+      "elev": 805
+    },
+    {
+      "km": 2.1,
+      "elev": 900
+    },
+    {
+      "km": 2.7,
+      "elev": 999
+    },
+    {
+      "km": 3.4,
+      "elev": 1034
+    },
+    {
+      "km": 4.1,
+      "elev": 1105
+    },
+    {
+      "km": 4.5,
+      "elev": 1142
+    },
+    {
+      "km": 4.6,
+      "elev": 1110
+    },
+    {
+      "km": 5.3,
+      "elev": 1049
+    },
+    {
+      "km": 6,
+      "elev": 1024
+    },
+    {
+      "km": 6.7,
+      "elev": 919
+    },
+    {
+      "km": 7.4,
+      "elev": 827
+    },
+    {
+      "km": 8,
+      "elev": 769
+    },
+    {
+      "km": 8.7,
+      "elev": 732
+    },
+    {
+      "km": 8.9,
+      "elev": 716
+    }
+  ]
+}

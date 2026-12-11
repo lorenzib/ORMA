@@ -1,0 +1,15 @@
+// saastal-suone-unnerwasser in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a there-and-back walk along the restored Unnerwasser irrigation channel on the slope above Saas-Fee, from the Wildi past the Zuckmayer house to the Stafelwald and the village square": "un’andata e ritorno lungo il canale irriguo restaurato Unnerwasser sul pendio sopra Saas-Fee, dalla Wildi oltre la casa di Zuckmayer fino allo Stafelwald e alla piazza del paese",
+  "An easy walk along a restored irrigation channel on the slope above Saas-Fee, with the glaciers in view, and back. 5.4 km, about 1 h 50.": "Un facile giro lungo un canale irriguo restaurato sul pendio sopra Saas-Fee, con vista sui ghiacciai, e ritorno. 5,4 km, circa 1 h 50.",
+  "Start at the Wildi in Saas-Fee: about 5.4 km there and back with 190 m of climb, about 1 h 50.": "Parti dalla Wildi a Saas-Fee: circa 5,4 km andata e ritorno con 190 m di dislivello, circa 1 h 50.",
+  "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there": "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto",
+  "Channel path, forest path and car-free village lanes": "Sentiero lungo il canale, sentiero nel bosco e stradine pedonali",
+  "The Wildi on the north edge of Saas-Fee": "La Wildi al margine nord di Saas-Fee",
+  "Route map of Along the Unnerwasser water channel above Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Lungo la suone Unnerwasser sopra Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open: the channel runs along sunny meadows, with shade in the Stafelwald.": "Per lo più aperto: il canale corre lungo prati soleggiati, con ombra nello Stafelwald.",
+  "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal (Postbus 511 from Visp; car park at the village entrance).": "Parti dalla Wildi al margine nord di Saas-Fee, a pochi minuti a piedi dal terminal degli autobus (Postbus 511 da Visp; autosilo all’ingresso del paese).",
+  "From the Wildi follow the Unnerwasser, an old irrigation channel brought back to life, along the slope above Saas-Fee, past the Zuckmayer house and along the Hohneggweg to the Stafelwald, then down to the village square. Walk back the same way.": "Dalla Wildi segui la Unnerwasser, un antico canale irriguo riportato in vita, lungo il pendio sopra Saas-Fee, oltre la casa di Zuckmayer e lungo l’Hohneggweg fino allo Stafelwald, poi giù fino alla piazza del paese. Torna per la stessa via.",
+  "Wildi; along the Unnerwasser channel past the Zuckmayer house; Hohneggweg to the Stafelwald; down to the village square and back.": "Wildi; lungo il canale Unnerwasser oltre la casa di Zuckmayer; Hohneggweg fino allo Stafelwald; giù fino alla piazza e ritorno.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

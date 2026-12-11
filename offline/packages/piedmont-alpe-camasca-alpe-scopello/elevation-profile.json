@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-camasca-alpe-scopello",
+  "distanceKm": 9.3,
+  "ascentM": 430,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1218
+    },
+    {
+      "km": 0.7,
+      "elev": 1163
+    },
+    {
+      "km": 1.4,
+      "elev": 1175
+    },
+    {
+      "km": 2.1,
+      "elev": 1094
+    },
+    {
+      "km": 2.8,
+      "elev": 1009
+    },
+    {
+      "km": 3.5,
+      "elev": 937
+    },
+    {
+      "km": 4.2,
+      "elev": 840
+    },
+    {
+      "km": 4.6,
+      "elev": 827
+    },
+    {
+      "km": 4.9,
+      "elev": 838
+    },
+    {
+      "km": 5.6,
+      "elev": 921
+    },
+    {
+      "km": 6.3,
+      "elev": 994
+    },
+    {
+      "km": 7,
+      "elev": 1082
+    },
+    {
+      "km": 7.7,
+      "elev": 1150
+    },
+    {
+      "km": 8.4,
+      "elev": 1156
+    },
+    {
+      "km": 9.1,
+      "elev": 1192
+    },
+    {
+      "km": 9.3,
+      "elev": 1218
+    }
+  ]
+}

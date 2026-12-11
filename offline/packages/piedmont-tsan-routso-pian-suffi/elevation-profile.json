@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tsan-routso-pian-suffi",
+  "distanceKm": 4.9,
+  "ascentM": 271,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1527
+    },
+    {
+      "km": 0.4,
+      "elev": 1542
+    },
+    {
+      "km": 0.8,
+      "elev": 1549
+    },
+    {
+      "km": 1.1,
+      "elev": 1524
+    },
+    {
+      "km": 1.5,
+      "elev": 1558
+    },
+    {
+      "km": 1.6,
+      "elev": 1579
+    },
+    {
+      "km": 1.9,
+      "elev": 1563
+    },
+    {
+      "km": 2.3,
+      "elev": 1517
+    },
+    {
+      "km": 2.4,
+      "elev": 1472
+    },
+    {
+      "km": 2.6,
+      "elev": 1494
+    },
+    {
+      "km": 2.9,
+      "elev": 1539
+    },
+    {
+      "km": 3.3,
+      "elev": 1564
+    },
+    {
+      "km": 3.7,
+      "elev": 1513
+    },
+    {
+      "km": 4,
+      "elev": 1551
+    },
+    {
+      "km": 4.4,
+      "elev": 1545
+    },
+    {
+      "km": 4.8,
+      "elev": 1539
+    },
+    {
+      "km": 4.9,
+      "elev": 1527
+    }
+  ]
+}
