@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-laghetto-passo-del-pertus",
+  "distanceKm": 7,
+  "ascentM": 173,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1299
+    },
+    {
+      "km": 0.6,
+      "elev": 1276
+    },
+    {
+      "km": 1.1,
+      "elev": 1227
+    },
+    {
+      "km": 1.6,
+      "elev": 1194
+    },
+    {
+      "km": 2.1,
+      "elev": 1181
+    },
+    {
+      "km": 2.7,
+      "elev": 1167
+    },
+    {
+      "km": 3.2,
+      "elev": 1160
+    },
+    {
+      "km": 3.6,
+      "elev": 1175
+    },
+    {
+      "km": 4,
+      "elev": 1157
+    },
+    {
+      "km": 4.2,
+      "elev": 1174
+    },
+    {
+      "km": 4.7,
+      "elev": 1169
+    },
+    {
+      "km": 5.3,
+      "elev": 1191
+    },
+    {
+      "km": 5.8,
+      "elev": 1214
+    },
+    {
+      "km": 6.3,
+      "elev": 1255
+    },
+    {
+      "km": 6.9,
+      "elev": 1301
+    },
+    {
+      "km": 7,
+      "elev": 1299
+    }
+  ]
+}

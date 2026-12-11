@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-giuseppe-sentier8",
+  "distanceKm": 3.9,
+  "ascentM": 449,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 548
+    },
+    {
+      "km": 0.1,
+      "elev": 542
+    },
+    {
+      "km": 0.3,
+      "elev": 583
+    },
+    {
+      "km": 0.6,
+      "elev": 592
+    },
+    {
+      "km": 0.9,
+      "elev": 658
+    },
+    {
+      "km": 1.2,
+      "elev": 719
+    },
+    {
+      "km": 1.5,
+      "elev": 791
+    },
+    {
+      "km": 1.8,
+      "elev": 855
+    },
+    {
+      "km": 2.1,
+      "elev": 929
+    },
+    {
+      "km": 2.4,
+      "elev": 971
+    },
+    {
+      "km": 2.6,
+      "elev": 887
+    },
+    {
+      "km": 2.9,
+      "elev": 783
+    },
+    {
+      "km": 3.2,
+      "elev": 710
+    },
+    {
+      "km": 3.5,
+      "elev": 632
+    },
+    {
+      "km": 3.8,
+      "elev": 551
+    },
+    {
+      "km": 3.9,
+      "elev": 546
+    }
+  ]
+}

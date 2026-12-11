@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valdieri-madonna-del-colletto",
+  "distanceKm": 4.2,
+  "ascentM": 485,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 825
+    },
+    {
+      "km": 0.3,
+      "elev": 891
+    },
+    {
+      "km": 0.7,
+      "elev": 939
+    },
+    {
+      "km": 1,
+      "elev": 993
+    },
+    {
+      "km": 1.3,
+      "elev": 1097
+    },
+    {
+      "km": 1.6,
+      "elev": 1248
+    },
+    {
+      "km": 2,
+      "elev": 1304
+    },
+    {
+      "km": 2.3,
+      "elev": 1304
+    },
+    {
+      "km": 2.5,
+      "elev": 1269
+    },
+    {
+      "km": 2.9,
+      "elev": 1129
+    },
+    {
+      "km": 3.2,
+      "elev": 1013
+    },
+    {
+      "km": 3.5,
+      "elev": 952
+    },
+    {
+      "km": 3.8,
+      "elev": 910
+    },
+    {
+      "km": 4.1,
+      "elev": 840
+    },
+    {
+      "km": 4.2,
+      "elev": 825
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-zona-industriale-di-proseprio-canzo",
+  "distanceKm": 6.8,
+  "ascentM": 443,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 397
+    },
+    {
+      "km": 0.5,
+      "elev": 533
+    },
+    {
+      "km": 1.1,
+      "elev": 583
+    },
+    {
+      "km": 1.5,
+      "elev": 657
+    },
+    {
+      "km": 1.6,
+      "elev": 635
+    },
+    {
+      "km": 2.1,
+      "elev": 591
+    },
+    {
+      "km": 2.6,
+      "elev": 536
+    },
+    {
+      "km": 3.1,
+      "elev": 498
+    },
+    {
+      "km": 3.6,
+      "elev": 491
+    },
+    {
+      "km": 4.2,
+      "elev": 528
+    },
+    {
+      "km": 4.7,
+      "elev": 573
+    },
+    {
+      "km": 5.2,
+      "elev": 640
+    },
+    {
+      "km": 5.7,
+      "elev": 592
+    },
+    {
+      "km": 6.2,
+      "elev": 525
+    },
+    {
+      "km": 6.8,
+      "elev": 408
+    }
+  ]
+}

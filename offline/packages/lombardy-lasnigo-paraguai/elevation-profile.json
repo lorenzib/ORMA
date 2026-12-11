@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-lasnigo-paraguai",
+  "distanceKm": 9.4,
+  "ascentM": 226,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 547
+    },
+    {
+      "km": 0.7,
+      "elev": 575
+    },
+    {
+      "km": 1.4,
+      "elev": 613
+    },
+    {
+      "km": 2.1,
+      "elev": 618
+    },
+    {
+      "km": 2.9,
+      "elev": 614
+    },
+    {
+      "km": 3.6,
+      "elev": 638
+    },
+    {
+      "km": 4.3,
+      "elev": 720
+    },
+    {
+      "km": 4.7,
+      "elev": 755
+    },
+    {
+      "km": 4.9,
+      "elev": 741
+    },
+    {
+      "km": 5.7,
+      "elev": 648
+    },
+    {
+      "km": 6.3,
+      "elev": 617
+    },
+    {
+      "km": 7,
+      "elev": 622
+    },
+    {
+      "km": 7.7,
+      "elev": 609
+    },
+    {
+      "km": 8.5,
+      "elev": 578
+    },
+    {
+      "km": 9.2,
+      "elev": 568
+    },
+    {
+      "km": 9.4,
+      "elev": 547
+    }
+  ]
+}

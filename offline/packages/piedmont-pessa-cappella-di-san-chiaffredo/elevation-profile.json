@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pessa-cappella-di-san-chiaffredo",
+  "distanceKm": 2.6,
+  "ascentM": 265,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 893
+    },
+    {
+      "km": 0.2,
+      "elev": 946
+    },
+    {
+      "km": 0.4,
+      "elev": 992
+    },
+    {
+      "km": 0.6,
+      "elev": 1013
+    },
+    {
+      "km": 0.8,
+      "elev": 1084
+    },
+    {
+      "km": 1,
+      "elev": 1108
+    },
+    {
+      "km": 1.2,
+      "elev": 1120
+    },
+    {
+      "km": 1.3,
+      "elev": 1135
+    },
+    {
+      "km": 1.4,
+      "elev": 1119
+    },
+    {
+      "km": 1.6,
+      "elev": 1125
+    },
+    {
+      "km": 1.8,
+      "elev": 1085
+    },
+    {
+      "km": 2,
+      "elev": 1029
+    },
+    {
+      "km": 2.1,
+      "elev": 1000
+    },
+    {
+      "km": 2.4,
+      "elev": 946
+    },
+    {
+      "km": 2.6,
+      "elev": 891
+    }
+  ]
+}

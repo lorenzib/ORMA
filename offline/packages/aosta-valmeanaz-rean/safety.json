@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-valmeanaz-rean",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 360,
+    "highestPointM": 933,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 45.733292,
+    "lng": 7.458242,
+    "label": "Valmeanaz, Saint-Marcel, where waymarked path 12 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rean from Valmeanaz": "Da Valmeanaz a Rean",
+    "Valmeanaz, Saint-Marcel, where waymarked path 12 starts": "Valmeanaz, Saint-Marcel, dove parte il sentiero 12",
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

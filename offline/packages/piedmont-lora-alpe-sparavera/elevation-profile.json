@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lora-alpe-sparavera",
+  "distanceKm": 9.1,
+  "ascentM": 470,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 582
+    },
+    {
+      "km": 0.4,
+      "elev": 578
+    },
+    {
+      "km": 0.7,
+      "elev": 630
+    },
+    {
+      "km": 1.4,
+      "elev": 705
+    },
+    {
+      "km": 2.1,
+      "elev": 797
+    },
+    {
+      "km": 2.8,
+      "elev": 894
+    },
+    {
+      "km": 3.5,
+      "elev": 983
+    },
+    {
+      "km": 4.1,
+      "elev": 1037
+    },
+    {
+      "km": 4.5,
+      "elev": 1055
+    },
+    {
+      "km": 4.7,
+      "elev": 1038
+    },
+    {
+      "km": 5.4,
+      "elev": 1003
+    },
+    {
+      "km": 6.1,
+      "elev": 939
+    },
+    {
+      "km": 6.8,
+      "elev": 837
+    },
+    {
+      "km": 7.5,
+      "elev": 738
+    },
+    {
+      "km": 8.2,
+      "elev": 661
+    },
+    {
+      "km": 8.9,
+      "elev": 582
+    },
+    {
+      "km": 9.1,
+      "elev": 582
+    }
+  ]
+}

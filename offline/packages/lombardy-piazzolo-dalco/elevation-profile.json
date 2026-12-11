@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazzolo-dalco",
+  "distanceKm": 6.6,
+  "ascentM": 723,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 277
+    },
+    {
+      "km": 0.5,
+      "elev": 389
+    },
+    {
+      "km": 1,
+      "elev": 477
+    },
+    {
+      "km": 1.5,
+      "elev": 581
+    },
+    {
+      "km": 2,
+      "elev": 688
+    },
+    {
+      "km": 2.5,
+      "elev": 798
+    },
+    {
+      "km": 3,
+      "elev": 927
+    },
+    {
+      "km": 3.3,
+      "elev": 1005
+    },
+    {
+      "km": 3.4,
+      "elev": 975
+    },
+    {
+      "km": 4,
+      "elev": 838
+    },
+    {
+      "km": 4.5,
+      "elev": 713
+    },
+    {
+      "km": 5,
+      "elev": 627
+    },
+    {
+      "km": 5.5,
+      "elev": 510
+    },
+    {
+      "km": 6,
+      "elev": 427
+    },
+    {
+      "km": 6.5,
+      "elev": 302
+    },
+    {
+      "km": 6.6,
+      "elev": 277
+    }
+  ]
+}

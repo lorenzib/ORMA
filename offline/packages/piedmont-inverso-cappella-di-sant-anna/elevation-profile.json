@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-inverso-cappella-di-sant-anna",
+  "distanceKm": 9.8,
+  "ascentM": 578,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 759
+    },
+    {
+      "km": 0.8,
+      "elev": 874
+    },
+    {
+      "km": 1.5,
+      "elev": 961
+    },
+    {
+      "km": 2.3,
+      "elev": 1082
+    },
+    {
+      "km": 3,
+      "elev": 1166
+    },
+    {
+      "km": 3.7,
+      "elev": 1162
+    },
+    {
+      "km": 4.5,
+      "elev": 1206
+    },
+    {
+      "km": 5.1,
+      "elev": 1197
+    },
+    {
+      "km": 5.8,
+      "elev": 1188
+    },
+    {
+      "km": 6.6,
+      "elev": 1180
+    },
+    {
+      "km": 7.3,
+      "elev": 1085
+    },
+    {
+      "km": 8.1,
+      "elev": 992
+    },
+    {
+      "km": 8.9,
+      "elev": 904
+    },
+    {
+      "km": 9.6,
+      "elev": 790
+    },
+    {
+      "km": 9.8,
+      "elev": 759
+    }
+  ]
+}
