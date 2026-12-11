@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Livestock": "Bestiame",
   "Little shade": "Poca ombra",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "The whole way round.": "Per tutto il giro.",
   "In season by the Lavaredo pasture: keep close and pass calmly.": "In stagione vicino al pascolo di Lavaredo: tienilo vicino e passa con calma.",
   "Very little shade you can count on: carry plenty of water.": "Pochissima ombra su cui contare: porta molta acqua.",

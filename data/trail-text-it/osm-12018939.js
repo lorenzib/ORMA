@@ -15,7 +15,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Farmland": "Terreni coltivati",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "1.5 m at most everywhere, muzzle carried: Karneid’s rule.": "Al massimo 1,5 m ovunque, museruola al seguito: regola di Cornedo.",
   "No dogs on farmed meadows and fields.": "Niente cani su prati e campi coltivati.",
   "About 4 km on public roads, including a bit of the Rosengartenstraße.": "Circa 4 km su strade pubbliche, compreso un tratto di Rosengartenstraße.",

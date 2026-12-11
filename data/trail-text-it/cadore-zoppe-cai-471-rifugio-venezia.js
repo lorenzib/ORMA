@@ -22,7 +22,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Usually open June to September: check before you go.": "Di solito aperto da giugno a settembre: verifica prima di partire.",
   "Cows grazing": "Mucche al pascolo",
   "Mountain bikes": "Mountain bike",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Shady": "Ombreggiato",
   "Near the path and huts in summer: short lead, away from calves.": "Vicino al sentiero e alle baite in estate: guinzaglio corto, lontano dai vitelli.",
   "Bikes use the path too: keep close and step aside.": "Anche le bici usano il sentiero: tienilo vicino e fatti da parte.",

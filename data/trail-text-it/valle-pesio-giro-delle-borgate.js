@@ -18,7 +18,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The wooded ridge up to Tetti Baudinet: go slowly with older dogs.": "Il crinale boscoso fino a Tetti Baudinet: vai piano con i cani anziani.",
   "Keep close": "Tienilo vicino",
   "Many junctions": "Molti bivi",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Shady": "Ombreggiato",
   "Lead on through the hamlets and on the last 1.5 km of lane, used by bikers.": "Guinzaglio nelle borgate e sull’ultimo 1,5 km di stradina, usata dalle bici.",
   "Watch the waymarks closely between the hamlets.": "Segui con attenzione i segnavia tra le borgate.",

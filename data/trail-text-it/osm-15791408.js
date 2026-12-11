@@ -11,7 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Green areas": "Aree verdi",
   "Bellavista balcony": "Balcone del Bellavista",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Some shade": "Un po’ d’ombra",
   "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
   "No dogs in public parks and green areas where signs say so.": "Niente cani nei parchi e nelle aree verdi pubbliche dove i cartelli lo indicano.",

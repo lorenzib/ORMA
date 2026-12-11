@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fairly steep T2 above Maso Erdemolo: proper shoes, and take it slowly.": "T2 abbastanza ripido sopra Maso Erdemolo: scarpe adatte, e vai piano.",
   "Open in summer; check before you go.": "Aperto d’estate; verifica prima di partire.",
   "Summer pasture": "Pascolo estivo",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Some shade": "Un po’ d’ombra",
   "At Maso Erdemolo and the lake: lead on if animals graze, and give them room.": "A Maso Erdemolo e al lago: guinzaglio se ci sono animali al pascolo, e lascia loro spazio.",
   "By the car park at the start.": "Accanto al parcheggio alla partenza.",

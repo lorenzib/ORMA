@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Canyon balcony": "Balcone sul canyon",
   "Cattle": "Bovini",
   "Open top": "Parte alta scoperta",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "1.5 m at most, muzzle carried; Natura 2000 site: stay on the path.": "Al massimo 1,5 m, museruola al seguito; sito Natura 2000: resta sul sentiero.",
   "Above the Caricc farm, over the Viola canyon: short lead.": "Sopra la cascina Caricc, sul canyon della Viola: guinzaglio corto.",
   "Grazing the Val Viola in summer: keep your distance.": "Al pascolo in Val Viola d’estate: tieni le distanze.",

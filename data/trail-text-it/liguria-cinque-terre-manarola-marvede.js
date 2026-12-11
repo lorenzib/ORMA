@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Keep close": "Tienilo vicino",
   "Little shade": "Poca ombra",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "The Cinque Terre park asks for dogs always on a lead.": "Il Parco delle Cinque Terre chiede i cani sempre al guinzaglio.",
   "A few metres on the SP51 at Piè di Fiesse, and a crossing at Volastra.": "Pochi metri sulla SP51 a Piè di Fiesse e un attraversamento a Volastra.",
   "Open terraces below Volastra: start early in summer, carry plenty of water.": "Terrazze aperte sotto Volastra: d’estate parti presto e porta molta acqua.",

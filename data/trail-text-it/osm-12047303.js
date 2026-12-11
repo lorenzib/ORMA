@@ -24,7 +24,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Farmland": "Terreni coltivati",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Little shade": "Poca ombra",
   "1.5 m at most, muzzle carried: Niederdorf’s rule.": "Al massimo 1,5 m, museruola al seguito: regola di Villabassa.",
   "Off farmed land from 1 April to 31 October, and out of the spa park.": "Fuori dai terreni coltivati dal 1° aprile al 31 ottobre, e dal parco termale.",

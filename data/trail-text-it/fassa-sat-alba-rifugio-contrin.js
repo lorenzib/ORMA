@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Service vehicles": "Mezzi di servizio",
   "Cows grazing": "Mucche al pascolo",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Some shade": "Un po’ d’ombra",
   "At the car park, when vehicles pass, near the cows and at the hut.": "Al parcheggio, quando passano veicoli, vicino alle mucche e al rifugio.",
   "On the forest track: keep close when one passes.": "Sulla strada forestale: tienilo vicino quando ne passa uno.",

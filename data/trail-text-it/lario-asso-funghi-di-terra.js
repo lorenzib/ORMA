@@ -28,7 +28,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Fragile pyramids": "Piramidi fragili",
   "Lanes and roads": "Stradine e strade",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
   "Keep your dog off the earth pyramids and on the path.": "Tieni il cane lontano dai funghi di terra e sul sentiero.",
   "About a quarter on lanes and paved forest roads with some cars.": "Circa un quarto su stradine e strade forestali asfaltate con qualche auto.",

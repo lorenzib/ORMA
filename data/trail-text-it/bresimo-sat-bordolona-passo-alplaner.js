@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At the start.": "Alla partenza.",
   "Cows grazing": "Mucche al pascolo",
   "No shade": "Niente ombra",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Around both Malga Bordolona huts in summer: short lead, and walk calmly round the herd.": "D’estate attorno alle due malghe Bordolona: guinzaglio corto, e aggira la mandria con calma.",
   "Open all the way: start early on warm days and carry water.": "Scoperto per tutto il percorso: nelle giornate calde parti presto e porta acqua.",
   "At Malga Bordolona di Sopra: fill up there.": "A Malga Bordolona di Sopra: fai rifornimento lì.",

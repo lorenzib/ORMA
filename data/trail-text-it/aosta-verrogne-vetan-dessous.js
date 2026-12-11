@@ -12,7 +12,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Verrogne (Saint-Pierre), at about 1,584 m; there is a car park. The red and white signs for waymarked path 12D start here.": "Parti da Verrogne (Saint-Pierre), a circa 1.584 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12D.",
   "Follow the signs for waymarked path 12D past Chiesetta di Verrogne to Vetan Dessous. Come back the same way.": "Segui i segnavia del sentiero 12D passando per Chiesetta di Verrogne fino a Vetan Dessous. Torna per la stessa via.",
   "Waymarked path 12D signs at Verrogne; Chiesetta di Verrogne; Vetan Dessous; back the same way.": "Segnavia del sentiero 12D a Verrogne; Chiesetta di Verrogne; Vetan Dessous; ritorno per la stessa via.",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Drinking water": "Acqua potabile",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

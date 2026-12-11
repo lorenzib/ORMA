@@ -21,7 +21,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Shared track": "Sterrata condivisa",
   "Sheep with patous": "Pecore con i patou",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "The whole walk, as the tourist office asks; quiet near chamois and marmots.": "Per tutta la passeggiata, come chiede l’ufficio turistico; tranquillo vicino a camosci e marmotte.",
   "Cars and mountain bikes in the hamlet: keep close.": "Auto e mountain bike nella frazione: tienilo vicino.",
   "Summer pastures: short lead, walk round the flock calmly.": "Pascoli estivi: guinzaglio corto, aggira il gregge con calma.",

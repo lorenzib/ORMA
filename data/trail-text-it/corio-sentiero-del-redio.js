@@ -22,7 +22,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Stony past the old huts; about 130 m of steps near the end.": "Sassoso accanto alle vecchie baite; circa 130 m di gradini verso la fine.",
   "On a lead": "Al guinzaglio",
   "Hamlet lanes": "Stradine delle contrade",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Some shade": "Un po’ d’ombra",
   "1.5 m at most in public places, with a muzzle carried: national rule.": "Al massimo 1,5 m nei luoghi pubblici, con la museruola al seguito: regola nazionale.",
   "Short stretches at Piano Audi: short lead.": "Brevi tratti a Piano Audi: guinzaglio corto.",

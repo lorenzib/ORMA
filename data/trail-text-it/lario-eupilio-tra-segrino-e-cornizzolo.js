@@ -16,7 +16,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Farm animals": "Animali della fattoria",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "Some shade": "Un po’ d’ombra",
   "1.5 m at most, with a muzzle carried, on the whole walk.": "Al massimo 1,5 m, con la museruola al seguito, per tutta la passeggiata.",
   "Behind the fence at the Alpe di Carella: keep your dog close.": "Dietro il recinto all’Alpe di Carella: tieni il cane vicino.",

@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Keep close": "Tienilo vicino",
   "Farm animals": "Animali della fattoria",
   "Hot and open": "Caldo e scoperto",
-  "Fountain": "Fountain",
+  "Fountain": "Fontana",
   "1.5 m at most in Stufels and Elvas, with a muzzle carried.": "Al massimo 1,5 m a Stufles e a Elvas, con la museruola al seguito.",
   "Keep to the track: no dogs in vineyards, orchards or fields.": "Resta sulla strada: niente cani in vigneti, frutteti o campi.",
   "Quiet lanes with no pavement, and road crossings in Elvas and below.": "Stradine tranquille senza marciapiede e attraversamenti stradali a Elvas e più in basso.",
