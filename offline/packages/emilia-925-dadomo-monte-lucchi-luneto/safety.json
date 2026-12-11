@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-925-dadomo-monte-lucchi-luneto",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 418,
+    "highestPointM": 953,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.723281,
+    "lng": 9.773317,
+    "label": "The hamlet of Dadomo in the Piacenza Apennines, where CAI path 925 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "About 200 m is on a minor road near Luneto: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Dadomo up CAI path 925 through the woods over Monte Lucchi to Case Luneto": "Da Dadomo a Case Luneto per il Monte Lucchi, sentiero CAI 925",
+    "The hamlet of Dadomo in the Piacenza Apennines, where CAI path 925 starts": "La frazione di Dadomo nell’Appennino piacentino, dove parte il sentiero CAI 925",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "About 200 m is on a minor road near Luneto: keep your dog close there.": "Circa 200 m sono su una strada secondaria vicino a Luneto: lì tieni il cane vicino."
+  }
+}

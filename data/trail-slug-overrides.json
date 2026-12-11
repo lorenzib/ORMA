@@ -4628,6 +4628,26 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "emilia-907-pelizzone-monte-lama": {
+      "name": "From the Passo del Pelizzone along CAI path 907 over the Groppo di Gora to Monte Lama",
+      "slug": "passo-del-pelizzone-sentiero-907-monte-lama",
+      "gloss": "CAI path 907 in the Apennines between Parma and Piacenza, from the Passo del Pelizzone along the ridge over the Groppo di Gora and Colle Il Castellaccio to the top of Monte Lama, and back the same way"
+    },
+    "emilia-917-monte-moria-fontana-delle-croci": {
+      "name": "From the Rifugio Monte Moria along CAI path 917 past Ca’ il Groppo to the Fontana delle Croci",
+      "slug": "morfasso-monte-moria-sentiero-917-fontana-delle-croci",
+      "gloss": "CAI path 917 in the Piacenza Apennines, from the Rifugio Monte Moria above Morfasso on forest tracks past Ca’ il Groppo to the Fontana delle Croci spring, and back the same way"
+    },
+    "emilia-925-dadomo-monte-lucchi-luneto": {
+      "name": "From Dadomo up CAI path 925 through the woods over Monte Lucchi to Case Luneto",
+      "slug": "dadomo-sentiero-925-monte-lucchi-luneto",
+      "gloss": "CAI path 925 in the Piacenza Apennines, from the hamlet of Dadomo up a woodland path and track over Monte Lucchi to the hamlet of Case Luneto, and back the same way"
+    },
+    "emilia-839b-molinatico-monte-borraccia": {
+      "name": "From the Chalet Molinatico along CAI path 839B on forest tracks to Monte Borraccia",
+      "slug": "borgo-val-di-taro-molinatico-sentiero-839b-monte-borraccia",
+      "gloss": "CAI path 839B in the Parma Apennines, from the Chalet Molinatico above Borgo Val di Taro along almost level forest tracks to Monte Borraccia, and back the same way"
     }
   }
 }

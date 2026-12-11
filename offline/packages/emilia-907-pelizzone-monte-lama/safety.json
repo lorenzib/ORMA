@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-907-pelizzone-monte-lama",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 695,
+    "highestPointM": 1341,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 44.679863,
+    "lng": 9.743938,
+    "label": "The Passo del Pelizzone, on the road between the Ceno and Arda valleys, where CAI path 907 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "A long ridge walk: carry water for your dog and turn back in mist or storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Passo del Pelizzone along CAI path 907 over the Groppo di Gora to Monte Lama": "Dal Passo del Pelizzone al Monte Lama per il Groppo di Gora, sentiero CAI 907",
+    "The Passo del Pelizzone, on the road between the Ceno and Arda valleys, where CAI path 907 starts": "Il Passo del Pelizzone, sulla strada tra la Val Ceno e la Val d’Arda, dove parte il sentiero CAI 907",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "A long ridge walk: carry water for your dog and turn back in mist or storms.": "Una lunga camminata di crinale: porta acqua per il cane e torna indietro con nebbia o temporali."
+  }
+}

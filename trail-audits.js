@@ -110990,6 +110990,278 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'emilia-907-pelizzone-monte-lama': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Ceno, Arda and Taro valleys batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “907 Passo del Pelizzone – Monte Lama”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Natura 2000 site IT4010002 Monte Menegosa, Monte Lama, Groppo di Gora (about 8.8 km of the walk): no dog clause in its site measures (Allegato 3 text checked); no park. Register: REER CAIPRMHPCO9070, grade E, kept by CAI Parma (updated 29 Apr 2024): 6,494 m one way, 504/191 m up and down, 2 h each way. Roads: none; the start is on the pass road. Ground: path 6.4 km. The line is the register’s GPX, drawn from the Passo del Pelizzone; OSM relation 10057607 has the same two ends. EU-DEM: 1,027 m at the pass to 1,328 m on Monte Lama. No overlap with any ORMA walk. Shade 35% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Pelizzone – Monte Lama (upper Ceno and Arda valleys)",
+      distance: 13,
+      elevation: 695,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 907, 6.5 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo del Pelizzone, a pass on the road between the Ceno and Arda valleys in the Apennines between Parma and Piacenza, where CAI path 907 leaves the road.",
+        "sequence": "Path 907 leaves the pass on a path along the ridge, over the Groppo di Gora and past the Colle Il Castellaccio, in and out of the woods, and climbs to the open top of Monte Lama at about 1,330 m. Come back the same way.",
+        "switches": "CAI 907 signs at the Passo del Pelizzone; the ridge path; the Groppo di Gora; the Colle Il Castellaccio; the top of Monte Lama; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 907 (CAIPRMHPCO9070)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPCO9070.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.5 km from The Passo del Pelizzone, on the road between the Ceno and Arda valleys, where CAI path 907 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 12.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Passo del Pelizzone and follow the CAI 907 signs along the ridge over the Groppo di Gora and past the Colle Il Castellaccio to the top of Monte Lama, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 13 km, 695 m of climb (up and down added), about 4 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 907, 907 Passo del Pelizzone – Monte Lama (CAIPRMHPCO9070, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","A long ridge walk: carry water for your dog and turn back in mist or storms"],
+      terrainType: "Ridge path",
+      shadeDescription: "Partly in the woods; open on the ridge and at the top.",
+      terrainDescription: "A long ridge walk from a quiet road pass over wooded knolls and open grassy tops to Monte Lama, with wide views over the Ceno and Arda valleys.",
+      waterDescription: "OSM maps no water on the path. Bring plenty of water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at the Passo del Pelizzone: 6.5 km along the ridge to Monte Lama, then the same way back, about 4 h by the register’s times. A long day: turn back earlier at the Groppo di Gora for a shorter walk.",
+      sourceLinks: [
+        { label: "Path 907: 907 Passo del Pelizzone – Monte Lama (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPCO9070.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 907, 907 Passo del Pelizzone – Monte Lama (CAIPRMHPCO9070, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPCO9070.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.679863, lng: 9.743938, label: "The Passo del Pelizzone, on the road between the Ceno and Arda valleys, where CAI path 907 starts" },
+      desc: "CAI path 907 from the Passo del Pelizzone along the ridge over the Groppo di Gora to Monte Lama: 13 km there and back with 695 m of climb, about 4 h."
+    },
+    'emilia-917-monte-moria-fontana-delle-croci': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Ceno, Arda and Taro valleys batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “917 Rifugio Monte Moria – Fontana delle Croci”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Morfasso. No park; no Natura 2000 site on the line. Register: REER CAIPCNHPCO9170, grade T, kept by CAI Piacenza (updated 29 Apr 2024): 2,781 m one way, 143/163 m up and down, 1 h 15 each way. Roads: none; the start is at the car park of the Rifugio del Parco on the road. Ground: tracks 2.6 km, path 0.2 km. The line is the register’s GPX, drawn from the hut; OSM relation 10066580 has the same two ends. EU-DEM: 957 m at the hut, 924 m at the spring. OSM maps the Fonte delle Croci at 2.4 km. No overlap with any ORMA walk. Shade 66% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monte Moria – Fontana delle Croci (Morfasso, upper Arda valley)",
+      distance: 5.6,
+      elevation: 306,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 917, 2.8 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Rifugio Monte Moria (Rifugio del Parco), on the road above Morfasso in the upper Arda valley, where CAI path 917 starts.",
+        "sequence": "Path 917 leaves the hut on a forest track through the woods of Monte Moria, past the hamlet of Ca’ il Groppo, gently up and down, to the Fontana delle Croci spring and the fork with path 901. Come back the same way.",
+        "switches": "CAI 917 signs at the Rifugio Monte Moria; the forest track; Ca’ il Groppo; the Fontana delle Croci and the 901 fork; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 917 (CAIPCNHPCO9170)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9170.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from The car park by the Rifugio Monte Moria above Morfasso, where CAI path 917 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Rifugio Monte Moria car park and follow the CAI 917 signs along the forest track past Ca’ il Groppo to the Fontana delle Croci, then come back the same way to the hut.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.6 km, 306 m of climb (up and down added), about 2 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 917, 917 Rifugio Monte Moria – Fontana delle Croci (CAIPCNHPCO9170, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","The start is by the road at the hut: keep your dog close at the car park"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "An easy, gently rolling walk on forest tracks through the woods of Monte Moria to an old spring, good for every dog.",
+      waterDescription: "The Rifugio Monte Moria at the start; the Fontana delle Croci spring at the turning point.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at the Rifugio Monte Moria: 2.8 km on forest tracks to the Fontana delle Croci, then the same way back, about 2 h 30 by the register’s times. Water for your dog at the spring.",
+      sourceLinks: [
+        { label: "Path 917: 917 Rifugio Monte Moria – Fontana delle Croci (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9170.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 917, 917 Rifugio Monte Moria – Fontana delle Croci (CAIPCNHPCO9170, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9170.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.755653, lng: 9.724876, label: "The car park by the Rifugio Monte Moria above Morfasso, where CAI path 917 starts" },
+      desc: "CAI path 917 from the Rifugio Monte Moria on forest tracks to the Fontana delle Croci: 5.6 km there and back with 306 m of climb, about 2 h 30."
+    },
+    'emilia-925-dadomo-monte-lucchi-luneto': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Ceno, Arda and Taro valleys batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “925 Dadomo – Monte Lucchi – Luneto”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // No park; no Natura 2000 site on the line. Register: REER CAIPCNHPCO9250, grade E, kept by CAI Piacenza (updated 29 Apr 2024): 3,614 m one way, 309/109 m up and down, 1 h 15 out and 1 h back. Roads: about 200 m of minor road; the turning point at Case Luneto is by the road at the old Colonia San Giorgio. Ground: path 2.45 km, track 0.95 km. The line is the register’s GPX, drawn from Dadomo; OSM relation 10066178 has the same two ends. EU-DEM: 633 m at Dadomo to 842 m at Luneto. No overlap with any ORMA walk. Shade 98% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Dadomo – Monte Lucchi – Luneto (upper Arda valley)",
+      distance: 7.2,
+      elevation: 418,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 925, 3.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Dadomo, a hamlet in the hills of the Piacenza Apennines, where CAI path 925 leaves the hamlet lanes.",
+        "sequence": "Path 925 climbs from Dadomo on a path through the woods over the wooded top of Monte Lucchi, then follows a track and a short stretch of minor road to the hamlet of Case Luneto and the old Colonia San Giorgio. Come back the same way.",
+        "switches": "CAI 925 signs in Dadomo; the woodland path; Monte Lucchi; the track and the minor road; Case Luneto and the Colonia San Giorgio; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 925 (CAIPCNHPCO9250)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9250.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from The hamlet of Dadomo in the Piacenza Apennines, where CAI path 925 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Dadomo and follow the CAI 925 signs up through the woods over Monte Lucchi and on along the track to Case Luneto by the Colonia San Giorgio, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 7.2 km, 418 m of climb (up and down added), about 2 h 15 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 925, 925 Dadomo – Monte Lucchi – Luneto (CAIPCNHPCO9250, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","About 200 m is on a minor road near Luneto: keep your dog close there"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Shaded almost all the way in the woods.",
+      terrainDescription: "A shaded climb from a hill hamlet through thick woods over Monte Lucchi to a hamlet on the ridge, cool even in summer.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Dadomo: 3.6 km and about 300 m up over Monte Lucchi to Case Luneto, then the same way back, about 2 h 15 by the register’s times. Almost all in the shade.",
+      sourceLinks: [
+        { label: "Path 925: 925 Dadomo – Monte Lucchi – Luneto (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9250.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 925, 925 Dadomo – Monte Lucchi – Luneto (CAIPCNHPCO9250, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9250.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.723281, lng: 9.773317, label: "The hamlet of Dadomo in the Piacenza Apennines, where CAI path 925 starts" },
+      desc: "CAI path 925 from Dadomo through the woods over Monte Lucchi to Case Luneto: 7.2 km there and back with 418 m of climb, about 2 h 15."
+    },
+    'emilia-839b-molinatico-monte-borraccia': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Ceno, Arda and Taro valleys batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “839B Chalet Molinatico – Monte Borraccia”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // No park; no Natura 2000 site on the line. Register: REER CAIPRMHPRO839B, grade E, kept by CAI Parma (updated 4 Jun 2024): 2,626 m one way, 111/136 m up and down, 1 h each way. Roads: none; the start is at the car park by the Chalet Molinatico. Ground: tracks 2.6 km. The line is the register’s GPX, reversed to start at the chalet; OSM relation 10071526 has the same two ends. EU-DEM: 1,237 m at the chalet, 1,240 m at Monte Borraccia. OSM maps a drinking-water point by the car park and a small waterfall at about 2 km. No overlap with any ORMA walk. Shade 16% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Molinatico – Monte Borraccia (Borgo Val di Taro)",
+      distance: 5.3,
+      elevation: 247,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 839B, 2.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Chalet Molinatico, on the Monte Molinatico road above Borgo Val di Taro, where CAI path 839B starts.",
+        "sequence": "Path 839B leaves the chalet on forest tracks along the slope of Monte Molinatico, almost level, past the meadows of the Prato del Cucu and a small waterfall, to Monte Borraccia. Come back the same way.",
+        "switches": "CAI 839B signs at the Chalet Molinatico; the forest tracks along the slope; the Prato del Cucu; the small waterfall; Monte Borraccia; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 839B (CAIPRMHPRO839B)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO839B.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The car park by the Chalet Molinatico above Borgo Val di Taro, where CAI path 839B starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Chalet Molinatico car park and follow the CAI 839B signs along the forest tracks past the Prato del Cucu and a small waterfall to Monte Borraccia, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.3 km, 247 m of climb (up and down added), about 2 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 839B, 839B Chalet Molinatico – Monte Borraccia (CAIPRMHPRO839B, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 16,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","The start is by the road at the chalet: keep your dog close at the car park"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly open; some trees along the way.",
+      terrainDescription: "An easy, almost level walk on wide tracks across the high meadows of Monte Molinatico, good for older dogs and puppies.",
+      waterDescription: "A drinking-water point by the car park at the start; a small stream at the waterfall.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at the Chalet Molinatico: 2.6 km on almost level tracks to Monte Borraccia, then the same way back, about 2 h by the register’s times. Water at the start.",
+      sourceLinks: [
+        { label: "Path 839B: 839B Chalet Molinatico – Monte Borraccia (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO839B.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 839B, 839B Chalet Molinatico – Monte Borraccia (CAIPRMHPRO839B, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO839B.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.478657, lng: 9.859496, label: "The car park by the Chalet Molinatico above Borgo Val di Taro, where CAI path 839B starts" },
+      desc: "CAI path 839B from the Chalet Molinatico on almost level forest tracks to Monte Borraccia: 5.3 km there and back with 247 m of climb, about 2 h."
     }
   };
 

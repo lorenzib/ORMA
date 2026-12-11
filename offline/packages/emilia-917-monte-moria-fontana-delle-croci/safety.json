@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-917-monte-moria-fontana-delle-croci",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 306,
+    "highestPointM": 974,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 44.755653,
+    "lng": 9.724876,
+    "label": "The car park by the Rifugio Monte Moria above Morfasso, where CAI path 917 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The start is by the road at the hut: keep your dog close at the car park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Rifugio Monte Moria along CAI path 917 past Ca’ il Groppo to the Fontana delle Croci": "Dal Rifugio Monte Moria alla Fontana delle Croci, sentiero CAI 917",
+    "The car park by the Rifugio Monte Moria above Morfasso, where CAI path 917 starts": "Il parcheggio del Rifugio Monte Moria sopra Morfasso, dove parte il sentiero CAI 917",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "The start is by the road at the hut: keep your dog close at the car park.": "La partenza è sulla strada presso il rifugio: al parcheggio tieni il cane vicino."
+  }
+}

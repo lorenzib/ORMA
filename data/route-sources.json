@@ -8153,6 +8153,38 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "emilia-907-pelizzone-monte-lama": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPCO9070.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "907 Passo del Pelizzone – Monte Lama",
+      "quote": "REER CAIPRMHPCO9070 · Passo Del Pelizzone - Monte Lama · Passo del Pelizzone - Groppo di Gora - Monte Lama · Difficoltà: E · Lunghezza: 6494 m · Dislivello salita/discesa: 504/191 m · Tempo andata 02:00, ritorno 02:00 · Gestore: CAI Parma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T16:00:00.000Z"
+    },
+    "emilia-917-monte-moria-fontana-delle-croci": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9170.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "917 Rifugio Monte Moria – Fontana delle Croci",
+      "quote": "REER CAIPCNHPCO9170 · Rifugio Monte Moria - Fontana Delle Croci · Rifugio Monte Moria - Ca' Il Groppo - Fontana delle Croci - Percorso 901 · Difficoltà: T · Lunghezza: 2781 m · Dislivello salita/discesa: 143/163 m · Tempo andata 01:15, ritorno 01:15 · Gestore: CAI Piacenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T16:00:00.000Z"
+    },
+    "emilia-925-dadomo-monte-lucchi-luneto": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO9250.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "925 Dadomo – Monte Lucchi – Luneto",
+      "quote": "REER CAIPCNHPCO9250 · Dadomo - Luneto · Dadomo - Monte Lucchi - Luneto · Difficoltà: E · Lunghezza: 3614 m · Dislivello salita/discesa: 309/109 m · Tempo andata 01:15, ritorno 01:00 · Gestore: CAI Piacenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T16:00:00.000Z"
+    },
+    "emilia-839b-molinatico-monte-borraccia": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO839B.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "839B Chalet Molinatico – Monte Borraccia",
+      "quote": "REER CAIPRMHPRO839B · 839B · Chalet - Monte Borraccia · Difficoltà: E · Lunghezza: 2626 m · Dislivello salita/discesa: 111/136 m · Tempo andata 01:00, ritorno 01:00 · Gestore: CAI Parma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T16:00:00.000Z"
     }
   }
 }

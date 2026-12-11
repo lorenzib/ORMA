@@ -3384,6 +3384,66 @@
       }
     },
     {
+      "id": "emilia-839b-molinatico-monte-borraccia",
+      "approvedReviewId": "orma-route-map-emilia-839b-molinatico-monte-borraccia",
+      "approvedAt": "2026-12-11T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-839b-molinatico-monte-borraccia-route-map.jpg",
+        "heroImage": "images/trails/emilia-839b-molinatico-monte-borraccia-route-map.jpg",
+        "imageAlt": "Route map of From the Chalet Molinatico along CAI path 839B on forest tracks to Monte Borraccia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-907-pelizzone-monte-lama",
+      "approvedReviewId": "orma-route-map-emilia-907-pelizzone-monte-lama",
+      "approvedAt": "2026-12-11T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-907-pelizzone-monte-lama-route-map.jpg",
+        "heroImage": "images/trails/emilia-907-pelizzone-monte-lama-route-map.jpg",
+        "imageAlt": "Route map of From the Passo del Pelizzone along CAI path 907 over the Groppo di Gora to Monte Lama: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-917-monte-moria-fontana-delle-croci",
+      "approvedReviewId": "orma-route-map-emilia-917-monte-moria-fontana-delle-croci",
+      "approvedAt": "2026-12-11T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-917-monte-moria-fontana-delle-croci-route-map.jpg",
+        "heroImage": "images/trails/emilia-917-monte-moria-fontana-delle-croci-route-map.jpg",
+        "imageAlt": "Route map of From the Rifugio Monte Moria along CAI path 917 past Ca’ il Groppo to the Fontana delle Croci: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-925-dadomo-monte-lucchi-luneto",
+      "approvedReviewId": "orma-route-map-emilia-925-dadomo-monte-lucchi-luneto",
+      "approvedAt": "2026-12-11T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-925-dadomo-monte-lucchi-luneto-route-map.jpg",
+        "heroImage": "images/trails/emilia-925-dadomo-monte-lucchi-luneto-route-map.jpg",
+        "imageAlt": "Route map of From Dadomo up CAI path 925 through the woods over Monte Lucchi to Case Luneto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

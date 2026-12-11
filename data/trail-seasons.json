@@ -3190,6 +3190,54 @@
         "highPoint": 845
       }
     },
+    "emilia-839b-molinatico-monte-borraccia": {
+      "highPoint": 1268,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1268
+      }
+    },
+    "emilia-907-pelizzone-monte-lama": {
+      "highPoint": 1341,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1341
+      }
+    },
+    "emilia-917-monte-moria-fontana-delle-croci": {
+      "highPoint": 974,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 974
+      }
+    },
+    "emilia-925-dadomo-monte-lucchi-luneto": {
+      "highPoint": 953,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 953
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

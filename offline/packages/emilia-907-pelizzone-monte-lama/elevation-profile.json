@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-907-pelizzone-monte-lama",
+  "distanceKm": 12.7,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1030
+    },
+    {
+      "km": 1,
+      "elev": 1041
+    },
+    {
+      "km": 1.9,
+      "elev": 1082
+    },
+    {
+      "km": 2.9,
+      "elev": 1135
+    },
+    {
+      "km": 3.9,
+      "elev": 1255
+    },
+    {
+      "km": 4.9,
+      "elev": 1256
+    },
+    {
+      "km": 5.8,
+      "elev": 1306
+    },
+    {
+      "km": 6.5,
+      "elev": 1341
+    },
+    {
+      "km": 6.6,
+      "elev": 1312
+    },
+    {
+      "km": 7.6,
+      "elev": 1300
+    },
+    {
+      "km": 8.6,
+      "elev": 1295
+    },
+    {
+      "km": 9.5,
+      "elev": 1154
+    },
+    {
+      "km": 10.5,
+      "elev": 1079
+    },
+    {
+      "km": 11.5,
+      "elev": 1054
+    },
+    {
+      "km": 12.4,
+      "elev": 1048
+    },
+    {
+      "km": 12.7,
+      "elev": 1030
+    }
+  ]
+}
