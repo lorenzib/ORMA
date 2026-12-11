@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-des-aiguiers",
+  "distanceKm": 14.3,
+  "ascentM": 569,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 748
+    },
+    {
+      "km": 1.1,
+      "elev": 757
+    },
+    {
+      "km": 2.2,
+      "elev": 882
+    },
+    {
+      "km": 3.3,
+      "elev": 1008
+    },
+    {
+      "km": 4,
+      "elev": 1049
+    },
+    {
+      "km": 4.4,
+      "elev": 1008
+    },
+    {
+      "km": 5.5,
+      "elev": 980
+    },
+    {
+      "km": 6.5,
+      "elev": 940
+    },
+    {
+      "km": 7.6,
+      "elev": 934
+    },
+    {
+      "km": 8.7,
+      "elev": 926
+    },
+    {
+      "km": 9.8,
+      "elev": 811
+    },
+    {
+      "km": 10.9,
+      "elev": 757
+    },
+    {
+      "km": 12,
+      "elev": 808
+    },
+    {
+      "km": 13.1,
+      "elev": 758
+    },
+    {
+      "km": 13.6,
+      "elev": 720
+    },
+    {
+      "km": 14.1,
+      "elev": 749
+    },
+    {
+      "km": 14.3,
+      "elev": 748
+    }
+  ]
+}

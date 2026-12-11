@@ -691,8 +691,14 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1069 and 1067 with more walks in Provence & Côte d’Azur: the
+    // Luberon and Alpilles regional parks and the Département du Var’s
+    // walks in the Var hills.
+    // Then 1095 and 1093 with more walks in Provence & Côte d’Azur, from
+    // the Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and
+    // Préalpes d’Azur regional parks and the Département du Var.
+    expect(catalogue).toHaveLength(1095);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1093);
   });
 
   test('requires the artwork the public trail page needs',()=>{

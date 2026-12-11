@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-gros-cerveau-sanary",
+  "distanceKm": 11.1,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 44
+    },
+    {
+      "km": 0.8,
+      "elev": 68
+    },
+    {
+      "km": 1.7,
+      "elev": 138
+    },
+    {
+      "km": 2.5,
+      "elev": 208
+    },
+    {
+      "km": 3.4,
+      "elev": 308
+    },
+    {
+      "km": 4.2,
+      "elev": 348
+    },
+    {
+      "km": 5.1,
+      "elev": 330
+    },
+    {
+      "km": 5.4,
+      "elev": 427
+    },
+    {
+      "km": 5.8,
+      "elev": 396
+    },
+    {
+      "km": 6.6,
+      "elev": 383
+    },
+    {
+      "km": 7.5,
+      "elev": 269
+    },
+    {
+      "km": 8.3,
+      "elev": 220
+    },
+    {
+      "km": 9.2,
+      "elev": 169
+    },
+    {
+      "km": 10,
+      "elev": 87
+    },
+    {
+      "km": 10.8,
+      "elev": 52
+    },
+    {
+      "km": 11.1,
+      "elev": 44
+    }
+  ]
+}

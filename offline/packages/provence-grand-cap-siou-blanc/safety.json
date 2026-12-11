@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-grand-cap-siou-blanc",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 205,
+    "highestPointM": 775,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 43.214321,
+    "lng": 5.950779,
+    "label": "Under the high-voltage line on the Siou Blanc forest road (Solliès-Toucas), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The park calls this a mountain route: the summit has slippery rocks, so avoid it in rain, wind or fog and help your dog over the limestone pavement.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grand Cap loop from the Siou Blanc forest road": "Anello del Grand Cap dalla strada forestale di Siou Blanc",
+    "Under the high-voltage line on the Siou Blanc forest road (Solliès-Toucas), the published start": "Sotto la linea dell’alta tensione sulla strada forestale di Siou Blanc (Solliès-Toucas), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The park calls this a mountain route: the summit has slippery rocks, so avoid it in rain, wind or fog and help your dog over the limestone pavement.": "Il parco lo definisce un percorso di montagna: in cima ci sono rocce scivolose, quindi evitalo con pioggia, vento o nebbia e aiuta il cane sul campo carsico.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

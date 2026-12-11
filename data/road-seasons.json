@@ -405,6 +405,26 @@
       "roads": [
         "siou-blanc-forest-road"
       ]
+    },
+    "provence-les-charbonnieres": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-la-lebriere": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-grand-cap-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
     }
   },
   "checked": [
