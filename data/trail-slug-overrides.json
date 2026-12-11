@@ -3784,6 +3784,16 @@
       "slug": "sentiero-delle-creste-nevegal",
       "gloss": "from the car park of the La Casera restaurant on the Nevegal past the old Faverghèra hut and the Faverghèra balcony, the botanical garden of the Eastern Prealps and the Rifugio Bristòt, along the ridge above the great hollows of the Busa de Canp and the Coro Grande to the Col Visentin, and back the same way"
     },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "name": "From the Issbrücke up the steep path to the Zwölferköpfl",
+      "slug": "zwoelferkoepfl-issbruecke",
+      "gloss": "from the Issbrücke car park on the Kühtai road up the steep path through the forest, past the old Obere Issalm to the Zwölferköpfl junction at the tree line, right on the steep path to the summit cross of the Zwölferköpfl, and back the same way"
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
+      "slug": "sattele-runde-ochsengarten",
+      "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
     "vallarsa-arlanch-riva": {
       "name": "From Arlanch to Riva di Vallarsa",
       "slug": "arlanch-riva-di-vallarsa",
@@ -3819,11 +3829,6 @@
       "slug": "patriarca-del-baldo-pian-della-cenere",
       "gloss": "a short climb on Monte Baldo from the meadows of the Pian della Cenere, above Madonna della Neve, through mixed wood to the Patriarca del Baldo, a monumental silver fir shaped like a candelabra, and back the same way"
     },
-    "vigolana-maso-pegoretti-valesele": {
-      "name": "From Maso Pegoretti to the Valesele di Mezzo viewpoint",
-      "slug": "maso-pegoretti-valesele-di-mezzo",
-      "gloss": "an easy walk above Vigolo Vattaro on the Altopiano della Vigolana, from the Maso Pegoretti car park along the SAT 429 forest road past the “1958 Fanfani” heart and the Strada per Maranza shrine to the Valesele di Mezzo viewpoint, and back the same way"
-    },
     "folgaria-guardia-paese-dipinto": {
       "name": "From Folgaria to Guardia, the painted village",
       "slug": "guardia-paese-dipinto-folgaria",
@@ -3833,11 +3838,6 @@
       "name": "Giro del Diaol from Carbonare",
       "slug": "giro-del-diaol-carbonare",
       "gloss": "a loop from Carbonare through beech woods to the Guazcòvel viewpoint and up the old Monte Rust ski run to Còti, where the haunted Ca’ dei Còti once stood, past the terraced houses of Pra’ di Sopra and back on a gravel lane"
-    },
-    "serrada-monte-finonchio": {
-      "name": "From Serrada to Monte Finonchio",
-      "slug": "monte-finonchio-serrada-sat-104",
-      "gloss": "the old military road, SAT path 104, from the square of Serrada up through mixed woods and spruce and larch to the Prai del Finonchio meadows and the Rifugio Fratelli Filzi below the top of Monte Finonchio, and back the same way"
     },
     "san-sebastiano-giro-del-mulpoch": {
       "name": "Giro del Mülpoch from San Sebastiano",

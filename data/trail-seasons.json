@@ -6457,6 +6457,24 @@
         }
       }
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "highPoint": 2025,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Treasure hunt Ochsengarten Sattele Runde (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/804275822",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "highPoint": 2265,
       "recommended": {
@@ -6488,6 +6506,23 @@
           "label": "Ötztal Tourismus, Winter hiking trail to Stallwiesalm 100 (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/23693614",
           "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "highPoint": 2209,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/19894752",
+          "accessedAt": "2026-12-10"
         }
       }
     },
@@ -10930,20 +10965,6 @@
         "highPoint": 1611
       }
     },
-    "serrada-monte-finonchio": {
-      "highPoint": 1600,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1600
-      }
-    },
     "settimo-vittone-pergole-castagneti": {
       "highPoint": 459,
       "recommended": {
@@ -13807,18 +13828,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 821
-      }
-    },
-    "vigolana-maso-pegoretti-valesele": {
-      "highPoint": 968,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 968
       }
     },
     "vigolana-torrente-centa": {

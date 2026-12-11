@@ -751,13 +751,11 @@
 <a href="/it/trails/lago-di-cei-malga-cimana.html" style="display:block;color:inherit;">Dal lago di Cei a Malga Cimana</a>
 <a href="/it/trails/anello-di-pian-de-le-femene.html" style="display:block;color:inherit;">Da Malga Montegal a Pian de le Femene</a>
 <a href="/it/trails/masi-di-cavalese-malga-salanzada-cascata-di-cavalese.html" style="display:block;color:inherit;">Da Masi di Cavalese alla Cascata di Cavalese per Malga Salanzada</a>
-<a href="/it/trails/maso-pegoretti-valesele-di-mezzo.html" style="display:block;color:inherit;">Da Maso Pegoretti al belvedere di Valesele di Mezzo</a>
 <a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">Da Nosellari al Lago di Lavarone</a>
 <a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">Da Passo Sommo al Forte Sommo Alto</a>
 <a href="/it/trails/patriarca-del-baldo-pian-della-cenere.html" style="display:block;color:inherit;">Dal Pian della Cenere al Patriarca del Baldo</a>
 <a href="/it/trails/raas-to-raiermoos-biotope.html" style="display:block;color:inherit;">Da Raas al biotopo Raiermoos</a>
 <a href="/it/trails/serrada-forra-del-lupo-forte-dosso-delle-somme.html" style="display:block;color:inherit;">Da Serrada per la Forra del Lupo al Forte Dosso delle Somme</a>
-<a href="/it/trails/monte-finonchio-serrada-sat-104.html" style="display:block;color:inherit;">Da Serrada al Monte Finonchio</a>
 <a href="/it/trails/st-sigmund-kiens-issinger-weiher-and-back.html" style="display:block;color:inherit;">Da San Sigismondo al Lago d’Issengo</a>
 <a href="/it/trails/lake-carezza-to-haeusler-sam-hut.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam</a>
 <a href="/it/trails/lake-carezza-to-haeusler-sam-hut-winter.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam d’inverno</a>
@@ -1415,6 +1413,7 @@
 <a href="/it/trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">Da Ostbach per il Muggenmoos fino alla Wildmoosalm</a>
 <a href="/it/trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">Da Seefeld oltre il Wildsee fino all’Hochleithenkopf</a>
 <a href="/it/trails/kleblealm-soelden.html" style="display:block;color:inherit;">Da Sölden per il vecchio sentiero alpino alla Kleblealm</a>
+<a href="/it/trails/zwoelferkoepfl-issbruecke.html" style="display:block;color:inherit;">Dall’Issbrücke per il sentiero ripido allo Zwölferköpfl</a>
 <a href="/it/trails/rundwanderung-wildmoos-lottenseehuette.html" style="display:block;color:inherit;">Dal Möserer See per il Wildmoos fino alla Lottenseehütte</a>
 <a href="/it/trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Passeggiata lungo il Gail, Maria Luggau</a>
 <a href="/it/trails/genoesns-bruendl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Genösn’s Bründl, Weissensee</a>
@@ -1445,6 +1444,7 @@
 <a href="/it/trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">L’anello panoramico dell’Hölltal sopra Reith</a>
 <a href="/it/trails/kultour-burgenweg-alpbachtal.html" style="display:block;color:inherit;">L’anello dei castelli KulTour da Rattenberg</a>
 <a href="/it/trails/w30-winterwanderung-friedensweg.html" style="display:block;color:inherit;">Il Sentiero della Pace intorno al Möserer See fino alla Campana della Pace</a>
+<a href="/it/trails/sattele-runde-ochsengarten.html" style="display:block;color:inherit;">Il giro del Sattele sopra Ochsengarten, per Marlstein e la Feldringalm</a>
 <a href="/it/trails/tschiernock-hoehenrundweg-sommereggerhuette.html" style="display:block;color:inherit;">Il giro alto del Tschiernock dalla Sommereggerhütte</a>
 <a href="/it/trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">Il Vogelgrand dal Passo Stalle</a>
 <a href="/it/trails/archaeologie-pfad-warmbad.html" style="display:block;color:inherit;">Il sentiero archeologico di Warmbad sul Tscheltschnigkogel</a>
@@ -1834,7 +1834,7 @@
     // the trail page itself, at the moment it's actually wanted.
     const PER_PAGE = 15;
     const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland', 'germany'];
-    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria'];
+    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines'];
     // A trail's country comes from its region's row in regions-config.js.
     const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland', DE:'germany' };
     function trailCountry(trail){
@@ -2277,6 +2277,7 @@
       { value: 'piedmont', label: bt('browse.geo.piedmont', 'Piedmont'), country:'italy', match: t => t.region === 'piedmont' },
       { value: 'veneto', label: bt('browse.geo.veneto', 'Veneto'), country:'italy', match: t => t.region === 'veneto' },
       { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
+      { value: 'apennines', label: bt('browse.geo.apennines', 'Apennines'), country:'italy', match: t => t.region === 'apennines' },
       { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
       { value: 'bavaria', label: bt('browse.geo.bavaria', 'Bavarian Alps'), country:'germany', match: t => t.region === 'bavaria' },

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fondo-sentiero-erica-lago-smeraldo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 147,
+    "highestPointM": 1163,
+    "expectedDuration": "55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.443859,
+    "lng": 11.141285,
+    "label": "The car park by the Albergo Lago Smeraldo at Fondo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4452504,
+      "lng": 11.1424137,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk starts with about 60 m along the SS238 by the lake to the wooden steps: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero dell’Erica above Lago Smeraldo, Fondo": "Il Sentiero dell’Erica sopra il lago Smeraldo a Fondo",
+    "The car park by the Albergo Lago Smeraldo at Fondo, the published start": "Il parcheggio presso l’Albergo Lago Smeraldo a Fondo, la partenza ufficiale",
+    "The walk starts with about 60 m along the SS238 by the lake to the wooden steps: keep your dog on a short lead there.": "Il giro inizia con circa 60 m lungo la SS238 presso il lago fino alla scalinata in legno: lì tieni il cane al guinzaglio corto."
+  }
+}

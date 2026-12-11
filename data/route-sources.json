@@ -6802,6 +6802,22 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-08T23:00:00.000Z"
     },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "url": "https://www.outdooractive.com/de/r/19894752",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Parkplatz Issbrücke -> Zwölferköpfl",
+      "quote": "T2 · Media · Distanza 2,1 km · Durata 2:00 h · Salita 519 m · Discesa 1 m · Punto più alto 2.253 m · Punto più basso 1.731 m · “dalla cima si gode di una meravigliosa vista verso Kühtai e oltre la valle dell’Inn”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "oetztal-sattele-runde-ochsengarten": {
+      "url": "https://www.outdooractive.com/de/r/804275822",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "Treasure hunt Ochsengarten Sattele Runde",
+      "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
     "vallarsa-arlanch-riva": {
       "url": "https://www.outdooractive.com/it/r/67658397",
       "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
@@ -6858,14 +6874,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T20:00:00.000Z"
     },
-    "vigolana-maso-pegoretti-valesele": {
-      "url": "https://www.outdooractive.com/it/r/810515340",
-      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
-      "name": "I Luoghi del silenzio - Maso Pegoretti - Valesele di Mezzo",
-      "quote": "Distanza 2 km · Durata 0:40 h · Salita 127 m · Discesa 1 m · Difficoltà Facile (T1) · “Andata e ritorno sullo stesso tracciato”",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T20:00:00.000Z"
-    },
     "folgaria-guardia-paese-dipinto": {
       "url": "https://www.outdooractive.com/it/r/18292423",
       "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
@@ -6879,14 +6887,6 @@
       "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
       "name": "34 - Giro del diaol",
       "quote": "Distanza 4,5 km · Durata 1:22 h · Salita 170 m · Discesa 170 m · Difficoltà Facile",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T20:00:00.000Z"
-    },
-    "serrada-monte-finonchio": {
-      "url": "https://www.outdooractive.com/it/r/24367467",
-      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
-      "name": "SAT / E104 - Serrada - Monte Finonchio",
-      "quote": "Distanza 4,4 km · Durata 1:35 h · Salita 350 m · Discesa 21 m · Difficoltà Media · “un itinerario facile … seguendo la comoda ex strada militare, sterrata”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T20:00:00.000Z"
     },

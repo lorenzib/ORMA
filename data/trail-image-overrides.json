@@ -7025,6 +7025,23 @@
       }
     },
     {
+      "id": "oetztal-sattele-runde-ochsengarten",
+      "approvedReviewId": "mapillary-oetztal-sattele-runde-ochsengarten-on-route",
+      "approvedAt": "2026-12-10T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-sattele-runde.jpg",
+        "heroImage": "images/trails/oetztal-sattele-runde.jpg",
+        "imageAlt": "A narrow dirt path winding between tall stone pines and juniper scrub across a green alpine pasture, with cattle grazing on the slope beyond and a wooded crest with a pale rock face under a blue, cloudy sky",
+        "imageCredit": "The path through the stone pines on the Feldringer Böden, on the walk",
+        "imageCreditText": "The path through the stone pines on the Feldringer Böden, on the walk by mapflymb",
+        "imageCreator": "mapflymb",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=226855522574714",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "oetztal-schoenwieshuette-obergurgl",
       "approvedReviewId": "commons-oetztal-schoenwieshuette-obergurgl-on-route",
       "approvedAt": "2026-12-08T18:00:00.000Z",
@@ -7055,6 +7072,23 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stallwiesalm-S%C3%B6lden.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oetztal-zwoelferkoepfl-issbruecke",
+      "approvedReviewId": "commons-oetztal-zwoelferkoepfl-issbruecke-on-route",
+      "approvedAt": "2026-12-10T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oetztal-zwoelferkoepfl.jpg",
+        "heroImage": "images/trails/oetztal-zwoelferkoepfl.jpg",
+        "imageAlt": "Snow-dusted rocky peaks under a pale blue sky, seen past dark stone pines and golden autumn larches on a forested slope",
+        "imageCredit": "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl",
+        "imageCreditText": "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl by Hermann Hammer",
+        "imageCreator": "Hermann Hammer",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gaiskogel_und_Pockkogel.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -11603,21 +11637,6 @@
       }
     },
     {
-      "id": "serrada-monte-finonchio",
-      "approvedReviewId": "orma-route-map-serrada-monte-finonchio",
-      "approvedAt": "2026-12-10T20:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/serrada-monte-finonchio-route-map.jpg",
-        "heroImage": "images/trails/serrada-monte-finonchio-route-map.jpg",
-        "imageAlt": "Route map of From Serrada to Monte Finonchio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "settimo-vittone-pergole-castagneti",
       "approvedReviewId": "commons-settimo-vittone-pergole-castagneti-on-route",
       "approvedAt": "2026-11-21T10:00:00.000Z",
@@ -14477,21 +14496,6 @@
         "imageIcon": "images/trails/vigolana-anza-rossa-route-map.jpg",
         "heroImage": "images/trails/vigolana-anza-rossa-route-map.jpg",
         "imageAlt": "Route map of Anza Rossa path from Campregheri: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "vigolana-maso-pegoretti-valesele",
-      "approvedReviewId": "orma-route-map-vigolana-maso-pegoretti-valesele",
-      "approvedAt": "2026-12-10T20:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/vigolana-maso-pegoretti-valesele-route-map.jpg",
-        "heroImage": "images/trails/vigolana-maso-pegoretti-valesele-route-map.jpg",
-        "imageAlt": "Route map of From Maso Pegoretti to the Valesele di Mezzo viewpoint: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

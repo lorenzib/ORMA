@@ -99217,6 +99217,141 @@
       startPoint: { lat: 46.093265, lng: 12.303553, label: "Car park of the La Casera restaurant on the Nevegal (1,399 m)" },
       desc: "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin, and back the same way. 11.2 km there and back, about 3 h 55."
     },
+    'oetztal-zwoelferkoepfl-issbruecke': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Parkplatz Issbrücke -> Zwölferköpfl”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (2.1 km, 519 m up and 1 m down, 2:00 h, T2, Media), with no return given: built there and back on the same path (owner rule of 12 November 2026): 4.2 km, 520 m up and down (the published up and down added), about 3 h 20 measured by ORMA (DIN 33466). The board’s own line is already drawn there and back (4.29 km on 7 OSM ways, guide 100% / line 100%, 98% walked twice). Communes: Silz, with the summit on the boundary with Haiming (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM; RIS has no Tyrolean protected-area dog rule. Roads: none; 80 m of gravel service track at the car park, then 4.21 km of path, all mountain_hiking on OSM (T2), and the board grades it T2 with sure-footedness needed: caution line. Board season June to October; top 2,253 m: summer walk. The start is a car park and bus stop on the Kühtai road (L237), which is kept open all year for the Kühtai ski area. The Obere Issalm is not run. Photo: the Gaiskogel and Pockkogel over the larches, taken from the path, Commons, 13 October 2012, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kühtai road – Issbrücke – Obere Issalm – Zwölferköpfl (Ötztal, Oetz side)",
+      distance: 4.3,
+      elevation: 520,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ötztal Tourismus publishes this walk one way, up from the Issbrücke to the Zwölferköpfl (2.1 km, 519 m up, 2:00 h), and gives no return. ORMA walks it there and back on the same path: 4.2 km with 520 m up and 520 m down (the published up and down added). The time, about 3 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Issbrücke car park and bus stop on the Kühtai road (L237) above Oetz, where Ötztal Tourismus starts the walk.",
+        "sequence": "Take the path that climbs steeply through the forest, past the old Obere Issalm, which is no longer run, to the junction for the Zwölferköpfl. Here you are already at the upper edge of the forest. Keep right, following the signs, on a steep path up to the summit cross of the Zwölferköpfl, with its view towards Kühtai and over the Inn valley. Come back down the same path.",
+        "switches": "From the Issbrücke car park, up the steep forest path; past the Obere Issalm; the Zwölferköpfl junction at the tree line; right on the steep path to the summit cross; back down the same way.",
+        "sources": [
+          {
+            "label": "Ötztal, Parkplatz Issbrücke -> Zwölferköpfl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/19894752",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Gaiskogel and Pockkogel over the autumn larches, from the path to the Zwölferköpfl (Hermann Hammer on Wikimedia Commons, CC0), 13 October 2012, 5 m from the line.",
+        route: "Official one-way walk of 2.1 km from The Issbrücke car park and bus stop on the Kühtai road, as Ötztal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Issbrücke car park on the Kühtai road, up the signed path through the forest past the Obere Issalm to the Zwölferköpfl junction, right to the summit cross, and back down the same way, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 519 m up and 1 m down, 2:00 h, T2, between 1,731 m and 2,253 m (Ötztal Tourismus on Outdooractive). There and back on the same path: 4.2 km, 520 m up and down; about 3 h 20 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Parkplatz Issbrücke -> Zwölferköpfl” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The whole path is a steep mountain path (T2): sure-footedness needed, keep your dog close, above all on the way down","The summit is exposed and the weather turns fast up here: check the forecast and turn back in good time","Cattle or sheep may graze round the Issalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "A steep mountain path",
+      shadeDescription: "Shaded in the forest below the Obere Issalm; open grass and dwarf shrubs above the tree line to the summit.",
+      terrainDescription: "A short, steep climb from the Kühtai road above Oetz: through the forest past the ruins of the old Obere Issalm to the tree line, then up a steep path to the summit cross of the Zwölferköpfl, with a wide view over Kühtai and the Inn valley.",
+      waterDescription: "There is no hut or fountain on the way: the Obere Issalm is not run. Bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Issbrücke car park on the Kühtai road: about 4.2 km there and back with 520 m of climb, about 3 h 20 by ORMA’s estimate. The bus to Kühtai stops at the Issbrücke. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Parkplatz Issbrücke -> Zwölferköpfl", url: "https://www.outdooractive.com/de/r/19894752" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.2243, lng: 10.978925, label: "The Issbrücke car park and bus stop on the Kühtai road" },
+      desc: "A short, steep summer climb from the Kühtai road above Oetz, past the old Obere Issalm to the summit cross of the Zwölferköpfl and its view over Kühtai and the Inn valley, and back the same way. 4.2 km there and back, about 3 h 20."
+    },
+    'oetztal-sattele-runde-ochsengarten': {
+      // Hand audit: 10 December 2026, verified on arrival (Ötztal Tourismus on Outdooractive, screen of queue row 14 on 8 and 10 December 2026; Austrian dog standard of 27 October 2026).
+      // Ötztal Tourismus on Outdooractive: “Treasure hunt Ochsengarten Sattele Runde”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.6 km, 342 m up and down, 3:15 h, Media (a themed treasure-hunt round with small caches along the way; the walk itself is on mountain paths and tracks, so it counts as a nature walk, owner call of 5 December 2026 on themed family trails). Drawn 6.54 km on 14 OSM ways, guide 100% / line 100%, 1% walked twice. Communes: Haiming for most of the line, Silz on the Feldringer Böden (Nominatim along the line); no commune lead order on oesterreich.gv.at for either; Tyrol default. Protected areas: none on OSM at the points checked; RIS has no Tyrolean protected-area dog rule. Roads: none; track 1.71 km, path 4.83 km. OSM sac_scale: 2.15 km mountain_hiking (T2) on the climb to the Grünwasl cross and across the Feldringer Böden; the board grades the round Media: caution line. Board months May to October; top 2,026 m: summer walk. Cows and horses graze the Feldringer Böden (the board says so): Almschutz line. The inn at Marlstein and the Feldringalm are on the way. Photo: the path through the stone pines on the Feldringer Böden, with cattle on the pasture behind, Mapillary (mapflymb), 5 August 2020, 6 m from the line; cropped at the right edge to leave out a walker.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ochsengarten – Sattele – Marlstein – Feldringalm (Ötztal, Kühtai road)",
+      distance: 6.6,
+      elevation: 342,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Sattele car park by Marlstein, the Grünwasl cross and the Feldringalm, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sattele car park above Ochsengarten, off the Kühtai road (L237), where Ötztal Tourismus starts the round.",
+        "sequence": "Take the Kaiser-Franz-Josef-Weg towards Marlstein: a narrow path at first, then a wider one, past the Brotkastl rock and a bench with a view. At Marlstein, with its inn, playground, goats and sheep, close the gate behind you and take the path towards the Faltegartenköpfl. It climbs more steeply through the forest, which soon opens onto meadows of berries and juniper, up to the Grünwasl cross. Carry on across the wide pastures of the Feldringer Böden, with their small bogs and lakes, then through the stone-pine forest to the Feldringalm. From the alm, go back down to the Sattele on the wide track or on the smaller paths that cut its bends.",
+        "switches": "The Kaiser-Franz-Josef-Weg from the Sattele to Marlstein; the path up through the forest towards the Faltegartenköpfl; the Grünwasl cross; across the Feldringer Böden; through the stone pines to the Feldringalm; back down to the Sattele.",
+        "sources": [
+          {
+            "label": "Ötztal, Treasure hunt Ochsengarten Sattele Runde (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/804275822",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path through the stone pines on the Feldringer Böden, on the walk (mapflymb on Mapillary, CC BY-SA 4.0), 5 August 2020, 6 m from the line.",
+        route: "Official loop of 6.6 km from The Sattele car park above Ochsengarten, as Ötztal Tourismus on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Sattele car park along the Kaiser-Franz-Josef-Weg to Marlstein, up the path towards the Faltegartenköpfl to the Grünwasl cross, across the Feldringer Böden to the Feldringalm, and back down to the Sattele, as Ötztal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.6 km, 342 m up and down, 3:15 h, Media, between 1,684 m and 2,026 m (Ötztal Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 6.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “Treasure hunt Ochsengarten Sattele Runde” (its tour page, with figures and line)",
+          "Gemeinden Silz and Haiming: no commune lead order on oesterreich.gv.at (Silz has no page in the Tyrol list; “Leben in der Gemeinde Haiming” has no ordinance section, read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path (T2): sure-footedness needed, keep your dog close","Cows and horses graze the Feldringer Böden in summer: keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away","Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies","Goats and sheep are kept at Marlstein: close the gate behind you and keep your dog on a short lead there"],
+      terrainType: "Mountain paths and a forest track",
+      shadeDescription: "Partly shaded in the forest below Marlstein and in the stone-pine forest by the Feldringalm; the Feldringer Böden are open pasture.",
+      terrainDescription: "A round on the high pastures above Ochsengarten: along the old Kaiser-Franz-Josef-Weg to the hamlet of Marlstein, up through the forest to the Grünwasl cross, then across the Feldringer Böden, a plateau of pastures, small bogs and lakes with views over the Inn valley and the Mieminger range, and through the stone pines to the Feldringalm.",
+      waterDescription: "The inn at Marlstein and the Feldringalm serve food and drink when they are open. The lakes are home to newts: bring water and a bowl.",
+      dogNotes: "Silz and Haiming, the two communes the walk crosses, have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Sattele car park above Ochsengarten: about 6.6 km with 342 m of climb, about 3 h 15. The bus to Ochsengarten stops in the village. The board lists it from May to October.",
+      sourceLinks: [
+        { label: "Ötztal on Outdooractive, Treasure hunt Ochsengarten Sattele Runde", url: "https://www.outdooractive.com/de/r/804275822" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
+      desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
     'vallarsa-arlanch-riva': {
       // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
       // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Da Arlanch a Riva di Vallarsa”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
@@ -99690,73 +99825,6 @@
       startPoint: { lat: 45.728301, lng: 10.884341, label: "The small car park by the picnic area at Malga Pian della Cenere, the published start" },
       desc: "A short climb on Monte Baldo from the meadows of the Pian della Cenere to the Patriarca del Baldo, a monumental silver fir, and back the same way. 2.6 km, about 1 h 50."
     },
-    'vigolana-maso-pegoretti-valesele': {
-      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
-      // APT Alpe Cimbra on Outdooractive: “I Luoghi del silenzio - Maso Pegoretti - Valesele di Mezzo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // Built as a there-and-back on the board’s one-way line, as the page itself says (“Andata e ritorno sullo stesso tracciato”): 4.0 km, 128 m up and down (127 + 1), about 1 h 20 measured by ORMA (DIN 33466); the page’s figures box gives 0:40 h one way and its text about 45 min one way and 1 h 30 in all, neither used. Commune: Altopiano della Vigolana for the whole line (Regolamento cani 2017, Art. 6 c.2 a: a lead on streets and public places, at most 1.5 m in urban areas and places open to the public): lead line. No park, reserve or Natura 2000 site on the line. Roads: none (SAT 429 forest road throughout, lanes 0%). Grade T1, OSM all hiking (T1). High point 950 m. Photo: none near the line; built with its ORMA route map (owner, 10 Dec 2026).
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Maso Pegoretti – Strada per Maranza – Valesele di Mezzo (Altopiano della Vigolana)",
-      distance: 4,
-      elevation: 128,
-      hours: '1.33',
-      routeShape: 'out-and-back',
-      routeShapeNote: "There and back on the same way, as APT Alpe Cimbra describes it: the page’s line goes one way to the Valesele di Mezzo viewpoint (2 km, 127 m up); ORMA draws the same line back to Maso Pegoretti.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the Maso Pegoretti car park, above Vigolo Vattaro on the Altopiano della Vigolana.",
-        "sequence": "From the car park follow the comfortable forest road of SAT path 429 towards Maranza. After about 10 minutes you reach a first viewpoint, with a blue heart marked “1958 Fanfani” and a board telling its story. Carry on along the same track to the wayside shrine “Strada per Maranza” (850 m). From here keep left, still on SAT 429. In under half an hour you reach the Valesele di Mezzo viewpoint. Come back the same way.",
-        "switches": "SAT 429 from the Maso Pegoretti car park towards Maranza; the “1958 Fanfani” heart viewpoint; the Strada per Maranza shrine, keep left on SAT 429; the Valesele di Mezzo viewpoint; back the same way.",
-        "sources": [
-          {
-            "label": "APT Alpe Cimbra, I Luoghi del silenzio - Maso Pegoretti - Valesele di Mezzo (Outdooractive, route description)",
-            "url": "https://www.outdooractive.com/it/r/810515340",
-            "authority": "Azienda per il Turismo Alpe Cimbra",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-10"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-10',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2 km from The Maso Pegoretti car park above Vigolo Vattaro, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "SAT 429 from the Maso Pegoretti car park past the Strada per Maranza shrine to the Valesele di Mezzo viewpoint, and back the same way.",
-        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 10092589712).",
-        elevation: "Official: 2 km one way, 127 m of climb and 1 m of descent, 0:40 h, Facile (T1), between 823 m and 950 m (APT Alpe Cimbra on Outdooractive; the text gives about 45 min one way, 1 h 30 in all). Drawn there and back, the line measures 4.0 km with 128 m up and down; about 1 h 20 there and back measured by ORMA (DIN 33466)."
-      },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "APT Alpe Cimbra, “I Luoghi del silenzio - Maso Pegoretti - Valesele di Mezzo” (Outdooractive tour 810515340, with figures, directions and line)",
-          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas",
-          "No park, reserve or Natura 2000 site on the line",
-          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-10'
-      },
-      shadeCoverage: 70,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: [],
-      terrainType: "Forest road",
-      shadeDescription: "Mostly in a shady beech wood; open at the two viewpoints.",
-      terrainDescription: "A simple walk on a comfortable forest road, suitable for pushchairs, that joins easy going with wide views. From the Valesele di Mezzo viewpoint the view runs from Monte Paol to the Tre Cime of Monte Bondone and Monte Stivo, and on clear days to Monte Altissimo and Monte Baldo; to the left rises the Vigolana, where you can pick out the rock called the “Orsa”. The way back runs through a pleasant, shady beech wood.",
-      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
-      dogNotes: "Keep your dog on a lead of at most 1.5 m: the Altopiano della Vigolana’s dog regulation requires one on streets and in places open to the public.",
-      tips: "Park at Maso Pegoretti: 4 km there and back with 128 m of climb, about 1 h 20 by ORMA’s estimate. Good all year; pick a clear day for the view to Monte Baldo.",
-      sourceLinks: [
-        { label: "APT Alpe Cimbra, I Luoghi del silenzio - Maso Pegoretti - Valesele di Mezzo (Outdooractive)", url: "https://www.outdooractive.com/it/r/810515340" },
-        { label: "Comune di Altopiano della Vigolana, Regolamento cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 46.009449, lng: 11.176616, label: "The Maso Pegoretti car park above Vigolo Vattaro, the published start" },
-      desc: "An easy walk above Vigolo Vattaro on the SAT 429 forest road to the Valesele di Mezzo viewpoint, looking over the Monte Bondone, Monte Stivo and the Vigolana, and back the same way. 4 km, about 1 h 20."
-    },
     'folgaria-guardia-paese-dipinto': {
       // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
       // APT Alpe Cimbra on Outdooractive: “8 - A Guardia, il paese dipinto”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
@@ -99889,76 +99957,6 @@
       ],
       startPoint: { lat: 45.934915, lng: 11.227604, label: "The sports area of Carbonare, the published start" },
       desc: "An easy loop from Carbonare through beech woods to the site of the “devil’s house” at Còti and the terraced hamlet of Pra’ di Sopra, with views over the Val d’Astico. 4.5 km, about 1 h 20."
-    },
-    'serrada-monte-finonchio': {
-      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
-      // APT Alpe Cimbra on Outdooractive: “SAT / E104 - Serrada - Monte Finonchio”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back): 8.8 km, 371 m up and down (350 + 21), about 3 h 10 measured by ORMA (DIN 33466). Communes: Folgaria from Serrada (Regolamento di polizia urbana 2019, Art. 36 c.1 b: a lead along streets and in places open to the public, at most 1.5 m in urban areas), Terragnolo along the upper road (a lead only on fair and market days in the villages) and Rovereto at the top of Monte Finonchio (dogs on a lead; town police fines reported by L’Adige, the regulation article not found online): lead line. No park, reserve or Natura 2000 site on the line. Roads: none (the first stretch of the old military road out of Serrada is paved; the SP2 runs within 10 m at the start, not walked); lanes 5%. Grade Media; OSM tags 10 m of mountain_hiking where a path joins, the rest is the gravel road. The summer bus from Folgaria to Serrada is information only. High point 1,600 m: not a winter walk. No photo on the walk yet (the only usable photos are from March, with snow): built with its ORMA route map (owner, 10 December 2026).
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Serrada – Prai del Finonchio – Rifugio Fratelli Filzi – Monte Finonchio (Folgaria, Alpe Cimbra)",
-      distance: 8.8,
-      elevation: 371,
-      hours: '3.17',
-      routeShape: 'out-and-back',
-      routeShapeNote: "There and back on the same way: APT Alpe Cimbra publishes the walk one way up to Monte Finonchio (4.4 km, 350 m up, 21 m down); ORMA draws the same line back to Serrada.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start in the square of Serrada (signs). Free car parks are just below the parish church and the theatre.",
-        "sequence": "Take the old military road marked as path 104, paved at first, which soon enters the wood and climbs gradually up the north side of Monte Finonchio. It starts gently, then climbs steadily through mixed woods, then spruce and larch. At 1,372 m, at a hairpin, path 104B from Guardia joins from the right. Stay on the road and, on a moderate but steady gradient, reach the Prai del Finonchio meadows at Zóm, where paths 103 from Moietto and 107 from Scottini join. Carry on north on the gravel road towards the television and radio masts on the top: just beyond and a little lower is the Rifugio Fratelli Filzi. Come back the same way.",
-        "switches": "The old military road, path 104, from the square of Serrada; the hairpin at 1,372 m where 104B joins; the Prai del Finonchio meadows at Zóm; on north towards the masts; the Rifugio Fratelli Filzi; back the same way.",
-        "sources": [
-          {
-            "label": "APT Alpe Cimbra, SAT / E104 - Serrada - Monte Finonchio (Outdooractive, route description)",
-            "url": "https://www.outdooractive.com/it/r/24367467",
-            "authority": "Azienda per il Turismo Alpe Cimbra",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-10"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-10',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "No photo yet (a summer photo of the path or the Rifugio Filzi (the only usable photos are from March, with snow)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 4.4 km from The square of Serrada, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "SAT 104, the old military road from Serrada past the Prai del Finonchio to the Rifugio Fratelli Filzi on Monte Finonchio, and back the same way.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 4.4 km one way, 350 m of climb and 21 m of descent, 1:35 h, Media, between 1,250 m and 1,600 m (APT Alpe Cimbra on Outdooractive). Drawn there and back, the line measures 8.8 km with 371 m up and down; about 3 h 10 there and back measured by ORMA (DIN 33466)."
-      },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "APT Alpe Cimbra, “SAT / E104 - Serrada - Monte Finonchio” (Outdooractive tour 24367467, with figures, directions and line)",
-          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
-          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule",
-          "Comune di Rovereto (the top of Monte Finonchio): dogs must be kept on a lead; L’Adige reports the town police’s checks and fines for dogs without a lead (the article of the town’s police regulation was not found online)",
-          "No park, reserve or Natura 2000 site on the line",
-          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-10'
-      },
-      shadeCoverage: 70,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["The top of Monte Finonchio carries television and radio masts: keep your dog away from the fenced installations"],
-      terrainType: "Gravel military road, paved at first",
-      shadeDescription: "Mostly in mixed woods, then spruce and larch; the Prai del Finonchio meadows and the top are open.",
-      terrainDescription: "An easy climb on the comfortable gravel road built by the army from Serrada to the top of Monte Finonchio (1,589 m). The setting is alpine: mixed woods, then spruce and larch, and the open Prai del Finonchio meadows near the top. The Rifugio Fratelli Filzi, just below the summit, is named after Fabio and Fausto Filzi, figures of Trentino irredentism.",
-      waterDescription: "OSM maps no drinking water on the line. The Rifugio Fratelli Filzi at the top is the only place to stop. Bring water and a bowl for your dog.",
-      dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public, at most 1.5 m in urban areas, and Rovereto, which takes in the top of Monte Finonchio, requires one too, and its town police fine owners whose dogs are off the lead.",
-      tips: "Park below the church of Serrada: 8.8 km there and back with 371 m of climb, about 3 h 10 by ORMA’s estimate. Check the Rifugio Fratelli Filzi’s opening days out of season.",
-      sourceLinks: [
-        { label: "APT Alpe Cimbra, SAT / E104 - Serrada - Monte Finonchio (Outdooractive)", url: "https://www.outdooractive.com/it/r/24367467" },
-        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
-        { label: "L’Adige, Rovereto: fines for dogs without a lead", url: "https://www.ladige.it/territori/rovereto/cani-fioccano-le-multe-per-i-guinzagli-mancanti-quasi-1700-interventi-dei-vigili-urbani-apbz9h9w" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 45.890451, lng: 11.153698, label: "The square of Serrada, the published start" },
-      desc: "An easy climb on the old military road from Serrada through the woods to the Prai del Finonchio meadows and the Rifugio Fratelli Filzi on Monte Finonchio, and back the same way. 8.8 km, about 3 h 10."
     },
     'san-sebastiano-giro-del-mulpoch': {
       // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
@@ -100640,7 +100638,7 @@
       distance: 7.3,
       elevation: 140,
       hours: '2.25',
-      routeShape: 'out-and-back',
+      routeShape: 'lollipop',
       routeShapeNote: "There and back on the same path, as APT Val di Non draws it and counts it: down the road from the Rifugio Arnica, along the lez to the Dovena reservoir and back (7.3 km, 2:15 h).",
       routeNumberGuidance: {
         "mode": "landmarks",
