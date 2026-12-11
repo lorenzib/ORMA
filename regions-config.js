@@ -45,6 +45,7 @@
     ['Falcade / Val Biois', 46.3576, 11.8712, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Arabba', 46.4977, 11.8747, 'Val Badia', 'dolomites', 'belluno'],
     ['Alleghe', 46.4066, 12.0209, 'Belluno – Agordino', 'dolomites', 'belluno'],
+    ['Rocca Pietore / Marmolada', 46.4330, 11.9500, 'Marmolada – Rocca Pietore', 'dolomites', 'belluno'],
     ['Agordo', 46.2820, 12.0330, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Zoppè di Cadore', 46.3865, 12.1707, 'Cadore – Zoppè di Cadore', 'dolomites', 'belluno'],
     ['Pecol (Val di Zoldo)', 46.3933, 12.0974, 'Val di Zoldo', 'dolomites', 'belluno'],
@@ -745,6 +746,9 @@
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Monte Summano and the Asiago plateau (holds-veneto-2, 11 Dec 2026).
+    ['Piovene Rocchette', 45.7570, 11.4330, 'Monte Summano', 'veneto', 'vicenza'],
+    ['Asiago', 45.8760, 11.5090, 'Altopiano di Asiago', 'veneto', 'vicenza'],
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],

@@ -5138,6 +5138,76 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "veneto-trincee-del-novegno-cai-440": {
+      "name": "Trenches of the Novegno from Passo Campedello (CAI 440)",
+      "slug": "trincee-del-novegno-cai-440",
+      "gloss": "a short CAI path from Passo Campedello round the slopes of Cima Alta on the Novegno, past First World War trenches, caverns and gun posts restored in 2007, to the rock walls of the Passo di Vaccaresse above the Valle di Arsiero, and back"
+    },
+    "veneto-sentiero-di-santa-giuliana": {
+      "name": "Santa Giuliana hill loop above Recoaro Terme",
+      "slug": "sentiero-di-santa-giuliana-recoaro",
+      "gloss": "a year-round loop from Recoaro Terme up through the south-facing hamlets and dry-stone walls of the Santa Giuliana hill to its top, with a 360° view over the Piccole Dolomiti, and back down on quiet lanes and paths behind the houses"
+    },
+    "veneto-strada-tagliafuoco": {
+      "name": "Strada Tagliafuoco on Monte Summano (CAI 456)",
+      "slug": "strada-tagliafuoco-summano",
+      "gloss": "an old firebreak track through beech and hornbeam woods on the slopes of Monte Summano, from the sanctuary of the Madonna dell’Angelo above Piovene Rocchette to the Via Crucis of the Summano, with dry-stone walls and views over the Val Leogra, and back"
+    },
+    "veneto-val-brazome-cai-444": {
+      "name": "Val Brazome from Bosco di Tretto to Passo Campedello (CAI 444)",
+      "slug": "val-brazome-cai-444",
+      "gloss": "a wild, steady CAI path from the hamlets of Bosco di Tretto above Schio up the narrow, shady Val Brazome past the ruins of Malga Brazome to Passo Campedello on the Novegno, and back"
+    },
+    "veneto-asiago-monte-zebio-cai-832": {
+      "name": "Monte Zebio loop from the Croce di Sant’Antonio (CAI 832)",
+      "slug": "monte-zebio-cai-832",
+      "gloss": "a loop on the Asiago plateau from the Croce di Sant’Antonio past the Mina di Scalambron and the open-air First World War museum of Monte Zebio, over the summit and back by Malga Zebio and the Lom, through spruce woods and pastures"
+    },
+    "veneto-asiago-rifugio-larici-cai-825": {
+      "name": "Rifugio Larici to Bocchetta Larici (CAI 825)",
+      "slug": "rifugio-larici-bocchetta-larici-cai-825",
+      "gloss": "a short CAI path on the north of the Asiago plateau from the Rifugio Larici across the wide Pontarina pastures and a larch wood with clearings where roe deer graze, up to Bocchetta Larici on the ridge, and back"
+    },
+    "veneto-tre-croci-lovati-malga-prat-cai-212": {
+      "name": "Lovati di Campodalbero to above Malga Prat (CAI 212)",
+      "slug": "lovati-malga-prat-cai-212",
+      "gloss": "a steep woodland CAI path on the west side of the upper Valle del Chiampo, from the hamlet of Lovati above Campodalbero down across the torrent and up through the Vaio Fontana Fredda past an old quarry to the paths above Malga Prat, and back"
+    },
+    "zoldo-costa-monte-punta": {
+      "name": "Monte Punta loop from Costa",
+      "slug": "monte-punta-da-costa",
+      "gloss": "a loop from the old village of Costa in Val di Zoldo up the forest road to Passo Tamai, along the ridge path past La Forzèla to the top of Monte Punta, the “navel” of Zoldo with a view all round its mountains, and down by the Col de Salèra back to Costa"
+    },
+    "zoldo-casera-la-grava-spiz-zuel": {
+      "name": "Spiz Zuel from Casera della Grava",
+      "slug": "spiz-zuel-da-casera-della-grava",
+      "gloss": "a cobbled First World War military road from Casera della Grava above the Val di Goima up past the Col della Bissa to the Spiz Zuel, a lone summit and balcony over the Civetta and the Pelmo with the tunnels and posts of the old “yellow line”, and back"
+    },
+    "marmolada-troi-ronch": {
+      "name": "Troi to the village of Ronch by the Col dei Pioge",
+      "slug": "troi-ronch-col-dei-pioge",
+      "gloss": "a woodland path from the hamlet of Troi in Rocca Pietore up past the Col dei Pioge, a balcony over the whole Val Cordevole, to Ronch di Laste, an old village on a panoramic shelf facing the Civetta and the Pelmo, and back"
+    },
+    "marmolada-davare-col-de-le-casiere": {
+      "name": "Davare to the Col de le Casière by Malga Laste",
+      "slug": "davare-col-de-le-casiere-malga-laste",
+      "gloss": "an easy climb from Davare above Laste on the steep hay meadows of the Mont da Laste, past the Rifugio Migòn and Malga Laste to the Col de le Casière, with First World War gun posts and a sudden view of the Marmolada, and back"
+    },
+    "marmolada-malga-ciapela-franzedaz": {
+      "name": "Malga Ciapela to the Franzedaz pasture (CAI 689)",
+      "slug": "malga-ciapela-franzedaz-cai-689",
+      "gloss": "a CAI path on the Alta Via n. 2 from Malga Ciapela, under the Marmolada, up the forest road and through the wood to the remote Franzedaz pasture at about 1,980 m between Monte Fop and the Cime d’Auta, and back"
+    },
+    "marmolada-sottoguda-val-franzei": {
+      "name": "Sottoguda to the Val Franzei",
+      "slug": "sottoguda-val-franzei",
+      "gloss": "a comfortable woodland path from Sottoguda, below the Marmolada, up to the high meadows and hay barns of the Val Franzei under the Cime d’Auta, with views back to the Marmolada, the Piz de Guda and the Pelmo, and back"
+    },
+    "arabba-passo-campolongo-cherz": {
+      "name": "Passo Campolongo to the Cherz plateau",
+      "slug": "passo-campolongo-altipiano-del-cherz",
+      "gloss": "a short panoramic walk from Passo Campolongo, by a path to a fine viewpoint and then a gravel road in wide zigzags, up to the broad pastures of the Cherz plateau above Arabba, and back"
     }
   }
 }

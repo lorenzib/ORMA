@@ -710,8 +710,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1159 and 1157 with 14 photo-held Veneto and Dolomites walks
+    // built with their route map (holds-veneto-2): four in the Vicenza
+    // prealps, two on the Asiago plateau, one in the Catena delle Tre
+    // Croci, two in Val di Zoldo, four under the Marmolada and one at
+    // Arabba.
+    expect(catalogue).toHaveLength(1159);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1157);
   });
 
   test('requires the artwork the public trail page needs',()=>{

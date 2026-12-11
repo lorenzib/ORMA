@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-sentiero-di-santa-giuliana",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 308,
+    "highestPointM": 738,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.704839,
+    "lng": 11.224836,
+    "label": "Piazza Dolomiti in the centre of Recoaro Terme, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7050827,
+      "lng": 11.224963,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7048127,
+      "lng": 11.2270841,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7054586,
+      "lng": 11.2268194,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.707321,
+      "lng": 11.2126682,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7032602,
+      "lng": 11.217596,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7025291,
+      "lng": 11.2185372,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7037128,
+      "lng": 11.2201006,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7035942,
+      "lng": 11.2228857,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About half the loop is on village lanes open to traffic, and it crosses the SP246 in the centre: keep your dog on a short lead there.",
+    "The route passes private hamlets: keep your dog out of the yards and gardens.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Giuliana hill loop above Recoaro Terme": "Il sentiero di Santa Giuliana a Recoaro Terme",
+    "Piazza Dolomiti in the centre of Recoaro Terme, the published start": "Piazza Dolomiti nel centro di Recoaro Terme, la partenza indicata",
+    "About half the loop is on village lanes open to traffic, and it crosses the SP246 in the centre: keep your dog on a short lead there.": "Circa metà dell’anello è su strade di contrada aperte al traffico, e in centro attraversa la SP246: lì tieni il cane al guinzaglio corto.",
+    "The route passes private hamlets: keep your dog out of the yards and gardens.": "Il percorso attraversa contrade private: tieni il cane fuori da cortili e orti."
+  }
+}

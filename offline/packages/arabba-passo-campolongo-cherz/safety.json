@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arabba-passo-campolongo-cherz",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 204,
+    "highestPointM": 2075,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.513644,
+    "lng": 11.872552,
+    "label": "Passo Campolongo (about 1,875 m), beside the base of the Cherz chairlift, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5133776,
+      "lng": 11.8731831,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.1 km of the path is mountain path (T2 on OSM): keep your dog close on the way down.",
+    "Cows graze on the Cherz plateau in summer: keep your dog on the lead, as the board asks, and give the herd room.",
+    "The gravel road serves the hut and the ski area and is ridden by mountain bikes: keep your dog close when a vehicle or bike passes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Campolongo to the Cherz plateau": "Dal Passo Campolongo all’altipiano del Cherz",
+    "Passo Campolongo (about 1,875 m), beside the base of the Cherz chairlift, the published start": "Il Passo Campolongo (circa 1.875 m), accanto alla partenza della seggiovia Cherz, la partenza indicata",
+    "About 1.1 km of the path is mountain path (T2 on OSM): keep your dog close on the way down.": "Circa 1,1 km del percorso è sentiero di montagna (T2 su OSM): tieni il cane vicino in discesa.",
+    "Cows graze on the Cherz plateau in summer: keep your dog on the lead, as the board asks, and give the herd room.": "D’estate le mucche pascolano sull’altipiano del Cherz: tieni il cane al guinzaglio, come chiede l’ente, e lascia spazio alla mandria.",
+    "The gravel road serves the hut and the ski area and is ridden by mountain bikes: keep your dog close when a vehicle or bike passes.": "La strada sterrata serve il rifugio e l’area sciistica ed è percorsa dalle mountain bike: tieni il cane vicino quando passa un mezzo o una bici."
+  }
+}

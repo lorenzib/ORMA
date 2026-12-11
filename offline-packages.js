@@ -91,6 +91,7 @@
     'aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande': "Alpenzù Piccolo and Alpenzù Grande",
     'aosta-villair-chateau': "Château from Villair",
     'arabba-castello-di-andraz-passeggiata-per-famiglie': "Castello di Andraz",
+    'arabba-passo-campolongo-cherz': "Passo Campolongo to the Cherz plateau",
     'arco-sat-o609-monte-velo': "Monte Velo from Salve Regina",
     'arco-sentiero-dell-olivo': "The Sentiero dell’Olivo in Arco",
     'aschau-baernsee-naturerlebnisweg': "The Bärnsee nature trail near Aschau im Chiemgau",
@@ -1064,6 +1065,7 @@
     'veneto-anello-del-muccion': "Mucciòn Loop above Valdagno",
     'veneto-archeovia-campetto-cima-marana': "Archeovia Campetto to Cima Marana",
     'veneto-sentiero-dei-roccoli': "Roccoli Path from the Mucciòn",
+    'veneto-sentiero-di-santa-giuliana': "Santa Giuliana hill loop above Recoaro Terme",
     'veneto-sentiero-forte-enna': "Forte Enna Loop above Torrebelvicino",
     'veneto-tre-croci-bertagnoli-passo-laghetto': "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
     'veneto-tre-croci-marana-passo-della-porta': "Marana to Passo della Porta (CAI 203)",
@@ -1109,6 +1111,7 @@
     'winter-voels-voelser-weiher': "Völs to the Völser Weiher in winter",
     'wipptal-zum-obernbergersee': "To the Obernberger See",
     'zoldo-bosco-secolare': "Astragal to Villa through the old forest",
+    'zoldo-casera-la-grava-spiz-zuel': "Spiz Zuel from Casera della Grava",
     'zoldo-passo-duran-rifugio-carestiato': "Passo Duran to the Rifugio Carestiato",
     'zoldo-rifugio-bosconero': "Pontesei to the Rifugio Bosconero",
   };
