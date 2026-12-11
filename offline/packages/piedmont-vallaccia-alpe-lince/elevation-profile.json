@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vallaccia-alpe-lince",
+  "distanceKm": 8.9,
+  "ascentM": 658,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 575
+    },
+    {
+      "km": 0.7,
+      "elev": 710
+    },
+    {
+      "km": 1.4,
+      "elev": 833
+    },
+    {
+      "km": 2,
+      "elev": 893
+    },
+    {
+      "km": 2.7,
+      "elev": 999
+    },
+    {
+      "km": 3.3,
+      "elev": 1108
+    },
+    {
+      "km": 3.4,
+      "elev": 1107
+    },
+    {
+      "km": 4,
+      "elev": 1032
+    },
+    {
+      "km": 4.6,
+      "elev": 1014
+    },
+    {
+      "km": 5.3,
+      "elev": 1087
+    },
+    {
+      "km": 6,
+      "elev": 1028
+    },
+    {
+      "km": 6.6,
+      "elev": 931
+    },
+    {
+      "km": 7.3,
+      "elev": 859
+    },
+    {
+      "km": 8,
+      "elev": 764
+    },
+    {
+      "km": 8.7,
+      "elev": 590
+    },
+    {
+      "km": 8.9,
+      "elev": 575
+    }
+  ]
+}

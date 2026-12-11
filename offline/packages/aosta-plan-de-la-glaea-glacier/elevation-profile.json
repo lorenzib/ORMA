@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plan-de-la-glaea-glacier",
+  "distanceKm": 8.2,
+  "ascentM": 705,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1568
+    },
+    {
+      "km": 0.6,
+      "elev": 1655
+    },
+    {
+      "km": 1.3,
+      "elev": 1719
+    },
+    {
+      "km": 1.9,
+      "elev": 1800
+    },
+    {
+      "km": 2.5,
+      "elev": 1949
+    },
+    {
+      "km": 3.1,
+      "elev": 2090
+    },
+    {
+      "km": 3.7,
+      "elev": 2238
+    },
+    {
+      "km": 4.1,
+      "elev": 2270
+    },
+    {
+      "km": 4.3,
+      "elev": 2265
+    },
+    {
+      "km": 4.9,
+      "elev": 2135
+    },
+    {
+      "km": 5.5,
+      "elev": 1984
+    },
+    {
+      "km": 6.1,
+      "elev": 1858
+    },
+    {
+      "km": 6.8,
+      "elev": 1741
+    },
+    {
+      "km": 7.4,
+      "elev": 1678
+    },
+    {
+      "km": 8,
+      "elev": 1607
+    },
+    {
+      "km": 8.2,
+      "elev": 1568
+    }
+  ]
+}

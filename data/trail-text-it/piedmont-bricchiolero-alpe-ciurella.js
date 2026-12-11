@@ -1,0 +1,15 @@
+// piedmont-bricchiolero-alpe-ciurella in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 570B from Bricchiolero up through the woods past Bioleu, Muande Soffietti, Alpe Chioppero and Muande Bonavero to Alpe Ciurella, and back the same way": "il sentiero CAI 570B da Bricchiolero nel bosco passando per Bioleu, Muande Soffietti, Alpe Chioppero e Muande Bonavero fino all’Alpe Ciurella, e ritorno per la stessa via",
+  "CAI path 570B from Bricchiolero up through the woods past Bioleu, Muande Soffietti, Alpe Chioppero and Muande Bonavero to Alpe Ciurella, and back the same way: 6.1 km there and back with 444 m of climb, about 3 h 10.": "Il sentiero CAI 570B da Bricchiolero nel bosco passando per Bioleu, Muande Soffietti, Alpe Chioppero e Muande Bonavero fino all’Alpe Ciurella, e ritorno per la stessa via: 6,1 km andata e ritorno con 444 m di dislivello, circa 3 h 10.",
+  "Start at Bricchiolero: 3.1 km and about 316 m up to Alpe Ciurella, then the same way back, about 3 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Bricchiolero: 3,1 km e circa 316 m di salita fino all’Alpe Ciurella, poi ritorno per la stessa via, circa 3 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Bricchiolero, Rubiana, where CAI path 570B starts": "Bricchiolero, Rubiana, dove parte il sentiero CAI 570B",
+  "Route map of Alpe Ciurella from Bricchiolero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bricchiolero all’Alpe Ciurella: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Bricchiolero (Rubiana), at about 993 m. The red and white signs for CAI path 570B start here.": "Parti da Bricchiolero (Rubiana), a circa 993 m. Qui partono i segnavia bianco-rossi del sentiero CAI 570B.",
+  "Follow the signs for CAI path 570B past Bioleu, Muande Soffietti, Alpe Chioppero and Muande Bonavero to Alpe Ciurella. Come back the same way.": "Segui i segnavia del sentiero CAI 570B passando per Bioleu, Muande Soffietti, Alpe Chioppero e Muande Bonavero fino all’Alpe Ciurella. Torna per la stessa via.",
+  "CAI path 570B signs at Bricchiolero; Bioleu; Muande Soffietti; Alpe Chioppero; Muande Bonavero; Alpe Ciurella; back the same way.": "Segnavia del sentiero CAI 570B a Bricchiolero; Bioleu; Muande Soffietti; Alpe Chioppero; Muande Bonavero; Alpe Ciurella; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

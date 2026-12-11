@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ronchetto-domobianca",
+  "distanceKm": 7.9,
+  "ascentM": 760,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 314
+    },
+    {
+      "km": 0.2,
+      "elev": 304
+    },
+    {
+      "km": 0.6,
+      "elev": 395
+    },
+    {
+      "km": 1.2,
+      "elev": 507
+    },
+    {
+      "km": 1.8,
+      "elev": 633
+    },
+    {
+      "km": 2.4,
+      "elev": 773
+    },
+    {
+      "km": 3,
+      "elev": 892
+    },
+    {
+      "km": 3.6,
+      "elev": 1023
+    },
+    {
+      "km": 3.9,
+      "elev": 1076
+    },
+    {
+      "km": 4.1,
+      "elev": 1064
+    },
+    {
+      "km": 4.7,
+      "elev": 927
+    },
+    {
+      "km": 5.3,
+      "elev": 804
+    },
+    {
+      "km": 5.9,
+      "elev": 680
+    },
+    {
+      "km": 6.5,
+      "elev": 539
+    },
+    {
+      "km": 7.1,
+      "elev": 430
+    },
+    {
+      "km": 7.8,
+      "elev": 309
+    },
+    {
+      "km": 7.9,
+      "elev": 314
+    }
+  ]
+}

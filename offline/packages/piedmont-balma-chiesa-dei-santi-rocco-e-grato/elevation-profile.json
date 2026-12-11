@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-balma-chiesa-dei-santi-rocco-e-grato",
+  "distanceKm": 6.7,
+  "ascentM": 379,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 695
+    },
+    {
+      "km": 0.5,
+      "elev": 782
+    },
+    {
+      "km": 1,
+      "elev": 830
+    },
+    {
+      "km": 1.5,
+      "elev": 875
+    },
+    {
+      "km": 2.1,
+      "elev": 864
+    },
+    {
+      "km": 2.6,
+      "elev": 894
+    },
+    {
+      "km": 3.1,
+      "elev": 916
+    },
+    {
+      "km": 3.5,
+      "elev": 884
+    },
+    {
+      "km": 3.7,
+      "elev": 916
+    },
+    {
+      "km": 4,
+      "elev": 887
+    },
+    {
+      "km": 4.5,
+      "elev": 862
+    },
+    {
+      "km": 5,
+      "elev": 875
+    },
+    {
+      "km": 5.5,
+      "elev": 841
+    },
+    {
+      "km": 6.1,
+      "elev": 784
+    },
+    {
+      "km": 6.6,
+      "elev": 717
+    },
+    {
+      "km": 6.7,
+      "elev": 695
+    }
+  ]
+}

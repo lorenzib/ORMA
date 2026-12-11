@@ -1,0 +1,16 @@
+// piedmont-vallaccia-alpe-lince in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 631 from Vallaccia up through the woods past Stazione XIV, Morondo, Madonna and Oratorio della Madonna delle pecore to Alpe Lincé, and back the same way": "il sentiero 631 da Vallaccia nel bosco passando per Stazione XIV, Morondo, Madonna e Oratorio della Madonna delle pecore fino all’Alpe Lincé, e ritorno per la stessa via",
+  "Waymarked path 631 from Vallaccia up through the woods past Stazione XIV, Morondo, Madonna and Oratorio della Madonna delle pecore to Alpe Lincé, and back the same way: 8.9 km there and back with 658 m of climb, about 4 h 35.": "Il sentiero 631 da Vallaccia nel bosco passando per Stazione XIV, Morondo, Madonna e Oratorio della Madonna delle pecore fino all’Alpe Lincé, e ritorno per la stessa via: 8,9 km andata e ritorno con 658 m di dislivello, circa 4 h 35.",
+  "Start at Vallaccia: 4.4 km and about 531 m up to Alpe Lincé, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Vallaccia: 4,4 km e circa 531 m di salita fino all’Alpe Lincé, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 4.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Vallaccia, Varallo, where waymarked path 631 starts": "Vallaccia, Varallo, dove parte il sentiero 631",
+  "Route map of Alpe Lincé from Vallaccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vallaccia all’Alpe Lincé: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Vallaccia (Varallo), at about 576 m. The red and white signs for waymarked path 631 start here.": "Parti da Vallaccia (Varallo), a circa 576 m. Qui partono i segnavia bianco-rossi del sentiero 631.",
+  "Follow the signs for waymarked path 631 past Stazione XIV, Morondo, Madonna and Oratorio della Madonna delle pecore to Alpe Lincé. Come back the same way.": "Segui i segnavia del sentiero 631 passando per Stazione XIV, Morondo, Madonna e Oratorio della Madonna delle pecore fino all’Alpe Lincé. Torna per la stessa via.",
+  "Waymarked path 631 signs at Vallaccia; Stazione XIV; Morondo; Madonna; Oratorio della Madonna delle pecore; Alpe Lincé; back the same way.": "Segnavia del sentiero 631 a Vallaccia; Stazione XIV; Morondo; Madonna; Oratorio della Madonna delle pecore; Alpe Lincé; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

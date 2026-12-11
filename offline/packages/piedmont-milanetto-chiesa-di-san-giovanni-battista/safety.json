@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-milanetto-chiesa-di-san-giovanni-battista",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 126,
+    "highestPointM": 641,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 45.792121,
+    "lng": 8.452436,
+    "label": "Milanetto, Ameno, where waymarked path VU7A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Giovanni Battista from Milanetto": "Da Milanetto alla Chiesa di San Giovanni Battista",
+    "Milanetto, Ameno, where waymarked path VU7A starts": "Milanetto, Ameno, dove parte il sentiero VU7A",
+    "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

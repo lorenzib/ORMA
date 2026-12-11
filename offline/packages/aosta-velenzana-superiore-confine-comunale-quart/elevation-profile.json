@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-velenzana-superiore-confine-comunale-quart",
+  "distanceKm": 9.3,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.7,
+      "elev": 866
+    },
+    {
+      "km": 1.4,
+      "elev": 868
+    },
+    {
+      "km": 2.1,
+      "elev": 874
+    },
+    {
+      "km": 2.8,
+      "elev": 879
+    },
+    {
+      "km": 3.5,
+      "elev": 871
+    },
+    {
+      "km": 4.2,
+      "elev": 883
+    },
+    {
+      "km": 4.6,
+      "elev": 896
+    },
+    {
+      "km": 4.8,
+      "elev": 882
+    },
+    {
+      "km": 5.5,
+      "elev": 886
+    },
+    {
+      "km": 6.2,
+      "elev": 875
+    },
+    {
+      "km": 6.9,
+      "elev": 873
+    },
+    {
+      "km": 7.6,
+      "elev": 863
+    },
+    {
+      "km": 8.3,
+      "elev": 863
+    },
+    {
+      "km": 9.1,
+      "elev": 865
+    },
+    {
+      "km": 9.2,
+      "elev": 845
+    },
+    {
+      "km": 9.3,
+      "elev": 860
+    }
+  ]
+}

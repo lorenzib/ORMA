@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-casal-colle-della-margherita",
+  "distanceKm": 10.3,
+  "ascentM": 765,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1282
+    },
+    {
+      "km": 0.8,
+      "elev": 1419
+    },
+    {
+      "km": 1.6,
+      "elev": 1527
+    },
+    {
+      "km": 2.4,
+      "elev": 1649
+    },
+    {
+      "km": 3.1,
+      "elev": 1905
+    },
+    {
+      "km": 3.9,
+      "elev": 1989
+    },
+    {
+      "km": 4.7,
+      "elev": 1997
+    },
+    {
+      "km": 5.4,
+      "elev": 1993
+    },
+    {
+      "km": 5.7,
+      "elev": 2006
+    },
+    {
+      "km": 6.1,
+      "elev": 1987
+    },
+    {
+      "km": 6.9,
+      "elev": 1960
+    },
+    {
+      "km": 7.7,
+      "elev": 1746
+    },
+    {
+      "km": 8.5,
+      "elev": 1571
+    },
+    {
+      "km": 9.3,
+      "elev": 1445
+    },
+    {
+      "km": 10,
+      "elev": 1348
+    },
+    {
+      "km": 10.3,
+      "elev": 1282
+    }
+  ]
+}

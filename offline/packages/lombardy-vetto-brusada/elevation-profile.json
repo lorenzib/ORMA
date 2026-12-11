@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vetto-brusada",
+  "distanceKm": 3.6,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1042
+    },
+    {
+      "km": 0.1,
+      "elev": 1031
+    },
+    {
+      "km": 0.3,
+      "elev": 1062
+    },
+    {
+      "km": 0.5,
+      "elev": 1130
+    },
+    {
+      "km": 0.8,
+      "elev": 1217
+    },
+    {
+      "km": 1.1,
+      "elev": 1306
+    },
+    {
+      "km": 1.4,
+      "elev": 1405
+    },
+    {
+      "km": 1.6,
+      "elev": 1481
+    },
+    {
+      "km": 1.8,
+      "elev": 1507
+    },
+    {
+      "km": 1.9,
+      "elev": 1495
+    },
+    {
+      "km": 2.1,
+      "elev": 1432
+    },
+    {
+      "km": 2.4,
+      "elev": 1326
+    },
+    {
+      "km": 2.7,
+      "elev": 1235
+    },
+    {
+      "km": 3,
+      "elev": 1166
+    },
+    {
+      "km": 3.2,
+      "elev": 1075
+    },
+    {
+      "km": 3.5,
+      "elev": 1031
+    },
+    {
+      "km": 3.6,
+      "elev": 1042
+    }
+  ]
+}

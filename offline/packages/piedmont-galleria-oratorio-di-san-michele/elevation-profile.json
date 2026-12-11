@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-galleria-oratorio-di-san-michele",
+  "distanceKm": 13.4,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 578
+    },
+    {
+      "km": 1,
+      "elev": 683
+    },
+    {
+      "km": 2,
+      "elev": 751
+    },
+    {
+      "km": 3.1,
+      "elev": 757
+    },
+    {
+      "km": 4.1,
+      "elev": 758
+    },
+    {
+      "km": 5.1,
+      "elev": 718
+    },
+    {
+      "km": 6.1,
+      "elev": 744
+    },
+    {
+      "km": 6.9,
+      "elev": 699
+    },
+    {
+      "km": 8,
+      "elev": 751
+    },
+    {
+      "km": 9,
+      "elev": 740
+    },
+    {
+      "km": 10,
+      "elev": 736
+    },
+    {
+      "km": 10.5,
+      "elev": 774
+    },
+    {
+      "km": 11,
+      "elev": 754
+    },
+    {
+      "km": 12,
+      "elev": 702
+    },
+    {
+      "km": 13,
+      "elev": 603
+    },
+    {
+      "km": 13.4,
+      "elev": 578
+    }
+  ]
+}

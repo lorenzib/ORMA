@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bergia-meira-cucet",
+  "distanceKm": 5.1,
+  "ascentM": 109,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1288
+    },
+    {
+      "km": 0.4,
+      "elev": 1280
+    },
+    {
+      "km": 0.8,
+      "elev": 1296
+    },
+    {
+      "km": 1.2,
+      "elev": 1320
+    },
+    {
+      "km": 1.6,
+      "elev": 1339
+    },
+    {
+      "km": 1.9,
+      "elev": 1327
+    },
+    {
+      "km": 2.3,
+      "elev": 1315
+    },
+    {
+      "km": 2.5,
+      "elev": 1345
+    },
+    {
+      "km": 2.7,
+      "elev": 1326
+    },
+    {
+      "km": 3.1,
+      "elev": 1325
+    },
+    {
+      "km": 3.5,
+      "elev": 1339
+    },
+    {
+      "km": 3.9,
+      "elev": 1321
+    },
+    {
+      "km": 4.3,
+      "elev": 1292
+    },
+    {
+      "km": 4.7,
+      "elev": 1280
+    },
+    {
+      "km": 4.9,
+      "elev": 1264
+    },
+    {
+      "km": 5.1,
+      "elev": 1285
+    }
+  ]
+}

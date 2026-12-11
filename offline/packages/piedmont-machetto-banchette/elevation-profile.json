@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-machetto-banchette",
+  "distanceKm": 5.9,
+  "ascentM": 418,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 628
+    },
+    {
+      "km": 0.5,
+      "elev": 689
+    },
+    {
+      "km": 0.9,
+      "elev": 753
+    },
+    {
+      "km": 1.4,
+      "elev": 853
+    },
+    {
+      "km": 1.8,
+      "elev": 821
+    },
+    {
+      "km": 2.3,
+      "elev": 766
+    },
+    {
+      "km": 2.7,
+      "elev": 700
+    },
+    {
+      "km": 3.1,
+      "elev": 683
+    },
+    {
+      "km": 3.5,
+      "elev": 742
+    },
+    {
+      "km": 4,
+      "elev": 802
+    },
+    {
+      "km": 4.4,
+      "elev": 870
+    },
+    {
+      "km": 4.9,
+      "elev": 770
+    },
+    {
+      "km": 5.3,
+      "elev": 703
+    },
+    {
+      "km": 5.8,
+      "elev": 647
+    },
+    {
+      "km": 5.9,
+      "elev": 628
+    }
+  ]
+}

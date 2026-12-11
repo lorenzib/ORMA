@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-surrier-rifugio-chalet-de-lepee",
+  "distanceKm": 9.1,
+  "ascentM": 562,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1798
+    },
+    {
+      "km": 0.7,
+      "elev": 1852
+    },
+    {
+      "km": 1.4,
+      "elev": 1909
+    },
+    {
+      "km": 2.1,
+      "elev": 2012
+    },
+    {
+      "km": 2.8,
+      "elev": 2166
+    },
+    {
+      "km": 3.5,
+      "elev": 2255
+    },
+    {
+      "km": 4.2,
+      "elev": 2333
+    },
+    {
+      "km": 4.6,
+      "elev": 2364
+    },
+    {
+      "km": 4.8,
+      "elev": 2338
+    },
+    {
+      "km": 5.4,
+      "elev": 2300
+    },
+    {
+      "km": 6.1,
+      "elev": 2177
+    },
+    {
+      "km": 6.8,
+      "elev": 2059
+    },
+    {
+      "km": 7.5,
+      "elev": 1936
+    },
+    {
+      "km": 8.2,
+      "elev": 1869
+    },
+    {
+      "km": 8.9,
+      "elev": 1808
+    },
+    {
+      "km": 9.1,
+      "elev": 1798
+    }
+  ]
+}

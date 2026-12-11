@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-ronca-oga",
+  "distanceKm": 6.5,
+  "ascentM": 254,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1278
+    },
+    {
+      "km": 0.6,
+      "elev": 1403
+    },
+    {
+      "km": 1,
+      "elev": 1401
+    },
+    {
+      "km": 1.5,
+      "elev": 1424
+    },
+    {
+      "km": 2,
+      "elev": 1451
+    },
+    {
+      "km": 2.5,
+      "elev": 1478
+    },
+    {
+      "km": 2.6,
+      "elev": 1499
+    },
+    {
+      "km": 3,
+      "elev": 1477
+    },
+    {
+      "km": 3.4,
+      "elev": 1475
+    },
+    {
+      "km": 3.9,
+      "elev": 1492
+    },
+    {
+      "km": 4.4,
+      "elev": 1452
+    },
+    {
+      "km": 4.9,
+      "elev": 1421
+    },
+    {
+      "km": 5.4,
+      "elev": 1395
+    },
+    {
+      "km": 5.9,
+      "elev": 1395
+    },
+    {
+      "km": 6.4,
+      "elev": 1315
+    },
+    {
+      "km": 6.5,
+      "elev": 1278
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-col-san-giovanni-punta-sourela",
+  "distanceKm": 6,
+  "ascentM": 633,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1111
+    },
+    {
+      "km": 0.5,
+      "elev": 1227
+    },
+    {
+      "km": 0.9,
+      "elev": 1288
+    },
+    {
+      "km": 1.4,
+      "elev": 1394
+    },
+    {
+      "km": 1.8,
+      "elev": 1506
+    },
+    {
+      "km": 2.3,
+      "elev": 1581
+    },
+    {
+      "km": 2.8,
+      "elev": 1705
+    },
+    {
+      "km": 3,
+      "elev": 1751
+    },
+    {
+      "km": 3.1,
+      "elev": 1738
+    },
+    {
+      "km": 3.6,
+      "elev": 1614
+    },
+    {
+      "km": 4,
+      "elev": 1515
+    },
+    {
+      "km": 4.5,
+      "elev": 1433
+    },
+    {
+      "km": 4.9,
+      "elev": 1312
+    },
+    {
+      "km": 5.4,
+      "elev": 1264
+    },
+    {
+      "km": 5.9,
+      "elev": 1144
+    },
+    {
+      "km": 6,
+      "elev": 1111
+    }
+  ]
+}

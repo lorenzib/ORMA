@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-casciantanee-bocchetta-di-vallunga",
+  "distanceKm": 4.7,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 572
+    },
+    {
+      "km": 0.4,
+      "elev": 647
+    },
+    {
+      "km": 0.7,
+      "elev": 731
+    },
+    {
+      "km": 1.1,
+      "elev": 799
+    },
+    {
+      "km": 1.4,
+      "elev": 852
+    },
+    {
+      "km": 1.8,
+      "elev": 882
+    },
+    {
+      "km": 2,
+      "elev": 919
+    },
+    {
+      "km": 2.1,
+      "elev": 916
+    },
+    {
+      "km": 2.4,
+      "elev": 919
+    },
+    {
+      "km": 2.8,
+      "elev": 901
+    },
+    {
+      "km": 3.1,
+      "elev": 837
+    },
+    {
+      "km": 3.5,
+      "elev": 803
+    },
+    {
+      "km": 3.8,
+      "elev": 761
+    },
+    {
+      "km": 4.2,
+      "elev": 670
+    },
+    {
+      "km": 4.5,
+      "elev": 587
+    },
+    {
+      "km": 4.7,
+      "elev": 572
+    }
+  ]
+}

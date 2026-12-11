@@ -1,0 +1,15 @@
+// piedmont-millaures-grange-suppas in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 759 from Millaures up through the woods past Sant'Andrea Apostolo, San Rocco, Gleise and Sant'Eldrado to Grange Suppas, and back the same way": "il sentiero 759 da Millaures nel bosco passando per Sant'Andrea Apostolo, San Rocco, Gleise e Sant'Eldrado fino alle Grange Suppas, e ritorno per la stessa via",
+  "Waymarked path 759 from Millaures up through the woods past Sant'Andrea Apostolo, San Rocco, Gleise and Sant'Eldrado to Grange Suppas, and back the same way: 5.8 km there and back with 350 m of climb, about 2 h 35.": "Il sentiero 759 da Millaures nel bosco passando per Sant'Andrea Apostolo, San Rocco, Gleise e Sant'Eldrado fino alle Grange Suppas, e ritorno per la stessa via: 5,8 km andata e ritorno con 350 m di dislivello, circa 2 h 35.",
+  "Start at Millaures: 2.9 km and about 296 m up to Grange Suppas, then the same way back, about 2 h 35 in all, measured by ORMA. The top is at about 1,626 m, where snow lies late: a walk for summer and early autumn.": "Parti da Millaures: 2,9 km e circa 296 m di salita fino alle Grange Suppas, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Il punto più alto è a circa 1.626 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Millaures, Bardonecchia, where waymarked path 759 starts": "Millaures, Bardonecchia, dove parte il sentiero 759",
+  "Route map of Grange Suppas from Millaures: its line and its climb, drawn by ORMA": "Mappa del percorso Da Millaures alle Grange Suppas: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Millaures (Bardonecchia), at about 1,385 m. The red and white signs for waymarked path 759 start here.": "Parti da Millaures (Bardonecchia), a circa 1.385 m. Qui partono i segnavia bianco-rossi del sentiero 759.",
+  "Follow the signs for waymarked path 759 past Sant'Andrea Apostolo, San Rocco, Gleise and Sant'Eldrado to Grange Suppas. Come back the same way.": "Segui i segnavia del sentiero 759 passando per Sant'Andrea Apostolo, San Rocco, Gleise e Sant'Eldrado fino alle Grange Suppas. Torna per la stessa via.",
+  "Waymarked path 759 signs at Millaures; Sant'Andrea Apostolo; San Rocco; Gleise; Sant'Eldrado; Grange Suppas; back the same way.": "Segnavia del sentiero 759 a Millaures; Sant'Andrea Apostolo; San Rocco; Gleise; Sant'Eldrado; Grange Suppas; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

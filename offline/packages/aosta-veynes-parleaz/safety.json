@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-veynes-parleaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 488,
+    "highestPointM": 1270,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.755883,
+    "lng": 7.35722,
+    "label": "Veynes, Saint-Christophe, where waymarked path 26A starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7556194,
+      "lng": 7.3572947,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7564694,
+      "lng": 7.3566812,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7720296,
+      "lng": 7.3476243,
+      "label": "Parleaz",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7721598,
+      "lng": 7.3476963,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7721331,
+      "lng": 7.3465099,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Parléaz from Veynes": "Da Veynes a Parléaz",
+    "Veynes, Saint-Christophe, where waymarked path 26A starts": "Veynes, Saint-Christophe, dove parte il sentiero 26A",
+    "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}
