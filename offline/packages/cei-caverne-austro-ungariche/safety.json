@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cei-caverne-austro-ungariche",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 178,
+    "highestPointM": 1105,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.947161,
+    "lng": 11.014865,
+    "label": "The car park at the Lago di Cei, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9473579,
+      "lng": 11.0146861,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks about 340 m of the path each way as a mountain path (T2), steep at first and narrow higher up, across a scree: wear proper shoes and keep your dog close.",
+    "The first and last 130 m or so are on the SP20 by the Lago di Cei: keep your dog on a short lead on the road.",
+    "The caverns and the tunnel are First World War works: keep your dog on its lead and out of them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Austro-Hungarian caverns above Lago di Cei": "Caverne austro-ungariche a Cei",
+    "The car park at the Lago di Cei, the published start": "Il parcheggio del lago di Cei, la partenza ufficiale",
+    "OSM marks about 340 m of the path each way as a mountain path (T2), steep at first and narrow higher up, across a scree: wear proper shoes and keep your dog close.": "OSM segna circa 340 m del sentiero, a ogni passaggio, come sentiero di montagna (T2), ripido all’inizio e più stretto in alto, con un ghiaione: porta scarpe adatte e tieni il cane vicino.",
+    "The first and last 130 m or so are on the SP20 by the Lago di Cei: keep your dog on a short lead on the road.": "I primi e gli ultimi 130 m circa sono sulla SP20 vicino al lago di Cei: sulla strada tieni il cane al guinzaglio corto.",
+    "The caverns and the tunnel are First World War works: keep your dog on its lead and out of them.": "Le caverne e la galleria sono opere della Grande Guerra: tieni il cane al guinzaglio e fuori da esse."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-salt-dela-volp",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 346,
+    "highestPointM": 1533,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.91608,
+    "lng": 11.171941,
+    "label": "Via Roma in the centre of Folgaria, by the Casa del Miele, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9163751,
+      "lng": 11.1709422,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9153964,
+      "lng": 11.1725685,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9273299,
+      "lng": 11.1905332,
+      "label": "Sorgente Fontanelle",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Alpe Cimbra grades the walk Media: the climb is steady and can tire walkers who are not fit; OSM marks about 190 m of the way there and back as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The Salt dela Volp is a rocky knoll above a drop: the board says not to lean out and to stay by the bench; keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Folgaria up to the Salt dela Volp": "Salita al Salt dela volp da Folgaria",
+    "Via Roma in the centre of Folgaria, by the Casa del Miele, the published start": "Via Roma nel centro di Folgaria, vicino alla Casa del Miele, la partenza ufficiale",
+    "APT Alpe Cimbra grades the walk Media: the climb is steady and can tire walkers who are not fit; OSM marks about 190 m of the way there and back as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Alpe Cimbra classifica il percorso Media: la salita è progressiva e può mettere in difficoltà chi non è allenato; OSM segna circa 190 m tra andata e ritorno come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The Salt dela Volp is a rocky knoll above a drop: the board says not to lean out and to stay by the bench; keep your dog on a short lead there.": "Il Salt dela volp è un dosso roccioso sopra un salto: l’APT raccomanda di non sporgersi e di restare vicino alla panchina; lì tieni il cane al guinzaglio corto."
+  }
+}

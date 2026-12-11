@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-guardia-paese-dipinto",
+  "distanceKm": 9.6,
+  "ascentM": 341,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 871
+    },
+    {
+      "km": 0.6,
+      "elev": 830
+    },
+    {
+      "km": 0.7,
+      "elev": 843
+    },
+    {
+      "km": 1.5,
+      "elev": 912
+    },
+    {
+      "km": 2.2,
+      "elev": 924
+    },
+    {
+      "km": 2.9,
+      "elev": 971
+    },
+    {
+      "km": 3.7,
+      "elev": 1013
+    },
+    {
+      "km": 4.4,
+      "elev": 1047
+    },
+    {
+      "km": 4.8,
+      "elev": 1118
+    },
+    {
+      "km": 5,
+      "elev": 1071
+    },
+    {
+      "km": 5.7,
+      "elev": 1008
+    },
+    {
+      "km": 6.5,
+      "elev": 965
+    },
+    {
+      "km": 7.2,
+      "elev": 931
+    },
+    {
+      "km": 8,
+      "elev": 885
+    },
+    {
+      "km": 8.7,
+      "elev": 895
+    },
+    {
+      "km": 9.4,
+      "elev": 913
+    },
+    {
+      "km": 9.6,
+      "elev": 871
+    }
+  ]
+}

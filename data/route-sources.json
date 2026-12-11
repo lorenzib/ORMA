@@ -8153,6 +8153,174 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "vallarsa-arlanch-riva": {
+      "url": "https://www.outdooractive.com/it/r/67658397",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Da Arlanch a Riva di Vallarsa",
+      "quote": "Distanza 2,3 km · Durata 0:55 h · Salita 171 m · Discesa 2 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "vigolana-anza-rossa": {
+      "url": "https://www.outdooractive.com/it/r/38044323",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "Il sentiero dell’Anza Rossa 11",
+      "quote": "Distanza 4,5 km · Durata 1:30 h · Salita 132 m · Discesa 132 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "vigolana-torrente-centa": {
+      "url": "https://www.outdooractive.com/it/r/6136664",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "Torrente Centa e il suo parco fluviale",
+      "quote": "Distanza 4,1 km · Durata 1:08 h · Salita 83 m · Discesa 95 m · Difficoltà Facile (T) · “Il ritorno avviene per la stessa strada”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "cei-caverne-austro-ungariche": {
+      "url": "https://www.outdooractive.com/it/r/804434041",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Caverne Austro-Ungariche a Cei",
+      "quote": "Distanza 0,9 km · Durata 0:35 h · Salita 178 m · Discesa 0 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "cei-malga-cimana": {
+      "url": "https://www.outdooractive.com/it/r/38724327",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Lago di Cei - Malga Cimana",
+      "quote": "Distanza 6,1 km · Durata 2:23 h · Salita 277 m · Discesa 275 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "vallarsa-sentiero-degli-animali": {
+      "url": "https://www.outdooractive.com/it/r/801322956",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Sentiero degli Animali",
+      "quote": "Distanza 2 km · Durata 0:40 h · Salita 79 m · Discesa 80 m · Difficoltà Facile · Stato Aperto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "avio-patriarca-del-baldo": {
+      "url": "https://www.outdooractive.com/it/r/802805539",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Dal Pian della Cenere al Patriarca del Baldo",
+      "quote": "Distanza 1,3 km · Durata 0:45 h · Salita 263 m · Discesa 13 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "folgaria-guardia-paese-dipinto": {
+      "url": "https://www.outdooractive.com/it/r/18292423",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "8 - A Guardia, il paese dipinto",
+      "quote": "Distanza 4,7 km · Durata 1:50 h · Salita 296 m · Discesa 45 m · Difficoltà Media · “Si ritorna per la stessa via”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "carbonare-giro-del-diaol": {
+      "url": "https://www.outdooractive.com/it/r/18311985",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "34 - Giro del diaol",
+      "quote": "Distanza 4,5 km · Durata 1:22 h · Salita 170 m · Discesa 170 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "san-sebastiano-giro-del-mulpoch": {
+      "url": "https://www.outdooractive.com/it/r/18295291",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "28 - Giro del Mülpoch",
+      "quote": "Distanza 2,3 km · Durata 0:45 h · Salita 95 m · Discesa 109 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "folgaria-sentiero-dei-faggi": {
+      "url": "https://www.outdooractive.com/it/r/18279824",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "4 - Sentiero dei faggi",
+      "quote": "Distanza 1,8 km · Durata 0:35 h · Salita 85 m · Discesa 89 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "folgaria-giro-dell-orrido": {
+      "url": "https://www.outdooractive.com/it/r/18279785",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "3 - Giro dell'Orrido",
+      "quote": "Distanza 2,2 km · Durata 0:47 h · Salita 128 m · Discesa 126 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "guardia-monte-finonchio": {
+      "url": "https://www.outdooractive.com/it/r/24367251",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E104B - Guardia - monte Finonchio",
+      "quote": "Distanza 2,6 km · Durata 1:19 h · Salita 485 m · Discesa 35 m · Difficoltà Media · “Piuttosto impegnativo (salita), si svolge tutto in area forestale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "castel-condino-boniprati": {
+      "url": "https://www.outdooractive.com/it/r/803267947",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Castel Condino - Boniprati",
+      "quote": "Distanza 3,1 km · Durata 1:30 h · Salita 310 m · Discesa 10 m · Difficoltà T1 Facile · “Per il ritorno ripercorrere il percorso a ritroso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "fondo-sentiero-erica-lago-smeraldo": {
+      "url": "https://www.outdooractive.com/it/r/54091520",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Sentiero dell'Erica sopra il lago Smeraldo a Fondo",
+      "quote": "Distanza 2,7 km · Durata 0:55 h · Salita 147 m · Discesa 147 m · Difficoltà Facile · “un giro ad anello che si sviluppa nel bosco”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "bocenago-cascata-masanel": {
+      "url": "https://www.outdooractive.com/it/r/19628966",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Cascata del Masanel",
+      "quote": "Distanza 2,4 km · Durata 0:57 h · Salita 116 m · Discesa 116 m · Difficoltà Facile · “indicato anche per bambini a partire dai 6-9 anni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "dambel-lez-di-dambel": {
+      "url": "https://www.outdooractive.com/it/r/21438685",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Il Lez di Dambel",
+      "quote": "Distanza 9,8 km · Durata 3:00 h · Salita 90 m · Discesa 90 m · Difficoltà Facile · “Il ritorno può essere fatto ripercorrendo a ritroso il sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "bresimo-castello-altaguardia": {
+      "url": "https://www.outdooractive.com/it/r/10677836",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Da Bresimo al panoramico Castello d'Altaguardia",
+      "quote": "Distanza 4,5 km · Durata 1:30 h · Salita 250 m · Discesa 250 m · Difficoltà Facile (T) · “Da qui si fa ritorno a Baselga di Bresimo come per l’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "castelfondo-lez-di-dovena": {
+      "url": "https://www.outdooractive.com/it/r/45889531",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Lez di Dovena",
+      "quote": "Distanza 7,3 km · Durata 2:15 h · Salita 140 m · Discesa 140 m · Difficoltà Facile · “Per il rientro si ripercorre il medesimo sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "castello-tesino-percorso-fradea": {
+      "url": "https://www.outdooractive.com/it/r/14255652",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Percorso di Fradea",
+      "quote": "Distanza 7,3 km · Durata 2:55 h · Salita 337 m · Discesa 337 m · Difficoltà Media (E) · “Questo itinerario ad anello”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
+    },
+    "folgaria-salt-dela-volp": {
+      "url": "https://www.outdooractive.com/it/r/18292329",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "6 - Salita al Salt dela volp",
+      "quote": "Distanza 2,5 km · Durata 1:12 h · Salita 346 m · Discesa 0 m · Difficoltà Media · “Si rientra per la stessa via”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T20:00:00.000Z"
     }
   }
 }

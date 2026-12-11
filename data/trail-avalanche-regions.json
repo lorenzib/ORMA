@@ -616,6 +616,12 @@
       ],
       "highPoint": 1279
     },
+    "avio-patriarca-del-baldo": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 1292
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "regions": [
         "DE-BY-40",
@@ -701,6 +707,12 @@
       ],
       "highPoint": 1066
     },
+    "bocenago-cascata-masanel": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 831
+    },
     "bondone-viote-bocca-dei-vaioni": {
       "regions": [
         "IT-32-TN-03"
@@ -754,6 +766,12 @@
         "IT-32-TN-12"
       ],
       "highPoint": 1577
+    },
+    "bresimo-castello-altaguardia": {
+      "regions": [
+        "IT-32-TN-20"
+      ],
+      "highPoint": 1341
     },
     "bresimo-sat-bordolona-passo-alplaner": {
       "regions": [
@@ -935,11 +953,48 @@
       ],
       "highPoint": 506
     },
+    "carbonare-giro-del-diaol": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1171
+    },
+    "castel-condino-boniprati": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1191
+    },
+    "castelfondo-lez-di-dovena": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1279
+    },
+    "castello-tesino-percorso-fradea": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1379
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 796
+    },
+    "cei-caverne-austro-ungariche": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1161
+    },
+    "cei-malga-cimana": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1200
     },
     "cembra-castello-segonzano": {
       "regions": [
@@ -1130,6 +1185,12 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2039
+    },
+    "dambel-lez-di-dambel": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 907
     },
     "dents-du-midi-champoussin-frachette": {
       "regions": [
@@ -1640,6 +1701,36 @@
       ],
       "highPoint": 1200
     },
+    "folgaria-giro-dell-orrido": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1289
+    },
+    "folgaria-guardia-paese-dipinto": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1118
+    },
+    "folgaria-salt-dela-volp": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1533
+    },
+    "folgaria-sentiero-dei-faggi": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1255
+    },
+    "fondo-sentiero-erica-lago-smeraldo": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1163
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "regions": [
         "IT-32-TN-06",
@@ -1852,6 +1943,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 790
+    },
+    "guardia-monte-finonchio": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1442
     },
     "hall-wattens-baumkirchner-tal": {
       "regions": [
@@ -4306,6 +4403,13 @@
       ],
       "highPoint": 2058
     },
+    "san-sebastiano-giro-del-mulpoch": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1383
+    },
     "santa-maddalena": {
       "regions": [
         "IT-32-BZ-18",
@@ -5246,6 +5350,18 @@
       ],
       "highPoint": 1374
     },
+    "vallarsa-arlanch-riva": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 722
+    },
+    "vallarsa-sentiero-degli-animali": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 892
+    },
     "valle-gesso-colletto-della-lausa": {
       "regions": [
         "IT-21-CN-02",
@@ -5562,6 +5678,18 @@
         "CH-5222"
       ],
       "highPoint": 1938
+    },
+    "vigolana-anza-rossa": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 821
+    },
+    "vigolana-torrente-centa": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 664
     },
     "villach-hundsmarhof": {
       "regions": [

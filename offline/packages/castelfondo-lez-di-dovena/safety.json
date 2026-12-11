@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelfondo-lez-di-dovena",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 140,
+    "highestPointM": 1279,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.475499,
+    "lng": 11.105805,
+    "label": "The Rifugio Arnica at the Regole di Castelfondo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk follows the paved commune road from the Rifugio Arnica for about 1 km each way: keep your dog on a short lead there.",
+    "The Dovena reservoir is fenced and stands on the edge of the high rock wall of the Canyon del Mondino: keep your dog on its lead and away from the edge.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Lez di Dovena from the Rifugio Arnica": "Il Lez di Dovena dal Rifugio Arnica",
+    "The Rifugio Arnica at the Regole di Castelfondo, the published start": "Il Rifugio Arnica alle Regole di Castelfondo, la partenza ufficiale",
+    "The walk follows the paved commune road from the Rifugio Arnica for about 1 km each way: keep your dog on a short lead there.": "Il percorso segue la strada comunale asfaltata dal Rifugio Arnica per circa 1 km all’andata e al ritorno: lì tieni il cane al guinzaglio corto.",
+    "The Dovena reservoir is fenced and stands on the edge of the high rock wall of the Canyon del Mondino: keep your dog on its lead and away from the edge.": "Il bacino di Dovena è recintato e sorge sul bordo dell’alta parete rocciosa del Canyon del Mondino: tieni il cane al guinzaglio e lontano dal bordo."
+  }
+}

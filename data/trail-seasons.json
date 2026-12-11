@@ -1557,6 +1557,18 @@
         }
       }
     },
+    "avio-patriarca-del-baldo": {
+      "highPoint": 1292,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1292
+      }
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "highPoint": 1225,
       "recommended": {
@@ -1756,6 +1768,18 @@
         "highPoint": 1066
       }
     },
+    "bocenago-cascata-masanel": {
+      "highPoint": 831,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 831
+      }
+    },
     "bondone-viote-bocca-dei-vaioni": {
       "highPoint": 1701,
       "snow": {
@@ -1892,6 +1916,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1577
+      }
+    },
+    "bresimo-castello-altaguardia": {
+      "highPoint": 1341,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1341
       }
     },
     "bresimo-sat-bordolona-passo-alplaner": {
@@ -2345,6 +2381,54 @@
         "highPoint": 506
       }
     },
+    "carbonare-giro-del-diaol": {
+      "highPoint": 1171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1171
+      }
+    },
+    "castel-condino-boniprati": {
+      "highPoint": 1191,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1191
+      }
+    },
+    "castelfondo-lez-di-dovena": {
+      "highPoint": 1279,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1279
+      }
+    },
+    "castello-tesino-percorso-fradea": {
+      "highPoint": 1379,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1379
+      }
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "highPoint": 796,
       "snow": {
@@ -2355,6 +2439,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 796
+      }
+    },
+    "cei-caverne-austro-ungariche": {
+      "highPoint": 1161,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1161
+      }
+    },
+    "cei-malga-cimana": {
+      "highPoint": 1200,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1200
       }
     },
     "cembra-castello-segonzano": {
@@ -2859,6 +2967,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2404
+      }
+    },
+    "dambel-lez-di-dambel": {
+      "highPoint": 907,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 907
       }
     },
     "dents-du-midi-champoussin-frachette": {
@@ -4307,6 +4427,54 @@
         }
       }
     },
+    "folgaria-giro-dell-orrido": {
+      "highPoint": 1289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1289
+      }
+    },
+    "folgaria-guardia-paese-dipinto": {
+      "highPoint": 1118,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1118
+      }
+    },
+    "folgaria-sentiero-dei-faggi": {
+      "highPoint": 1255,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1255
+      }
+    },
+    "fondo-sentiero-erica-lago-smeraldo": {
+      "highPoint": 1163,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1163
+      }
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "highPoint": 1206,
       "snow": {
@@ -4875,6 +5043,18 @@
           "url": "https://www.outdooractive.com/it/r/805502035",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "guardia-monte-finonchio": {
+      "highPoint": 1442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1442
       }
     },
     "hall-wattens-baumkirchner-tal": {
@@ -12388,6 +12568,18 @@
         }
       }
     },
+    "san-sebastiano-giro-del-mulpoch": {
+      "highPoint": 1383,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1383
+      }
+    },
     "santa-maddalena": {
       "highPoint": 1352,
       "snow": {
@@ -15169,6 +15361,30 @@
         }
       }
     },
+    "vallarsa-arlanch-riva": {
+      "highPoint": 722,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 722
+      }
+    },
+    "vallarsa-sentiero-degli-animali": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
+      }
+    },
     "valle-gesso-colletto-della-lausa": {
       "highPoint": 1293,
       "snow": {
@@ -15918,6 +16134,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1938
+      }
+    },
+    "vigolana-anza-rossa": {
+      "highPoint": 821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 821
+      }
+    },
+    "vigolana-torrente-centa": {
+      "highPoint": 664,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 664
       }
     },
     "villach-hundsmarhof": {
@@ -17444,6 +17684,18 @@
           "url": "https://www.outdooractive.com/it/r/293393873",
           "accessedAt": "2026-11-23"
         }
+      }
+    },
+    "folgaria-salt-dela-volp": {
+      "highPoint": 1533,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1533
       }
     }
   }

@@ -511,6 +511,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "avio-patriarca-del-baldo": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 12
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
@@ -576,6 +581,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bocenago-cascata-masanel": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 11
+    },
     "bondone-viote-bocca-dei-vaioni": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -620,6 +630,11 @@
       "hours": 6.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "bresimo-castello-altaguardia": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 19
     },
     "bresimo-sat-bordolona-passo-alplaner": {
       "hours": 5.2,
@@ -766,10 +781,40 @@
       "noSunShare": 0,
       "points": 20
     },
+    "carbonare-giro-del-diaol": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castel-condino-boniprati": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castelfondo-lez-di-dovena": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castello-tesino-percorso-fradea": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
       "noSunShare": 0,
       "points": 19
+    },
+    "cei-caverne-austro-ungariche": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "cei-malga-cimana": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "cembra-castello-segonzano": {
       "hours": 5.4,
@@ -924,6 +969,11 @@
     "cortina-zumeles-val-padeon": {
       "hours": 4,
       "noSunShare": 0.15,
+      "points": 20
+    },
+    "dambel-lez-di-dambel": {
+      "hours": 5.8,
+      "noSunShare": 0,
       "points": 20
     },
     "dents-du-midi-champoussin-frachette": {
@@ -1326,6 +1376,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "folgaria-giro-dell-orrido": {
+      "hours": 5.8,
+      "noSunShare": 0.1,
+      "points": 10
+    },
+    "folgaria-guardia-paese-dipinto": {
+      "hours": 2,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "folgaria-salt-dela-volp": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "folgaria-sentiero-dei-faggi": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "fondo-sentiero-erica-lago-smeraldo": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 13
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -1495,6 +1570,11 @@
       "hours": 2.7,
       "noSunShare": 0.07,
       "points": 14
+    },
+    "guardia-monte-finonchio": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "hall-wattens-baumkirchner-tal": {
       "hours": 5.7,
@@ -4006,6 +4086,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "san-sebastiano-giro-del-mulpoch": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 11
+    },
     "santa-maddalena": {
       "hours": 4.5,
       "noSunShare": 0,
@@ -4791,6 +4876,16 @@
       "noSunShare": 0,
       "points": 6
     },
+    "vallarsa-arlanch-riva": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "vallarsa-sentiero-degli-animali": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 10
+    },
     "valle-gesso-colletto-della-lausa": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -5050,6 +5145,16 @@
       "hours": 6.1,
       "noSunShare": 0,
       "points": 20
+    },
+    "vigolana-anza-rossa": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "vigolana-torrente-centa": {
+      "hours": 2.4,
+      "noSunShare": 0,
+      "points": 18
     },
     "villach-hundsmarhof": {
       "hours": 4.8,

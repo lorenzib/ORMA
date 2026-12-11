@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-sebastiano-giro-del-mulpoch",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 2.3,
+    "ascentM": 95,
+    "highestPointM": 1382,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.925164,
+    "lng": 11.213289,
+    "label": "The church of San Sebastiano, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "APT Alpe Cimbra grades the walk Media and the first climb is steep; OSM marks about 320 m of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Giro del Mülpoch from San Sebastiano": "Giro del Mülpoch da San Sebastiano",
+    "The church of San Sebastiano, the published start": "La chiesa di San Sebastiano, la partenza ufficiale",
+    "APT Alpe Cimbra grades the walk Media and the first climb is steep; OSM marks about 320 m of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Alpe Cimbra classifica il percorso Media e il primo tratto in salita è ripido; OSM segna circa 320 m del sentiero come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}

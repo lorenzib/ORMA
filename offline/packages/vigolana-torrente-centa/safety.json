@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vigolana-torrente-centa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 83,
+    "highestPointM": 636,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.974529,
+    "lng": 11.244198,
+    "label": "The car park at the Speck Stube in località Conci, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Beyond the gravel flat above the Po Alt the path has been washed out by the stream: turn there and don’t try to go on.",
+    "The track follows the Torrente Centa past weirs and waterfalls: keep your dog away from the edges and out of the stream when the water is high.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the Torrente Centa river park": "Il Torrente Centa e il suo parco fluviale",
+    "The car park at the Speck Stube in località Conci, the published start": "Il parcheggio della Speck Stube in località Conci, la partenza ufficiale",
+    "Beyond the gravel flat above the Po Alt the path has been washed out by the stream: turn there and don’t try to go on.": "Oltre il pianoro di ghiaia sopra il Po Alt il sentiero è stato rovinato dal torrente: torna indietro lì e non proseguire.",
+    "The track follows the Torrente Centa past weirs and waterfalls: keep your dog away from the edges and out of the stream when the water is high.": "Il percorso segue il Torrente Centa tra briglie e cascate: tieni il cane lontano dai bordi e fuori dal torrente quando l’acqua è alta."
+  }
+}
