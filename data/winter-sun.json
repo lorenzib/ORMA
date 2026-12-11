@@ -3886,6 +3886,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-balade-de-l-observatoire": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-barre-de-cuers": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -3901,9 +3906,34 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-cabredor-les-arcs": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-cales-lamanon": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "hours": 7,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chateau-de-tourris": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-chemin-d-engardin": {
       "hours": 5.8,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     },
     "provence-cime-du-cheiron": {
@@ -3926,8 +3956,18 @@
       "noSunShare": 0,
       "points": 13
     },
+    "provence-dalle-a-empreintes-viens": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-defens-des-colettes": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -3941,8 +3981,48 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-gros-cerveau-sanary": {
+      "hours": 7.8,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-la-lebriere": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 17
+    },
     "provence-le-fayet-comps": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-charbonnieres": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-terriers-les-arcs": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-lachens-la-bastide": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-major": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -3951,8 +4031,43 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-moulin-de-gournie-le-muy": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-ocres-des-blaces": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pelenc-moissac": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pont-des-fees-grimaud": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "provence-quatre-freres-decouverte": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "provence-quatre-freres-le-beausset": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-saint-amas-viens": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -3970,6 +4085,21 @@
       "hours": 7.7,
       "noSunShare": 0,
       "points": 17
+    },
+    "provence-tete-de-cade": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-valmouriane-saint-remy": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,

@@ -12061,6 +12061,18 @@
         "highPoint": 836
       }
     },
+    "provence-balade-de-l-observatoire": {
+      "highPoint": 635,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 635
+      }
+    },
     "provence-barre-de-cuers": {
       "highPoint": 617,
       "snow": {
@@ -12097,6 +12109,54 @@
         "highPoint": 826
       }
     },
+    "provence-cabredor-les-arcs": {
+      "highPoint": 170,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 170
+      }
+    },
+    "provence-cales-lamanon": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
+      }
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "highPoint": 507,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 507
+      }
+    },
+    "provence-chateau-de-tourris": {
+      "highPoint": 400,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 400
+      }
+    },
     "provence-chemin-d-engardin": {
       "highPoint": 430,
       "snow": {
@@ -12107,6 +12167,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 430
+      }
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "highPoint": 597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 597
       }
     },
     "provence-cime-du-cheiron": {
@@ -12159,6 +12231,18 @@
         "highPoint": 1152
       }
     },
+    "provence-dalle-a-empreintes-viens": {
+      "highPoint": 671,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 671
+      }
+    },
     "provence-defens-des-colettes": {
       "highPoint": 1361,
       "snow": {
@@ -12169,6 +12253,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1361
+      }
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "highPoint": 692,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 692
       }
     },
     "provence-ferme-brulee-demandolx": {
@@ -12195,6 +12291,42 @@
         "highPoint": 552
       }
     },
+    "provence-gros-cerveau-sanary": {
+      "highPoint": 427,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 427
+      }
+    },
+    "provence-la-lebriere": {
+      "highPoint": 759,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 759
+      }
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "highPoint": 221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 221
+      }
+    },
     "provence-le-fayet-comps": {
       "highPoint": 1162,
       "snow": {
@@ -12205,6 +12337,68 @@
         ],
         "likelihood": "possible",
         "highPoint": 1162
+      }
+    },
+    "provence-les-charbonnieres": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
+      }
+    },
+    "provence-les-terriers-les-arcs": {
+      "highPoint": 332,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 332
+      }
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
+      }
+    },
+    "provence-mont-lachens-la-bastide": {
+      "highPoint": 1664,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1664
+      }
+    },
+    "provence-mont-major": {
+      "highPoint": 578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 578
       }
     },
     "provence-mont-vial": {
@@ -12219,6 +12413,42 @@
         "highPoint": 1531
       }
     },
+    "provence-moulin-de-gournie-le-muy": {
+      "highPoint": 256,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 256
+      }
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "highPoint": 313,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 313
+      }
+    },
+    "provence-ocres-des-blaces": {
+      "highPoint": 513,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 513
+      }
+    },
     "provence-pelenc-moissac": {
       "highPoint": 581,
       "snow": {
@@ -12229,6 +12459,54 @@
         ],
         "likelihood": "occasional",
         "highPoint": 581
+      }
+    },
+    "provence-pont-des-fees-grimaud": {
+      "highPoint": 102,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 102
+      }
+    },
+    "provence-quatre-freres-decouverte": {
+      "highPoint": 381,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 381
+      }
+    },
+    "provence-quatre-freres-le-beausset": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
+      }
+    },
+    "provence-saint-amas-viens": {
+      "highPoint": 688,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 688
       }
     },
     "provence-sentier-des-muletiers": {
@@ -12265,6 +12543,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1228
+      }
+    },
+    "provence-tete-de-cade": {
+      "highPoint": 523,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 523
+      }
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "highPoint": 360,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 360
+      }
+    },
+    "provence-valmouriane-saint-remy": {
+      "highPoint": 285,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 285
       }
     },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
