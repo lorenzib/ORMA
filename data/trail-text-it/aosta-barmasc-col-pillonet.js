@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the signs for waymarked path 2A past Alpe Corneuil to Col Pillonet. Come back the same way.": "Segui i segnavia del sentiero 2A passando per Alpe Corneuil fino al Col Pillonet. Torna per la stessa via.",
   "Waymarked path 2A signs at Barmasc; Alpe Corneuil; Col Pillonet; back the same way.": "Segnavia del sentiero 2A a Barmasc; Alpe Corneuil; Col Pillonet; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Fonte di devozione": "Fonte di devozione",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

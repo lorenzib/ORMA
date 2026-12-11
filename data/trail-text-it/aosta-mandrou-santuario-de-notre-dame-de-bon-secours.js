@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the signs for waymarked path 5 to Santuario de Notre Dame de Bon Secours. Come back the same way.": "Segui i segnavia del sentiero 5 fino al Santuario de Notre Dame de Bon Secours. Torna per la stessa via.",
   "Waymarked path 5 signs at Mandrou; Santuario de Notre Dame de Bon Secours; back the same way.": "Segnavia del sentiero 5 a Mandrou; Santuario de Notre Dame de Bon Secours; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Fonte di devozione": "Fonte di devozione",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the signs for waymarked path 33 past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche. Come back the same way.": "Segui i segnavia del sentiero 33 passando per Fontaney, Le Crou-Dessus, La Murenche e Champcartanaz fino a Valtournenche. Torna per la stessa via.",
   "Waymarked path 33 signs at La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; back the same way.": "Segnavia del sentiero 33 a La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Fontaine Abbé Amé Gorret": "Fontana dell'abbé Amé Gorret",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });
