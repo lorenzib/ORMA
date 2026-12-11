@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canavese-oa-305312972",
+  "distanceKm": 6.4,
+  "ascentM": 411,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 771
+    },
+    {
+      "km": 0.1,
+      "elev": 778
+    },
+    {
+      "km": 0.5,
+      "elev": 745
+    },
+    {
+      "km": 1,
+      "elev": 680
+    },
+    {
+      "km": 1.5,
+      "elev": 667
+    },
+    {
+      "km": 1.9,
+      "elev": 544
+    },
+    {
+      "km": 2.4,
+      "elev": 606
+    },
+    {
+      "km": 2.9,
+      "elev": 645
+    },
+    {
+      "km": 3.4,
+      "elev": 657
+    },
+    {
+      "km": 3.9,
+      "elev": 591
+    },
+    {
+      "km": 4.4,
+      "elev": 579
+    },
+    {
+      "km": 4.9,
+      "elev": 592
+    },
+    {
+      "km": 5.4,
+      "elev": 689
+    },
+    {
+      "km": 5.8,
+      "elev": 724
+    },
+    {
+      "km": 6.3,
+      "elev": 778
+    },
+    {
+      "km": 6.4,
+      "elev": 771
+    }
+  ]
+}
