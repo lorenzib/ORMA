@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-725-lagdei-bocchetta-del-tavola",
+  "distanceKm": 6.8,
+  "ascentM": 454,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1250
+    },
+    {
+      "km": 0.5,
+      "elev": 1306
+    },
+    {
+      "km": 1.1,
+      "elev": 1288
+    },
+    {
+      "km": 1.6,
+      "elev": 1319
+    },
+    {
+      "km": 2.1,
+      "elev": 1434
+    },
+    {
+      "km": 2.6,
+      "elev": 1502
+    },
+    {
+      "km": 3.1,
+      "elev": 1557
+    },
+    {
+      "km": 3.4,
+      "elev": 1605
+    },
+    {
+      "km": 3.6,
+      "elev": 1555
+    },
+    {
+      "km": 4.2,
+      "elev": 1510
+    },
+    {
+      "km": 4.7,
+      "elev": 1452
+    },
+    {
+      "km": 5.2,
+      "elev": 1331
+    },
+    {
+      "km": 5.7,
+      "elev": 1283
+    },
+    {
+      "km": 6.2,
+      "elev": 1298
+    },
+    {
+      "km": 6.7,
+      "elev": 1264
+    },
+    {
+      "km": 6.8,
+      "elev": 1250
+    }
+  ]
+}

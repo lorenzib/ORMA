@@ -3190,6 +3190,56 @@
         "highPoint": 845
       }
     },
+    "emilia-725-lagdei-bocchetta-del-tavola": {
+      "highPoint": 1605,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1605
+      }
+    },
+    "emilia-804a-careno-monte-santa-cristina": {
+      "highPoint": 927,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 927
+      }
+    },
+    "emilia-831-passo-del-chiodo-sella-del-penna": {
+      "highPoint": 1572,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1572
+      }
+    },
+    "emilia-835-corchia-termine-del-gatto": {
+      "highPoint": 1307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1307
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

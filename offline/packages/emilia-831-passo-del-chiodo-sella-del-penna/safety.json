@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-831-passo-del-chiodo-sella-del-penna",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 253,
+    "highestPointM": 1572,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 44.496873,
+    "lng": 9.494647,
+    "label": "The Passo del Chiodo on the Strada Provinciale del Penna (Tornolo), where path 831 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The start is on the road over the pass: keep your dog close at the car park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Passo del Chiodo along path 831 through the beech forest of Monte Penna to the Sella del Penna": "Dal Passo del Chiodo alla Sella del Penna nella faggeta, sentiero 831",
+    "The Passo del Chiodo on the Strada Provinciale del Penna (Tornolo), where path 831 starts": "Il Passo del Chiodo sulla Strada Provinciale del Penna (Tornolo), dove parte il sentiero 831",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "The start is on the road over the pass: keep your dog close at the car park.": "La partenza è sulla strada del valico: tieni il cane vicino al parcheggio."
+  }
+}

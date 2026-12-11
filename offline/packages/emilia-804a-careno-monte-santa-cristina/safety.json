@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-804a-careno-monte-santa-cristina",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 383,
+    "highestPointM": 927,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 44.722334,
+    "lng": 9.924963,
+    "label": "The hamlet of Careno by its sanctuary (Pellegrino Parmense), where CAI path 804A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The first stretch out of Careno is on a lane: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Careno up CAI path 804A through the oak woods to Monte Santa Cristina and its hermitage": "Da Careno al Monte Santa Cristina e al suo eremo, sentiero CAI 804A",
+    "The hamlet of Careno by its sanctuary (Pellegrino Parmense), where CAI path 804A starts": "La frazione di Careno presso il santuario (Pellegrino Parmense), dove parte il sentiero CAI 804A",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "The first stretch out of Careno is on a lane: keep your dog close.": "Il primo tratto fuori da Careno è su strada: tieni il cane vicino."
+  }
+}

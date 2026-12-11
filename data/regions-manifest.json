@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T14:29:36.550Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1068,14 +1068,18 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 9,
+      "trails": "data/regions/apennines-trails.js?v=97b45fe2d9e1",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "emilia-725-lagdei-bocchetta-del-tavola": "data/trail-details/emilia-725-lagdei-bocchetta-del-tavola.js?v=d5f1eca838b2",
+        "emilia-831-passo-del-chiodo-sella-del-penna": "data/trail-details/emilia-831-passo-del-chiodo-sella-del-penna.js?v=4e236502f2c0",
+        "emilia-804a-careno-monte-santa-cristina": "data/trail-details/emilia-804a-careno-monte-santa-cristina.js?v=10e0c9e06f41",
+        "emilia-835-corchia-termine-del-gatto": "data/trail-details/emilia-835-corchia-termine-del-gatto.js?v=aa1485f816e4"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2147,6 +2151,10 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "emilia-725-lagdei-bocchetta-del-tavola": "apennines",
+    "emilia-831-passo-del-chiodo-sella-del-penna": "apennines",
+    "emilia-804a-careno-monte-santa-cristina": "apennines",
+    "emilia-835-corchia-termine-del-gatto": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3274,6 +3282,10 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "emilia-725-lagdei-bocchetta-del-tavola": "corniglio-lagdei-sentiero-725-bocchetta-del-tavola",
+    "emilia-831-passo-del-chiodo-sella-del-penna": "tornolo-passo-del-chiodo-sentiero-831-sella-del-penna",
+    "emilia-804a-careno-monte-santa-cristina": "pellegrino-parmense-careno-sentiero-804a-monte-santa-cristina",
+    "emilia-835-corchia-termine-del-gatto": "berceto-corchia-sentiero-835-termine-del-gatto",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4331,10 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "corniglio-lagdei-sentiero-725-bocchetta-del-tavola": "emilia-725-lagdei-bocchetta-del-tavola",
+    "tornolo-passo-del-chiodo-sentiero-831-sella-del-penna": "emilia-831-passo-del-chiodo-sella-del-penna",
+    "pellegrino-parmense-careno-sentiero-804a-monte-santa-cristina": "emilia-804a-careno-monte-santa-cristina",
+    "berceto-corchia-sentiero-835-termine-del-gatto": "emilia-835-corchia-termine-del-gatto",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
