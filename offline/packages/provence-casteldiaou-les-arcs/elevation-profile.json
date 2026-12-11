@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-casteldiaou-les-arcs",
+  "distanceKm": 12.4,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 48
+    },
+    {
+      "km": 0.2,
+      "elev": 35
+    },
+    {
+      "km": 0.9,
+      "elev": 42
+    },
+    {
+      "km": 1.9,
+      "elev": 37
+    },
+    {
+      "km": 2.8,
+      "elev": 114
+    },
+    {
+      "km": 3.8,
+      "elev": 193
+    },
+    {
+      "km": 4.7,
+      "elev": 200
+    },
+    {
+      "km": 5.7,
+      "elev": 242
+    },
+    {
+      "km": 6.6,
+      "elev": 267
+    },
+    {
+      "km": 7.3,
+      "elev": 331
+    },
+    {
+      "km": 7.4,
+      "elev": 304
+    },
+    {
+      "km": 8.3,
+      "elev": 105
+    },
+    {
+      "km": 9.3,
+      "elev": 85
+    },
+    {
+      "km": 10.2,
+      "elev": 48
+    },
+    {
+      "km": 11.1,
+      "elev": 42
+    },
+    {
+      "km": 12.1,
+      "elev": 39
+    },
+    {
+      "km": 12.4,
+      "elev": 48
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-deux-chapelles-riboux",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.7,
+    "ascentM": 627,
+    "highestPointM": 986,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 43.302645,
+    "lng": 5.756463,
+    "label": "The car park in the centre of the village of Riboux (Riboux), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.",
+    "This is a mountain route along an open crest: the park says to avoid the crest in rain, wind or fog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier des deux chapelles loop from Riboux": "Anello del Sentier des deux chapelles da Riboux",
+    "The car park in the centre of the village of Riboux (Riboux), the published start": "Il parcheggio nel centro del paese di Riboux (Riboux), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.": "Dal 1° giugno al 30 settembre la prefettura delle Bouches-du-Rhône chiude i massicci nei giorni di forte rischio incendi (rosso): controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/bouches-du-rhone prima di partire.",
+    "This is a mountain route along an open crest: the park says to avoid the crest in rain, wind or fog.": "È un itinerario di montagna lungo una cresta aperta: il parco raccomanda di evitare la cresta con pioggia, vento o nebbia."
+  }
+}

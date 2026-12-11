@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ermitage-de-saint-gens-venasque",
+  "distanceKm": 14.4,
+  "ascentM": 697,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 321
+    },
+    {
+      "km": 1.1,
+      "elev": 258
+    },
+    {
+      "km": 1.3,
+      "elev": 236
+    },
+    {
+      "km": 2.2,
+      "elev": 292
+    },
+    {
+      "km": 3.3,
+      "elev": 301
+    },
+    {
+      "km": 4.4,
+      "elev": 401
+    },
+    {
+      "km": 5.5,
+      "elev": 383
+    },
+    {
+      "km": 6.6,
+      "elev": 570
+    },
+    {
+      "km": 7.5,
+      "elev": 661
+    },
+    {
+      "km": 7.7,
+      "elev": 657
+    },
+    {
+      "km": 8.6,
+      "elev": 634
+    },
+    {
+      "km": 9.6,
+      "elev": 600
+    },
+    {
+      "km": 10.8,
+      "elev": 429
+    },
+    {
+      "km": 11.8,
+      "elev": 397
+    },
+    {
+      "km": 12.9,
+      "elev": 361
+    },
+    {
+      "km": 14,
+      "elev": 271
+    },
+    {
+      "km": 14.4,
+      "elev": 321
+    }
+  ]
+}

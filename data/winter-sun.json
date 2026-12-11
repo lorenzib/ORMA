@@ -3136,8 +3136,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-bauxite-les-baux": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-bois-de-cavaillon": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-bois-de-la-lare-auriol": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -3152,6 +3162,21 @@
       "points": 20
     },
     "provence-cales-lamanon": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-casteldiaou-les-arcs": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-chapelle-du-saint-pilon": {
+      "hours": 4,
+      "noSunShare": 0.25,
+      "points": 20
+    },
+    "provence-chapelle-saint-auxile": {
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
@@ -3173,6 +3198,11 @@
     },
     "provence-chemin-des-eveques-lurs": {
       "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-cime-des-collettes-toudon": {
+      "hours": 8.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -3206,8 +3236,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-deux-chapelles-riboux": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-elephant-de-pierre-siou-blanc": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-ermitage-de-saint-gens-venasque": {
+      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -3216,8 +3256,33 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-ferme-de-lausemolan-monieux": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "provence-foret-de-pelicier-manosque": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 15
+    },
     "provence-foret-du-pelenc": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-gorges-du-caramy-tourves": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-grand-cap-siou-blanc": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-grande-pinede-saint-etienne-du-gres": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -3235,6 +3300,11 @@
       "hours": 7.6,
       "noSunShare": 0,
       "points": 17
+    },
+    "provence-le-cluyer-saint-saturnin": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-le-fayet-comps": {
       "hours": 6.8,
@@ -3276,10 +3346,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-mourre-negre-auribeau": {
+      "hours": 5.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "provence-mourre-negre-coteau-de-bruny-auribeau": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-mur-de-la-peste-cabrieres": {
       "hours": 8.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-notre-dame-du-chateau": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 16
     },
     "provence-ocres-des-blaces": {
       "hours": 7.5,
@@ -3288,6 +3373,21 @@
     },
     "provence-pelenc-moissac": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-plateau-de-briasq-escragnolles": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-plateau-de-calern-cipieres": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pont-de-carajuan-trigance": {
+      "hours": 6.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -3306,8 +3406,23 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-rocsaliere": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 14
+    },
     "provence-saint-amas-viens": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sentier-des-aiguiers": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sentier-des-chapelles-tarascon": {
+      "hours": 8.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -3326,6 +3441,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "provence-sentier-geologique-cabrieres-d-aigues": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-tete-de-cade": {
       "hours": 8.3,
       "noSunShare": 0,
@@ -3333,6 +3453,16 @@
     },
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-paty": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-valcolombe-villecroze": {
+      "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },

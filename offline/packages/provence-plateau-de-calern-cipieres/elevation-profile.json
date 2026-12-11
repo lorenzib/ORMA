@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plateau-de-calern-cipieres",
+  "distanceKm": 13.5,
+  "ascentM": 558,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 770
+    },
+    {
+      "km": 0.2,
+      "elev": 764
+    },
+    {
+      "km": 1,
+      "elev": 850
+    },
+    {
+      "km": 2.1,
+      "elev": 958
+    },
+    {
+      "km": 3.1,
+      "elev": 1097
+    },
+    {
+      "km": 4.1,
+      "elev": 1177
+    },
+    {
+      "km": 5.2,
+      "elev": 1260
+    },
+    {
+      "km": 5.7,
+      "elev": 1265
+    },
+    {
+      "km": 6,
+      "elev": 1262
+    },
+    {
+      "km": 7,
+      "elev": 1215
+    },
+    {
+      "km": 8.1,
+      "elev": 1243
+    },
+    {
+      "km": 9.1,
+      "elev": 1216
+    },
+    {
+      "km": 10.1,
+      "elev": 1129
+    },
+    {
+      "km": 11.2,
+      "elev": 991
+    },
+    {
+      "km": 12.2,
+      "elev": 873
+    },
+    {
+      "km": 13.2,
+      "elev": 785
+    },
+    {
+      "km": 13.5,
+      "elev": 769
+    }
+  ]
+}

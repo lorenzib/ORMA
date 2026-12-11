@@ -7185,6 +7185,214 @@
       "quote": "Départ : Espace le Félibrige (complexe sportif) - Puget-Ville · Boucle · Distance : 5,1 km · Dénivelé positif : 179 m · Durée : 2 h · Difficulté : Moyen",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-gorges-du-caramy-tourves": {
+      "url": "https://www.cheminsdesparcs.fr/trek/123758",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "TOURVES - Les gorges du Caramy",
+      "quote": "Départ : Parking rue Joliot Curie, Tourves · Boucle · Distance : 10,5 km · Dénivelé positif : 343 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bauxite-les-baux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132608",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "LES BAUX-DE-PROVENCE - Autour de la bauxite",
+      "quote": "Départ : Pavillon de la Reine Jeanne, Les Baux-de-Provence · Boucle · Distance : 9,9 km · Dénivelé positif : 238 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-cime-des-collettes-toudon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133912",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "TOUDON - Cime des Collettes",
+      "quote": "Départ : Toudon · Boucle · Distance : 7,7 km · Dénivelé positif : 525 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-valcolombe-villecroze": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134647",
+      "publisher": "Parc naturel régional du Verdon",
+      "name": "VILLECROZE - Boucle au-dessus du Domaine de Valcolombe",
+      "quote": "Départ : Domaine de Valcolombe · Boucle · Distance : 5,4 km · Dénivelé positif : 185 m · Durée : 2 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-geologique-cabrieres-d-aigues": {
+      "url": "https://www.cheminsdesparcs.fr/trek/31153",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "CABRIÈRES-D'AIGUES - Sentier géologique",
+      "quote": "Départ : Parking de la Place du 8 Mai, Cabrières-d'Aigues · Boucle · Distance : 9,4 km · Dénivelé positif : 299 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-foret-de-pelicier-manosque": {
+      "url": "https://www.cheminsdesparcs.fr/trek/50168",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "MANOSQUE - Forêt de Pélicier en poussette !",
+      "quote": "Départ : Parking sous le col de la Mort d’Imbert (face nord), Manosque · Boucle · Distance : 3,4 km · Dénivelé positif : 97 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-le-cluyer-saint-saturnin": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132932",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "SAINT-SATURNIN-LÈS-APT - Le Cluyer",
+      "quote": "Départ : Délaissé en bordure de D230, à 9 km au nord de Saint-Saturnin-lès-Apt · Boucle · Distance : 6,0 km · Dénivelé positif : 215 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-grand-cap-siou-blanc": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133979",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "SOLLIES-TOUCAS - Le circuit du Grand Cap",
+      "quote": "Départ : Sous la ligne à haute tension sur la route forestière de Siou Blanc · Boucle · Distance : 7,8 km · Dénivelé positif : 205 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mourre-negre-auribeau": {
+      "url": "https://www.cheminsdesparcs.fr/trek/50725",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "AURIBEAU - Le Mourre Nègre, côté nord",
+      "quote": "Départ : Parking Lucien Peysson, Auribeau · Boucle · Distance : 9,1 km · Dénivelé positif : 646 m · Durée : 3 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-grande-pinede-saint-etienne-du-gres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/96741",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "SAINT-ÉTIENNE-DU-GRÈS - La grande pinède des Alpilles",
+      "quote": "Départ : Parking du Mas de Pommet · Boucle · Distance : 13,7 km · Dénivelé positif : 450 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-casteldiaou-les-arcs": {
+      "url": "https://sportnature.var.fr/trek/13488",
+      "publisher": "Département du Var",
+      "name": "Casteldiaou",
+      "quote": "Départ : Parking de la Tournavelle · Boucle · Distance : 12,1 km · Dénivelé positif : 436 m · Durée : 4 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-notre-dame-du-chateau": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132074",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "SAINT-ÉTIENNE-DU-GRÈS - Notre-Dame du Château",
+      "quote": "Départ : Parking de Notre-Dame-du-Château, Saint-Étienne-du-Grès · Boucle · Distance : 3,8 km · Dénivelé positif : 185 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-aiguiers": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132933",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "SAINT-SATURNIN-LÈS-APT - Sur le sentier des Aiguiers",
+      "quote": "Départ : Parking des Longuets, en bordure de D230, à 6 km au nord de Saint-Saturnin-lès-Apt · Boucle · Distance : 14,7 km · Dénivelé positif : 569 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-tour-du-paty": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134147",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "LIMANS - Tour du Pâty",
+      "quote": "Départ : Parking rue du Thoron, Limans · Boucle · Distance : 7,7 km · Dénivelé positif : 305 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-rocsaliere": {
+      "url": "https://www.cheminsdesparcs.fr/trek/135402",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "APT - Petit tour de Rocsalière",
+      "quote": "Départ : Aire de Barbe Blanche, Buoux · Boucle · Distance : 3,1 km · Dénivelé positif : 125 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chapelle-saint-auxile": {
+      "url": "https://sportnature.var.fr/trek/20917",
+      "publisher": "Département du Var",
+      "name": "Chapelle Saint-Auxile",
+      "quote": "Départ : Parking en bas du village · Boucle · Distance : 8,7 km · Dénivelé positif : 302 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-plateau-de-calern-cipieres": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133775",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "CIPIÈRES - Plateau de Calern",
+      "quote": "Départ : Place de la mairie, Cipières · Boucle · Distance : 13,5 km · Dénivelé positif : 558 m · Durée : 4 h 45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-mourre-negre-coteau-de-bruny-auribeau": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134188",
+      "publisher": "Parc naturel régional du Luberon",
+      "name": "AURIBEAU - Mourre Nègre et biodiversité en chemin",
+      "quote": "Départ : Parking municipal (entrée nord du village), Auribeau · Boucle · Distance : 11,6 km · Dénivelé positif : 667 m · Durée : 4 h 15 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-deux-chapelles-riboux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/89123",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "RIBOUX - Le sentier des deux chapelles",
+      "quote": "Départ : Village de Riboux · Boucle · Distance : 14,7 km · Dénivelé positif : 627 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-pont-de-carajuan-trigance": {
+      "url": "https://sportnature.var.fr/trek/11667",
+      "publisher": "Département du Var",
+      "name": "Trigance au pont de Carajuan",
+      "quote": "Départ : Parking à l’entrée sud-ouest de Trigance · Aller-retour · Distance : 8,7 km · Dénivelé positif : 212 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ermitage-de-saint-gens-venasque": {
+      "url": "https://www.cheminsdesparcs.fr/trek/132487",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "VENASQUE - L'Ermitage de Saint-Gens",
+      "quote": "Départ : Parking du stade, chemin des Aires, Venasque · Boucle · Distance : 14,3 km · Dénivelé positif : 697 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-plateau-de-briasq-escragnolles": {
+      "url": "https://www.cheminsdesparcs.fr/trek/133856",
+      "publisher": "Parc naturel régional des Préalpes d’Azur",
+      "name": "ESCRAGNOLLES - Plateau de Briasq",
+      "quote": "Départ : Parking du village, Escragnolles · Boucle · Distance : 14,1 km · Dénivelé positif : 582 m · Durée : 5 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-ferme-de-lausemolan-monieux": {
+      "url": "https://www.cheminsdesparcs.fr/trek/134600",
+      "publisher": "Parc naturel régional du Mont-Ventoux",
+      "name": "MONIEUX - La ferme de Lausemolan",
+      "quote": "Départ : Ferme de St Hubert, Monieux · Boucle · Distance : 4,0 km · Dénivelé positif : 92 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-sentier-des-chapelles-tarascon": {
+      "url": "https://www.cheminsdesparcs.fr/trek/39762",
+      "publisher": "Parc naturel régional des Alpilles",
+      "name": "TARASCON - La Routo : sentier des chapelles",
+      "quote": "Départ : Parking du Planet, Tarascon · Boucle · Distance : 14,4 km · Dénivelé positif : 406 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-bois-de-la-lare-auriol": {
+      "url": "https://www.cheminsdesparcs.fr/trek/89248",
+      "publisher": "Parc naturel régional de la Sainte-Baume",
+      "name": "AURIOL - Le bois de la Lare",
+      "quote": "Départ : Parking des Encanaux, Auriol · Boucle · Distance : 11,1 km · Dénivelé positif : 410 m · Durée : 3 h 15 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-chapelle-du-saint-pilon": {
+      "url": "https://sportnature.var.fr/trek/11747",
+      "publisher": "Département du Var",
+      "name": "La chapelle du Saint-Pilon",
+      "quote": "Départ : Parking des «Trois chênes» · Boucle · Distance : 5,5 km · Dénivelé positif : 315 m · Durée : 2 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T18:00:00.000Z"
     }
   }
 }

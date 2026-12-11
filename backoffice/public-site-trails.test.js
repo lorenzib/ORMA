@@ -682,8 +682,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 922 and 920 with more walks in Provence & Côte d’Azur: the
     // Luberon and Alpilles regional parks and the Département du Var’s
     // walks in the Var hills.
-    expect(catalogue).toHaveLength(922);
-    expect(currentSiteTrails(catalogue)).toHaveLength(920);
+    // Then 948 and 946 with more walks in Provence & Côte d’Azur, from the
+    // Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and Préalpes
+    // d’Azur regional parks and the Département du Var.
+    expect(catalogue).toHaveLength(948);
+    expect(currentSiteTrails(catalogue)).toHaveLength(946);
   });
 
   test('requires the artwork the public trail page needs',()=>{

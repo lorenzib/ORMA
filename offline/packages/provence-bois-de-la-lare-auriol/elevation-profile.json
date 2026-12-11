@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bois-de-la-lare-auriol",
+  "distanceKm": 11,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 257
+    },
+    {
+      "km": 0.8,
+      "elev": 264
+    },
+    {
+      "km": 1.7,
+      "elev": 273
+    },
+    {
+      "km": 2.5,
+      "elev": 304
+    },
+    {
+      "km": 3.3,
+      "elev": 301
+    },
+    {
+      "km": 4.2,
+      "elev": 367
+    },
+    {
+      "km": 4.9,
+      "elev": 430
+    },
+    {
+      "km": 5.7,
+      "elev": 474
+    },
+    {
+      "km": 6.5,
+      "elev": 501
+    },
+    {
+      "km": 6.7,
+      "elev": 510
+    },
+    {
+      "km": 7.4,
+      "elev": 491
+    },
+    {
+      "km": 8.2,
+      "elev": 473
+    },
+    {
+      "km": 9,
+      "elev": 382
+    },
+    {
+      "km": 9.9,
+      "elev": 305
+    },
+    {
+      "km": 10.7,
+      "elev": 264
+    },
+    {
+      "km": 10.8,
+      "elev": 255
+    },
+    {
+      "km": 11,
+      "elev": 257
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-valcolombe-villecroze",
+  "distanceKm": 5.9,
+  "ascentM": 185,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 300
+    },
+    {
+      "km": 0.5,
+      "elev": 300
+    },
+    {
+      "km": 0.9,
+      "elev": 308
+    },
+    {
+      "km": 1.4,
+      "elev": 313
+    },
+    {
+      "km": 1.8,
+      "elev": 315
+    },
+    {
+      "km": 2.2,
+      "elev": 359
+    },
+    {
+      "km": 2.6,
+      "elev": 362
+    },
+    {
+      "km": 3.1,
+      "elev": 405
+    },
+    {
+      "km": 3.5,
+      "elev": 447
+    },
+    {
+      "km": 4,
+      "elev": 453
+    },
+    {
+      "km": 4.4,
+      "elev": 407
+    },
+    {
+      "km": 4.9,
+      "elev": 346
+    },
+    {
+      "km": 5.3,
+      "elev": 283
+    },
+    {
+      "km": 5.4,
+      "elev": 283
+    },
+    {
+      "km": 5.8,
+      "elev": 299
+    },
+    {
+      "km": 5.9,
+      "elev": 299
+    }
+  ]
+}

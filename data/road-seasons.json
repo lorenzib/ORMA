@@ -420,6 +420,11 @@
       "roads": [
         "siou-blanc-forest-road"
       ]
+    },
+    "provence-grand-cap-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
     }
   },
   "checked": [
