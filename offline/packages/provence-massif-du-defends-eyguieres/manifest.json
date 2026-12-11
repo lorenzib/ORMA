@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-massif-du-defends-eyguieres",
   "name": "Massif du Défends loop from Eyguières",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:07.787Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:34:42.634Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 936117,
@@ -217,7 +217,7 @@
       "label": "Massif du Défends loop from Eyguières routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 367740,
-      "sha256": "45e31af0c52478bb2db0f56c30888c6da82f5bb06c315817ced413523c32c738"
+      "sha256": "99a73092ef2b29326fcd73363f2390fd2e23214bc614a4246326bee023470526"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Massif du Défends loop from Eyguières safety information",
       "url": "safety.json",
       "bytes": 2937,
-      "sha256": "ab714384b40c0ce760712c19814e7fafb4c83eb168acf8d375a194328a5ea0c9"
+      "sha256": "17140e0ce5da4237335983e68b2bf0644437fdc45a5561d2f4750b7fa0121777"
     }
   ]
 }

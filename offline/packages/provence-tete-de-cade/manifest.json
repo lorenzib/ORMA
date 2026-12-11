@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tete-de-cade",
   "name": "Tête de Cade loop from the Maison de la Nature des Quatre Frères",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:19.221Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:48:15.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 419117,
+  "packageBytes": 440516,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22337,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Tête de Cade loop from the Maison de la Nature des Quatre Frères OSM offline map",
       "url": "map.svg",
-      "bytes": 118978,
-      "sha256": "da5878d2300df6a183b8de9350ae79697a315ece88a228895990646406956747"
+      "bytes": 140377,
+      "sha256": "e5e1ade742076f3fc04b8bf26e123577d8560c2416c8af38806b333ebc765301"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Tête de Cade loop from the Maison de la Nature des Quatre Frères routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 144444,
-      "sha256": "a5f0bd9d7b8337187ff9f820240a518ecdde465212c815f02651f8fc334c4e70"
+      "sha256": "9a55b8d6037c279450a4719c58d7e790350ce05f5cb5fdad80435b1251547066"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Tête de Cade loop from the Maison de la Nature des Quatre Frères safety information",
       "url": "safety.json",
       "bytes": 3192,
-      "sha256": "8ba20d6f1120741082325132552f5aa80325155fea612793ffd2ee7ef6486dfd"
+      "sha256": "9825a7bdda846abe031d68432c893f632b308786678ccb5aaf80774add119d81"
     }
   ]
 }

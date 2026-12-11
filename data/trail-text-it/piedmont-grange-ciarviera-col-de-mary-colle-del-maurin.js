@@ -1,0 +1,16 @@
+// piedmont-grange-ciarviera-col-de-mary-colle-del-maurin in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T13 from Grange Ciarviera up across open slopes and pastures past Grange Collet to Col de Mary / Colle del Maurin, and back the same way": "il sentiero T13 dalle Grange Ciarviera su pendii aperti e pascoli passando per Grange Collet fino al Colle del Maurin, e ritorno per la stessa via",
+  "Waymarked path T13 from Grange Ciarviera up across open slopes and pastures past Grange Collet to Col de Mary / Colle del Maurin, and back the same way: 9.9 km there and back with 696 m of climb, about 4 h 55.": "Il sentiero T13 dalle Grange Ciarviera su pendii aperti e pascoli passando per Grange Collet fino al Colle del Maurin, e ritorno per la stessa via: 9,9 km andata e ritorno con 696 m di dislivello, circa 4 h 55.",
+  "Start at Grange Ciarviera: 5.0 km and about 696 m up to Col de Mary / Colle del Maurin, then the same way back, about 4 h 55 in all, measured by ORMA. The top is at about 2,639 m, where snow lies late: a walk for summer and early autumn.": "Parti dalle Grange Ciarviera: 5,0 km e circa 696 m di salita fino al Colle del Maurin, poi ritorno per la stessa via, circa 4 h 55 in tutto, misurati da ORMA. Il punto più alto è a circa 2.639 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Grange Ciarviera, Acceglio, where waymarked path T13 starts": "Grange Ciarviera, Acceglio, dove parte il sentiero T13",
+  "Route map of Col de Mary / Colle del Maurin from Grange Ciarviera: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange Ciarviera al Col de Mary / Colle del Maurin: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Grange Ciarviera (Acceglio), at about 1,943 m. The red and white signs for waymarked path T13 start here.": "Parti dalle Grange Ciarviera (Acceglio), a circa 1.943 m. Qui partono i segnavia bianco-rossi del sentiero T13.",
+  "Follow the signs for waymarked path T13 past Grange Collet to Col de Mary / Colle del Maurin. Come back the same way.": "Segui i segnavia del sentiero T13 passando per Grange Collet fino al Colle del Maurin. Torna per la stessa via.",
+  "Waymarked path T13 signs at Grange Ciarviera; Grange Collet; Col de Mary / Colle del Maurin; back the same way.": "Segnavia del sentiero T13 alle Grange Ciarviera; Grange Collet; Colle del Maurin; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-cales-lamanon",
   "name": "Calès loop from Lamanon",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:09.310Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:40:52.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 884263,
+  "packageBytes": 884291,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.69554,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Calès loop from Lamanon OSM offline map",
       "url": "map.svg",
-      "bytes": 286606,
-      "sha256": "6106a82df937b87315a76a1287f632ae699e85f13233504461415ebbc9675119"
+      "bytes": 286634,
+      "sha256": "1626cb6070af9cde0ccb7e0e75e48d9e8a275a7ea75ffcc6fdeb0a13de42b310"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Calès loop from Lamanon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 438489,
-      "sha256": "95f6ce82f48c3a43a25250e85c173127f66b0cede8293822db8013c6ab7ac738"
+      "sha256": "379e1cfab46f8e6b0681f5a135d64d69649f69c85f598909dc903f30e21c3d3a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Calès loop from Lamanon safety information",
       "url": "safety.json",
       "bytes": 2499,
-      "sha256": "62a0631d1ea775fe4d41fa8ecc894478de1056549f2f2b9da432d73f7f9eab34"
+      "sha256": "4f51110df4eceef91330e443e5d63bcdd82ff599d5fe9fcf7783ce5dd808bd22"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-dalle-a-empreintes-viens",
   "name": "Dalle à empreintes loop from the Col de la Colle",
-  "version": "2026.12.10-beta.2",
-  "generatedAt": "2026-12-10T22:33:41.926Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T13:05:27.255Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 269857,
@@ -217,7 +217,7 @@
       "label": "Dalle à empreintes loop from the Col de la Colle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35160,
-      "sha256": "fef113d1b48cc6a8e94c4e53d67a922e2ed8e94dbbb91ff5ed740762d5c951c5"
+      "sha256": "d4776697c9727adc17dc54562c01c545e53d031680b77830b6b336c39e64812c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Dalle à empreintes loop from the Col de la Colle safety information",
       "url": "safety.json",
       "bytes": 3162,
-      "sha256": "754c0c6b9012395af1d2473ec5852c1aabb475eac99ea6813a54fab49776368b"
+      "sha256": "08823604e1feb93fa47552e75341677474fc1f99ae06d93335896a8b0cf241ee"
     }
   ]
 }

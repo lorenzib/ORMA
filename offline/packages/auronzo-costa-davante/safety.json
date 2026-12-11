@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-costa-davante",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 502,
+    "highestPointM": 1353,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 46.552074,
+    "lng": 12.430809,
+    "label": "The Ponte Malon over the Ansiei in Auronzo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Path 5 is a narrow T2 path that climbs steeply to about 1,200 m: wear proper shoes, keep your dog close, and take the way down carefully.",
+    "Via Navarre to the Ponte Malon is a town street: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 5 by the Costa Davante to Malon Basso": "5 - Costa Davante (Auronzo)",
+    "The Ponte Malon over the Ansiei in Auronzo, the published start": "Il Ponte Malon sull’Ansiei ad Auronzo, la partenza indicata",
+    "Path 5 is a narrow T2 path that climbs steeply to about 1,200 m: wear proper shoes, keep your dog close, and take the way down carefully.": "Il sentiero 5 è uno stretto sentiero T2 che sale ripido fino a circa 1200 m: indossa scarpe adatte, tieni il cane vicino e scendi con attenzione.",
+    "Via Navarre to the Ponte Malon is a town street: keep your dog on a short lead there.": "Via Navarre fino al Ponte Malon è una strada di paese: lì tieni il cane al guinzaglio corto."
+  }
+}

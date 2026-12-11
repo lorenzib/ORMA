@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-probace-tourves",
   "name": "Chapelle Saint-Probace loop from Tourves",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:12.161Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:43:21.041Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 715299,
@@ -217,7 +217,7 @@
       "label": "Chapelle Saint-Probace loop from Tourves routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 168551,
-      "sha256": "cd2faf004cbe22ca2306a904337e567981aa6e23afddd7b5a5e2a1929e35be92"
+      "sha256": "3e6a23ad3d054b430842e511bdd0789b8ce25582f14c578a9548cf220de62bc4"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Probace loop from Tourves safety information",
       "url": "safety.json",
       "bytes": 3174,
-      "sha256": "e1c63f8e78a00758b99e62f5567366367efaffa1551752f0b52f2c2237680596"
+      "sha256": "f7419e62539685bed42e50af4ed373e17c812eaf9c6cecd0845868139f8be7b5"
     }
   ]
 }

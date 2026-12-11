@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-lachens-la-bastide",
   "name": "Mont Lachens loop from La Bastide",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:33:54.759Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:17:16.726Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 418319,
@@ -217,7 +217,7 @@
       "label": "Mont Lachens loop from La Bastide routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 110475,
-      "sha256": "a308578028c73f6882d9783603371bac08b8df46bfe8c0935ed0f22058cbdca0"
+      "sha256": "60b02ef07c974c18265e8c132b1290bb610f0853ee449fa855979a15c5b9fcbc"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Mont Lachens loop from La Bastide safety information",
       "url": "safety.json",
       "bytes": 3021,
-      "sha256": "55d12ac9e404db6ee295e27c315b9c6f98db783956b4d352c98c5728acd9597b"
+      "sha256": "b0a1fb22e711c25fac373cef9dcce0264073b96015ab8303d0eb20361cabf128"
     }
   ]
 }
