@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:37:58.254Z",
+  "generatedAt": "2026-12-11T16:38:39.642Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -830,8 +830,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 76,
-      "trails": "data/regions/tyrol-trails.js?v=d73f2e116e59",
+      "trailCount": 81,
+      "trails": "data/regions/tyrol-trails.js?v=a6c81d9ce60d",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=8669ae6adbd6",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=f33c1a1457ba",
@@ -908,7 +908,12 @@
         "wilder-kaiser-hollenauer-kreuz-going": "data/trail-details/wilder-kaiser-hollenauer-kreuz-going.js?v=7e7b86f0286c",
         "wilder-kaiser-moor-and-more-rocky": "data/trail-details/wilder-kaiser-moor-and-more-rocky.js?v=c3ed3b099a75",
         "wilder-kaiser-energieweg-soell": "data/trail-details/wilder-kaiser-energieweg-soell.js?v=d5e2e6e417ac",
-        "wilder-kaiser-sonnbichl-runde": "data/trail-details/wilder-kaiser-sonnbichl-runde.js?v=a883b3b3f13d"
+        "wilder-kaiser-sonnbichl-runde": "data/trail-details/wilder-kaiser-sonnbichl-runde.js?v=a883b3b3f13d",
+        "wilder-kaiser-sonnseit-runde-ellmau": "data/trail-details/wilder-kaiser-sonnseit-runde-ellmau.js?v=ca452ddb4bc2",
+        "wilder-kaiser-wegscheid-hochalm-runde": "data/trail-details/wilder-kaiser-wegscheid-hochalm-runde.js?v=dbf18cdd2a88",
+        "wilder-kaiser-sunnseitweg-soell": "data/trail-details/wilder-kaiser-sunnseitweg-soell.js?v=d077d72d9ae4",
+        "wilder-kaiser-asten-runde-going": "data/trail-details/wilder-kaiser-asten-runde-going.js?v=4efa82dbc689",
+        "wilder-kaiser-hintersteiner-see-walleralm": "data/trail-details/wilder-kaiser-hintersteiner-see-walleralm.js?v=007b42f3b93b"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1831,6 +1836,11 @@
     "wilder-kaiser-moor-and-more-rocky": "tyrol",
     "wilder-kaiser-energieweg-soell": "tyrol",
     "wilder-kaiser-sonnbichl-runde": "tyrol",
+    "wilder-kaiser-sonnseit-runde-ellmau": "tyrol",
+    "wilder-kaiser-wegscheid-hochalm-runde": "tyrol",
+    "wilder-kaiser-sunnseitweg-soell": "tyrol",
+    "wilder-kaiser-asten-runde-going": "tyrol",
+    "wilder-kaiser-hintersteiner-see-walleralm": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -2789,6 +2799,11 @@
     "wilder-kaiser-moor-and-more-rocky": "moor-and-more-rocky",
     "wilder-kaiser-energieweg-soell": "energieweg-soell",
     "wilder-kaiser-sonnbichl-runde": "sonnbichl-runde",
+    "wilder-kaiser-sonnseit-runde-ellmau": "sonnseit-runde-ellmau",
+    "wilder-kaiser-wegscheid-hochalm-runde": "wegscheid-hochalm-runde",
+    "wilder-kaiser-sunnseitweg-soell": "sunnseitweg-soell",
+    "wilder-kaiser-asten-runde-going": "asten-runde-going",
+    "wilder-kaiser-hintersteiner-see-walleralm": "hintersteiner-see-walleralm",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3676,6 +3691,11 @@
     "moor-and-more-rocky": "wilder-kaiser-moor-and-more-rocky",
     "energieweg-soell": "wilder-kaiser-energieweg-soell",
     "sonnbichl-runde": "wilder-kaiser-sonnbichl-runde",
+    "sonnseit-runde-ellmau": "wilder-kaiser-sonnseit-runde-ellmau",
+    "wegscheid-hochalm-runde": "wilder-kaiser-wegscheid-hochalm-runde",
+    "sunnseitweg-soell": "wilder-kaiser-sunnseitweg-soell",
+    "asten-runde-going": "wilder-kaiser-asten-runde-going",
+    "hintersteiner-see-walleralm": "wilder-kaiser-hintersteiner-see-walleralm",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

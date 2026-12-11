@@ -14054,6 +14054,24 @@
         "highPoint": 1018
       }
     },
+    "wilder-kaiser-asten-runde-going": {
+      "highPoint": 1296,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Percorso Asten (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/30805340",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "wilder-kaiser-ellmauer-steinkreis": {
       "highPoint": 1235,
       "recommended": {
@@ -14106,6 +14124,24 @@
           "label": "Tourismusverband Wilder Kaiser, Percorso ad anello del lago Hintersteiner See (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/113138594",
           "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-hintersteiner-see-walleralm": {
+      "highPoint": 1167,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Dal lago Hintersteiner alla malga Waller (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/12967067",
+          "accessedAt": "2026-12-11"
         }
       }
     },
@@ -14216,6 +14252,63 @@
           "label": "Tourismusverband Wilder Kaiser, Giro Sonnbichl (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/29214265",
           "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "wilder-kaiser-sonnseit-runde-ellmau": {
+      "highPoint": 1308,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Percorso Sonnseit (n. 14) (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/12967154",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "wilder-kaiser-sunnseitweg-soell": {
+      "highPoint": 1045,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Sentiero Sunnseit (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/804447245",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "wilder-kaiser-wegscheid-hochalm-runde": {
+      "highPoint": 1192,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Wilder Kaiser, Attraverso gli alpeggi (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/12967106",
+          "accessedAt": "2026-12-11"
         }
       }
     },

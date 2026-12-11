@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hintersteiner-see-walleralm",
+  "distanceKm": 9.3,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 901
+    },
+    {
+      "km": 0.7,
+      "elev": 1054
+    },
+    {
+      "km": 1.4,
+      "elev": 1081
+    },
+    {
+      "km": 2.1,
+      "elev": 1107
+    },
+    {
+      "km": 2.7,
+      "elev": 1139
+    },
+    {
+      "km": 2.9,
+      "elev": 1167
+    },
+    {
+      "km": 3.4,
+      "elev": 1145
+    },
+    {
+      "km": 4.1,
+      "elev": 1093
+    },
+    {
+      "km": 4.9,
+      "elev": 984
+    },
+    {
+      "km": 5.5,
+      "elev": 983
+    },
+    {
+      "km": 6.2,
+      "elev": 950
+    },
+    {
+      "km": 6.9,
+      "elev": 915
+    },
+    {
+      "km": 7.3,
+      "elev": 882
+    },
+    {
+      "km": 7.7,
+      "elev": 882
+    },
+    {
+      "km": 8.4,
+      "elev": 926
+    },
+    {
+      "km": 9.1,
+      "elev": 895
+    },
+    {
+      "km": 9.3,
+      "elev": 901
+    }
+  ]
+}

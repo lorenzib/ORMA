@@ -14595,6 +14595,21 @@
       }
     },
     {
+      "id": "wilder-kaiser-asten-runde-going",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-asten-runde-going",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-asten-runde-going-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-asten-runde-going-route-map.jpg",
+        "imageAlt": "Route map of Up to the Astberg and the Astbergsee from Going: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "wilder-kaiser-ellmauer-steinkreis",
       "approvedReviewId": "orma-route-map-wilder-kaiser-ellmauer-steinkreis",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -14639,6 +14654,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hintersteinersee,_Scheffau,_Tirol,_160615,_ako_(3).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wilder-kaiser-hintersteiner-see-walleralm",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-hintersteiner-see-walleralm",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-hintersteiner-see-walleralm-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-hintersteiner-see-walleralm-route-map.jpg",
+        "imageAlt": "Route map of From the Hintersteiner See up to the Walleralm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -14726,6 +14756,51 @@
         "imageIcon": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
         "heroImage": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
         "imageAlt": "Route map of The Sonnbichl round from the Franzlhof above Söll: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-sonnseit-runde-ellmau",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-sonnseit-runde-ellmau",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-sonnseit-runde-ellmau-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-sonnseit-runde-ellmau-route-map.jpg",
+        "imageAlt": "Route map of The Sonnseit round from Ellmau by the Wochenbrunner Alm and the Riedlhütte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-sunnseitweg-soell",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-sunnseitweg-soell",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-sunnseitweg-soell-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-sunnseitweg-soell-route-map.jpg",
+        "imageAlt": "Route map of The Sunnseitweg above Söll to the Stallhäusl inn: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wilder-kaiser-wegscheid-hochalm-runde",
+      "approvedReviewId": "orma-route-map-wilder-kaiser-wegscheid-hochalm-runde",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wilder-kaiser-wegscheid-hochalm-runde-route-map.jpg",
+        "heroImage": "images/trails/wilder-kaiser-wegscheid-hochalm-runde-route-map.jpg",
+        "imageAlt": "Route map of Over the alm meadows to the Wegscheid-Hochalm from the Jägerwirt: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
