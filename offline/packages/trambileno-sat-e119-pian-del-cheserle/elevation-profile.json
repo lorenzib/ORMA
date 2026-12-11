@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trambileno-sat-e119-pian-del-cheserle",
+  "distanceKm": 7.1,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 778
+    },
+    {
+      "km": 0.6,
+      "elev": 944
+    },
+    {
+      "km": 1.1,
+      "elev": 1131
+    },
+    {
+      "km": 1.6,
+      "elev": 1304
+    },
+    {
+      "km": 2.2,
+      "elev": 1371
+    },
+    {
+      "km": 2.7,
+      "elev": 1389
+    },
+    {
+      "km": 3,
+      "elev": 1390
+    },
+    {
+      "km": 3.2,
+      "elev": 1371
+    },
+    {
+      "km": 3.7,
+      "elev": 1373
+    },
+    {
+      "km": 4.2,
+      "elev": 1385
+    },
+    {
+      "km": 4.8,
+      "elev": 1376
+    },
+    {
+      "km": 5.3,
+      "elev": 1340
+    },
+    {
+      "km": 5.8,
+      "elev": 1199
+    },
+    {
+      "km": 6.4,
+      "elev": 997
+    },
+    {
+      "km": 6.9,
+      "elev": 845
+    },
+    {
+      "km": 7.1,
+      "elev": 778
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-molar-del-lupo-colle-lunella",
+  "distanceKm": 11,
+  "ascentM": 784,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 0.8,
+      "elev": 774
+    },
+    {
+      "km": 1.7,
+      "elev": 845
+    },
+    {
+      "km": 2.5,
+      "elev": 963
+    },
+    {
+      "km": 3.3,
+      "elev": 1147
+    },
+    {
+      "km": 4.2,
+      "elev": 1398
+    },
+    {
+      "km": 5,
+      "elev": 1358
+    },
+    {
+      "km": 5.7,
+      "elev": 1367
+    },
+    {
+      "km": 6.6,
+      "elev": 1389
+    },
+    {
+      "km": 7.4,
+      "elev": 1235
+    },
+    {
+      "km": 8.2,
+      "elev": 1000
+    },
+    {
+      "km": 9.1,
+      "elev": 875
+    },
+    {
+      "km": 9.9,
+      "elev": 800
+    },
+    {
+      "km": 10.7,
+      "elev": 733
+    },
+    {
+      "km": 11,
+      "elev": 694
+    }
+  ]
+}

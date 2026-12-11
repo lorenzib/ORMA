@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-stramba-trabbia",
+  "distanceKm": 5.3,
+  "ascentM": 248,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 763
+    },
+    {
+      "km": 0.4,
+      "elev": 803
+    },
+    {
+      "km": 0.8,
+      "elev": 831
+    },
+    {
+      "km": 1.2,
+      "elev": 861
+    },
+    {
+      "km": 1.6,
+      "elev": 879
+    },
+    {
+      "km": 2,
+      "elev": 855
+    },
+    {
+      "km": 2.5,
+      "elev": 839
+    },
+    {
+      "km": 2.8,
+      "elev": 839
+    },
+    {
+      "km": 3.2,
+      "elev": 860
+    },
+    {
+      "km": 3.6,
+      "elev": 877
+    },
+    {
+      "km": 3.7,
+      "elev": 887
+    },
+    {
+      "km": 4,
+      "elev": 867
+    },
+    {
+      "km": 4.4,
+      "elev": 843
+    },
+    {
+      "km": 4.8,
+      "elev": 810
+    },
+    {
+      "km": 5.2,
+      "elev": 768
+    },
+    {
+      "km": 5.3,
+      "elev": 763
+    }
+  ]
+}

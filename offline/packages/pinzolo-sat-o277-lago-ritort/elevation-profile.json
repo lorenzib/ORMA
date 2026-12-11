@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-sat-o277-lago-ritort",
+  "distanceKm": 14,
+  "ascentM": 615,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1522
+    },
+    {
+      "km": 1.1,
+      "elev": 1591
+    },
+    {
+      "km": 2.1,
+      "elev": 1674
+    },
+    {
+      "km": 3.2,
+      "elev": 1736
+    },
+    {
+      "km": 4.3,
+      "elev": 1821
+    },
+    {
+      "km": 5.3,
+      "elev": 1961
+    },
+    {
+      "km": 6.2,
+      "elev": 2023
+    },
+    {
+      "km": 6.9,
+      "elev": 2060
+    },
+    {
+      "km": 7.3,
+      "elev": 2041
+    },
+    {
+      "km": 8.3,
+      "elev": 1987
+    },
+    {
+      "km": 9.4,
+      "elev": 1863
+    },
+    {
+      "km": 10.5,
+      "elev": 1751
+    },
+    {
+      "km": 11.6,
+      "elev": 1696
+    },
+    {
+      "km": 12.6,
+      "elev": 1581
+    },
+    {
+      "km": 13.6,
+      "elev": 1535
+    },
+    {
+      "km": 14,
+      "elev": 1522
+    }
+  ]
+}

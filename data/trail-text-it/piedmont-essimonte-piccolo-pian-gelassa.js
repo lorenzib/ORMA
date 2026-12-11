@@ -1,0 +1,16 @@
+// piedmont-essimonte-piccolo-pian-gelassa in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 819 from Essimonte Piccolo up through the woods past Case Moranda, Il Trucco, Case Eremitani and Case Fontanette to Pian Gelassa, and back the same way": "il sentiero 819 da Essimonte Piccolo nel bosco passando per Case Moranda, Il Trucco, Case Eremitani e Case Fontanette fino al Pian Gelassa, e ritorno per la stessa via",
+  "Waymarked path 819 from Essimonte Piccolo up through the woods past Case Moranda, Il Trucco, Case Eremitani and Case Fontanette to Pian Gelassa, and back the same way: 8.6 km there and back with 744 m of climb, about 5 h 05.": "Il sentiero 819 da Essimonte Piccolo nel bosco passando per Case Moranda, Il Trucco, Case Eremitani e Case Fontanette fino al Pian Gelassa, e ritorno per la stessa via: 8,6 km andata e ritorno con 744 m di dislivello, circa 5 h 05.",
+  "Start at Essimonte Piccolo: 4.3 km and about 744 m up to Pian Gelassa, then the same way back, about 5 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Essimonte Piccolo: 4,3 km e circa 744 m di salita fino al Pian Gelassa, poi ritorno per la stessa via, circa 5 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Essimonte Piccolo, Gravere, where waymarked path 819 starts": "Essimonte Piccolo, Gravere, dove parte il sentiero 819",
+  "Route map of Pian Gelassa from Essimonte Piccolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Essimonte Piccolo al Pian Gelassa: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Essimonte Piccolo (Gravere), at about 824 m; there is a car park. The red and white signs for waymarked path 819 start here.": "Parti da Essimonte Piccolo (Gravere), a circa 824 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 819.",
+  "Follow the signs for waymarked path 819 past Case Moranda, Il Trucco, Case Eremitani and Case Fontanette to Pian Gelassa. Come back the same way.": "Segui i segnavia del sentiero 819 passando per Case Moranda, Il Trucco, Case Eremitani e Case Fontanette fino al Pian Gelassa. Torna per la stessa via.",
+  "Waymarked path 819 signs at Essimonte Piccolo; Case Moranda; Il Trucco; Case Eremitani; Case Fontanette; Pian Gelassa; back the same way.": "Segnavia del sentiero 819 a Essimonte Piccolo; Case Moranda; Il Trucco; Case Eremitani; Case Fontanette; Pian Gelassa; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

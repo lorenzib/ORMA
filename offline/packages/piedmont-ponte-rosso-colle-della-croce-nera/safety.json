@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-rosso-colle-della-croce-nera",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 507,
+    "highestPointM": 859,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.107024,
+    "lng": 7.316813,
+    "label": "Ponte Rosso, Chiusa di San Michele, where waymarked path 503 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 20 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle della Croce Nera from Ponte Rosso": "Dal Ponte Rosso al Colle della Croce Nera",
+    "Ponte Rosso, Chiusa di San Michele, where waymarked path 503 starts": "Ponte Rosso, Chiusa di San Michele, dove parte il sentiero 503",
+    "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 20 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

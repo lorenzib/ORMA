@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mezzano-sat-e358b-capitello-di-sant-antonio",
+  "distanceKm": 3.5,
+  "ascentM": 209,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1306
+    },
+    {
+      "km": 0.3,
+      "elev": 1321
+    },
+    {
+      "km": 0.5,
+      "elev": 1377
+    },
+    {
+      "km": 0.8,
+      "elev": 1417
+    },
+    {
+      "km": 1.1,
+      "elev": 1462
+    },
+    {
+      "km": 1.3,
+      "elev": 1490
+    },
+    {
+      "km": 1.6,
+      "elev": 1507
+    },
+    {
+      "km": 1.7,
+      "elev": 1521
+    },
+    {
+      "km": 1.8,
+      "elev": 1510
+    },
+    {
+      "km": 2.1,
+      "elev": 1491
+    },
+    {
+      "km": 2.3,
+      "elev": 1459
+    },
+    {
+      "km": 2.6,
+      "elev": 1432
+    },
+    {
+      "km": 2.9,
+      "elev": 1388
+    },
+    {
+      "km": 3.2,
+      "elev": 1329
+    },
+    {
+      "km": 3.4,
+      "elev": 1308
+    },
+    {
+      "km": 3.5,
+      "elev": 1306
+    }
+  ]
+}
