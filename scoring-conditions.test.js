@@ -73,7 +73,6 @@ describe('every screen that scores a dog asks', () => {
     ['trail-blueprint.js', 'conditionsForScoring'],
     ['trail.js', 'ORMAScoringConditions'],
     ['saved.html', 'ORMAScoringConditions'],
-    ['browse-trails.html', 'ORMAScoringConditions'],
     ['collections-page.js', 'ORMAScoringConditions'],
     ['comparison-model.js', 'ORMAScoringConditions'],
     ['hike-mode.js', 'ORMAScoringConditions'],

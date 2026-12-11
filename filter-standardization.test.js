@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 
@@ -11,30 +12,26 @@ describe('shared trail-filter experience', () => {
     '60%+', '75%+', '85%+',
   ];
 
-  test('uses one trigger and panel treatment in all three discovery contexts', () => {
+  test('uses one trigger and panel treatment on the guest homepage and the Explore list', () => {
     const homepage = read('index.html');
-    const browse = read('browse-trails.html');
     const styles = read('styles.css');
 
     expect((homepage.match(/discovery-filter-trigger/g) || [])).toHaveLength(2);
     expect((homepage.match(/discovery-filter-panel/g) || [])).toHaveLength(2);
-    expect(browse).toContain('id="browseFiltersBtn" class="li-filt discovery-filter-trigger"');
-    expect(browse).toContain('id="browseFiltersMenu" hidden');
     expect(styles).toMatch(/\.li-filters-menu\{position:fixed;top:auto;bottom:max\(8px,env\(safe-area-inset-bottom,0px\)\);/);
     expect(styles).toMatch(/\.hp-fpanel\.discovery-filter-panel\{position:fixed;top:auto;bottom:max\(8px,env\(safe-area-inset-bottom,0px\)\);/);
   });
 
-  test('uses one geographic filter treatment on the homepage and Trails', () => {
+  test('uses one geographic filter treatment on the Explore list', () => {
     const homepage = read('index.html');
-    const browse = read('browse-trails.html');
     const collections = read('collections.html');
     const geoStyles = read('geo-filters.css');
 
-    // The signed-in homepage and Trails show Country, Region and Valley beside
+    // The Explore list on the homepage shows Country, Region and Valley beside
     // the search, in the shared geo-filter treatment. Collections is laid out
     // by region instead (owner, 7 Dec 2026) and has no filters at all.
     expect(collections).not.toContain('geo-filter-control');
-    [homepage, browse].forEach(html => {
+    [homepage].forEach(html => {
       expect(html).toContain('geo-filters.css?v=20260904-1');
       expect((html.match(/geo-filter-control/g) || [])).toHaveLength(3);
     });
@@ -65,55 +62,40 @@ describe('shared trail-filter experience', () => {
     expect(styles).toContain('.li-chiprow{display:flex;');
   });
 
-  test.each(vocabulary)('keeps “%s” consistent across guest, browse and logged-in filters', label => {
+  test.each(vocabulary)('keeps “%s” consistent across the guest homepage and the Explore list', label => {
     expect(read('homepage-search.js')).toContain(label);
-    expect(read('browse-trails.html')).toContain(label);
     expect(read('script.js')).toContain(label);
   });
 
   test('keeps shade and water visible outside the expanded filters', () => {
     const homepage = read('index.html');
-    const browse = read('browse-trails.html');
 
     ['Distance', 'Trail level', 'Minimum match']
       .forEach(label => {
         expect(homepage).toContain(label);
-        expect(browse).toContain(label);
       });
     // The old trail rating was the steepest stretch under another name; the
     // trail level (trail-level.js) is the one filter for the ground now
     // (owner, 2 Dec 2026).
     expect(homepage).not.toContain('id="liRiskSeg"');
     expect(homepage).not.toContain('id="hpDiffSeg"');
-    expect(browse).not.toContain('id="brRiskSeg"');
     expect(homepage).not.toContain('id="liShadeSeg"');
     expect(homepage).not.toContain('id="hpShadeSeg"');
-    expect(browse).not.toContain('id="brShadeSeg"');
     expect(homepage).toContain('id="hpWaterToggle" role="switch"');
-    expect(browse).not.toContain('id="brWaterToggle"');
-    expect(browse).toContain('id="browseQuickShade"');
-    expect(browse).toContain('id="browseWater"');
-    expect(browse).toContain('id="browseSavedOnly"');
     expect(homepage).toContain('id="liQuickWater"');
     expect(homepage).not.toContain('id="liToggleRows"');
   });
 
   test('shows a live result count on every apply action', () => {
     expect(read('homepage-search.js')).toContain("el.filtersApply.textContent = tr('hp.filters.showCount', 'Show {count}', { count: countText(n) })");
-    expect(read('browse-trails.html')).toContain("filtersApply.textContent = bt('browse.filters.showCount', 'Show {count}', { count: poolCount })");
     expect(read('script.js')).toContain("applyBtn.textContent = displayList.length === 1 ? tx('Show 1 trail') : tx('Show {count} trails', { count: displayList.length })");
   });
 
-  test('keeps both trail toolbars usable at the narrow-tablet breakpoint', () => {
+  test('keeps the list toolbar usable at the narrow-tablet breakpoint', () => {
     const styles = read('styles.css');
-    const browse = read('browse-trails.html');
 
     expect(styles).toContain('grid-template-columns:repeat(6,minmax(0,1fr))');
     expect(styles).toContain('.li-search{grid-column:1/-1;width:100%;max-width:none;}');
-    // Browse is one row at every width (search, Area, Filters, Saved); on a
-    // phone the search takes its own line and the other three share the next.
-    expect(browse).toContain('#browseTools{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;}');
-    expect(browse).toMatch(/@media\(max-width:760px\)\{\s*#browseTools\{flex-wrap:wrap;\}\s*#browseTools>\.browse-search-group\{flex:1 1 100%;\}/);
     expect(read('discovery-filters.css')).toContain('overflow-y:auto;\n  overscroll-behavior:contain;');
   });
 
@@ -168,7 +150,7 @@ describe('shared trail-filter experience', () => {
     // The refine bar's duration/distance/rating/terrain/shade now defer to
     // DoloPawsDiscoveryFilters.matches instead of a fourth hand-rolled predicate.
     expect(script).toContain('window.DoloPawsDiscoveryFilters');
-    expect(script).toContain('filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe })');
+    expect(script).toContain('filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe, includeOutOfSeason: showingSavedOnly })');
     expect(script).toContain('displayList = displayList.filter(x => liMatchesRefineFilters(x));');
     // Water on route is part of the shared refine state now (a mapped-water
     // presence filter), so it is no longer a separate local post-filter.
@@ -180,14 +162,13 @@ describe('shared trail-filter experience', () => {
 
   test('water on route is one mapped-water presence filter on every surface', () => {
     // The reviewed-water gate is gone from the shared filter: "Water" means the
-    // same "a water point is mapped" test on Browse and both homepages.
+    // same "a water point is mapped" test on both homepages.
     const filters = read('discovery-filters.js');
     expect(filters).not.toContain("!hasWater || !verified(parts, 'water')");
     expect(filters).toContain("if(!hasWater) return false;");
-    // All three surfaces feed water into that shared filter, not a local check.
+    // Both surfaces feed water into that shared filter, not a local check.
     expect(read('script.js')).toContain('water: liFilters.water,');
     expect(read('homepage-search.js')).toContain('water: state.hasWater,');
-    expect(read('browse-trails.html')).toContain('water: waterOnly,');
   });
 
   test('styles every Filters panel from one shared stylesheet, with SVG icons only', () => {
@@ -197,11 +178,10 @@ describe('shared trail-filter experience', () => {
       return html.slice(start, html.indexOf('</button>\n', html.indexOf('Show trails</button>', start)));
     };
     const panels = [
-      panelOf(read('browse-trails.html'), 'browseFiltersMenu'),
       panelOf(read('index.html'), 'hpFiltersPanel'),
       panelOf(read('index.html'), 'liFiltersMenu'),
     ];
-    ['browse-trails.html', 'index.html'].forEach(file => {
+    ['index.html'].forEach(file => {
       expect(read(file)).toContain('<link rel="stylesheet" href="discovery-filters.css">');
     });
     expect(read('pages-public-manifest.json')).toContain('"discovery-filters.css"');
@@ -213,15 +193,6 @@ describe('shared trail-filter experience', () => {
     expect(shared).toContain(':is(.li-fsec,.hp-fsec,.browse-filter-group__title)');
     expect(shared).toContain(':is(.li-segbtn,.hp-segbtn,.li-quick-filter,.browse-quick-filter){');
     expect(shared).toContain('min-height:var(--filter-chip-h);');
-    expect(read('browse-trails.html')).not.toContain('class="browse-filter-group__title"');
     expect(read('index.html')).toContain('<div class="li-fsec" data-i18n="browse.filters.quick">Quick filters</div>');
-  });
-
-  test('Reset all clears the Trails quick filters and a chosen option keeps the panel open', () => {
-    const browse = read('browse-trails.html');
-    const reset = browse.slice(browse.indexOf("filtersReset.addEventListener('click'"), browse.indexOf("const filtersApply"));
-    expect(reset).toContain("durationValue = 'day'; liftsValue = '';");
-    expect(reset).toContain('waterOnly = false;');
-    expect(browse).toContain('if(!e.target.isConnected) return;');
   });
 });

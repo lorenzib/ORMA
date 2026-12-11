@@ -70,12 +70,15 @@ describe('the homepage chips follow the season', () => {
     }
   });
 
-  test('the homepage and the Trails page load the chips before using them', () => {
-    for(const page of ['index.html', 'browse-trails.html']){
+  test('the homepage loads the chips before the filter and the list that use them', () => {
+    for(const page of ['index.html']){
       const html = read(page);
       const words = html.indexOf('trail-season-words.js');
       const module = html.indexOf('seasonal-chips.js');
+      expect(words).toBeGreaterThan(-1);
       expect(module).toBeGreaterThan(words);
+      expect(html.indexOf('discovery-filters.js')).toBeGreaterThan(module);
+      expect(html.indexOf('<script src="script.js')).toBeGreaterThan(module);
     }
     const controller = read('homepage-search.js');
     expect(controller).toContain('chips.chipsFor(new Date(), trails)');

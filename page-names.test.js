@@ -70,7 +70,8 @@ describe('one place, one name', () => {
     expect(browse).toContain('<title>Trails, ORMA</title>');
     // The bar names no page beside the logo (owner, 5 Dec): the title does.
     expect(browse).not.toContain('topnav-page');
-    expect(browse).toContain('<h1 id="trailCountHeading" data-i18n="account.nav.browse">Trails</h1>');
+    // The page only forwards to the Explore list now (11 Dec 2026) and still says its name.
+    expect(browse).toContain('<h1 data-i18n="saved.nav.browse">Trails</h1>');
 
     const safety = fs.readFileSync('safety-guide.html', 'utf8');
     expect(safety).not.toContain('topnav-page');

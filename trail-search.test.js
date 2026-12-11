@@ -160,17 +160,30 @@ describe('a town finds the walks near it', () => {
   });
 });
 
-describe('the Trails page and towns', () => {
-  const page = require('fs').readFileSync(require('path').join(__dirname, 'browse-trails.html'), 'utf8');
+// One Explore screen (owner, 11 Dec 2026): the Trails page is retired, so these
+// are the rules of the list on the homepage (script.js), the only list.
+describe('the trail list and towns', () => {
+  const list = require('fs').readFileSync(require('path').join(__dirname, 'script.js'), 'utf8');
 
   test('a card found by a town says how far it is from it', () => {
-    expect(page).toContain("bt('hp.sug.fromTown', '{km} km from {town}'");
-    expect(page).toContain('${placeLine(t)}');
+    expect(list).toContain("tx('{km} km from {town}', { km, town:finder.townName(text) })");
+    expect(list).toContain('const fromTown = liFromTownText(t, liQuery);');
+    expect(list).toContain('${fromTown ? `<strong>${liEscapeHtml(fromTown)}</strong>');
   });
 
   test('a search already in the address fetches the towns on arrival', () => {
-    const startup = page.slice(page.indexOf('// Arriving with a search in the address'));
-    expect(startup).toContain('finder.ensureTowns(');
+    // The top bar on every page sends ?search= here, and the list reads it
+    // (liReadAddressState). The towns must be fetched then, not on the first
+    // key: the only fetch today is inside the suggestions box.
+    const start = list.indexOf('function renderLiSearchSuggestions(');
+    let depth = 0, end = -1;
+    for(let i = list.indexOf('{', start); i < list.length; i++){
+      if(list[i] === '{') depth++;
+      else if(list[i] === '}' && --depth === 0){ end = i + 1; break; }
+    }
+    expect(start).toBeGreaterThan(-1);
+    const outsideSuggestions = list.slice(0, start) + list.slice(end);
+    expect(outsideSuggestions).toMatch(/ensureTowns\(/);
   });
 });
 

@@ -52,7 +52,8 @@ describe('the colour and the word agree', () => {
 describe('both maps look like the same product', () => {
   const browse=fs.readFileSync('browse-map.js','utf8');
   const home=fs.readFileSync('script.js','utf8')+'\n'+fs.readFileSync('explore-map.js','utf8');
-  const page=fs.readFileSync('browse-trails.html','utf8');
+  // One Explore screen (11 Dec 2026): the homepage is the page that loads both.
+  const page=fs.readFileSync('index.html','utf8');
 
   test('browse quiets its basemap, as the homepage always did', () => {
     // One map: browse draws the homepage's base, quiet basemap included.
@@ -62,7 +63,9 @@ describe('both maps look like the same product', () => {
   });
 
   test('the cartography is loaded before the map that uses it', () => {
+    expect(page.indexOf('map-style.js')).toBeGreaterThan(-1);
     expect(page.indexOf('map-style.js')).toBeLessThan(page.indexOf('browse-map.js'));
+    expect(page.indexOf('map-style.js')).toBeLessThan(page.indexOf('explore-map.js'));
   });
 
   test('neither map re-inlines a colour ramp', () => {

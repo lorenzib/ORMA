@@ -1115,7 +1115,7 @@
     }).join('');
     return '<section class="hp-preview hp-route" id="hpRoute" aria-labelledby="hpPreviewTitle">' +
       '<div class="hp-coll-head"><h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
-        '<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">' + esc(tx('Open the full map →')) + '</a></div>' +
+        '<a class="hp-how-link hp-ideas-all" href="./?view=explore">' + esc(tx('Open the full map →')) + '</a></div>' +
       '<p class="hp-route-lede">' + esc(tx('The same walk scores differently for each dog. The marks show where things happen on the route.')) + '</p>' +
       '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Try another dog:')) + '">' + dogs + '</div>' +
       '<div class="hp-preview-card hp-route-card">' +

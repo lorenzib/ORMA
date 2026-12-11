@@ -6,18 +6,124 @@ function source(file){
 }
 
 describe('Trail comparison journey', () => {
-  const browse = source('browse-trails.html');
   const page = source('compare.html');
   const controller = source('compare-page.js');
   const trail = source('trail.js');
   const trailBlueprint = source('trail-blueprint.js');
   const mobileNav = source('mobile-nav.js');
 
-  test('Browse exposes persistent two-to-three trail selection', () => {
-    expect(browse).toContain('data-compare-id="${esc(t.id)}"');
-    expect(browse).toContain('compareApi.MAX_TRAILS');
-    expect(browse).toContain("ready = selected.length >= 2");
-    expect(browse).toContain('comparison-state.js');
+  // One Explore screen (owner, 11 Dec 2026): the Trails page is retired and the
+  // tick and tray live on the list on the homepage (script.js), the only list.
+  describe('the list offers two-to-three trail selection', () => {
+    const script = source('script.js');
+    const api = require('./comparison-state.js');
+    const TRAILS = ['alpha-loop', 'bravo-loop', 'charlie-loop', 'delta-loop'].map(id => ({ id, name:id.replace('-loop', '') }));
+
+    // The list's own functions, run as written, with the page around them stood in.
+    function listFunction(name){
+      const start = script.indexOf(`function ${name}(`);
+      if(start < 0) throw new Error(`${name} not found in script.js`);
+      let depth = 0;
+      for(let i = script.indexOf('{', start); i < script.length; i++){
+        if(script[i] === '{') depth++;
+        else if(script[i] === '}' && --depth === 0) return script.slice(start, i + 1);
+      }
+      throw new Error(`${name} is not closed`);
+    }
+    function list(selected){
+      const redrawn = jest.fn();
+      const tx = (text, params = {}) => text.replace(/\{(\w+)\}/g, (all, key) => params[key]);
+      const make = new Function('window', 'document', 'localStorage', 'trails', 'tx', 'trailDisplayName', 'renderReturningHomepage', `
+        let liCompareIds = [];
+        ${listFunction('liCompareButtonHtml')}
+        ${listFunction('liRenderCompareTray')}
+        return { button:liCompareButtonHtml, tray:liRenderCompareTray, set(ids){ liCompareIds = ids; }, ids(){ return liCompareIds; } };`);
+      const page = make({ DoloPawsComparisonState:api }, document, localStorage, TRAILS, tx, trail => trail.name, redrawn);
+      page.set(selected);
+      return { page, redrawn };
+    }
+    const tick = html => { const holder = document.createElement('div'); holder.innerHTML = html; return holder.firstElementChild; };
+
+    beforeEach(() => { document.body.innerHTML = ''; localStorage.clear(); });
+
+    test('each row has a Compare tick that says whether it is on', () => {
+      const { page } = list(['alpha-loop']);
+      const on = tick(page.button(TRAILS[0], false));
+      const off = tick(page.button(TRAILS[1], false));
+      expect(on.className).toBe('li-compare');
+      expect(on.textContent).toBe('Compare');
+      expect(on.dataset.compareId).toBe('alpha-loop');
+      expect(on.getAttribute('aria-pressed')).toBe('true');
+      expect(off.getAttribute('aria-pressed')).toBe('false');
+      expect(off.disabled).toBe(false);
+    });
+
+    test('a fourth trail cannot be ticked, and the three chosen can still be unticked', () => {
+      expect(api.MAX_TRAILS).toBe(3);
+      const { page } = list(['alpha-loop', 'bravo-loop', 'charlie-loop']);
+      expect(tick(page.button(TRAILS[3], false)).disabled).toBe(true);
+      expect(tick(page.button(TRAILS[0], false)).disabled).toBe(false);
+    });
+
+    test('the app cards have no tick', () => {
+      expect(list([]).page.button(TRAILS[0], true)).toBe('');
+    });
+
+    test('no tray until something is ticked; one trail asks for one more', () => {
+      const none = list([]);
+      none.page.tray(null);
+      expect(document.getElementById('compareTray')).toBeNull();
+
+      const one = list(['alpha-loop']);
+      one.page.tray(null);
+      const tray = document.getElementById('compareTray');
+      expect(tray.className).toBe('compare-tray');
+      expect(tray.hidden).toBe(false);
+      expect(tray.querySelector('strong').textContent).toBe('1 of 3 selected');
+      expect(tray.querySelector('.compare-tray__names').textContent).toBe('alpha');
+      const go = tray.querySelector('.compare-tray__go');
+      expect(go.getAttribute('aria-disabled')).toBe('true');
+      expect(go.textContent).toBe('Choose 1 more');
+    });
+
+    test('two trails open the comparison, with the way back', () => {
+      const { page } = list(['alpha-loop', 'bravo-loop']);
+      page.tray(null);
+      const go = document.querySelector('#compareTray .compare-tray__go');
+      expect(go.getAttribute('aria-disabled')).toBe('false');
+      expect(go.textContent).toBe('Compare trails');
+      const [file, query] = go.getAttribute('href').split('?');
+      expect(file).toBe('compare.html');
+      const sent = new URLSearchParams(query);
+      expect(sent.get('ids')).toBe('alpha-loop,bravo-loop');
+      // The Compare page's way back is the old address, which forwards to the list.
+      expect(sent.get('from')).toBe('browse-trails.html');
+    });
+
+    test('Clear empties the choice in this browser and redraws the list', () => {
+      api.save(localStorage, ['alpha-loop', 'bravo-loop']);
+      const { page, redrawn } = list(['alpha-loop', 'bravo-loop']);
+      page.tray({ name:'Teo' });
+      document.querySelector('#compareTray .compare-tray__clear').click();
+      expect(page.ids()).toEqual([]);
+      expect(api.load(localStorage)).toEqual([]);
+      expect(redrawn).toHaveBeenCalledWith({ name:'Teo' });
+      // Redrawn with nothing ticked, the tray hides.
+      page.tray(null);
+      expect(document.getElementById('compareTray').hidden).toBe(true);
+    });
+
+    test('the list wires the tick to the shared state, kept across visits', () => {
+      const index = source('index.html');
+      expect(index.indexOf('<script src="comparison-state.js')).toBeGreaterThan(-1);
+      expect(index.indexOf('<script src="comparison-state.js')).toBeLessThan(index.indexOf('<script src="script.js'));
+      expect(script).toContain('liCompareIds = window.DoloPawsComparisonState.load(localStorage, trails.map(trail => trail.id));');
+      expect(script).toContain('liCompareIds = api.toggle(liCompareIds, button.dataset.compareId);');
+      expect(script).toContain('api.save(localStorage, liCompareIds);');
+      // A tick is not a click on the row: the row opens the trail page.
+      const wiring = script.slice(script.indexOf("listEl.querySelectorAll('.li-compare')"), script.indexOf('liRenderCompareTray(profile);'));
+      expect(wiring).toContain('event.stopPropagation();');
+    });
   });
 
   test('comparison includes every decision row and an explicit unknown state', () => {

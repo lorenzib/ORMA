@@ -25,14 +25,13 @@ describe('guest homepage: ideas first', () => {
   // drawn map in the match colours and one real walk with its verdict and the
   // things that decided it.
   test('the preview shows a drawn map and one scored walk, and opens the Trails page on its map', () => {
-    expect(controller).toContain('<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">');
+    expect(controller).toContain('<a class="hp-how-link hp-ideas-all" href="./?view=explore">');
     expect(controller).toContain("tx('How a walk fits your dog')");
     expect(controller).toContain("tx('How a walk fits {name}', { name: state.custom.meta.name })");
     expect(controller).toContain("decision.present(verdict.recommendation, { translate: window.t, dogName: dog })");
     expect(controller).toContain("'<a class=\"hp-how-link\" href=\"how-scoring-works.html\">' + esc(tx('How ORMA scores a walk →'))");
     expect(controller).not.toContain('hp-mapcard');
     expect(controller).not.toContain('hp-steps');
-    expect(read('browse-trails.html')).toMatch(/if\(window\.location\.hash === '#map'\)\{\s*const mapView = document\.querySelector\('\[data-browse-view="map"\]'\);\s*if\(mapView\) mapView\.click\(\);/);
   });
 
   test('the ideas are in-season collections, then the season\'s themes, each with its own photo', () => {

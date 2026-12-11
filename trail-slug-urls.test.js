@@ -169,7 +169,7 @@ describe('the static pages and the app agree on the slug', () => {
   // A visitor holding a cached manifest without the maps would lose every slug
   // link, so the manifest and the loader must be re-fetched together.
   test('the manifest and loader are pinned to the same new version', () => {
-    for (const page of ['trail.html', 'browse-trails.html', 'collections.html', 'compare.html']) {
+    for (const page of ['trail.html', 'index.html', 'collections.html', 'compare.html']) {
       const html = fs.readFileSync(path.join(root, page), 'utf8');
       expect(html).toContain('regions-runtime-manifest.js?v=20261121-7');
       expect(html).toContain('regional-trails-loader.js?v=20261104-1');
@@ -187,8 +187,8 @@ describe('the static pages and the app agree on the slug', () => {
     const SLUG_AWARE = {
       'discovery-state': '20261125-4', 'regional-trails-loader': '20261104-1',
       'browse-map': '20261120-1', 'compare-page': '20261208-1',
-      'collections-page': '20261207-1', 'homepage-search': '20261210-1',
-      'mobile-nav': '20261211-1', 'notifications-feed': '20261203-1',
+      'collections-page': '20261207-1', 'homepage-search': '20261211-1',
+      'mobile-nav': '20261211-2', 'notifications-feed': '20261203-1',
     };
     const stale = [];
     for (const name of fs.readdirSync(root).filter(file => file.endsWith('.html'))) {

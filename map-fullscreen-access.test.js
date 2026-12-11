@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 
@@ -70,8 +71,4 @@ describe('map browsing controls', () => {
     expect(coverage).toContain('offline/packages/lago-carezza/footpath-network.json');
   });
 
-  test('the compare explainer sits in a plain white card', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
-    expect(html).toContain('.browse-compare-note{margin:0 0 12px;padding:12px 15px;background:#fff;border:1px solid var(--paper-line);');
-  });
 });

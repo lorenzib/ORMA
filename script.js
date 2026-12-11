@@ -236,6 +236,41 @@ let liQuery = '';                  // header search box
 // dist 'any'|'u5'|'5to10'|'10p' · risk 'any'|'low-risk'|'moderate'|'caution'
 // · terrain 'any'|'soft'|'mixed'|'rocky' · shade 'any'|'40'|'60'.
 let liFilters = { dist: 'any', risk: 'any', terrain: 'any', shade: 'any', minMatch: 0, water: false, duration: 'day', lifts: '' };
+// A seasonal theme ("Below the snow") a link asked for; seasonal-chips.js.
+let liTheme = '';
+// One Explore screen (owner, 11 Dec 2026): this list replaces the Trails
+// page, so the links that opened that page with a search or a filter
+// (?search=, ?theme=, ?distance=u5 ...) are read here, through the same
+// reader that page used. Read once; the list is not written back to the
+// address.
+let liOpenedByLink = false;
+(function liReadAddressState(){
+  try {
+    const reader = window.DoloPawsDiscoveryState;
+    const params = new URLSearchParams(window.location.search);
+    const known = ['search', 'distance', 'terrain', 'heat', 'shade', 'water', 'duration', 'minMatch', 'theme', 'collection', 'risk'];
+    if(!reader || typeof reader.normalize !== 'function' || !known.some(key => params.has(key))) return;
+    const state = reader.normalize(params);
+    if(state.search) liQuery = state.search;
+    if(['u5', '5to10', '10p'].includes(state.distance)) liFilters.dist = state.distance;
+    else if(state.distance === '3' || state.distance === '5') liFilters.dist = 'u5';
+    if(['soft', 'mixed', 'rocky'].includes(state.terrain)) liFilters.terrain = state.terrain;
+    if(state.heat === 'shade-40') liFilters.shade = '40';
+    else if(state.heat === 'shade-60' || state.shade) liFilters.shade = '60';
+    if(state.water) liFilters.water = true;
+    if(state.duration === 'multi') liFilters.duration = 'multi';
+    if(Number(state.minMatch) > 0) liFilters.minMatch = Number(state.minMatch);
+    if(state.risk) liFilters.risk = state.risk;
+    if(state.theme) liTheme = state.theme;
+    // The four old collections were each one filter.
+    if(state.collection === 'shady') liFilters.shade = '60';
+    else if(state.collection === 'water') liFilters.water = true;
+    else if(state.collection === 'gentle') liFilters.terrain = 'soft';
+    liOpenedByLink = true;
+    // Someone who followed a filtered link wants the whole answer, not the top six.
+    showFullList = true;
+  } catch(error){ /* a bad link opens the plain list */ }
+})();
 // Whether the dog the list is ranked for may ride an open chairlift: declared
 // safe in the profile and light enough to be held. Everything else hides
 // chairlift-assisted routes from the list; the trail page still explains why.
@@ -305,6 +340,11 @@ function liIsAllTrailsContext(context){
     && (context.country || 'all') === 'all' && (context.region || 'all') === 'all' && (context.valley || 'all') === 'all';
 }
 let liLocationContext = liLoadLocationContext();
+// A theme or search link ("Below the snow") is about every area, as it was on
+// the Trails page, unless the link names a region itself.
+// "Browse all trails" under the list asks for every area in so many words.
+const liAskedForAll = (() => { try{ return new URLSearchParams(window.location.search).get('all') === '1'; }catch(e){ return false; } })();
+if(LI_LINKED_REGION === 'all' && (liAskedForAll || (liOpenedByLink && (liTheme || liQuery)))) liLocationContext = LI_ALL_TRAILS_CONTEXT;
 let liAreaChoices = [];
 let liLocationForecastKey = '';
 
@@ -1434,6 +1474,7 @@ function liProfileChairliftSafe(profile){
 
 function liRefineState(){
   return {
+    theme: liTheme,
     duration: liFilters.duration,
     distance: liFilters.dist === 'any' ? '' : liFilters.dist,
     risk: liFilters.risk === 'any' ? '' : liFilters.risk,
@@ -1446,7 +1487,9 @@ function liRefineState(){
 
 function liMatchesRefineFilters(x){
   const filters = window.DoloPawsDiscoveryFilters;
-  if(filters) return filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe });
+  // A saved walk stays on the Saved view out of its season, as it did on the
+  // Trails page: it was saved to be found again.
+  if(filters) return filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe, includeOutOfSeason: showingSavedOnly });
   const lift = x && x.liftAccess;
   if(liFilters.lifts !== 'include' && !liChairliftSafe && lift && lift.dependency === 'required' && lift.type !== 'none' && lift.type !== 'gondola') return false;
   // Fallback if the shared filter has not loaded: the same thresholds inline.
@@ -2238,6 +2281,7 @@ function liActiveFilterCount(){
 
 function liResetAllFilters(){
   liQuery = '';
+  liTheme = '';
   liFilters = { dist: 'any', risk: 'any', terrain: 'any', shade: 'any', minMatch: 0, water: false, duration: 'day', lifts: '' };
   showingSavedOnly = false;
   liInSeasonOnly = false;
@@ -2624,6 +2668,10 @@ function renderLiActiveChips(){
   if(liFilters.water) chips.push({ label:tx('Water on route'), clear(){ liFilters.water = false; } });
   if(liFilters.duration === 'multi') chips.push({ label:tx('Multi-day'), clear(){ liFilters.duration = 'day'; } });
   if(liFilters.minMatch > 0) chips.push({ label:`${liFilters.minMatch}%+`, clear(){ liFilters.minMatch = 0; } });
+  if(liTheme){
+    const themes = window.OrmaSeasonalChips;
+    chips.push({ label:(themes && themes.themeLabel(liTheme)) || liTheme, clear(){ liTheme = ''; } });
+  }
   wrap.innerHTML = '';
   chips.forEach(chip => {
     const button = document.createElement('button');
@@ -2689,11 +2737,12 @@ function liChipFilterOn(){
   return liFilters.dist !== 'any' || liFilters.terrain === 'soft' || liFilters.terrain === 'mixed'
     || liFilters.shade !== 'any' || liFilters.water || liInSeasonOnly
     || liFilters.duration === 'multi' || liFilters.lifts === 'include' || liFilters.minMatch > 0
-    || liFilters.risk !== 'any';
+    || liFilters.risk !== 'any' || !!liTheme;
 }
 
 function liClearChipFilters(){
   liFilters = { ...liFilters, dist:'any', risk:'any', terrain:'any', shade:'any', minMatch:0, water:false, duration:'day', lifts:'' };
+  liTheme = '';
   liInSeasonOnly = false;
   liSyncInSeasonToggle();
 }
@@ -2889,6 +2938,25 @@ function renderLiChips(){
       if(typeof requestAnimationFrame === 'function') requestAnimationFrame(place);
     }
   });
+
+  // A seasonal theme a link asked for ("Below the snow") has no chip of its
+  // own on the bar: it shows here, switched on, and a press removes it.
+  if(liTheme){
+    const themes = window.OrmaSeasonalChips;
+    const label = (themes && themes.themeLabel(liTheme)) || liTheme;
+    const theme = document.createElement('button');
+    theme.type = 'button';
+    theme.className = 'li-chip on li-chip-theme';
+    theme.setAttribute('aria-pressed', 'true');
+    theme.setAttribute('aria-label', tx('Remove filter: {label}', { label }));
+    theme.textContent = `${label} ×`;
+    theme.addEventListener('click', (e) => {
+      e.stopPropagation();
+      liOpenChipKey = null;
+      apply(() => { liTheme = ''; });
+    });
+    wrap.appendChild(theme);
+  }
 
   if(liChipFilterOn()){
     const clearAll = document.createElement('button');
@@ -3227,6 +3295,21 @@ function initLoggedInShell(){
   const search = document.getElementById('liSearch');
   const suggestions = document.getElementById('liSearchSuggest');
   if(search){
+    // A link that carried a search (?search=) shows it in the box.
+    if(liQuery && !search.value) search.value = liQuery;
+    // A town or an Italian name in that link is only known once the towns
+    // and names have loaded, so they are fetched on arrival and the list is
+    // drawn again (the Trails page did the same).
+    if(liQuery){
+      const arrive = () => {
+        const finder = window.DoloPawsTrailSearch;
+        const again = () => { if(liQuery.trim()) renderReturningHomepage(currentProfileForAdjust); };
+        if(finder && finder.ensureItalianNames) finder.ensureItalianNames(again);
+        if(finder && finder.ensureTowns) finder.ensureTowns(again);
+      };
+      if(window.DoloPawsTrailSearch) arrive();
+      else window.addEventListener('orma-search-index', arrive, { once:true });
+    }
     // The search box is the geography control now: typing narrows the ranked
     // list itself (liQuery), not just the typeahead popover. Debounce the list
     // repaint so every keystroke stays cheap; suggestions update immediately.
@@ -3870,7 +3953,67 @@ function liEmptyStateHtml(buttonId){
   };
 }
 
+// ---- Compare (owner, 11 Dec 2026). The tick and tray lived on the Trails
+// page; that page is retired and this list is the only one, so they are
+// here. Up to three trails, kept in this browser (comparison-state.js). The
+// app's cards have their own two buttons and no room for a third.
+let liCompareIds = [];
+function liCompareButtonHtml(trail, inApp){
+  const api = window.DoloPawsComparisonState;
+  if(!api || inApp) return '';
+  const on = liCompareIds.includes(trail.id);
+  const full = !on && liCompareIds.length >= api.MAX_TRAILS;
+  return `<button type="button" class="li-compare" data-compare-id="${trail.id}" aria-pressed="${on ? 'true' : 'false'}"${full ? ' disabled' : ''}>${tx('Compare')}</button>`;
+}
+function liRenderCompareTray(profile){
+  const api = window.DoloPawsComparisonState;
+  if(!api) return;
+  let tray = document.getElementById('compareTray');
+  if(!tray){
+    if(!liCompareIds.length) return;
+    tray = document.createElement('aside');
+    tray.id = 'compareTray';
+    tray.className = 'compare-tray';
+    tray.setAttribute('aria-label', tx('Selected trails to compare'));
+    document.body.appendChild(tray);
+  }
+  tray.hidden = liCompareIds.length === 0;
+  if(!liCompareIds.length) return;
+  const selected = liCompareIds.map(id => trails.find(trail => trail.id === id)).filter(Boolean);
+  const ready = selected.length >= 2;
+  tray.innerHTML = '';
+  const copy = document.createElement('div');
+  copy.className = 'compare-tray__copy';
+  const count = document.createElement('strong');
+  count.textContent = tx('{n} of 3 selected', { n:selected.length });
+  const names = document.createElement('span');
+  names.className = 'compare-tray__names';
+  names.textContent = selected.map(trail => trailDisplayName(trail)).join(' · ');
+  copy.append(count, names);
+  const actions = document.createElement('div');
+  actions.className = 'compare-tray__actions';
+  const clear = document.createElement('button');
+  clear.type = 'button';
+  clear.className = 'compare-tray__clear';
+  clear.textContent = tx('Clear');
+  clear.addEventListener('click', () => {
+    liCompareIds = api.save(localStorage, []);
+    renderReturningHomepage(profile);
+  });
+  const go = document.createElement('a');
+  go.className = 'compare-tray__go';
+  // The Compare page takes its way back from this address, which forwards here.
+  go.href = api.compareHref(liCompareIds, { from:'browse-trails.html' });
+  go.setAttribute('aria-disabled', ready ? 'false' : 'true');
+  go.textContent = ready ? tx('Compare trails') : tx('Choose 1 more');
+  actions.append(clear, go);
+  tray.append(copy, actions);
+}
+
 async function renderReturningHomepage(profile, options = {}){
+  if(window.DoloPawsComparisonState && Array.isArray(typeof trails !== 'undefined' ? trails : null)){
+    liCompareIds = window.DoloPawsComparisonState.load(localStorage, trails.map(trail => trail.id));
+  }
   profile = liResolveActiveProfile(profile);
   const heading = document.getElementById('returningHeading');
   const listEl = document.getElementById('returningTrailList');
@@ -4040,7 +4183,7 @@ async function renderReturningHomepage(profile, options = {}){
     // way to a walk on the trail); the website has them on the trail page.
     const inApp = document.documentElement.classList.contains('orma-app');
     const saveLabel = isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) });
-    return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span><a href="browse-trails.html">${tx('See the full catalogue →')}</a></div>` : ''}
+    return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span></div>` : ''}
     <div class="li-row li-card li-row--compact${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
       <div class="li-card-photo">
         ${thumb}
@@ -4054,6 +4197,7 @@ async function renderReturningHomepage(profile, options = {}){
         ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
         ${liCardFactsHtml(t, { compact:true })}
         ${explanation}
+        ${liCompareButtonHtml(t, inApp)}
       </div>
       ${inApp ? `<div class="li-card-actions">
         <button type="button" class="li-act locate-btn" data-id="${t.id}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span>${tx('On the map')}</span></button>
@@ -4061,6 +4205,18 @@ async function renderReturningHomepage(profile, options = {}){
       </div>` : ''}
     </div>`;
   }).join('');
+
+  listEl.querySelectorAll('.li-compare').forEach(button => {
+    button.addEventListener('click', event => {
+      event.stopPropagation();
+      const api = window.DoloPawsComparisonState;
+      if(!api) return;
+      liCompareIds = api.toggle(liCompareIds, button.dataset.compareId);
+      api.save(localStorage, liCompareIds);
+      renderReturningHomepage(profile);
+    });
+  });
+  liRenderCompareTray(profile);
 
   // Whole row opens the trail page, except clicks on the heart, links,
   // or the thumbnail (which locates the trail on the map instead).
@@ -4515,7 +4671,7 @@ async function applyHomepageAuthState(e){
   if(browseNavLink){
     // Primary navigation must be predictable: "Trails" always opens the
     // complete browse experience, regardless of authentication state.
-    browseNavLink.href = 'browse-trails.html';
+    browseNavLink.href = './?view=explore';
     const navSpan = browseNavLink.querySelector('span');
     if(navSpan) navSpan.textContent = tx('Trails');
   }
@@ -4526,6 +4682,11 @@ async function applyHomepageAuthState(e){
     returningHome.hidden = false;
     document.documentElement.classList.remove('early-member');
     document.body.dataset.homepageView = 'returning';
+    // A visitor on the website's list keeps the shared top bar (Log in, no
+    // Saved); the list's own bar is a member's (styles.css). The app has its
+    // own header for everyone.
+    if(!user && !document.documentElement.classList.contains('orma-app')) document.body.dataset.exploreGuest = '1';
+    else delete document.body.dataset.exploreGuest;
     adjustOverride = null;
     // The guest homepage may already be fetching a catalogue-centroid
     // forecast. It must not leak into a location-scoped member ranking.
@@ -4676,7 +4837,9 @@ Optional color legend:
     // landing page has no place in it. scripts/build-app.js marks app pages
     // with the orma-app class; the website never has it.
     const inApp = document.documentElement.classList.contains('orma-app');
-    if(forced === 'returning' || inApp){
+    // ?view=explore is the address of this list for everyone (owner, 11 Dec
+    // 2026: one Explore screen); ?view=returning is its older name.
+    if(forced === 'returning' || forced === 'explore' || inApp){
       liDevView = true;
       window.dispatchEvent(new CustomEvent('dolopaws-auth-changed', { detail: { user: null, devView: 'returning' } }));
     }

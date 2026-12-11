@@ -39,12 +39,16 @@ describe('empty states and long-form navigation', () => {
     expect(html).toContain("translate('journal.subtitleFor'");
   });
 
-  test('browse and trail community content provide purposeful empty states', () => {
-    const browse = read('browse-trails.html');
+  test('the list and trail community content provide purposeful empty states', () => {
+    const list = read('script.js');
     const trail = read('trail.html');
     const reports = read('trail-reports.js');
-    expect(browse).toContain('data-clear-empty');
-    expect(browse).toContain('No trails match this combination');
+    // The one list (homepage, 11 Dec 2026) says why it is empty and offers the way out.
+    const empty = list.slice(list.indexOf('function liEmptyStateHtml('), list.indexOf('function liCompareButtonHtml('));
+    expect(empty).toContain("tx('No trails match')");
+    expect(empty).toContain("tx('Try widening your search or filters.')");
+    expect(empty).toContain("nearHere ? tx('Choose another area') : tx('Reset filters')");
+    expect(empty).toContain('action: nearHere ? liResetLocationContext : liResetAllFilters');
     // Photos and reviews share one card (owner, 10 Dec): no photos leaves
     // the strip out, so the card has one empty line, not two.
     expect(reports).toContain('No reviews yet');

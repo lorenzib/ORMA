@@ -7,11 +7,12 @@ const parity = require('./scripts/check-i18n-parity.js');
 // from dropping out of Italian again.
 
 const PUBLIC_PAGES = [
-  '404', 'about', 'account', 'browse-trails', 'collections', 'compare',
+  '404', 'about', 'account', 'collections', 'compare',
   'contact', 'downloads', 'how-scoring-works', 'index', 'journal', 'my-trails',
   'onboarding', 'profile',
   'route-planner', 'saved', 'trail', 'walk',
 ];
+// browse-trails.html only forwards to the Explore list (11 Dec 2026);
 // notifications.html and settings.html only forward to account.html now;
 // photo-upload, reviews and trail-report forward to the trail page's pop-ups.
 
