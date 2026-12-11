@@ -110990,6 +110990,214 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'emilia-413-ospitale-croce-arcana': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Fanano. Park: Parco regionale dell’Alto Appennino Modenese (Frignano): dogs on a lead in zones B and C, banned in zones A and A1 (NTA art. 9.5); the line lies in zone B and the pre-park, none in zones A/A1 (regional zoning layer). Register: REER CAIHMOC4130, grade E, kept by CAI Modena (updated 3 Nov 2025): 4,568 m one way, 743/11 m up and down, 2 h 15 out and 1 h 45 back. Roads: about 250 m of minor asphalt road out of Ospitale; ground: path 2.6 km, tracks 1.65 km. The line is the register’s GPX (4.48 km), drawn from Ospitale; OSM relation 1750341 has the same two ends. EU-DEM: 954 m at Ospitale to 1,668 m at the pass. A gravel road also reaches the pass from the Fanano side. OSM maps drinking-water points at Ospitale, at 0.4 km and by the Budale picnic site at 3.4 km. No overlap with any ORMA walk. Shade 66% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ospitale – Passo della Croce Arcana (Fanano, Parco del Frignano)",
+      distance: 9.1,
+      elevation: 754,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 413, 4.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Ospitale, a village above Fanano on the road to the Passo della Croce Arcana, by the fountain in the square; CAI path 413 leaves the village past the cemetery.",
+        "sequence": "Path 413 leaves Ospitale on the road past the cemetery and the commemorative pillar, then climbs on tracks and paths through beech woods to the Budale picnic site and its spring, and over the open Schiena dell’Asino ridge to the Passo della Croce Arcana, an old pass at about 1,670 m with a war memorial. Come back the same way.",
+        "switches": "CAI 413 signs in the square at Ospitale; the road past the cemetery and the commemorative pillar; the tracks through the beech woods; the Budale picnic site and spring; the Schiena dell’Asino; the Passo della Croce Arcana; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 413 (CAIHMOC4130)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from The village of Ospitale above Fanano, where CAI path 413 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in the square at Ospitale and follow the CAI 413 signs past the cemetery, up through the beech woods to the Budale picnic site and over the Schiena dell’Asino to the Passo della Croce Arcana, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 9.1 km, 754 m of climb (up and down added), about 4 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 413, 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (CAIHMOC4130, official GPX)",
+          "Parco regionale dell’Alto Appennino Modenese (Parco del Frignano), Norme Tecniche di Attuazione of the park plan (D.G.R. 3337 of 23 December 1996), art. 9.5: dogs banned in zones A and A1, allowed in zones B and C “solo se tenuti a guinzaglio”; this path lies in zone B and the pre-park, outside zones A and A1 (checked against the regional zoning layer)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","A steady climb of about 740 m: turn back in mist, snow or storms on the open ridge","The first stretch out of Ospitale is on the road: keep your dog close"],
+      terrainType: "Forest tracks and mountain path",
+      shadeDescription: "Shaded in the beech woods most of the way up; open on the ridge to the pass.",
+      terrainDescription: "A long, steady climb from the village of Ospitale through beech woods and over the open Schiena dell’Asino to the Passo della Croce Arcana, an old crossing of the main Apennine ridge with wide views over Tuscany and the Frignano.",
+      waterDescription: "Fountains in Ospitale and a spring by the Budale picnic site at about 3.4 km, per OSM. Bring water for your dog for the top.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parco del Frignano allows dogs only on a lead here, and bans them from its strictest zones on the high ridges, so stay on the path.",
+      tips: "Start in Ospitale: 4.6 km and about 740 m up to the Passo della Croce Arcana, then the same way back, about 4 h by the register’s times. Fill up at the Budale spring on the way.",
+      sourceLinks: [
+        { label: "Path 413: 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 413, 413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana (CAIHMOC4130, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna: Piano Territoriale del Parco dell’Alto Appennino Modenese, Norme Tecniche di Attuazione (PDF)", url: "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/consultazione/Programmi-Piani-e-Regolamenti/piani-programmi-e-regolamenti-del-settore-aree-protette/ptp/ptp-appennino-modenese/nta/@@download/file" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.165121, lng: 10.789177, label: "The village of Ospitale above Fanano, where CAI path 413 starts" },
+      desc: "CAI path 413 from Ospitale through beech woods and over the Schiena dell’Asino to the Passo della Croce Arcana: 9.1 km there and back with 754 m of climb, about 4 h."
+    },
+    'emilia-419-ospitale-passo-del-colombino': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “419 Ospitale – Mirandola – Il Colombino (Monte Lancio)”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Fanano. Park: Parco regionale dell’Alto Appennino Modenese (Frignano): dogs on a lead in zones B and C, banned in zones A and A1 (NTA art. 9.5); the line lies in zone B and the pre-park, none in zones A/A1 (regional zoning layer). Register: REER CAIHMOC4190, grade E, kept by CAI Modena (updated 3 Nov 2025): 3,321 m one way, 595/8 m up and down, 2 h out and 1 h 30 back. Roads: about 50 m of village lane in Ospitale; ground: path 2.9 km, track 0.3 km. The line is the register’s GPX (3.24 km), drawn from Ospitale; OSM relation 357960 has the same two ends (Passo del Colombino). EU-DEM: 951 m at Ospitale to about 1,520 m. OSM maps a drinking-water point in Ospitale. No overlap with any ORMA walk. Shade 95% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ospitale – Passo del Colombino (Fanano, Parco del Frignano)",
+      distance: 6.6,
+      elevation: 603,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 419, 3.3 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Ospitale, a village above Fanano, by the square; CAI path 419 leaves the village past the cemetery.",
+        "sequence": "Path 419 leaves Ospitale past the cemetery and climbs steadily on a path through the beech woods, past the old farms of Casa Gioiello and the Mirandola slope, to the Passo del Colombino, a wooded saddle at about 1,520 m below Monte Lancio. Come back the same way.",
+        "switches": "CAI 419 signs in Ospitale by the cemetery; the climb through the beech woods; the old farms on the slope; the Passo del Colombino below Monte Lancio; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 419 (CAIHMOC4190)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The village of Ospitale above Fanano, where CAI path 419 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the square in Ospitale and follow the CAI 419 signs past the cemetery and up through the beech woods to the Passo del Colombino below Monte Lancio, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 6.6 km, 603 m of climb (up and down added), about 3 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 419, 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (CAIHMOC4190, official GPX)",
+          "Parco regionale dell’Alto Appennino Modenese (Parco del Frignano), Norme Tecniche di Attuazione of the park plan (D.G.R. 3337 of 23 December 1996), art. 9.5: dogs banned in zones A and A1, allowed in zones B and C “solo se tenuti a guinzaglio”; this path lies in zone B and the pre-park, outside zones A and A1 (checked against the regional zoning layer)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","A steady climb of about 600 m: allow time and turn back in snow or storms"],
+      terrainType: "Woodland path",
+      shadeDescription: "Almost wholly shaded in beech woods.",
+      terrainDescription: "A steady climb from the village of Ospitale through deep beech woods to a wooded saddle below Monte Lancio, a cool walk for hot summer days.",
+      waterDescription: "A fountain in Ospitale at the start; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parco del Frignano allows dogs only on a lead here, and bans them from its strictest zones on the high ridges, so stay on the path.",
+      tips: "Start in Ospitale: 3.3 km and about 600 m up to the Passo del Colombino, then the same way back, about 3 h 30 by the register’s times. Almost all in the shade: good on hot days.",
+      sourceLinks: [
+        { label: "Path 419: 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 419, 419 Ospitale – Mirandola – Il Colombino (Monte Lancio) (CAIHMOC4190, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna: Piano Territoriale del Parco dell’Alto Appennino Modenese, Norme Tecniche di Attuazione (PDF)", url: "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/consultazione/Programmi-Piani-e-Regolamenti/piani-programmi-e-regolamenti-del-settore-aree-protette/ptp/ptp-appennino-modenese/nta/@@download/file" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.165121, lng: 10.789177, label: "The village of Ospitale above Fanano, where CAI path 419 starts" },
+      desc: "CAI path 419 from Ospitale through the beech woods to the Passo del Colombino below Monte Lancio: 6.6 km there and back with 603 m of climb, about 3 h 30."
+    },
+    'emilia-583-barigazzo-monte-cantiere': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Modena Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “583 Barigazzo – Monte Cantiere”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lama Mocogno (Barigazzo). No park on the line (outside the Parco del Frignano, regional zoning layer); no Natura 2000 dog clause. Register: REER CAIHMOC5830, grade E (updated 7 Nov 2025; keeper not given): 3,026 m one way, 425/21 m up and down, 1 h 30 out and 1 h back. Roads: about 75 m of village lane at the start; ground: tracks about 1.2 km, paths about 1.7 km. The line is the register’s GPX (2.98 km), drawn from Barigazzo; OSM relation 5878159 has the same two ends. EU-DEM: 1,203 m at Barigazzo to 1,592 m on Monte Cantiere. OSM maps a drinking-water point and a board at the start. No overlap with any ORMA walk. Shade 81% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Barigazzo – Monte Cantiere (Lama Mocogno, Modena Apennines)",
+      distance: 6.1,
+      elevation: 446,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 583, 3 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Barigazzo, a village on the Via Giardini (the old Modena–Pistoia road) in the commune of Lama Mocogno, by the fountain and board where path 583 leaves Via Boccasuolo.",
+        "sequence": "Path 583 leaves Barigazzo on Via Boccasuolo and climbs on tracks and paths through the beech woods, past the Bosco delle Campane and the juniper clearings of I Ginepri, to the top of Monte Cantiere at about 1,600 m. Come back the same way.",
+        "switches": "Path 583 board and fountain in Barigazzo; Via Boccasuolo; the tracks through the beech woods; the Bosco delle Campane; I Ginepri; the top of Monte Cantiere; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 583 (CAIHMOC5830)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Barigazzo on the Via Giardini (Lama Mocogno), where path 583 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the fountain in Barigazzo and follow the path 583 signs along Via Boccasuolo and up through the beech woods past the Bosco delle Campane to the top of Monte Cantiere, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 6.1 km, 446 m of climb (up and down added), about 2 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 583, 583 Barigazzo – Monte Cantiere (CAIHMOC5830, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth"],
+      terrainType: "Forest tracks and paths",
+      shadeDescription: "Mostly shaded in beech woods; open on the top.",
+      terrainDescription: "A climb from the village of Barigazzo through beech woods and juniper clearings to Monte Cantiere, a wooded summit of the Modena Apennines with views to Monte Cimone.",
+      waterDescription: "A fountain at the start in Barigazzo; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start by the fountain in Barigazzo: 3 km and about 400 m up to Monte Cantiere, then the same way back, about 2 h 30 by the register’s times. Mostly in the shade.",
+      sourceLinks: [
+        { label: "Path 583: 583 Barigazzo – Monte Cantiere (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 583, 583 Barigazzo – Monte Cantiere (CAIHMOC5830, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.263553, lng: 10.648706, label: "Barigazzo on the Via Giardini (Lama Mocogno), where path 583 starts" },
+      desc: "Path 583 from Barigazzo through the beech woods to Monte Cantiere: 6.1 km there and back with 446 m of climb, about 2 h 30."
     }
   };
 

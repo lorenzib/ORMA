@@ -4628,6 +4628,21 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "emilia-413-ospitale-croce-arcana": {
+      "name": "From Ospitale up CAI path 413 over the Schiena dell’Asino to the Passo della Croce Arcana",
+      "slug": "fanano-ospitale-sentiero-413-croce-arcana",
+      "gloss": "CAI path 413 in the Modena Apennines, from the village of Ospitale above Fanano up tracks and paths through beech woods and over the Schiena dell’Asino ridge to the Passo della Croce Arcana, an old pass on the main ridge between Emilia and Tuscany, and back the same way"
+    },
+    "emilia-419-ospitale-passo-del-colombino": {
+      "name": "From Ospitale up CAI path 419 through the beech woods to the Passo del Colombino and Monte Lancio",
+      "slug": "fanano-ospitale-sentiero-419-passo-del-colombino",
+      "gloss": "CAI path 419 in the Modena Apennines, from the village of Ospitale above Fanano up a path almost wholly in beech woods to the Passo del Colombino below Monte Lancio, and back the same way"
+    },
+    "emilia-583-barigazzo-monte-cantiere": {
+      "name": "From Barigazzo up path 583 through the beech woods to Monte Cantiere",
+      "slug": "lama-mocogno-barigazzo-sentiero-583-monte-cantiere",
+      "gloss": "path 583 in the Modena Apennines, from the village of Barigazzo on the Via Giardini up tracks and paths through beech woods and juniper clearings to the top of Monte Cantiere, and back the same way"
     }
   }
 }

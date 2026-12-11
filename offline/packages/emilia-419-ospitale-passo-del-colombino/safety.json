@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-419-ospitale-passo-del-colombino",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 603,
+    "highestPointM": 1544,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 44.165121,
+    "lng": 10.789177,
+    "label": "The village of Ospitale above Fanano, where CAI path 419 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steady climb of about 600 m: allow time and turn back in snow or storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Ospitale up CAI path 419 through the beech woods to the Passo del Colombino and Monte Lancio": "Da Ospitale al Passo del Colombino nelle faggete, sentiero CAI 419",
+    "The village of Ospitale above Fanano, where CAI path 419 starts": "Il paese di Ospitale sopra Fanano, dove parte il sentiero CAI 419",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steady climb of about 600 m: allow time and turn back in snow or storms.": "Una salita regolare di circa 600 m: prenditi il tempo e torna indietro con neve o temporali."
+  }
+}

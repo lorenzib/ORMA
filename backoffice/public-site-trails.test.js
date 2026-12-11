@@ -691,8 +691,12 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1046 and 1044 with the first walks in the Modena Apennines,
+    // three paths of the Emilia-Romagna path register: Ospitale to the
+    // Passo della Croce Arcana and to the Passo del Colombino, and
+    // Barigazzo to Monte Cantiere.
+    expect(catalogue).toHaveLength(1046);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1044);
   });
 
   test('requires the artwork the public trail page needs',()=>{
