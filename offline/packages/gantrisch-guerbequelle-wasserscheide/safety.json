@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gantrisch-guerbequelle-wasserscheide",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 305,
+    "highestPointM": 1795,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 1
+  },
+  "trailhead": {
+    "lat": 46.726392,
+    "lng": 7.441379,
+    "label": "The Gurnigel, Wasserscheide stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first 140 m run along the Gurnigel pass road from the Wasserscheide stop: keep your dog on a short lead there.",
+    "Cows graze the alps of Obernünene, Gustiberg, Oberwirtneren and Chüeberg in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "About 55 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the source of the Gürbe from the Gurnigel Wasserscheide": "Il giro della sorgente della Gürbe dalla Wasserscheide del Gurnigel",
+    "The Gurnigel, Wasserscheide stop": "La fermata Gurnigel, Wasserscheide",
+    "The first 140 m run along the Gurnigel pass road from the Wasserscheide stop: keep your dog on a short lead there.": "I primi 140 m corrono lungo la strada del passo del Gurnigel dalla fermata Wasserscheide: lì tieni il cane al guinzaglio corto.",
+    "Cows graze the alps of Obernünene, Gustiberg, Oberwirtneren and Chüeberg in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate le mucche pascolano sugli alpeggi di Obernünene, Gustiberg, Oberwirtneren e Chüeberg: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "About 55 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed.": "Circa 55 m di sentiero sono classificati T2 (escursionismo di montagna) su OpenStreetMap: serve passo sicuro."
+  }
+}

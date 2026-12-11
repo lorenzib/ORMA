@@ -4766,6 +4766,66 @@
       }
     },
     {
+      "id": "gantrisch-alp-selibuehl-stierenhuette",
+      "approvedReviewId": "orma-route-map-gantrisch-alp-selibuehl-stierenhuette",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gantrisch-alp-selibuehl-stierenhuette-route-map.jpg",
+        "heroImage": "images/trails/gantrisch-alp-selibuehl-stierenhuette-route-map.jpg",
+        "imageAlt": "Route map of From the Stierenhütte on the Gurnigel to the Alp Selibühl and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "gantrisch-guerbequelle-wasserscheide",
+      "approvedReviewId": "orma-route-map-gantrisch-guerbequelle-wasserscheide",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gantrisch-guerbequelle-wasserscheide-route-map.jpg",
+        "heroImage": "images/trails/gantrisch-guerbequelle-wasserscheide-route-map.jpg",
+        "imageAlt": "Route map of Round the source of the Gürbe from the Gurnigel Wasserscheide: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "gantrisch-guggersbach-senseauen-duetschbachfall",
+      "approvedReviewId": "orma-route-map-gantrisch-guggersbach-senseauen-duetschbachfall",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gantrisch-guggersbach-senseauen-duetschbachfall-route-map.jpg",
+        "heroImage": "images/trails/gantrisch-guggersbach-senseauen-duetschbachfall-route-map.jpg",
+        "imageAlt": "Route map of Through the Sense floodplain at Guggersbach to the Dütschbach waterfall: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "gantrisch-ochsen-schwefelbergbad",
+      "approvedReviewId": "orma-route-map-gantrisch-ochsen-schwefelbergbad",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gantrisch-ochsen-schwefelbergbad-route-map.jpg",
+        "heroImage": "images/trails/gantrisch-ochsen-schwefelbergbad-route-map.jpg",
+        "imageAlt": "Route map of Up the Ochsen, the highest peak of the Gantrisch park, from Schwefelbergbad: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "gemona-piana-silans-scluses",
       "approvedReviewId": "mapillary-gemona-piana-silans-scluses-on-route",
       "approvedAt": "2026-12-04T12:00:00.000Z",

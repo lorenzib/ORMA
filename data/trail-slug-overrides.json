@@ -4628,6 +4628,26 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "name": "From the Stierenhütte on the Gurnigel to the Alp Selibühl and back",
+      "slug": "alp-selibuehl-from-gurnigel-stierenhuette",
+      "gloss": "a short there-and-back walk from the Stierenhütte on the Gurnigel pass up a broad alp track over open pastures to the Alp Selibühl, with wide views to Lake Thun and the Gantrisch peaks"
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "name": "Round the source of the Gürbe from the Gurnigel Wasserscheide",
+      "slug": "guerbe-source-loop-from-gurnigel-wasserscheide",
+      "gloss": "a loop from the Gurnigel Wasserscheide over alp pastures to the source of the Gürbe, through an old stone-pine wood under limestone walls to the Alp Gustiberg and the Oberwirtneren, and back past the Gürbe waterfall"
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "name": "Up the Ochsen, the highest peak of the Gantrisch park, from Schwefelbergbad",
+      "slug": "ochsen-summit-from-schwefelbergbad",
+      "gloss": "a there-and-back mountain walk from Schwefelbergbad along the Lauigrat and up the south ridge to the 2,188 m summit of the Ochsen, the highest point of the Gantrisch park, with views from the Swiss plateau to the Bernese Oberland"
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
+      "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
+      "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
     }
   }
 }
