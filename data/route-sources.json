@@ -7393,6 +7393,126 @@
       "quote": "Départ : Parking des «Trois chênes» · Boucle · Distance : 5,5 km · Dénivelé positif : 315 m · Durée : 2 h 30 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T18:00:00.000Z"
+    },
+    "provence-hameaux-de-sauze": {
+      "url": "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Hameaux de Sauze",
+      "quote": "Départ : Au départ de Sauze (1 300 m) · Distance : 9 km · Dénivelée : +420 m · Durée : 3 h 30 · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-amen-guillaumes": {
+      "url": "https://randoxygene.departement06.fr/haut-var/circuit-d-amen-9053.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit d’Amen",
+      "quote": "Départ : Au départ de Guillaumes, pont des Roberts (770 m) · Distance : 13 km · Dénivelée : +690 m · Durée : 5 h 30 · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-tete-du-garnier-beuil": {
+      "url": "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour de la Tête du Garnier",
+      "quote": "Départ : Au départ de Beuil (1 450 m) · Distance : 12 km · Dénivelée : +540 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Juin à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-boucle-de-louch-isola": {
+      "url": "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Boucle de Louch",
+      "quote": "Départ : Au départ d’Isola (870 m) · Distance : 4 km · Dénivelée : +350 m · Durée : 3 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Mai à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-montagne-de-thiey": {
+      "url": "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Montagne de Thiey",
+      "quote": "Départ : Au départ de St-Vallier-de-Thiey, RD 6085 - pont routier de Nans (860 m) · Distance : 13 km · Dénivelée : +720 m · Durée : 5 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-mont-d-auvare-croix-sur-roudoule": {
+      "url": "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour du Mont d’Auvare",
+      "quote": "Départ : Au départ de la Croix-sur-Roudoule (850 m) · Distance : 10 km · Dénivelée : +720 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-mont-agaisen-sospel": {
+      "url": "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Boucle du Mont Agaisen",
+      "quote": "Départ : Au départ de Sospel (350 m) · Distance : 9 km · Dénivelée : +460 m · Durée : 3 h 30 · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-circuit-de-lourquiere-peillon": {
+      "url": "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit de Lourquière",
+      "quote": "Départ : Au départ de la Grave de Peille, gare ferroviaire (250 m) · Distance : 11 km · Dénivelée : +520 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Toute l'année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-pointe-siricocca-sainte-agnes": {
+      "url": "https://randoxygene.departement06.fr/",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Pointe Siricocca",
+      "quote": "Départ : Au départ de Ste-Agnès, parking d'entrée (600 m) · Distance : 10 km · Dénivelée : +530 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-camp-romain-le-rouret": {
+      "url": "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Camp Romain",
+      "quote": "Départ : Au départ du Rouret, parking de la mairie (310 m) · Distance : 7 km · Dénivelée : +240 m · Durée : 2 h 30 · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-val-de-siagne-le-tignet": {
+      "url": "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Val de Siagne",
+      "quote": "Départ : Au départ du Tignet, parking de l'école (250 m) · Distance : 7 km · Dénivelée : +230 m · Durée : 3 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l'année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-tour-de-la-marbriere-grasse": {
+      "url": "https://randoxygene.departement06.fr/",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour de la Marbrière",
+      "quote": "Départ : Au départ de Grasse, RD 6085 - aire du chêne de l’empereur (550 m) · Distance : 6 km · Dénivelée : +360 m · Durée : 3 h 30 · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-tour-du-cap-d-antibes": {
+      "url": "https://randoxygene.departement06.fr/littoral/tour-du-cap-d-antibes-9360.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour du Cap d'Antibes",
+      "quote": "Départ : Au départ de la presqu’île du cap d’Antibes, plage de la Garoupe · Distance : 5 km · Dénivelée : +90 m · Durée : 2 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-circuit-de-l-esquillon-theoule": {
+      "url": "https://randoxygene.departement06.fr/littoral/circuit-de-l-esquillon-9364.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit de l'Esquillon",
+      "quote": "Départ : Au départ du col de l’Esquillon, parking de la place vert-Bisson (80 m) · Distance : 6 km · Dénivelée : +140 m · Durée : 2 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-circuit-du-grand-duc-mandelieu": {
+      "url": "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Grand Duc",
+      "quote": "Départ : Au départ de Mandelieu-la-Napoule, RD 92 - parking du grand Duc (290 m) · Distance : 6 km · Dénivelée : +220 m · Durée : 2 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T12:00:00.000Z"
     }
   }
 }

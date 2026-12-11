@@ -4153,6 +4153,81 @@
       "name": "Chapelle du Saint-Pilon from the Hostellerie car park",
       "slug": "chapelle-du-saint-pilon-from-the-hostellerie-car-park",
       "gloss": "a loop from the Hostellerie car park at Plan-d’Aups up through the forest of the Sainte-Baume by the chemin du Canapé and the GR9 past the oratories to the col and the chapelle du Saint-Pilon on the crest, and down by the chemin des Roys"
+    },
+    "provence-hameaux-de-sauze": {
+      "name": "Sauze hamlets loop from Sauze",
+      "slug": "sauze-hamlets-loop-from-sauze",
+      "gloss": "a loop from Sauze up through the woods to the Plateau de la Lare, along the Ravin de la Lare and back past the farming hamlets of Les Selves and Villetalle Basse"
+    },
+    "provence-amen-guillaumes": {
+      "name": "Amen and the Clue d’Amen loop from Guillaumes",
+      "slug": "amen-and-the-clue-d-amen-loop-from-guillaumes",
+      "gloss": "a loop from the Pont des Roberts below Guillaumes up the old Roman mule track to the roadless hamlet of Amen, down to the Clue d’Amen and back along a corniche path to the Belvédère des Terres Rouges"
+    },
+    "provence-tete-du-garnier-beuil": {
+      "name": "Tête du Garnier and Lac de Beuil loop from Beuil",
+      "slug": "tete-du-garnier-and-lac-de-beuil-loop-from-beuil",
+      "gloss": "a loop from Beuil through larch woods and small valleys to the Col de l’Espaul and the Lac de Beuil, up to the Tête du Garnier and back by Les Launes on the GR52A"
+    },
+    "provence-boucle-de-louch-isola": {
+      "name": "Louch loop from Isola",
+      "slug": "louch-loop-from-isola",
+      "gloss": "a loop from Isola over the Tinée and up through larches and birches to the barns of Louch and Clot Gili, back down through meadows on an old paved way"
+    },
+    "provence-montagne-de-thiey": {
+      "name": "Montagne de Thiey loop from the Nans car park",
+      "slug": "montagne-de-thiey-loop-from-the-nans-car-park",
+      "gloss": "a loop from the Nans car park on the Route Napoléon up through the black pines of the Forêt domaniale de Nans to the bare summit of Thiey, back across the slope and down through a beech wood and the Vallon de Nans"
+    },
+    "provence-mont-d-auvare-croix-sur-roudoule": {
+      "name": "Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule",
+      "slug": "mont-d-auvare-and-auvare-loop-from-la-croix-sur-roudoule",
+      "gloss": "a loop from La Croix-sur-Roudoule up the GR510 through black pines to the Crête du Cloutas and the Col du Mont, round the north side of the Mont d’Auvare, down to the village of Auvare and back along the sunny south slope"
+    },
+    "provence-mont-agaisen-sospel": {
+      "name": "Mont Agaisen loop from Sospel",
+      "slug": "mont-agaisen-loop-from-sospel",
+      "gloss": "a loop from Sospel up the GR GTM to the Collet du Mont Agaisen, a short climb to the summit blockhouse and down round the north side of the mountain"
+    },
+    "provence-circuit-de-lourquiere-peillon": {
+      "name": "Peillon and Pointe de Lourquière loop from La Grave de Peille",
+      "slug": "peillon-and-pointe-de-lourquiere-loop-from-la-grave-de-peille",
+      "gloss": "a loop from the Grave de Peille station up to La Colle and the Vallon de Galembert, across the Lacs plateau to Saint-Martin de Peille and down below the Pointe de Lourquière to Peillon"
+    },
+    "provence-pointe-siricocca-sainte-agnes": {
+      "name": "Pointe Siricocca loop from Sainte-Agnès",
+      "slug": "pointe-siricocca-loop-from-sainte-agnes",
+      "gloss": "a loop from Sainte-Agnès up the Ravin de Verroux to the Col de Verroux and the old fort on the Pointe Siricocca, back by the Ravin de Merthéa track"
+    },
+    "provence-camp-romain-le-rouret": {
+      "name": "Camp Romain loop from Le Rouret",
+      "slug": "camp-romain-loop-from-le-rouret",
+      "gloss": "a loop from Le Rouret over the Vallon de Baume Robert, up through the Gorge des Trucs and the Bois du Rouret to the Iron Age walls of the Camp Romain"
+    },
+    "provence-val-de-siagne-le-tignet": {
+      "name": "Val de Siagne loop from Le Tignet",
+      "slug": "val-de-siagne-loop-from-le-tignet",
+      "gloss": "a loop from Le Tignet down to the Siagne, along its left bank on the old Chemin de Saint-Cassien past the ruined viaduct, and back up the Vallon de l’Attelée through chestnut woods"
+    },
+    "provence-tour-de-la-marbriere-grasse": {
+      "name": "Marbrière loop from the Aire du Chêne de l’Empereur",
+      "slug": "marbriere-loop-from-the-aire-du-chene-de-l-empereur",
+      "gloss": "a loop from the Aire du Chêne de l’Empereur on the Route Napoléon above Grasse, up the GR4 and forest tracks to an 895 m high point, down a ridge path and back on the GR51 DFCI track"
+    },
+    "provence-tour-du-cap-d-antibes": {
+      "name": "Tour du Cap d’Antibes from the Plage de la Garoupe",
+      "slug": "tour-du-cap-d-antibes-from-the-plage-de-la-garoupe",
+      "gloss": "a loop from the Plage de la Garoupe along the rocky coastal path round the Cap d’Antibes to the Villa Eilenroc, back on quiet lanes through the cape"
+    },
+    "provence-circuit-de-l-esquillon-theoule": {
+      "name": "Notre-Dame d’Afrique loop from the Col de l’Esquillon",
+      "slug": "notre-dame-d-afrique-loop-from-the-col-de-l-esquillon",
+      "gloss": "a loop from the Col de l’Esquillon along an old balcony path above the Estérel coast to the Notre-Dame d’Afrique statue, back on the Saoumes DFCI track and a balcony path from near the Col de Théoule"
+    },
+    "provence-circuit-du-grand-duc-mandelieu": {
+      "name": "Sentier du Grand Duc loop from Mandelieu-la-Napoule",
+      "slug": "sentier-du-grand-duc-loop-from-mandelieu-la-napoule",
+      "gloss": "a loop from the Grand Duc car park on the Tanneron road above Mandelieu-la-Napoule along the Barbossi DFCI track and down the Sentier du Grand Duc among cork oaks, back up on forest tracks and the Sentier des Chênes-Lièges"
     }
   }
 }

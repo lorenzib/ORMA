@@ -10596,6 +10596,21 @@
       }
     },
     {
+      "id": "provence-amen-guillaumes",
+      "approvedReviewId": "orma-route-map-provence-amen-guillaumes",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-amen-guillaumes-route-map.jpg",
+        "heroImage": "images/trails/provence-amen-guillaumes-route-map.jpg",
+        "imageAlt": "Route map of Amen and the Clue d’Amen loop from Guillaumes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-aurel-terre-de-lavande",
       "approvedReviewId": "orma-route-map-provence-aurel-terre-de-lavande",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -10701,6 +10716,21 @@
       }
     },
     {
+      "id": "provence-boucle-de-louch-isola",
+      "approvedReviewId": "orma-route-map-provence-boucle-de-louch-isola",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-boucle-de-louch-isola-route-map.jpg",
+        "heroImage": "images/trails/provence-boucle-de-louch-isola-route-map.jpg",
+        "imageAlt": "Route map of Louch loop from Isola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-cabredor-les-arcs",
       "approvedReviewId": "orma-route-map-provence-cabredor-les-arcs",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -10723,6 +10753,21 @@
         "imageIcon": "images/trails/provence-cales-lamanon-route-map.jpg",
         "heroImage": "images/trails/provence-cales-lamanon-route-map.jpg",
         "imageAlt": "Route map of Calès loop from Lamanon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-camp-romain-le-rouret",
+      "approvedReviewId": "orma-route-map-provence-camp-romain-le-rouret",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-camp-romain-le-rouret-route-map.jpg",
+        "heroImage": "images/trails/provence-camp-romain-le-rouret-route-map.jpg",
+        "imageAlt": "Route map of Camp Romain loop from Le Rouret: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -10858,6 +10903,51 @@
         "imageIcon": "images/trails/provence-cime-du-cheiron-route-map.jpg",
         "heroImage": "images/trails/provence-cime-du-cheiron-route-map.jpg",
         "imageAlt": "Route map of Cime du Cheiron from Gréolières-les-Neiges: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-de-l-esquillon-theoule",
+      "approvedReviewId": "orma-route-map-provence-circuit-de-l-esquillon-theoule",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-de-l-esquillon-theoule-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-de-l-esquillon-theoule-route-map.jpg",
+        "imageAlt": "Route map of Notre-Dame d’Afrique loop from the Col de l’Esquillon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-de-lourquiere-peillon",
+      "approvedReviewId": "orma-route-map-provence-circuit-de-lourquiere-peillon",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-de-lourquiere-peillon-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-de-lourquiere-peillon-route-map.jpg",
+        "imageAlt": "Route map of Peillon and Pointe de Lourquière loop from La Grave de Peille: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-du-grand-duc-mandelieu",
+      "approvedReviewId": "orma-route-map-provence-circuit-du-grand-duc-mandelieu",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-du-grand-duc-mandelieu-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-du-grand-duc-mandelieu-route-map.jpg",
+        "imageAlt": "Route map of Sentier du Grand Duc loop from Mandelieu-la-Napoule: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -11106,6 +11196,21 @@
       }
     },
     {
+      "id": "provence-hameaux-de-sauze",
+      "approvedReviewId": "orma-route-map-provence-hameaux-de-sauze",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-hameaux-de-sauze-route-map.jpg",
+        "heroImage": "images/trails/provence-hameaux-de-sauze-route-map.jpg",
+        "imageAlt": "Route map of Sauze hamlets loop from Sauze: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-la-lebriere",
       "approvedReviewId": "orma-route-map-provence-la-lebriere",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -11211,6 +11316,36 @@
       }
     },
     {
+      "id": "provence-mont-agaisen-sospel",
+      "approvedReviewId": "orma-route-map-provence-mont-agaisen-sospel",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-mont-agaisen-sospel-route-map.jpg",
+        "heroImage": "images/trails/provence-mont-agaisen-sospel-route-map.jpg",
+        "imageAlt": "Route map of Mont Agaisen loop from Sospel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-mont-d-auvare-croix-sur-roudoule",
+      "approvedReviewId": "orma-route-map-provence-mont-d-auvare-croix-sur-roudoule",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-mont-d-auvare-croix-sur-roudoule-route-map.jpg",
+        "heroImage": "images/trails/provence-mont-d-auvare-croix-sur-roudoule-route-map.jpg",
+        "imageAlt": "Route map of Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-mont-lachens-la-bastide",
       "approvedReviewId": "orma-route-map-provence-mont-lachens-la-bastide",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -11248,6 +11383,21 @@
         "imageIcon": "images/trails/provence-mont-vial-route-map.jpg",
         "heroImage": "images/trails/provence-mont-vial-route-map.jpg",
         "imageAlt": "Route map of Mont-Vial from Revest-les-Roches: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-montagne-de-thiey",
+      "approvedReviewId": "orma-route-map-provence-montagne-de-thiey",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-montagne-de-thiey-route-map.jpg",
+        "heroImage": "images/trails/provence-montagne-de-thiey-route-map.jpg",
+        "imageAlt": "Route map of Montagne de Thiey loop from the Nans car park: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -11383,6 +11533,21 @@
         "imageIcon": "images/trails/provence-plateau-de-calern-cipieres-route-map.jpg",
         "heroImage": "images/trails/provence-plateau-de-calern-cipieres-route-map.jpg",
         "imageAlt": "Route map of Plateau de Calern loop from Cipières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-pointe-siricocca-sainte-agnes",
+      "approvedReviewId": "orma-route-map-provence-pointe-siricocca-sainte-agnes",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-pointe-siricocca-sainte-agnes-route-map.jpg",
+        "heroImage": "images/trails/provence-pointe-siricocca-sainte-agnes-route-map.jpg",
+        "imageAlt": "Route map of Pointe Siricocca loop from Sainte-Agnès: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -11586,6 +11751,51 @@
       }
     },
     {
+      "id": "provence-tete-du-garnier-beuil",
+      "approvedReviewId": "orma-route-map-provence-tete-du-garnier-beuil",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tete-du-garnier-beuil-route-map.jpg",
+        "heroImage": "images/trails/provence-tete-du-garnier-beuil-route-map.jpg",
+        "imageAlt": "Route map of Tête du Garnier and Lac de Beuil loop from Beuil: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-tour-de-la-marbriere-grasse",
+      "approvedReviewId": "orma-route-map-provence-tour-de-la-marbriere-grasse",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tour-de-la-marbriere-grasse-route-map.jpg",
+        "heroImage": "images/trails/provence-tour-de-la-marbriere-grasse-route-map.jpg",
+        "imageAlt": "Route map of Marbrière loop from the Aire du Chêne de l’Empereur: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-tour-du-cap-d-antibes",
+      "approvedReviewId": "orma-route-map-provence-tour-du-cap-d-antibes",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tour-du-cap-d-antibes-route-map.jpg",
+        "heroImage": "images/trails/provence-tour-du-cap-d-antibes-route-map.jpg",
+        "imageAlt": "Route map of Tour du Cap d’Antibes from the Plage de la Garoupe: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-tour-du-faucon-puget-ville",
       "approvedReviewId": "orma-route-map-provence-tour-du-faucon-puget-ville",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -11608,6 +11818,21 @@
         "imageIcon": "images/trails/provence-tour-du-paty-route-map.jpg",
         "heroImage": "images/trails/provence-tour-du-paty-route-map.jpg",
         "imageAlt": "Route map of Tour du Pâty loop from Limans: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-val-de-siagne-le-tignet",
+      "approvedReviewId": "orma-route-map-provence-val-de-siagne-le-tignet",
+      "approvedAt": "2026-12-11T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-val-de-siagne-le-tignet-route-map.jpg",
+        "heroImage": "images/trails/provence-val-de-siagne-le-tignet-route-map.jpg",
+        "imageAlt": "Route map of Val de Siagne loop from Le Tignet: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

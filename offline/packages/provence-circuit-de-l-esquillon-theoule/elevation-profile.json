@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-de-l-esquillon-theoule",
+  "distanceKm": 4.7,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 114
+    },
+    {
+      "km": 0.4,
+      "elev": 109
+    },
+    {
+      "km": 0.7,
+      "elev": 111
+    },
+    {
+      "km": 0.9,
+      "elev": 98
+    },
+    {
+      "km": 1.1,
+      "elev": 118
+    },
+    {
+      "km": 1.4,
+      "elev": 125
+    },
+    {
+      "km": 1.7,
+      "elev": 136
+    },
+    {
+      "km": 2.1,
+      "elev": 159
+    },
+    {
+      "km": 2.4,
+      "elev": 177
+    },
+    {
+      "km": 2.8,
+      "elev": 175
+    },
+    {
+      "km": 3,
+      "elev": 182
+    },
+    {
+      "km": 3.1,
+      "elev": 175
+    },
+    {
+      "km": 3.5,
+      "elev": 137
+    },
+    {
+      "km": 3.8,
+      "elev": 119
+    },
+    {
+      "km": 4.2,
+      "elev": 123
+    },
+    {
+      "km": 4.5,
+      "elev": 127
+    },
+    {
+      "km": 4.7,
+      "elev": 114
+    }
+  ]
+}

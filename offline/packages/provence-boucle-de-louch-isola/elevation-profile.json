@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-boucle-de-louch-isola",
+  "distanceKm": 4.8,
+  "ascentM": 350,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 870
+    },
+    {
+      "km": 0.4,
+      "elev": 921
+    },
+    {
+      "km": 0.8,
+      "elev": 911
+    },
+    {
+      "km": 1.1,
+      "elev": 938
+    },
+    {
+      "km": 1.5,
+      "elev": 1023
+    },
+    {
+      "km": 1.8,
+      "elev": 1125
+    },
+    {
+      "km": 2.2,
+      "elev": 1189
+    },
+    {
+      "km": 2.6,
+      "elev": 1180
+    },
+    {
+      "km": 2.9,
+      "elev": 1195
+    },
+    {
+      "km": 3.2,
+      "elev": 1204
+    },
+    {
+      "km": 3.3,
+      "elev": 1177
+    },
+    {
+      "km": 3.7,
+      "elev": 1104
+    },
+    {
+      "km": 4.1,
+      "elev": 1024
+    },
+    {
+      "km": 4.4,
+      "elev": 916
+    },
+    {
+      "km": 4.7,
+      "elev": 862
+    },
+    {
+      "km": 4.8,
+      "elev": 864
+    }
+  ]
+}

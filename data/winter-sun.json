@@ -3121,6 +3121,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-amen-guillaumes": {
+      "hours": 5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "provence-aurel-terre-de-lavande": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -3156,6 +3161,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-boucle-de-louch-isola": {
+      "hours": 0.4,
+      "noSunShare": 0.8,
+      "points": 20
+    },
     "provence-cabredor-les-arcs": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -3163,6 +3173,11 @@
     },
     "provence-cales-lamanon": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-camp-romain-le-rouret": {
+      "hours": 8.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3208,6 +3223,21 @@
     },
     "provence-cime-du-cheiron": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-de-l-esquillon-theoule": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-de-lourquiere-peillon": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-du-grand-duc-mandelieu": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -3291,6 +3321,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-hameaux-de-sauze": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-la-lebriere": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -3326,6 +3361,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-mont-agaisen-sospel": {
+      "hours": 5.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-mont-d-auvare-croix-sur-roudoule": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-mont-lachens-la-bastide": {
       "hours": 8,
       "noSunShare": 0,
@@ -3338,6 +3383,11 @@
     },
     "provence-mont-vial": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-montagne-de-thiey": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -3383,6 +3433,11 @@
     },
     "provence-plateau-de-calern-cipieres": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pointe-siricocca-sainte-agnes": {
+      "hours": 6.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3451,6 +3506,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-tete-du-garnier-beuil": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-de-la-marbriere-grasse": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-cap-d-antibes": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
       "noSunShare": 0,
@@ -3458,6 +3528,11 @@
     },
     "provence-tour-du-paty": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-val-de-siagne-le-tignet": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },

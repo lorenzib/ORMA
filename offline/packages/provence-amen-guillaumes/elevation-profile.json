@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-amen-guillaumes",
+  "distanceKm": 13.2,
+  "ascentM": 690,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 774
+    },
+    {
+      "km": 1,
+      "elev": 832
+    },
+    {
+      "km": 2,
+      "elev": 913
+    },
+    {
+      "km": 3,
+      "elev": 1018
+    },
+    {
+      "km": 4,
+      "elev": 1177
+    },
+    {
+      "km": 5,
+      "elev": 1328
+    },
+    {
+      "km": 5.4,
+      "elev": 1346
+    },
+    {
+      "km": 6,
+      "elev": 1199
+    },
+    {
+      "km": 7,
+      "elev": 1116
+    },
+    {
+      "km": 8,
+      "elev": 1103
+    },
+    {
+      "km": 9.1,
+      "elev": 1133
+    },
+    {
+      "km": 10,
+      "elev": 1036
+    },
+    {
+      "km": 11,
+      "elev": 923
+    },
+    {
+      "km": 12.1,
+      "elev": 845
+    },
+    {
+      "km": 13,
+      "elev": 787
+    },
+    {
+      "km": 13.2,
+      "elev": 774
+    }
+  ]
+}

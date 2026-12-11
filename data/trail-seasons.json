@@ -9980,6 +9980,18 @@
         "highPoint": 652
       }
     },
+    "provence-amen-guillaumes": {
+      "highPoint": 1346,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1346
+      }
+    },
     "provence-aurel-terre-de-lavande": {
       "highPoint": 836,
       "snow": {
@@ -10064,6 +10076,18 @@
         "highPoint": 826
       }
     },
+    "provence-boucle-de-louch-isola": {
+      "highPoint": 1204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1204
+      }
+    },
     "provence-cabredor-les-arcs": {
       "highPoint": 170,
       "snow": {
@@ -10086,6 +10110,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 300
+      }
+    },
+    "provence-camp-romain-le-rouret": {
+      "highPoint": 461,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 461
       }
     },
     "provence-casteldiaou-les-arcs": {
@@ -10196,6 +10232,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1743
+      }
+    },
+    "provence-circuit-de-l-esquillon-theoule": {
+      "highPoint": 182,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 182
+      }
+    },
+    "provence-circuit-de-lourquiere-peillon": {
+      "highPoint": 606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 606
+      }
+    },
+    "provence-circuit-du-grand-duc-mandelieu": {
+      "highPoint": 391,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 391
       }
     },
     "provence-col-de-coursegoules": {
@@ -10390,6 +10462,18 @@
         "highPoint": 427
       }
     },
+    "provence-hameaux-de-sauze": {
+      "highPoint": 1561,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1561
+      }
+    },
     "provence-la-lebriere": {
       "highPoint": 759,
       "snow": {
@@ -10474,6 +10558,30 @@
         "highPoint": 300
       }
     },
+    "provence-mont-agaisen-sospel": {
+      "highPoint": 707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 707
+      }
+    },
+    "provence-mont-d-auvare-croix-sur-roudoule": {
+      "highPoint": 1301,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1301
+      }
+    },
     "provence-mont-lachens-la-bastide": {
       "highPoint": 1664,
       "snow": {
@@ -10510,6 +10618,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1531
+      }
+    },
+    "provence-montagne-de-thiey": {
+      "highPoint": 1534,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1534
       }
     },
     "provence-moulin-de-gournie-le-muy": {
@@ -10618,6 +10738,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1265
+      }
+    },
+    "provence-pointe-siricocca-sainte-agnes": {
+      "highPoint": 1022,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1022
       }
     },
     "provence-pont-de-carajuan-trigance": {
@@ -10776,6 +10908,45 @@
         "highPoint": 523
       }
     },
+    "provence-tete-du-garnier-beuil": {
+      "highPoint": 1896,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1896
+      }
+    },
+    "provence-tour-de-la-marbriere-grasse": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
+      }
+    },
+    "provence-tour-du-cap-d-antibes": {
+      "highPoint": 37,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 37
+      }
+    },
     "provence-tour-du-faucon-puget-ville": {
       "highPoint": 360,
       "snow": {
@@ -10798,6 +10969,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 755
+      }
+    },
+    "provence-val-de-siagne-le-tignet": {
+      "highPoint": 247,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 247
       }
     },
     "provence-valcolombe-villecroze": {

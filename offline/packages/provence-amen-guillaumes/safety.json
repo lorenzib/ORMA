@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-amen-guillaumes",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 690,
+    "highestPointM": 1346,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 44.075824,
+    "lng": 6.858078,
+    "label": "The Pont des Roberts (Guillaumes), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "About 2.7 km is mapped as a mountain path (T2), and the corniche path runs above the Clue d’Amen: keep your dog close and take the steeper, narrower stretches slowly.",
+    "The climb to Amen and the descent to the clue cross dry, sunny country with little shade: start early on warm days and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Amen and the Clue d’Amen loop from Guillaumes": "Anello di Amen e della Clue d’Amen da Guillaumes",
+    "The Pont des Roberts (Guillaumes), the published start": "Il Pont des Roberts (Guillaumes), la partenza ufficiale",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "About 2.7 km is mapped as a mountain path (T2), and the corniche path runs above the Clue d’Amen: keep your dog close and take the steeper, narrower stretches slowly.": "Circa 2,7 km sono segnati come sentiero di montagna (T2), e il sentiero a cornice corre sopra la Clue d’Amen: tieni il cane vicino e affronta con calma i tratti più ripidi e stretti.",
+    "The climb to Amen and the descent to the clue cross dry, sunny country with little shade: start early on warm days and carry plenty of water for your dog.": "La salita ad Amen e la discesa alla gola attraversano un paesaggio arido e soleggiato con poca ombra: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}

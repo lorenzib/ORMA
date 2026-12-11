@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-val-de-siagne-le-tignet",
+  "distanceKm": 6.5,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 243
+    },
+    {
+      "km": 0.5,
+      "elev": 243
+    },
+    {
+      "km": 1,
+      "elev": 210
+    },
+    {
+      "km": 1.5,
+      "elev": 146
+    },
+    {
+      "km": 2,
+      "elev": 88
+    },
+    {
+      "km": 2.5,
+      "elev": 87
+    },
+    {
+      "km": 3,
+      "elev": 82
+    },
+    {
+      "km": 3.1,
+      "elev": 80
+    },
+    {
+      "km": 3.5,
+      "elev": 81
+    },
+    {
+      "km": 4,
+      "elev": 124
+    },
+    {
+      "km": 4.5,
+      "elev": 152
+    },
+    {
+      "km": 4.9,
+      "elev": 171
+    },
+    {
+      "km": 5.4,
+      "elev": 225
+    },
+    {
+      "km": 5.9,
+      "elev": 238
+    },
+    {
+      "km": 6.1,
+      "elev": 247
+    },
+    {
+      "km": 6.4,
+      "elev": 242
+    },
+    {
+      "km": 6.5,
+      "elev": 243
+    }
+  ]
+}
